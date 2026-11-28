@@ -865,7 +865,8 @@
         "https://www.pgh2o.com/news-events/news/press-release/2026-10-20-pittsburgh-water-secures-136-million-pennvest-investment",
         "https://www.pa.gov/agencies/pennvest/pennvest-newsroom/pennvest-invests--190-3-million-in-water-infrastructure-projects",
         "https://www.pgh2o.com/news-events/events-meetings/2026-12-18-december-2026-board-meeting",
-        "https://www.pgh2o.com/about-us/board-board-meetings/board-minutes-agendas"
+        "https://www.pgh2o.com/about-us/board-board-meetings/board-minutes-agendas",
+        "https://www.pgh2o.com/news-events/news/newsletter/2026-08-27-how-pittsburgh-water-maintains-and-replaces-catch-basins"
       ],
       "live_verification": "Production article and news sitemap entry checked.",
       "search_console": {
@@ -900,6 +901,11 @@
           "Pittsburgh Water",
           "Starbridge"
         ]
+      },
+      "procurement_preflight": {
+        "checked_at": "2026-11-28 23:53:36 UTC",
+        "verified": "Pittsburgh Water’s August program review reported 736 replacements in 2023 and 232 in 2025. The later PENNVEST announcement verifies financing for about 600 replacements in 2027.",
+        "open": "Verify a construction award, scope and block list from Pittsburgh Water before reporting a contractor or local start dates. Public search surfaced procurement listings, but the award was not confirmed in the utility records reviewed."
       }
     }
   ],
