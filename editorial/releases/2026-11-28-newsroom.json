@@ -74,8 +74,15 @@
       "follow_up": "Check for a new city notice before the December 25–26 collection shift. Recheck the Northern and Southern January 18–23 recycling window after the city posts its 2027 calendar. The current notice says no service January 19 and attributes the shift to MLK Day. Verify the actual pickup date in the address lookup or a superseding city notice before publishing a day-specific instruction.",
       "follow_up_check_from": "2026-12-18",
       "follow_up_sources": [
-        "https://www.pittsburghpa.gov/Resident-Services/Trash-Recycling/Collection-Schedule-and-Newsletter"
-      ]
+        "https://www.pittsburghpa.gov/Resident-Services/Trash-Recycling/Collection-Schedule-and-Newsletter",
+        "https://www.pittsburghpa.gov/Resident-Services/Trash-Recycling"
+      ],
+      "collection_preflight": {
+        "checked_at": "2026-11-28 23:58:52 UTC",
+        "christmas": "Current city schedule still lists December 25 as a holiday with the one-day delay rule.",
+        "newsletter": "The city’s Trash & Recycling landing page says the 2027 newsletters are delayed for program adjustments. The interim schedule still names January 19 as the MLK-week no-service date.",
+        "next_step": "Check a superseding Environmental Services notice or address-specific schedule before publishing a January pickup date."
+      }
     },
     {
       "slug": "pittsburgh-market-square-holiday-market-december-2026",
