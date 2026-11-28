@@ -25,7 +25,8 @@ import os
 import sys
 import html as html_mod
 from collections import OrderedDict
-from datetime import date, timedelta
+from datetime import date, datetime, timedelta
+from zoneinfo import ZoneInfo
 
 SITE = "https://www.thepittsburghwire.com"
 
@@ -885,7 +886,7 @@ def build_sitemap(repo, articles):
 
 def build_news_sitemap(repo, articles, today=None):
     """Keep only the last two calendar days in Google's news-specific feed."""
-    today = today or date.today()
+    today = today or datetime.now(ZoneInfo("America/New_York")).date()
     earliest = today - timedelta(days=1)
     entries = []
     for article in articles:
