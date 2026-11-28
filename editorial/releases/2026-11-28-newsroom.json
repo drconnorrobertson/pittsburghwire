@@ -725,6 +725,20 @@
         "checked_at": "2026-11-28 23:27:58 UTC",
         "last_crawl_as_displayed": "Nov 28, 2026, 6:17:14 PM",
         "google_canonical": "Inspected URL"
+      },
+      "public_search_baseline": {
+        "checked_at": "2026-11-28 23:28:22 UTC",
+        "query": "Campbells Run Road construction Robinson Collier",
+        "surface": "Google desktop web search, pws=0",
+        "footer_location": "16066, Cranberry Township, PA",
+        "wire_article_on_first_page": false,
+        "observed_results": [
+          "Engage Allegheny",
+          "Collier Township",
+          "WTAE",
+          "WPXI",
+          "West Hills Gazette"
+        ]
       }
     }
   ],
