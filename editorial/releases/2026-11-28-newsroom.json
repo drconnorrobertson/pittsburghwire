@@ -179,7 +179,41 @@
         "https://www.alleghenycounty.us/Government/Row-Offices/County-Council/Council-Meetings",
         "https://www.alleghenycounty.us/files/assets/county/v/2/government/budget-amp-finance/2027/final_capital_grants_sa_trust-agency_2027-comprehensive-fiscal-plan.pdf",
         "https://alleghenycounty.legistar.com/View.ashx?M=F&ID=16121482&GUID=34B0D24F-9CFB-406D-B5E7-70B100A64351"
-      ]
+      ],
+      "vote_baseline": {
+        "checked_at": "2026-11-28 23:40:58 UTC",
+        "measures": [
+          {
+            "bill": "14093-26",
+            "record": "https://alleghenycounty.legistar.com/LegislationDetail.aspx?GUID=1F1E0804-978D-4F26-9638-123A64EE7F48&ID=8312477",
+            "status": "Second Reading",
+            "shown_version": "1",
+            "final_action": null
+          },
+          {
+            "bill": "14094-26",
+            "record": "https://alleghenycounty.legistar.com/LegislationDetail.aspx?GUID=A2DBA6B0-55A7-4576-86E6-D0A5411FD3A0&ID=8312553&Options=&Search=",
+            "status": "Second Reading",
+            "shown_version": "1",
+            "final_action": null
+          },
+          {
+            "bill": "14095-26",
+            "record": "https://alleghenycounty.legistar.com/LegislationDetail.aspx?GUID=AC9BEDD4-9485-462F-A61D-DBB86EBDCED2&ID=8312478",
+            "status": "Second Reading",
+            "shown_version": "1",
+            "final_action": null
+          },
+          {
+            "bill": "14096-26",
+            "record": "https://alleghenycounty.legistar.com/LegislationDetail.aspx?GUID=E768EC6E-5B47-424B-8469-A0816654F2AD&ID=8312479",
+            "status": "Second Reading",
+            "shown_version": "1",
+            "final_action": null
+          }
+        ],
+        "comparison": "Check the action, vote and attachment on each record. The version field can remain 1 even when the docket contains separate committee-amended attachments."
+      }
     },
     {
       "slug": "pittsburgh-rental-assistance",
