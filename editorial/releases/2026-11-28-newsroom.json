@@ -122,6 +122,10 @@
         "case_specific_signup": "2026-11-30 11:00 Eastern",
         "clerk_shared_signup": "2026-11-30 12:30 Eastern",
         "follow_up": "Reconfirm before the hearing. Keep the earlier cutoff in the article while the notices differ."
+      },
+      "speaker_signup": {
+        "deadline": "2026-11-30T11:00:00-05:00",
+        "source": "https://www.pittsburghpa.gov/files/assets/city/v/1/dcp/documents/notices-and-upcoming-meetings/city-council-public-notice-for-cb-2026-1011.pdf"
       }
     },
     {
@@ -221,6 +225,10 @@
           }
         ],
         "comparison": "Check the action, vote and attachment on each record. The version field can remain 1 even when the docket contains separate committee-amended attachments."
+      },
+      "speaker_signup": {
+        "deadline": "2026-11-30T17:00:00-05:00",
+        "source": "https://www.alleghenycounty.us/Government/Row-Offices/County-Council/Council-Meetings"
       }
     },
     {
@@ -300,6 +308,10 @@
           "URA advisory board event listing",
           "Hill Community Development Corporation’s budget coverage"
         ]
+      },
+      "speaker_signup": {
+        "deadline": "2026-11-30T16:00:00-05:00",
+        "source": "https://www.ura.org/pages/hof-meeting-agendas-and-minutes"
       }
     },
     {
@@ -508,6 +520,10 @@
         "hearing": "November 30, 2026, 2:30 p.m. Eastern",
         "speaker_registration_cutoff": "November 30, 2026, 12:30 p.m. Eastern",
         "evidence": "Current City Clerk schedule lists Bill 2026-1005 and the shared deadline. The cached Legistar meeting result redirects to Confirmation.aspx?M1=Gone on a fresh GET. Continue using the Clerk’s schedule and verify final action on the individual bill."
+      },
+      "speaker_signup": {
+        "deadline": "2026-11-30T12:30:00-05:00",
+        "source": "https://www.pittsburghpa.gov/City-Government/The-City-Council/Clerks-Office/Council-Meeting-Schedule"
       }
     },
     {
@@ -1068,28 +1084,6 @@
           "next_check": "2026-12-06"
         }
       ]
-    },
-    "november_30_speaker_deadlines": [
-      {
-        "slug": "1070-banksville-avenue-rezoning-hearing-november-30-2026",
-        "cutoff": "November 30, 11 a.m. Eastern",
-        "source": "https://www.pittsburghpa.gov/files/assets/city/v/1/dcp/documents/notices-and-upcoming-meetings/city-council-public-notice-for-cb-2026-1011.pdf"
-      },
-      {
-        "slug": "wabash-park-randy-martini-renaming-hearing-pittsburgh-2026",
-        "cutoff": "November 30, 12:30 p.m. Eastern",
-        "source": "https://www.pittsburghpa.gov/City-Government/The-City-Council/Clerks-Office/Council-Meeting-Schedule"
-      },
-      {
-        "slug": "pittsburgh-housing-opportunity-fund-2027-december-meeting",
-        "cutoff": "November 30, 4 p.m. Eastern",
-        "source": "https://www.ura.org/pages/hof-meeting-agendas-and-minutes"
-      },
-      {
-        "slug": "allegheny-county-2027-budget-december-1-council",
-        "cutoff": "November 30, 5 p.m. Eastern",
-        "source": "https://www.alleghenycounty.us/Government/Row-Offices/County-Council/Council-Meetings"
-      }
-    ]
+    }
   }
 }
