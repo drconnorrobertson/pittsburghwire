@@ -125,6 +125,12 @@ def reference(item, by_slug, city):
             "Faison and Lincoln school transition coverage",
         )
         reporting += f"<p>See the {school} for attendance-zone updates and the district’s school lookup.</p>"
+    if item["name"] in {"Friendship", "East Liberty"}:
+        bridge = link(
+            "/news/south-negley-avenue-bridge-replacement-pittsburgh",
+            "South Negley Avenue Bridge replacement",
+        )
+        reporting += f"<p>Follow the {bridge} for plans affecting the crossing to Shadyside.</p>"
     boundary = f'<p>City neighborhoods sharing a boundary on this map include {neighbors}.</p>'
     return f'''<section class="city-reference" aria-labelledby="boundary-details">
 <h2 id="boundary-details">{name} map and boundaries</h2>
