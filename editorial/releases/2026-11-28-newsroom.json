@@ -102,11 +102,18 @@
       "follow_up_check_from": "2026-11-29",
       "follow_up_sources": [
         "https://www.pittsburghpa.gov/City-Government/The-City-Council/Clerks-Office/Council-Meeting-Schedule",
-        "https://pittsburgh.legistar.com/LegislationDetail.aspx?GUID=15236DB2-3C94-446F-A3B3-832834B3B09C&ID=8291990&Options=&Search="
+        "https://pittsburgh.legistar.com/LegislationDetail.aspx?GUID=15236DB2-3C94-446F-A3B3-832834B3B09C&ID=8291990&Options=&Search=",
+        "https://www.pittsburghpa.gov/files/assets/city/v/1/dcp/documents/notices-and-upcoming-meetings/city-council-public-notice-for-cb-2026-1011.pdf"
       ],
       "search_console": {
         "status": "indexed",
         "checked_at": "2026-11-28 23:30:53 UTC"
+      },
+      "pre_hearing_check": {
+        "checked_at": "2026-11-28 23:34:39 UTC",
+        "case_specific_signup": "2026-11-30 11:00 Eastern",
+        "clerk_shared_signup": "2026-11-30 12:30 Eastern",
+        "follow_up": "Reconfirm before the hearing. Keep the earlier cutoff in the article while the notices differ."
       }
     },
     {
