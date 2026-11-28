@@ -730,6 +730,21 @@
       "canonical_mismatches": 0,
       "structured_headline_mismatches": 0,
       "structured_publication_date_mismatches": 0
+    },
+    "search_console_sitemaps": {
+      "checked_on": "2026-11-28",
+      "news": {
+        "status": "Success",
+        "last_read": "2026-11-28",
+        "google_discovered_pages": 18,
+        "live_entries_at_check": 49
+      },
+      "main": {
+        "status": "Success",
+        "last_read": "2026-11-28",
+        "google_discovered_pages": 4175
+      },
+      "follow_up": "Compare the next recorded Google read with live news sitemap entries. Use URL Inspection for individual indexing decisions."
     }
   }
 }
