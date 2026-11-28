@@ -104,6 +104,9 @@ def reference(item, by_slug, city):
         sources.append(link(SNAPSHOTS, "City neighborhood snapshots"))
     related = REGIONAL_GUIDES.get(item["name"])
     reporting = f'<p>Read the Wire’s broader {link(*related)} coverage.</p>' if related else ""
+    if item["name"] in {"Brookline", "Highland Park", "Squirrel Hill North", "Squirrel Hill South"}:
+        snow_map = link("/guides/pittsburgh-snow-plow-map/", "Pittsburgh snow plow and route coverage maps")
+        reporting += f"<p>For winter street treatment, see the {snow_map}. The city says some treated routes in this area may be missing from its vehicle dashboard.</p>"
     if item["name"] in {"Central Business District", "South Shore"}:
         rail = link(
             "/news/panhandle-bridge-rehabilitation-pittsburgh-light-rail-2027",
