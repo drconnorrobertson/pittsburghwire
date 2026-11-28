@@ -85,7 +85,15 @@ write(RENT, "Pittsburgh Rental Assistance and Eviction Prevention",
 routes = (HELP, REQUEST, TRASH, SNOW, RENT)
 sitemap = ROOT / "sitemap.xml"
 xml = sitemap.read_text(encoding="utf-8")
-entries = ''.join(f"  <url><loc>{SITE}{route}</loc></url>\n" for route in routes if f"<loc>{SITE}{route}</loc>" not in xml)
+reviewed_dates = {HELP: "2026-11-28", RENT: "2026-11-28"}
+entries = []
+for route in routes:
+    location = f"<loc>{SITE}{route}</loc>"
+    if location in xml:
+        continue
+    lastmod = f"<lastmod>{reviewed_dates[route]}</lastmod>" if route in reviewed_dates else ""
+    entries.append(f"  <url>{location}{lastmod}</url>\n")
+entries = "".join(entries)
 sitemap.write_text(xml.replace("</urlset>", entries + "</urlset>", 1), encoding="utf-8")
 
 home = ROOT / "index.html"
