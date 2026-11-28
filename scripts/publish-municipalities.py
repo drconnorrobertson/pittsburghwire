@@ -77,6 +77,17 @@ def publish():
         }:
             air_permit_story = "/news/allegheny-county-air-permits-blawnox-fox-chapel-december-2026"
             details += f'<p>{link(air_permit_story, "December 2026 air permit coverage and public comment deadlines")}.</p>'
+        if slug in {
+            "carnegie-borough", "crafton-borough", "homestead-borough", "swissvale-borough",
+            "avalon-borough", "bellevue-borough", "bridgeville-borough", "castle-shannon-borough",
+            "coraopolis-borough", "east-mckeesport-borough", "elizabeth-borough", "glassport-borough",
+            "millvale-borough", "stowe-township", "verona-borough", "west-view-borough",
+        }:
+            main_streets = link(
+                "/news/main-streets-allegheny-technical-assistance-16-communities-2026",
+                "Main Streets Allegheny assistance",
+            )
+            details += f"<p>Read about the {main_streets} selected for {escape(name)} in November 2026.</p>"
         if slug in EXISTING:
             details += f'<p>{link(EXISTING[slug], f"Explore the Wire’s local coverage of {name}")}.</p>'
         write(route, f"{name}, Pennsylvania", f"Find the Allegheny County profile for {name}, see bordering municipalities, and check jurisdiction by address.", details + boundaries)
