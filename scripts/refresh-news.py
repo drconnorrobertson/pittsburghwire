@@ -27,6 +27,7 @@ xml = sitemap.read_text(encoding="utf-8")
 listed = set(re.findall(r"<loc>([^<]+)</loc>", xml))
 entries = []
 modified_dates = {}
+feed_discovery = '  <link rel="alternate" type="application/rss+xml" title="The Pittsburgh Wire News" href="/news-rss.xml" />\n'
 feed_limit = 60
 feed_items = []
 for article in articles:
@@ -34,6 +35,10 @@ for article in articles:
     html = page.read_text(encoding="utf-8")
     canonical = re.search(r'<link\s+rel="canonical"\s+href="([^"]+)"', html)
     if canonical and 'name="robots" content="noindex' not in html:
+        if 'href="/news-rss.xml"' not in html.split("</head>", 1)[0]:
+            updated = html.replace("</head>", feed_discovery + "</head>", 1)
+            if updated != html:
+                page.write_text(updated, encoding="utf-8")
         if len(feed_items) < feed_limit:
             feed_items.append((canonical.group(1), article))
         url = escape(canonical.group(1))
@@ -96,7 +101,7 @@ ET.ElementTree(rss).write(ROOT / "news-rss.xml", encoding="utf-8", xml_declarati
 archive_html = archive.read_text(encoding="utf-8")
 archive_html = archive_html.replace(
     "</head>",
-    '  <link rel="alternate" type="application/rss+xml" title="The Pittsburgh Wire News" href="/news-rss.xml" />\n</head>',
+    feed_discovery + "</head>",
     1,
 )
 archive_html = archive_html.replace(
