@@ -128,7 +128,11 @@ def reference(item, by_slug, city):
             "/news/larimer-vacant-land-pittsburgh-land-bank-november-2026",
             "Larimer Land Bank acquisition authorization",
         )
-        reporting += f"<p>See the {land} for the public lots tied to the neighborhood housing initiative.</p>"
+        housing = link(
+            "/news/larimer-housing-initiative-pittsburgh-2026",
+            "Larimer housing initiative and Mayflower Street homes",
+        )
+        reporting += f"<p>Read about the {housing}. The {land} explains which public lots are covered by the November resolution.</p>"
     if item["name"] == "West End":
         trail = link("/news/west-end-trolley-trail-pittsburgh-utility-delay", "West End Trolley Trail delay and route")
         reporting += f"<p>See the {trail} for the planned path and street connections.</p>"
