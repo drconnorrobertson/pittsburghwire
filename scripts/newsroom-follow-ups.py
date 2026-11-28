@@ -1,4 +1,4 @@
-"""Print dated editorial follow-ups due on or before a given Eastern date."""
+"""Print editorial follow-ups and search checks due by a given Eastern date."""
 
 import argparse
 import json
@@ -7,12 +7,17 @@ from pathlib import Path
 from zoneinfo import ZoneInfo
 
 
-def due_follow_ups(releases, as_of):
+def due_assignments(releases, as_of):
     by_story = {}
+    benchmarks = {}
     for path in sorted(releases.glob("*-newsroom.json")):
         ledger = json.loads(path.read_text(encoding="utf-8"))
         if date.fromisoformat(ledger["date"]) > as_of:
             continue
+        search = ledger.get("preflight", {}).get("repeatable_search_benchmarks", {})
+        for benchmark in search.get("entries", []):
+            key = (benchmark["slug"], benchmark["query"])
+            benchmarks[key] = (benchmark, search.get("measurement"))
         for entry in ledger["entries"]:
             key = (entry.get("section", "news"), entry["slug"])
             if key not in by_story or ledger["date"] >= by_story[key][0]:
@@ -25,7 +30,18 @@ def due_follow_ups(releases, as_of):
             continue
         if check_from and date.fromisoformat(check_from) <= as_of:
             due.append(entry)
-    return sorted(due, key=lambda entry: (entry["follow_up_check_from"], entry["slug"]))
+    due.sort(key=lambda entry: (entry["follow_up_check_from"], entry["slug"]))
+    search_due = [
+        (benchmark, measurement)
+        for benchmark, measurement in benchmarks.values()
+        if benchmark.get("next_check") and date.fromisoformat(benchmark["next_check"]) <= as_of
+    ]
+    search_due.sort(key=lambda item: (item[0]["next_check"], item[0]["slug"], item[0]["query"]))
+    return due, search_due
+
+
+def due_follow_ups(releases, as_of):
+    return due_assignments(releases, as_of)[0]
 
 
 def main():
@@ -35,7 +51,7 @@ def main():
     parser.add_argument("--releases", type=Path,
                         default=Path(__file__).resolve().parents[1] / "editorial" / "releases")
     args = parser.parse_args()
-    entries = due_follow_ups(args.releases, args.as_of)
+    entries, benchmarks = due_assignments(args.releases, args.as_of)
     print(f"{len(entries)} dated follow-ups due through {args.as_of}")
     for entry in entries:
         section = entry.get("section", "news")
@@ -43,6 +59,13 @@ def main():
         print(entry["follow_up"])
         for source in entry.get("follow_up_sources", []):
             print(source)
+    print(f"\n{len(benchmarks)} search checks due through {args.as_of}")
+    for benchmark, measurement in benchmarks:
+        print(f"\n{benchmark['next_check']} /news/{benchmark['slug']}")
+        print(f"Google query: {benchmark['query']}")
+        if measurement:
+            print(measurement)
+        print("After recording results, advance next_check or clear it if the check is complete.")
 
 
 if __name__ == "__main__":
