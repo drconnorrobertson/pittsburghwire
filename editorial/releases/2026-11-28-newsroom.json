@@ -662,6 +662,17 @@
         "fetch": "Successful",
         "google_canonical": "Inspected URL",
         "referring_sitemaps_detected": false
+      },
+      "public_search_baseline": {
+        "checked_at": "2026-11-28 23:21:36 UTC",
+        "query": "Jacks Run Bridge replacement Ross Township",
+        "surface": "Google desktop web search, pws=0",
+        "footer_location": "16066, Cranberry Township, PA",
+        "wire_article_on_first_page": false,
+        "leading_results": [
+          "Allegheny County Jacks Run Bridge replacement project",
+          "TribLIVE PennDOT road repair coverage"
+        ]
       }
     },
     {
