@@ -105,6 +105,18 @@ def reference(item, by_slug, city):
         sources.append(link(SNAPSHOTS, "City neighborhood snapshots"))
     related = REGIONAL_GUIDES.get(item["name"])
     reporting = f'<p>Read the Wire’s broader {link(*related)} coverage.</p>' if related else ""
+    if item["slug"] == "perry-south":
+        bridge = link(
+            "/news/maple-avenue-bridge-perry-south-2027-budget",
+            "Maple Avenue Bridge design and proposed funding",
+        )
+        reporting += f"<p>Follow the {bridge} for plans affecting the crossing over North Charles Street.</p>"
+    if item["slug"] in {"brighton-heights", "marshall-shadeland"}:
+        bridge = link(
+            "/news/california-avenue-bridge-pittsburgh-lane-shift-rehabilitation",
+            "California Avenue Bridge lane shift and rehabilitation",
+        )
+        reporting += f"<p>Follow the {bridge} for travel updates and the proposed funding schedule.</p>"
     if item["name"] in {"Larimer", "Lincoln-Lemington-Belmar"}:
         bridge = link(
             "/news/larimer-avenue-bridge-replacement-2027-pittsburgh-budget",
