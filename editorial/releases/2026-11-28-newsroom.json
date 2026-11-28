@@ -786,6 +786,18 @@
         "google_discovered_pages": 4175
       },
       "follow_up": "Compare the next recorded Google read with live news sitemap entries. Use URL Inspection for individual indexing decisions."
+    },
+    "scheduled_run_readiness": {
+      "checked_at": "2026-11-28 23:23:14 UTC",
+      "schedule_config": "Active Codex thread heartbeat, daily at 8 a.m. Eastern",
+      "first_scheduled_run": "2026-11-29T08:00:00-05:00",
+      "execution_verified": false,
+      "dry_run": {
+        "input": "November 28 release ledger from repository",
+        "script": "scripts/newsroom-follow-ups.py",
+        "november_29_due": 4,
+        "november_30_due": 10
+      }
     }
   }
 }
