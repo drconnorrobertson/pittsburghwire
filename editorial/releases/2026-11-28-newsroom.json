@@ -57,7 +57,11 @@
         144
       ],
       "follow_up": "Check for buyer applications, eligibility, and delivery schedules for the Mayflower Street homes.",
-      "follow_up_check_from": "2026-12-07"
+      "follow_up_check_from": "2026-12-07",
+      "follow_up_sources": [
+        "https://www.pittsburghpa.gov/News-articles?dlv_OC+CL+City+News+Listing=%28dd_OC+News+Categories%3DAnnouncements%29",
+        "https://www.ura.org/proposals/larimer-scattered-sites"
+      ]
     },
     {
       "slug": "pittsburgh-trash-recycling-schedule",
@@ -169,7 +173,11 @@
         175
       ],
       "follow_up": "Recheck URA's Housing Stabilization Program and ACTION-Housing's intake page for any changes to availability, eligibility, or contact options.",
-      "follow_up_check_from": "2026-12-07"
+      "follow_up_check_from": "2026-12-07",
+      "follow_up_sources": [
+        "https://www.ura.org/pages/housing-stabilization-program",
+        "https://actionhousing.org/our-services/allegheny-housing-stabilization-collaborative/"
+      ]
     },
     {
       "slug": "pittsburgh-public-schools-future-ready-faison-november-30",
@@ -335,7 +343,11 @@
       "slug": "fort-pitt-park-garfield-500000-rehabilitation-grant",
       "status": "update_verified",
       "follow_up": "Check for a procurement award, construction schedule and park access changes. City Council passed file 2026-1002 on November 2 to authorize grant-funded spending.",
-      "follow_up_check_from": "2026-12-07"
+      "follow_up_check_from": "2026-12-07",
+      "follow_up_sources": [
+        "https://pittsburgh.legistar.com/LegislationDetail.aspx?ID=8291833",
+        "https://engage.pittsburghpa.gov/fort-pitt-park/fort-pitt-park-implementation"
+      ]
     },
     {
       "slug": "leslie-park-lawrenceville-pool-playground-renovation",
