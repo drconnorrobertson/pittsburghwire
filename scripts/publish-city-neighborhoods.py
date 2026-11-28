@@ -39,7 +39,6 @@ REGIONAL_GUIDES = {
     "Mount Washington": ("/news/grandview-tree-shed-maintenance-grant-pittsburgh-december-2026", "Grandview tree maintenance grant proposal"),
     "Lincoln-Lemington-Belmar": ("/news/lincoln-avenue-safety-project-atwell-verona", "Lincoln Avenue safety project"),
     "East Liberty": ("/news/negley-avenue-safety-project-east-liberty", "Negley Avenue safety project"),
-    "West End": ("/news/wabash-tunnel-closure-proposal-prt-board-october-23-2026", "Wabash Tunnel closure and park-and-ride access"),
     "Beechview": ("/news/crane-avenue-traffic-calming-brashear-high-school", "Crane Avenue safety near Brashear High School"),
     "Banksville": ("/news/1070-banksville-avenue-rezoning-hearing-november-30-2026", "1070 Banksville Avenue rezoning"),
     "Larimer": ("/news/larimer-housing-initiative-pittsburgh-2026", "Larimer housing and Mayflower Street"),
@@ -134,6 +133,8 @@ def reference(item, by_slug, city):
         )
         reporting += f"<p>Read about the {housing}. The {land} explains which public lots are covered by the November resolution.</p>"
     if item["name"] == "West End":
+        tunnel = link("/news/wabash-tunnel-closure-proposal-prt-board-october-23-2026", "Wabash Tunnel closure and park-and-ride access")
+        reporting += f"<p>PRT has scheduled the permanent Wabash Tunnel closure for December 1, 2026. The park-and-ride remains open under the agency’s plan. See the {tunnel} for details.</p>"
         trail = link("/news/west-end-trolley-trail-pittsburgh-utility-delay", "West End Trolley Trail delay and route")
         reporting += f"<p>See the {trail} for the planned path and street connections.</p>"
         park = link("/news/wabash-park-randy-martini-renaming-hearing-pittsburgh-2026", "Wabash Park and Field naming proposal")
