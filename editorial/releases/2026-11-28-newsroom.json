@@ -680,6 +680,18 @@
       "search_console": {
         "status": "indexed",
         "checked_at": "2026-11-28 23:30:53 UTC"
+      },
+      "public_search_follow_up": {
+        "checked_at": "2026-11-28 23:31:18 UTC",
+        "query": "Pittsburgh Public Schools winter break 2026 2027",
+        "surface": "Google desktop web search, pws=0",
+        "footer_location": "16066, Cranberry Township, PA",
+        "wire_article_on_first_page": false,
+        "observed_results": [
+          "Pittsburgh Public Schools calendar",
+          "District calendar PDF",
+          "USA Today"
+        ]
       }
     },
     {
@@ -894,6 +906,11 @@
         {
           "slug": "campbells-run-road-construction-robinson-collier-closures",
           "query": "Campbells Run Road construction Robinson Collier",
+          "next_check": "2026-12-06"
+        },
+        {
+          "slug": "pittsburgh-public-schools-winter-break-2026-2027",
+          "query": "Pittsburgh Public Schools winter break 2026 2027",
           "next_check": "2026-12-06"
         }
       ]
