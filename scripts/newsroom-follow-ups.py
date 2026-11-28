@@ -37,7 +37,16 @@ def due_assignments(releases, as_of):
         if benchmark.get("next_check") and date.fromisoformat(benchmark["next_check"]) <= as_of
     ]
     search_due.sort(key=lambda item: (item[0]["next_check"], item[0]["slug"], item[0]["query"]))
-    return due, search_due
+    deadlines = [
+        (datetime.fromisoformat(entry["speaker_signup"]["deadline"]), entry)
+        for entry in due if entry.get("speaker_signup")
+    ]
+    deadlines = sorted(
+        (when, entry["slug"], entry["speaker_signup"]["source"])
+        for when, entry in deadlines
+        if when.date() == as_of
+    )
+    return due, search_due, deadlines
 
 
 def due_follow_ups(releases, as_of):
@@ -51,7 +60,13 @@ def main():
     parser.add_argument("--releases", type=Path,
                         default=Path(__file__).resolve().parents[1] / "editorial" / "releases")
     args = parser.parse_args()
-    entries, benchmarks = due_assignments(args.releases, args.as_of)
+    entries, benchmarks, deadlines = due_assignments(args.releases, args.as_of)
+    if deadlines:
+        print(f"Speaker signup deadlines on {args.as_of} (Eastern)")
+        for when, slug, source in deadlines:
+            print(f"{when.strftime('%I:%M %p').lstrip('0')} /news/{slug}")
+            print(source)
+        print()
     print(f"{len(entries)} dated follow-ups due through {args.as_of}")
     for entry in entries:
         section = entry.get("section", "news")
