@@ -40,8 +40,12 @@ for article in articles:
             updated = updated.replace("</head>", feed_discovery + "</head>", 1)
         subscribe = '<li><a href="/news-rss.xml">Subscribe via RSS</a></li>'
         if subscribe not in html:
-            all_stories = '<li><a href="/news/">All Stories</a></li>'
-            updated = updated.replace(all_stories, all_stories + "\n            " + subscribe, 1)
+            updated = re.sub(
+                r'<li><a href="/news/?">All Stories</a></li>',
+                lambda match: match.group() + "\n            " + subscribe,
+                updated,
+                count=1,
+            )
         if updated != html:
             page.write_text(updated, encoding="utf-8")
         if len(feed_items) < feed_limit:
