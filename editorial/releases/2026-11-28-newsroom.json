@@ -860,7 +860,7 @@
       "slug": "pittsburgh-catch-basin-replacement-2027-storm-drains",
       "status": "published_verified",
       "follow_up_check_from": "2026-11-30",
-      "follow_up": "Recheck URL Inspection on November 30. If indexed, record first impressions and start a repeatable local search comparison. Review the December 18 Pittsburgh Water board agenda and minutes for catch basin contracts, neighborhood locations and revised work dates. Verify block-level impacts only after the utility posts them. Use the procurement lead 2027-500-100-0 (2026-186) when looking for bid documents and board action. The verified public solicitation lists 200 replacements and closes December 3 at 4 p.m. Eastern. Check for any addendum and then verify board action before naming a contractor.",
+      "follow_up": "Recheck URL Inspection on November 30. If indexed, record first impressions and start a repeatable local search comparison. Review the December 18 Pittsburgh Water board agenda and minutes for catch basin contracts, neighborhood locations and revised work dates. Verify block-level impacts only after the utility posts them. Use the procurement lead 2027-500-100-0 (2026-186) when looking for bid documents and board action. The verified public solicitation lists 200 replacements and closes December 3 at 4 p.m. Eastern. Check for any addendum and then verify board action before naming a contractor. Recheck the publicly displayed bid close on December 3 and look for an award or public block list afterward. The portal lists a backlog map behind supplier login. Treat locations as unconfirmed until verified.",
       "follow_up_sources": [
         "https://www.pgh2o.com/news-events/news/press-release/2026-10-20-pittsburgh-water-secures-136-million-pennvest-investment",
         "https://www.pa.gov/agencies/pennvest/pennvest-newsroom/pennvest-invests--190-3-million-in-water-infrastructure-projects",
@@ -914,7 +914,14 @@
           "verification": "Verified direct Bonfire page in Chrome",
           "status": "Open",
           "close": "2026-12-03T16:00:00-05:00",
-          "scope": 200
+          "scope": 200,
+          "document_check": {
+            "checked_at": "2026-11-28 23:56:20 UTC",
+            "latest_visible_addendum": "Addendum 3, November 24, 2026",
+            "deadline_still_displayed": "December 3, 2026, 4 p.m. Eastern",
+            "map_listed": "2027 Catch Basin Maps - Backlog with FEMA Floodway.pdf",
+            "access": "The portal publicly lists the map, but downloads require a supplier account. The map contents and whether it identifies awarded locations remain unverified."
+          }
         }
       }
     }
