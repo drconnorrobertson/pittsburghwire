@@ -108,6 +108,15 @@ def reference(item, by_slug, city):
     if item["name"] == "West End":
         trail = link("/news/west-end-trolley-trail-pittsburgh-utility-delay", "West End Trolley Trail delay and route")
         reporting += f"<p>See the {trail} for the planned path and street connections.</p>"
+    zoning_cases = {
+        "North Shore": "208 Federal Street office conversion",
+        "Central Lawrenceville": "4745 Modoc Street parking proposal",
+        "Brookline": "808 Brookline Boulevard restaurant application",
+    }
+    zoning_case = zoning_cases.get(item["name"])
+    if zoning_case:
+        hearing = link("/news/pittsburgh-zoning-hearing-strip-district-2801-liberty-december-2026", zoning_case)
+        reporting += f"<p>See the December 10 zoning hearing coverage for the {hearing}.</p>"
     boundary = f'<p>City neighborhoods sharing a boundary on this map include {neighbors}.</p>'
     return f'''<section class="city-reference" aria-labelledby="boundary-details">
 <h2 id="boundary-details">{name} map and boundaries</h2>
