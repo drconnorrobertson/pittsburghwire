@@ -19,7 +19,8 @@
         139,
         151,
         156
-      ]
+      ],
+      "follow_up_check_from": "2026-12-11"
     },
     {
       "slug": "wabash-tunnel-closure-proposal-prt-board-october-23-2026",
@@ -30,7 +31,8 @@
         140,
         144
       ],
-      "follow_up": "Check December 1 closure implementation and ongoing park-and-ride access."
+      "follow_up": "Check December 1 closure implementation and ongoing park-and-ride access.",
+      "follow_up_check_from": "2026-12-01"
     },
     {
       "slug": "larimer-housing-initiative-pittsburgh-2026",
@@ -65,7 +67,8 @@
         152,
         153
       ],
-      "follow_up": "After the November 30 hearing, check file 2026-1011 for a committee recommendation and subsequent final action. Update the story with the official record."
+      "follow_up": "After the November 30 hearing, check file 2026-1011 for a committee recommendation and subsequent final action. Update the story with the official record.",
+      "follow_up_check_from": "2026-12-01"
     },
     {
       "slug": "carnegie-station-prt-public-meeting-december-1-2026",
@@ -74,7 +77,8 @@
         158,
         159
       ],
-      "follow_up": "After the December 1 PRT meeting, check the project page for updated station plans and documented changes to boarding, parking, and construction access."
+      "follow_up": "After the December 1 PRT meeting, check the project page for updated station plans and documented changes to boarding, parking, and construction access.",
+      "follow_up_check_from": "2026-12-02"
     },
     {
       "slug": "negley-avenue-safety-project-east-liberty",
@@ -92,7 +96,8 @@
         166,
         167
       ],
-      "follow_up": "Check Pittsburgh Public Schools’ December 9 hearing and expected December 23 legislative vote. Use district records to compare adopted spending, revenues and fund balance with the preliminary budget."
+      "follow_up": "Check Pittsburgh Public Schools’ December 9 hearing and expected December 23 legislative vote. Use district records to compare adopted spending, revenues and fund balance with the preliminary budget.",
+      "follow_up_check_from": "2026-12-10"
     },
     {
       "slug": "allegheny-county-2027-budget-december-1-council",
@@ -101,7 +106,8 @@
         169,
         170
       ],
-      "follow_up": "After December 1, verify the recorded action and version separately for county measures 14093-26 through 14096-26. Compare any adopted levy and appropriations with the executive proposal. The December 1 agenda also lists Airport Authority Board appointments 14140-26 (Kathleen Madonna-Emmerling) and 14141-26 (Thomas McIntyre). As checked November 28 both were To Be Introduced. Follow their individual records for referral or action, and verify the authority roster and term dates if approved."
+      "follow_up": "After December 1, verify the recorded action and version separately for county measures 14093-26 through 14096-26. Compare any adopted levy and appropriations with the executive proposal. The December 1 agenda also lists Airport Authority Board appointments 14140-26 (Kathleen Madonna-Emmerling) and 14141-26 (Thomas McIntyre). As checked November 28 both were To Be Introduced. Follow their individual records for referral or action, and verify the authority roster and term dates if approved.",
+      "follow_up_check_from": "2026-12-02"
     },
     {
       "slug": "pittsburgh-rental-assistance",
@@ -118,7 +124,8 @@
       "pull_requests": [
         182
       ],
-      "follow_up": "Check district materials after November 30 for address-level attendance maps, implementation dates, and confirmed transportation changes for Faison and Lincoln."
+      "follow_up": "Check district materials after November 30 for address-level attendance maps, implementation dates, and confirmed transportation changes for Faison and Lincoln.",
+      "follow_up_check_from": "2026-12-01"
     },
     {
       "slug": "pittsburgh-housing-opportunity-fund-2027-december-meeting",
@@ -126,7 +133,8 @@
       "pull_requests": [
         185
       ],
-      "follow_up": "Check the December 1 advisory board records and December 10 city budget hearing for revised housing stabilization, tenant legal aid, and rental development allocations. Verify any resulting intake changes with the administering agencies."
+      "follow_up": "Check the December 1 advisory board records and December 10 city budget hearing for revised housing stabilization, tenant legal aid, and rental development allocations. Verify any resulting intake changes with the administering agencies.",
+      "follow_up_check_from": "2026-12-02"
     },
     {
       "slug": "west-end-trolley-trail-pittsburgh-utility-delay",
@@ -182,12 +190,14 @@
     {
       "slug": "oliver-miller-homestead-south-park-county-council-december-2026",
       "status": "published_verified",
-      "follow_up": "After the December 1 County Council meeting, check file 14169-26 for committee referral or recorded action. Before December 6, confirm the operator’s final Sunday hours and admission."
+      "follow_up": "After the December 1 County Council meeting, check file 14169-26 for committee referral or recorded action. Before December 6, confirm the operator’s final Sunday hours and admission.",
+      "follow_up_check_from": "2026-12-02"
     },
     {
       "slug": "allegheny-county-model-aircraft-fields-boyce-north-south-park",
       "status": "published_verified",
-      "follow_up": "After the December 1 meeting, check files 14166-26 through 14168-26 individually for referral or other recorded action. Compare any approved agreements against the county’s field access guidance."
+      "follow_up": "After the December 1 meeting, check files 14166-26 through 14168-26 individually for referral or other recorded action. Compare any approved agreements against the county’s field access guidance.",
+      "follow_up_check_from": "2026-12-02"
     },
     {
       "slug": "west-north-avenue-hybrid-parking-pittsburgh-december-2026",
@@ -237,7 +247,8 @@
     {
       "slug": "wabash-park-randy-martini-renaming-hearing-pittsburgh-2026",
       "status": "published_verified",
-      "follow_up": "After the November 30 hearing check the hearing record, committee action and final disposition for Bill 2026-1005. If adopted, verify implementation and signage with city records."
+      "follow_up": "After the November 30 hearing check the hearing record, committee action and final disposition for Bill 2026-1005. If adopted, verify implementation and signage with city records.",
+      "follow_up_check_from": "2026-12-01"
     },
     {
       "slug": "allegheny-counts-2027-volunteer-homelessness-count-pittsburgh",
