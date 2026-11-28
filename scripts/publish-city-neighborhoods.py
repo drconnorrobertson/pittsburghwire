@@ -137,6 +137,9 @@ def reference(item, by_slug, city):
             "December 2026 Food Bank pickup locations",
         )
         reporting += f"<p>See {groceries} and find the Food Bank’s ongoing distribution calendar.</p>"
+    if item["name"] == "Homewood South":
+        park = link("/news/baxter-park-homewood-renovation-updated-design", "updated Baxter Park design")
+        reporting += f"<p>See the {park} for proposed shade, restroom and performance space improvements.</p>"
     boundary = f'<p>City neighborhoods sharing a boundary on this map include {neighbors}.</p>'
     return f'''<section class="city-reference" aria-labelledby="boundary-details">
 <h2 id="boundary-details">{name} map and boundaries</h2>
