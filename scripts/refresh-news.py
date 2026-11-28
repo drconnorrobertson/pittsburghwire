@@ -27,13 +27,14 @@ xml = sitemap.read_text(encoding="utf-8")
 listed = set(re.findall(r"<loc>([^<]+)</loc>", xml))
 entries = []
 modified_dates = {}
+feed_limit = 60
 feed_items = []
 for article in articles:
     page = ROOT / "news" / article["slug"] / "index.html"
     html = page.read_text(encoding="utf-8")
     canonical = re.search(r'<link\s+rel="canonical"\s+href="([^"]+)"', html)
     if canonical and 'name="robots" content="noindex' not in html:
-        if len(feed_items) < 30:
+        if len(feed_items) < feed_limit:
             feed_items.append((canonical.group(1), article))
         url = escape(canonical.group(1))
         modified = re.search(r'"dateModified"\s*:\s*"(\d{4}-\d{2}-\d{2})', html)
