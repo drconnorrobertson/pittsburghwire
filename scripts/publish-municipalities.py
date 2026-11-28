@@ -71,6 +71,10 @@ def publish():
         details = f'<section><h2>Find the right local office</h2><p>Start with the {profile}. For a property or service question, confirm the municipality by street address before contacting a local office. A postal city name can cover addresses in multiple municipalities.</p>{municipal_note}<p>{link(ADDRESS, "County address and municipality resources")}</p></section>'
         if slug == "wilkinsburg-borough":
             details += '<p>Road work coverage: <a href="/news/pittsburgh-i279-i579-lane-restrictions-november-30-december-4-2026#wilkinsburg-ramps">I-376 ramp work at Wilkinsburg in December 2026</a>.</p>'
+        if slug in {"collier-township", "robinson-township"}:
+            details += '<p>Road work coverage: <a href="/news/campbells-run-road-construction-robinson-collier-closures">Campbells Run Road lane restrictions and business access</a>.</p>'
+        if slug == "ross-township":
+            details += '<p>Road work coverage: <a href="/news/jacks-run-bridge-ross-replacement-detour-november-2026">Jacks Run Road closure and bridge replacement detour</a>.</p>'
         if slug == "carnegie-borough":
             details += '<p>Transit coverage: <a href="/news/carnegie-station-prt-public-meeting-december-1-2026">PRT’s Carnegie Station and park-and-ride plans</a>.</p>'
         if slug in {
