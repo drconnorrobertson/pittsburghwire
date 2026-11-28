@@ -873,6 +873,20 @@
         "checked_at": "2026-11-28 23:52:23 UTC",
         "referring_sitemaps_detected": false,
         "next_check": "2026-11-30"
+      },
+      "distribution": {
+        "checked_at": "2026-11-28 23:52:43 UTC",
+        "http_status": 200,
+        "meta_robots": "index, follow",
+        "x_robots_tag": null,
+        "robots_txt": "Allows all paths and lists both sitemaps",
+        "verified_on": [
+          "main sitemap",
+          "news sitemap",
+          "news RSS",
+          "news archive",
+          "311 service request guide"
+        ]
       }
     }
   ],
