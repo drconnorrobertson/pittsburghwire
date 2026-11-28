@@ -11,6 +11,8 @@ def due_follow_ups(releases, as_of):
     by_story = {}
     for path in sorted(releases.glob("*-newsroom.json")):
         ledger = json.loads(path.read_text(encoding="utf-8"))
+        if date.fromisoformat(ledger["date"]) > as_of:
+            continue
         for entry in ledger["entries"]:
             key = (entry.get("section", "news"), entry["slug"])
             if key not in by_story or ledger["date"] >= by_story[key][0]:
@@ -18,6 +20,9 @@ def due_follow_ups(releases, as_of):
     due = []
     for _, entry in by_story.values():
         check_from = entry.get("follow_up_check_from")
+        completed_on = entry.get("follow_up_completed_on")
+        if completed_on and date.fromisoformat(completed_on) <= as_of:
+            continue
         if check_from and date.fromisoformat(check_from) <= as_of:
             due.append(entry)
     return sorted(due, key=lambda entry: (entry["follow_up_check_from"], entry["slug"]))
