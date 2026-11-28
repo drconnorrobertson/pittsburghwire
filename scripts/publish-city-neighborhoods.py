@@ -35,6 +35,7 @@ STYLE = """<style>
 .city-neighborhood-list li{break-inside:avoid}
 </style>"""
 REGIONAL_GUIDES = {
+    "Mount Washington": ("/news/grandview-tree-shed-maintenance-grant-pittsburgh-december-2026", "Grandview tree maintenance grant proposal"),
     "Lincoln-Lemington-Belmar": ("/news/lincoln-avenue-safety-project-atwell-verona", "Lincoln Avenue safety project"),
     "East Liberty": ("/news/negley-avenue-safety-project-east-liberty", "Negley Avenue safety project"),
     "West End": ("/news/wabash-tunnel-closure-proposal-prt-board-october-23-2026", "Wabash Tunnel closure and park-and-ride access"),
