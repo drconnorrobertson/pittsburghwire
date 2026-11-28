@@ -860,13 +860,15 @@
       "slug": "pittsburgh-catch-basin-replacement-2027-storm-drains",
       "status": "published_verified",
       "follow_up_check_from": "2026-11-30",
-      "follow_up": "Recheck URL Inspection on November 30. If indexed, record first impressions and start a repeatable local search comparison. Review the December 18 Pittsburgh Water board agenda and minutes for catch basin contracts, neighborhood locations and revised work dates. Verify block-level impacts only after the utility posts them.",
+      "follow_up": "Recheck URL Inspection on November 30. If indexed, record first impressions and start a repeatable local search comparison. Review the December 18 Pittsburgh Water board agenda and minutes for catch basin contracts, neighborhood locations and revised work dates. Verify block-level impacts only after the utility posts them. Use the procurement lead 2027-500-100-0 (2026-186) when looking for bid documents and board action. Verify the original listing or a board record before reporting any bid deadline or award.",
       "follow_up_sources": [
         "https://www.pgh2o.com/news-events/news/press-release/2026-10-20-pittsburgh-water-secures-136-million-pennvest-investment",
         "https://www.pa.gov/agencies/pennvest/pennvest-newsroom/pennvest-invests--190-3-million-in-water-infrastructure-projects",
         "https://www.pgh2o.com/news-events/events-meetings/2026-12-18-december-2026-board-meeting",
         "https://www.pgh2o.com/about-us/board-board-meetings/board-minutes-agendas",
-        "https://www.pgh2o.com/news-events/news/newsletter/2026-08-27-how-pittsburgh-water-maintains-and-replaces-catch-basins"
+        "https://www.pgh2o.com/news-events/news/newsletter/2026-08-27-how-pittsburgh-water-maintains-and-replaces-catch-basins",
+        "https://www.pgh2o.com/developers-contractors-vendors/bids-opportunities",
+        "https://pgh2o.bonfirehub.com/opportunities/260285"
       ],
       "live_verification": "Production article and news sitemap entry checked.",
       "search_console": {
@@ -905,7 +907,12 @@
       "procurement_preflight": {
         "checked_at": "2026-11-28 23:53:36 UTC",
         "verified": "Pittsburgh Water’s August program review reported 736 replacements in 2023 and 232 in 2025. The later PENNVEST announcement verifies financing for about 600 replacements in 2027.",
-        "open": "Verify a construction award, scope and block list from Pittsburgh Water before reporting a contractor or local start dates. Public search surfaced procurement listings, but the award was not confirmed in the utility records reviewed."
+        "open": "Verify a construction award, scope and block list from Pittsburgh Water before reporting a contractor or local start dates. Public search surfaced procurement listings, but the award was not confirmed in the utility records reviewed.",
+        "solicitation_lead": {
+          "reference": "2027-500-100-0 (2026-186)",
+          "url": "https://pgh2o.bonfirehub.com/opportunities/260285",
+          "verification": "A third-party listing points to this opportunity. The linked portal returned an access challenge, so the solicitation details and deadline remain unconfirmed."
+        }
       }
     }
   ],
