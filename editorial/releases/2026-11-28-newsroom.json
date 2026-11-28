@@ -636,12 +636,20 @@
     {
       "slug": "pittsburgh-snow-angels-sidewalk-help-2026-2027",
       "status": "published_verified",
-      "follow_up": "Check the city’s posted signup status, report any changes in eligibility or service timing, and seek neighborhood-level volunteer and match counts from the program.",
+      "follow_up": "Check the city’s posted signup status, report any changes in eligibility or service timing, and seek neighborhood-level volunteer and match counts from the program. Check direct Search Console for impressions and clicks and repeat a desktop search for Pittsburgh Snow Angels sidewalk help.",
       "follow_up_sources": [
         "https://www.pittsburghpa.gov/Resident-Services/Community-Programming/Snow-Angels"
       ],
       "follow_up_check_from": "2026-12-07",
-      "live_verification": "Production returned HTTP 200 with expected article headline and the canonical URL in the news sitemap."
+      "live_verification": "Production returned HTTP 200 with expected article headline and the canonical URL in the news sitemap.",
+      "search_console": {
+        "status": "indexed",
+        "checked_at": "2026-11-28 23:22:03 UTC",
+        "last_crawl_as_displayed": "Nov 28, 2026, 6:17:14 PM",
+        "crawler": "Googlebot smartphone",
+        "fetch": "Successful",
+        "google_canonical": "Inspected URL"
+      }
     },
     {
       "slug": "jacks-run-bridge-ross-replacement-detour-november-2026",
