@@ -394,6 +394,13 @@
         "source": "https://www.ura.org/pages/hof-meeting-agendas-and-minutes",
         "result": "The December 1 agenda confirms the 2 p.m. meeting, lists 421 Seventh Avenue and the December 18 pre-application deadline, and sets the November 30 4 p.m. cutoff for virtual public comment registration. No amount or vote is listed for the property item."
       }
-    ]
+    ],
+    "source_access": {
+      "checked_on": "2026-11-28",
+      "dated_follow_ups": 11,
+      "distinct_urls": 28,
+      "http_200": 28,
+      "method": "GET with redirects followed"
+    }
   }
 }
