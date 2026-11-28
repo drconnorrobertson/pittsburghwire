@@ -712,7 +712,11 @@
       "news_urls_missing_from_news_archive": 0,
       "news_urls_missing_from_rss": 0,
       "duplicate_urls_after_trailing_slash_normalization": 0,
-      "dated_follow_ups": 55
+      "dated_follow_ups": 55,
+      "article_metadata_urls_checked": 48,
+      "canonical_mismatches": 0,
+      "structured_headline_mismatches": 0,
+      "structured_publication_date_mismatches": 0
     }
   }
 }
