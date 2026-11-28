@@ -119,6 +119,12 @@ def reference(item, by_slug, city):
     if zoning_case:
         hearing = link("/news/pittsburgh-zoning-hearing-strip-district-2801-liberty-december-2026", zoning_case)
         reporting += f"<p>See the December 10 zoning hearing coverage for the {hearing}.</p>"
+    if item["name"] in {"Homewood North", "Homewood South", "Homewood West"}:
+        school = link(
+            "/news/pittsburgh-public-schools-future-ready-faison-november-30",
+            "Faison and Lincoln school transition coverage",
+        )
+        reporting += f"<p>See the {school} for attendance-zone updates and the district’s school lookup.</p>"
     boundary = f'<p>City neighborhoods sharing a boundary on this map include {neighbors}.</p>'
     return f'''<section class="city-reference" aria-labelledby="boundary-details">
 <h2 id="boundary-details">{name} map and boundaries</h2>
