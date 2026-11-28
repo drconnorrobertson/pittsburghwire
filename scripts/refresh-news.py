@@ -42,6 +42,17 @@ for article in articles:
         if url not in listed:
             entries.append(f"  <url><loc>{url}</loc><lastmod>{lastmod}</lastmod></url>\n")
             listed.add(url)
+# Neighborhood guide edits carry their own reviewed date in page metadata.
+for page in (ROOT / "neighborhoods").glob("*/index.html"):
+    html = page.read_text(encoding="utf-8")
+    canonical = re.search(r'<link\s+rel="canonical"\s+href="([^"]+)"', html)
+    modified = re.search(r'<meta name="date-modified" content="(\d{4}-\d{2}-\d{2})"', html)
+    if canonical and modified:
+        url = escape(canonical.group(1))
+        if url in listed:
+            modified_dates[url] = max(modified_dates.get(url, ""), modified.group(1))
+
+
 def refresh_lastmod(match):
     entry = match.group()
     location = re.search(r"<loc>([^<]+)</loc>", entry)
