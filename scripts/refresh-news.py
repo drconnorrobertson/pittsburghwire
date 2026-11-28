@@ -72,7 +72,10 @@ rss = ET.Element("rss", version="2.0")
 channel = ET.SubElement(rss, "channel")
 site = "https://www.thepittsburghwire.com"
 ET.SubElement(channel, "title").text = "The Pittsburgh Wire"
-ET.SubElement(channel, "link").text = site + "/news"
+ET.SubElement(channel, "link").text = site + "/news/"
+atom = "http://www.w3.org/2005/Atom"
+ET.register_namespace("atom", atom)
+ET.SubElement(channel, f"{{{atom}}}link", href=site + "/news-rss.xml", rel="self", type="application/rss+xml")
 ET.SubElement(channel, "description").text = "Local news from Pittsburgh and Allegheny County."
 ET.SubElement(channel, "language").text = "en-us"
 seen = set()
