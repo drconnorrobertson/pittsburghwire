@@ -203,6 +203,18 @@
       "search_console": {
         "status": "indexed",
         "checked_at": "2026-11-28 23:27:58 UTC"
+      },
+      "public_search_baseline": {
+        "checked_at": "2026-11-28 23:28:48 UTC",
+        "query": "Pittsburgh Faison Future Ready November 30 meeting",
+        "surface": "Google desktop web search, pws=0",
+        "footer_location": "16066, Cranberry Township, PA",
+        "wire_article_on_first_page": false,
+        "observed_results": [
+          "Pittsburgh’s Public Source",
+          "Pittsburgh Public Schools Future Ready Plan Dashboard",
+          "TribLIVE"
+        ]
       }
     },
     {
