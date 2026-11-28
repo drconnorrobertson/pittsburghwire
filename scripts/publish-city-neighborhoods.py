@@ -104,6 +104,12 @@ def reference(item, by_slug, city):
         sources.append(link(SNAPSHOTS, "City neighborhood snapshots"))
     related = REGIONAL_GUIDES.get(item["name"])
     reporting = f'<p>Read the Wire’s broader {link(*related)} coverage.</p>' if related else ""
+    if item["slug"] == "middle-hill":
+        granada = link(
+            "/news/new-granada-centre-avenue-county-tax-abatement",
+            "New Granada’s proposed county tax abatement",
+        )
+        reporting += f"<p>Follow {granada} for the County Council decision affecting two Centre Avenue parcels.</p>"
     if item["slug"] == "perry-south":
         bridge = link(
             "/news/maple-avenue-bridge-perry-south-2027-budget",
