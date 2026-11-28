@@ -143,8 +143,8 @@ def reference(item, by_slug, city):
             "Larimer Land Bank acquisition authorization",
         )
         housing = link(
-            "/news/larimer-housing-initiative-pittsburgh-2026",
-            "Larimer housing initiative and Mayflower Street homes",
+            "/news/larimer-housing-initiative-pittsburgh-2026#mayflower-follow-up",
+            "Mayflower Street homeownership update",
         )
         reporting += f"<p>Read about the {housing}. The {land} explains which public lots are covered by the November resolution.</p>"
     if item["name"] == "West End":
