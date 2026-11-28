@@ -662,6 +662,19 @@
       "distinct_urls": 28,
       "http_200": 28,
       "method": "GET with redirects followed"
+    },
+    "queue_source_access": {
+      "checked_on": "2026-11-28",
+      "dated_follow_ups": 53,
+      "distinct_urls": 114,
+      "direct_http_200": 113,
+      "alternate_verified": 1,
+      "method": "curl GET following redirects, with a Library of Congress JSON record lookup for the remaining HTML HTTP 403",
+      "alternate": {
+        "page": "https://www.loc.gov/item/pa3661/",
+        "verified_record": "https://www.loc.gov/item/pa3661/?fo=json",
+        "title": "Three Sisters Bridges, Ninth Street Bridge, Spanning Allegheny River at Ninth Street, Pittsburgh, Allegheny County, PA"
+      }
     }
   }
 }
