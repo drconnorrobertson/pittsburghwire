@@ -112,7 +112,7 @@
         158,
         159
       ],
-      "follow_up": "Before the meeting, recheck the official project page for a registration form or Teams link. Update the reader instructions if PRT posts one. After the December 1 PRT meeting, check the project page for updated station plans and documented changes to boarding, parking, and construction access. Reconcile the program overview’s 2026 construction listing with the project page’s summer 2027 design target before reporting a start date.",
+      "follow_up": "Before the meeting, recheck the official project page for a registration form or Teams link. Update the reader instructions if PRT posts one. After the December 1 PRT meeting, check the project page for updated station plans and documented changes to boarding, parking, and construction access. Reconcile the program overview’s 2026 construction listing with the project page’s summer 2027 design target before reporting a start date. November 28 recheck found a general project feedback form and Engage PRT contact, with no meeting registration or Teams URL visible. The live article includes both alternatives.",
       "follow_up_check_from": "2026-11-30",
       "follow_up_sources": [
         "https://rideprt.org/newsroom/news-releases/carnegie-station-improvements-public-meeting/",
@@ -702,6 +702,17 @@
         "verified_record": "https://www.loc.gov/item/pa3661/?fo=json",
         "title": "Three Sisters Bridges, Ninth Street Bridge, Spanning Allegheny River at Ninth Street, Pittsburgh, Allegheny County, PA"
       }
+    },
+    "release_distribution": {
+      "checked_at": "2026-11-28T23:10:00Z",
+      "news_sitemap_urls": 48,
+      "main_sitemap_urls": 4233,
+      "rss_items": 60,
+      "news_urls_missing_from_main_sitemap": 0,
+      "news_urls_missing_from_news_archive": 0,
+      "news_urls_missing_from_rss": 0,
+      "duplicate_urls_after_trailing_slash_normalization": 0,
+      "dated_follow_ups": 55
     }
   }
 }
