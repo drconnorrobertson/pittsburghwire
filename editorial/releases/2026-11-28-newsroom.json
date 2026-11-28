@@ -649,6 +649,19 @@
         "crawler": "Googlebot smartphone",
         "fetch": "Successful",
         "google_canonical": "Inspected URL"
+      },
+      "public_search_baseline": {
+        "checked_at": "2026-11-28 23:22:33 UTC",
+        "query": "Pittsburgh Snow Angels sidewalk help",
+        "surface": "Google desktop web search, pws=0",
+        "footer_location": "16066, Cranberry Township, PA",
+        "wire_article_on_first_page": false,
+        "observed_results": [
+          "City of Pittsburgh Snow Angels program",
+          "Trying Together",
+          "Engage PGH",
+          "WPXI"
+        ]
       }
     },
     {
