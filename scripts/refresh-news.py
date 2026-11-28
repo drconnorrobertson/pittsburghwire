@@ -100,7 +100,7 @@ archive_html = archive_html.replace(
 )
 archive_html = archive_html.replace(
     '<p class="page-count">',
-    '<p><a href="/news-rss.xml">Subscribe via RSS</a></p>\n    <p class="page-count">',
+    '<p><a href="/news-rss.xml">Subscribe via RSS</a> · <a href="/guides/pittsburgh-resident-faq/">Resident FAQ and services</a></p>\n    <p class="page-count">',
     1,
 )
 archive.write_text(archive_html, encoding="utf-8")
