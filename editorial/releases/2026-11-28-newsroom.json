@@ -876,7 +876,12 @@
         "status": "unknown to Google",
         "checked_at": "2026-11-28 23:52:23 UTC",
         "referring_sitemaps_detected": false,
-        "next_check": "2026-11-30"
+        "next_check": "2026-11-30",
+        "live_test": {
+          "checked_at": "2026-11-28 23:58:21 UTC",
+          "availability": "URL is available to Google",
+          "indexing_eligibility": "Page can be indexed"
+        }
       },
       "distribution": {
         "checked_at": "2026-11-28 23:52:43 UTC",
