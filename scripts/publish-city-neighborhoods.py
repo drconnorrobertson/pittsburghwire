@@ -181,6 +181,12 @@ def reference(item, by_slug, city):
             "December 2026 Food Bank pickup locations",
         )
         reporting += f"<p>See {groceries} and find the Food Bank’s ongoing distribution calendar.</p>"
+    if item["name"] == "Sheraden":
+        sewer = link(
+            "https://www.pgh2o.com/projects-maintenance/search-all-projects/sewer-rehabilitation-work-sheraden",
+            "Pittsburgh Water’s Sheraden sewer project",
+        )
+        reporting += f"<p>{sewer} includes pipe lining, manhole work and storm drain replacements. The utility lists weekday work from 7 a.m. to 5 p.m. and a spring 2027 completion target. Use the project page to ask about your street.</p>"
     if item["name"] == "Homewood South":
         park = link("/news/baxter-park-homewood-renovation-updated-design", "updated Baxter Park design")
         reporting += f"<p>See the {park} for proposed shade, restroom and performance space improvements.</p>"
