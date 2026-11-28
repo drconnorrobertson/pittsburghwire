@@ -108,6 +108,8 @@ def reference(item, by_slug, city):
     if item["name"] == "West End":
         trail = link("/news/west-end-trolley-trail-pittsburgh-utility-delay", "West End Trolley Trail delay and route")
         reporting += f"<p>See the {trail} for the planned path and street connections.</p>"
+        park = link("/news/wabash-park-randy-martini-renaming-hearing-pittsburgh-2026", "Wabash Park and Field naming proposal")
+        reporting += f"<p>Follow the {park} and November 30 public hearing.</p>"
     zoning_cases = {
         "North Shore": "208 Federal Street office conversion",
         "Central Lawrenceville": "4745 Modoc Street parking proposal",
