@@ -460,7 +460,13 @@
       "follow_up_sources": [
         "https://www.pittsburghpa.gov/City-Government/The-City-Council/Clerks-Office/Council-Meeting-Schedule",
         "https://pittsburgh.legistar.com/LegislationDetail.aspx?ID=8291873"
-      ]
+      ],
+      "pre_hearing_check": {
+        "checked_at": "2026-11-28 23:38:19 UTC",
+        "hearing": "November 30, 2026, 2:30 p.m. Eastern",
+        "speaker_registration_cutoff": "November 30, 2026, 12:30 p.m. Eastern",
+        "evidence": "Current City Clerk schedule lists Bill 2026-1005 and the shared deadline. The cached Legistar meeting result redirects to Confirmation.aspx?M1=Gone on a fresh GET. Continue using the Clerk’s schedule and verify final action on the individual bill."
+      }
     },
     {
       "slug": "allegheny-counts-2027-volunteer-homelessness-count-pittsburgh",
