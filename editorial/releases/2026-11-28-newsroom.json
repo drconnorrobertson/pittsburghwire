@@ -855,6 +855,36 @@
         "november_29_due": 4,
         "november_30_due": 10
       }
+    },
+    "repeatable_search_benchmarks": {
+      "measurement": "Repeat the exact query in Chrome desktop Google with pws=0. Record results location, first-page visibility, observed web-result position if present, and the leading relevant publishers. Keep these observations separate from exact-URL Search Console Web metrics.",
+      "entries": [
+        {
+          "slug": "pittsburgh-public-schools-future-ready-faison-november-30",
+          "query": "Pittsburgh Faison Future Ready November 30 meeting",
+          "next_check": "2026-11-30"
+        },
+        {
+          "slug": "pittsburgh-housing-opportunity-fund-2027-december-meeting",
+          "query": "Pittsburgh Housing Opportunity Fund December 1 2026 meeting",
+          "next_check": "2026-12-02"
+        },
+        {
+          "slug": "pittsburgh-snow-angels-sidewalk-help-2026-2027",
+          "query": "Pittsburgh Snow Angels sidewalk help",
+          "next_check": "2026-12-06"
+        },
+        {
+          "slug": "jacks-run-bridge-ross-replacement-detour-november-2026",
+          "query": "Jacks Run Bridge replacement Ross Township",
+          "next_check": "2026-12-06"
+        },
+        {
+          "slug": "campbells-run-road-construction-robinson-collier-closures",
+          "query": "Campbells Run Road construction Robinson Collier",
+          "next_check": "2026-12-06"
+        }
+      ]
     }
   }
 }
