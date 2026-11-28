@@ -887,6 +887,19 @@
           "news archive",
           "311 service request guide"
         ]
+      },
+      "public_search_baseline": {
+        "checked_at": "2026-11-28 23:53:12 UTC",
+        "query": "Pittsburgh catch basin replacement 2027",
+        "surface": "Google desktop web search, pws=0",
+        "footer_location": "16066, Cranberry Township, PA",
+        "wire_article_on_first_page": false,
+        "observed_results": [
+          "DemandStar",
+          "HigherGov",
+          "Pittsburgh Water",
+          "Starbridge"
+        ]
       }
     }
   ],
@@ -1011,6 +1024,11 @@
         {
           "slug": "pittsburgh-public-schools-winter-break-2026-2027",
           "query": "Pittsburgh Public Schools winter break 2026 2027",
+          "next_check": "2026-12-06"
+        },
+        {
+          "slug": "pittsburgh-catch-basin-replacement-2027-storm-drains",
+          "query": "Pittsburgh catch basin replacement 2027",
           "next_check": "2026-12-06"
         }
       ]
