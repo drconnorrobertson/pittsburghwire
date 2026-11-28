@@ -647,13 +647,22 @@
       "slug": "jacks-run-bridge-ross-replacement-detour-november-2026",
       "status": "published_verified",
       "follow_up_check_from": "2026-11-30",
-      "follow_up": "Confirm actual construction start, the county’s December 2027 estimate, whether the detour changes, and any separately announced I-279 restrictions. Follow County Council’s December 1 action on the $5 million appropriation.",
+      "follow_up": "Confirm actual construction start, the county’s December 2027 estimate, whether the detour changes, and any separately announced I-279 restrictions. Follow County Council’s December 1 action on the $5 million appropriation. Track first impressions and clicks in direct Search Console and compare public results for Jacks Run Road closure and Jacks Run Bridge replacement.",
       "follow_up_sources": [
         "https://engagement.alleghenycounty.us/jacks-run-bridge-no-3-replacement-project",
         "https://www.511pa.com/",
         "https://alleghenycounty.legistar.com/LegislationDetail.aspx?GUID=AC9BEDD4-9485-462F-A61D-DBB86EBDCED2&ID=8312478"
       ],
-      "live_verification": "Production HTTP 200 with expected headline, canonical URL in news sitemap, and inbound link from county budget coverage."
+      "live_verification": "Production HTTP 200 with expected headline, canonical URL in news sitemap, and inbound link from county budget coverage.",
+      "search_console": {
+        "status": "indexed",
+        "checked_at": "2026-11-28 23:21:13 UTC",
+        "last_crawl_as_displayed": "Nov 28, 2026, 6:17:14 PM",
+        "crawler": "Googlebot smartphone",
+        "fetch": "Successful",
+        "google_canonical": "Inspected URL",
+        "referring_sitemaps_detected": false
+      }
     },
     {
       "slug": "campbells-run-road-construction-robinson-collier-closures",
