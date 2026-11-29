@@ -1426,6 +1426,34 @@
       },
       "release_commit": "419a8e6a7b1f767b0cf445a7e85ef7695400c945",
       "live_verification": "Article, news archive, news sitemap and RSS verified after duplicate body fix (4ba27de)."
+    },
+    {
+      "slug": "beechview-percent-for-art",
+      "status": "reporting_pending",
+      "follow_up_check_from": "2026-12-07",
+      "source_check": {
+        "date": "2026-11-29",
+        "summary": "City page displays concept materials in English, Spanish and Portuguese."
+      },
+      "follow_up": "Check for a dated design approval, a confirmed installation location or schedule, and any new opportunities for public input.",
+      "follow_up_sources": [
+        "https://engage.pittsburghpa.gov/phad-projects/beechview-public-art",
+        "https://engage.pittsburghpa.gov/phad-projects"
+      ]
+    },
+    {
+      "slug": "hill-district-percent-for-art",
+      "status": "reporting_pending",
+      "follow_up_check_from": "2026-12-07",
+      "source_check": {
+        "date": "2026-11-29",
+        "summary": "City page names Naomi Chambers and Alecia Dawn Young and describes the November 17, 2025 Development Activities Meeting and community design input."
+      },
+      "follow_up": "Check city public art commission records and Engage PGH for a new approval, fabrication or installation milestone.",
+      "follow_up_sources": [
+        "https://engage.pittsburghpa.gov/phad-projects/hill-district-public-art",
+        "https://engage.pittsburghpa.gov/phad-projects"
+      ]
     }
   ],
   "preflight": {
