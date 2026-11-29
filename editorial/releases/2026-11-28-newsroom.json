@@ -195,8 +195,17 @@
       "follow_up_sources": [
         "https://www.pghschools.org/budget",
         "https://www.pghschools.org/about/board-of-directors/home",
-        "https://pghboe.az1.qualtrics.com/jfe/form/SV_3t2rKx6cJ1tqT1Y"
-      ]
+        "https://pghboe.az1.qualtrics.com/jfe/form/SV_3t2rKx6cJ1tqT1Y",
+        "https://resources.finalsite.net/images/v1794842412/pghschoolsorg/z3fn7avxuhzkge5ocscc/_2027PreliminaryBudgetBook111626-Public.pdf"
+      ],
+      "preliminary_budget": {
+        "spending": 740000714,
+        "revenue": 726148281,
+        "operating_deficit": 13852433,
+        "unassigned_fund_balance": 2047927,
+        "mills_2026_and_proposed_2027": 10.457,
+        "note": "The book’s overview says decrease, but its table shows 10.457 in both years and the district announcement says unchanged. Verify the adopted levy."
+      }
     },
     {
       "slug": "allegheny-county-2027-budget-december-1-council",
