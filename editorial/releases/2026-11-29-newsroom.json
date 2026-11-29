@@ -1758,5 +1758,47 @@
       }
     ],
     "scope": "Both date ranges precede the November 28–29 release. Holiday demand, individual stories and aggregate shifts may differ. Repeat equal windows and keep the full 28-day post-release comparison."
+  },
+  "search_progress_checkpoint": {
+    "checked_at": "2026-11-29 09:15:09 UTC",
+    "tracked_page_query_pairs": 31,
+    "confirmed_first_page_gains": [
+      {
+        "query": "Pittsburgh Market Square holiday market December 2026",
+        "prior": "Absent on the observed first page November 28",
+        "latest": "Third visible Web result November 29, behind Visit Pittsburgh and Pittsburgh Downtown Partnership; above QBurgh and NEXTpittsburgh."
+      },
+      {
+        "query": "Pittsburgh Public Schools winter break 2026 2027",
+        "prior": "Absent on the observed first page November 28",
+        "latest": "Fourth visible Web result November 29, after district sources."
+      }
+    ],
+    "other_visibility": [
+      "Second for the separate Market Square Christmas Eve hours query",
+      "Fourth for the Allegheny County Courthouse holiday concerts query"
+    ],
+    "scope": "Observed Chrome desktop Google results from Cranberry Township with personalization disabled. Query-level observations can fluctuate and do not establish citywide leadership.",
+    "traffic_context": {
+      "pre_release_weeks": [
+        {
+          "from": "2026-11-14",
+          "to": "2026-11-20",
+          "clicks": 652,
+          "impressions_displayed": "55.2K",
+          "ctr_percent": 1.2,
+          "average_position": 9
+        },
+        {
+          "from": "2026-11-21",
+          "to": "2026-11-27",
+          "clicks": 332,
+          "impressions_displayed": "43.3K",
+          "ctr_percent": 0.8,
+          "average_position": 8.9
+        }
+      ],
+      "measurement": "Compare October 30–November 26 with November 29–December 26 when the full post-release data settle. Check exact URLs for technical and search follow-ups."
+    }
   }
 }
