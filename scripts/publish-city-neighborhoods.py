@@ -104,6 +104,9 @@ def reference(item, by_slug, city):
         sources.append(link(SNAPSHOTS, "City neighborhood snapshots"))
     related = REGIONAL_GUIDES.get(item["name"])
     reporting = f'<p>Read the Wire’s broader {link(*related)} coverage.</p>' if related else ""
+    if item["name"] == "Brookline":
+        festival = link("/news/brookline-festival-of-trees-lights-up-december-2026", "Brookline’s 2026 Festival of Trees")
+        reporting += f"<p>Read about {festival} and the neighborhood’s Saturday tree lighting.</p>"
     if item["name"] == "Carrick":
         food_help = link("/guides/pittsburgh-resident-faq/#food", "food assistance and pantry directories")
         pickup = link("/news/pittsburgh-food-bank-distributions-december-12-2026",
