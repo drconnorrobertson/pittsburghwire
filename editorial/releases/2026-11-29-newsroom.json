@@ -546,6 +546,18 @@
         "next_check": "2026-12-02",
         "measurement": "Inspect the exact archive URL. If indexed, record exact-page Web impressions and clicks once the reporting window includes publication."
       }
+    },
+    {
+      "section": "neighborhoods",
+      "slug": "carrick",
+      "status": "published_verified",
+      "release_commit": "79c89aadb9730200fd7300aa7e21bcec8bebcf39",
+      "live_verification": "Public Carrick guide links to the December 5 pickup details and the Resident FAQ food assistance section.",
+      "service_guide": {
+        "url": "https://www.thepittsburghwire.com/neighborhoods/carrick/",
+        "refresh_after": "2026-12-06",
+        "refresh_instruction": "Remove the dated December 5 pickup link from the Carrick neighborhood guide. Keep the evergreen food assistance and pantry directory link, and replace the pickup link only if the Food Bank confirms another Carrick date."
+      }
     }
   ],
   "preflight": {
