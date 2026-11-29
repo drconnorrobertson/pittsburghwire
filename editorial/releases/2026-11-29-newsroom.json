@@ -4361,10 +4361,20 @@
         "indexnow_http_status": 200,
         "brave_direct_confirmed": false,
         "brave_status": "Canonical URLs confirmed in live sitemap. Brave submission pending human verification."
+      },
+      {
+        "date": "2026-11-29",
+        "urls": [
+          "https://www.thepittsburghwire.com/news/wabash-tunnel-closure-proposal-prt-board-october-23-2026",
+          "https://www.thepittsburghwire.com/news/jacks-run-bridge-ross-replacement-detour-november-2026"
+        ],
+        "indexnow_http_status": 200,
+        "brave_direct_confirmed": false,
+        "brave_status": "Canonical URLs confirmed in live sitemap. Brave submission pending human verification."
       }
     ],
     "reconciliation": {
-      "checked_at": "2026-11-29 17:15:50 UTC",
+      "checked_at": "2026-11-29 17:18:24 UTC",
       "indexnow_accepted_canonical_urls": 180,
       "brave_canonical_urls_with_direct_receipt": 17,
       "brave_urls_without_any_direct_receipt": 163,
@@ -4734,6 +4744,20 @@
         "commit": "31b0a677be98b0063686f045c743e3ea14bc2ee4",
         "status": "live_verified_editorial_review",
         "scope": "Verified forgiveness, discounts, hardship, shutoff protections and leak credit program details."
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/news/wabash-tunnel-closure-proposal-prt-board-october-23-2026",
+        "visible_main_words": 2091,
+        "commit": "e2b93cb9a5b6de3530007bb77650f0f6b58c2f45",
+        "status": "live_verified_editorial_review",
+        "scope": "Verified scheduled closure, continued park-and-ride access, and separate choices for drivers and transit riders."
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/news/jacks-run-bridge-ross-replacement-detour-november-2026",
+        "visible_main_words": 2133,
+        "commit": "d84b01b6810a59710dc057740f667bfa2a2b7a86",
+        "status": "live_verified_editorial_review",
+        "scope": "Verified county schedule and detour, corrected malformed demolition cost markup and expanded local access guidance."
       }
     ],
     "historical_release_sample": {
@@ -4811,11 +4835,11 @@
       }
     ],
     "current_snapshot": {
-      "checked_at": "2026-11-29 17:15:50 UTC",
+      "checked_at": "2026-11-29 17:18:24 UTC",
       "unique_urls_measured": 306,
-      "below_minimum": 259,
+      "below_minimum": 257,
       "pass_word_count_only": 0,
-      "live_verified_after_editorial_review_or_expansion": 47,
+      "live_verified_after_editorial_review_or_expansion": 49,
       "neighborhood_overview_words": {
         "north-side": 2126,
         "regent-square": 2053,
