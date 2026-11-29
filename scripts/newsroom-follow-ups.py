@@ -73,13 +73,15 @@ def main():
                         default=datetime.now(ZoneInfo("America/New_York")).date())
     parser.add_argument("--releases", type=Path)
     parser.add_argument("--ledger-stdin", action="store_true",
-                        help="read one newsroom ledger JSON object from standard input")
+                        help="read a newsroom ledger object or a list of ledgers from standard input")
     args = parser.parse_args()
     releases = args.releases or Path(__file__).resolve().parents[1] / "editorial" / "releases"
-    ledgers = (
-        [json.load(sys.stdin)] if args.ledger_stdin else
-        [json.loads(path.read_text(encoding="utf-8")) for path in sorted(releases.glob("*-newsroom.json"))]
-    )
+    if args.ledger_stdin:
+        data = json.load(sys.stdin)
+        ledgers = data if isinstance(data, list) else [data]
+    else:
+        ledgers = [json.loads(path.read_text(encoding="utf-8"))
+                   for path in sorted(releases.glob("*-newsroom.json"))]
     for ledger in sorted(ledgers, key=lambda item: item["date"], reverse=True):
         standard = ledger.get("editorial_standard")
         if standard and date.fromisoformat(ledger["date"]) <= args.as_of:
