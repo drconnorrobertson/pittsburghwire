@@ -1833,7 +1833,18 @@
         "next_check": "2026-12-04",
         "public_query": "One Day Walk to Remember Schenley Plaza December 5 Pittsburgh"
       },
-      "live_verification": "Article and registration and application links verified in production, along with discovery in Oakland, the news archive, Resident Resources, RSS and both sitemaps."
+      "live_verification": "Article and registration and application links verified in production, along with discovery in Oakland, the news archive, Resident Resources, RSS and both sitemaps.",
+      "public_search_baseline": {
+        "query": "One Day Walk to Remember Schenley Plaza December 5 Pittsburgh",
+        "checked_at": "2026-11-29 12:20:27 UTC",
+        "surface": "Google desktop Chrome, pws=0; footer confirms results are not personalized",
+        "footer_location": "16066, Cranberry Township, PA, from IP",
+        "wire_article_on_first_page": false,
+        "leading_relevant_sites": [
+          "Organizer campaign on Givebutter",
+          "Pittsburgh Magazine Events"
+        ]
+      }
     }
   ],
   "preflight": {
