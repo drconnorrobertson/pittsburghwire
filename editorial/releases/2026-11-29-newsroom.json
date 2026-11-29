@@ -169,6 +169,24 @@
         "public_query": "free art galleries downtown Pittsburgh",
         "next_action": "Inspect the canonical URL. If still unknown and quota is available, request indexing once, then check exact-page performance when reported."
       }
+    },
+    {
+      "section": "guides",
+      "slug": "pittsburgh-airport-parking",
+      "status": "published_verified",
+      "release_commit": "0fcc9417172112de785a8b6a873eb9448d732f3a",
+      "live_verification": "Parking guide lists short-stay Terminal Garage and Terminal Lot rates and links to both airport pickup and 28X coverage. The live pickup guide links back to parking and to the 28X guide.",
+      "follow_up_check_from": "2026-12-18",
+      "follow_up": "Recheck Fly Pittsburgh’s Free Wait Lot, short-stay terminal rates, taxes and Arrivals pickup location before holiday travel. Apply confirmed changes to both the parking guide and the airport pickup guide in the same release. Coordinate with the existing December 18 28X timetable and terminal-stop check.",
+      "follow_up_sources": [
+        "https://flypittsburgh.com/pittsburgh-international-airport/parking/",
+        "https://flypittsburgh.com/pittsburgh-international-airport/ground-transport/",
+        "https://www.rideprt.org/services/airport-service/"
+      ],
+      "related_articles": [
+        "https://www.thepittsburghwire.com/news/pittsburgh-airport-pickup-free-wait-lot-guide",
+        "https://www.thepittsburghwire.com/news/pittsburgh-airport-28x-bus-new-terminal"
+      ]
     }
   ],
   "preflight": {
