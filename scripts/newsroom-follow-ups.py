@@ -91,7 +91,8 @@ def main():
 
     print(f"\n{len(benchmarks)} search checks due through {args.as_of}")
     for benchmark, measurement in benchmarks:
-        print(f"\n{benchmark['next_check']} /news/{benchmark['slug']}")
+        section = benchmark.get("section", "news")
+        print(f"\n{benchmark['next_check']} /{section}/{benchmark['slug']}")
         print(f"Google query: {benchmark['query']}")
         if measurement:
             print(measurement)
