@@ -16,6 +16,7 @@ TRASH = "/guides/pittsburgh-trash-recycling-schedule/"
 SNOW = "/guides/pittsburgh-snow-plow-map/"
 SNOW_ANGELS = "/news/pittsburgh-snow-angels-sidewalk-help-2026-2027"
 RENT = "/guides/pittsburgh-rental-assistance/"
+POWER = "/guides/pittsburgh-power-outage-map/"
 
 def link(url, text):
     return f'<a href="{escape(url, quote=True)}">{escape(text)}</a>'
@@ -24,14 +25,14 @@ def section(title, body, *, anchor=None):
     section_id = f' id="{escape(anchor)}"' if anchor else ""
     return f"<section{section_id}><h2>{escape(title)}</h2>{body}</section>"
 
-def write(route, title, deck, sections):
+def write(route, title, deck, sections, *, checked="November 28, 2026"):
     breadcrumb = link("/", "Home")
     if route != HELP:
         breadcrumb += "<span>/</span>" + link(HELP, "Pittsburgh resident FAQ")
     body = f"""<div class="breadcrumb">{breadcrumb}</div>
 <header class="page-head"><h1 class="page-title">{escape(title)}</h1><p class="page-deck">{escape(deck)}</p></header>
 <main class="archive"><article class="service-guide">{''.join(sections)}
-<p><small>Official sources checked November 28, 2026.</small></p></article></main>"""
+<p><small>Official sources checked {escape(checked)}.</small></p></article></main>"""
     page = page_shell(escape(title + " | The Pittsburgh Wire"), escape(deck, quote=True), SITE + route, body)
     output = ROOT / route.strip("/") / "index.html"
     output.parent.mkdir(parents=True, exist_ok=True)
@@ -44,6 +45,7 @@ faq_topics = (
         ("#food", "Food assistance"),
         ("#heat-shelter", "Heating and shelter"),
         ("#water", "Water outages"),
+        ("#power", "Power outages"),
         ("#water-bill", "Water bill help"),
         ("#parking", "Parking permits"),
         ("#hybrid-parking", "Hybrid visitor parking"),
@@ -75,6 +77,7 @@ write(HELP, "Pittsburgh Resident FAQ and City Services",
     section("Where can I find a food pantry or grocery pickup?", "<p>Search the <a href='https://pittsburghfoodbank.org/find-food/get-help/'>Greater Pittsburgh Community Food Bank pantry locator</a> by ZIP code or call <a href='tel:+14124603663'>412-460-3663</a>, extension 655, for help finding food. For scheduled pickups and weather updates, check the <a href='https://pittsburghfoodbank.org/what-we-do/individuals-families/distributions/'>Food Bank distribution calendar</a>. Look for the pickup format and any reservation link before choosing an event. For December 2026 dates, see the Wire’s <a href='/news/pittsburgh-food-bank-distributions-december-12-2026'>Homewood and North Side grocery pickup guide</a>.</p><p>For help applying for SNAP grocery benefits, call the Food Bank’s SNAP line at <a href='tel:+18338227627'>1-833-822-7627</a> or text <strong>SNAP</strong> to <a href='sms:+14124354446'>412-435-4446</a>. The Food Bank assistance page also has a referral form.</p><p>If the pantry locator doesn’t load, search <a href='https://www.pa211.org/food-resources/'>PA 211’s food resources</a> by ZIP code, call <a href='tel:211'>211</a>, or text your ZIP code to <a href='sms:898211'>898-211</a>.</p>", anchor="food"),
     section("Where can I get help with heat or find shelter tonight?", "<p>For help paying a heating bill or dealing with a heating emergency, see the <a href='/guides/pittsburgh-rental-assistance/#heating-assistance'>LIHEAP application and local office instructions</a>. Pennsylvania’s <a href='https://www.pa.gov/services/dhs/apply-for-the-low-income-home-energy-assistance-program-liheap'>2026–27 LIHEAP application page</a> lists April 23, 2027 as the season’s closing date. If you already received LIHEAP this season and have a heating emergency, contact the County Assistance Office. If you haven’t received a benefit this season, apply to be considered for a crisis grant. For overnight shelter and shuttle information, see the <a href='/news/allegheny-county-winter-shelter-pittsburgh-2026-2027'>Allegheny County winter shelter guide</a>. Families with minor children who need shelter tonight can call Allegheny Link at <a href='tel:+18667302368'>1-866-730-2368</a>.</p>", anchor="heat-shelter"),
     section("How do I check or report a water outage?", "<p>If Pittsburgh Water serves your address, check its <a href='https://www.pgh2o.com/projects-maintenance/service-outages'>service outage map</a> for active, upcoming and recently restored interruptions. For low or no water pressure, a suspected main break or a sewage backup, call Pittsburgh Water’s 24-hour emergency dispatch at <a href='tel:+14122552423'>412-255-2423</a> and press 1. <a href='https://www.pgh2o.com/report-an-issue'>Pittsburgh Water reporting instructions</a>.</p>", anchor="water"),
+    section("Where can I check a power outage?", f"<p>Use the Duquesne Light outage map if the utility serves your address. {link(POWER, 'Open the Pittsburgh power outage guide for the map, reporting form and outage status')}. For downed wires, stay clear and call the utility.</p>", anchor="power"),
     section("Where can I get help with a past-due water bill?", "<p>For a Pittsburgh Water account, call <a href='tel:+14122552423'>412-255-2423</a> and choose option 5. Ask about debt forgiveness, monthly discounts and hardship grants. The Wire’s <a href='/news/pittsburgh-water-bill-help-debt-forgiveness'>Pittsburgh Water bill help guide</a> explains eligibility and what to ask when you call.</p>", anchor="water-bill"),
     section("How do I get a residential parking permit?", f"<p>Use the {link('https://www.pittsburghparking.com/Enforcement-and-Metered-Parking/Residential-Parking-Permit-Program', 'Pittsburgh Parking Authority’s permit program')} to check whether your address qualifies, see the required documents and apply. Check the signs on your side of the street for current hours and restrictions. For the November vote and affected blocks in Squirrel Hill North, see the Wire’s {link('/news/squirrel-hill-north-area-mm-parking-permit-expansion', 'Area MM parking permit coverage')}.</p>", anchor="parking"),
     section("How does visitor parking work on hybrid permit blocks?", f"<p>Check the signs at the curb first. Under {link('https://ecode360.com/45464164', 'Pittsburgh’s residential parking code')}, visitors without a valid permit pay through a meter transaction where hybrid signs allow them to park. If you are visiting a resident, ask whether they can share a visitor pass for your vehicle. Follow the posted hours and time limit.</p><p>For proposed changes and the affected blocks, see the Wire’s {link('/news/north-oakland-hybrid-parking-winthrop-filmore', 'North Oakland parking report')} and {link('/news/west-north-avenue-hybrid-parking-pittsburgh-december-2026', 'West North Avenue parking report')}.</p>", anchor="hybrid-parking"),
@@ -133,10 +136,22 @@ write(RENT, "Pittsburgh Rental Assistance and Eviction Prevention",
     section("Can I get a rebate on rent I already paid?", "<p>Pennsylvania’s Property Tax/Rent Rebate can help qualifying older adults and people with permanent disabilities. It covers eligible rent already paid. Check the <a href='https://www.pa.gov/agencies/revenue/ptrr'>state program page</a> for the current filing year. The Wire’s <a href='/news/pittsburgh-property-tax-rent-rebate-december-31-2026'>guide to claiming the 2025 rebate</a> includes a document checklist and free filing help in Pittsburgh.</p>"),
     section("What should I gather before screening?", "<p>Gather a signed lease, proof of income such as pay stubs or benefits letters, and any eviction notice, docket information or completed mediation agreement you have. Keep the intake reply and respond promptly if the provider asks for another document. Free interpretation is available through the city program’s screening process.</p>"),
 ])
-routes = (HELP, REQUEST, TRASH, SNOW, RENT)
+write(POWER, "Pittsburgh Power Outage Map and Reporting",
+      "Open the Duquesne Light outage map, report an outage at your address, and check estimated restoration and crew status.", [
+    section("Open the Duquesne Light outage map",
+        "<p>If Duquesne Light serves your address, open its <a href='https://www.duquesnelight.com/outages-safety/current-outages'>live outage map</a> to look up the incident near you. Select the event to see details such as the outage ID, affected premises, reported start and estimated restoration. If a different electric utility serves your home, use the utility on your bill.</p>"),
+    section("Report loss of power at your address",
+        "<p>If your power is out, use the <a href='https://www.duquesnelight.com/outages-safety/report-outage'>Duquesne Light outage report form</a> or call <a href='tel:+18883937000'>888-393-7000</a>. Have the service address ready. If the map shows nearby power restored and your address is still out, report that you still have no service.</p><p>Stay clear of downed or low wires. Duquesne Light directs reports of dangerous electrical conditions to the same <a href='tel:+18883937000'>888-393-7000</a> line.</p>"),
+    section("Read your restoration estimate",
+        "<p>Look at the estimated restoration time and the crew status together. For example, “Crew Assigned” means the utility has assigned a crew. “Crew En-Route” indicates that the crew is traveling. An estimate can change after a crew inspects the damage or additional work is found. Check the <a href='https://www.duquesnelight.com/outages-safety/storm-plan/outage-faqs'>utility’s outage status definitions</a> when the map uses an unfamiliar label.</p>"),
+    section("Follow up on the right issue",
+        f"<p>Use the <a href='https://www.duquesnelight.com/outages-safety/current-outages'>utility’s outage page</a> to find My Alerts for service updates. The outage report page also links to a separate streetlight report. For water interruptions or other city services, use the {link(HELP, 'Pittsburgh resident services guide')}.</p>"),
+], checked="November 29, 2026")
+
+routes = (HELP, REQUEST, TRASH, SNOW, RENT, POWER)
 sitemap = ROOT / "sitemap.xml"
 xml = sitemap.read_text(encoding="utf-8")
-reviewed_dates = {HELP: "2026-11-28", RENT: "2026-11-28"}
+reviewed_dates = {HELP: "2026-11-29", RENT: "2026-11-28", POWER: "2026-11-29"}
 entries = []
 for route in routes:
     location = f"<loc>{SITE}{route}</loc>"
