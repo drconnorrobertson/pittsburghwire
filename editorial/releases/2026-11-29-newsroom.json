@@ -1948,14 +1948,16 @@
       "slug": "three-rivers-arts-festival-2027-visitor-guide",
       "status": "reporting_pending",
       "follow_up_check_from": "2027-03-22",
-      "follow_up": "Watch for the spring full program announcement. Verify daily stage and market times, accessible routes, and transit before publishing a visitor guide. Keep exhibitor application coverage linked.",
+      "follow_up": "Watch for the spring full program announcement. Verify daily stage and market times, accessible routes, and transit before publishing a visitor guide. Keep exhibitor application coverage linked. Confirm whether the accessibility page applies to 2027, including stage interpretation, market cable covers, and the family lounge location, before stating event-year details.",
       "follow_up_sources": [
         "https://traf.trustarts.org/traf_home",
-        "https://traf.trustarts.org/traf_home/visit"
+        "https://traf.trustarts.org/traf_home/visit",
+        "https://traf.trustarts.org/traf_home/visit/accessibility",
+        "https://traf.trustarts.org/traf_home/visit/parking-and-transportation"
       ],
       "source_check": {
         "date": "2026-11-29",
-        "summary": "Trust lists free admission, June 4–6 and June 10–13, and noon to 9 p.m. festival hours. March 22 is a newsroom check date."
+        "summary": "Trust lists free admission, June 4–6 and June 10–13, and noon to 9 p.m. festival hours. March 22 is a newsroom check date. The current accessibility page lists ASL for featured music, cable covers in the market, and service animal access. The retrieved accessibility details do not explicitly name the 2027 edition."
       }
     }
   ],
