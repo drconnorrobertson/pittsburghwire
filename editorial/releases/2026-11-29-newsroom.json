@@ -749,5 +749,19 @@
       "dates_matched": 17,
       "performance_slots_matched": 34
     }
+  },
+  "goal_verification_checkpoint": {
+    "checked_at": "2026-11-29 06:53:57 UTC",
+    "editorial_standard_source": "2026-11-28-newsroom.json",
+    "workflow": {
+      "schedule": "Daily at 8 a.m. Eastern, active",
+      "manual_queue": "Verified with both current release ledgers",
+      "scheduled_execution": "First recurring run has not been observed"
+    },
+    "search": {
+      "confirmed": "Exact-page airport pickup guide grew from 18 to 69 Web clicks across consecutive seven-day November periods. Direct Google observations establish query-level results, including first-page absences for the bridge and Winter Glow.",
+      "remaining": "Verify a broad change with the first full matched 28-day post-release period through December 26. Repeat the same competitor queries with consistent Google settings and observed location."
+    },
+    "citywide_leadership": "Pending. Sitemap discovery, indexed pages and isolated search gains do not establish citywide leadership."
   }
 }
