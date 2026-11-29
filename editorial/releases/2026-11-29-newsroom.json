@@ -1286,6 +1286,23 @@
         "url": "https://www.thepittsburghwire.com/guides/pittsburgh-resident-faq/#food",
         "commit": "67382e8c44e897a117b8b17abe25496246b4b48c"
       }
+    },
+    {
+      "slug": "squirrel-hill-farmers-market-december-2026",
+      "status": "published_verified",
+      "release_commit": "c901c7957b293a223d58d97695f9677f38abc2af",
+      "sources": [
+        "https://www.pittsburghpa.gov/Recreation-Events/Special-Events/Farmers-Markets/Squirrel-Hill-Farmers-Market",
+        "https://www.justharvest.org/fresh-access-locations-schedule"
+      ],
+      "live_verification": "Canonical article, news archive, farmers market guide and both sitemaps verified.",
+      "follow_up_check_from": "2026-12-05",
+      "follow_up": "Review the CitiParks schedule ahead of the first winter market and update any timing or access changes.",
+      "search_console": {
+        "status": "inspection pending",
+        "next_check": "2026-12-02",
+        "public_query": "Squirrel Hill Farmers Market December 2026 hours"
+      }
     }
   ],
   "preflight": {
