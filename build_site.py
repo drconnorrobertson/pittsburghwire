@@ -69,7 +69,7 @@ NEWS_BEATS = {
     "schools": (
         "Schools", "Pittsburgh Schools and Education News",
         "Follow Pittsburgh Public Schools budgets, school changes, enrollment deadlines, and district calendars.",
-        re.compile(r"(?:^|-)(?:public-schools|school-board|school-district|i-voted-sticker-contest|courthouse-holiday-concerts)(?:-|$)"),
+        re.compile(r"(?:^|-)(?:public-schools|school-board|school-district|breakthrough-pittsburgh|i-voted-sticker-contest|courthouse-holiday-concerts)(?:-|$)"),
     ),
     "government": (
         "Local Government", "Pittsburgh and Allegheny County Government News",
