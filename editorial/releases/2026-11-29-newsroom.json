@@ -4419,10 +4419,20 @@
         "indexnow_http_status": 200,
         "brave_direct_confirmed": false,
         "brave_status": "Canonical URLs confirmed in live sitemap. Brave submission pending human verification."
+      },
+      {
+        "date": "2026-11-29",
+        "urls": [
+          "https://www.thepittsburghwire.com/news/pittsburgh-food-bank-distributions-december-12-2026",
+          "https://www.thepittsburghwire.com/news/christmas-day-at-pitt-free-meal-volunteer-2026"
+        ],
+        "indexnow_http_status": 200,
+        "brave_direct_confirmed": false,
+        "brave_status": "Canonical URLs confirmed in live sitemap. Brave submission pending human verification."
       }
     ],
     "reconciliation": {
-      "checked_at": "2026-11-29 17:31:26 UTC",
+      "checked_at": "2026-11-29 17:34:12 UTC",
       "indexnow_accepted_canonical_urls": 180,
       "brave_canonical_urls_with_direct_receipt": 17,
       "brave_urls_without_any_direct_receipt": 163,
@@ -4862,6 +4872,20 @@
         "commit": "2923f81d4f38a7737ea1ab3d3460862c7a27e0b1",
         "status": "live_verified_editorial_review",
         "scope": "Verified state filing deadline, documentation, Pittsburgh supplement and free application help."
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/news/pittsburgh-food-bank-distributions-december-12-2026",
+        "visible_main_words": 2126,
+        "commit": "14364fb1938cfb31407736982aff94916b433e4d",
+        "status": "live_verified_editorial_review",
+        "scope": "Verified two walk-in dates and locations, proxy pickup, registration and holiday alternatives."
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/news/christmas-day-at-pitt-free-meal-volunteer-2026",
+        "visible_main_words": 2231,
+        "commit": "4f98820f20b55c3c8b6667ddad288503ae4f321d",
+        "status": "live_verified_editorial_review",
+        "scope": "Verified dining and takeout hours, volunteer roles and separate county appointment-only meal delivery."
       }
     ],
     "historical_release_sample": {
@@ -4939,11 +4963,11 @@
       }
     ],
     "current_snapshot": {
-      "checked_at": "2026-11-29 17:31:26 UTC",
+      "checked_at": "2026-11-29 17:34:12 UTC",
       "unique_urls_measured": 306,
-      "below_minimum": 249,
+      "below_minimum": 247,
       "pass_word_count_only": 0,
-      "live_verified_after_editorial_review_or_expansion": 57,
+      "live_verified_after_editorial_review_or_expansion": 59,
       "neighborhood_overview_words": {
         "north-side": 2126,
         "regent-square": 2053,
