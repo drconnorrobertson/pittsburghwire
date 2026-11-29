@@ -59,7 +59,7 @@ NEWS_BEATS = {
     "government": (
         "Local Government", "Pittsburgh and Allegheny County Government News",
         "Follow local budgets, public hearings, legislation, and decisions at Pittsburgh City Council and Allegheny County Council.",
-        re.compile(r"(?:^|-)(?:city-council|county-council|county-property|county-2027-budget|budget-hearings?|housing-opportunity-fund|rezoning-hearing|zoning-hearing|quarter-finances)(?:-|$)"),
+        re.compile(r"(?:^|-)(?:city-council|county-council|county-property|county-2027-budget|budget-hearings?|housing-opportunity-fund|rezoning-hearing|zoning-hearing|renaming-hearing|quarter-finances)(?:-|$)"),
     ),
 }
 CATEGORY_BLURB = {
