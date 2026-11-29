@@ -5196,8 +5196,8 @@
     ],
     "current_snapshot": {
       "checked_at": "2026-11-29 18:05:50 UTC",
-      "unique_urls_measured": 307,
-      "below_minimum": 230,
+      "unique_urls_measured": 308,
+      "below_minimum": 231,
       "pass_word_count_only": 0,
       "live_verified_after_editorial_review_or_expansion": 77,
       "neighborhood_overview_words": {
@@ -5213,7 +5213,7 @@
       ],
       "scope_note": "Includes confirmed November 28 and 29 published and updated releases plus earlier release cohorts. Portfolio reconciliation and remediation remain open.",
       "newly_reconciled_release_urls": 74,
-      "inventory_note": "Fort Pitt Park rehabilitation grant article was added to the URL-level audit after live verification. Counts reconcile to 307 rows, 65 editorial passes and 242 below minimum."
+      "inventory_note": "Fort Pitt Park and the Bakery Square connector article were added to the URL-level inventory after live verification."
     },
     "portfolio_live_recheck": {
       "checked_at": "2026-11-29 16:35:38 UTC",
