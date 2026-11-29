@@ -1301,17 +1301,50 @@
         {
           "slug": "pittsburgh-regional-transit-september-2026-ridership",
           "query": "Pittsburgh Regional Transit September 2026 ridership",
-          "next_check": "2026-11-30"
+          "next_check": "2026-11-30",
+          "baseline": {
+            "checked_at": "2026-11-29 00:37:41 UTC",
+            "source": "Google desktop Chrome, pws=0",
+            "footer_location": "16066, Cranberry Township, PA",
+            "first_page_visible": false,
+            "observed_web_result_position": null,
+            "leading_relevant_sites": [
+              "Pittsburgh Regional Transit",
+              "WPXI",
+              "PublicSource"
+            ]
+          }
         },
         {
           "slug": "pittsburgh-2026-third-quarter-finances-december-7",
           "query": "Pittsburgh December 7 2026 third quarter financial report",
-          "next_check": "2026-11-30"
+          "next_check": "2026-11-30",
+          "baseline": {
+            "checked_at": "2026-11-29 00:37:41 UTC",
+            "source": "Google desktop Chrome, pws=0",
+            "footer_location": "16066, Cranberry Township, PA",
+            "first_page_visible": false,
+            "observed_web_result_position": null,
+            "leading_relevant_sites": [
+              "City of Pittsburgh",
+              "TribLive"
+            ]
+          }
         },
         {
           "slug": "pittsburgh-property-tax-rent-rebate-december-31-2026",
           "query": "Pittsburgh property tax rent rebate December 31 2026",
-          "next_check": "2026-11-30"
+          "next_check": "2026-11-30",
+          "baseline": {
+            "checked_at": "2026-11-29 00:37:41 UTC",
+            "source": "Google desktop Chrome, pws=0",
+            "footer_location": "16066, Cranberry Township, PA",
+            "first_page_visible": false,
+            "observed_web_result_position": null,
+            "leading_relevant_sites": [
+              "Pennsylvania Department of Revenue"
+            ]
+          }
         },
         {
           "slug": "pittsburgh-water-bill-help-debt-forgiveness",
