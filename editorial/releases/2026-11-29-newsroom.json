@@ -4409,10 +4409,20 @@
         "indexnow_http_status": 200,
         "brave_direct_confirmed": false,
         "brave_status": "Canonical URLs confirmed in live sitemap. Brave submission pending human verification."
+      },
+      {
+        "date": "2026-11-29",
+        "urls": [
+          "https://www.thepittsburghwire.com/news/pittsburgh-emergency-solutions-grant-shelter-rehousing-2026",
+          "https://www.thepittsburghwire.com/news/pittsburgh-property-tax-rent-rebate-december-31-2026"
+        ],
+        "indexnow_http_status": 200,
+        "brave_direct_confirmed": false,
+        "brave_status": "Canonical URLs confirmed in live sitemap. Brave submission pending human verification."
       }
     ],
     "reconciliation": {
-      "checked_at": "2026-11-29 17:28:34 UTC",
+      "checked_at": "2026-11-29 17:31:26 UTC",
       "indexnow_accepted_canonical_urls": 180,
       "brave_canonical_urls_with_direct_receipt": 17,
       "brave_urls_without_any_direct_receipt": 163,
@@ -4838,6 +4848,20 @@
         "commit": "f73280f40386cdb2c02cabbdc6e1e1e8983cbf53",
         "status": "live_verified_editorial_review",
         "scope": "Verified briefing format, quarterly reporting columns and status of the proposed transfer."
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/news/pittsburgh-emergency-solutions-grant-shelter-rehousing-2026",
+        "visible_main_words": 2126,
+        "commit": "433a787318df8965c838e3c76e3487a535983c26",
+        "status": "live_verified_editorial_review",
+        "scope": "Verified proposal status, grant reporting and current shelter/referral routes."
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/news/pittsburgh-property-tax-rent-rebate-december-31-2026",
+        "visible_main_words": 2123,
+        "commit": "2923f81d4f38a7737ea1ab3d3460862c7a27e0b1",
+        "status": "live_verified_editorial_review",
+        "scope": "Verified state filing deadline, documentation, Pittsburgh supplement and free application help."
       }
     ],
     "historical_release_sample": {
@@ -4915,11 +4939,11 @@
       }
     ],
     "current_snapshot": {
-      "checked_at": "2026-11-29 17:28:34 UTC",
+      "checked_at": "2026-11-29 17:31:26 UTC",
       "unique_urls_measured": 306,
-      "below_minimum": 251,
+      "below_minimum": 249,
       "pass_word_count_only": 0,
-      "live_verified_after_editorial_review_or_expansion": 55,
+      "live_verified_after_editorial_review_or_expansion": 57,
       "neighborhood_overview_words": {
         "north-side": 2126,
         "regent-square": 2053,
