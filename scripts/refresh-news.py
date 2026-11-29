@@ -1,5 +1,6 @@
 """Refresh news discovery surfaces during the production build."""
 import re
+from html import escape as escape_html
 import sys
 from datetime import date, datetime, time
 from email.utils import format_datetime
@@ -46,7 +47,11 @@ for article in articles:
     canonical = re.search(r'<link\s+rel="canonical"\s+href="([^"]+)"', html)
     if canonical and 'name="robots" content="noindex' not in html:
         updated = html
-        if 'href="/news-rss.xml"' not in html.split("</head>", 1)[0]:
+        head = html.split("</head>", 1)[0]
+        if 'property="og:title"' in head and 'property="og:url"' not in head:
+            social_url = escape_html(canonical.group(1))
+            updated = updated.replace("</head>", f'  <meta property="og:url" content="{social_url}" />\n</head>', 1)
+        if 'href="/news-rss.xml"' not in head:
             updated = updated.replace("</head>", feed_discovery + "</head>", 1)
         subscribe = '<li><a href="/news-rss.xml">Subscribe via RSS</a></li>'
         if subscribe not in html:
