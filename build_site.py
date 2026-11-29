@@ -564,6 +564,8 @@ def build_category_pages(repo, articles, today=None):
       <h2 id="resident-resources">Find the right local service</h2>
       <ul>
         <li><a href="/guides/pittsburgh-resident-faq/">Look up city and county services in the Pittsburgh resident FAQ</a></li>
+        <li><a href="/guides/pittsburgh-rental-assistance/">Find rental assistance and eviction prevention resources</a></li>
+        <li><a href="/guides/pittsburgh-resident-faq/#food">Find food assistance and pantry directories</a></li>
         <li><a href="/news/neighborhoods/">Browse Pittsburgh neighborhood coverage</a></li>
       </ul>
     </section>"""
