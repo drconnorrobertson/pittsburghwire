@@ -74,7 +74,14 @@ def due_assignments(releases, as_of, *, ledgers=None):
         if dates and date.fromisoformat(min(dates)) <= as_of:
             indexing_due.append((entry, inspection, min(dates)))
     indexing_due.sort(key=lambda item: (item[2], item[0]["slug"]))
-    return due, search_due, deadlines, indexing_due
+    performance_due = []
+    for _, entry in by_story.values():
+        performance = entry.get("search_console", {}).get("performance_baseline", {})
+        check_on = performance.get("next_check")
+        if check_on and date.fromisoformat(check_on) <= as_of:
+            performance_due.append((entry, performance))
+    performance_due.sort(key=lambda item: (item[1]["next_check"], item[0]["slug"]))
+    return due, search_due, deadlines, indexing_due, performance_due
 
 
 def due_follow_ups(releases, as_of):
@@ -105,7 +112,7 @@ def main():
                     print(standard[field])
             print()
             break
-    entries, benchmarks, deadlines, indexing_due = due_assignments(releases, args.as_of, ledgers=ledgers)
+    entries, benchmarks, deadlines, indexing_due, performance_due = due_assignments(releases, args.as_of, ledgers=ledgers)
     for heading in ("Public participation", "Application", "Written comment", "Solicitation questions"):
         upcoming = [item for item in deadlines if item[-1] == heading]
         if not upcoming:
@@ -150,6 +157,14 @@ def main():
         next_check = inspection.get("next_check")
         if next_check and next_check <= args.as_of.isoformat():
             print("Use Google Search Console URL Inspection and update search_console.next_check.")
+
+    print(f"\n{len(performance_due)} Google performance comparisons due through {args.as_of}")
+    for entry, performance in performance_due:
+        print(f"\n{performance['next_check']} {entry.get('url') or entry['slug']}")
+        if instructions := performance.get("comparison_instruction"):
+            print(instructions)
+        print("Open Search Console Performance in Chrome. Use the recorded page filter and Web reporting period.")
+        print("Record the measured dates and advance or clear performance_baseline.next_check.")
 
     print(f"\n{len(benchmarks)} search checks due through {args.as_of}")
     latest_baselines = {}
