@@ -1640,17 +1640,52 @@
         {
           "slug": "frick-environmental-center-accessibility-upgrades-pittsburgh",
           "query": "Frick Environmental Center accessibility upgrades Pittsburgh",
-          "next_check": "2026-12-01"
+          "next_check": "2026-12-01",
+          "baseline": {
+            "checked_at": "2026-11-29 11:40:15 UTC",
+            "source": "Google desktop Chrome, pws=0; nonpersonalized",
+            "footer_location": "16066, Cranberry Township, PA, from IP",
+            "first_page_visible": false,
+            "observed_web_result_position": null,
+            "leading_relevant_sites": [
+              "Engage PGH",
+              "Pittsburgh Parks Conservancy",
+              "Pittsburgh Magazine"
+            ]
+          }
         },
         {
           "slug": "jack-stack-playground-improvements-pittsburgh",
           "query": "Jack Stack Playground improvements Pittsburgh accessible playground",
-          "next_check": "2026-12-02"
+          "next_check": "2026-12-02",
+          "baseline": {
+            "checked_at": "2026-11-29 11:40:15 UTC",
+            "source": "Google desktop Chrome, pws=0; nonpersonalized",
+            "footer_location": "16066, Cranberry Township, PA, from IP",
+            "first_page_visible": true,
+            "observed_web_result_position": 1,
+            "leading_relevant_sites": [
+              "Engage PGH",
+              "Northside Chronicle",
+              "Northside Baseball"
+            ]
+          }
         },
         {
           "slug": "spring-hill-park-improvements-pittsburgh",
           "query": "Spring Hill Park improvements Pittsburgh spring 2027",
-          "next_check": "2026-12-02"
+          "next_check": "2026-12-02",
+          "baseline": {
+            "checked_at": "2026-11-29 11:40:15 UTC",
+            "source": "Google desktop Chrome, pws=0; nonpersonalized",
+            "footer_location": "16066, Cranberry Township, PA, from IP",
+            "first_page_visible": false,
+            "observed_web_result_position": null,
+            "leading_relevant_sites": [
+              "Engage PGH",
+              "Northside Chronicle"
+            ]
+          }
         },
         {
           "slug": "rachel-carson-bridge-pittsburgh-100th-anniversary",
