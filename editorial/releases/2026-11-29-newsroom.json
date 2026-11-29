@@ -4623,15 +4623,25 @@
         "indexnow_http_status": 200,
         "brave_direct_confirmed": false,
         "brave_status": "Canonical URLs confirmed in live sitemap. Brave submission pending human verification."
+      },
+      {
+        "date": "2026-11-29",
+        "urls": [
+          "https://www.thepittsburghwire.com/guides/pittsburgh-trash-recycling-schedule/"
+        ],
+        "indexnow_http_status": 200,
+        "brave_direct_confirmed": false,
+        "brave_status": "Live sitemap verified. Human verification pending.",
+        "change": "Reconciled November 28 release canonical missing from URL audit and accepted receipts."
       }
     ],
     "reconciliation": {
-      "checked_at": "2026-11-29 18:36:59 UTC",
-      "indexnow_accepted_canonical_urls": 180,
+      "checked_at": "2026-11-29 18:40:58 UTC",
+      "indexnow_accepted_canonical_urls": 181,
       "brave_canonical_urls_with_direct_receipt": 17,
-      "brave_urls_without_any_direct_receipt": 163,
-      "brave_urls_awaiting_direct_receipt_including_revisions": 172,
-      "live_main_sitemap_urls": 179,
+      "brave_urls_without_any_direct_receipt": 164,
+      "brave_urls_awaiting_direct_receipt_including_revisions": 173,
+      "live_main_sitemap_urls": 180,
       "live_parks_sitemap_only_urls": [
         "https://www.thepittsburghwire.com/parks/"
       ],
@@ -5395,9 +5405,9 @@
       }
     ],
     "current_snapshot": {
-      "checked_at": "2026-11-29 18:36:59 UTC",
-      "unique_urls_measured": 309,
-      "below_minimum": 216,
+      "checked_at": "2026-11-29 18:40:58 UTC",
+      "unique_urls_measured": 310,
+      "below_minimum": 217,
       "pass_word_count_only": 0,
       "live_verified_after_editorial_review_or_expansion": 93,
       "neighborhood_overview_words": {
@@ -5731,9 +5741,9 @@
       ]
     },
     "live_sitemap_coverage": {
-      "checked_at": "2026-11-29 18:37:49 UTC",
-      "unique_audited_canonicals": 309,
-      "main_sitemap_matches": 308,
+      "checked_at": "2026-11-29 18:40:58 UTC",
+      "unique_audited_canonicals": 310,
+      "main_sitemap_matches": 309,
       "parks_sitemap_only_matches": 1,
       "directory_sitemap_matches": 17,
       "google_news_sitemap_matches": 129,
@@ -5786,17 +5796,17 @@
     "deadline_utc": "2026-11-29T18:42:18Z",
     "goal_status": "active",
     "verified_inventory": {
-      "canonical_rows": 309,
+      "canonical_rows": 310,
       "editorial_and_word_count_passes": 93,
-      "below_minimum": 216
+      "below_minimum": 217
     },
     "submission_receipts": {
-      "checked_at": "2026-11-29 18:36:59 UTC",
-      "indexnow_accepted_canonical_urls": 180,
+      "checked_at": "2026-11-29 18:40:58 UTC",
+      "indexnow_accepted_canonical_urls": 181,
       "brave_canonical_urls_with_direct_receipt": 17,
-      "brave_urls_without_any_direct_receipt": 163,
-      "brave_urls_awaiting_direct_receipt_including_revisions": 172,
-      "live_main_sitemap_urls": 179,
+      "brave_urls_without_any_direct_receipt": 164,
+      "brave_urls_awaiting_direct_receipt_including_revisions": 173,
+      "live_main_sitemap_urls": 180,
       "live_parks_sitemap_only_urls": [
         "https://www.thepittsburghwire.com/parks/"
       ],
@@ -5828,7 +5838,7 @@
     ],
     "measurement_note": "The full post-release comparison window runs through December 26. Crawl submissions, sitemap membership and individual query gains do not establish citywide leadership.",
     "submission_handoff": {
-      "checked_at": "2026-11-29 18:39:36 UTC",
+      "checked_at": "2026-11-29 18:40:58 UTC",
       "audited_editorial_passes_with_indexnow_receipt": 93,
       "audited_editorial_passes_missing_indexnow_receipt": [],
       "brave_outstanding_latest_revision_urls": [
@@ -5837,6 +5847,7 @@
         "https://www.thepittsburghwire.com/guides/pittsburgh-rental-assistance/",
         "https://www.thepittsburghwire.com/guides/pittsburgh-resident-faq/",
         "https://www.thepittsburghwire.com/guides/pittsburgh-snow-plow-map/",
+        "https://www.thepittsburghwire.com/guides/pittsburgh-trash-recycling-schedule/",
         "https://www.thepittsburghwire.com/guides/plan-carnegie-library-visit/",
         "https://www.thepittsburghwire.com/guides/plan-frick-pittsburgh-campus-visit/",
         "https://www.thepittsburghwire.com/guides/plan-kamin-science-center-visit/",
@@ -6006,6 +6017,11 @@
         "https://www.thepittsburghwire.com/news/westmoreland-museum-mlk-day-open-house-january-2027"
       ],
       "scope": "The queue follows the latest recorded follow-up submission status per canonical. Some pages have a direct receipt for an earlier version. All queued URLs have live sitemap coverage."
+    },
+    "next_run_source_coverage": {
+      "assignments_with_official_source_links": 21,
+      "carried_forward": 3,
+      "unverified_registration_link": "Carnegie Station Microsoft Teams registration"
     }
   }
 }
