@@ -58,7 +58,8 @@ def due_assignments(releases, as_of, *, ledgers=None):
         for _, entry in by_story.values()
         for field, heading in (("speaker_signup", "Public participation"), ("application_deadline", "Application"),
                                ("public_comment_deadline", "Written comment"))
-        if (details := entry.get(field))
+        for details in (entry.get(field) if isinstance(entry.get(field), list) else [entry.get(field)])
+        if details
     ]
     deadlines = sorted(
         (when, slug, details["source"], details.get("label", ""), heading)
