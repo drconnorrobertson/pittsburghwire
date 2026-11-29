@@ -307,5 +307,22 @@
     },
     "next_check": "2026-12-06",
     "next_action": "Repeat a settled seven-day Web comparison and report changes alongside airport pickup query mix."
+  },
+  "recurring_newsroom_preflight": {
+    "checked_at": "2026-11-29 06:11:40 UTC",
+    "schedule": "Active daily at 8 a.m. Eastern in the newsroom thread.",
+    "scheduled_run_status": "No scheduled report observed at the time of preflight.",
+    "manual_queue_check": {
+      "as_of": "2026-11-29",
+      "release_dates": [
+        "2026-11-28",
+        "2026-11-29"
+      ],
+      "reporting_follow_ups": 3,
+      "public_participation_deadlines": 4,
+      "indexing_checks": 0,
+      "search_benchmarks": 0
+    },
+    "verification_required": "Observe the first scheduled report and confirm it reads current release ledgers and source-checks the due reporting before recording the recurring workflow as verified."
   }
 }
