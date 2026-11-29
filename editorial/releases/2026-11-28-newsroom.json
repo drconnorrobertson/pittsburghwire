@@ -1089,6 +1089,16 @@
           "next_check": "2026-12-06"
         }
       ]
+    },
+    "latest_distribution_check": {
+      "checked_at": "2026-11-29 00:03:11 UTC",
+      "news": 50,
+      "main": 4235,
+      "rss": 60,
+      "missing_main": 0,
+      "missing_rss": 0,
+      "missing_archive": 0,
+      "news_duplicates": 0
     }
   }
 }
