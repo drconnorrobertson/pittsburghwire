@@ -66,14 +66,14 @@ def due_assignments(releases, as_of, *, ledgers=None):
         for when, slug, details, heading in deadlines
         if as_of <= date.fromisoformat(when[:10]) <= as_of + timedelta(days=1)
     )
-    indexing_due = [
-        (entry, inspection)
-        for _, entry in by_story.values()
-        if (inspection := entry.get("search_console"))
-        and inspection.get("next_check")
-        and date.fromisoformat(inspection["next_check"]) <= as_of
-    ]
-    indexing_due.sort(key=lambda item: (item[1]["next_check"], item[0]["slug"]))
+    indexing_due = []
+    for _, entry in by_story.values():
+        inspection = entry.get("search_console", {})
+        dates = [inspection[field] for field in ("next_check", "next_request_check")
+                 if inspection.get(field)]
+        if dates and date.fromisoformat(min(dates)) <= as_of:
+            indexing_due.append((entry, inspection, min(dates)))
+    indexing_due.sort(key=lambda item: (item[2], item[0]["slug"]))
     return due, search_due, deadlines, indexing_due
 
 
@@ -133,17 +133,23 @@ def main():
         for source in entry.get("follow_up_sources", []):
             print(source)
     print(f"\n{len(indexing_due)} Google indexing checks due through {args.as_of}")
-    for entry, inspection in indexing_due:
+    for entry, inspection, due_on in indexing_due:
         section = entry.get("section", "news")
         path = f"/{section}/{entry['slug']}"
         canonical = entry.get("indexing_preflight", {}).get("canonical_url")
-        print(f"\n{inspection['next_check']} {canonical or entry.get('url') or path}")
+        print(f"\n{due_on} {canonical or entry.get('url') or path}")
         print(f"Last known status: {inspection.get('status', 'unknown')}")
         if inspection.get("public_query"):
             print(f"Google query: {inspection['public_query']}")
         if measurement := inspection.get("measurement") or inspection.get("next_action"):
             print(measurement)
-        print("Use Google Search Console URL Inspection and update search_console.next_check.")
+        retry_on = inspection.get("next_request_check")
+        if retry_on and retry_on <= args.as_of.isoformat():
+            print(f"Manual indexing retry due since {retry_on}. Inspect the URL first and request indexing only if still needed.")
+            print("Update search_console.next_request_check with the outcome or remove it when resolved.")
+        next_check = inspection.get("next_check")
+        if next_check and next_check <= args.as_of.isoformat():
+            print("Use Google Search Console URL Inspection and update search_console.next_check.")
 
     print(f"\n{len(benchmarks)} search checks due through {args.as_of}")
     latest_baselines = {}
