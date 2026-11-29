@@ -2312,5 +2312,25 @@
         "government": 11
       }
     }
+  },
+  "workflow_preflight": {
+    "checked_at_utc": "2026-11-29 04:45:38 UTC",
+    "method": "Executed the current newsroom follow-up helper against this ledger for both dates.",
+    "scheduled_run": "Daily at 8 a.m. Eastern, active. Scheduled execution still unverified.",
+    "queue_counts": {
+      "2026-11-29": {
+        "reporting": 4,
+        "deadlines": 4,
+        "ranking": 0,
+        "indexing": 0
+      },
+      "2026-11-30": {
+        "reporting": 19,
+        "deadlines": 6,
+        "ranking": 7,
+        "indexing": 9
+      }
+    },
+    "run_order": "Review participation and application deadlines first, then due reporting checks. Record search and indexing outcomes when the direct browser tools are available."
   }
 }
