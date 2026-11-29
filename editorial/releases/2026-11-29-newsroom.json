@@ -246,5 +246,27 @@
       "jack-stack-playground-improvements-pittsburgh",
       "spring-hill-park-improvements-pittsburgh"
     ]
+  },
+  "airport_pickup_search_comparison": {
+    "source": "Google Search Console, exact canonical page, Web",
+    "url": "https://www.thepittsburghwire.com/news/pittsburgh-airport-pickup-free-wait-lot-guide",
+    "period": {
+      "start": "2026-11-20",
+      "end": "2026-11-26",
+      "clicks": 69,
+      "impressions_display": "1.47K",
+      "ctr_percent": 4.7,
+      "average_position": 5.5
+    },
+    "prior": {
+      "start": "2026-11-13",
+      "end": "2026-11-19",
+      "clicks": 18,
+      "impressions": 752,
+      "ctr_percent": 2.4,
+      "average_position": 6.1
+    },
+    "next_check": "2026-12-06",
+    "next_action": "Repeat a settled seven-day Web comparison and report changes alongside airport pickup query mix."
   }
 }
