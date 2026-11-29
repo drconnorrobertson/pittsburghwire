@@ -246,6 +246,11 @@
         "commit": "c3306fade1fd95e4a1641441dcbef38792fddacc",
         "result": "Organizer still lists December 5, 9 a.m.–3 p.m., at 32 62nd Street. The registration URL returned 200 with the matching event title. Fee and remaining spots were unverified. The live article now links the education coordinator for access and priority registration.",
         "source": "https://www.treepittsburgh.org/events/tree-tender-course-6/"
+      },
+      "registration_link_check": {
+        "date": "2026-11-29",
+        "status": "form_reachable",
+        "summary": "Organizer registration URL returns HTTP 200 and identifies the December 2026 Tree Tender course. Verified that the public story points to that URL. Fee and remaining places could not be confirmed; keep event follow-up open."
       }
     },
     {
