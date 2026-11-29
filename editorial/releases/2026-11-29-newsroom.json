@@ -4613,10 +4613,20 @@
         "indexnow_http_status": 200,
         "brave_direct_confirmed": false,
         "brave_status": "Canonical URLs confirmed in live sitemap. Brave submission pending human verification."
+      },
+      {
+        "date": "2026-11-29",
+        "urls": [
+          "https://www.thepittsburghwire.com/news/tina-williams-brewer-concept-art-gallery-december-2026",
+          "https://www.thepittsburghwire.com/news/jerry-pinkney-watercolors-frick-pittsburgh-2027"
+        ],
+        "indexnow_http_status": 200,
+        "brave_direct_confirmed": false,
+        "brave_status": "Canonical URLs confirmed in live sitemap. Brave submission pending human verification."
       }
     ],
     "reconciliation": {
-      "checked_at": "2026-11-29 18:33:55 UTC",
+      "checked_at": "2026-11-29 18:36:59 UTC",
       "indexnow_accepted_canonical_urls": 180,
       "brave_canonical_urls_with_direct_receipt": 17,
       "brave_urls_without_any_direct_receipt": 163,
@@ -5294,6 +5304,20 @@
         "commit": "396a3f8ee9f361530199b8c1929778c503ee7191",
         "status": "live_verified_editorial_review",
         "scope": "Verified Phase 1 amenities, approach guidance and grant scope."
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/news/tina-williams-brewer-concept-art-gallery-december-2026",
+        "visible_main_words": 2081,
+        "commit": "2b801b2cd0ba9ca625a94578be205e83f1149b3b",
+        "status": "live_verified_editorial_review",
+        "scope": "Verified exhibit and artist talk dates, venue and work context; admission and access details remain unconfirmed."
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/news/jerry-pinkney-watercolors-frick-pittsburgh-2027",
+        "visible_main_words": 2125,
+        "commit": "c0452ce3c5fb426e48076f7024e3304680289c28",
+        "status": "live_verified_editorial_review",
+        "scope": "Verified exhibition dates, admission, tours, family programming and artwork context."
       }
     ],
     "historical_release_sample": {
@@ -5371,11 +5395,11 @@
       }
     ],
     "current_snapshot": {
-      "checked_at": "2026-11-29 18:33:55 UTC",
+      "checked_at": "2026-11-29 18:36:59 UTC",
       "unique_urls_measured": 309,
-      "below_minimum": 218,
+      "below_minimum": 216,
       "pass_word_count_only": 0,
-      "live_verified_after_editorial_review_or_expansion": 91,
+      "live_verified_after_editorial_review_or_expansion": 93,
       "neighborhood_overview_words": {
         "north-side": 2126,
         "regent-square": 2053,
