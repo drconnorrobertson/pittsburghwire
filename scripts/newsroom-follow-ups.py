@@ -57,7 +57,7 @@ def due_assignments(releases, as_of, *, ledgers=None):
         (details["deadline"], entry["slug"], details, heading)
         for _, entry in by_story.values()
         for field, heading in (("speaker_signup", "Public participation"), ("application_deadline", "Application"),
-                               ("public_comment_deadline", "Written comment"))
+                               ("public_comment_deadline", "Written comment"), ("solicitation_questions_deadline", "Solicitation questions"))
         for details in (entry.get(field) if isinstance(entry.get(field), list) else [entry.get(field)])
         if details
     ]
@@ -106,7 +106,7 @@ def main():
             print()
             break
     entries, benchmarks, deadlines, indexing_due = due_assignments(releases, args.as_of, ledgers=ledgers)
-    for heading in ("Public participation", "Application", "Written comment"):
+    for heading in ("Public participation", "Application", "Written comment", "Solicitation questions"):
         upcoming = [item for item in deadlines if item[-1] == heading]
         if not upcoming:
             continue
