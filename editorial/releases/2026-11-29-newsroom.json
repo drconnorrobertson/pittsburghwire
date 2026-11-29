@@ -4555,10 +4555,20 @@
         "indexnow_http_status": 200,
         "brave_direct_confirmed": false,
         "brave_status": "Canonical URLs confirmed in live sitemap. Brave submission pending human verification."
+      },
+      {
+        "date": "2026-11-29",
+        "urls": [
+          "https://www.thepittsburghwire.com/news/new-granada-centre-avenue-county-tax-abatement",
+          "https://www.thepittsburghwire.com/news/larimer-housing-initiative-pittsburgh-2026"
+        ],
+        "indexnow_http_status": 200,
+        "brave_direct_confirmed": false,
+        "brave_status": "Canonical URLs confirmed in live sitemap. Brave submission pending human verification."
       }
     ],
     "reconciliation": {
-      "checked_at": "2026-11-29 18:13:23 UTC",
+      "checked_at": "2026-11-29 18:18:06 UTC",
       "indexnow_accepted_canonical_urls": 180,
       "brave_canonical_urls_with_direct_receipt": 17,
       "brave_urls_without_any_direct_receipt": 163,
@@ -5166,6 +5176,20 @@
         "commit": "fc9c892794871eac22b2705edad8a2df1f4f9913",
         "status": "live_verified_editorial_review",
         "scope": "Verified proposal limits and status, visitor parking and local access."
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/news/new-granada-centre-avenue-county-tax-abatement",
+        "visible_main_words": 2092,
+        "commit": "8544c9084bf64f4f2682369707092afed706b77c",
+        "status": "live_verified_editorial_review",
+        "scope": "Verified county exemption proposal and currently open Community Engagement Center, including correct visitor entrance."
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/news/larimer-housing-initiative-pittsburgh-2026",
+        "visible_main_words": 2153,
+        "commit": "e10acf950339462f1942e4c5f7fe3c816cebbab1",
+        "status": "live_verified_editorial_review",
+        "scope": "Verified land authorization and Mayflower project scope; corrected stale solicitation status and removed unverified funding."
       }
     ],
     "historical_release_sample": {
@@ -5243,11 +5267,11 @@
       }
     ],
     "current_snapshot": {
-      "checked_at": "2026-11-29 18:13:23 UTC",
+      "checked_at": "2026-11-29 18:18:06 UTC",
       "unique_urls_measured": 308,
-      "below_minimum": 227,
+      "below_minimum": 225,
       "pass_word_count_only": 0,
-      "live_verified_after_editorial_review_or_expansion": 81,
+      "live_verified_after_editorial_review_or_expansion": 83,
       "neighborhood_overview_words": {
         "north-side": 2126,
         "regent-square": 2053,
