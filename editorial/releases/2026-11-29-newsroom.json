@@ -4439,10 +4439,20 @@
         "indexnow_http_status": 200,
         "brave_direct_confirmed": false,
         "brave_status": "Canonical URLs confirmed in live sitemap. Brave submission pending human verification."
+      },
+      {
+        "date": "2026-11-29",
+        "urls": [
+          "https://www.thepittsburghwire.com/news/mellon-park-pathway-upgrades-pittsburgh-council-2026",
+          "https://www.thepittsburghwire.com/news/leslie-park-lawrenceville-pool-playground-renovation"
+        ],
+        "indexnow_http_status": 200,
+        "brave_direct_confirmed": false,
+        "brave_status": "Canonical URLs confirmed in live sitemap. Brave submission pending human verification."
       }
     ],
     "reconciliation": {
-      "checked_at": "2026-11-29 17:37:02 UTC",
+      "checked_at": "2026-11-29 17:39:49 UTC",
       "indexnow_accepted_canonical_urls": 180,
       "brave_canonical_urls_with_direct_receipt": 17,
       "brave_urls_without_any_direct_receipt": 163,
@@ -4910,6 +4920,20 @@
         "commit": "2d01b65d88b294c5ddbf6d8636a6abd0622bcc4c",
         "status": "live_verified_editorial_review",
         "scope": "Reviewed official concept drawings and confirmed the status of project phases and design options."
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/news/mellon-park-pathway-upgrades-pittsburgh-council-2026",
+        "visible_main_words": 2098,
+        "commit": "ea5d245b62a0950b0154170ddbb78764bad59576",
+        "status": "live_verified_editorial_review",
+        "scope": "Verified design, authorization, project boundaries and inconsistent construction estimates."
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/news/leslie-park-lawrenceville-pool-playground-renovation",
+        "visible_main_words": 2142,
+        "commit": "74fd6e2cba9c9657ebce22de39eccede1f5c3147",
+        "status": "live_verified_editorial_review",
+        "scope": "Verified preferred concept, community survey results and separately labeled proposed timing."
       }
     ],
     "historical_release_sample": {
@@ -4987,11 +5011,11 @@
       }
     ],
     "current_snapshot": {
-      "checked_at": "2026-11-29 17:37:02 UTC",
+      "checked_at": "2026-11-29 17:39:49 UTC",
       "unique_urls_measured": 306,
-      "below_minimum": 245,
+      "below_minimum": 243,
       "pass_word_count_only": 0,
-      "live_verified_after_editorial_review_or_expansion": 61,
+      "live_verified_after_editorial_review_or_expansion": 63,
       "neighborhood_overview_words": {
         "north-side": 2126,
         "regent-square": 2053,
