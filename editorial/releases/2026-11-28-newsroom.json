@@ -121,12 +121,17 @@
         148,
         150
       ],
-      "follow_up": "Recheck the organizer’s rotating vendor roster and final-week hours before December 18. Remove seasonal promotion after the December 24 closing.",
+      "follow_up": "Recheck the organizer’s rotating vendor roster and final-week hours before December 18. Remove seasonal promotion after the December 24 closing. Keep the archived visit information and verify the PRT link when reviewing the holiday travel paragraph.",
       "follow_up_sources": [
         "https://downtownpittsburgh.com/holidays/peoples-gas-holiday-market/",
         "https://downtownpittsburgh.com/2026-holiday-season-press-release1/"
       ],
-      "follow_up_check_from": "2026-12-16"
+      "follow_up_check_from": "2026-12-16",
+      "neighborhood_link_verification": {
+        "source": "https://www.thepittsburghwire.com/neighborhoods/downtown/",
+        "checked_at_utc": "2026-11-29 05:03:28 UTC",
+        "status": "Live link verified"
+      }
     },
     {
       "slug": "1070-banksville-avenue-rezoning-hearing-november-30-2026",
@@ -678,12 +683,17 @@
     {
       "slug": "allegheny-county-courthouse-holiday-concerts-pittsburgh-2026",
       "status": "published_verified",
-      "follow_up": "Check the official performance calendar for schedule changes, including the unconfirmed opening-day second slot. After December 22 mark the event as past.",
+      "follow_up": "Check the official calendar for changes to the remaining free concerts. The November 30 opening day’s 12:50 p.m. CAPA 6–12 Vocal Ensembles performance was confirmed and is live in the current article. After December 22 mark the event as past and remove the seasonal promotion from the Downtown neighborhood guide.",
       "follow_up_sources": [
         "https://www.alleghenycounty.us/Parks-and-Events/Special-Events/Holiday-Music-Program/Holiday-Music-Program"
       ],
       "follow_up_check_from": "2026-12-01",
-      "live_verification": "Exact canonical returned HTTP 200 with a self-canonical and NewsArticle markup. Linked from the news archive and listed in both public sitemaps."
+      "live_verification": "Exact canonical returned HTTP 200 with a self-canonical and NewsArticle markup. Linked from the news archive and listed in both public sitemaps.",
+      "neighborhood_link_verification": {
+        "source": "https://www.thepittsburghwire.com/neighborhoods/downtown/",
+        "checked_at_utc": "2026-11-29 05:03:28 UTC",
+        "status": "Live link verified"
+      }
     },
     {
       "slug": "wabash-park-randy-martini-renaming-hearing-pittsburgh-2026",
