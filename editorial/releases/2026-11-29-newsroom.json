@@ -264,7 +264,8 @@
       "follow_up_sources": [
         "https://alleghenycounty.legistar.com/MeetingDetail.aspx?GUID=D8D225FF-EC7E-4495-B348-C0B9EE113AFA&ID=1469405&Options=info%7C&Search=",
         "https://kaminsciencecenter.org/wp-content/uploads/2026/11/2026_11_23_50-percent_off_general-admission.pdf",
-        "https://kaminsciencecenter.org/visit/hours-and-closures/"
+        "https://kaminsciencecenter.org/visit/hours-and-closures/",
+        "https://kaminsciencecenter.org/holiday/"
       ],
       "release_commit": "432ac4607ca66643bcc8252d53ca52c58dec602d",
       "indexing_preflight": {
@@ -275,7 +276,12 @@
         "next_check": "2026-12-02",
         "public_query": "Kamin Science Center half price admission December 2026"
       },
-      "live_verification": "News article, primary archive, RSS and both sitemaps verified."
+      "live_verification": "News article, primary archive, RSS and both sitemaps verified.",
+      "service_guide": {
+        "url": "https://www.thepittsburghwire.com/best/things-to-do/this-weekend/",
+        "refresh_after": "2026-12-06",
+        "refresh_instruction": "Remove the dated MessFest recommendation after the December 5 event. Confirm the museum’s half-price general admission is still available before substituting a shorter reference to the broader holiday offer."
+      }
     },
     {
       "section": "guides",
