@@ -1247,7 +1247,11 @@
       "follow_up_sources": [
         "https://pittsburghkids.org/sweaterdrive/",
         "https://pittsburghkids.org/collection/"
-      ]
+      ],
+      "homepage_discovery": {
+        "checked_on": "2026-11-29",
+        "status": "Linked from live homepage before November 30 close."
+      }
     }
   ],
   "preflight": {
@@ -1812,5 +1816,10 @@
       ],
       "measurement": "Compare October 30–November 26 with November 29–December 26 when the full post-release data settle. Check exact URLs for technical and search follow-ups."
     }
+  },
+  "november_30_public_participation_recheck": {
+    "checked_at": "2026-11-29 09:16:49 UTC",
+    "source": "https://www.pittsburghpa.gov/City-Government/The-City-Council/Clerks-Office/Council-Meeting-Schedule",
+    "result": "The Clerk still lists Bill 2026-1005 (Wabash Park and Field naming) and 2026-1011 (Banksville rezoning) at 2:30 p.m. Eastern on November 30, with a shared speaker deadline of 12:30 p.m. The Banksville case-specific planning notice is tracked separately and the earlier 11 a.m. deadline remains in the queue. No hearing outcome as of this check."
   }
 }
