@@ -1197,7 +1197,24 @@
       "follow_up_sources": [
         "https://www.levkitchen.com/",
         "https://toast.app/r/lev-kitchen-pittsburgh-5804-penn-avenue/order"
-      ]
+      ],
+      "public_search_baseline": {
+        "query": "Lev Kitchen Pittsburgh East Liberty hours",
+        "checked_at": "2026-11-29 09:12:19 UTC",
+        "wire_article_on_first_page": false,
+        "footer_location": "16066, Cranberry Township, PA, from IP",
+        "settings": "Desktop Google All with pws=0. Footer indicated results were not personalized.",
+        "first_page_sources": [
+          "Lev Kitchen official website",
+          "Opening Soon Pittsburgh",
+          "Pittsburgh Foodaholics"
+        ]
+      },
+      "neighborhood_guide_link": {
+        "status": "published_verified",
+        "url": "https://www.thepittsburghwire.com/neighborhoods/east-liberty/",
+        "commit": "e071b87cb9b82b3ada82f763c6f202affbb2f640"
+      }
     }
   ],
   "preflight": {
@@ -1267,6 +1284,12 @@
           "query": "Opal Grand Buffet Waterfront Homestead dinner hours",
           "next_check": "2026-12-06",
           "capture": "Repeat this search with pws=0. Record which Wire page appears, its observed Web position if present, the displayed location, and leading official and local sources."
+        },
+        {
+          "slug": "lev-kitchen-east-liberty-pittsburgh-menu-hours",
+          "query": "Lev Kitchen Pittsburgh East Liberty hours",
+          "next_check": "2026-12-06",
+          "capture": "Repeat the exact search with personalization disabled. Record the displayed location, whether the Wire appears on the first page, and the leading official and local results."
         }
       ]
     }
