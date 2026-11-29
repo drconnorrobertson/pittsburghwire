@@ -1861,5 +1861,25 @@
     "checked_at": "2026-11-29 09:16:49 UTC",
     "source": "https://www.pittsburghpa.gov/City-Government/The-City-Council/Clerks-Office/Council-Meeting-Schedule",
     "result": "The Clerk still lists Bill 2026-1005 (Wabash Park and Field naming) and 2026-1011 (Banksville rezoning) at 2:30 p.m. Eastern on November 30, with a shared speaker deadline of 12:30 p.m. The Banksville case-specific planning notice is tracked separately and the earlier 11 a.m. deadline remains in the queue. No hearing outcome as of this check."
+  },
+  "google_news_sitemap_coverage_checkpoint": {
+    "checked_at": "2026-11-29 09:25:47 UTC",
+    "sitemap": {
+      "last_read": "2026-11-29",
+      "status": "Success",
+      "discovered_pages": 83,
+      "indexing_report_available": false
+    },
+    "all_known_pages": {
+      "indexed_displayed": "4.11K",
+      "not_indexed_displayed": "1.19K",
+      "discovered_not_indexed": 166,
+      "crawled_not_indexed": 164,
+      "alternate_canonical": 509,
+      "noindex": 315,
+      "not_found": 31,
+      "redirect": 5
+    },
+    "scope": "Google had disabled See page indexing on the news sitemap detail, and the property Page indexing filter did not list the news sitemap. Property totals are not a news-sitemap denominator. Use exact URL Inspection for priority articles and recheck the sitemap report after another read."
   }
 }
