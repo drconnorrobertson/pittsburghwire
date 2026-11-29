@@ -5780,5 +5780,52 @@
     "scope": "Applicant eligibility, two current forms, 311, matching, volunteers, post-storm requirements and contingency plans.",
     "visible_main_words": 2045,
     "indexnow_http_status": 200
+  },
+  "publishing_window_checkpoint": {
+    "checked_at": "2026-11-29 18:38:26 UTC",
+    "deadline_utc": "2026-11-29T18:42:18Z",
+    "goal_status": "active",
+    "verified_inventory": {
+      "canonical_rows": 309,
+      "editorial_and_word_count_passes": 93,
+      "below_minimum": 216
+    },
+    "submission_receipts": {
+      "checked_at": "2026-11-29 18:36:59 UTC",
+      "indexnow_accepted_canonical_urls": 180,
+      "brave_canonical_urls_with_direct_receipt": 17,
+      "brave_urls_without_any_direct_receipt": 163,
+      "brave_urls_awaiting_direct_receipt_including_revisions": 172,
+      "live_main_sitemap_urls": 179,
+      "live_parks_sitemap_only_urls": [
+        "https://www.thepittsburghwire.com/parks/"
+      ],
+      "missing_from_both_live_sitemaps": [],
+      "note": "Confirmed sitemap membership and recorded IndexNow acceptance. Search engine indexing remains a separate check."
+    },
+    "workflow": {
+      "schedule": "Daily at 8 a.m. Eastern, active",
+      "manual_queue": "Verified with both current release ledgers",
+      "scheduled_execution": "First recurring run has not been observed"
+    },
+    "observed_search_gains": [
+      {
+        "query": "Pittsburgh Market Square holiday market December 2026",
+        "prior": "Absent on the observed first page November 28",
+        "latest": "Third visible Web result November 29, behind Visit Pittsburgh and Pittsburgh Downtown Partnership; above QBurgh and NEXTpittsburgh."
+      },
+      {
+        "query": "Pittsburgh Public Schools winter break 2026 2027",
+        "prior": "Absent on the observed first page November 28",
+        "latest": "Fourth visible Web result November 29, after district sources."
+      }
+    ],
+    "remaining_verification": [
+      "Complete URL-level content review and remediation for the remaining pages and reconcile additional portfolio releases.",
+      "Resolve Brave human verification or obtain receipts via its permitted submission workflow.",
+      "Observe a scheduled newsroom run completing the reporting and verification steps.",
+      "Compare settled Google Search Console periods and repeat observed competitor searches."
+    ],
+    "measurement_note": "The full post-release comparison window runs through December 26. Crawl submissions, sitemap membership and individual query gains do not establish citywide leadership."
   }
 }
