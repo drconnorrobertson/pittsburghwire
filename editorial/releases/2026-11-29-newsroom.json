@@ -4273,15 +4273,25 @@
         "indexnow_http_status": 200,
         "brave_direct_confirmed": false,
         "brave_status": "Canonical URLs confirmed in live sitemap. Brave submission pending human verification."
+      },
+      {
+        "date": "2026-11-29",
+        "urls": [
+          "https://www.thepittsburghwire.com/news/pittsburgh-prototype-manufacturing-partner-guide",
+          "https://www.thepittsburghwire.com/news/pittsburgh-soft-goods-product-development-guide"
+        ],
+        "indexnow_http_status": 200,
+        "brave_direct_confirmed": false,
+        "brave_status": "Canonical URLs confirmed in live sitemap. Brave submission pending human verification."
       }
     ],
     "reconciliation": {
-      "checked_at": "2026-11-29 16:51:24 UTC",
-      "indexnow_accepted_canonical_urls": 171,
+      "checked_at": "2026-11-29 16:54:42 UTC",
+      "indexnow_accepted_canonical_urls": 173,
       "brave_canonical_urls_with_direct_receipt": 17,
-      "brave_urls_without_any_direct_receipt": 154,
-      "brave_urls_awaiting_direct_receipt_including_revisions": 162,
-      "live_main_sitemap_urls": 170,
+      "brave_urls_without_any_direct_receipt": 156,
+      "brave_urls_awaiting_direct_receipt_including_revisions": 164,
+      "live_main_sitemap_urls": 172,
       "live_parks_sitemap_only_urls": [
         "https://www.thepittsburghwire.com/parks/"
       ],
@@ -4534,6 +4544,20 @@
         "commit": "2b4bb5136b68bba6ce57003909a5278892f754f1",
         "status": "live_verified_editorial_review",
         "scope": "Verified published local supplier information; added quote checklist, sourcing and pilot-to-production planning."
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/news/pittsburgh-prototype-manufacturing-partner-guide",
+        "visible_main_words": 2109,
+        "commit": "84f975335aec644002d8918aa0ff774a39262024",
+        "status": "live_verified_editorial_review",
+        "scope": "Verified local supplier capabilities and added quoting, supplier handoff and pilot selection guidance; corrected the past expo reference."
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/news/pittsburgh-soft-goods-product-development-guide",
+        "visible_main_words": 2147,
+        "commit": "32aac5861620a199a69b590c9ec7d5031dd0ee33",
+        "status": "live_verified_editorial_review",
+        "scope": "Verified local development resources and added prototype tests, materials decisions, sample reviews and production handoff."
       }
     ],
     "historical_release_sample": {
@@ -4611,11 +4635,11 @@
       }
     ],
     "current_snapshot": {
-      "checked_at": "2026-11-29 16:51:24 UTC",
+      "checked_at": "2026-11-29 16:54:42 UTC",
       "unique_urls_measured": 306,
-      "below_minimum": 274,
+      "below_minimum": 272,
       "pass_word_count_only": 0,
-      "live_verified_after_editorial_review_or_expansion": 32,
+      "live_verified_after_editorial_review_or_expansion": 34,
       "neighborhood_overview_words": {
         "north-side": 2126,
         "regent-square": 2053,
@@ -4638,7 +4662,7 @@
         "editorial/releases/2026-11-08-fiber-retail-batch.md"
       ],
       "urls_checked": 29,
-      "below_minimum": 24,
+      "below_minimum": 22,
       "method": "Counted public article-body or profile-copy text; checked HTTP status, exact canonical, main sitemap membership and robots directives. Editorial review remains open for these 29 URLs. The separately reviewed DIY resources guide appears in verified_expansions.",
       "urls": [
         {
@@ -4715,23 +4739,25 @@
         },
         {
           "url": "https://www.thepittsburghwire.com/news/pittsburgh-soft-goods-product-development-guide",
-          "visible_main_words": 625,
+          "visible_main_words": 2147,
           "source_cohort": "Manufacturing October 25",
-          "status": "below_minimum_review_pending",
+          "status": "live_verified_editorial_review",
           "http_status": 200,
           "canonical_matches": true,
           "sitemap_member": true,
-          "noindex": false
+          "noindex": false,
+          "verified_commit": "32aac5861620a199a69b590c9ec7d5031dd0ee33"
         },
         {
           "url": "https://www.thepittsburghwire.com/news/pittsburgh-prototype-manufacturing-partner-guide",
-          "visible_main_words": 622,
+          "visible_main_words": 2109,
           "source_cohort": "Manufacturing October 25",
-          "status": "below_minimum_review_pending",
+          "status": "live_verified_editorial_review",
           "http_status": 200,
           "canonical_matches": true,
           "sitemap_member": true,
-          "noindex": false
+          "noindex": false,
+          "verified_commit": "84f975335aec644002d8918aa0ff774a39262024"
         },
         {
           "url": "https://www.thepittsburghwire.com/directory/union-project/",
