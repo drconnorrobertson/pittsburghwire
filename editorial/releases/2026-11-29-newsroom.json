@@ -114,6 +114,11 @@
         "status": "inspection pending",
         "next_check": "2026-12-02",
         "public_query": "Handmade Arcade holiday market Pittsburgh December 2026"
+      },
+      "service_guide": {
+        "url": "https://www.thepittsburghwire.com/best/things-to-do/this-weekend/",
+        "refresh_after": "2026-12-06",
+        "refresh_instruction": "After the market ends on December 6, remove the dated feature from the weekend guide, preserving the news article and replacing the feature with another verified upcoming outing when available."
       }
     }
   ],
