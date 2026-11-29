@@ -234,10 +234,17 @@
       "slug": "sharpsburg-borough-bicentennial",
       "status": "reporting_pending",
       "follow_up_check_from": "2026-12-02",
-      "follow_up": "Check County Council file 14132-26 for disposition and verify with Sharpsburg Borough how residents can participate or explore the bicentennial record.",
+      "follow_up": "Check whether County Council adopted file 14132-26. Distinguish the 1826 milestone from the borough’s March 1842 charter. Build a reader itinerary around the published WalkWorks route after confirming access and current conditions, and link to the existing Sharpsburg municipal guide.",
       "follow_up_sources": [
-        "https://alleghenycounty.legistar.com/MeetingDetail.aspx?GUID=D8D225FF-EC7E-4495-B348-C0B9EE113AFA&ID=1469405&Options=info%7C&Search="
-      ]
+        "https://alleghenycounty.legistar.com/MeetingDetail.aspx?GUID=D8D225FF-EC7E-4495-B348-C0B9EE113AFA&ID=1469405&Options=info%7C&Search=",
+        "https://allegheny.legistar.com/LegislationDetail.aspx?GUID=BBD33B3A-FCD4-414F-B45E-F9548EEF51F1&ID=8332826",
+        "https://sharpsburgborough.com/history/",
+        "https://sharpsburgborough.com/bicentennial-memorial-rededication/",
+        "https://www.pa.gov/content/dam/copapwp-pagov/en/health/documents/topics/documents/programs/walk-works/Card-Inserts_Sharpsburg_081018-final.pdf"
+      ],
+      "source_check": {
+        "summary": "The borough history dates James Sharp’s arrival to 1826 and the borough charter to March 14, 1842. The borough announced a September rededication at Allegheny Cemetery. Pennsylvania WalkWorks documents a 1.83-mile route through Sharpsburg, including James Sharp Landing, Kennedy Park and the community library. The council proclamation is pending."
+      }
     },
     {
       "slug": "kamin-science-center-35th-anniversary",
