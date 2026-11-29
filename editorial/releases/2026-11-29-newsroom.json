@@ -690,10 +690,10 @@
       "slug": "carnegie-celebrates-the-season-library-december-2026",
       "status": "published_verified",
       "release_commit": "55f1552c91182865c07b48a457869fb4425332b9",
-      "live_verification": "Public article, news archive, general and news sitemaps, and news RSS returned HTTP 200 and included the article slug. Weekend guide link deployment is pending.",
+      "live_verification": "Public article, news archive, general and news sitemaps, news RSS, and weekend guide link verified in production.",
       "weekend_link_commit": "8c461f1fc44164148efd91d01c5d393997d64744",
-      "follow_up_check_from": "2026-11-30",
-      "follow_up": "Verify the weekend guide link after deployment. Confirm event hours and the 12:30 p.m. check-in cutoff against the library calendar before the weekend. Remove the seasonal weekend callout after December 5, or together with the Brookline callout after December 6.",
+      "follow_up_check_from": "2026-12-03",
+      "follow_up": "Confirm event hours and the 12:30 p.m. check-in cutoff against the library calendar before the weekend. Remove the seasonal weekend callout after December 5, or together with the Brookline callout after December 6.",
       "follow_up_sources": [
         "https://acfree.librarycalendar.com/event/hold-carnegie-celebrates-season-4970"
       ],
