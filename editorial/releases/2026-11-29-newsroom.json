@@ -1094,6 +1094,15 @@
         "checked_on": "2026-11-29",
         "section_archive": "/news/neighborhoods/",
         "linked_guide": "/neighborhoods/south-side/"
+      },
+      "indexing_preflight": {
+        "canonical_url": "https://www.thepittsburghwire.com/news/south-side-winter-fest-tree-lighting-pittsburgh-december-2026"
+      },
+      "search_console": {
+        "checked_at": "2026-11-29 09:00:19 UTC",
+        "status": "URL unknown to Google; no referring sitemap detected in URL Inspection.",
+        "next_check": "2026-11-30",
+        "measurement": "Recheck the exact canonical in Google Search Console. If still unknown and quota has reset, request indexing once. The public news sitemap already lists the article."
       }
     },
     {
@@ -1129,6 +1138,15 @@
         "url": "https://www.thepittsburghwire.com/best/things-to-do/this-weekend/",
         "refresh_after": "2027-01-11",
         "refresh_instruction": "Remove the dated December 2026 roundup callout from the evergreen weekend guide after Winter Glow ends. Keep the December roundup in the news archive."
+      },
+      "indexing_preflight": {
+        "canonical_url": "https://www.thepittsburghwire.com/news/free-things-to-do-pittsburgh-december-2026"
+      },
+      "search_console": {
+        "checked_at": "2026-11-29 09:00:19 UTC",
+        "status": "URL unknown to Google; no referring sitemap detected in URL Inspection.",
+        "next_check": "2026-11-30",
+        "measurement": "Recheck the exact canonical in Google Search Console. If still unknown and quota has reset, request indexing once. The public news sitemap already lists the article."
       }
     }
   ],
