@@ -131,9 +131,12 @@
         "canonical_url": "https://www.thepittsburghwire.com/news/arts-culture/"
       },
       "search_console": {
-        "status": "inspection pending",
+        "status": "URL unknown to Google",
         "next_check": "2026-12-02",
-        "public_query": "Pittsburgh arts and culture news"
+        "public_query": "Pittsburgh arts and culture news",
+        "checked_at": "2026-11-29 06:44:07 UTC",
+        "referring_sitemaps_detected": false,
+        "last_crawl": null
       },
       "reciprocal_links": {
         "story_pages_checked": 15,
