@@ -1440,7 +1440,19 @@
           "news_sitemap": "one canonical entry",
           "rss": "one canonical entry"
         }
-      }
+      },
+      "application_deadline": [
+        {
+          "deadline": "2026-12-14T15:00:00-05:00",
+          "label": "Lewis Park mural (RFP-239) · original solicitation; check city addenda",
+          "source": "https://govtribe.com/file/government-file/percent-for-art-lewis-park-wall-mural-call-for-artists-dot-pdf"
+        },
+        {
+          "deadline": "2026-12-21T15:00:00-05:00",
+          "label": "Separate Lewis Park artwork (RFP-240) · original solicitation; check city addenda",
+          "source": "https://govtribe.com/file/government-file/percent-for-art-lewis-park-call-for-artists-dot-pdf"
+        }
+      ]
     },
     {
       "slug": "manchester-percent-for-art-call-for-artists-2026",
@@ -1480,6 +1492,11 @@
           "news_sitemap": "one canonical entry",
           "rss": "one canonical entry"
         }
+      },
+      "application_deadline": {
+        "deadline": "2026-12-21T15:00:00-05:00",
+        "label": "Manchester public art (RFP-241) · original solicitation; check city addenda",
+        "source": "https://govtribe.com/file/government-file/percent-for-art-manchester-call-for-artists-dot-pdf"
       }
     },
     {
