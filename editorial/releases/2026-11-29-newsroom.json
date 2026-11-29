@@ -4342,10 +4342,19 @@
         "indexnow_http_status": 200,
         "brave_direct_confirmed": false,
         "brave_status": "Canonical URLs confirmed in live sitemap. Brave submission pending human verification."
+      },
+      {
+        "date": "2026-11-29",
+        "urls": [
+          "https://www.thepittsburghwire.com/news/allegheny-counts-2027-volunteer-homelessness-count-pittsburgh"
+        ],
+        "indexnow_http_status": 200,
+        "brave_direct_confirmed": false,
+        "brave_status": "Canonical URLs confirmed in live sitemap. Brave submission pending human verification."
       }
     ],
     "reconciliation": {
-      "checked_at": "2026-11-29 17:12:44 UTC",
+      "checked_at": "2026-11-29 17:13:18 UTC",
       "indexnow_accepted_canonical_urls": 180,
       "brave_canonical_urls_with_direct_receipt": 17,
       "brave_urls_without_any_direct_receipt": 163,
@@ -4694,6 +4703,13 @@
         "commit": "aeefd2740bfd3f12fcdb52378a7e0646dddb7d6a",
         "status": "live_verified_editorial_review",
         "scope": "Verified current county intake, overflow shelters, after-hours family routing and transportation."
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/news/allegheny-counts-2027-volunteer-homelessness-count-pittsburgh",
+        "visible_main_words": 2126,
+        "commit": "29fdde6acedd1a855b3cc06ca9a39c84c140a100",
+        "status": "live_verified_editorial_review",
+        "scope": "Verified county volunteer logistics, training, weather backup and results sources. Preserved official email fallback while signup embed is unverified."
       }
     ],
     "historical_release_sample": {
@@ -4771,11 +4787,11 @@
       }
     ],
     "current_snapshot": {
-      "checked_at": "2026-11-29 17:12:44 UTC",
+      "checked_at": "2026-11-29 17:13:18 UTC",
       "unique_urls_measured": 306,
-      "below_minimum": 261,
+      "below_minimum": 260,
       "pass_word_count_only": 0,
-      "live_verified_after_editorial_review_or_expansion": 45,
+      "live_verified_after_editorial_review_or_expansion": 46,
       "neighborhood_overview_words": {
         "north-side": 2126,
         "regent-square": 2053,
