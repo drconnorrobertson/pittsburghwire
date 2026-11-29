@@ -1290,6 +1290,14 @@
           "status": "Page is indexed",
           "live_test": "URL is available to Google; page can be indexed",
           "source": "Direct Google Search Console URL Inspection in Chrome"
+        },
+        "latest_performance": {
+          "date": "2026-11-29",
+          "range": "24 hours, November 28–29 local time",
+          "scope": "Exact canonical URL, Web search",
+          "clicks": 0,
+          "impressions": 0,
+          "interpretation": "Early reading after indexing confirmation; no position measurement with zero impressions."
         }
       },
       "roundup_updates": [
