@@ -2301,6 +2301,12 @@
       "unique_feed_items": 74,
       "items_with_publication_date": 74,
       "news_sitemap_urls_in_feed": 72
+    },
+    "rss_latest": {
+      "checked_at_utc": "2026-11-29 04:59:46 UTC",
+      "live_news_sitemap_urls": 74,
+      "feed_items": 76,
+      "news_sitemap_urls_missing_from_feed": 0
     }
   },
   "search_console_follow_up": {
