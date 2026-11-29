@@ -801,7 +801,12 @@
           "deployment": "https://vercel.com/drconnorrobertsons-projects/pittsburghwire/4XtiXXeWj713eUHZMT7ZGWzaZT2Z",
           "live_verification": "Production returned HTTP 200, linked to https://elibrarycals.org/digital-media/, and contained no old eLibrary URLs. GitHub reported Vercel success."
         }
-      ]
+      ],
+      "assistive_reading_guide_link": {
+        "status": "published_verified",
+        "commit": "4981736f6ed1c07aa3f1862a0cf3e9c7af5d47f0",
+        "url": "https://www.thepittsburghwire.com/news/pittsburgh-library-of-things-borrow-assistive-items"
+      }
     },
     {
       "slug": "brookline-festival-of-trees-lights-up-december-2026",
@@ -3828,6 +3833,15 @@
         "urls": [
           "https://www.thepittsburghwire.com/news/pittsburgh-library-of-things-borrow-assistive-items",
           "https://www.thepittsburghwire.com/news/resident-resources/"
+        ],
+        "indexnow_http_status": 200,
+        "brave_direct_confirmed": false,
+        "brave_status": "Pending human verification."
+      },
+      {
+        "date": "2026-11-29",
+        "urls": [
+          "https://www.thepittsburghwire.com/news/pittsburgh-library-digital-reading-audiobooks"
         ],
         "indexnow_http_status": 200,
         "brave_direct_confirmed": false,
