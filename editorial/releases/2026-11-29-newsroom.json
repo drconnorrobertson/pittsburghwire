@@ -3791,6 +3791,19 @@
         "indexnow_http_status": 200,
         "brave_direct_confirmed": false,
         "brave_status": "Pending unresolved browser human verification for the revised pages."
+      },
+      {
+        "date": "2026-11-29",
+        "urls": [
+          "https://www.thepittsburghwire.com/news/resident-resources/",
+          "https://www.thepittsburghwire.com/news/parks/",
+          "https://www.thepittsburghwire.com/news/oakland-free-tax-prep-volunteer-reviewers-2027",
+          "https://www.thepittsburghwire.com/news/south-side-park-orchard-volunteer-january-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-greenways-volunteer-stewardship-garden-program"
+        ],
+        "indexnow_http_status": 200,
+        "brave_direct_confirmed": false,
+        "brave_status": "Pending human verification for the revised pages."
       }
     ]
   },
@@ -3805,6 +3818,18 @@
       "https://www.thepittsburghwire.com/news/jerry-pinkney-watercolors-frick-pittsburgh-2027",
       "https://www.thepittsburghwire.com/news/pittsburgh-ballet-theatre-free-childrens-trial-january-2027",
       "https://www.thepittsburghwire.com/news/westmoreland-museum-mlk-day-open-house-january-2027"
+    ]
+  },
+  "volunteer_hub_discovery_update": {
+    "commit": "0fe6ef27c5ee8c56c2a6550ab72ee3f7e1ce2585",
+    "status": "published_verified",
+    "two_way_link_pairs": 3,
+    "urls": [
+      "https://www.thepittsburghwire.com/news/resident-resources/",
+      "https://www.thepittsburghwire.com/news/parks/",
+      "https://www.thepittsburghwire.com/news/oakland-free-tax-prep-volunteer-reviewers-2027",
+      "https://www.thepittsburghwire.com/news/south-side-park-orchard-volunteer-january-2027",
+      "https://www.thepittsburghwire.com/news/pittsburgh-greenways-volunteer-stewardship-garden-program"
     ]
   }
 }
