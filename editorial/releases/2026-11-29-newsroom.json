@@ -780,14 +780,15 @@
       "follow_up_check_from": "2026-12-18",
       "follow_up": "Recheck the city registration page for availability and the noon December 27 cutoff before the holiday.",
       "follow_up_sources": [
-        "https://www.pittsburghpa.gov/Recreation-Events/CitiParks/CitiSports/Volleyball"
+        "https://www.pittsburghpa.gov/Recreation-Events/CitiParks/CitiSports/Volleyball",
+        "https://www.pittsburghpa.gov/Recreation-Events/CitiParks/Recreation-Centers/West-Penn-Recreation-Center"
       ],
       "search_console": {
         "status": "inspection pending",
         "next_check": "2026-12-03",
         "public_query": "Pittsburgh free youth volleyball West Penn winter 2027"
       },
-      "live_verification": "Production article, archive, both sitemaps and RSS returned HTTP 200 and contained the story slug."
+      "live_verification": "Production article, archive, both sitemaps and RSS returned HTTP 200 and contained the story slug. Article includes the city-verified address and Sunday access guidance, and Parks and Trails links to the guide."
     }
   ],
   "preflight": {
