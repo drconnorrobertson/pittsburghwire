@@ -1148,6 +1148,19 @@
         "next_check": "2026-11-30",
         "measurement": "Recheck the exact canonical in Google Search Console. If still unknown and quota has reset, request indexing once. The public news sitemap already lists the article."
       }
+    },
+    {
+      "slug": "opal-grand-buffet-waterfront-homestead-pittsburgh",
+      "status": "published_verified",
+      "commit": "ff0b2dc3f2c490cd532d8998c741f359ca7a5b4e",
+      "change": "Replaced stale coming-soon guidance with confirmed dinner service, phone and menu overview.",
+      "live_verification": "Live article states Opal is open for dinner and lists the Waterfront directory phone. Production HTML title still uses the existing visit and menu phrasing.",
+      "follow_up_check_from": "2026-12-06",
+      "follow_up": "Verify exact-page Search Console Web performance in equal settled periods, and recheck restaurant dinner hours and any published prices.",
+      "follow_up_sources": [
+        "https://opalbuffetusa.com/",
+        "https://www.waterfrontpgh.com/stores/opal-grand-buffet/"
+      ]
     }
   ],
   "preflight": {
