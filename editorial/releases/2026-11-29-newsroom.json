@@ -710,9 +710,15 @@
         "canonical_url": "https://www.thepittsburghwire.com/news/highmark-first-night-pittsburgh-new-years-eve-2027"
       },
       "search_console": {
-        "status": "inspection pending",
+        "status": "indexed",
         "next_check": "2026-12-03",
-        "public_query": "First Night Pittsburgh 2027 New Year's Eve"
+        "public_query": "First Night Pittsburgh 2027 New Year's Eve",
+        "last_checked": "2026-11-29",
+        "last_crawl_display": "Nov 29, 2026, 2:20:14 AM",
+        "crawler": "Googlebot smartphone",
+        "fetch": "Successful",
+        "google_selected_canonical": "https://www.thepittsburghwire.com/news/highmark-first-night-pittsburgh-new-years-eve-2027",
+        "source": "Direct Search Console URL Inspection in Chrome"
       },
       "live_verification": "Article, Arts & Culture archive, general sitemap, news sitemap and advertised news RSS feed each returned HTTP 200 and contained the story slug.",
       "holiday_calendar_check": {
