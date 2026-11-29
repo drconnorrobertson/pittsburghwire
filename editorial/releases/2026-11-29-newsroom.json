@@ -2111,7 +2111,7 @@
       "slug": "pittsburgh-december-2026-artist-application-deadlines",
       "url": "https://www.thepittsburghwire.com/news/pittsburgh-december-2026-artist-application-deadlines",
       "status": "published_verified",
-      "live_verification": "Production article, Arts and Culture archive, RSS and both sitemaps verified.",
+      "live_verification": "Production article, Arts and Culture archive, RSS and both sitemaps verified. Five direct organizer application links verified in production.",
       "follow_up_check_from": "2026-12-04",
       "follow_up": "Check the Sweetwater application before December 6 and the remaining artist calls before their cutoffs. Label closed or extended calls as organizers confirm them.",
       "follow_up_sources": [
@@ -2125,6 +2125,18 @@
         "status": "inspection pending",
         "next_check": "2026-12-04",
         "public_query": "Pittsburgh artist application deadlines December 2026 public art"
+      },
+      "public_search_baseline": {
+        "query": "Pittsburgh artist application deadlines December 2026 public art",
+        "checked_at": "2026-11-29 13:29:50 UTC",
+        "surface": "Nonpersonalized desktop Chrome Google results",
+        "footer_location": "16066, Cranberry Township, PA, from IP",
+        "wire_article_on_first_page": false,
+        "leading_relevant_sites": [
+          "Pittsburgh creative reuse residency listing",
+          "Lewis Park mural solicitation",
+          "Pittsburgh Glass Corner exhibition proposal"
+        ]
       }
     }
   ],
@@ -2297,6 +2309,11 @@
           "query": "Pittsburgh winter break camps December 28 2026 kids",
           "next_check": "2026-12-04",
           "capture": "Repeat in desktop Chrome with personalization disabled. Capture observed location, first-page visibility, organic position if shown, and leading results."
+        },
+        {
+          "slug": "pittsburgh-december-2026-artist-application-deadlines",
+          "query": "Pittsburgh artist application deadlines December 2026 public art",
+          "next_check": "2026-12-04"
         }
       ]
     },
