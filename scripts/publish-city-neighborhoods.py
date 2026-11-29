@@ -172,6 +172,9 @@ def reference(item, by_slug, city):
             "Mayflower Street homeownership update",
         )
         reporting += f"<p>Read about the {housing}. The {land} explains which public lots are covered by the November resolution.</p>"
+    if item["name"] in {"Manchester", "West End"}:
+        connectors = link("/news/west-end-bridge-connectors-manchester-riverfront-pittsburgh", "West End Bridge Connectors guide")
+        reporting += f"<p>See the {connectors} for proposed walking and biking links to the Ohio River waterfront and how to follow the design.</p>"
     if item["name"] == "West End":
         tunnel = link("/news/wabash-tunnel-closure-proposal-prt-board-october-23-2026", "Wabash Tunnel closure and park-and-ride access")
         reporting += f"<p>PRT has scheduled the permanent Wabash Tunnel closure for December 1, 2026. The park-and-ride remains open under the agency’s plan. See the {tunnel} for details.</p>"
