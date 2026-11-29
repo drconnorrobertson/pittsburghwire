@@ -217,7 +217,8 @@
       "related_articles": [
         "https://www.thepittsburghwire.com/news/pittsburgh-airport-pickup-free-wait-lot-guide",
         "https://www.thepittsburghwire.com/news/pittsburgh-airport-28x-bus-new-terminal"
-      ]
+      ],
+      "url": "https://www.thepittsburghwire.com/guides/pittsburgh-airport-parking/"
     },
     {
       "slug": "pittsburgh-airport-pickup-free-wait-lot-guide",
@@ -396,7 +397,8 @@
       "follow_up_sources": [
         "https://kaminsciencecenter.org/visit/pricing-and-tickets/"
       ],
-      "live_verification": "Production returned HTTP 200 with a matching self-referencing canonical."
+      "live_verification": "Production returned HTTP 200 with a matching self-referencing canonical.",
+      "url": "https://www.thepittsburghwire.com/guides/plan-kamin-science-center-visit/"
     },
     {
       "section": "best/things-to-do",
@@ -412,7 +414,8 @@
         "refresh_after": "2026-12-14",
         "refresh_instruction": "Remove the December 13 South Park skating recommendation after the event and replace it with a verified upcoming outing when available."
       },
-      "live_verification": "Production returned HTTP 200 with a matching self-referencing canonical."
+      "live_verification": "Production returned HTTP 200 with a matching self-referencing canonical.",
+      "url": "https://www.thepittsburghwire.com/best/things-to-do/this-weekend/"
     },
     {
       "slug": "north-south-park-holiday-skating-december-2026",
@@ -494,7 +497,8 @@
           "referring_sitemap": "https://www.thepittsburghwire.com/parks-sitemap.xml",
           "crawl_recorded": false
         }
-      }
+      },
+      "url": "https://www.thepittsburghwire.com/parks-sitemap.xml"
     },
     {
       "section": "parks",
@@ -618,7 +622,8 @@
         "url": "https://www.thepittsburghwire.com/neighborhoods/carrick/",
         "refresh_after": "2026-12-06",
         "refresh_instruction": "Remove the dated December 5 pickup link from the Carrick neighborhood guide. Keep the evergreen food assistance and pantry directory link, and replace the pickup link only if the Food Bank confirms another Carrick date."
-      }
+      },
+      "url": "https://www.thepittsburghwire.com/neighborhoods/carrick/"
     },
     {
       "slug": "pittsburgh-food-bank-distributions-december-12-2026",
@@ -644,7 +649,8 @@
         "refresh_after": "2026-12-13",
         "refresh_instruction": "Remove the December 12 King PreK–8 pickup as a current recommendation and keep the evergreen pantry and food assistance link."
       },
-      "live_verification": "Production returned HTTP 200 with a matching self-referencing canonical."
+      "live_verification": "Production returned HTTP 200 with a matching self-referencing canonical.",
+      "url": "https://www.thepittsburghwire.com/neighborhoods/north-side/"
     },
     {
       "slug": "highmark-first-night-pittsburgh-new-years-eve-2027",
@@ -1062,7 +1068,8 @@
       "follow_up_sources": [
         "https://www.thepittsburghwire.com/guides/read-transit-service-alert/#check-prt-detours",
         "https://www.rideprt.org/detours/"
-      ]
+      ],
+      "url": "https://www.thepittsburghwire.com/guides/read-transit-service-alert/"
     },
     {
       "section": "guides",
@@ -1081,7 +1088,8 @@
         "https://connect.alleghenycounty.us/housing-shelter/rent-and-utility-resources/",
         "https://www.renthelppghresources.org/get-help"
       ],
-      "live_verification": "Both intake paths appeared on the public page, the resident FAQ linked to the guide, and the main sitemap listed November 29 as its last modification date."
+      "live_verification": "Both intake paths appeared on the public page, the resident FAQ linked to the guide, and the main sitemap listed November 29 as its last modification date.",
+      "url": "https://www.thepittsburghwire.com/guides/pittsburgh-rental-assistance/"
     },
     {
       "slug": "lawrenceville-cookie-tour-pittsburgh-december-2026",
