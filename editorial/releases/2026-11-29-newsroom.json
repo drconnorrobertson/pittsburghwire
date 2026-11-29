@@ -1259,10 +1259,16 @@
       "commit": "8c51b3d5ad9e19356a8e12bc714fbaa93409a2a9",
       "live_verification": "Public article, Neighborhoods archive, RSS and both sitemaps checked. School winter-break guide links to the meal (cedeb3770b5524c891ce70282e0a3808277fc139).",
       "follow_up_check_from": "2026-12-01",
-      "follow_up": "Check group gift-drive registration and current volunteer forms. Before Christmas, reconfirm meal hours, the 1:30 p.m. dine-in cutoff and takeout availability.",
+      "follow_up": "Check group gift-drive registration and current volunteer forms. Before Christmas, reconfirm meal hours, the 1:30 p.m. dine-in cutoff and takeout availability. Verify that Holiday Meals Pittsburgh has opened Christmas delivery intake as listed by PA 211 and check any stated service limits.",
       "follow_up_sources": [
-        "https://www.community.pitt.edu/news/youre-invited-21st-annual-christmas-day-pitt"
-      ]
+        "https://www.community.pitt.edu/news/youre-invited-21st-annual-christmas-day-pitt",
+        "https://search.pa211.org/search/c186ec25-8d01-5645-a2b2-b26b3b4cde0c?entry=topic_card",
+        "https://www.holidaymealspgh.com/"
+      ],
+      "delivery_update": {
+        "commit": "b2dd7950aadeda63f3202dc3a02244dc487f3411",
+        "status": "published_verified"
+      }
     }
   ],
   "preflight": {
