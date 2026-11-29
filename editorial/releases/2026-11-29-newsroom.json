@@ -1605,5 +1605,14 @@
       "source": "https://www.ura.org/pages/hof-meeting-agendas-and-minutes",
       "verified": "December 1 at 2 p.m. Eastern, 412 Boulevard of the Allies or Zoom by email. Monday speaker registration closes at 4 p.m. Eastern. Board action remains pending."
     }
+  },
+  "news_sitemap_content_quality_recheck": {
+    "checked_at": "2026-11-29 09:01:06 UTC",
+    "urls": 99,
+    "redirects": 0,
+    "exactly_one_matching_newsarticle_headline_and_publication_date": 99,
+    "internal_article_body_web_destinations": 136,
+    "internal_destinations_with_http_fetch_errors": 0,
+    "scope": "Public news-sitemap cohort only. Internal destination checks follow redirects and exclude fragment validation. Google indexing and ranking are measured separately."
   }
 }
