@@ -83,7 +83,10 @@ function render(entry, published) {
   const nearby = parkEntries.filter(item => item.slug !== entry.slug && item.park.neighborhood === park.neighborhood);
   const resources = '<section><h2>Before you go</h2><p>' + link(CITY, 'Check the city’s park listing') +
     ' for facility details. ' + ((park.shelters || park.sports) ? link(PERMITS, 'Check permit and reservation options') + ' if planning a group event.' : '') + '</p></section>';
-  return document(entry, park.name + ', Pittsburgh', 'Find ' + park.name + ' in Pittsburgh, with its listed location and amenities.', details + resources +
+  const coverage = park.slug === 'mckinley-park'
+    ? '<section><h2>Community Grove</h2><p>' + link('/news/mckinley-park-community-grove-hilltop-pittsburgh-2026', 'Read about the Community Grove opening') + ' and its gathering lawn, sheltered seating, and trail connections.</p></section>'
+    : '';
+  return document(entry, park.name + ', Pittsburgh', 'Find ' + park.name + ' in Pittsburgh, with its listed location and amenities.', details + resources + coverage +
     (nearby.length ? '<section><h2>Other parks listed in the same area</h2>' + list(nearby.map(parkLabel)) + '</section>' : ''));
 }
 
