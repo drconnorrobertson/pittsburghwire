@@ -64,5 +64,27 @@
       "last_read": "2026-11-28",
       "discovered_pages": 4175
     }
+  },
+  "combined_queue_preflight": {
+    "checked_at_utc": "2026-11-29 05:38:08 UTC",
+    "release_dates": [
+      "2026-11-28",
+      "2026-11-29"
+    ],
+    "checks": {
+      "2026-11-29": {
+        "reporting": 3,
+        "ranking": 0,
+        "deadlines": 4,
+        "indexing": 0
+      },
+      "2026-11-30": {
+        "reporting": 19,
+        "ranking": 8,
+        "deadlines": 6,
+        "indexing": 10
+      }
+    },
+    "priority": "Confirm the four November 30 public participation cutoffs before the hearing or deadline: Banksville at 11 a.m., Wabash Park at 12:30 p.m., Housing Opportunity Fund at 4 p.m., and Allegheny County Council at 5 p.m. Eastern."
   }
 }
