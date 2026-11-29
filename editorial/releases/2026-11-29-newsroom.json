@@ -1085,6 +1085,29 @@
         "https://www.carsonstreetpgh.com/events",
         "https://www.eventbrite.com/e/south-side-winter-fest-tree-lighting-parade-ish-tickets-2004898086146"
       ]
+    },
+    {
+      "slug": "free-things-to-do-pittsburgh-december-2026",
+      "status": "published_verified",
+      "commit": "4be4d2c4d232390691fa6b61b6cdf16f0b7dc5d9",
+      "live_verification": "Public guide, archive, RSS, main sitemap and news sitemap checked.",
+      "public_search_baseline": {
+        "query": "free things to do in Pittsburgh December 2026",
+        "wire_article_on_first_page": false,
+        "footer_location": "16066, Cranberry Township, PA, from IP",
+        "competitors": [
+          "Pittsburgh Parent",
+          "Visit Pittsburgh",
+          "Pittsburgh Magazine"
+        ],
+        "timing": "Prepublication baseline, November 29"
+      },
+      "follow_up_check_from": "2026-12-03",
+      "follow_up": "Verify the first weekend schedules and update the roundup if organizers change details.",
+      "follow_up_sources": [
+        "https://trees.godlovesbrookline.com/visit/",
+        "https://www.carsonstreetpgh.com/events"
+      ]
     }
   ],
   "preflight": {
@@ -1142,6 +1165,12 @@
           "query": "Lawrenceville Cookie Tour December 12 2026 Pittsburgh",
           "next_check": "2026-12-08",
           "capture": "Repeat desktop Google with pws=0 and record the displayed location, first-page Web rank or absence, and the leading local sources."
+        },
+        {
+          "slug": "free-things-to-do-pittsburgh-december-2026",
+          "query": "free things to do in Pittsburgh December 2026",
+          "next_check": "2026-12-06",
+          "capture": "Repeat in Chrome with personalization off at the recorded location; note first-page position and leading local publications."
         }
       ]
     }
