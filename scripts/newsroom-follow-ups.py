@@ -2,16 +2,19 @@
 
 import argparse
 import json
+import sys
 from datetime import date, datetime, timedelta
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
 
-def due_assignments(releases, as_of):
+def due_assignments(releases, as_of, *, ledgers=None):
+    if ledgers is None:
+        ledgers = (json.loads(path.read_text(encoding="utf-8"))
+                   for path in sorted(releases.glob("*-newsroom.json")))
     by_story = {}
     benchmarks = {}
-    for path in sorted(releases.glob("*-newsroom.json")):
-        ledger = json.loads(path.read_text(encoding="utf-8"))
+    for ledger in ledgers:
         if date.fromisoformat(ledger["date"]) > as_of:
             continue
         search = ledger.get("preflight", {}).get("repeatable_search_benchmarks", {})
@@ -67,8 +70,11 @@ def main():
                         default=datetime.now(ZoneInfo("America/New_York")).date())
     parser.add_argument("--releases", type=Path,
                         default=Path(__file__).resolve().parents[1] / "editorial" / "releases")
+    parser.add_argument("--ledger-stdin", action="store_true",
+                        help="read one newsroom ledger JSON object from standard input")
     args = parser.parse_args()
-    entries, benchmarks, deadlines, indexing_due = due_assignments(args.releases, args.as_of)
+    ledgers = [json.load(sys.stdin)] if args.ledger_stdin else None
+    entries, benchmarks, deadlines, indexing_due = due_assignments(args.releases, args.as_of, ledgers=ledgers)
     if deadlines:
         print("Speaker signup deadlines today and tomorrow (Eastern)")
         for when, slug, source in deadlines:
