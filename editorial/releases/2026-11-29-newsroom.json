@@ -1963,15 +1963,22 @@
     },
     {
       "slug": "afters-cafe-squirrel-hill-lawrenceville-pittsburgh",
-      "status": "reporting_pending",
-      "follow_up_check_from": "2026-11-29",
-      "follow_up": "Verify hours and pickup links for each location and whether the Butler Street location is open to customers. Add a two-location visit guide and link the relevant neighborhood pages if confirmed.",
+      "status": "published_pending_verification",
+      "follow_up_check_from": "2026-12-06",
+      "follow_up": "Recheck location hours and both pickup routes on the café’s website.",
       "follow_up_sources": [
-        "https://afterscafe.com/"
+        "https://afterscafe.com/",
+        "https://afterscafe.com/order-online"
       ],
       "source_check": {
         "date": "2026-11-29",
         "summary": "The café’s website lists 1931 Murray Avenue and 4316 Butler Street, menus and pickup ordering. No matching dedicated article appeared in the production sitemap. Confirm location-specific hours and ordering before publishing."
+      },
+      "url": "https://www.thepittsburghwire.com/news/afters-cafe-squirrel-hill-lawrenceville-pittsburgh",
+      "search_console": {
+        "status": "inspection pending",
+        "next_check": "2026-12-04",
+        "public_query": "Afters Cafe Squirrel Hill Lawrenceville Pittsburgh hours"
       }
     }
   ],
