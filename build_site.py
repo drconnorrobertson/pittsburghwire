@@ -488,7 +488,7 @@ def build_news_index(repo, articles):
 
 def build_category_pages(repo, articles, today=None):
     today = today or datetime.now(ZoneInfo("America/New_York")).date()
-    grant_label = ("Check the December 4 Active Allegheny grant deadline"
+    grant_label = ("Active Allegheny grant applications: submit by 4 p.m. December 4"
                    if today <= date(2026, 12, 4) else "Read about the 2026 Active Allegheny grant round")
     magnet_label = ("Check the January 8 magnet school application deadline"
                     if today <= date(2027, 1, 8) else "Read about the 2027–28 magnet application round")
