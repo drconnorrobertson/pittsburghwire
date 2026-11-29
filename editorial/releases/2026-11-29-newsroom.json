@@ -1643,7 +1643,15 @@
         "2026-11-28": 74,
         "2026-11-29": 32
       },
-      "metadata_checked_at_utc": "2026-11-29 10:31:45 UTC"
+      "metadata_checked_at_utc": "2026-11-29 10:31:45 UTC",
+      "robots_checked_at_utc": "2026-11-29 10:32:10 UTC",
+      "robots_url": "https://www.thepittsburghwire.com/robots.txt",
+      "robots_result": "Public response permits all paths for all agents and advertises both the main and news sitemaps."
+    },
+    "latest_search_console_access_check": {
+      "checked_at_utc": "2026-11-29 10:32:10 UTC",
+      "status": "browser unavailable",
+      "summary": "Chrome automation could not open a new or existing tab. Exact-URL indexing and performance checks remain open."
     }
   },
   "parks_archive_verification": {
