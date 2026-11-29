@@ -532,6 +532,20 @@
         "refresh_after": "2026-12-05",
         "refresh_instruction": "Remove the dated December 4 album-design panel recommendation from the gallery itinerary after the panel. Keep the Fourth River article available for readers planning the December 12 events."
       }
+    },
+    {
+      "slug": "resident-resources",
+      "status": "published_verified",
+      "release_commit": "f7b4438a68b862c3ea61f9e6edb96fa8c0cdb19f",
+      "live_verification": "Live archive and sitemap verified. All 9 story links are live and link back to the archive. Resident FAQ and archive link in both directions.",
+      "indexing_preflight": {
+        "canonical_url": "https://www.thepittsburghwire.com/news/resident-resources/"
+      },
+      "search_console": {
+        "status": "inspection pending",
+        "next_check": "2026-12-02",
+        "measurement": "Inspect the exact archive URL. If indexed, record exact-page Web impressions and clicks once the reporting window includes publication."
+      }
     }
   ],
   "preflight": {
