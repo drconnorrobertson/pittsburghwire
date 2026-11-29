@@ -3778,7 +3778,33 @@
         "indexnow_http_status": 200,
         "brave_status": "Pending human verification for this revision; previous revision had direct success.",
         "brave_direct_confirmed": false
+      },
+      {
+        "date": "2026-11-29",
+        "urls": [
+          "https://www.thepittsburghwire.com/news/arts-culture/",
+          "https://www.thepittsburghwire.com/news/tina-williams-brewer-concept-art-gallery-december-2026",
+          "https://www.thepittsburghwire.com/news/jerry-pinkney-watercolors-frick-pittsburgh-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-ballet-theatre-free-childrens-trial-january-2027",
+          "https://www.thepittsburghwire.com/news/westmoreland-museum-mlk-day-open-house-january-2027"
+        ],
+        "indexnow_http_status": 200,
+        "brave_direct_confirmed": false,
+        "brave_status": "Pending unresolved browser human verification for the revised pages."
       }
+    ]
+  },
+  "arts_hub_discovery_update": {
+    "commit": "745f000d5bc91246ccc3f7ed8168ac6b3a0a74f9",
+    "production_build_commit": "4187efeedbc7ab37a80fd8ebbfbd268c3e79168d",
+    "status": "published_verified",
+    "two_way_link_pairs": 4,
+    "urls": [
+      "https://www.thepittsburghwire.com/news/arts-culture/",
+      "https://www.thepittsburghwire.com/news/tina-williams-brewer-concept-art-gallery-december-2026",
+      "https://www.thepittsburghwire.com/news/jerry-pinkney-watercolors-frick-pittsburgh-2027",
+      "https://www.thepittsburghwire.com/news/pittsburgh-ballet-theatre-free-childrens-trial-january-2027",
+      "https://www.thepittsburghwire.com/news/westmoreland-museum-mlk-day-open-house-january-2027"
     ]
   }
 }
