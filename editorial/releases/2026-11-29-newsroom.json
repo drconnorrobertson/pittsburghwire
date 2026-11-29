@@ -1162,7 +1162,20 @@
         "https://www.waterfrontpgh.com/stores/opal-grand-buffet/"
       ],
       "metadata_commit": "0da43d5ea3d7bde8a81182b2a3090717a6b32d46",
-      "related_comparison_commit": "3baad1d65b2fe7c3fa0ab75860e7df552fb560a9"
+      "related_comparison_commit": "3baad1d65b2fe7c3fa0ab75860e7df552fb560a9",
+      "public_search_baseline": {
+        "query": "Opal Grand Buffet Waterfront Homestead dinner hours",
+        "checked_at": "2026-11-29 09:08:22 UTC",
+        "wire_article_on_first_page": false,
+        "other_wire_result": "Pittsburgh Buffets: 3 Places to Compare",
+        "footer_location": "16066, Cranberry Township, PA, from IP",
+        "settings": "Desktop Google All with pws=0; footer confirmed no personalization.",
+        "leading_sources": [
+          "Opal Grand Buffet",
+          "The Waterfront",
+          "PennsylvAsia"
+        ]
+      }
     }
   ],
   "preflight": {
@@ -1226,6 +1239,12 @@
           "query": "free things to do in Pittsburgh December 2026",
           "next_check": "2026-12-06",
           "capture": "Repeat in Chrome with personalization off at the recorded location; note first-page position and leading local publications."
+        },
+        {
+          "slug": "opal-grand-buffet-waterfront-homestead-pittsburgh",
+          "query": "Opal Grand Buffet Waterfront Homestead dinner hours",
+          "next_check": "2026-12-06",
+          "capture": "Repeat this search with pws=0. Record which Wire page appears, its observed Web position if present, the displayed location, and leading official and local sources."
         }
       ]
     }
