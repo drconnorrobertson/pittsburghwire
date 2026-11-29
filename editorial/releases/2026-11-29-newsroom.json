@@ -258,7 +258,7 @@
     },
     {
       "slug": "kamin-science-center-half-price-holiday-admission-pittsburgh-2026",
-      "status": "published",
+      "status": "published_verified",
       "follow_up_check_from": "2026-12-02",
       "follow_up": "Check County Council file 14136-26 for disposition and confirm the museum’s December 5 MessFest schedule and ticket terms.",
       "follow_up_sources": [
@@ -274,7 +274,19 @@
         "status": "inspection pending",
         "next_check": "2026-12-02",
         "public_query": "Kamin Science Center half price admission December 2026"
-      }
+      },
+      "live_verification": "News article, primary archive, RSS and both sitemaps verified."
+    },
+    {
+      "section": "guides",
+      "slug": "plan-kamin-science-center-visit",
+      "status": "published",
+      "release_commit": "d5085f0792b6baf788cdcd755e7d46eb04246f04",
+      "follow_up_check_from": "2027-01-04",
+      "follow_up": "Confirm the half-price offer has ended, then remove the dated promotion from the top of the evergreen visitor guide. Keep the news article available as a dated record.",
+      "follow_up_sources": [
+        "https://kaminsciencecenter.org/visit/pricing-and-tickets/"
+      ]
     }
   ],
   "preflight": {
