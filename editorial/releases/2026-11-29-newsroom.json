@@ -1272,7 +1272,13 @@
           "note": "Launch-day reading. Standard report ended November 27, before publication; no ranking trend can be inferred.",
           "next_check": "2026-12-04"
         },
-        "next_action": "Inspect the canonical URL and repeat the exact-page Web performance check. Record dates and wait for settled post-publication data before comparing results."
+        "next_action": "Inspect the canonical URL and repeat the exact-page Web performance check. Record dates and wait for settled post-publication data before comparing results.",
+        "latest_inspection": {
+          "date": "2026-11-29",
+          "status": "Page is indexed",
+          "live_test": "URL is available to Google; page can be indexed",
+          "source": "Direct Google Search Console URL Inspection in Chrome"
+        }
       },
       "roundup_updates": [
         {
