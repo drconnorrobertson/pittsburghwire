@@ -127,10 +127,25 @@ def main():
         print("Use Google Search Console URL Inspection and update search_console.next_check.")
 
     print(f"\n{len(benchmarks)} search checks due through {args.as_of}")
+    latest_baselines = {}
+    for ledger in sorted(ledgers, key=lambda item: item["date"]):
+        if date.fromisoformat(ledger["date"]) <= args.as_of:
+            for entry in ledger["entries"]:
+                if baseline := entry.get("public_search_baseline"):
+                    latest_baselines[entry["slug"], baseline["query"]] = baseline
     for benchmark, measurement in benchmarks:
         section = benchmark.get("section", "news")
         print(f"\n{benchmark['next_check']} /{section}/{benchmark['slug']}")
         print(f"Google query: {benchmark['query']}")
+        baseline = latest_baselines.get((benchmark["slug"], benchmark["query"]))
+        if baseline:
+            position = baseline.get("wire_web_result_position")
+            if position is not None:
+                print(f"Recorded baseline: web position {position}")
+            elif baseline.get("wire_article_on_first_page") is False:
+                print("Recorded baseline: absent from the observed first page")
+            if location := baseline.get("footer_location"):
+                print(f"Baseline location: {location}")
         if measurement:
             print(measurement)
         print("After recording results, advance next_check or clear it if the check is complete.")
