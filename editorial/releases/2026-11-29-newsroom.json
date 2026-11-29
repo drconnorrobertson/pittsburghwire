@@ -4110,6 +4110,24 @@
         "status": "live_verified_source_follow_up",
         "scope": "Rechecked restricted sources via organizer pages for Moon Township festival and parks, Downtown menorah lighting, Food Bank run, Lawrenceville Cookie Tour, Pittsburgh Zoo Donation Day, and Girty’s Woods workday. Allegheny Land Trust’s public event confirms dates and lists its signup link; the separate signup form itself could not be verified. Revised Moon and Cookie Tour links to year-specific organizer information."
       }
-    ]
+    ],
+    "current_snapshot": {
+      "checked_at": "2026-11-29 15:41:49 UTC",
+      "unique_urls_measured": 232,
+      "below_minimum": 225,
+      "pass_word_count_only": 4,
+      "live_verified_after_editorial_review_or_expansion": 3,
+      "neighborhood_overview_words": {
+        "north-side": 182,
+        "regent-square": 257
+      },
+      "additional_portfolio_urls_measured": 30,
+      "portfolio_source_records": [
+        "editorial/releases/2026-10-25-manufacturing-batch-2.md",
+        "editorial/releases/2026-11-08-arts-makers-batch.md",
+        "editorial/releases/2026-11-08-fiber-retail-batch.md"
+      ],
+      "scope_note": "Audit counts apply to the currently reconciled release cohorts. Remaining portfolio source reconciliation, semantic review and remediation are open."
+    }
   }
 }
