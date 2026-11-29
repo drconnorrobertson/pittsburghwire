@@ -206,6 +206,8 @@ def reference(item, by_slug, city):
         historic_review = link("/news/pittsburgh-historic-district-design-guidelines-december-2026", "December 2 Historic Review Commission coverage")
         reporting += f"<p>See the {historic_review} for the property applications, proposed historic district guidelines and testimony instructions.</p>"
     if item["name"] == "East Liberty":
+        sokoya = link("/news/sokoya-east-liberty-japanese-izakaya-dinner", "Sokoya’s dinner hours and reservations")
+        reporting += f"<p>For dining near Centre Avenue, see {sokoya}.</p>"
         transit = link("/news/east-liberty-transit-district-phase-three-penn-shady", "East Liberty transit district financing plan")
         reporting += f"<p>Follow the {transit} for proposed sidewalks and crossings near Penn and Shady and the status of City Council’s review.</p>"
     if item["name"] == "North Oakland":
