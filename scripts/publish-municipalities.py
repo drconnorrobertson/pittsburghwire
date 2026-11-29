@@ -90,6 +90,8 @@ def publish():
             details += '<p>Road work coverage: <a href="/news/pittsburgh-i279-i579-lane-restrictions-november-30-december-4-2026#churchill-ramps">December 1–3 Parkway East ramp closures and detours</a>.</p>'
         if slug == "edgewood-borough":
             details += '<p>Road work coverage: <a href="/news/pittsburgh-i279-i579-lane-restrictions-november-30-december-4-2026#edgewood-avenue">Edgewood Avenue lane restrictions and PennDOT’s schedule</a>.</p>'
+        if slug == "moon-township":
+            details += '<p>For seasonal outings, see Moon Township’s <a href="https://www.moontwp.us/calendar.aspx">events calendar</a> and Pittsburgh Wire’s <a href="/news/free-things-to-do-pittsburgh-december-2026#moon-lights">Moon Lights Holiday Festival listing</a>.</p>'
         if slug == "carnegie-borough":
             details += '<p>Transit coverage: <a href="/news/carnegie-station-prt-public-meeting-december-1-2026">PRT’s Carnegie Station and park-and-ride plans</a>.</p>'
             details += '<p>For programs at Andrew Carnegie Free Library &amp; Music Hall, see its <a href="https://acfree.librarycalendar.com/events/upcoming">current library calendar</a>. Pittsburgh Wire’s <a href="/news/carnegie-celebrates-the-season-library-december-2026">December 2026 library coverage</a> includes Carlynton student art and music on December 3 and the family celebration on December 5.</p>'
