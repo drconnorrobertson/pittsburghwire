@@ -215,6 +215,7 @@
       "follow_up_check_from": "2026-12-02",
       "follow_up": "Check whether County Council adopted the centennial proclamation on December 1. Update the existing story with the confirmed outcome. Verify any new visitor directions against County Public Works.",
       "follow_up_sources": [
+        "https://alleghenycounty.legistar.com/LegislationDetail.aspx?GUID=C5894A85-C27B-44B7-8806-ECB5B3EFD9CD&ID=8332829&Options=&Search=",
         "https://alleghenycounty.legistar.com/MeetingDetail.aspx?GUID=D8D225FF-EC7E-4495-B348-C0B9EE113AFA&ID=1469405&Options=info%7C&Search=",
         "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa3800/pa3845/data/pa3845data.pdf",
         "https://alleghenycounty.legistar.com/LegislationDetail.aspx?GUID=49D58273-1FFA-40AE-93E0-8B8840904B48&ID=1698819",
@@ -228,6 +229,24 @@
       "indexing_preflight": {
         "canonical_url": "https://www.thepittsburghwire.com/news/rachel-carson-bridge-pittsburgh-100th-anniversary"
       }
+    },
+    {
+      "slug": "sharpsburg-borough-bicentennial",
+      "status": "reporting_pending",
+      "follow_up_check_from": "2026-12-02",
+      "follow_up": "Check County Council file 14132-26 for disposition and verify with Sharpsburg Borough how residents can participate or explore the bicentennial record.",
+      "follow_up_sources": [
+        "https://alleghenycounty.legistar.com/MeetingDetail.aspx?GUID=D8D225FF-EC7E-4495-B348-C0B9EE113AFA&ID=1469405&Options=info%7C&Search="
+      ]
+    },
+    {
+      "slug": "kamin-science-center-35th-anniversary",
+      "status": "reporting_pending",
+      "follow_up_check_from": "2026-12-02",
+      "follow_up": "Check County Council file 14136-26 for disposition, then verify anniversary dates and any visitor programming with the Kamin Science Center before publishing.",
+      "follow_up_sources": [
+        "https://alleghenycounty.legistar.com/MeetingDetail.aspx?GUID=D8D225FF-EC7E-4495-B348-C0B9EE113AFA&ID=1469405&Options=info%7C&Search="
+      ]
     }
   ],
   "preflight": {
