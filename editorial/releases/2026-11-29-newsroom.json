@@ -1044,7 +1044,25 @@
       "follow_up_sources": [
         "https://lawrencevilletogether.org/lawrenceville-cookie-tour/",
         "https://alleghenycemetery.com/event/tree-lighting-lawrenceville-cookie-walk/"
-      ]
+      ],
+      "public_search_baseline": {
+        "query": "Lawrenceville Cookie Tour December 12 2026 Pittsburgh",
+        "checked_at": "2026-11-29 08:49:24 UTC",
+        "wire_article_on_first_page": false,
+        "footer_location": "16066, Cranberry Township, PA, from IP",
+        "settings": "Google desktop All results with pws=0; footer indicated no personalization.",
+        "sources": [
+          "Lawrenceville Together",
+          "Allegheny Cemetery",
+          "Allison Pochapin",
+          "Deep Arrival"
+        ]
+      },
+      "neighborhood_guide_link": {
+        "status": "published_verified",
+        "url": "https://www.thepittsburghwire.com/neighborhoods/lawrenceville/",
+        "commit": "8a58fac253691bd3063f3ecf4dc1a6b8850fbbd9"
+      }
     }
   ],
   "preflight": {
@@ -1096,6 +1114,12 @@
           "query": "Pittsburgh rental assistance eviction prevention",
           "next_check": "2026-12-06",
           "capture": "Repeat the exact query in desktop Chrome with pws=0. Record the displayed location, the Wire’s visible Web position or first-page absence, and the leading sources."
+        },
+        {
+          "slug": "lawrenceville-cookie-tour-pittsburgh-december-2026",
+          "query": "Lawrenceville Cookie Tour December 12 2026 Pittsburgh",
+          "next_check": "2026-12-08",
+          "capture": "Repeat desktop Google with pws=0 and record the displayed location, first-page Web rank or absence, and the leading local sources."
         }
       ]
     }
