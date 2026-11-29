@@ -4535,10 +4535,20 @@
         "indexnow_http_status": 200,
         "brave_direct_confirmed": false,
         "brave_status": "Canonical URLs confirmed in live sitemap. Brave submission pending human verification."
+      },
+      {
+        "date": "2026-11-29",
+        "urls": [
+          "https://www.thepittsburghwire.com/news/squirrel-hill-north-area-mm-parking-permit-expansion",
+          "https://www.thepittsburghwire.com/news/north-oakland-hybrid-parking-winthrop-filmore"
+        ],
+        "indexnow_http_status": 200,
+        "brave_direct_confirmed": false,
+        "brave_status": "Canonical URLs confirmed in live sitemap. Brave submission pending human verification."
       }
     ],
     "reconciliation": {
-      "checked_at": "2026-11-29 18:05:50 UTC",
+      "checked_at": "2026-11-29 18:10:24 UTC",
       "indexnow_accepted_canonical_urls": 180,
       "brave_canonical_urls_with_direct_receipt": 17,
       "brave_urls_without_any_direct_receipt": 163,
@@ -5118,6 +5128,20 @@
         "commit": "5d889309ee325ad396dd445fe4e51b3766ca8ac6",
         "status": "live_verified_editorial_review",
         "scope": "Verified draft route, bridge and crossings, and distinct current transit options."
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/news/squirrel-hill-north-area-mm-parking-permit-expansion",
+        "visible_main_words": 2087,
+        "commit": "9d15ec63bc22ea32a7adac45d0022dd3601ce138",
+        "status": "live_verified_editorial_review",
+        "scope": "Verified enactment and permit procedures; flagged unresolved published enforcement hours and sign timing."
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/news/north-oakland-hybrid-parking-winthrop-filmore",
+        "visible_main_words": 2146,
+        "commit": "af17e7d5aaba0b7a708d51226dcbb38221c2a380",
+        "status": "live_verified_editorial_review",
+        "scope": "Verified official proposal, curb boundaries, visitor permits and current action status."
       }
     ],
     "historical_release_sample": {
@@ -5195,11 +5219,11 @@
       }
     ],
     "current_snapshot": {
-      "checked_at": "2026-11-29 18:05:50 UTC",
+      "checked_at": "2026-11-29 18:10:24 UTC",
       "unique_urls_measured": 308,
-      "below_minimum": 231,
+      "below_minimum": 229,
       "pass_word_count_only": 0,
-      "live_verified_after_editorial_review_or_expansion": 77,
+      "live_verified_after_editorial_review_or_expansion": 79,
       "neighborhood_overview_words": {
         "north-side": 2126,
         "regent-square": 2053,
