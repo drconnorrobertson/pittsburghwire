@@ -173,7 +173,15 @@
         "clerk_general_speaker_cutoff": "2026-11-30T12:30:00-05:00",
         "case_specific_notice": "https://www.pittsburghpa.gov/files/assets/city/v/1/dcp/documents/notices-and-upcoming-meetings/city-council-public-notice-for-cb-2026-1011.pdf"
       },
-      "live_verification": " Verified the live link to the companion hearing article and the City Channel upcoming-events listing."
+      "live_verification": " Verified the live link to the companion hearing article and the City Channel upcoming-events listing.",
+      "hearing_distribution": {
+        "checked_at_utc": "2026-11-29 05:17:16 UTC",
+        "verified_links": [
+          "Official shared hearing record in article",
+          "Local Government archive in article"
+        ],
+        "follow_up": "Use the meeting recording to distinguish testimony on each bill. Check each legislative file separately for Council action."
+      }
     },
     {
       "slug": "carnegie-station-prt-public-meeting-december-1-2026",
@@ -731,6 +739,14 @@
         "speaker_signup": "2026-11-30T12:30:00-05:00",
         "source": "https://www.pittsburghpa.gov/City-Government/The-City-Council/Clerks-Office/Council-Meeting-Schedule",
         "status": "Clerk listing confirmed. Check the hearing record and subsequent legislative action separately."
+      },
+      "hearing_distribution": {
+        "checked_at_utc": "2026-11-29 05:17:16 UTC",
+        "verified_links": [
+          "Official shared hearing record in article",
+          "Local Government archive in article"
+        ],
+        "follow_up": "Use the meeting recording to distinguish testimony on each bill. Check each legislative file separately for Council action."
       }
     },
     {
