@@ -332,14 +332,20 @@
       "pull_requests": [
         175
       ],
-      "follow_up": "Recheck URA's Housing Stabilization Program and ACTION-Housing's intake page for any changes to availability, eligibility, or contact options. Check the Health Department and Human Services for a published intake process for tenants displaced by unsafe housing after the November 12 Article VI update. Verify referral or relocation instructions before adding them to the guide.",
+      "follow_up": "Recheck URA's Housing Stabilization Program and ACTION-Housing's intake page for any changes to availability, eligibility, or contact options. Check the Health Department and Human Services for a published intake process for tenants displaced by unsafe housing after the November 12 Article VI update. Verify referral or relocation instructions before adding them to the guide. Recheck the county complaint form link in a browser and retain the Health Department phone option.",
       "follow_up_check_from": "2026-12-07",
       "follow_up_sources": [
         "https://www.ura.org/pages/housing-stabilization-program",
         "https://actionhousing.org/our-services/allegheny-housing-stabilization-collaborative/",
         "https://www.alleghenycounty.us/Services/Housing/Renter-Resources",
         "https://www.alleghenycounty.us/News-Articles/Allegheny-County-Press-Releases/November-2026/11-12-2026-Allegheny-County-Executive-Innamorato-Signs-Emergency-Housing-Legislation-to-Protect-Tenants-and-Hold-Negligent-Landlords-Accountable"
-      ]
+      ],
+      "complaint_form_preflight": {
+        "checked_at": "2026-11-29 01:05:18 UTC",
+        "official_referral": "https://www.alleghenycounty.us/Services/Housing/Renter-Resources",
+        "result": "The county’s online complaint link redirected to a session-specific support URL that the check could not open. No direct form submission path verified.",
+        "official_phone": "412-350-4046"
+      }
     },
     {
       "slug": "pittsburgh-public-schools-future-ready-faison-november-30",
