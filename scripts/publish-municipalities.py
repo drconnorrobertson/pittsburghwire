@@ -79,6 +79,8 @@ def publish():
             details += '<p>Road work coverage: <a href="/news/allegheny-county-overhead-sign-inspections-november-30-2026">November 30, 2026 Mon Valley sign inspections</a>.</p>'
         if slug == "penn-hills-municipality":
             details += '<p>Road work coverage: <a href="/news/poketa-road-closure-penn-hills-detour-december-2026">Poketa Road emergency closure and detour</a>.</p>'
+        if slug == "churchill-borough":
+            details += '<p>Road work coverage: <a href="/news/pittsburgh-i279-i579-lane-restrictions-november-30-december-4-2026#churchill-ramps">December 1–3 Parkway East ramp closures and detours</a>.</p>'
         if slug == "edgewood-borough":
             details += '<p>Road work coverage: <a href="/news/pittsburgh-i279-i579-lane-restrictions-november-30-december-4-2026#edgewood-avenue">Edgewood Avenue lane restrictions and PennDOT’s schedule</a>.</p>'
         if slug == "carnegie-borough":
