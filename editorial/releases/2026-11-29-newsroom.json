@@ -775,7 +775,7 @@
     },
     {
       "slug": "pittsburgh-free-youth-volleyball-west-penn-winter-2027",
-      "status": "committed_pending_live_verification",
+      "status": "published_verified",
       "release_commit": "832a9ee37c832cddd39df52a5e311ea67d9a801e",
       "follow_up_check_from": "2026-12-18",
       "follow_up": "Recheck the city registration page for availability and the noon December 27 cutoff before the holiday.",
@@ -786,7 +786,8 @@
         "status": "inspection pending",
         "next_check": "2026-12-03",
         "public_query": "Pittsburgh free youth volleyball West Penn winter 2027"
-      }
+      },
+      "live_verification": "Production article, archive, both sitemaps and RSS returned HTTP 200 and contained the story slug."
     }
   ],
   "preflight": {
