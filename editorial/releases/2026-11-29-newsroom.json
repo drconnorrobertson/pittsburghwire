@@ -1628,6 +1628,14 @@
           "capture": "Repeat the exact Google desktop query with pws=0 and record first-page Web rank or absence, displayed location, and leading local sources."
         }
       ]
+    },
+    "live_news_discovery_audit": {
+      "checked_at_utc": "2026-11-29 10:31:13 UTC",
+      "news_sitemap_urls": 106,
+      "rss_unique_urls": 107,
+      "articles_missing_from_archive_main_sitemap_or_rss": 0,
+      "verified_http_200_matching_canonical_no_noindex": 106,
+      "scope": "Every publicly listed news sitemap URL. Site discovery check only; Google indexing and search visibility are measured independently."
     }
   },
   "parks_archive_verification": {
