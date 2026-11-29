@@ -635,6 +635,14 @@
       "checked_at": "2026-11-29 06:40:17 UTC",
       "urls_checked": 169,
       "http_200_without_redirect_self_canonical_no_noindex": 169
+    },
+    "internal_discovery_audit": {
+      "checked_at": "2026-11-29 06:42:05 UTC",
+      "entry_url": "https://www.thepittsburghwire.com/parks/",
+      "sitemap_urls_checked": 169,
+      "direct_links_from_directory": 168,
+      "total_urls_reachable_including_directory": 169,
+      "news_archive_links_to_directory": true
     }
   }
 }
