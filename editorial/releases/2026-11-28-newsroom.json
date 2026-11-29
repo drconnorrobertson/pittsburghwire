@@ -1826,7 +1826,7 @@
       "slug": "pittsburgh-city-council-gun-violence-discussion-december-14-2026",
       "status": "published_verified",
       "follow_up_check_from": "2026-12-07",
-      "follow_up": "Confirm the December 14 10 a.m. Eastern post-agenda discussion requested by Council Member Barbara Warwick. Check the detailed agenda for participants, materials and any proposals before publication. Explain that the Clerk says post-agenda sessions have no live public comment and written views go through the Clerk. Compare city and county shooting figures only after checking geography, date coverage, definitions and the distinction between incidents and victims. After the discussion, check the recording for commitments, responsible agencies and dates. Verify any later vote separately.",
+      "follow_up": "Review the December 14 discussion for verified prevention programs, community resources, or practical ways residents can participate. Update the existing page if those details are useful to readers.",
       "follow_up_sources": [
         "https://www.pittsburghpa.gov/City-Government/The-City-Council/Clerks-Office/Council-Meeting-Schedule",
         "https://www.pittsburghpa.gov/Safety/Police/Police-Data-Portal",
@@ -2332,5 +2332,10 @@
       }
     },
     "run_order": "Review participation and application deadlines first, then due reporting checks. Record search and indexing outcomes when the direct browser tools are available."
+  },
+  "editorial_standard": {
+    "scope": "Apply to new Pittsburgh Wire assignments and updates to existing stories.",
+    "focus": "Positive, constructive local news. Prioritize neighborhood wins, local businesses, arts and events, volunteering, public improvements, and verified resources that help residents.",
+    "selection": "Skip standalone crime, tragedy, and conflict-driven coverage. Civic and public service stories should lead with verified progress, useful information, or a concrete way residents can participate or get help. Preserve material facts and accuracy."
   }
 }
