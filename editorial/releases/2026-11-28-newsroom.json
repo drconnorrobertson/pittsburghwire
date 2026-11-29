@@ -1682,6 +1682,18 @@
         "measurement": "Use Google Search Console URL Inspection and exact-page Web metrics. In a desktop browser record the Wire’s placement and competing results for the saved query, with location and personalization settings.",
         "checked_at": "2026-11-29T04:23:38.551Z",
         "referring_sitemaps_detected": false
+      },
+      "public_search_baseline": {
+        "checked_at": "2026-11-29T04:24:10.965Z",
+        "query": "Poketa Road closure Penn Hills December 2026 detour",
+        "surface": "Google desktop web search, pws=0",
+        "footer_location": "16066, Cranberry Township, PA",
+        "wire_article_on_first_page": false,
+        "observed_results": [
+          "PennDOT Road Closure Notice – Poketa Road (SR 2074)",
+          "Route 2074 Poketa Road Emergency Repair Project",
+          "Penn Hills Police Department traffic advisory"
+        ]
       }
     },
     {
@@ -1716,6 +1728,19 @@
         "measurement": "Check direct Search Console URL Inspection and exact-URL Web impressions and clicks before the event. In the browser record the first-page results, location and personalization settings.",
         "checked_at": "2026-11-29T04:23:38.551Z",
         "referring_sitemaps_detected": false
+      },
+      "public_search_baseline": {
+        "checked_at": "2026-11-29T04:24:10.965Z",
+        "query": "North Park holiday laser show December 2026 tickets",
+        "surface": "Google desktop web search, pws=0",
+        "footer_location": "16066, Cranberry Township, PA",
+        "wire_article_on_first_page": false,
+        "observed_results": [
+          "Holiday Laser Show",
+          "Holiday Laser Shows - Parks and Events",
+          "Allegheny County Holiday Laser Show",
+          "North Park Holiday Laser Show 2026: Tickets & Visit Guide"
+        ]
       }
     },
     {
