@@ -1761,7 +1761,20 @@
         "next_check": "2026-12-04",
         "public_query": "Sweetwater Hart Family Emerging Artist Scholarship December 6 Sewickley"
       },
-      "live_verification": "Live article with official application, main and Arts and Culture archives, RSS and both sitemaps verified."
+      "live_verification": "Live article with official application, main and Arts and Culture archives, RSS and both sitemaps verified.",
+      "public_search_baseline": {
+        "query": "Sweetwater Hart Family Emerging Artist Scholarship December 6 Sewickley",
+        "checked_at": "2026-11-29 12:24:09 UTC",
+        "surface": "Google desktop Chrome, pws=0; footer confirms results are not personalized",
+        "footer_location": "16066, Cranberry Township, PA, from IP",
+        "wire_article_on_first_page": false,
+        "leading_relevant_sites": [
+          "Hart Family Emerging Artist Scholarship listing",
+          "Sweetwater Center for the Arts on Facebook",
+          "Sweetwater Center for the Arts endowment page"
+        ],
+        "note": "Sweetwater’s result describes an extension to December 6, consistent with the published guide."
+      }
     },
     {
       "slug": "read-pittsburgh-zines-issues-voices-access",
