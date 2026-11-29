@@ -2725,6 +2725,18 @@
       "panama-exhibition-latin-american-cultural-center-pittsburgh-2027",
       "new-hazlett-theater-community-supported-art-december-2026",
       "millvale-music-festival-2027-applications-deadlines"
-    ]
+    ],
+    "follow_up_audit": {
+      "checked_at_utc": "2026-11-29 12:06:21 UTC",
+      "dated": 23,
+      "by_date": {
+        "2026-11-30": 13,
+        "2026-12-02": 4,
+        "2026-12-03": 2,
+        "2026-12-07": 1,
+        "2026-12-04": 3
+      },
+      "priority": "On November 30, start with the December free events guide and near-term public deadlines among the queued URLs. Record exact URL Inspection results before deciding whether to use an indexing request. Respect the reported daily quota."
+    }
   }
 }
