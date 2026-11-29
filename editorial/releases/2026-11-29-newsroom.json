@@ -2044,6 +2044,44 @@
           "National Aviary Camps"
         ]
       }
+    },
+    {
+      "slug": "pittsburgh-rad-pass-library-card-tickets-guide",
+      "url": "https://www.thepittsburghwire.com/news/pittsburgh-rad-pass-library-card-tickets-guide",
+      "status": "update_verified",
+      "search_console": {
+        "next_check": "2026-12-29",
+        "next_action": "Repeat the exact-page Web performance report for November 29–December 26 once the period is fully reported. Compare clicks, impressions, CTR and position. Use query rows to check what readers are finding.",
+        "performance_baseline": {
+          "source": "Direct Search Console Performance in Chrome",
+          "checked_at_utc": "2026-11-29 13:15:08 UTC",
+          "search_type": "Web",
+          "filter": "Exact canonical URL",
+          "start": "2026-10-31",
+          "end": "2026-11-27",
+          "clicks": 2,
+          "impressions": 291,
+          "ctr_percent": 0.7,
+          "average_position": 13,
+          "queries": [
+            {
+              "query": "rad pass pittsburgh",
+              "clicks": 0,
+              "impressions": 17
+            },
+            {
+              "query": "rad pass",
+              "clicks": 0,
+              "impressions": 14
+            },
+            {
+              "query": "library card pittsburgh",
+              "clicks": 0,
+              "impressions": 6
+            }
+          ]
+        }
+      }
     }
   ],
   "preflight": {
