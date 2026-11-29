@@ -2389,5 +2389,12 @@
     "november_30_public_participation_deadlines": 4,
     "verified_non_news_url": "https://www.thepittsburghwire.com/parks-sitemap.xml",
     "queue_script_commit": "affe04aef46b406698ba05bc70dd8f35cb6766a9"
+  },
+  "repeat_search_observation_audit": {
+    "checked_at_utc": "2026-11-29 11:38:22 UTC",
+    "tracked": 32,
+    "paired": 20,
+    "missing": 12,
+    "scope": "Unique exact slug and query pairs from both release ledgers. Paired counts exact matching observations in entry-level public_search_baseline or public_search_follow_up fields only. Other checkpoint notes may include relevant observations; capture or carry them into an entry when their query and location are verified."
   }
 }
