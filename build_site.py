@@ -49,7 +49,7 @@ NEWS_BEATS = {
     "arts-culture": (
         "Arts and Culture", "Pittsburgh Arts and Culture News",
         "Meet Pittsburgh’s artists and makers and follow local exhibitions, performances, festivals, and ways to take part.",
-        re.compile(r"(?:^|-)(?:arts-landing|handmade-arcade|courthouse-holiday-concerts|children[s]?-(?:museum|theater)|folk-festival|movie-theaters|museums-rainy-day|music-lessons|record-shops|rad-pass|cultural-district|concert-venue|arts-showcase|art-showcase|arts-2026|monster-pumpkins-festival|holiday-market)(?:-|$)"),
+        re.compile(r"(?:^|-)(?:arts-landing|handmade-arcade|courthouse-holiday-concerts|children[s]?-(?:museum|theater)|folk-festival|movie-theaters|museums-rainy-day|kamin-science-center|music-lessons|record-shops|rad-pass|cultural-district|concert-venue|arts-showcase|art-showcase|arts-2026|monster-pumpkins-festival|holiday-market)(?:-|$)"),
     ),
     "parks": (
         "Parks and Trails", "Pittsburgh Parks and Trails News",
