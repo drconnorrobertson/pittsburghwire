@@ -45,7 +45,8 @@ def due_assignments(releases, as_of, *, ledgers=None):
         for _, entry in by_story.values() if entry.get("speaker_signup")
     ]
     deadlines = sorted(
-        (when, entry["slug"], entry["speaker_signup"]["source"])
+        (when, entry["slug"], entry["speaker_signup"]["source"],
+         entry["speaker_signup"].get("label"))
         for when, entry in deadlines
         if as_of <= when.date() <= as_of + timedelta(days=1)
     )
@@ -78,9 +79,11 @@ def main():
         releases = Path(__file__).resolve().parents[1] / "editorial" / "releases"
     entries, benchmarks, deadlines, indexing_due = due_assignments(releases, args.as_of, ledgers=ledgers)
     if deadlines:
-        print("Speaker signup deadlines today and tomorrow (Eastern)")
-        for when, slug, source in deadlines:
+        print("Public participation deadlines today and tomorrow (Eastern)")
+        for when, slug, source, label in deadlines:
             print(f"{when.date()} {when.strftime('%I:%M %p').lstrip('0')} /news/{slug}")
+            if label:
+                print(label)
             print(source)
         print()
     print(f"{len(entries)} dated follow-ups due through {args.as_of}")
