@@ -647,7 +647,7 @@
       "slug": "brookline-festival-of-trees-lights-up-december-2026",
       "status": "published_verified",
       "follow_up_check_from": "2026-11-30",
-      "follow_up": "Verify the Brookline neighborhood link after deployment. Recheck DeBor Funeral Home lot availability during event week; the organizer currently recommends street spaces on Brookline Boulevard and Chelton Street. Remove the weekend callout after December 6.",
+      "follow_up": "Recheck DeBor Funeral Home lot availability during event week; the organizer currently recommends street spaces on Brookline Boulevard and Chelton Street. Remove the weekend callout after December 6.",
       "follow_up_sources": [
         "https://trees.godlovesbrookline.com/visit/",
         "https://trees.godlovesbrookline.com/",
@@ -662,7 +662,7 @@
         "next_check": "2026-12-02"
       },
       "release_commit": "5051ad4c9608f8b32b6e8f9346084725771e6ae8",
-      "live_verification": "Production article, news archive, both sitemaps, news RSS and weekend guide backlink verified. Neighborhood backlink is committed and deployment is pending.",
+      "live_verification": "Production article, news archive, both sitemaps, news RSS and weekend guide link verified. The Brookline neighborhood guide and article link to each other in production.",
       "weekend_link_commit": "40e41a3e0c718a1d69751f684f38a126d7837695",
       "neighborhood_link_commit": "3b8f963d8650760eb77d1b95d13e6fdde4d08b15"
     }
