@@ -124,7 +124,10 @@ def main():
     print(f"{len(entries)} dated follow-ups due through {args.as_of}")
     for entry in entries:
         section = entry.get("section", "news")
-        print(f"\n{entry['follow_up_check_from']} /{section}/{entry['slug']}")
+        label = f"/{section}/{entry['slug']}"
+        if entry.get("status") == "reporting_pending":
+            label = f"Unpublished lead ({entry['slug']})"
+        print(f"\n{entry['follow_up_check_from']} {label}")
         print(entry["follow_up"])
         for source in entry.get("follow_up_sources", []):
             print(source)
