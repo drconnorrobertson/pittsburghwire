@@ -1689,9 +1689,12 @@
       ],
       "live_verification": "Article application link, news and Arts and Culture archives, RSS and both public sitemaps verified.",
       "search_console": {
-        "status": "inspection pending",
+        "status": "unknown to Google",
         "next_check": "2026-12-04",
-        "public_query": "New Hazlett Theater Community Supported Art 2027 2028 application"
+        "public_query": "New Hazlett Theater Community Supported Art 2027 2028 application",
+        "checked_at_utc": "2026-11-29 12:00:04 UTC",
+        "referring_sitemaps_detected": false,
+        "source": "Direct Google Search Console URL Inspection"
       },
       "public_search_baseline": {
         "query": "New Hazlett Theater Community Supported Art 2027 2028 application",
@@ -1718,9 +1721,12 @@
       ],
       "live_verification": "Article application link, news and Arts and Culture archives, Millvale Borough guide, RSS and both public sitemaps verified.",
       "search_console": {
-        "status": "inspection pending",
+        "status": "unknown to Google",
         "next_check": "2026-12-04",
-        "public_query": "Millvale Music Festival 2027 applications deadlines"
+        "public_query": "Millvale Music Festival 2027 applications deadlines",
+        "checked_at_utc": "2026-11-29 12:00:04 UTC",
+        "referring_sitemaps_detected": false,
+        "source": "Direct Google Search Console URL Inspection"
       },
       "public_search_baseline": {
         "query": "Millvale Music Festival 2027 applications deadlines",
