@@ -75,6 +75,8 @@ def publish():
             details += '<p>Road work coverage: <a href="/news/campbells-run-road-construction-robinson-collier-closures">Campbells Run Road lane restrictions and business access</a>.</p>'
         if slug == "ross-township":
             details += '<p>Road work coverage: <a href="/news/jacks-run-bridge-ross-replacement-detour-november-2026">Jacks Run Road closure and bridge replacement detour</a>.</p>'
+        if slug in {"north-versailles-township", "east-pittsburgh-borough", "mckeesport", "port-vue-borough"}:
+            details += '<p>Road work coverage: <a href="/news/allegheny-county-overhead-sign-inspections-november-30-2026">November 30, 2026 Mon Valley sign inspections</a>.</p>'
         if slug == "carnegie-borough":
             details += '<p>Transit coverage: <a href="/news/carnegie-station-prt-public-meeting-december-1-2026">PRT’s Carnegie Station and park-and-ride plans</a>.</p>'
         if slug in {
