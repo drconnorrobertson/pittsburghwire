@@ -327,6 +327,11 @@
       "source_check": {
         "checked_at": "2026-11-29 06:26:04 UTC",
         "summary": "The county’s combined event page says online registration is coming soon for both parks. The individual event pages say open-skate tickets will become available later and can also be purchased at the door."
+      },
+      "service_guide": {
+        "url": "https://www.thepittsburghwire.com/best/things-to-do/this-weekend/",
+        "refresh_after": "2026-12-07",
+        "refresh_instruction": "Remove the December 6 North Park skate paragraph after the event and retitle the skating section for December 13. Keep the South Park listing through its own event date."
       }
     }
   ],
