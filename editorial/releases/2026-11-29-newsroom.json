@@ -5047,6 +5047,14 @@
         }
       ],
       "missing_fragment_targets": 0
+    },
+    "live_json_ld_syntax_check": {
+      "checked_at": "2026-11-29 17:00:38 UTC",
+      "urls_checked": 306,
+      "with_parseable_json_ld": 293,
+      "without_json_ld": 13,
+      "malformed_or_unreadable": 0,
+      "note": "This is a JSON syntax check. It does not establish schema eligibility for enhanced results."
     }
   },
   "snow_angels_expansion": {
