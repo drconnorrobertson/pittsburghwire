@@ -49,7 +49,7 @@ NEWS_BEATS = {
     "arts-culture": (
         "Arts and Culture", "Pittsburgh Arts and Culture News",
         "Meet Pittsburgh’s artists and makers and follow local exhibitions, performances, festivals, and ways to take part.",
-        re.compile(r"(?:^|-)(?:arts-landing|handmade-arcade|courthouse-holiday-concerts|children[s]?-(?:museum|theater)|folk-festival|movie-theaters|museums-rainy-day|kamin-science-center|music-lessons|record-shops|rad-pass|cultural-district|concert-venue|arts-showcase|art-showcase|arts-2026|monster-pumpkins-festival|holiday-market)(?:-|$)"),
+        re.compile(r"(?:^|-)(?:arts-landing|handmade-arcade|courthouse-holiday-concerts|children[s]?-(?:museum|theater)|folk-festival|movie-theaters|museums-rainy-day|kamin-science-center|music-lessons|record-shops|rad-pass|cultural-district|concert-venue|arts-showcase|art-showcase|i-voted-sticker-contest|arts-2026|monster-pumpkins-festival|holiday-market)(?:-|$)"),
     ),
     "parks": (
         "Parks and Trails", "Pittsburgh Parks and Trails News",
@@ -64,7 +64,7 @@ NEWS_BEATS = {
     "schools": (
         "Schools", "Pittsburgh Schools and Education News",
         "Follow Pittsburgh Public Schools budgets, school changes, enrollment deadlines, and district calendars.",
-        re.compile(r"(?:^|-)(?:public-schools|school-board|school-district|courthouse-holiday-concerts)(?:-|$)"),
+        re.compile(r"(?:^|-)(?:public-schools|school-board|school-district|i-voted-sticker-contest|courthouse-holiday-concerts)(?:-|$)"),
     ),
     "government": (
         "Local Government", "Pittsburgh and Allegheny County Government News",
