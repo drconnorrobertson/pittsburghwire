@@ -4545,10 +4545,20 @@
         "indexnow_http_status": 200,
         "brave_direct_confirmed": false,
         "brave_status": "Canonical URLs confirmed in live sitemap. Brave submission pending human verification."
+      },
+      {
+        "date": "2026-11-29",
+        "urls": [
+          "https://www.thepittsburghwire.com/news/penn-hills-2027-budget-hearings-property-tax-november-december-2026",
+          "https://www.thepittsburghwire.com/news/west-north-avenue-hybrid-parking-pittsburgh-december-2026"
+        ],
+        "indexnow_http_status": 200,
+        "brave_direct_confirmed": false,
+        "brave_status": "Canonical URLs confirmed in live sitemap. Brave submission pending human verification."
       }
     ],
     "reconciliation": {
-      "checked_at": "2026-11-29 18:10:24 UTC",
+      "checked_at": "2026-11-29 18:13:23 UTC",
       "indexnow_accepted_canonical_urls": 180,
       "brave_canonical_urls_with_direct_receipt": 17,
       "brave_urls_without_any_direct_receipt": 163,
@@ -5142,6 +5152,20 @@
         "commit": "af17e7d5aaba0b7a708d51226dcbb38221c2a380",
         "status": "live_verified_editorial_review",
         "scope": "Verified official proposal, curb boundaries, visitor permits and current action status."
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/news/penn-hills-2027-budget-hearings-property-tax-november-december-2026",
+        "visible_main_words": 2132,
+        "commit": "a8ffeb783d4f966acd445d4a30968a36072ad2ec",
+        "status": "live_verified_editorial_review",
+        "scope": "Verified hearing schedule and draft municipal millage, fees and fund figures."
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/news/west-north-avenue-hybrid-parking-pittsburgh-december-2026",
+        "visible_main_words": 2091,
+        "commit": "fc9c892794871eac22b2705edad8a2df1f4f9913",
+        "status": "live_verified_editorial_review",
+        "scope": "Verified proposal limits and status, visitor parking and local access."
       }
     ],
     "historical_release_sample": {
@@ -5219,11 +5243,11 @@
       }
     ],
     "current_snapshot": {
-      "checked_at": "2026-11-29 18:10:24 UTC",
+      "checked_at": "2026-11-29 18:13:23 UTC",
       "unique_urls_measured": 308,
-      "below_minimum": 229,
+      "below_minimum": 227,
       "pass_word_count_only": 0,
-      "live_verified_after_editorial_review_or_expansion": 79,
+      "live_verified_after_editorial_review_or_expansion": 81,
       "neighborhood_overview_words": {
         "north-side": 2126,
         "regent-square": 2053,
