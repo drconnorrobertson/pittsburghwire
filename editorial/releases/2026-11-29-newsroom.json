@@ -1814,7 +1814,7 @@
     },
     {
       "slug": "one-day-walk-to-remember-schenley-plaza-pittsburgh-2026",
-      "status": "published_pending_verification",
+      "status": "published_verified",
       "follow_up_check_from": "2026-12-03",
       "follow_up": "Check the organizer for day-of updates before December 5 and for a recap after the walk. Update verified route, accessibility or registration details if the organizer makes them public.",
       "follow_up_sources": [
@@ -1832,7 +1832,8 @@
         "status": "inspection pending",
         "next_check": "2026-12-04",
         "public_query": "One Day Walk to Remember Schenley Plaza December 5 Pittsburgh"
-      }
+      },
+      "live_verification": "Article and registration and application links verified in production, along with discovery in Oakland, the news archive, Resident Resources, RSS and both sitemaps."
     }
   ],
   "preflight": {
