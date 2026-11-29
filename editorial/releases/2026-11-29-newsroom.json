@@ -794,7 +794,12 @@
         "next_check": "2026-12-03",
         "public_query": "Pittsburgh free youth volleyball West Penn winter 2027"
       },
-      "live_verification": "Production article, archive, both sitemaps and RSS returned HTTP 200 and contained the story slug. Article includes the city-verified address and Sunday access guidance, and Parks and Trails links to the guide."
+      "live_verification": "Production article, archive, both sitemaps and RSS returned HTTP 200 and contained the story slug. Article includes the city-verified address and Sunday access guidance, and Parks and Trails links to the guide.",
+      "application_deadline": {
+        "deadline": "2026-12-27T12:00:00-05:00",
+        "label": "CitiSports West Penn youth volleyball registration",
+        "source": "https://www.pittsburghpa.gov/Recreation-Events/CitiParks/CitiSports/Volleyball"
+      }
     },
     {
       "slug": "pittsburgh-citisports-winter-futsal-registration-2027",
@@ -811,6 +816,11 @@
         "status": "inspection pending",
         "next_check": "2026-12-03",
         "public_query": "CitiSports Pittsburgh winter futsal 2027 registration"
+      },
+      "application_deadline": {
+        "deadline": "2026-12-14T18:00:00-05:00",
+        "label": "CitiSports winter futsal team registration",
+        "source": "https://www.pittsburghpa.gov/Recreation-Events/CitiParks/CitiSports/Futsal"
       }
     },
     {
