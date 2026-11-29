@@ -1415,6 +1415,13 @@
         "canonical_url": "https://www.thepittsburghwire.com/news/lewis-park-hazelwood-two-public-art-calls-2026",
         "public_query": "Lewis Park Hazelwood public art call for artists",
         "measurement": "Inspect the exact URL in direct Google Search Console in Chrome. Record exact-page Web clicks and impressions separately from a desktop Google results observation for the fixed query."
+      },
+      "public_search_baseline": {
+        "date": "2026-11-29",
+        "query": "Lewis Park Hazelwood public art call for artists",
+        "method": "Signed-out desktop Google in the in-app browser, pws=0",
+        "pittsburgh_wire_on_observed_first_page": false,
+        "observed": "Procurement listings dominated the observed first page."
       }
     },
     {
@@ -1439,6 +1446,13 @@
         "canonical_url": "https://www.thepittsburghwire.com/news/manchester-percent-for-art-call-for-artists-2026",
         "public_query": "Manchester Pittsburgh Percent for Art call for artists",
         "measurement": "Inspect the exact URL in direct Google Search Console in Chrome. Record exact-page Web clicks and impressions separately from a desktop Google results observation for the fixed query."
+      },
+      "public_search_baseline": {
+        "date": "2026-11-29",
+        "query": "Manchester Pittsburgh Percent for Art call for artists",
+        "method": "Signed-out desktop Google in the in-app browser, pws=0",
+        "pittsburgh_wire_on_observed_first_page": false,
+        "observed": "Engage PGH and procurement listings appeared on the observed first page."
       }
     },
     {
