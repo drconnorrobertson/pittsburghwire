@@ -1113,7 +1113,7 @@
         "timing": "Prepublication baseline, November 29"
       },
       "follow_up_check_from": "2026-12-03",
-      "follow_up": "Verify the first weekend schedules and update the roundup if organizers change details. After the December 20 KidsPlay weekend, keep the roundup available and highlight the two Downtown displays that continue into January. After January 10, remove its seasonal callout from the evergreen weekend guide.",
+      "follow_up": "Verify first-weekend plans against the Brookline and South Side organizers. After this check, advance follow_up_check_from to December 21 and clear any completion date so the newsroom rechecks and highlights the two Downtown displays that continue into January.",
       "follow_up_sources": [
         "https://trees.godlovesbrookline.com/visit/",
         "https://www.carsonstreetpgh.com/events",
@@ -1124,6 +1124,11 @@
         "checked_on": "2026-11-29",
         "section_archive": "/news/neighborhoods/",
         "linked_guide": "/best/things-to-do/this-weekend/"
+      },
+      "service_guide": {
+        "url": "https://www.thepittsburghwire.com/best/things-to-do/this-weekend/",
+        "refresh_after": "2027-01-11",
+        "refresh_instruction": "Remove the dated December 2026 roundup callout from the evergreen weekend guide after Winter Glow ends. Keep the December roundup in the news archive."
       }
     }
   ],
