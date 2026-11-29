@@ -1947,6 +1947,19 @@
       "indexing_preflight": {
         "canonical_url": "https://www.thepittsburghwire.com/news/tree-pittsburgh-squirrel-hill-pruning-workshop-december-12-2026",
         "canonical_matches": true
+      },
+      "public_search_baseline": {
+        "checked_at_utc": "2026-11-29 05:18:35 UTC",
+        "query": "Tree Pittsburgh Squirrel Hill pruning workshop December 12 2026",
+        "surface": "Google desktop web results, pws=0",
+        "footer_location": "16066, Cranberry Township, PA",
+        "wire_article_on_first_page": false,
+        "observed_results": [
+          "Tree Pittsburgh workshop listing",
+          "Mobilize tree care event",
+          "Tree Pittsburgh event archives",
+          "Tree Pittsburgh social posts"
+        ]
       }
     }
   ],
