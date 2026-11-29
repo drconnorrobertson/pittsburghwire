@@ -4603,14 +4603,24 @@
         "indexnow_http_status": 200,
         "brave_direct_confirmed": false,
         "brave_status": "Canonical URLs confirmed in live sitemap. Brave submission pending human verification."
+      },
+      {
+        "date": "2026-11-29",
+        "urls": [
+          "https://www.thepittsburghwire.com/news/allegheny-county-courthouse-holiday-concerts-pittsburgh-2026",
+          "https://www.thepittsburghwire.com/news/eagles-landing-riverfront-park-baldwin-borough-opens"
+        ],
+        "indexnow_http_status": 200,
+        "brave_direct_confirmed": false,
+        "brave_status": "Canonical URLs confirmed in live sitemap. Brave submission pending human verification."
       }
     ],
     "reconciliation": {
-      "checked_at": "2026-11-29 18:30:57 UTC",
+      "checked_at": "2026-11-29 18:33:55 UTC",
       "indexnow_accepted_canonical_urls": 180,
       "brave_canonical_urls_with_direct_receipt": 17,
       "brave_urls_without_any_direct_receipt": 163,
-      "brave_urls_awaiting_direct_receipt_including_revisions": 171,
+      "brave_urls_awaiting_direct_receipt_including_revisions": 172,
       "live_main_sitemap_urls": 179,
       "live_parks_sitemap_only_urls": [
         "https://www.thepittsburghwire.com/parks/"
@@ -5270,6 +5280,20 @@
         "commit": "45179e52ac76e2e5e262469bcda23da11081c2e3",
         "status": "live_verified_editorial_review",
         "scope": "Verified county date, registration, location and participation details; start time remains unconfirmed."
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/news/allegheny-county-courthouse-holiday-concerts-pittsburgh-2026",
+        "visible_main_words": 2114,
+        "commit": "37fcc1848ae8243e9ae217be86dbbb8b4896dd2a",
+        "status": "live_verified_editorial_review",
+        "scope": "Verified county performance lineup, livestream, access and gift collection details."
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/news/eagles-landing-riverfront-park-baldwin-borough-opens",
+        "visible_main_words": 2110,
+        "commit": "396a3f8ee9f361530199b8c1929778c503ee7191",
+        "status": "live_verified_editorial_review",
+        "scope": "Verified Phase 1 amenities, approach guidance and grant scope."
       }
     ],
     "historical_release_sample": {
@@ -5347,11 +5371,11 @@
       }
     ],
     "current_snapshot": {
-      "checked_at": "2026-11-29 18:30:57 UTC",
+      "checked_at": "2026-11-29 18:33:55 UTC",
       "unique_urls_measured": 309,
-      "below_minimum": 220,
+      "below_minimum": 218,
       "pass_word_count_only": 0,
-      "live_verified_after_editorial_review_or_expansion": 89,
+      "live_verified_after_editorial_review_or_expansion": 91,
       "neighborhood_overview_words": {
         "north-side": 2126,
         "regent-square": 2053,
