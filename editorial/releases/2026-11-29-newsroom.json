@@ -2616,5 +2616,21 @@
       ],
       "scope": "Counts exact query observations in story fields and inline benchmark baselines that the updated queue displays."
     }
+  },
+  "sitewide_indexing_baseline": {
+    "checked_at_utc": "2026-11-29 12:03:41 UTC",
+    "source": "Direct Google Search Console, Page indexing, All known pages",
+    "report_last_update": "2026-11-22",
+    "indexed_displayed": "4.11K",
+    "not_indexed_displayed": "1.19K",
+    "reasons": {
+      "alternate_with_proper_canonical": 509,
+      "noindex": 315,
+      "not_found": 31,
+      "redirect": 5,
+      "discovered_not_indexed": 166,
+      "crawled_not_indexed": 164
+    },
+    "interpretation": "The 330 discovered or crawled but unindexed URLs are the priority for sampling against current canonical coverage. The all-known report includes legacy and alternate URL forms, and its update predates the November 28–29 release. Recheck by sitemap and URL type before treating these counts as failures of current news coverage."
   }
 }
