@@ -4575,10 +4575,20 @@
         "indexnow_http_status": 200,
         "brave_direct_confirmed": false,
         "brave_status": "Canonical URLs confirmed in live sitemap. Brave submission pending human verification."
+      },
+      {
+        "date": "2026-11-29",
+        "urls": [
+          "https://www.thepittsburghwire.com/news/allegheny-county-air-permits-blawnox-fox-chapel-december-2026",
+          "https://www.thepittsburghwire.com/news/oliver-miller-homestead-south-park-county-council-december-2026"
+        ],
+        "indexnow_http_status": 200,
+        "brave_direct_confirmed": false,
+        "brave_status": "Canonical URLs confirmed in live sitemap. Brave submission pending human verification."
       }
     ],
     "reconciliation": {
-      "checked_at": "2026-11-29 18:21:13 UTC",
+      "checked_at": "2026-11-29 18:25:48 UTC",
       "indexnow_accepted_canonical_urls": 180,
       "brave_canonical_urls_with_direct_receipt": 17,
       "brave_urls_without_any_direct_receipt": 163,
@@ -5214,6 +5224,20 @@
         "commit": "dc6bcbc9ca30830c125234b5e8f73b2e805f8f9e",
         "status": "live_verified_editorial_review",
         "scope": "Verified 380 adopted block and lot pairs; clarified transfer and parcel record process."
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/news/allegheny-county-air-permits-blawnox-fox-chapel-december-2026",
+        "visible_main_words": 2153,
+        "commit": "5797d70b25ac37a3827a07b091488497010705b6",
+        "status": "live_verified_editorial_review",
+        "scope": "Verified six drafts and separate deadlines for registration, accessibility requests and written comments."
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/news/oliver-miller-homestead-south-park-county-council-december-2026",
+        "visible_main_words": 2099,
+        "commit": "7f949758b74ae6d6eac9511d452d4d7ee2f15984",
+        "status": "live_verified_editorial_review",
+        "scope": "Verified proposed term, season closure, operator GPS address and visitor resources."
       }
     ],
     "historical_release_sample": {
@@ -5291,11 +5315,11 @@
       }
     ],
     "current_snapshot": {
-      "checked_at": "2026-11-29 18:21:13 UTC",
+      "checked_at": "2026-11-29 18:25:48 UTC",
       "unique_urls_measured": 309,
-      "below_minimum": 224,
+      "below_minimum": 222,
       "pass_word_count_only": 0,
-      "live_verified_after_editorial_review_or_expansion": 85,
+      "live_verified_after_editorial_review_or_expansion": 87,
       "neighborhood_overview_words": {
         "north-side": 2126,
         "regent-square": 2053,
