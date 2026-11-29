@@ -11,7 +11,7 @@ from xml.sax.saxutils import escape
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
 from build_site import (
-    SITE, NEWS_BEATS,
+    SITE, NEWS_BEATS, CATEGORIES,
     build_category_pages, build_news_index, build_news_sitemap, scan_articles,
     update_homepage,
 )
@@ -145,3 +145,12 @@ archive_html = archive_html.replace(
     1,
 )
 archive.write_text(archive_html, encoding="utf-8")
+
+for slug in (*CATEGORIES.values(), *NEWS_BEATS):
+    section_archive = ROOT / "news" / slug / "index.html"
+    section_html = section_archive.read_text(encoding="utf-8")
+    if 'href="/news-rss.xml"' not in section_html.split("</head>", 1)[0]:
+        section_archive.write_text(
+            section_html.replace("</head>", feed_discovery + "</head>", 1),
+            encoding="utf-8",
+        )
