@@ -190,7 +190,7 @@
         166,
         167
       ],
-      "follow_up": "Check Pittsburgh Public Schools’ December 9 hearing and expected December 23 legislative vote. Use district records to compare adopted spending, revenues and fund balance with the preliminary budget. On December 2, check whether the public hearing signup form has opened for the December 9 budget hearing. Verify the hearing-specific cutoff, location and participation instructions before reporting them. Track the December 7 Budget & Finance meeting separately.",
+      "follow_up": "Check Pittsburgh Public Schools’ December 9 hearing and expected December 23 legislative vote. Use district records to compare adopted spending, revenues and fund balance with the preliminary budget. On December 2, check whether the public hearing signup form has opened for the December 9 budget hearing. Verify the hearing-specific cutoff, location and participation instructions before reporting them. Track the December 7 Budget & Finance meeting separately. Compare the final unassigned balance with the preliminary $2.05 million and the district’s $37 million policy threshold. The preliminary book puts the gap at about $34.95 million. Keep this reserve comparison distinct from the annual operating deficit.",
       "follow_up_check_from": "2026-12-02",
       "follow_up_sources": [
         "https://www.pghschools.org/budget",
@@ -204,7 +204,9 @@
         "operating_deficit": 13852433,
         "unassigned_fund_balance": 2047927,
         "mills_2026_and_proposed_2027": 10.457,
-        "note": "The book’s overview says decrease, but its table shows 10.457 in both years and the district announcement says unchanged. Verify the adopted levy."
+        "note": "The book’s overview says decrease, but its table shows 10.457 in both years and the district announcement says unchanged. Verify the adopted levy.",
+        "minimum_unassigned_balance_policy": 37000036,
+        "projected_gap_to_policy": 34952108
       }
     },
     {
