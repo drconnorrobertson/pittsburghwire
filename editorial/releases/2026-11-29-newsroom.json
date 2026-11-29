@@ -1621,5 +1621,42 @@
       "links_with_existing_fragment_target": 22,
       "scope": "Article-body links to the public site. The destination HTML contained the named ID or anchor."
     }
+  },
+  "pre_release_news_weekly_comparison": {
+    "checked_at": "2026-11-29 09:03:31 UTC",
+    "source": "Google Search Console Web, page URL contains /news/.",
+    "recent": {
+      "from": "2026-11-21",
+      "to": "2026-11-27",
+      "clicks": 332,
+      "impressions_displayed": "43.3K",
+      "ctr_percent": 0.8,
+      "average_position": 8.9
+    },
+    "previous": {
+      "from": "2026-11-14",
+      "to": "2026-11-20",
+      "clicks": 652,
+      "impressions_displayed": "55.2K",
+      "ctr_percent": 1.2,
+      "average_position": 9
+    },
+    "page_examples": [
+      {
+        "slug": "opal-grand-buffet-waterfront-homestead-pittsburgh",
+        "recent_clicks": 38,
+        "previous_clicks": 309,
+        "recent_impressions": 4753,
+        "previous_impressions": 21446
+      },
+      {
+        "slug": "pittsburgh-airport-pickup-free-wait-lot-guide",
+        "recent_clicks": 67,
+        "previous_clicks": 24,
+        "recent_impressions": 1458,
+        "previous_impressions": 829
+      }
+    ],
+    "scope": "Both date ranges precede the November 28–29 release. Holiday demand, individual stories and aggregate shifts may differ. Repeat equal windows and keep the full 28-day post-release comparison."
   }
 }
