@@ -4516,10 +4516,19 @@
         "indexnow_http_status": 200,
         "brave_direct_confirmed": false,
         "brave_status": "Canonical URLs confirmed in live sitemap. Brave submission pending human verification."
+      },
+      {
+        "date": "2026-11-29",
+        "urls": [
+          "https://www.thepittsburghwire.com/news/east-liberty-transit-district-phase-three-penn-shady"
+        ],
+        "indexnow_http_status": 200,
+        "brave_direct_confirmed": false,
+        "brave_status": "Canonical URLs confirmed in live sitemap. Brave submission pending human verification."
       }
     ],
     "reconciliation": {
-      "checked_at": "2026-11-29 18:01:33 UTC",
+      "checked_at": "2026-11-29 18:02:49 UTC",
       "indexnow_accepted_canonical_urls": 180,
       "brave_canonical_urls_with_direct_receipt": 17,
       "brave_urls_without_any_direct_receipt": 163,
@@ -5078,6 +5087,13 @@
         "commit": "4c9ac7d72b9179a1eb047574319c0d91e599b38c",
         "status": "live_verified_editorial_review",
         "scope": "Verified final Council action, phase boundaries, funding and current access resources."
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/news/east-liberty-transit-district-phase-three-penn-shady",
+        "visible_main_words": 2152,
+        "commit": "9a7b4c396c1f0c2e4f7df36bc69423ab534a3cb6",
+        "status": "live_verified_editorial_review",
+        "scope": "Verified pending status, financing projections, proposed crossings and signals and source records."
       }
     ],
     "historical_release_sample": {
@@ -5155,11 +5171,11 @@
       }
     ],
     "current_snapshot": {
-      "checked_at": "2026-11-29 18:01:33 UTC",
+      "checked_at": "2026-11-29 18:02:49 UTC",
       "unique_urls_measured": 307,
-      "below_minimum": 233,
+      "below_minimum": 232,
       "pass_word_count_only": 0,
-      "live_verified_after_editorial_review_or_expansion": 74,
+      "live_verified_after_editorial_review_or_expansion": 75,
       "neighborhood_overview_words": {
         "north-side": 2126,
         "regent-square": 2053,
