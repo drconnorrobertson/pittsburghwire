@@ -611,6 +611,19 @@
         "public_query": "First Night Pittsburgh 2027 New Year's Eve"
       },
       "live_verification": "Article, Arts & Culture archive, general sitemap, news sitemap and advertised news RSS feed each returned HTTP 200 and contained the story slug."
+    },
+    {
+      "slug": "pittsburgh-library-digital-reading-audiobooks",
+      "status": "refresh_candidate",
+      "follow_up_check_from": "2026-12-10",
+      "follow_up": "Verify the English Carnegie Library holiday schedule and current remote borrowing instructions. Add a short holiday FAQ to the existing digital reading guide if those details remain current. Link to the library’s calendar for in-person activities and verify event times separately.",
+      "follow_up_sources": [
+        "https://sw.carnegielibrary.org/about/holiday-closure-schedule/",
+        "https://www.carnegielibrary.org/about/holiday-closure-schedule/"
+      ],
+      "source_check": {
+        "summary": "The live sitemap already includes a digital reading and audiobooks guide, a RAD Pass guide, and a meeting-room guide. The library’s Swahili holiday schedule lists December 24 and 25 and January 1 closures and a 5 p.m. closing on December 31. Direct December event listings were not verified."
+      }
     }
   ],
   "preflight": {
