@@ -1306,6 +1306,22 @@
         "indexing_request": "Daily quota exceeded; request not accepted",
         "referring_sitemaps_detected": false
       }
+    },
+    {
+      "slug": "pittsburgh-zoo-donation-day-december-2026",
+      "status": "published",
+      "release_commit": "1e6459e1dc7273078718325dac7a3524597b6d6b",
+      "sources": [
+        "https://www.pittsburghzoo.org/event/donation-day/",
+        "https://pittsburghfoodbank.org/community-events/2026-12-30/"
+      ],
+      "follow_up_check_from": "2026-12-28",
+      "follow_up": "Recheck hours, collection instructions, and any weather rescheduling before the drive.",
+      "search_console": {
+        "status": "inspection pending",
+        "next_check": "2026-12-02",
+        "public_query": "Pittsburgh Zoo Donation Day December 30 2026"
+      }
     }
   ],
   "preflight": {
