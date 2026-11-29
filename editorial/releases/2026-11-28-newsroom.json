@@ -1531,7 +1531,7 @@
     },
     {
       "slug": "pittsburgh-pgh2050-comprehensive-plan-public-comment",
-      "status": "published",
+      "status": "published_verified",
       "follow_up_check_from": "2026-12-01",
       "follow_up": "Confirm changes at the December 1 land-use briefing. On December 7, verify the draft and public comment form are live, confirm the February 7 deadline and check office hours. Track December 15 and January 12 briefings and later hearing and adoption separately.",
       "follow_up_sources": [
@@ -1543,6 +1543,16 @@
         "status": "inspection pending",
         "next_check": "2026-12-03",
         "public_query": "Pittsburgh PGH2050 comprehensive plan public comment December 2026"
+      },
+      "live_verification": "Canonical article, development archive, RSS and both sitemaps verified.",
+      "indexing_preflight": {
+        "canonical_url": "https://www.thepittsburghwire.com/news/pittsburgh-pgh2050-comprehensive-plan-public-comment",
+        "canonical_matches": true,
+        "listed_in": [
+          "main sitemap",
+          "news sitemap",
+          "news RSS"
+        ]
       }
     }
   ],
