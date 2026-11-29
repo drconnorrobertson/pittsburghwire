@@ -92,6 +92,7 @@ def publish():
             details += '<p>Road work coverage: <a href="/news/pittsburgh-i279-i579-lane-restrictions-november-30-december-4-2026#edgewood-avenue">Edgewood Avenue lane restrictions and PennDOT’s schedule</a>.</p>'
         if slug == "carnegie-borough":
             details += '<p>Transit coverage: <a href="/news/carnegie-station-prt-public-meeting-december-1-2026">PRT’s Carnegie Station and park-and-ride plans</a>.</p>'
+            details += '<p>For programs at Andrew Carnegie Free Library &amp; Music Hall, see its <a href="https://acfree.librarycalendar.com/events/upcoming">current library calendar</a>. Pittsburgh Wire’s <a href="/news/carnegie-celebrates-the-season-library-december-2026">December 2026 library coverage</a> includes Carlynton student art and music on December 3 and the family celebration on December 5.</p>'
         if slug in {
             "blawnox-borough", "fox-chapel-borough", "jefferson-hills-borough",
             "monroeville-municipality", "north-fayette-township",
