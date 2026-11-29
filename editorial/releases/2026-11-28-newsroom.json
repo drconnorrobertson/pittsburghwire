@@ -1240,8 +1240,10 @@
       "status": "published_verified",
       "live_verification": "Production headline, archive, RSS and both sitemaps verified.",
       "search_console": {
-        "status": "Not yet inspected",
-        "next_check": "2026-11-30"
+        "status": "unknown to Google",
+        "next_check": "2026-11-30",
+        "referring_sitemaps_detected": false,
+        "checked_at": "2026-11-29 01:29:58 UTC"
       },
       "follow_up_check_from": "2026-12-02",
       "follow_up": "Check whether the assessment committee advances, holds or amends ordinance 13892-26. Verify any change to proposed reassessment year, tax roll or notice schedule in the legislative text before reporting it.",
@@ -1255,8 +1257,10 @@
       "status": "published_verified",
       "live_verification": "Headline, archive, RSS and both sitemaps verified in production.",
       "search_console": {
-        "status": "Not yet inspected",
-        "next_check": "2026-11-30"
+        "status": "unknown to Google",
+        "next_check": "2026-11-30",
+        "referring_sitemaps_detected": false,
+        "checked_at": "2026-11-29 01:29:58 UTC"
       },
       "follow_up_check_from": "2026-12-14",
       "follow_up": "Check for county updates to the registration form and submission instructions or clarifications for existing owners and entity-owned property.",
@@ -1281,8 +1285,10 @@
       "status": "published_verified",
       "live_verification": "Article with employer threshold, archive, RSS, and both sitemaps verified.",
       "search_console": {
-        "status": "Not yet inspected",
-        "next_check": "2026-11-30"
+        "status": "unknown to Google",
+        "next_check": "2026-11-30",
+        "referring_sitemaps_detected": false,
+        "checked_at": "2026-11-29 01:29:58 UTC"
       },
       "follow_up_check_from": "2027-03-15",
       "follow_up": "Check for Health Department implementation guidance, a confirmed effective date, employer implementation deadlines, and claim or complaint instructions.",
