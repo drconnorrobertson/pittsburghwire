@@ -1408,7 +1408,14 @@
         "summary": "OpenGov showed a security verification screen in the alternate browser. Listings disagree between December 14 (CivicIQ, RFP-239) and December 21 (Pennsylvania Bids, differently titled Lewis Park call). Confirm whether these are separate procurements or a revised deadline before publishing either date."
       },
       "release_commit": "73934b8c4c1e0e29eb455878f7b84f1fab1f2d02",
-      "live_verification": "Article, news archive, news sitemap and reciprocal Hazelwood guide links verified."
+      "live_verification": "Article, news archive, news sitemap and reciprocal Hazelwood guide links verified.",
+      "search_console": {
+        "status": "inspection pending",
+        "next_check": "2026-12-02",
+        "canonical_url": "https://www.thepittsburghwire.com/news/lewis-park-hazelwood-two-public-art-calls-2026",
+        "public_query": "Lewis Park Hazelwood public art call for artists",
+        "measurement": "Inspect the exact URL in direct Google Search Console in Chrome. Record exact-page Web clicks and impressions separately from a desktop Google results observation for the fixed query."
+      }
     },
     {
       "slug": "manchester-percent-for-art-call-for-artists-2026",
@@ -1425,7 +1432,14 @@
         "summary": "Chrome could not open a tab because local storage is full. Public listings agree on December 21 for RFP-241, but the official application requirements and amendments remain unverified."
       },
       "release_commit": "419a8e6a7b1f767b0cf445a7e85ef7695400c945",
-      "live_verification": "Article, news archive, news sitemap and RSS verified after duplicate body fix (4ba27de)."
+      "live_verification": "Article, news archive, news sitemap and RSS verified after duplicate body fix (4ba27de).",
+      "search_console": {
+        "status": "inspection pending",
+        "next_check": "2026-12-02",
+        "canonical_url": "https://www.thepittsburghwire.com/news/manchester-percent-for-art-call-for-artists-2026",
+        "public_query": "Manchester Pittsburgh Percent for Art call for artists",
+        "measurement": "Inspect the exact URL in direct Google Search Console in Chrome. Record exact-page Web clicks and impressions separately from a desktop Google results observation for the fixed query."
+      }
     },
     {
       "slug": "beechview-percent-for-art",
