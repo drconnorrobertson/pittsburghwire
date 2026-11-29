@@ -727,12 +727,14 @@
     {
       "slug": "prt-bus-on-time-performance-2026-pittsburgh",
       "status": "published_verified",
-      "follow_up": "When PRT publishes comparable route data, recheck the 61C, 61B and 71B against their fiscal 2026 baseline. Record which University Line segments were operating during the comparison period and check agency guidance before attributing changes.",
+      "follow_up": "When PRT publishes comparable route data, recheck the 61C, 61B and 71B against their fiscal 2026 baseline. Record which University Line segments were operating during the comparison period and check agency guidance before attributing changes. Check the public performance scorecard in December for newer route-level data. For the 28X, 74 and 71C, verify whether PRT publishes a comparable out-of-service measure and check for a garage staffing update. Keep missed service distinct from on-time arrivals. Fiscal 2026 included both staffing and equipment failures; do not compare it directly with earlier staffing-only totals. If comparable data have not appeared, recheck January 4.",
       "follow_up_sources": [
         "https://rideprt.org/globalassets/documents/reports-and-audits/2026-annual-service-report2.pdf",
-        "https://www.rideprt.org/detours"
+        "https://www.rideprt.org/detours",
+        "https://rideprt.org/globalassets/documents/reports-and-audits/2026-annual-service-report2.pdf#page=12",
+        "https://www.rideprt.org/inside-Pittsburgh-Regional-Transit/transparency/performance-metrics-and-system-data/"
       ],
-      "follow_up_check_from": "2027-01-04"
+      "follow_up_check_from": "2026-12-14"
     },
     {
       "slug": "new-granada-centre-avenue-county-tax-abatement",
