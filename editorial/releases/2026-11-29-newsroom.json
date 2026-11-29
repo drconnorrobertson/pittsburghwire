@@ -844,7 +844,13 @@
         "https://www.pghschools.org/calendar",
         "https://content.govdelivery.com/bulletins/gd/PAPITT-42a89c5",
         "https://www.pittsburghpa.gov/Recreation-Events/CitiParks/Recreation-Centers/Magee-Recreation-Center"
-      ]
+      ],
+      "family_outing_update": {
+        "commit": "4437e1cf3aed833b283236dc18805022e7b10159",
+        "status": "published_verified",
+        "source": "https://www.trustarts.org/exhibit/32784/highmark-winter-glow",
+        "live_verification": "New free holiday lights section appeared on the public school break guide. The linked Arts Landing visitor guide returned HTTP 200."
+      }
     },
     {
       "slug": "pittsburgh-repair-cafe-construction-junction-december-2026",
