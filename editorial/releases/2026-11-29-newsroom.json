@@ -4085,6 +4085,15 @@
         "indexnow_http_status": 200,
         "brave_direct_confirmed": false,
         "brave_status": "Pending human verification."
+      },
+      {
+        "date": "2026-11-29",
+        "urls": [
+          "https://www.thepittsburghwire.com/news/pittsburgh-housing-opportunity-fund-2027-december-meeting"
+        ],
+        "indexnow_http_status": 200,
+        "brave_direct_confirmed": false,
+        "brave_status": "Canonical URL confirmed in live sitemap. Brave submission pending human verification."
       }
     ],
     "reconciliation": {
@@ -4227,6 +4236,13 @@
         "commit": "d92e73809ff166b0a7fd17755b2c143ce5255948",
         "status": "live_verified_editorial_review",
         "scope": "Confirmed official meeting and four measures. Added public comment examples, vote and adopted document tracking, and proposed levy calculation."
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/news/pittsburgh-housing-opportunity-fund-2027-december-meeting",
+        "visible_main_words": 2040,
+        "commit": "903e93035539d493f0c2d430f6effadcc1969645",
+        "status": "live_verified_editorial_review",
+        "scope": "Checked official agenda, short-term renter assistance, legal and tangled-title referrals, closure of the repair grant round and where to track decisions."
       }
     ],
     "historical_release_sample": {
@@ -4304,11 +4320,11 @@
       }
     ],
     "current_snapshot": {
-      "checked_at": "2026-11-29 16:17:11 UTC",
+      "checked_at": "2026-11-29 16:20:10 UTC",
       "unique_urls_measured": 306,
-      "below_minimum": 291,
+      "below_minimum": 290,
       "pass_word_count_only": 0,
-      "live_verified_after_editorial_review_or_expansion": 15,
+      "live_verified_after_editorial_review_or_expansion": 16,
       "neighborhood_overview_words": {
         "north-side": 2126,
         "regent-square": 2053,
