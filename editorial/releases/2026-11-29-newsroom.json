@@ -15,6 +15,21 @@
         "next_check": "2026-12-01",
         "public_query": "Frick Environmental Center accessibility upgrades Pittsburgh"
       }
+    },
+    {
+      "section": "news",
+      "slug": "parks",
+      "status": "published_verified",
+      "indexing_preflight": {
+        "canonical_url": "https://www.thepittsburghwire.com/news/parks/"
+      },
+      "search_console": {
+        "status": "unknown to Google",
+        "checked_at": "2026-11-29 05:35:56 UTC",
+        "referring_sitemaps_detected": false,
+        "next_check": "2026-12-02",
+        "measurement": "Inspect the exact archive URL in direct Google Search Console, then record exact-page Web impressions and clicks when available."
+      }
     }
   ],
   "preflight": {
