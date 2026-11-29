@@ -630,6 +630,11 @@
     "live_urls": 169,
     "urls_outside_main_sitemap": 169,
     "public_status": "HTTP 200, parseable XML, listed in robots.txt",
-    "search_console_submission": "Accepted; initial report could not fetch, no last read, 0 discovered."
+    "search_console_submission": "Accepted; initial report could not fetch, no last read, 0 discovered.",
+    "public_url_audit": {
+      "checked_at": "2026-11-29 06:40:17 UTC",
+      "urls_checked": 169,
+      "http_200_without_redirect_self_canonical_no_noindex": 169
+    }
   }
 }
