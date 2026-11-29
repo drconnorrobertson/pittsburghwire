@@ -435,7 +435,8 @@
         "https://www.thepittsburghwire.com/parks-sitemap.xml",
         "https://search.google.com/search-console/sitemaps?resource_id=https%3A%2F%2Fwww.thepittsburghwire.com%2F"
       ],
-      "follow_up_completed_on": "2026-11-29"
+      "follow_up_completed_on": "2026-11-29",
+      "live_verification": "Production parks sitemap parses as XML and has 169 unique URLs. Production robots.txt advertises the sitemap. Google’s refreshed fetch result needs direct Search Console verification."
     },
     {
       "section": "parks",
