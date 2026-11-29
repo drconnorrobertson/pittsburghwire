@@ -140,7 +140,7 @@ write(RENT, "Pittsburgh Rental Assistance and Eviction Prevention",
     section("Where can I get help with heating bills?", "<p>Pennsylvania’s 2026–27 LIHEAP cash grant season runs through <strong>April 23, 2027</strong>. Eligible renters and homeowners can apply through COMPASS or submit a paper application. The state lists one-time grants of $200 to $1,000 paid to the energy provider. If you have a heating emergency and already received a benefit this season, contact the county assistance office. If you have yet to receive one, apply to be considered for crisis assistance. <a href='https://www.pa.gov/services/dhs/apply-for-the-low-income-home-energy-assistance-program-liheap'>State application and crisis instructions</a>.</p><p>The state lists the Allegheny LIHEAP office at 5947 Penn Avenue, fourth floor, with an entrance at Kirkwood Street and North Highland Avenue. Call <a href='tel:+14125620330'>412-562-0330</a> to confirm intake or hours. <a href='https://www.pa.gov/agencies/dhs/contact/cao-information'>County assistance office directory</a>.</p>", anchor="heating-assistance"),
     section("Can I get a rebate on rent I already paid?", "<p>Pennsylvania’s Property Tax/Rent Rebate can help qualifying older adults and people with permanent disabilities. It covers eligible rent already paid. Check the <a href='https://www.pa.gov/agencies/revenue/ptrr'>state program page</a> for the current filing year. The Wire’s <a href='/news/pittsburgh-property-tax-rent-rebate-december-31-2026'>guide to claiming the 2025 rebate</a> includes a document checklist and free filing help in Pittsburgh.</p>"),
     section("What should I gather before screening?", "<p>Gather a signed lease, proof of income such as pay stubs or benefits letters, and any eviction notice, docket information or completed mediation agreement you have. Keep the intake reply and respond promptly if the provider asks for another document. Free interpretation is available through the city program’s screening process.</p>"),
-])
+], checked="November 29, 2026")
 write(POWER, "Pittsburgh Power Outage Map and Reporting",
       "Open the Duquesne Light outage map, report an outage at your address, and check estimated restoration and crew status.", [
     section("Open the Duquesne Light outage map",
@@ -170,7 +170,7 @@ write(AIRPORT_LOST, "Pittsburgh Airport Lost and Found: Who to Contact",
 routes = (HELP, REQUEST, TRASH, SNOW, RENT, POWER, AIRPORT_LOST)
 sitemap = ROOT / "sitemap.xml"
 xml = sitemap.read_text(encoding="utf-8")
-reviewed_dates = {HELP: "2026-11-29", RENT: "2026-11-28", POWER: "2026-11-29", AIRPORT_LOST: "2026-11-29"}
+reviewed_dates = {HELP: "2026-11-29", RENT: "2026-11-29", POWER: "2026-11-29", AIRPORT_LOST: "2026-11-29"}
 entries = []
 for route in routes:
     location = f"<loc>{SITE}{route}</loc>"
