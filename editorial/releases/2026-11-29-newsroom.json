@@ -30,6 +30,18 @@
           "https://engage.pittsburghpa.gov/frick-ada",
           "https://pittsburghparks.org/trackchair-program/"
         ]
+      },
+      "public_search_baseline": {
+        "date": "2026-11-29",
+        "query": "Frick Environmental Center accessibility upgrades Pittsburgh",
+        "method": "Chrome, Google Web, personalization disabled, 16066 Cranberry Township PA IP location",
+        "target_visible_on_first_page": false,
+        "visible_sources": [
+          "Engage PGH",
+          "Pittsburgh Parks Conservancy",
+          "WTAE",
+          "WESA"
+        ]
       }
     },
     {
@@ -2448,6 +2460,21 @@
         "status": "inspection pending",
         "next_check": "2026-12-02"
       }
+    },
+    {
+      "slug": "pittsburgh-spay-neuter-program-city-resident-application",
+      "url": "https://www.thepittsburghwire.com/news/pittsburgh-spay-neuter-program-city-resident-application",
+      "status": "published_verified",
+      "live_verification": "Canonical guide, resident resources hub, archive, both news discovery sitemaps and RSS verified in production.",
+      "follow_up_check_from": "2026-12-15",
+      "follow_up": "Check for remaining 2026 program availability and an official 2027 announcement.",
+      "follow_up_sources": [
+        "https://www.pittsburghpa.gov/Safety/Animal-Care-Control/SpayNeuter-Program"
+      ],
+      "search_console": {
+        "status": "inspection pending",
+        "next_check": "2026-12-02"
+      }
     }
   ],
   "preflight": {
@@ -3661,7 +3688,8 @@
         "https://www.thepittsburghwire.com/news/tree-pittsburgh-tree-tender-course-december-5-2026",
         "https://www.thepittsburghwire.com/news/west-end-bridge-connectors-manchester-riverfront-pittsburgh",
         "https://www.thepittsburghwire.com/news/westmoreland-museum-mlk-day-open-house-january-2027",
-        "https://www.thepittsburghwire.com/news/sewickley-light-up-night-santa-parade-december-2026"
+        "https://www.thepittsburghwire.com/news/sewickley-light-up-night-santa-parade-december-2026",
+        "https://www.thepittsburghwire.com/news/pittsburgh-spay-neuter-program-city-resident-application"
       ],
       "supplemental": {
         "http_status": 200,
@@ -3689,9 +3717,11 @@
         "https://www.thepittsburghwire.com/guides/read-transit-service-alert/",
         "https://www.thepittsburghwire.com/neighborhoods/carrick/",
         "https://www.thepittsburghwire.com/news/afters-cafe-squirrel-hill-lawrenceville-pittsburgh",
-        "https://www.thepittsburghwire.com/news/sewickley-light-up-night-santa-parade-december-2026"
+        "https://www.thepittsburghwire.com/news/sewickley-light-up-night-santa-parade-december-2026",
+        "https://www.thepittsburghwire.com/news/pittsburgh-spay-neuter-program-city-resident-application",
+        "https://www.thepittsburghwire.com/news/resident-resources/"
       ],
-      "remaining_direct_receipts": 64,
+      "remaining_direct_receipts": 63,
       "additional_accepted_sitemaps": [
         "https://www.thepittsburghwire.com/parks-sitemap.xml"
       ],
@@ -3709,6 +3739,15 @@
         "urls": [
           "https://www.thepittsburghwire.com/news/sewickley-light-up-night-santa-parade-december-2026",
           "https://www.thepittsburghwire.com/news/free-things-to-do-pittsburgh-december-2026"
+        ],
+        "indexnow_http_status": 200,
+        "brave_status": "direct success for both URLs"
+      },
+      {
+        "date": "2026-11-29",
+        "urls": [
+          "https://www.thepittsburghwire.com/news/pittsburgh-spay-neuter-program-city-resident-application",
+          "https://www.thepittsburghwire.com/news/resident-resources/"
         ],
         "indexnow_http_status": 200,
         "brave_status": "direct success for both URLs"
