@@ -78,7 +78,7 @@ def publish():
         if slug in {"north-versailles-township", "east-pittsburgh-borough", "mckeesport", "port-vue-borough"}:
             details += '<p>Road work coverage: <a href="/news/allegheny-county-overhead-sign-inspections-november-30-2026">November 30, 2026 Mon Valley sign inspections</a>.</p>'
         if slug == "edgewood-borough":
-            details += '<p>Road work coverage: <a href="/news/pittsburgh-i279-i579-lane-restrictions-november-30-december-4-2026">Edgewood Avenue lane restrictions and PennDOT’s schedule</a>.</p>'
+            details += '<p>Road work coverage: <a href="/news/pittsburgh-i279-i579-lane-restrictions-november-30-december-4-2026#edgewood-avenue">Edgewood Avenue lane restrictions and PennDOT’s schedule</a>.</p>'
         if slug == "carnegie-borough":
             details += '<p>Transit coverage: <a href="/news/carnegie-station-prt-public-meeting-december-1-2026">PRT’s Carnegie Station and park-and-ride plans</a>.</p>'
         if slug in {
