@@ -1495,6 +1495,16 @@
         ]
       ],
       "verification": "Actual HTML links and fragment checked; both destination canonical routes returned HTTP 200 without redirects."
+    },
+    "recurring_run_status": {
+      "checked_at": "2026-11-29 00:46:12 UTC",
+      "name": "Pittsburgh Wire daily newsroom",
+      "status": "ACTIVE",
+      "scheduled_local_time": "08:00 Eastern daily",
+      "next_run_local": "2026-11-29T07:56:46-05:00",
+      "last_run": null,
+      "recorded_runs": 0,
+      "source": "Codex scheduler state"
     }
   }
 }
