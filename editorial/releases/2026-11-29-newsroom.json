@@ -35,13 +35,14 @@
         "date": "2026-11-29",
         "query": "Frick Environmental Center accessibility upgrades Pittsburgh",
         "method": "Chrome, Google Web, personalization disabled, 16066 Cranberry Township PA IP location",
-        "target_visible_on_first_page": false,
         "visible_sources": [
           "Engage PGH",
           "Pittsburgh Parks Conservancy",
           "WTAE",
           "WESA"
-        ]
+        ],
+        "wire_article_on_first_page": false,
+        "footer_location": "16066, Cranberry Township, PA"
       }
     },
     {
@@ -3070,12 +3071,13 @@
     "follow_up": "Repeat with settled Search Console data to measure whether impressions and clicks persist. The 28-day and 24-hour windows are different lengths and the early sample is provisional."
   },
   "carnegie_meeting_registration_recheck": {
-    "checked_at": "2026-11-29 08:36:36 UTC",
-    "result": "PRT's announcement still lists December 1 at 6 p.m. on Teams. The linked Engage PRT project page still showed no meeting registration text. Existing coverage already provides the PRT customer service fallback.",
+    "checked_at": "2026-11-29 15:09:07 UTC",
+    "result": "The PRT release still lists December 1 at 6 p.m. Eastern on Microsoft Teams. Engage PRT now also displays the meeting date and says registration is above. The publicly retrievable project page did not expose an event-specific registration link or a registration cutoff. The Wire already lists PRT customer service as a fallback.",
     "sources": [
       "https://rideprt.org/newsroom/news-releases/carnegie-station-improvements-public-meeting/",
       "https://engage.rideprt.org/carnegie"
-    ]
+    ],
+    "next_check": "2026-12-01"
   },
   "resident_service_search_benchmarks": {
     "checked_at": "2026-11-29 08:42:31 UTC",
