@@ -1062,6 +1062,16 @@
         "status": "published_verified",
         "url": "https://www.thepittsburghwire.com/neighborhoods/lawrenceville/",
         "commit": "8a58fac253691bd3063f3ecf4dc1a6b8850fbbd9"
+      },
+      "indexing_preflight": {
+        "canonical_url": "https://www.thepittsburghwire.com/news/lawrenceville-cookie-tour-pittsburgh-december-2026"
+      },
+      "search_console": {
+        "checked_at": "2026-11-29 08:50:13 UTC",
+        "status": "URL unknown to Google; no referring sitemap detected",
+        "request_indexing": "Daily quota exceeded. Google did not accept the request.",
+        "next_check": "2026-11-30",
+        "measurement": "Check URL Inspection again. If still unknown, verify public discovery links and retry the indexing request once quota has reset."
       }
     }
   ],
