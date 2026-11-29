@@ -1881,5 +1881,27 @@
       "redirect": 5
     },
     "scope": "Google had disabled See page indexing on the news sitemap detail, and the property Page indexing filter did not list the news sitemap. Property totals are not a news-sitemap denominator. Use exact URL Inspection for priority articles and recheck the sitemap report after another read."
+  },
+  "google_reported_404_recheck": {
+    "checked_at": "2026-11-29 09:27:12 UTC",
+    "report_updated": "2026-11-22",
+    "examples_checked": 31,
+    "live_200_direct": 4,
+    "live_200_after_redirect": 18,
+    "live_404": 9,
+    "live_404_paths": [
+      "/news/hazelwood-green-phase-two-mixed-use-monongahela",
+      "/author/thomas-gallagher",
+      "/tags/technology/",
+      "/tags/startups/",
+      "/tags/innovation/",
+      "/tags/pittsburgh/",
+      "/tags/culture/",
+      "/news/lawrenceville-small-business-corridor",
+      "/news/hazelwood-green-second-phase-monongahela",
+      "/news/shapiro-600-million-downtown-pittsburgh-revitalization"
+    ],
+    "discovery_checks": "None of the nine paths was present in the main or news sitemap, homepage, news archive, Business or Development archive, or Lawrenceville and Hazelwood Green guides checked.",
+    "next_action": "Inspect legacy story history for a verified equivalent before adding redirects. The five tag URLs have no verified matching archive."
   }
 }
