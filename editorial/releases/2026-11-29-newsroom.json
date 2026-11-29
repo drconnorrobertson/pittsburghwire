@@ -1578,6 +1578,20 @@
         "canonical_url": "https://www.thepittsburghwire.com/news/sokoya-east-liberty-japanese-izakaya-dinner",
         "public_query": "Sokoya East Liberty dinner hours"
       }
+    },
+    {
+      "slug": "driftwood-oven-north-side-western-avenue",
+      "status": "reporting_pending",
+      "follow_up_check_from": "2026-12-02",
+      "follow_up": "Check the restaurant's official channels for a dated opening announcement, North Side hours and a location-specific menu or booking link. Verify 917 Western Avenue before publishing visitor instructions.",
+      "source_check": {
+        "date": "2026-11-29",
+        "summary": "The restaurant’s website still lists only 3615 Butler Street in Lawrenceville. Axios reported the planned North Side address and no confirmed opening date."
+      },
+      "follow_up_sources": [
+        "https://www.driftwoodoven.com/",
+        "https://www.axios.com/local/pittsburgh/2026/11/24/pittsburgh-restaurant-openings-closings-2026"
+      ]
     }
   ],
   "preflight": {
