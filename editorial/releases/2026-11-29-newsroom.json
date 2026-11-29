@@ -483,6 +483,29 @@
         ],
         "note": "Counted linked Web result headings, excluding AI Overview and navigation. One observation."
       }
+    },
+    {
+      "slug": "allegheny-county-student-i-voted-sticker-contest-2026",
+      "status": "published",
+      "release_commit": "9061232db4385f8e392621108fc37ebb9245b209",
+      "application_deadline": {
+        "deadline": "2026-12-31T23:59:00-05:00",
+        "source": "https://www.alleghenycounty.us/Government/Elections/I-Voted-Sticker-Contest",
+        "label": "Allegheny County student sticker design submission"
+      },
+      "follow_up_check_from": "2027-01-05",
+      "follow_up": "Check the county contest page for the 10 finalists and published public voting dates before updating the guide.",
+      "follow_up_sources": [
+        "https://www.alleghenycounty.us/Government/Elections/I-Voted-Sticker-Contest"
+      ],
+      "indexing_preflight": {
+        "canonical_url": "https://www.thepittsburghwire.com/news/allegheny-county-student-i-voted-sticker-contest-2026"
+      },
+      "search_console": {
+        "status": "inspection pending",
+        "next_check": "2026-12-02",
+        "public_query": "Allegheny County I Voted sticker contest 2026"
+      }
     }
   ],
   "preflight": {
