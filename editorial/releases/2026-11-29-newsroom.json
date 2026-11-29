@@ -298,6 +298,21 @@
       "follow_up_sources": [
         "https://kaminsciencecenter.org/visit/pricing-and-tickets/"
       ]
+    },
+    {
+      "section": "best/things-to-do",
+      "slug": "this-weekend",
+      "status": "published",
+      "follow_up_check_from": "2026-12-12",
+      "follow_up": "Confirm the South Park skating event’s weather status and open-skate ticket availability before December 13.",
+      "follow_up_sources": [
+        "https://www.alleghenycounty.us/Parks-and-Events/Special-Events/Skate-into-the-Holidays/SP-Skate-into-the-Holidays"
+      ],
+      "service_guide": {
+        "url": "https://www.thepittsburghwire.com/best/things-to-do/this-weekend/",
+        "refresh_after": "2026-12-14",
+        "refresh_instruction": "Remove the December 13 South Park skating recommendation after the event and replace it with a verified upcoming outing when available."
+      }
     }
   ],
   "preflight": {
