@@ -1277,5 +1277,39 @@
         ]
       }
     ]
+  },
+  "holiday_cluster_search_performance": {
+    "checked_at": "2026-11-29 08:32:14 UTC",
+    "source": "Direct Google Search Console, Web, page filter matching the three canonical holiday articles.",
+    "prepublication": {
+      "start": "2026-10-31",
+      "end": "2026-11-27",
+      "clicks": 0,
+      "impressions": 0
+    },
+    "provisional_24_hours": {
+      "chart_dates": "November 28–29, 2026 (local time)",
+      "clicks": 1,
+      "impressions": 11,
+      "ctr_percent": 9.1,
+      "average_position": 4.7,
+      "pages": [
+        {
+          "slug": "pittsburgh-market-square-holiday-market-december-2026",
+          "clicks": 1,
+          "impressions": 9
+        },
+        {
+          "slug": "pittsburgh-public-schools-winter-break-2026-2027",
+          "clicks": 0,
+          "impressions": 2
+        },
+        {
+          "slug": "highmark-winter-glow-arts-landing-pittsburgh-2026",
+          "status": "No row shown"
+        }
+      ]
+    },
+    "follow_up": "Repeat with settled Search Console data to measure whether impressions and clicks persist. The 28-day and 24-hour windows are different lengths and the early sample is provisional."
   }
 }
