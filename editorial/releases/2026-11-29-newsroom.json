@@ -4215,10 +4215,20 @@
         "indexnow_http_status": 200,
         "brave_direct_confirmed": false,
         "brave_status": "Canonical URLs confirmed in live sitemap. Brave submission pending human verification."
+      },
+      {
+        "date": "2026-11-29",
+        "urls": [
+          "https://www.thepittsburghwire.com/news/allegheny-county-property-reassessment-december-2-2026",
+          "https://www.thepittsburghwire.com/news/1070-banksville-avenue-rezoning-hearing-november-30-2026"
+        ],
+        "indexnow_http_status": 200,
+        "brave_direct_confirmed": false,
+        "brave_status": "Canonical URLs confirmed in live sitemap. Brave submission pending human verification."
       }
     ],
     "reconciliation": {
-      "checked_at": "2026-11-29 16:33:41 UTC",
+      "checked_at": "2026-11-29 16:37:59 UTC",
       "indexnow_accepted_canonical_urls": 166,
       "brave_canonical_urls_with_direct_receipt": 17,
       "brave_urls_without_any_direct_receipt": 149,
@@ -4420,6 +4430,20 @@
         "commit": "e1956c8ab71131201a40936acec377e301b8aa4c",
         "status": "live_verified_editorial_review",
         "scope": "Verified approved plan, expected timing, route examples, accessibility, effective-date checks and official rider tools."
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/news/allegheny-county-property-reassessment-december-2-2026",
+        "visible_main_words": 2133,
+        "commit": "b16a06dd5fbdd1d55b1a0dd2870b567fd175db6e",
+        "status": "live_verified_editorial_review",
+        "scope": "Checked committee docket, county court-order summary, parcel and appeal resources, and homeowner relief timing."
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/news/1070-banksville-avenue-rezoning-hearing-november-30-2026",
+        "visible_main_words": 2101,
+        "commit": "d230fe33f72ed46aaeeca2bcf4264d0cad4c0e77",
+        "status": "live_verified_editorial_review",
+        "scope": "Checked hearing docket, case-specific speaker cutoff, parcel history and separate conditional-use record."
       }
     ],
     "historical_release_sample": {
@@ -4497,11 +4521,11 @@
       }
     ],
     "current_snapshot": {
-      "checked_at": "2026-11-29 16:33:41 UTC",
+      "checked_at": "2026-11-29 16:37:59 UTC",
       "unique_urls_measured": 306,
-      "below_minimum": 282,
+      "below_minimum": 280,
       "pass_word_count_only": 0,
-      "live_verified_after_editorial_review_or_expansion": 24,
+      "live_verified_after_editorial_review_or_expansion": 26,
       "neighborhood_overview_words": {
         "north-side": 2126,
         "regent-square": 2053,
