@@ -30,14 +30,14 @@ def due_assignments(releases, as_of, *, ledgers=None):
         check_from = entry.get("follow_up_check_from")
         completed_on = entry.get("follow_up_completed_on")
         if check_from and date.fromisoformat(check_from) <= as_of and (
-            not completed_on or date.fromisoformat(completed_on) > as_of
+            not completed_on or not check_from <= completed_on <= as_of.isoformat()
         ):
             due.append(entry)
         service = entry.get("service_guide", {})
         refresh_on = service.get("refresh_after")
         refreshed_on = service.get("refreshed_on")
         if refresh_on and date.fromisoformat(refresh_on) <= as_of and (
-            not refreshed_on or date.fromisoformat(refreshed_on) > as_of
+            not refreshed_on or not refresh_on <= refreshed_on <= as_of.isoformat()
         ):
             due.append({
                 "section": entry.get("section", "news"),
