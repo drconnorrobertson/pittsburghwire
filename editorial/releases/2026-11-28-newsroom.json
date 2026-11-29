@@ -1442,6 +1442,22 @@
         "NewsArticle structured-data URL equals sitemap URL",
         "NewsArticle publication date matches news sitemap publication date"
       ]
+    },
+    "homepage_service_paths": {
+      "checked_at": "2026-11-29 00:40:47 UTC",
+      "paths": [
+        [
+          "/",
+          "/guides/pittsburgh-rental-assistance/",
+          "/news/pittsburgh-property-tax-rent-rebate-december-31-2026"
+        ],
+        [
+          "/",
+          "/guides/pittsburgh-resident-faq/#water-bill",
+          "/news/pittsburgh-water-bill-help-debt-forgiveness"
+        ]
+      ],
+      "verification": "Actual HTML links and fragment checked; both destination canonical routes returned HTTP 200 without redirects."
     }
   }
 }
