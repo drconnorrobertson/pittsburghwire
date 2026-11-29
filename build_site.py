@@ -898,6 +898,8 @@ def build_news_sitemap(repo, articles, today=None):
         canonical = re.search(r'<link\s+rel="canonical"\s+href="([^"]+)"', content, re.I)
         if not canonical or 'name="robots" content="noindex' in content:
             continue
+        if not re.search(r'"@type"\s*:\s*"NewsArticle"', content):
+            continue
         entries.append(f'''  <url>
     <loc>{esc(canonical.group(1))}</loc>
     <news:news>
