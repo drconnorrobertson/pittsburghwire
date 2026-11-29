@@ -711,16 +711,22 @@
     },
     {
       "slug": "play-it-forward-pittsburgh-toy-donations-volunteers-december-2026",
-      "status": "committed_pending_live_verification",
+      "status": "published_verified",
       "release_commit": "2531762054d46ab79c7163a5a0fd45c4dcf6e5e9",
       "deployment": "https://vercel.com/drconnorrobertsons-projects/pittsburghwire/CWnTspC2NLAZuEQZNs2DGqSY7W16",
-      "follow_up_check_from": "2026-11-29",
-      "follow_up": "Verify the production article, archive, both sitemaps and RSS after deployment. Recheck December 7–9 convention center drop-off hours, neighborhood cutoffs, shift availability and family registration status by December 4.",
+      "follow_up_check_from": "2026-12-04",
+      "follow_up": "Recheck December 7–9 convention center drop-off hours, neighborhood cutoffs, shift availability and family registration status.",
       "follow_up_sources": [
         "https://www.playitforwardpittsburgh.com/drop-off-locations.html",
         "https://www.playitforwardpittsburgh.com/volunteer.html",
         "https://www.playitforwardpittsburgh.com/receive-toys.html"
-      ]
+      ],
+      "live_verification": "Public article, news archive, both sitemaps, and news RSS each returned HTTP 200 and contained the story slug.",
+      "search_console": {
+        "status": "inspection pending",
+        "next_check": "2026-12-03",
+        "public_query": "Play it Forward Pittsburgh toy donation December 2026"
+      }
     }
   ],
   "preflight": {
