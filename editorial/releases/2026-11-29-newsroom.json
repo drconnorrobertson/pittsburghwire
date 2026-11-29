@@ -2738,5 +2738,14 @@
       },
       "priority": "On November 30, start with the December free events guide and near-term public deadlines among the queued URLs. Record exact URL Inspection results before deciding whether to use an indexing request. Respect the reported daily quota."
     }
+  },
+  "news_sitemap_metadata_recheck": {
+    "checked_at_utc": "2026-11-29 12:07:00 UTC",
+    "entries_checked": 110,
+    "publication_name_and_language_consistent": 110,
+    "nonempty_titles": 110,
+    "duplicate_titles": 0,
+    "publication_date_matches_live_article": 110,
+    "scope": "All current sitemap entries contain one news block. Publication days were compared to the article’s datePublished or published-time metadata. This check does not establish indexing or display in Google News."
   }
 }
