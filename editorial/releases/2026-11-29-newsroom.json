@@ -1680,6 +1680,19 @@
       },
       "unique_story_links": 105,
       "http_200": 105
+    },
+    "newsroom_queue_run": {
+      "checked_at_utc": "2026-11-29 10:39:17 UTC",
+      "as_of_eastern": "2026-11-29",
+      "method": "Executed the current repository queue script using both November 28 and 29 ledgers via standard input, independent of the local checkout.",
+      "dated_follow_ups": 3,
+      "indexing_checks_due": 0,
+      "upcoming_deadline": "November 30 at 4 p.m. Eastern for Housing Opportunity Fund public comment registration.",
+      "follow_ups": [
+        "1070-banksville-avenue-rezoning-hearing-november-30-2026",
+        "pittsburgh-housing-opportunity-fund-2027-december-meeting",
+        "wabash-park-randy-martini-renaming-hearing-pittsburgh-2026"
+      ]
     }
   },
   "parks_archive_verification": {
