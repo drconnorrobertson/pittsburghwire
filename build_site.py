@@ -45,12 +45,23 @@ CATEGORIES = OrderedDict([
     ("People", "people"),
     ("Neighborhoods", "neighborhoods"),
 ])
-TRANSIT_SLUG = "transit"
-TRANSIT_TITLE = "Pittsburgh Transit and Transportation News"
-TRANSIT_DESCRIPTION = "Pittsburgh Regional Transit, bus and light rail changes, bridges, and road closures across the Pittsburgh area."
-TRANSIT_STORY = re.compile(
-    r"(?:^|-)(?:prt|regional-transit|bus-line-refresh|light-rail|bridge|lane-restrictions|road-closure)(?:-|$)"
-)
+NEWS_BEATS = {
+    "transit": (
+        "Transit and Roads", "Pittsburgh Transit and Transportation News",
+        "Pittsburgh Regional Transit, bus and light rail changes, bridges, and road closures across the Pittsburgh area.",
+        re.compile(r"(?:^|-)(?:prt|regional-transit|bus-line-refresh|light-rail|bridge|lane-restrictions|road-closure)(?:-|$)"),
+    ),
+    "schools": (
+        "Schools", "Pittsburgh Schools and Education News",
+        "Follow Pittsburgh Public Schools budgets, school changes, enrollment deadlines, and district calendars.",
+        re.compile(r"(?:^|-)(?:public-schools|school-board|school-district)(?:-|$)"),
+    ),
+    "government": (
+        "Local Government", "Pittsburgh and Allegheny County Government News",
+        "Follow local budgets, public hearings, legislation, and decisions at Pittsburgh City Council and Allegheny County Council.",
+        re.compile(r"(?:^|-)(?:city-council|county-council|county-property|budget-hearing|rezoning-hearing|zoning-hearing|quarter-finances)(?:-|$)"),
+    ),
+}
 CATEGORY_BLURB = {
     "Business": "Companies, funding rounds, expansions, and the deals moving "
                 "Pittsburgh's economy forward.",
@@ -312,7 +323,7 @@ def scan_articles(repo):
     import json
     redirects = json.load(open(os.path.join(repo, 'scripts/story-consolidation.json')))
     redirected_slugs = {u.strip('/').split('/')[-1] for u in redirects}
-    reserved = {*CATEGORIES.values(), TRANSIT_SLUG}  # generated section indexes
+    reserved = {*CATEGORIES.values(), *NEWS_BEATS}  # generated section indexes
     articles = []
     for slug in sorted(os.listdir(news_dir)):
         if slug in reserved or slug in redirected_slugs or slug.startswith("."):
@@ -396,8 +407,9 @@ def cat_bar(active_slug=None):
     for label, slug in CATEGORIES.items():
         cls = ' active' if slug == active_slug else ''
         chips.append(f'      <a class="cat-chip{cls}" href="/news/{slug}/">{label}</a>')
-    transit_cls = ' active' if active_slug == TRANSIT_SLUG else ''
-    chips.append(f'      <a class="cat-chip{transit_cls}" href="/news/{TRANSIT_SLUG}/">Transit and Roads</a>')
+    for slug, (label, _, _, _) in NEWS_BEATS.items():
+        cls = ' active' if slug == active_slug else ''
+        chips.append(f'      <a class="cat-chip{cls}" href="/news/{slug}/">{label}</a>')
     return '    <div class="cat-bar">\n' + "\n".join(chips) + '\n    </div>'
 
 
@@ -466,8 +478,10 @@ def build_category_pages(repo, articles):
          [a for a in articles if a["cat"] == label])
         for label, slug in CATEGORIES.items()
     ]
-    sections.append(("Transit and Roads", TRANSIT_SLUG, TRANSIT_TITLE,
-                     TRANSIT_DESCRIPTION, [a for a in articles if TRANSIT_STORY.search(a["slug"])]))
+    sections.extend(
+        (label, slug, title, blurb, [a for a in articles if pattern.search(a["slug"])])
+        for slug, (label, title, blurb, pattern) in NEWS_BEATS.items()
+    )
     for label, slug, title, blurb, subset in sections:
         body = f"""  <div class="breadcrumb">
     <a href="/">Home</a>
@@ -491,7 +505,7 @@ def build_category_pages(repo, articles):
   </main>"""
         out = page_shell(
             f"{title} | The Pittsburgh Wire",
-            blurb if slug == TRANSIT_SLUG else
+            blurb if slug in NEWS_BEATS else
             f"{blurb} Pittsburgh {label.lower()} coverage from The Pittsburgh Wire.",
             f"{SITE}/news/{slug}/", body,
             active_nav=f"/news/{slug}/" if f"/news/{slug}/" in dict(NAV_LINKS) else "/news/")
@@ -849,7 +863,7 @@ def build_sitemap(repo, articles):
     newest = articles[0]["date"] if articles else None
     add(f"{SITE}/", "1.0", "daily", newest)
     add(f"{SITE}/news/", "0.9", "daily", newest)
-    for slug in (*CATEGORIES.values(), TRANSIT_SLUG):
+    for slug in (*CATEGORIES.values(), *NEWS_BEATS):
         add(f"{SITE}/news/{slug}/", "0.8", "daily", newest)
     add(f"{SITE}/directory", "0.8", "weekly")
     add(f"{SITE}/neighborhoods", "0.8", "weekly")
