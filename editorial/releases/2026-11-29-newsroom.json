@@ -1014,6 +1014,25 @@
         "https://www.thepittsburghwire.com/guides/read-transit-service-alert/#check-prt-detours",
         "https://www.rideprt.org/detours/"
       ]
+    },
+    {
+      "section": "guides",
+      "slug": "pittsburgh-rental-assistance",
+      "status": "published_verified",
+      "commit": "62a3b4f9367ee14aa1b86a0cb7945e0c32b797f8",
+      "change": "Distinguished pre-filing mediation, help for renters with a court notice, and rental assistance screening.",
+      "public_search_baseline": {
+        "query": "Pittsburgh rental assistance eviction prevention",
+        "wire_article_on_first_page": false,
+        "footer_location": "16066, Cranberry Township, PA, from IP"
+      },
+      "follow_up_check_from": "2026-12-06",
+      "follow_up": "Check current intake instructions against Allegheny Connect and RentHelpPGH. In direct Google Search Console, compare exact-URL Web clicks and impressions with the prior settled window.",
+      "follow_up_sources": [
+        "https://connect.alleghenycounty.us/housing-shelter/rent-and-utility-resources/",
+        "https://www.renthelppghresources.org/get-help"
+      ],
+      "live_verification": "Both intake paths appeared on the public page, the resident FAQ linked to the guide, and the main sitemap listed November 29 as its last modification date."
     }
   ],
   "preflight": {
@@ -1058,6 +1077,13 @@
           "query": "Market Square Holiday Market Pittsburgh Christmas Eve hours 2026",
           "next_check": "2026-12-06",
           "capture": "Repeat the exact desktop Google search with pws=0 and record first-page Web position, displayed location, and leading local sources. In Search Console, compare settled Web clicks and impressions for the three holiday URLs once their first publication week is available."
+        },
+        {
+          "section": "guides",
+          "slug": "pittsburgh-rental-assistance",
+          "query": "Pittsburgh rental assistance eviction prevention",
+          "next_check": "2026-12-06",
+          "capture": "Repeat the exact query in desktop Chrome with pws=0. Record the displayed location, the Wire’s visible Web position or first-page absence, and the leading sources."
         }
       ]
     }
