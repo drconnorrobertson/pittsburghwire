@@ -3733,7 +3733,8 @@
         "https://www.thepittsburghwire.com/news/westmoreland-museum-mlk-day-open-house-january-2027",
         "https://www.thepittsburghwire.com/news/sewickley-light-up-night-santa-parade-december-2026",
         "https://www.thepittsburghwire.com/news/pittsburgh-spay-neuter-program-city-resident-application",
-        "https://www.thepittsburghwire.com/news/pittsburgh-library-of-things-borrow-assistive-items"
+        "https://www.thepittsburghwire.com/news/pittsburgh-library-of-things-borrow-assistive-items",
+        "https://www.thepittsburghwire.com/guides/pittsburgh-snow-plow-map/"
       ],
       "supplemental": {
         "http_status": 200,
@@ -3861,6 +3862,15 @@
         "indexnow_http_status": 200,
         "brave_direct_confirmed": false,
         "brave_status": "Pending human verification."
+      },
+      {
+        "date": "2026-11-29",
+        "urls": [
+          "https://www.thepittsburghwire.com/guides/pittsburgh-snow-plow-map/"
+        ],
+        "indexnow_http_status": 200,
+        "brave_direct_confirmed": false,
+        "brave_status": "Pending human verification."
       }
     ],
     "reconciliation": {
@@ -3908,5 +3918,12 @@
     "article": "https://www.thepittsburghwire.com/news/pittsburgh-snow-angels-sidewalk-help-2026-2027",
     "result": "The current city page still lists 2026–27 recipient and volunteer applications as open. Both direct Survey123 URLs match the live city links, and the article’s 311 number, basic eligibility and 24-hour volunteer guidance match the city’s program page.",
     "next_check": "2026-12-08"
+  },
+  "snow_plow_map_deep_links": {
+    "url": "https://www.thepittsburghwire.com/guides/pittsburgh-snow-plow-map/",
+    "status": "published_verified",
+    "commit": "8767f8b8a8337b5b63cba749a0358ea670d8fd8c",
+    "source": "https://www.pittsburghpa.gov/Resident-Services/Snow-Removal/Snow-Response-Updates",
+    "result": "Both destination URLs returned HTTP 200 and both links are present on the production guide. The city-source page remains the fallback."
   }
 }
