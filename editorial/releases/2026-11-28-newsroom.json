@@ -2292,7 +2292,12 @@
       },
       "distinct_story_links_returning_200": 35,
       "expanded_membership_commit": "54da42f21d0f8a5ccb6e920ad74b13ee23a9823f",
-      "expanded_membership_status": "Pending live verification"
+      "expanded_membership_status": "Verified on production",
+      "expanded_membership_checked_at_utc": "2026-11-29 04:40:33 UTC",
+      "expanded_story_counts": {
+        "transit": 29,
+        "government": 11
+      }
     }
   }
 }
