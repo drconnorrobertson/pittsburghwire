@@ -1229,7 +1229,8 @@
         "https://jewishpgh.org/event/chanukah-festival-3/",
         "https://www.visitpittsburgh.com/events/chanukah-festival/",
         "https://www.idealist.org/en/volunteer-opportunity/0f2d38bfdfb64314a17dad7d485f88de-holiday-gift-wrapper-at-under-one-sun-under-one-sun-formerly-ten-thousand-villages-pgh-pittsburgh",
-        "https://www.citizenstudios.org/outreach"
+        "https://www.citizenstudios.org/outreach",
+        "https://trees.godlovesbrookline.com/community-service/"
       ],
       "reader_discovery": {
         "checked_on": "2026-11-29",
@@ -1302,6 +1303,12 @@
           "slug": "squirrel-hill-chanukah-festival",
           "commit": "f0705e1fb8047dafd6a10766fdf5e17137bbafdb",
           "notes": "Sources agree on December 7 at 5 p.m.; Jewish Federation puts festival on Beacon off Murray, Visit Pittsburgh gives another intersection and closing time."
+        },
+        {
+          "slug": "brookline-festival-community-service",
+          "commit": "6e8d045bc57aa8427c812125c8bba192d72a86b4",
+          "status": "published_verified",
+          "notes": "Live roundup lists November 30–December 9 volunteer opportunities and the documented service-hours contact."
         }
       ]
     },
