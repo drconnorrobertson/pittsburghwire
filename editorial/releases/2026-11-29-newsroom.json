@@ -4313,15 +4313,25 @@
         "indexnow_http_status": 200,
         "brave_direct_confirmed": false,
         "brave_status": "Canonical URLs confirmed in live sitemap. Brave submission pending human verification."
+      },
+      {
+        "date": "2026-11-29",
+        "urls": [
+          "https://www.thepittsburghwire.com/news/pittsburgh-adult-sewing-lessons-three-learning-options",
+          "https://www.thepittsburghwire.com/news/pittsburgh-clothing-alterations-three-options"
+        ],
+        "indexnow_http_status": 200,
+        "brave_direct_confirmed": false,
+        "brave_status": "Canonical URLs confirmed in live sitemap. Brave submission pending human verification."
       }
     ],
     "reconciliation": {
-      "checked_at": "2026-11-29 17:02:36 UTC",
-      "indexnow_accepted_canonical_urls": 178,
+      "checked_at": "2026-11-29 17:04:55 UTC",
+      "indexnow_accepted_canonical_urls": 180,
       "brave_canonical_urls_with_direct_receipt": 17,
-      "brave_urls_without_any_direct_receipt": 161,
-      "brave_urls_awaiting_direct_receipt_including_revisions": 169,
-      "live_main_sitemap_urls": 177,
+      "brave_urls_without_any_direct_receipt": 163,
+      "brave_urls_awaiting_direct_receipt_including_revisions": 171,
+      "live_main_sitemap_urls": 179,
       "live_parks_sitemap_only_urls": [
         "https://www.thepittsburghwire.com/parks/"
       ],
@@ -4630,6 +4640,20 @@
         "commit": "0b322c9f12f167c437f4aa797762b7fdb6f37c4f",
         "status": "live_verified_editorial_review",
         "scope": "Verified current class and project help details. Cross-checked Oakmont address against contact page and flagged inconsistent cancellation terms."
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/news/pittsburgh-adult-sewing-lessons-three-learning-options",
+        "visible_main_words": 2141,
+        "commit": "8ede889668af397fcf9fb6d542e10f98ebc29f5d",
+        "status": "live_verified_editorial_review",
+        "scope": "Verified class options, registration, venues and mending and practice alternatives."
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/news/pittsburgh-clothing-alterations-three-options",
+        "visible_main_words": 2151,
+        "commit": "a09d7e861ec5ce75e83b95ce1f0bb0be0a39ac3f",
+        "status": "live_verified_editorial_review",
+        "scope": "Verified service types, fitting and pickup guidance; corrected Old Flame walk-in hours and checked current Alberto address."
       }
     ],
     "historical_release_sample": {
@@ -4707,11 +4731,11 @@
       }
     ],
     "current_snapshot": {
-      "checked_at": "2026-11-29 17:02:36 UTC",
+      "checked_at": "2026-11-29 17:04:55 UTC",
       "unique_urls_measured": 306,
-      "below_minimum": 266,
+      "below_minimum": 264,
       "pass_word_count_only": 0,
-      "live_verified_after_editorial_review_or_expansion": 40,
+      "live_verified_after_editorial_review_or_expansion": 42,
       "neighborhood_overview_words": {
         "north-side": 2126,
         "regent-square": 2053,
@@ -4734,7 +4758,7 @@
         "editorial/releases/2026-11-08-fiber-retail-batch.md"
       ],
       "urls_checked": 29,
-      "below_minimum": 18,
+      "below_minimum": 17,
       "method": "Counted public article-body or profile-copy text; checked HTTP status, exact canonical, main sitemap membership and robots directives. Editorial review remains open for these 29 URLs. The separately reviewed DIY resources guide appears in verified_expansions.",
       "urls": [
         {
@@ -5030,13 +5054,14 @@
         },
         {
           "url": "https://www.thepittsburghwire.com/news/pittsburgh-clothing-alterations-three-options",
-          "visible_main_words": 705,
+          "visible_main_words": 2151,
           "source_cohort": "Fiber retail November 8",
-          "status": "below_minimum_review_pending",
+          "status": "live_verified_editorial_review",
           "http_status": 200,
           "canonical_matches": true,
           "sitemap_member": true,
-          "noindex": false
+          "noindex": false,
+          "verified_commit": "a09d7e861ec5ce75e83b95ce1f0bb0be0a39ac3f"
         }
       ]
     },
