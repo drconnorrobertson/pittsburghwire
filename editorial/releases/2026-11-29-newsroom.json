@@ -1247,7 +1247,20 @@
         "checked_at": "2026-11-29 09:00:19 UTC",
         "status": "URL unknown to Google; no referring sitemap detected in URL Inspection.",
         "next_check": "2026-11-30",
-        "measurement": "Recheck the exact canonical in Google Search Console. If still unknown and quota has reset, request indexing once. The public news sitemap already lists the article."
+        "measurement": "Recheck the exact canonical in Google Search Console. If still unknown and quota has reset, request indexing once. The public news sitemap already lists the article.",
+        "performance_baseline": {
+          "checked_at_utc": "2026-11-29 12:41:41 UTC",
+          "source": "Direct Google Search Console Performance report in Chrome",
+          "search_type": "Web",
+          "filter": "Exact canonical URL",
+          "window": "Rolling 24 hours, November 28–29, 2026, local timezone",
+          "clicks": 0,
+          "impressions": 0,
+          "query_rows": 0,
+          "note": "Launch-day reading. Standard report ended November 27, before publication; no ranking trend can be inferred.",
+          "next_check": "2026-12-04"
+        },
+        "next_action": "Inspect the canonical URL and repeat the exact-page Web performance check. Record dates and wait for settled post-publication data before comparing results."
       },
       "roundup_updates": [
         {
