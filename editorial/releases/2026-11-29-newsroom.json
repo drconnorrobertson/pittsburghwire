@@ -3775,7 +3775,8 @@
         "https://www.thepittsburghwire.com/guides/read-pittsburgh-zines-issues-voices-access/",
         "https://www.thepittsburghwire.com/news/pittsburgh-rad-pass-library-card-tickets-guide",
         "https://www.thepittsburghwire.com/guides/plan-carnegie-library-visit/",
-        "https://www.thepittsburghwire.com/neighborhoods/oakland/"
+        "https://www.thepittsburghwire.com/neighborhoods/oakland/",
+        "https://www.thepittsburghwire.com/news/pittsburgh-2027-budget-hearing-december-10"
       ],
       "supplemental": {
         "http_status": 200,
@@ -4055,6 +4056,17 @@
         "indexnow_http_status": 200,
         "brave_direct_confirmed": false,
         "brave_status": "Pending human verification."
+      },
+      {
+        "date": "2026-11-29",
+        "urls": [
+          "https://www.thepittsburghwire.com/news/pittsburgh-2027-budget-hearing-december-10",
+          "https://www.thepittsburghwire.com/guides/plan-carnegie-library-visit/",
+          "https://www.thepittsburghwire.com/guides/read-pittsburgh-zines-issues-voices-access/"
+        ],
+        "indexnow_http_status": 200,
+        "brave_direct_confirmed": false,
+        "brave_status": "Pending human verification."
       }
     ],
     "reconciliation": {
@@ -4236,14 +4248,35 @@
         "commit": "f328fea650c97797ae0f336a1faf061fd47f2c76",
         "status": "live_verified_editorial_review",
         "scope": "Reviewed dated holiday hours, timed admission, planetarium shows and parking."
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/news/pittsburgh-2027-budget-hearing-december-10",
+        "visible_main_words": 2508,
+        "commit": "f8fcfb5b032bdef1c8e7fef5526bf64fab3d6c76",
+        "status": "live_verified_editorial_review",
+        "scope": "Current public hearing time, registration cutoff, live and written participation, and final vote dates."
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/guides/plan-carnegie-library-visit/",
+        "visible_main_words": 3665,
+        "commit": "f0efad7d3028ebf593c9e24e59c21bffe9e26ba7",
+        "status": "live_verified_editorial_review",
+        "scope": "Official date-specific branch hours and conditional temporary card policy."
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/guides/read-pittsburgh-zines-issues-voices-access/",
+        "visible_main_words": 3541,
+        "commit": "96b34823b2436c055a5af7de54c7830a905d3ea8",
+        "status": "live_verified_editorial_review",
+        "scope": "Verified current MuseumLab zine collection, visitor links and future transition limits."
       }
     ],
     "current_snapshot": {
-      "checked_at": "2026-11-29 16:07:37 UTC",
+      "checked_at": "2026-11-29 16:10:37 UTC",
       "unique_urls_measured": 306,
       "below_minimum": 293,
-      "pass_word_count_only": 3,
-      "live_verified_after_editorial_review_or_expansion": 10,
+      "pass_word_count_only": 0,
+      "live_verified_after_editorial_review_or_expansion": 13,
       "neighborhood_overview_words": {
         "north-side": 2126,
         "regent-square": 2053,
