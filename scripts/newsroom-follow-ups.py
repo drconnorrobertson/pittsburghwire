@@ -46,7 +46,15 @@ def due_assignments(releases, as_of):
         for when, entry in deadlines
         if as_of <= when.date() <= as_of + timedelta(days=1)
     )
-    return due, search_due, deadlines
+    indexing_due = [
+        (entry, inspection)
+        for _, entry in by_story.values()
+        if (inspection := entry.get("search_console"))
+        and inspection.get("next_check")
+        and date.fromisoformat(inspection["next_check"]) <= as_of
+    ]
+    indexing_due.sort(key=lambda item: (item[1]["next_check"], item[0]["slug"]))
+    return due, search_due, deadlines, indexing_due
 
 
 def due_follow_ups(releases, as_of):
@@ -60,7 +68,7 @@ def main():
     parser.add_argument("--releases", type=Path,
                         default=Path(__file__).resolve().parents[1] / "editorial" / "releases")
     args = parser.parse_args()
-    entries, benchmarks, deadlines = due_assignments(args.releases, args.as_of)
+    entries, benchmarks, deadlines, indexing_due = due_assignments(args.releases, args.as_of)
     if deadlines:
         print("Speaker signup deadlines today and tomorrow (Eastern)")
         for when, slug, source in deadlines:
@@ -74,6 +82,13 @@ def main():
         print(entry["follow_up"])
         for source in entry.get("follow_up_sources", []):
             print(source)
+    print(f"\n{len(indexing_due)} Google indexing checks due through {args.as_of}")
+    for entry, inspection in indexing_due:
+        section = entry.get("section", "news")
+        print(f"\n{inspection['next_check']} /{section}/{entry['slug']}")
+        print(f"Last known status: {inspection.get('status', 'unknown')}")
+        print("Use Google Search Console URL Inspection and update search_console.next_check.")
+
     print(f"\n{len(benchmarks)} search checks due through {args.as_of}")
     for benchmark, measurement in benchmarks:
         print(f"\n{benchmark['next_check']} /news/{benchmark['slug']}")
