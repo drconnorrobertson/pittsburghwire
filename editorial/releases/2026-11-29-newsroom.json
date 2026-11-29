@@ -4585,10 +4585,19 @@
         "indexnow_http_status": 200,
         "brave_direct_confirmed": false,
         "brave_status": "Canonical URLs confirmed in live sitemap. Brave submission pending human verification."
+      },
+      {
+        "date": "2026-11-29",
+        "urls": [
+          "https://www.thepittsburghwire.com/news/north-park-holiday-laser-show-december-2026"
+        ],
+        "indexnow_http_status": 200,
+        "brave_direct_confirmed": false,
+        "brave_status": "Canonical URLs confirmed in live sitemap. Brave submission pending human verification."
       }
     ],
     "reconciliation": {
-      "checked_at": "2026-11-29 18:25:48 UTC",
+      "checked_at": "2026-11-29 18:30:14 UTC",
       "indexnow_accepted_canonical_urls": 180,
       "brave_canonical_urls_with_direct_receipt": 17,
       "brave_urls_without_any_direct_receipt": 163,
@@ -5238,6 +5247,13 @@
         "commit": "7f949758b74ae6d6eac9511d452d4d7ee2f15984",
         "status": "live_verified_editorial_review",
         "scope": "Verified proposed term, season closure, operator GPS address and visitor resources."
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/news/north-park-holiday-laser-show-december-2026",
+        "visible_main_words": 2143,
+        "commit": "5ab990d7937b57ad7cf4e23db0195b6346fa05be",
+        "status": "live_verified_editorial_review",
+        "scope": "Verified showtimes, ticket and vehicle rules, location and weather resources."
       }
     ],
     "historical_release_sample": {
@@ -5315,11 +5331,11 @@
       }
     ],
     "current_snapshot": {
-      "checked_at": "2026-11-29 18:25:48 UTC",
+      "checked_at": "2026-11-29 18:30:14 UTC",
       "unique_urls_measured": 309,
-      "below_minimum": 222,
+      "below_minimum": 221,
       "pass_word_count_only": 0,
-      "live_verified_after_editorial_review_or_expansion": 87,
+      "live_verified_after_editorial_review_or_expansion": 88,
       "neighborhood_overview_words": {
         "north-side": 2126,
         "regent-square": 2053,
