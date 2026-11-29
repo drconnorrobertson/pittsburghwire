@@ -58,6 +58,7 @@ function render(entry, published) {
     const content = (categoryLinks.length ? '<h2>Browse by amenity</h2>' + list(categoryLinks) : '') +
       (parkEntries.length ? '<h2>Browse park profiles</h2>' + list(parkEntries.map(parkLabel)) : '') +
       '<p>Addresses and facilities come from the city’s parks directory. Check current conditions before traveling.</p>' +
+      '<p>' + link('/news/parks/', 'Follow Pittsburgh parks and trails news') + '</p>' +
       '<p>' + link(CITY, 'Official CitiParks directory') + '</p>';
     return document(entry, 'Pittsburgh Parks Directory', 'Find Pittsburgh parks by location, playgrounds, courts, pools, dog areas, and shelters.', content);
   }
