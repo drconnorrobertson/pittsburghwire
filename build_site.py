@@ -511,6 +511,7 @@ def build_category_pages(repo, articles):
       <ul>
         <li><a href="/news/pittsburgh-public-schools-magnet-lottery-january-8-2027">Check magnet school application dates</a></li>
         <li><a href="/news/pittsburgh-public-schools-winter-break-2026-2027">Check winter break and return dates</a></li>
+        <li><a href="https://www.readingreadypittsburgh.org/dpil">Check eligibility for free books for children under five</a></li>
       </ul>
     </section>"""
         elif slug == "neighborhoods":
