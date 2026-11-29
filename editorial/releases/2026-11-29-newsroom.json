@@ -4381,10 +4381,19 @@
         "indexnow_http_status": 200,
         "brave_direct_confirmed": false,
         "brave_status": "Canonical URLs confirmed in live sitemap. Brave submission pending human verification."
+      },
+      {
+        "date": "2026-11-29",
+        "urls": [
+          "https://www.thepittsburghwire.com/news/campbells-run-road-construction-robinson-collier-closures"
+        ],
+        "indexnow_http_status": 200,
+        "brave_direct_confirmed": false,
+        "brave_status": "Canonical URLs confirmed in live sitemap. Brave submission pending human verification."
       }
     ],
     "reconciliation": {
-      "checked_at": "2026-11-29 17:21:07 UTC",
+      "checked_at": "2026-11-29 17:25:02 UTC",
       "indexnow_accepted_canonical_urls": 180,
       "brave_canonical_urls_with_direct_receipt": 17,
       "brave_urls_without_any_direct_receipt": 163,
@@ -4782,6 +4791,13 @@
         "commit": "96b00da9e54211536bea1aa58589ea84c588a824",
         "status": "live_verified_editorial_review",
         "scope": "Verified lottery deadline, enrollment prerequisites, grade-band options, CAPA and post-lottery process."
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/news/campbells-run-road-construction-robinson-collier-closures",
+        "visible_main_words": 2109,
+        "commit": "151f8f6ca115a297f46e411e1cebb119fe99d8a5",
+        "status": "live_verified_editorial_review",
+        "scope": "Verified phase restrictions, Exit 62 and local property access with the county."
       }
     ],
     "historical_release_sample": {
@@ -4859,11 +4875,11 @@
       }
     ],
     "current_snapshot": {
-      "checked_at": "2026-11-29 17:21:07 UTC",
+      "checked_at": "2026-11-29 17:25:02 UTC",
       "unique_urls_measured": 306,
-      "below_minimum": 255,
+      "below_minimum": 254,
       "pass_word_count_only": 0,
-      "live_verified_after_editorial_review_or_expansion": 51,
+      "live_verified_after_editorial_review_or_expansion": 52,
       "neighborhood_overview_words": {
         "north-side": 2126,
         "regent-square": 2053,
