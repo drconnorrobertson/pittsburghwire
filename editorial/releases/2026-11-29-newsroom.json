@@ -487,7 +487,7 @@
     },
     {
       "slug": "allegheny-county-student-i-voted-sticker-contest-2026",
-      "status": "published",
+      "status": "published_verified",
       "release_commit": "9061232db4385f8e392621108fc37ebb9245b209",
       "application_deadline": {
         "deadline": "2026-12-31T23:59:00-05:00",
@@ -506,7 +506,8 @@
         "status": "inspection pending",
         "next_check": "2026-12-02",
         "public_query": "Allegheny County I Voted sticker contest 2026"
-      }
+      },
+      "live_verification": "Article, News archive, general sitemap, news sitemap and news RSS each returned HTTP 200 and contained the story slug. The county page confirms eligibility for residents in grades 9–12 and the December 31, 2026 11:59 p.m. deadline. Public voting is expected in January 2027."
     },
     {
       "slug": "fourth-river-free-music-design-workshops-pittsburgh-december-2026",
