@@ -53,6 +53,7 @@ faq_topics = (
         ("#transit-alerts", "Bus and rail alerts"),
         ("#road-work", "Road work and detours"),
         ("#report-issue", "Report a city issue"),
+        ("#street-tree", "Request street tree planting or maintenance"),
         ("#collection", "Trash and recycling"),
         ("#school-assignment", "School assignments"),
         ("#school-board", "School board hearings"),
@@ -100,7 +101,7 @@ write(HELP, "Pittsburgh Resident FAQ and City Services",
 ])
 write(REQUEST, "How to File and Track a Pittsburgh 311 Request",
       "Use Pittsburgh 311 to report non-emergency city issues and keep the ticket number for follow-up.", [
-    section("What can I report?", f"<p>Pittsburgh 311 handles city service questions and non-emergency concerns such as potholes, streetlights, missed collection, and snow or ice issues. Confirm the issue is inside the City of Pittsburgh. {link(CITY + '/311', 'See Pittsburgh 311’s service information')}.</p>"),
+    section("What can I report?", f"<p>Pittsburgh 311 handles city service questions and non-emergency concerns such as potholes, streetlights, missed collection, and snow or ice issues. Confirm the issue is inside the City of Pittsburgh. {link(CITY + '/311', 'See Pittsburgh 311’s service information')}.</p><p>For work on an existing city street or park tree, give the address or nearest intersection and describe the work requested. For a new tree beside your property, use the {link(HELP + '#street-tree', 'street tree planting request instructions')}.</p>"),
     section("What should I include?", "<p>Give the exact location and describe what needs attention. For a street issue, note the nearest cross street and which side of the road it is on. For a missed pickup, specify trash or recycling and give the service address and scheduled day. For a streetlight, add a pole identifier if you can read it safely.</p>"),
     section("How do I submit and track it?", f"<p>Dial 311 from within the city or use the official online reporting link. Provide a valid email address if you want an emailed ticket number. Save that number with the request date so you can follow up on the same issue.</p><p>{link(CITY + '/311/Contacting-311', 'Open the City of Pittsburgh’s 311 contact and reporting options')}.</p>"),
     section("How do I report a blocked storm drain?", f"<p>For a clogged or damaged storm drain, give 311 the nearest address or intersection, the side of the street, and what you see at the grate. Pittsburgh Water also takes these reports through its dispatch line at <a href='tel:+14122552423'>412-255-2423</a>. {link('/news/pittsburgh-catch-basin-replacement-2027-storm-drains', 'Read about Pittsburgh’s 2027 catch basin replacements')} · {link('https://www.pgh2o.com/news-events/news/press-release/2026-10-20-pittsburgh-water-secures-136-million-pennvest-investment', 'Pittsburgh Water reporting options')}.</p>", anchor="storm-drains"),
