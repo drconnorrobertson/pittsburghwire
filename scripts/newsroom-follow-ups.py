@@ -214,6 +214,29 @@ def main():
             print(instructions)
         print("After recording results, advance next_check or clear it if the check is complete.")
 
+    indexnow_accepted = set()
+    brave_accepted = set()
+    brave_revision_pending = {}
+    for ledger in sorted(ledgers, key=lambda item: item["date"]):
+        if date.fromisoformat(ledger["date"]) > args.as_of:
+            continue
+        receipts = ledger.get("search_submission_receipts", {})
+        indexnow = receipts.get("indexnow", {})
+        for batch in (indexnow, indexnow.get("supplemental", {})):
+            if batch.get("http_status") in (200, 202):
+                indexnow_accepted.update(batch.get("canonical_urls", []))
+        brave_accepted.update(receipts.get("brave", {}).get("directly_accepted_urls", []))
+        for batch in receipts.get("follow_up_batches", []):
+            if date.fromisoformat(batch["date"]) <= args.as_of and "brave_direct_confirmed" in batch:
+                for url in batch["urls"]:
+                    brave_revision_pending[url] = not batch["brave_direct_confirmed"]
+    brave_due = sorted((indexnow_accepted - brave_accepted) | {
+        url for url, pending in brave_revision_pending.items() if pending
+    })
+    print(f"\n{len(brave_due)} IndexNow-accepted URLs lack a direct Brave Search receipt")
+    for url in brave_due:
+        print(url)
+
 
 if __name__ == "__main__":
     main()
