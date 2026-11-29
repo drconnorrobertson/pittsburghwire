@@ -368,6 +368,19 @@
         "url": "https://www.thepittsburghwire.com/best/things-to-do/this-weekend/",
         "refresh_after": "2027-01-11",
         "refresh_instruction": "Remove the Winter Glow recommendation after the scheduled January 10 closing unless the Cultural Trust confirms an extension."
+      },
+      "public_search_baseline": {
+        "query": "Highmark Winter Glow Arts Landing Pittsburgh",
+        "observed_at": "2026-11-29 06:36:32 UTC",
+        "displayed_location": "Pittsburgh, PA",
+        "wire_article_on_first_page": false,
+        "first_page_sources": [
+          "Pittsburgh Cultural Trust",
+          "Pittsburgh Downtown Partnership",
+          "PGH Events",
+          "Kidsburgh"
+        ],
+        "settings": "Google All results, pws=0, gl=us, hl=en; Pittsburgh, PA displayed above results."
       }
     }
   ],
@@ -395,6 +408,12 @@
           "next_check": "2026-12-02",
           "search_engine": "Google Web in browser",
           "capture": "Record the Wire’s organic position or absence in the first 10 organic results, the first three local publishers and official sources, and the observed date and search location. Repeat with the same query and settings."
+        },
+        {
+          "slug": "highmark-winter-glow-arts-landing-pittsburgh-2026",
+          "query": "Highmark Winter Glow Arts Landing Pittsburgh",
+          "next_check": "2026-12-06",
+          "capture": "Repeat the same Google All search with personalization disabled and record the displayed location, Wire position or absence, and changes in local sources."
         }
       ]
     }
