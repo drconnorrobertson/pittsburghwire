@@ -1635,7 +1635,15 @@
       "rss_unique_urls": 107,
       "articles_missing_from_archive_main_sitemap_or_rss": 0,
       "verified_http_200_matching_canonical_no_noindex": 106,
-      "scope": "Every publicly listed news sitemap URL. Site discovery check only; Google indexing and search visibility are measured independently."
+      "scope": "Every publicly listed news sitemap URL. Site discovery check only; Google indexing and search visibility are measured independently.",
+      "publication_date_schema_matches": 106,
+      "news_sitemap_titles_present": 106,
+      "news_sitemap_publisher_names_matched": 106,
+      "publication_dates": {
+        "2026-11-28": 74,
+        "2026-11-29": 32
+      },
+      "metadata_checked_at_utc": "2026-11-29 10:31:45 UTC"
     }
   },
   "parks_archive_verification": {
