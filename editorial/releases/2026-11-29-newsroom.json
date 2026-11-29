@@ -4877,6 +4877,13 @@
       "google_news_sitemap_matches": 129,
       "missing_from_all_checked_sitemaps": [],
       "note": "Directory and Google News sitemap matches overlap the main inventory. Coverage is based on exact canonical URL equality against live XML and does not verify indexing."
+    },
+    "live_title_verification": {
+      "checked_at": "2026-11-29 16:43:22 UTC",
+      "urls_checked": 306,
+      "with_html_title": 306,
+      "duplicate_exact_titles": 0,
+      "method": "Fetched live published HTML for the existing audit inventory and compared title strings after lowercasing and normalizing whitespace."
     }
   },
   "snow_angels_expansion": {
