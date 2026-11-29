@@ -1393,18 +1393,21 @@
       "live_verification": "Live article, news archive, RSS, both sitemaps, and the free December events guide verified."
     },
     {
-      "slug": "lewis-park-wall-mural-hazelwood-call-for-artists",
-      "status": "reporting_pending",
+      "slug": "lewis-park-hazelwood-two-public-art-calls-2026",
+      "status": "published",
       "follow_up_check_from": "2026-11-30",
-      "follow_up": "Open the city solicitation for Hazelwood’s Lewis Park wall mural in Chrome. Verify deadline, eligibility, project scope, and any amendments before publishing applicant instructions. The city’s project hub confirms planning, and the procurement portal returned HTTP 403 to automated retrieval.",
+      "follow_up": "Recheck official OpenGov addenda for both RFP-239 and RFP-240. The two city-authored originals establish distinct December 14 and December 21 deadlines; current amendments remain unverified.",
       "follow_up_sources": [
         "https://procurement.opengov.com/portal/pittsburghpa/projects/320732",
-        "https://engage.pittsburghpa.gov/phad-projects"
+        "https://engage.pittsburghpa.gov/phad-projects",
+        "https://govtribe.com/file/government-file/percent-for-art-lewis-park-wall-mural-call-for-artists-dot-pdf",
+        "https://govtribe.com/file/government-file/percent-for-art-lewis-park-call-for-artists-dot-pdf"
       ],
       "source_access_check": {
         "date": "2026-11-29",
         "summary": "OpenGov showed a security verification screen in the alternate browser. Listings disagree between December 14 (CivicIQ, RFP-239) and December 21 (Pennsylvania Bids, differently titled Lewis Park call). Confirm whether these are separate procurements or a revised deadline before publishing either date."
-      }
+      },
+      "release_commit": "73934b8c4c1e0e29eb455878f7b84f1fab1f2d02"
     },
     {
       "slug": "manchester-percent-for-art-call-for-artists",
