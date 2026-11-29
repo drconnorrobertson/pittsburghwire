@@ -24,20 +24,27 @@ def main():
     followups = []
     for entry in entries:
         slug = entry["slug"]
-        for field, label in (("speaker_signup", "speaker signup"), ("application_deadline", "application")):
+        for field, label in (("speaker_signup", "speaker signup"), ("application_deadline", "application"), ("public_comment_deadline", "written comment")):
             if field not in entry:
                 continue
             deadline = entry[field]
-            timestamp = datetime.fromisoformat(deadline["deadline"]).astimezone(EASTERN)
-            if args.date <= timestamp.date() <= args.date + timedelta(days=args.days):
-                deadlines.append((timestamp, slug, label, deadline["source"]))
+            value = deadline["deadline"]
+            if len(value) == 10:
+                day = date.fromisoformat(value)
+                time_label = "time unspecified"
+            else:
+                timestamp = datetime.fromisoformat(value).astimezone(EASTERN)
+                day = timestamp.date()
+                time_label = timestamp.strftime("%H:%M %Z")
+            if args.date <= day <= args.date + timedelta(days=args.days):
+                deadlines.append((day, time_label, slug, label, deadline["source"]))
         check_from = entry.get("follow_up_check_from")
         if check_from and date.fromisoformat(check_from) <= args.date and entry.get("follow_up"):
             followups.append((check_from, slug, entry["follow_up"]))
 
     print("Reader deadlines (Eastern)")
-    for timestamp, slug, label, source in sorted(deadlines):
-        print(f"{timestamp:%Y-%m-%d %H:%M %Z} | {label} | {slug}\n  {source}")
+    for day, time_label, slug, label, source in sorted(deadlines):
+        print(f"{day} {time_label} | {label} | {slug}\n  {source}")
     print("\nFollow-ups ready for review")
     for check_from, slug, note in sorted(followups):
         print(f"{check_from} | {slug}\n  {note}")
