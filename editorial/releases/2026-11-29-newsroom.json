@@ -1613,6 +1613,13 @@
     "exactly_one_matching_newsarticle_headline_and_publication_date": 99,
     "internal_article_body_web_destinations": 136,
     "internal_destinations_with_http_fetch_errors": 0,
-    "scope": "Public news-sitemap cohort only. Internal destination checks follow redirects and exclude fragment validation. Google indexing and ranking are measured separately."
+    "scope": "Public news-sitemap cohort only. Internal destination checks follow redirects and exclude fragment validation. Google indexing and ranking are measured separately.",
+    "internal_fragment_check": {
+      "checked_at": "2026-11-29 09:01:34 UTC",
+      "article_count": 99,
+      "distinct_source_destination_fragment_links": 22,
+      "links_with_existing_fragment_target": 22,
+      "scope": "Article-body links to the public site. The destination HTML contained the named ID or anchor."
+    }
   }
 }
