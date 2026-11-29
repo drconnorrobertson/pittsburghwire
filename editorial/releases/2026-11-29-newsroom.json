@@ -245,6 +245,32 @@
         "rights_advisory": "The catalogue lists no known restrictions on images made by the U.S. government and notes that copied images may be restricted. The HAER caption sheet names Jet Lowe as photographer for this survey image.",
         "verification": "JPEG dimensions verified from the Library of Congress response. The live story references it in the figure, Open Graph metadata and NewsArticle metadata.",
         "original_image_url": "https://cdn.loc.gov/service/pnp/habshaer/pa/pa3600/pa3661/photos/361502pv.jpg"
+      },
+      "public_search_baseline": {
+        "query": "Rachel Carson Bridge centennial Pittsburgh",
+        "observed_at": "2026-11-29 06:37:05 UTC",
+        "footer_location": "16066, Cranberry Township, PA (IP-based)",
+        "wire_article_on_first_page": false,
+        "organic_headline_links_observed": 8,
+        "first_page_sources": [
+          {
+            "name": "WESA",
+            "url": "https://www.wesanews.org/arts-culture/2026-11-20/pittsburgh-rachel-carson-bridge-centennial-anniversary-poster"
+          },
+          {
+            "name": "HistoricBridges.org",
+            "url": "https://historicbridges.org/bridges/browser/?bridgebrowser=pennsylvania/9th/"
+          },
+          {
+            "name": "Rachel Carson Trails Conservancy",
+            "url": "https://rachelcarsontrails.org/Members/sgmentzer/archive/rcbridge200604"
+          },
+          {
+            "name": "David Pohl",
+            "url": "https://www.davidpohl.com/rachel-carson-bridge-100th-anniversary-poster"
+          }
+        ],
+        "settings": "Google All results, pws=0, gl=us, hl=en."
       }
     },
     {
