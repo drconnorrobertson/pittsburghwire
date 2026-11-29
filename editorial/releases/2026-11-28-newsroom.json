@@ -1593,7 +1593,7 @@
     },
     {
       "slug": "pittsburgh-public-schools-magnet-lottery-january-8-2027",
-      "status": "published",
+      "status": "published_verified",
       "application_deadline": {
         "deadline": "2027-01-08T17:00:00-05:00",
         "source": "https://www.pghschools.org/about/enrollment/magnet-schools-homepage/magnet-registration",
@@ -1608,7 +1608,18 @@
       "search_console": {
         "status": "inspection pending",
         "next_check": "2026-12-03",
-        "public_query": "Pittsburgh public schools magnet lottery deadline January 8 2027"
+        "public_query": "Pittsburgh public schools magnet lottery deadline January 8 2027",
+        "measurement": "Check exact-URL indexing, Web impressions and clicks directly in Search Console. Record the Wire’s placement, visible local competitors, and browser location and personalization settings for the saved Google query."
+      },
+      "live_verification": "Canonical article, Neighborhoods archive, RSS and both public sitemaps verified.",
+      "indexing_preflight": {
+        "canonical_url": "https://www.thepittsburghwire.com/news/pittsburgh-public-schools-magnet-lottery-january-8-2027",
+        "canonical_matches": true,
+        "listed_in": [
+          "main sitemap",
+          "news sitemap",
+          "news RSS"
+        ]
       }
     }
   ],
