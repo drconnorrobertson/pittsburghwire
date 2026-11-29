@@ -703,7 +703,8 @@
         "https://firstnightpgh.trustarts.org/events",
         "https://www.trustarts.org/calendar?end_date=240&order_by=date&page=5",
         "https://trustarts.org/production/111084/bang-bang-the-ultimate-variety-show",
-        "https://trustarts.org/production/111016/the-harmon-brothers"
+        "https://trustarts.org/production/111016/the-harmon-brothers",
+        "https://trustarts.org/pct_home/visit/accessibility"
       ],
       "release_commit": "256144bfd69e77b30ec8a90c25830e2f01fb3469",
       "indexing_preflight": {
@@ -748,6 +749,12 @@
           "Pittsburgh Cultural Trust",
           "In Pittsburgh"
         ]
+      },
+      "visitor_planning_update": {
+        "status": "published_verified",
+        "verified_on": "2026-11-29",
+        "commit": "f59cbd3865eee1f99b08d071275c9f87864ed9bf",
+        "details": "Live guide includes child admission rules, estimated finish times for the late shows, and the Trust’s accommodation contact and advance-notice guidance."
       }
     },
     {
