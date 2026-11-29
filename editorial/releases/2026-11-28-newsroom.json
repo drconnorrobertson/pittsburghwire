@@ -95,11 +95,13 @@
       "slug": "pittsburgh-trash-recycling-schedule",
       "section": "guides",
       "status": "update_verified",
-      "follow_up": "Check for a new city notice before the December 25–26 collection shift. Recheck the Northern and Southern January 18–23 recycling window after the city posts its 2027 calendar. The current notice says no service January 19 and attributes the shift to MLK Day. Verify the actual pickup date in the address lookup or a superseding city notice before publishing a day-specific instruction.",
+      "follow_up": "Check for a new city notice before the December 25–26 collection shift. Recheck the Northern and Southern January 18–23 recycling window after the city posts its 2027 calendar. The current notice says no service January 19 and attributes the shift to MLK Day. Verify the actual pickup date in the address lookup or a superseding city notice before publishing a day-specific instruction. By December 21, check both city and county for dated 2026–27 tree recycling notices, then verify current drop-off locations, hours and rules before updating the guide.",
       "follow_up_check_from": "2026-12-18",
       "follow_up_sources": [
         "https://www.pittsburghpa.gov/Resident-Services/Trash-Recycling/Collection-Schedule-and-Newsletter",
-        "https://www.pittsburghpa.gov/Resident-Services/Trash-Recycling"
+        "https://www.pittsburghpa.gov/Resident-Services/Trash-Recycling",
+        "https://www.pittsburghpa.gov/Resident-Services/Trash-Recycling/Drop-Off-Info-Additional-Resources/Christmas-Tree-Recycling",
+        "https://www.alleghenycounty.us/Parks-and-Events/Special-Events/Christmas-Tree-Recycling"
       ],
       "collection_preflight": {
         "checked_at": "2026-11-28 23:58:52 UTC",
