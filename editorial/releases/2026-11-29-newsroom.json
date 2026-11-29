@@ -219,7 +219,15 @@
         "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa3800/pa3845/data/pa3845data.pdf",
         "https://alleghenycounty.legistar.com/LegislationDetail.aspx?GUID=49D58273-1FFA-40AE-93E0-8B8840904B48&ID=1698819",
         "https://rachelcarsontrails.org/Members/sgmentzer/archive/rcbridge200604"
-      ]
+      ],
+      "search_console": {
+        "status": "inspection pending",
+        "next_check": "2026-12-02",
+        "next_action": "Inspect the canonical story in Google Search Console and record exact-page Web clicks and impressions if reported."
+      },
+      "indexing_preflight": {
+        "canonical_url": "https://www.thepittsburghwire.com/news/rachel-carson-bridge-pittsburgh-100th-anniversary"
+      }
     }
   ],
   "preflight": {
@@ -239,6 +247,13 @@
           "slug": "spring-hill-park-improvements-pittsburgh",
           "query": "Spring Hill Park improvements Pittsburgh spring 2027",
           "next_check": "2026-12-02"
+        },
+        {
+          "slug": "rachel-carson-bridge-pittsburgh-100th-anniversary",
+          "query": "Rachel Carson Bridge centennial Pittsburgh",
+          "next_check": "2026-12-02",
+          "search_engine": "Google Web in browser",
+          "capture": "Record the Wire’s organic position or absence in the first 10 organic results, the first three local publishers and official sources, and the observed date and search location. Repeat with the same query and settings."
         }
       ]
     }
