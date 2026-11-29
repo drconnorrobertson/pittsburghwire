@@ -615,14 +615,16 @@
     {
       "slug": "pittsburgh-library-digital-reading-audiobooks",
       "status": "refresh_candidate",
-      "follow_up_check_from": "2026-12-10",
-      "follow_up": "Verify the English Carnegie Library holiday schedule and current remote borrowing instructions. Add a short holiday FAQ to the existing digital reading guide if those details remain current. Link to the library’s calendar for in-person activities and verify event times separately.",
+      "follow_up_check_from": "2026-11-29",
+      "follow_up": "Update the guide’s Allegheny County eLibrary link to https://elibrarycals.org/ first. Verify the new destination in the published guide. Then verify the English holiday schedule before adding the seasonal borrowing FAQ.",
       "follow_up_sources": [
         "https://sw.carnegielibrary.org/about/holiday-closure-schedule/",
-        "https://www.carnegielibrary.org/about/holiday-closure-schedule/"
+        "https://www.carnegielibrary.org/about/holiday-closure-schedule/",
+        "https://elibrary.einetwork.net/",
+        "https://elibrarycals.org/"
       ],
       "source_check": {
-        "summary": "The live sitemap already includes a digital reading and audiobooks guide, a RAD Pass guide, and a meeting-room guide. The library’s Swahili holiday schedule lists December 24 and 25 and January 1 closures and a 5 p.m. closing on December 31. Direct December event listings were not verified."
+        "summary": "The live sitemap already includes a digital reading and audiobooks guide, a RAD Pass guide, and a meeting-room guide. The library’s Swahili holiday schedule lists December 24 and 25 and January 1 closures and a 5 p.m. closing on December 31. Direct December event listings were not verified. The old county eLibrary homepage announces a November 23, 2026 discontinuation and directs readers to elibrarycals.org. The new homepage identifies itself as the Allegheny County eLibrary. This migration makes the link refresh time-sensitive."
       }
     }
   ],
