@@ -1579,16 +1579,16 @@
           "news RSS"
         ]
       },
-      "speaker_signup": {
-        "deadline": "2026-12-04T16:00:00-05:00",
-        "source": "https://www.alleghenycounty.us/Projects-and-Initiatives/Economic-Development/Communities/Active-Allegheny-Grant-Program",
-        "label": "Grant application cutoff for eligible municipalities, nonprofits and councils of governments."
-      },
       "search_console": {
         "status": "inspection pending",
         "next_check": "2026-12-03",
         "public_query": "Active Allegheny grant December 4 2026 walking biking",
         "measurement": "Record exact-URL indexing and Web impressions in direct Search Console. Record visible Wire placement and local competitors for the saved Google query with consistent location and personalization settings."
+      },
+      "application_deadline": {
+        "deadline": "2026-12-04T16:00:00-05:00",
+        "source": "https://www.alleghenycounty.us/Projects-and-Initiatives/Economic-Development/Communities/Active-Allegheny-Grant-Program",
+        "label": "Grant application cutoff for eligible municipalities, nonprofits and councils of governments."
       }
     }
   ],
