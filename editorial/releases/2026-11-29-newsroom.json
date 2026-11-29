@@ -1151,7 +1151,7 @@
         "timing": "Prepublication baseline, November 29"
       },
       "follow_up_check_from": "2026-12-03",
-      "follow_up": "On December 3, verify the first weekend with the Brookline Festival, South Side Winter Fest, and Repair Café organizers. Also check Handmade Arcade ticket availability, Fourth River RSVP availability and the Carnegie library schedule. Then advance this assignment to December 9 to check ticket and schedule changes at City of Asylum and Bakery Square. After that check, advance to December 21 to verify the two Downtown displays that continue into January. On December 7, reconfirm the menorah lighting date with the city and Chabad.",
+      "follow_up": "On December 3, verify the first weekend with the Brookline Festival, South Side Winter Fest, and Repair Café organizers. Also check Handmade Arcade ticket availability, Fourth River RSVP availability and the Carnegie library schedule. Then advance this assignment to December 9 to check ticket and schedule changes at City of Asylum and Bakery Square. After that check, advance to December 21 to verify the two Downtown displays that continue into January. On December 7, reconfirm the menorah lighting date with the city and Chabad. On December 6, recheck the Squirrel Hill festival’s location and closing time with the Jewish Federation and organizer.",
       "follow_up_sources": [
         "https://trees.godlovesbrookline.com/visit/",
         "https://www.carsonstreetpgh.com/events",
@@ -1163,7 +1163,9 @@
         "https://www.handmadearcade.org/holiday-market",
         "https://trustarts.org/event/32836-2026/fourth-river-presents-graphic-design-for-albums-a-panel-discussion",
         "https://acfree.librarycalendar.com/event/hold-carnegie-celebrates-season-4970",
-        "https://www.pittsburghpa.gov/Recreation-Events/Special-Events/Holidays-At-City-County-Building"
+        "https://www.pittsburghpa.gov/Recreation-Events/Special-Events/Holidays-At-City-County-Building",
+        "https://jewishpgh.org/event/chanukah-festival-3/",
+        "https://www.visitpittsburgh.com/events/chanukah-festival/"
       ],
       "reader_discovery": {
         "checked_on": "2026-11-29",
@@ -1218,6 +1220,11 @@
           "slug": "downtown-menorah-lighting",
           "commit": "f90a54986406c8b4f261affcf1bc45b016cb7e1d",
           "notes": "City and Chabad calendar agree on December 8 at 5 p.m.; earlier Downtown Partnership announcement lists December 4."
+        },
+        {
+          "slug": "squirrel-hill-chanukah-festival",
+          "commit": "f0705e1fb8047dafd6a10766fdf5e17137bbafdb",
+          "notes": "Sources agree on December 7 at 5 p.m.; Jewish Federation puts festival on Beacon off Murray, Visit Pittsburgh gives another intersection and closing time."
         }
       ]
     },
