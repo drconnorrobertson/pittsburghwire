@@ -2000,19 +2000,25 @@
       "slug": "pittsburgh-winter-break-camps-december-2026",
       "status": "published_verified",
       "follow_up_check_from": "2026-12-15",
-      "follow_up": "Recheck camp registration and availability, including any newly posted pricing or waitlists. Remove or label closed sessions before winter break.",
+      "follow_up": "Check the three date-specific Children’s Museum pages and three grade-specific Assemble pages for openings or waitlists. Verify Assemble’s December 21 and 22 cutoffs. Recheck Magee for posted registration, fees and availability, and update the live guide with any changes.",
       "follow_up_sources": [
         "https://www.pittsburghpa.gov/Recreation-Events/CitiParks/Recreation-Centers/Magee-Recreation-Center",
         "https://assemblepgh.jumbula.com/day-camps",
         "https://pittsburghkids.org/day-camps/",
-        "https://carnegiemnh.org/event/wintertide-2026/2026-12-28/"
+        "https://carnegiemnh.org/event/wintertide-2026/2026-12-28/",
+        "https://assemblepgh.jumbula.com/2026IHFall/CozyWinterWonderlandDayCamp1st2nd",
+        "https://assemblepgh.jumbula.com/2026IHFall/CozyWinterWonderlandDayCamp3rd4th",
+        "https://assemblepgh.jumbula.com/2026IHFall/CozyWinterWonderlandDayCamp5th8th",
+        "https://secure.pittsburghkids.org/day-camp/3852",
+        "https://secure.pittsburghkids.org/day-camp/3853",
+        "https://secure.pittsburghkids.org/day-camp/3854"
       ],
       "source_check": {
         "date": "2026-11-29",
         "summary": "Magee lists Dec. 28–31 camp for ages 7–12. Assemble lists one grade-banded camp each day Dec. 28–30. Children’s Museum lists Dec. 28–30 day camps at $75 per child per day, or $65 for members. Verify registration and fees directly before publication."
       },
       "url": "https://www.thepittsburghwire.com/news/pittsburgh-winter-break-camps-december-2026",
-      "live_verification": "Production article, main news archive, RSS and both sitemaps verified.",
+      "live_verification": "Production article, main news archive, RSS and both sitemaps verified. The December roundup links to the camp guide. The live article contains three direct Assemble registrations and three date-specific Children’s Museum booking links.",
       "search_console": {
         "status": "inspection pending",
         "next_check": "2026-12-04",
