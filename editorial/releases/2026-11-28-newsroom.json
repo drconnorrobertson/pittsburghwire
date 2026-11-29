@@ -1200,6 +1200,17 @@
         "PPS Microsoft Bookings form",
         "Pittsburgh Water Bonfire solicitation"
       ]
+    },
+    "modification_dates": {
+      "checked_at": "2026-11-29 00:17:37 UTC",
+      "verified_live": [
+        "pittsburgh-2027-budget-hearing-december-10",
+        "pittsburgh-public-schools-2027-budget-hearing-december-9",
+        "pittsburgh-catch-basin-replacement-2027-storm-drains"
+      ],
+      "date_modified": "2026-11-28",
+      "main_sitemap_lastmod": "2026-11-28",
+      "update_instructions": "For substantive updates on a later Eastern date, advance the article’s dateModified and leave datePublished set to the original date. After deployment, verify main sitemap lastmod matches the substantive revision date. Check Search Console’s crawl date before attributing a change in visibility to the revision."
     }
   }
 }
