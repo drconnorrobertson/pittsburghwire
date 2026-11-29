@@ -518,6 +518,7 @@ def build_category_pages(repo, articles, today=None):
             reader_resources = """
     <section aria-labelledby="park-resources">
       <h2 id="park-resources">Follow park projects and give feedback</h2>
+      <p>Use the city’s project map to find a park near you. An Open listing invites public feedback. The map also accepts general feedback about park sites, including those without an open project.</p>
       <ul>
         <li><a href="https://engage.pittsburghpa.gov/park-playground-improvements">Find Pittsburgh park and playground projects</a></li>
         <li><a href="/news/frick-environmental-center-accessibility-upgrades-pittsburgh">Review Frick Environmental Center’s accessibility plans and survey</a></li>
