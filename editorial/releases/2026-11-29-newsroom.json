@@ -1122,7 +1122,7 @@
         "timing": "Prepublication baseline, November 29"
       },
       "follow_up_check_from": "2026-12-03",
-      "follow_up": "On December 3, verify the first weekend with the Brookline Festival, South Side Winter Fest, and Repair Café organizers. Then advance this assignment to December 9 to check ticket and schedule changes at City of Asylum and Bakery Square. After that check, advance to December 21 to verify the two Downtown displays that continue into January.",
+      "follow_up": "On December 3, verify the first weekend with the Brookline Festival, South Side Winter Fest, and Repair Café organizers. Also check Handmade Arcade ticket availability, Fourth River RSVP availability and the Carnegie library schedule. Then advance this assignment to December 9 to check ticket and schedule changes at City of Asylum and Bakery Square. After that check, advance to December 21 to verify the two Downtown displays that continue into January.",
       "follow_up_sources": [
         "https://trees.godlovesbrookline.com/visit/",
         "https://www.carsonstreetpgh.com/events",
@@ -1130,7 +1130,10 @@
         "https://getinvolved.pittsburghpa.gov/gingerbread-house-competition",
         "https://www.repaircafepgh.com/events/2026-dec-repair-cafe",
         "https://cityofasylum.org/program/thursday-night-jazz-lou-stellute-quintet/",
-        "https://www.bakery-square.com/events/holly-jolly-holiday-party?edid=1912"
+        "https://www.bakery-square.com/events/holly-jolly-holiday-party?edid=1912",
+        "https://www.handmadearcade.org/holiday-market",
+        "https://trustarts.org/event/32836-2026/fourth-river-presents-graphic-design-for-albums-a-panel-discussion",
+        "https://acfree.librarycalendar.com/event/hold-carnegie-celebrates-season-4970"
       ],
       "reader_discovery": {
         "checked_on": "2026-11-29",
@@ -1167,6 +1170,14 @@
         {
           "slug": "repair-cafe",
           "commit": "fdaf53ac8696e023c4b343f68b47b2d7336a4de1"
+        },
+        {
+          "slug": "handmade-arcade",
+          "commit": "a4c206761e0882a5adab6206689342cc2c63b950"
+        },
+        {
+          "slug": "fourth-river-and-carnegie-library",
+          "commit": "fc0f53093b921bb1e4db235f62de81acf92fca72"
         }
       ]
     },
