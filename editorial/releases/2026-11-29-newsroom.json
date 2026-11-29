@@ -1755,6 +1755,24 @@
         "date": "2026-11-29",
         "summary": "Sweetwater confirms the named scholarship. The Arts Council lists December 6 for high school students. Its linked form returned HTTP 401 on direct fetch, so public access and cycle-specific terms are unverified."
       }
+    },
+    {
+      "slug": "read-pittsburgh-zines-issues-voices-access",
+      "section": "guides",
+      "url": "https://www.thepittsburghwire.com/guides/read-pittsburgh-zines-issues-voices-access/",
+      "status": "update_verified",
+      "follow_up_check_from": "2026-12-01",
+      "follow_up": "Check whether the organizer’s 2027 exhibitor page confirms submissions closed or were extended. Separately, before March 14, confirm the free public event hours, venue, accessibility and volunteer information. Update the existing zine guide if the organizer publishes changes.",
+      "follow_up_sources": [
+        "https://www.pieburgh.com/",
+        "https://www.pieburgh.com/apply",
+        "https://www.pieburgh.com/faqs"
+      ],
+      "source_check": {
+        "date": "2026-11-29",
+        "summary": "The organizer confirms the March 14 event, hours, location and free admission. The Arts Council lists a November 30 exhibitor cutoff. The organizer’s application page does not display a cutoff in the retrieved content, so the guide links its application page without publishing the deadline as confirmed."
+      },
+      "live_verification": "The Expo section and organizer links were verified in the live zine guide."
     }
   ],
   "preflight": {
