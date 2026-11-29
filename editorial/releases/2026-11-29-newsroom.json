@@ -4479,10 +4479,20 @@
         "indexnow_http_status": 200,
         "brave_direct_confirmed": false,
         "brave_status": "Canonical URLs confirmed in live sitemap. Brave submission pending human verification."
+      },
+      {
+        "date": "2026-11-29",
+        "urls": [
+          "https://www.thepittsburghwire.com/news/negley-avenue-safety-project-east-liberty",
+          "https://www.thepittsburghwire.com/news/lincoln-avenue-safety-project-atwell-verona"
+        ],
+        "indexnow_http_status": 200,
+        "brave_direct_confirmed": false,
+        "brave_status": "Canonical URLs confirmed in live sitemap. Brave submission pending human verification."
       }
     ],
     "reconciliation": {
-      "checked_at": "2026-11-29 17:49:36 UTC",
+      "checked_at": "2026-11-29 17:52:30 UTC",
       "indexnow_accepted_canonical_urls": 180,
       "brave_canonical_urls_with_direct_receipt": 17,
       "brave_urls_without_any_direct_receipt": 163,
@@ -5006,6 +5016,20 @@
         "commit": "dcc39493134fae664c20c0cd28f9a4a80d6c5613",
         "status": "live_verified_editorial_review",
         "scope": "Verified final design budget request, project scope and detour information sources."
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/news/negley-avenue-safety-project-east-liberty",
+        "visible_main_words": 2133,
+        "commit": "a3213b33f42e0bc027b0716b74d70ceea92fcabb",
+        "status": "live_verified_editorial_review",
+        "scope": "Verified design presentation, funding and crash reporting windows. Final layout and construction timing unconfirmed."
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/news/lincoln-avenue-safety-project-atwell-verona",
+        "visible_main_words": 2114,
+        "commit": "4eafb9304055ae4acd9d2d69b2c003bbedcfcb0a",
+        "status": "live_verified_editorial_review",
+        "scope": "Verified November drawings, grant, proposed feature locations and design status."
       }
     ],
     "historical_release_sample": {
@@ -5083,11 +5107,11 @@
       }
     ],
     "current_snapshot": {
-      "checked_at": "2026-11-29 17:49:36 UTC",
+      "checked_at": "2026-11-29 17:52:30 UTC",
       "unique_urls_measured": 307,
-      "below_minimum": 238,
+      "below_minimum": 236,
       "pass_word_count_only": 0,
-      "live_verified_after_editorial_review_or_expansion": 69,
+      "live_verified_after_editorial_review_or_expansion": 71,
       "neighborhood_overview_words": {
         "north-side": 2126,
         "regent-square": 2053,
