@@ -4094,6 +4094,15 @@
         "indexnow_http_status": 200,
         "brave_direct_confirmed": false,
         "brave_status": "Canonical URL confirmed in live sitemap. Brave submission pending human verification."
+      },
+      {
+        "date": "2026-11-29",
+        "urls": [
+          "https://www.thepittsburghwire.com/news/pittsburgh-water-88-percent-lead-line-replacement-2027"
+        ],
+        "indexnow_http_status": 200,
+        "brave_direct_confirmed": false,
+        "brave_status": "Canonical URL confirmed in live sitemap. Brave submission pending human verification."
       }
     ],
     "reconciliation": {
@@ -4243,6 +4252,13 @@
         "commit": "903e93035539d493f0c2d430f6effadcc1969645",
         "status": "live_verified_editorial_review",
         "scope": "Checked official agenda, short-term renter assistance, legal and tangled-title referrals, closure of the repair grant round and where to track decisions."
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/news/pittsburgh-water-88-percent-lead-line-replacement-2027",
+        "visible_main_words": 2090,
+        "commit": "a33acc51629da23ccf421ccad1a91e920c366386",
+        "status": "live_verified_editorial_review",
+        "scope": "Official milestone and program estimates, lead map versus material survey and testing, replacement coordination and restoration, reimbursement and December board notice."
       }
     ],
     "historical_release_sample": {
@@ -4320,11 +4336,11 @@
       }
     ],
     "current_snapshot": {
-      "checked_at": "2026-11-29 16:20:10 UTC",
+      "checked_at": "2026-11-29 16:22:28 UTC",
       "unique_urls_measured": 306,
-      "below_minimum": 290,
+      "below_minimum": 289,
       "pass_word_count_only": 0,
-      "live_verified_after_editorial_review_or_expansion": 16,
+      "live_verified_after_editorial_review_or_expansion": 17,
       "neighborhood_overview_words": {
         "north-side": 2126,
         "regent-square": 2053,
