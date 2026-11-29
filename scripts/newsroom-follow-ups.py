@@ -124,8 +124,8 @@ def main():
         print(f"Last known status: {inspection.get('status', 'unknown')}")
         if inspection.get("public_query"):
             print(f"Google query: {inspection['public_query']}")
-        if inspection.get("measurement"):
-            print(inspection["measurement"])
+        if measurement := inspection.get("measurement") or inspection.get("next_action"):
+            print(measurement)
         print("Use Google Search Console URL Inspection and update search_console.next_check.")
 
     print(f"\n{len(benchmarks)} search checks due through {args.as_of}")
@@ -159,8 +159,8 @@ def main():
                 print(f"Most recent observation: web position {position}")
             if location := observation.get("footer_location"):
                 print(f"Observation location: {location}")
-        if measurement:
-            print(measurement)
+        if instructions := benchmark.get("capture") or measurement:
+            print(instructions)
         print("After recording results, advance next_check or clear it if the check is complete.")
 
 
