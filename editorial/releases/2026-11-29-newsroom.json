@@ -772,6 +772,21 @@
         "https://www.alleghenycounty.us/Projects-and-Initiatives/Economic-Development/Communities/Active-Allegheny-Grant-Program",
         "https://acedprograms.alleghenycounty.us/Programs/105"
       ]
+    },
+    {
+      "slug": "pittsburgh-free-youth-volleyball-west-penn-winter-2027",
+      "status": "committed_pending_live_verification",
+      "release_commit": "832a9ee37c832cddd39df52a5e311ea67d9a801e",
+      "follow_up_check_from": "2026-12-18",
+      "follow_up": "Recheck the city registration page for availability and the noon December 27 cutoff before the holiday.",
+      "follow_up_sources": [
+        "https://www.pittsburghpa.gov/Recreation-Events/CitiParks/CitiSports/Volleyball"
+      ],
+      "search_console": {
+        "status": "inspection pending",
+        "next_check": "2026-12-03",
+        "public_query": "Pittsburgh free youth volleyball West Penn winter 2027"
+      }
     }
   ],
   "preflight": {
