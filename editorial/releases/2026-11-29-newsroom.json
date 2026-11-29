@@ -2310,6 +2310,17 @@
     "news_sitemap_urls_missing_from_rss": 0,
     "news_sitemap_urls_missing_from_main_sitemap": 0,
     "live_article_exceptions": 0,
-    "scope": "All 108 news sitemap URLs were fetched directly and checked for redirects, an exact self-canonical, no noindex directive in the robots meta or X-Robots-Tag header, and a link in the public news archive. These checks cover public discovery surfaces and do not establish Google indexing."
+    "scope": "All 108 news sitemap URLs were fetched directly and checked for redirects, an exact self-canonical, no noindex directive in the robots meta or X-Robots-Tag header, and a link in the public news archive. These checks cover public discovery surfaces and do not establish Google indexing.",
+    "robots_txt": {
+      "rechecked_at_utc": "2026-11-29 11:32:04 UTC",
+      "news_sitemap_advertised": true,
+      "news_urls_checked": 108,
+      "allowed_for_googlebot": 108,
+      "allowed_for_googlebot_news": 108,
+      "publication_dates": {
+        "2026-11-28": 74,
+        "2026-11-29": 34
+      }
+    }
   }
 }
