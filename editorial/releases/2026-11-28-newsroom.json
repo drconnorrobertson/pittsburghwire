@@ -137,7 +137,8 @@
       "follow_up_sources": [
         "https://www.pittsburghpa.gov/City-Government/The-City-Council/Clerks-Office/Council-Meeting-Schedule",
         "https://pittsburgh.legistar.com/LegislationDetail.aspx?GUID=15236DB2-3C94-446F-A3B3-832834B3B09C&ID=8291990&Options=&Search=",
-        "https://www.pittsburghpa.gov/files/assets/city/v/1/dcp/documents/notices-and-upcoming-meetings/city-council-public-notice-for-cb-2026-1011.pdf"
+        "https://www.pittsburghpa.gov/files/assets/city/v/1/dcp/documents/notices-and-upcoming-meetings/city-council-public-notice-for-cb-2026-1011.pdf",
+        "https://pittsburgh.legistar.com/MeetingDetail.aspx?G=B84377D7-CD7F-434A-A5AB-A7BCD775D91D&GID=115&LEGID=12134"
       ],
       "search_console": {
         "status": "indexed",
@@ -152,6 +153,14 @@
       "speaker_signup": {
         "deadline": "2026-11-30T11:00:00-05:00",
         "source": "https://www.pittsburghpa.gov/files/assets/city/v/1/dcp/documents/notices-and-upcoming-meetings/city-council-public-notice-for-cb-2026-1011.pdf"
+      },
+      "hearing_preflight": {
+        "checked_at": "2026-11-29 00:42:07 UTC",
+        "meeting": "2026-11-30T14:30:00-05:00",
+        "speaker_cutoff": "2026-11-30T12:30:00-05:00",
+        "agenda_status": "Final",
+        "action_status": "No action posted",
+        "source": "https://pittsburgh.legistar.com/MeetingDetail.aspx?G=B84377D7-CD7F-434A-A5AB-A7BCD775D91D&GID=115&LEGID=12134"
       }
     },
     {
@@ -594,7 +603,8 @@
       "follow_up_check_from": "2026-11-29",
       "follow_up_sources": [
         "https://www.pittsburghpa.gov/City-Government/The-City-Council/Clerks-Office/Council-Meeting-Schedule",
-        "https://pittsburgh.legistar.com/LegislationDetail.aspx?ID=8291873"
+        "https://pittsburgh.legistar.com/LegislationDetail.aspx?ID=8291873",
+        "https://pittsburgh.legistar.com/MeetingDetail.aspx?G=B84377D7-CD7F-434A-A5AB-A7BCD775D91D&GID=115&LEGID=12134"
       ],
       "pre_hearing_check": {
         "checked_at": "2026-11-28 23:38:19 UTC",
@@ -605,6 +615,14 @@
       "speaker_signup": {
         "deadline": "2026-11-30T12:30:00-05:00",
         "source": "https://www.pittsburghpa.gov/City-Government/The-City-Council/Clerks-Office/Council-Meeting-Schedule"
+      },
+      "hearing_preflight": {
+        "checked_at": "2026-11-29 00:42:07 UTC",
+        "meeting": "2026-11-30T14:30:00-05:00",
+        "speaker_cutoff": "2026-11-30T12:30:00-05:00",
+        "agenda_status": "Final",
+        "action_status": "No action posted",
+        "source": "https://pittsburgh.legistar.com/MeetingDetail.aspx?G=B84377D7-CD7F-434A-A5AB-A7BCD775D91D&GID=115&LEGID=12134"
       }
     },
     {
