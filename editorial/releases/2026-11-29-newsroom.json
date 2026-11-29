@@ -1240,5 +1240,42 @@
       }
     ],
     "scope": "Google confirms indexing for these three exact URLs. Recheck the Market Square and school calendar crawl after their latest edits. Rankings and click gains require separate measurement."
+  },
+  "holiday_cluster_google_benchmark": {
+    "checked_at": "2026-11-29 08:31:22 UTC",
+    "method": "Chrome desktop Google with pws=0. Footer said results are not personalized and showed 16066 Cranberry Township, PA, from IP. Count only visible Web result headings, excluding AI Overview, social and other features.",
+    "results": [
+      {
+        "query": "Pittsburgh Public Schools winter break 2026 2027",
+        "wire_web_position": 4,
+        "above": [
+          "Pittsburgh School District calendar",
+          "District calendar PDF",
+          "PPS BoardDocs calendar"
+        ],
+        "prior": "November 28 same query, personalization disabled and same displayed location, Wire absent from observed first page."
+      },
+      {
+        "query": "Market Square Holiday Market Pittsburgh Christmas Eve hours 2026",
+        "wire_web_position": 2,
+        "above": [
+          "Pittsburgh Downtown Partnership"
+        ],
+        "other_local_sources": [
+          "Visit Pittsburgh",
+          "Pittsburgh Magazine"
+        ]
+      },
+      {
+        "query": "Highmark Winter Glow Arts Landing Pittsburgh",
+        "wire_web_position": null,
+        "first_page": "Wire absent",
+        "other_local_sources": [
+          "Pittsburgh Cultural Trust",
+          "PGH Events",
+          "Kidsburgh"
+        ]
+      }
+    ]
   }
 }
