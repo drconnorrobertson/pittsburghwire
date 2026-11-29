@@ -3956,6 +3956,15 @@
         "indexnow_http_status": 200,
         "brave_direct_confirmed": false,
         "brave_status": "Pending human verification."
+      },
+      {
+        "date": "2026-11-29",
+        "urls": [
+          "https://www.thepittsburghwire.com/news/pittsburgh-library-of-things-borrow-assistive-items"
+        ],
+        "indexnow_http_status": 200,
+        "brave_direct_confirmed": false,
+        "brave_status": "Pending human verification."
       }
     ],
     "reconciliation": {
@@ -4048,7 +4057,25 @@
         "release_status": "published_verified",
         "indexnow_http_status": 200,
         "brave_status": "pending human verification"
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/news/pittsburgh-library-of-things-borrow-assistive-items",
+        "visible_main_words": 2036,
+        "commit": "bf2b271f18410743f0498d06b7bf1680293f8fc0",
+        "checked": "Live article body above the threshold; device examples, exact catalog links, pickup and return planning, Western Allegheny lending rules, TechOWL and CLASS cross-checked.",
+        "release_status": "published_verified",
+        "indexnow_http_status": 200,
+        "brave_status": "pending human verification"
       }
-    ]
+    ],
+    "historical_release_sample": {
+      "additional_unique_urls": 115,
+      "below_minimum": 115,
+      "source_records": [
+        "editorial/additional-100-completion-audit-2026-10-13.json",
+        "editorial/timely-news-ledger.json"
+      ],
+      "manual_quality_review": "pending"
+    }
   }
 }
