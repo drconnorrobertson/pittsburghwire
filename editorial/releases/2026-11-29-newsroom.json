@@ -1980,7 +1980,19 @@
         "next_check": "2026-12-04",
         "public_query": "Afters Cafe Squirrel Hill Lawrenceville Pittsburgh hours"
       },
-      "live_verification": "Production article, both neighborhood guide destinations, Business and main news archives, RSS, and both sitemaps verified."
+      "live_verification": "Production article, both neighborhood guide destinations, Business and main news archives, RSS, and both sitemaps verified. Both neighborhood guide links back to the article were verified.",
+      "public_search_baseline": {
+        "query": "Afters Cafe Squirrel Hill Lawrenceville Pittsburgh hours",
+        "checked_at": "2026-11-29 12:52:10 UTC",
+        "surface": "Google desktop Chrome, pws=0; footer confirms results are not personalized",
+        "footer_location": "16066, Cranberry Township, PA, from IP",
+        "wire_article_on_first_page": false,
+        "leading_relevant_sites": [
+          "Afters Cafe official site",
+          "Local listings for both addresses",
+          "Business social profile"
+        ]
+      }
     }
   ],
   "preflight": {
@@ -2140,6 +2152,12 @@
           "query": "Three Rivers Arts Festival 2027 Artist Market application January 31",
           "next_check": "2026-12-04",
           "capture": "Repeat in desktop Chrome with personalization disabled. Record first-page visibility, position if shown, leading results and observed location."
+        },
+        {
+          "slug": "afters-cafe-squirrel-hill-lawrenceville-pittsburgh",
+          "query": "Afters Cafe Squirrel Hill Lawrenceville Pittsburgh hours",
+          "next_check": "2026-12-04",
+          "capture": "Repeat the exact nonpersonalized desktop Chrome query and note first-page visibility, organic position if shown, leading sources and observed location."
         }
       ]
     },
