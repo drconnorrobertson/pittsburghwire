@@ -450,6 +450,39 @@
         "referring_sitemaps_detected": false,
         "measurement": "Reinspect the Parks Directory and sample a park profile and amenity group following discovery of all 169 URLs in the dedicated sitemap."
       }
+    },
+    {
+      "slug": "allegheny-county-courthouse-holiday-concerts-pittsburgh-2026",
+      "status": "published_verified",
+      "follow_up": "Compare the county’s live performance table with the Wire’s concert guide and correct any date, performer or time changes. Recheck exact-page Search Console Web performance if post-publication dates are available.",
+      "follow_up_sources": [
+        "https://www.alleghenycounty.us/Parks-and-Events/Special-Events/Holiday-Music-Program/Holiday-Music-Program"
+      ],
+      "follow_up_check_from": "2026-12-07",
+      "live_verification": "Exact canonical returned HTTP 200 with a self-canonical and NewsArticle markup. Linked from the news archive and listed in both public sitemaps.",
+      "neighborhood_link_verification": {
+        "source": "https://www.thepittsburghwire.com/neighborhoods/downtown/",
+        "checked_at_utc": "2026-11-29 05:03:28 UTC",
+        "status": "Live link verified"
+      },
+      "public_search_baseline": {
+        "checked_at_utc": "2026-11-29 05:18:12 UTC",
+        "query": "Allegheny County Courthouse holiday concerts December 2026",
+        "surface": "Google desktop Web results, pws=0",
+        "footer_location": "16066, Cranberry Township, PA",
+        "wire_article_on_first_page": true,
+        "wire_web_result_position": 4,
+        "observed_above": [
+          "Allegheny County Holiday Music Program",
+          "Allegheny County Holiday Music Program event detail",
+          "Pittsburgh Downtown Partnership December 11 event"
+        ],
+        "observed_below": [
+          "Pittsburgh Downtown Partnership December 4 event",
+          "WPXI"
+        ],
+        "note": "Counted linked Web result headings, excluding AI Overview and navigation. One observation."
+      }
     }
   ],
   "preflight": {
@@ -687,6 +720,11 @@
       "noon": "Quaker Valley High School Choirs",
       "12:50 p.m.": "CAPA 6-12 Vocal Ensembles"
     },
-    "web_performance": "Exact-page Search Console report did not load during this check."
+    "web_performance": "Exact-page Search Console report did not load during this check.",
+    "full_table": {
+      "checked_at": "2026-11-29 06:51:34 UTC",
+      "dates_matched": 17,
+      "performance_slots_matched": 34
+    }
   }
 }
