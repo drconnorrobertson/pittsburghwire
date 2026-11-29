@@ -2258,6 +2258,12 @@
       "/news/shapiro-600-million-downtown-pittsburgh-revitalization"
     ],
     "discovery_checks": "None of the nine paths was present in the main or news sitemap, homepage, news archive, Business or Development archive, or Lawrenceville and Hazelwood Green guides checked.",
-    "next_action": "Inspect legacy story history for a verified equivalent before adding redirects. The five tag URLs have no verified matching archive."
+    "next_action": "Inspect legacy story history for a verified equivalent before adding redirects. The five tag URLs have no verified matching archive.",
+    "path_list_recheck": {
+      "date": "2026-11-29",
+      "paths_checked": 10,
+      "http_404": 10,
+      "summary": "All ten explicitly listed paths returned HTTP 404 after following redirects. The earlier aggregate gives nine 404s across 31 examples and conflicts with the recorded path list. This check confirms the ten named paths only. Reconcile the full cohort before reporting its totals. Current sitemap has related Hazelwood Green and Lawrenceville coverage, but no verified equivalent for the four legacy article URLs."
+    }
   }
 }
