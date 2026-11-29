@@ -506,6 +506,20 @@
         "next_check": "2026-12-02",
         "public_query": "Allegheny County I Voted sticker contest 2026"
       }
+    },
+    {
+      "slug": "fourth-river-free-music-design-workshops-pittsburgh-december-2026",
+      "status": "reporting_pending",
+      "follow_up_check_from": "2026-11-29",
+      "follow_up": "Prepare a guide to free December music-design events. Verify RSVP availability for December 4 and the application steps and timing for December 12. Both Tech25 listings show 4 p.m.; the workshop listing also says a panel follows, so confirm the sequence before promising attendees can do both.",
+      "source_check": {
+        "summary": "The Trust lists a December 4 album-design panel at 5:30 p.m. at Wood Street Galleries and two free December 12 listings at Tech25 in Mount Oliver. The hands-on Resolume workshop is for adults 18 and older, requires an application, and asks participants to bring a laptop."
+      },
+      "follow_up_sources": [
+        "https://trustarts.org/event/32836-2026/fourth-river-presents-graphic-design-for-albums-a-panel-discussion",
+        "https://www.trustarts.org/event/32839-2026/fourth-river-presents-concert-visuals-collaborators-in-conversation",
+        "https://trustarts.org/event/32840-2026/fourth-river-presents-resolume-workshop-with-strangeloop-studios"
+      ]
     }
   ],
   "preflight": {
