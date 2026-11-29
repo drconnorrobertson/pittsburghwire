@@ -3965,6 +3965,15 @@
         "indexnow_http_status": 200,
         "brave_direct_confirmed": false,
         "brave_status": "Pending human verification."
+      },
+      {
+        "date": "2026-11-29",
+        "urls": [
+          "https://www.thepittsburghwire.com/news/free-things-to-do-pittsburgh-december-2026"
+        ],
+        "indexnow_http_status": 200,
+        "brave_direct_confirmed": false,
+        "brave_status": "Pending human verification."
       }
     ],
     "reconciliation": {
@@ -4076,6 +4085,15 @@
         "editorial/timely-news-ledger.json"
       ],
       "manual_quality_review": "pending"
-    }
+    },
+    "coverage_reviews": [
+      {
+        "url": "https://www.thepittsburghwire.com/news/free-things-to-do-pittsburgh-december-2026",
+        "visible_main_words": 3109,
+        "commit": "aa9f2c69f713a5b6a4ab21faff4e348f76c7a053",
+        "scope": "Reviewed seasonal search intent, activity selection by age, weather and cost, in-article anchors, and organizer admission. Direct HTTP checked 49 external links; 41 succeeded and 8 returned 403 in the verifier. Dormont notice verified separately in public search. Remaining restricted links require follow-up.",
+        "status": "live_verified_partial_source_recheck"
+      }
+    ]
   }
 }
