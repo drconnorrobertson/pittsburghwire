@@ -154,7 +154,8 @@ if date(2026, 11, 29) <= local_date <= date(2026, 12, 31) and any(
 ):
     archive_html = archive_html.replace(
         '<p class="page-count">',
-        f'<p><a href="/news/{december_guide}">Free December events in Pittsburgh</a></p>\n'
+        f'<p><a href="/news/{december_guide}">Free December events in Pittsburgh</a> · '
+        f'<a href="/news/{december_guide}#december-volunteering">December volunteer opportunities</a></p>\n'
         '    <p class="page-count">',
         1,
     )
