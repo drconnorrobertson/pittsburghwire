@@ -223,6 +223,12 @@ def reference(item, by_slug, city):
             "December 2026 Food Bank pickup locations",
         )
         reporting += f"<p>See {groceries} and find the Food Bank’s ongoing distribution calendar.</p>"
+    if item["name"] == "Manchester":
+        art = link(
+            "/news/manchester-percent-for-art-call-for-artists-2026",
+            "Manchester’s Percent for Art commission",
+        )
+        reporting += f"<p>See {art} for the proposal schedule, project budget and applicant requirements.</p>"
     if item["name"] == "Hazelwood":
         lewis_park = link(
             "/news/lewis-park-hazelwood-two-public-art-calls-2026",
