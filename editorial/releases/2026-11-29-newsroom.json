@@ -142,18 +142,24 @@
       }
     },
     {
-      "slug": "free-downtown-pittsburgh-art-galleries-winter-2026-2027",
-      "status": "reporting_pending",
-      "follow_up_check_from": "2026-11-30",
-      "follow_up": "Build a free Downtown gallery itinerary for the Arts and Culture archive and weekend guide. Pair the neighboring 820 Gallery and SPACE Gallery exhibits on Liberty Avenue, with Wood Street Galleries as an optional stop. Check each gallery’s day-by-day holiday hours, accessible entrance information and whether the exhibit list changes before publication. The Trust’s Wood Street exhibit page and free-events calendar show different closing dates for Synaesthetic Systems; confirm with the gallery before giving a final date.",
+      "slug": "free-art-galleries-pittsburgh-cultural-district-winter-2026-2027",
+      "status": "published_verified",
+      "follow_up_check_from": "2026-12-16",
+      "follow_up": "Recheck holiday hours and first exhibition closing date. Confirm any changes to large-print availability before revising the guide. Independently confirm Wood Street’s conflicting closing dates if adding a third stop.",
       "follow_up_sources": [
         "https://trustarts.org/exhibit/32743/no-body",
         "https://trustarts.org/exhibit/32224-2026/public-utility-commission",
         "https://trustarts.org/exhibit/32773/synaesthetic-systems-a-strangeloop-studios-retrospective",
-        "https://trustarts.org/pct_home/events/series/free-events"
+        "https://trustarts.org/pct_home/events/series/free-events",
+        "https://trustarts.org/pct_home/visual-arts/visit"
       ],
       "source_check": {
         "summary": "The Trust lists no body at 820 Liberty Avenue through May 9, 2027 and Public Utility Commission at 812 Liberty Avenue through March 7, 2027. Both listings mark the exhibitions free. The Synaesthetic Systems closing dates currently shown are January 1 and January 10, 2027."
+      },
+      "release_commit": "1806cd94087ca9bd9e072669c9301238d1ea67c7",
+      "live_verification": "Public article, main and Arts and Culture archives, and both sitemaps verified.",
+      "indexing_preflight": {
+        "canonical_url": "https://www.thepittsburghwire.com/news/free-art-galleries-pittsburgh-cultural-district-winter-2026-2027"
       }
     }
   ],
