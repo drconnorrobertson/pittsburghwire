@@ -41,6 +41,8 @@ feed_items = []
 for article in articles:
     page = ROOT / "news" / article["slug"] / "index.html"
     html = page.read_text(encoding="utf-8")
+    if html.count('<article class="article-body">') > 1:
+        raise SystemExit(f"Duplicate article body in {page.relative_to(ROOT)}")
     canonical = re.search(r'<link\s+rel="canonical"\s+href="([^"]+)"', html)
     if canonical and 'name="robots" content="noindex' not in html:
         updated = html
