@@ -169,6 +169,12 @@ def reference(item, by_slug, city):
             "Faison and Lincoln school transition coverage",
         )
         reporting += f"<p>See the {school} for attendance-zone updates and the district’s school lookup.</p>"
+    if item["name"] == "East Liberty":
+        transit = link("/news/east-liberty-transit-district-phase-three-penn-shady", "East Liberty transit district financing plan")
+        reporting += f"<p>Follow the {transit} for proposed sidewalks and crossings near Penn and Shady and the status of City Council’s review.</p>"
+    if item["name"] == "North Oakland":
+        parking = link("/news/north-oakland-hybrid-parking-winthrop-filmore", "Winthrop and Filmore hybrid parking proposal")
+        reporting += f"<p>See the {parking} for the affected blocks and how visitor parking would work.</p>"
     if item["name"] in {"Friendship", "East Liberty"}:
         bridge = link(
             "/news/south-negley-avenue-bridge-replacement-pittsburgh",
