@@ -2081,7 +2081,22 @@
           "next_check": "2026-12-29",
           "comparison_instruction": "Repeat the exact-page Web performance report for November 29–December 26 once the period is fully reported. Compare clicks, impressions, CTR and position. Use query rows to check what readers are finding."
         }
-      }
+      },
+      "live_verification": "Verified updated headline, PIN reset steps, cancellation instructions, and reciprocal Carnegie Library guide link on the live article."
+    },
+    {
+      "slug": "plan-carnegie-library-visit",
+      "section": "guides",
+      "status": "update_verified",
+      "url": "https://www.thepittsburghwire.com/guides/plan-carnegie-library-visit/",
+      "live_verification": "Verified the Library of Things section, direct county catalog links for curling and bocce, museum experience kit search, and reciprocal link to the RAD Pass guide.",
+      "follow_up_check_from": "2026-12-15",
+      "follow_up": "Recheck catalog links and validate any current borrowing or branch pickup instructions before adding them. Confirm that the reciprocal RAD Pass links still resolve.",
+      "follow_up_sources": [
+        "https://acl.bibliocommons.com/v2/record/S209C4118286",
+        "https://acl.bibliocommons.com/v2/record/S209C4118255",
+        "https://radpass.org/faq/"
+      ]
     }
   ],
   "preflight": {
