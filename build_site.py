@@ -504,6 +504,15 @@ def build_category_pages(repo, articles):
         <li><a href="/news/active-allegheny-walking-biking-grant-december-4-2026">Find walking and biking project funding through Active Allegheny</a></li>
       </ul>
     </section>"""
+        elif slug == "schools":
+            reader_resources = """
+    <section aria-labelledby="school-resources">
+      <h2 id="school-resources">Plan for the school year</h2>
+      <ul>
+        <li><a href="/news/pittsburgh-public-schools-magnet-lottery-january-8-2027">Check magnet school application dates</a></li>
+        <li><a href="/news/pittsburgh-public-schools-winter-break-2026-2027">Check winter break and return dates</a></li>
+      </ul>
+    </section>"""
         body = f"""  <div class="breadcrumb">
     <a href="/">Home</a>
     <span>/</span>
