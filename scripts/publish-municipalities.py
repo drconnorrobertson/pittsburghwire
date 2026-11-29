@@ -120,6 +120,12 @@ def publish():
                 "December 5 Girty’s Woods trail workday",
             )
             details += f"<p>Find meeting and registration details for the {workday}.</p>"
+        if slug == "millvale-borough" and datetime.now(ZoneInfo("America/New_York")).date() <= date(2027, 4, 1):
+            festival = link(
+                "/news/millvale-music-festival-2027-applications-deadlines",
+                "2027 Millvale Music Festival application deadlines",
+            )
+            details += f"<p>Find the {festival} for performers, artists, vendors and volunteers.</p>"
         if slug in EXISTING:
             details += f'<p>{link(EXISTING[slug], f"Explore the Wire’s local coverage of {name}")}.</p>'
         write(route, f"{name}, Pennsylvania", f"Find the Allegheny County profile for {name}, see bordering municipalities, and check jurisdiction by address.", details + boundaries)
