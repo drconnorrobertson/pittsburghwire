@@ -1001,6 +1001,19 @@
         "https://www.treepittsburgh.org/events/pruning-workshop-in-squirrel-hill/",
         "https://www.mobilize.us/treepittsburgh/event/1081448/"
       ]
+    },
+    {
+      "section": "guides",
+      "slug": "read-transit-service-alert",
+      "status": "published_verified",
+      "commit": "421fe35b24669a37ca07d734b696e02b5827c2c0",
+      "live_verification": "Checklist is live and linked from the resident FAQ transit section (62fa984854d6868830bf824f16fee52453eec34c).",
+      "follow_up_check_from": "2026-12-06",
+      "follow_up": "Repeat the exact Google query with personalization disabled and compare settled exact-URL Web clicks and impressions in Search Console. The Wire was absent from the November 29 first page sampled in Cranberry Township.",
+      "follow_up_sources": [
+        "https://www.thepittsburghwire.com/guides/read-transit-service-alert/#check-prt-detours",
+        "https://www.rideprt.org/detours/"
+      ]
     }
   ],
   "preflight": {
