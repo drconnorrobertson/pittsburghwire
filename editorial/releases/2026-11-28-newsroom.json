@@ -1644,6 +1644,17 @@
       "timezone": "America/New_York",
       "production_check": "Compared RSS publication dates in Eastern time with news sitemap publication dates by exact URL.",
       "rollover_test": "At 00:00 UTC the fixture retained November 27–28; at 05:00 UTC it rolled to November 28–29, matching midnight Eastern."
+    },
+    "news_sitemap_route_audit": {
+      "checked_at": "2026-11-29 01:22:48 UTC",
+      "urls_checked": 57,
+      "duplicates": 0,
+      "route_failures": 0,
+      "checks": [
+        "HTTP 200 without redirect",
+        "Exactly one canonical matching listed URL",
+        "Article H1 present"
+      ]
     }
   }
 }
