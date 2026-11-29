@@ -2265,5 +2265,23 @@
       }
     ],
     "procedure": "Inspect the exact canonical URL in Google Search Console in the browser. Record the inspection time and Google-selected canonical if available. Keep publication verification separate from indexing."
+  },
+  "coverage_navigation_audit": {
+    "checked_at_utc": "2026-11-29 04:35:07 UTC",
+    "source": "https://www.thepittsburghwire.com/news/",
+    "archive_story_count": 609,
+    "live_sections": {
+      "business": 324,
+      "real-estate": 33,
+      "development": 85,
+      "people": 22,
+      "neighborhoods": 145
+    },
+    "missing_dedicated_sections": [
+      "transit",
+      "schools",
+      "government"
+    ],
+    "implementation_priority": "Start with transit, schools and local government because recent original coverage already supports these beats. Reuse the existing archive layout and link readers from each beat to service guides. Keep existing article canonicals and allow stories to appear in a beat and their existing category."
   }
 }
