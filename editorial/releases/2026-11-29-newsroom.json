@@ -837,6 +837,17 @@
         "public_query": "Pittsburgh Repair Cafe Construction Junction December 5 2026"
       },
       "live_verification": "Production story, news archive, general sitemap, news sitemap and RSS returned HTTP 200 and included the story slug. Weekend guide links to the story; the story includes the January 2 meetup and official listing."
+    },
+    {
+      "slug": "mckinley-park-community-grove-hilltop-pittsburgh-2026",
+      "status": "published_verified",
+      "release_commit": "bdd7452fc5df49af209525b81fed6b41885adab2",
+      "live_verification": "Production story and summary state the Community Grove is open and identify the October 24 ribbon cutting. The story links to the official project page.",
+      "follow_up_check_from": "2026-12-14",
+      "follow_up": "Check the official project page for a public art announcement, including scope, timeline and any opportunity for neighborhood participation.",
+      "follow_up_sources": [
+        "https://engage.pittsburghpa.gov/mckinley-park-community-grove"
+      ]
     }
   ],
   "preflight": {
