@@ -3760,7 +3760,10 @@
         "https://www.thepittsburghwire.com/news/pittsburgh-spay-neuter-program-city-resident-application",
         "https://www.thepittsburghwire.com/news/pittsburgh-library-of-things-borrow-assistive-items",
         "https://www.thepittsburghwire.com/guides/pittsburgh-snow-plow-map/",
-        "https://www.thepittsburghwire.com/news/eagles-landing-riverfront-park-baldwin-borough-opens"
+        "https://www.thepittsburghwire.com/news/eagles-landing-riverfront-park-baldwin-borough-opens",
+        "https://www.thepittsburghwire.com/municipalities/baldwin-borough/",
+        "https://www.thepittsburghwire.com/municipalities/millvale-borough/",
+        "https://www.thepittsburghwire.com/municipalities/sharpsburg-borough/"
       ],
       "supplemental": {
         "http_status": 200,
@@ -3908,6 +3911,17 @@
         "indexnow_http_status": 200,
         "brave_direct_confirmed": false,
         "brave_status": "Pending human verification."
+      },
+      {
+        "date": "2026-11-29",
+        "urls": [
+          "https://www.thepittsburghwire.com/municipalities/baldwin-borough/",
+          "https://www.thepittsburghwire.com/municipalities/millvale-borough/",
+          "https://www.thepittsburghwire.com/municipalities/sharpsburg-borough/"
+        ],
+        "indexnow_http_status": 200,
+        "brave_direct_confirmed": false,
+        "brave_status": "Pending human verification."
       }
     ],
     "reconciliation": {
@@ -3962,5 +3976,14 @@
     "commit": "8767f8b8a8337b5b63cba749a0358ea670d8fd8c",
     "source": "https://www.pittsburghpa.gov/Resident-Services/Snow-Removal/Snow-Response-Updates",
     "result": "Both destination URLs returned HTTP 200 and both links are present on the production guide. The city-source page remains the fallback."
+  },
+  "borough_news_discovery_update": {
+    "status": "published_verified",
+    "commit": "2b006c164ee44ce776aa3a5227e334e557295a48",
+    "urls": [
+      "https://www.thepittsburghwire.com/municipalities/baldwin-borough/",
+      "https://www.thepittsburghwire.com/municipalities/millvale-borough/",
+      "https://www.thepittsburghwire.com/municipalities/sharpsburg-borough/"
+    ]
   }
 }
