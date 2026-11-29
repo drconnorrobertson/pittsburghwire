@@ -4507,10 +4507,19 @@
         "indexnow_http_status": 200,
         "brave_direct_confirmed": false,
         "brave_status": "Canonical URLs confirmed in live sitemap. Brave submission pending human verification."
+      },
+      {
+        "date": "2026-11-29",
+        "urls": [
+          "https://www.thepittsburghwire.com/news/smithfield-street-phase-2-design-downtown-pittsburgh"
+        ],
+        "indexnow_http_status": 200,
+        "brave_direct_confirmed": false,
+        "brave_status": "Canonical URLs confirmed in live sitemap. Brave submission pending human verification."
       }
     ],
     "reconciliation": {
-      "checked_at": "2026-11-29 17:57:26 UTC",
+      "checked_at": "2026-11-29 18:01:33 UTC",
       "indexnow_accepted_canonical_urls": 180,
       "brave_canonical_urls_with_direct_receipt": 17,
       "brave_urls_without_any_direct_receipt": 163,
@@ -5062,6 +5071,13 @@
         "commit": "858faae652058897733af88e42450602341d0f91",
         "status": "live_verified_editorial_review",
         "scope": "Verified draft design sheets, school access and proposed safety measures; installation timing remains subject to confirmation."
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/news/smithfield-street-phase-2-design-downtown-pittsburgh",
+        "visible_main_words": 2108,
+        "commit": "4c9ac7d72b9179a1eb047574319c0d91e599b38c",
+        "status": "live_verified_editorial_review",
+        "scope": "Verified final Council action, phase boundaries, funding and current access resources."
       }
     ],
     "historical_release_sample": {
@@ -5139,11 +5155,11 @@
       }
     ],
     "current_snapshot": {
-      "checked_at": "2026-11-29 17:57:26 UTC",
+      "checked_at": "2026-11-29 18:01:33 UTC",
       "unique_urls_measured": 307,
-      "below_minimum": 234,
+      "below_minimum": 233,
       "pass_word_count_only": 0,
-      "live_verified_after_editorial_review_or_expansion": 73,
+      "live_verified_after_editorial_review_or_expansion": 74,
       "neighborhood_overview_words": {
         "north-side": 2126,
         "regent-square": 2053,
