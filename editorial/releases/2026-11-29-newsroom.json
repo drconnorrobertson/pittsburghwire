@@ -1154,13 +1154,15 @@
       "status": "published_verified",
       "commit": "ff0b2dc3f2c490cd532d8998c741f359ca7a5b4e",
       "change": "Replaced stale coming-soon guidance with confirmed dinner service, phone and menu overview.",
-      "live_verification": "Live article states Opal is open for dinner and lists the Waterfront directory phone. Production HTML title still uses the existing visit and menu phrasing.",
+      "live_verification": "Live story and the buffet comparison show current dinner service. Production title and description reference verified dinner information. Both exact URLs appear once in the main sitemap with November 29 lastmod and matching dateModified.",
       "follow_up_check_from": "2026-12-06",
       "follow_up": "Verify exact-page Search Console Web performance in equal settled periods, and recheck restaurant dinner hours and any published prices.",
       "follow_up_sources": [
         "https://opalbuffetusa.com/",
         "https://www.waterfrontpgh.com/stores/opal-grand-buffet/"
-      ]
+      ],
+      "metadata_commit": "0da43d5ea3d7bde8a81182b2a3090717a6b32d46",
+      "related_comparison_commit": "3baad1d65b2fe7c3fa0ab75860e7df552fb560a9"
     }
   ],
   "preflight": {
