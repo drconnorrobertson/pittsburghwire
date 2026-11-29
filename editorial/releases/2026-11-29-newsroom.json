@@ -430,13 +430,18 @@
       "slug": "sitemap",
       "status": "published_verified",
       "follow_up_check_from": "2026-11-30",
-      "follow_up": "Check the dedicated parks sitemap in Google Search Console. Google accepted submission on November 29 but initially showed Couldn’t fetch. If it persists, compare public XML and response behavior and inspect representative park URLs.",
+      "follow_up": "Inspect representative park URLs to track indexing after sitemap discovery.",
       "follow_up_sources": [
         "https://www.thepittsburghwire.com/parks-sitemap.xml",
         "https://search.google.com/search-console/sitemaps?resource_id=https%3A%2F%2Fwww.thepittsburghwire.com%2F"
       ],
       "follow_up_completed_on": "2026-11-29",
-      "live_verification": "Production parks sitemap parses as XML and has 169 unique URLs. Production robots.txt advertises the sitemap. Google’s refreshed fetch result needs direct Search Console verification."
+      "live_verification": "Production XML and robots.txt verified. Direct Search Console showed Success, last read November 29, 2026, and 169 discovered pages.",
+      "search_console": {
+        "status": "Success",
+        "last_read": "2026-11-29",
+        "discovered_pages": 169
+      }
     },
     {
       "section": "parks",
