@@ -130,16 +130,20 @@ def main():
 
     print(f"\n{len(benchmarks)} search checks due through {args.as_of}")
     latest_baselines = {}
+    latest_follow_ups = {}
     for ledger in sorted(ledgers, key=lambda item: item["date"]):
         if date.fromisoformat(ledger["date"]) <= args.as_of:
             for entry in ledger["entries"]:
                 if baseline := entry.get("public_search_baseline"):
                     latest_baselines[entry["slug"], baseline["query"]] = baseline
+                if observation := entry.get("public_search_follow_up"):
+                    latest_follow_ups[entry["slug"], observation["query"]] = observation
     for benchmark, measurement in benchmarks:
         section = benchmark.get("section", "news")
         print(f"\n{benchmark['next_check']} /{section}/{benchmark['slug']}")
         print(f"Google query: {benchmark['query']}")
-        baseline = latest_baselines.get((benchmark["slug"], benchmark["query"]))
+        key = (benchmark["slug"], benchmark["query"])
+        baseline = latest_baselines.get(key)
         if baseline:
             position = baseline.get("wire_web_result_position")
             if position is not None:
@@ -148,6 +152,13 @@ def main():
                 print("Recorded baseline: absent from the observed first page")
             if location := baseline.get("footer_location"):
                 print(f"Baseline location: {location}")
+        if observation := latest_follow_ups.get(key):
+            if prior := observation.get("prior_observation"):
+                print(f"Prior observation: {prior}")
+            if (position := observation.get("wire_web_result_position")) is not None:
+                print(f"Most recent observation: web position {position}")
+            if location := observation.get("footer_location"):
+                print(f"Observation location: {location}")
         if measurement:
             print(measurement)
         print("After recording results, advance next_check or clear it if the check is complete.")
