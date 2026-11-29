@@ -1645,6 +1645,22 @@
         "referring_sitemaps_detected": false,
         "note": "Direct Search Console URL Inspection. The Sitemaps screen reported Success and 83 discovered pages for news-sitemap.xml, last read November 29. Both live sitemaps list the canonical article. The prior same-day request for the December guide reached the daily quota."
       }
+    },
+    {
+      "slug": "new-hazlett-theater-community-supported-art-december-2026",
+      "status": "published_verified",
+      "url": "https://www.thepittsburghwire.com/news/new-hazlett-theater-community-supported-art-december-2026",
+      "follow_up_check_from": "2026-12-22",
+      "follow_up": "Verify whether the December 31 final deadline or application requirements changed. Check the application link, then update the story after submissions close.",
+      "follow_up_sources": [
+        "https://www.newhazletttheater.org/apply-for-csa"
+      ],
+      "live_verification": "Article application link, news and Arts and Culture archives, RSS and both public sitemaps verified.",
+      "search_console": {
+        "status": "inspection pending",
+        "next_check": "2026-12-04",
+        "public_query": "New Hazlett Theater Community Supported Art 2027 2028 application"
+      }
     }
   ],
   "preflight": {
