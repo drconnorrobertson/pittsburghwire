@@ -2489,6 +2489,23 @@
         "status": "inspection pending",
         "next_check": "2026-12-02"
       }
+    },
+    {
+      "slug": "pittsburgh-library-of-things-borrow-assistive-items",
+      "url": "https://www.thepittsburghwire.com/news/pittsburgh-library-of-things-borrow-assistive-items",
+      "status": "published_verified",
+      "release_commit": "4d7c8947923077581977ffaae4913ea6499ea024",
+      "live_verification": "Guide, hub, archive, main sitemap, news sitemap and RSS verified.",
+      "follow_up_check_from": "2027-01-15",
+      "follow_up": "Recheck that catalog and library rules links are current and confirm any published device or lending changes.",
+      "follow_up_sources": [
+        "https://acl.bibliocommons.com/v2/list/display/2333599029/2901863087",
+        "https://www.westernalleghenylibrary.org/about-us/faqs.html"
+      ],
+      "search_console": {
+        "status": "inspection pending",
+        "next_check": "2026-12-02"
+      }
     }
   ],
   "preflight": {
@@ -3704,7 +3721,8 @@
         "https://www.thepittsburghwire.com/news/west-end-bridge-connectors-manchester-riverfront-pittsburgh",
         "https://www.thepittsburghwire.com/news/westmoreland-museum-mlk-day-open-house-january-2027",
         "https://www.thepittsburghwire.com/news/sewickley-light-up-night-santa-parade-december-2026",
-        "https://www.thepittsburghwire.com/news/pittsburgh-spay-neuter-program-city-resident-application"
+        "https://www.thepittsburghwire.com/news/pittsburgh-spay-neuter-program-city-resident-application",
+        "https://www.thepittsburghwire.com/news/pittsburgh-library-of-things-borrow-assistive-items"
       ],
       "supplemental": {
         "http_status": 200,
@@ -3736,7 +3754,7 @@
         "https://www.thepittsburghwire.com/news/pittsburgh-spay-neuter-program-city-resident-application",
         "https://www.thepittsburghwire.com/news/resident-resources/"
       ],
-      "remaining_direct_receipts": 63,
+      "remaining_direct_receipts": 64,
       "additional_accepted_sitemaps": [
         "https://www.thepittsburghwire.com/parks-sitemap.xml"
       ],
@@ -3804,6 +3822,16 @@
         "indexnow_http_status": 200,
         "brave_direct_confirmed": false,
         "brave_status": "Pending human verification for the revised pages."
+      },
+      {
+        "date": "2026-11-29",
+        "urls": [
+          "https://www.thepittsburghwire.com/news/pittsburgh-library-of-things-borrow-assistive-items",
+          "https://www.thepittsburghwire.com/news/resident-resources/"
+        ],
+        "indexnow_http_status": 200,
+        "brave_direct_confirmed": false,
+        "brave_status": "Pending human verification."
       }
     ],
     "reconciliation": {
