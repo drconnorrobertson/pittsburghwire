@@ -30,6 +30,27 @@
         "next_check": "2026-12-02",
         "measurement": "Inspect the exact archive URL in direct Google Search Console, then record exact-page Web impressions and clicks when available."
       }
+    },
+    {
+      "slug": "jack-stack-playground-improvements-pittsburgh",
+      "status": "published_verified",
+      "release_commit": "11777af5f214daaf97142421c2d1454b4e54fa9e",
+      "follow_up_check_from": "2026-12-07",
+      "follow_up": "Check for a posted construction start, temporary closure or reopening date, and any changes to the accessible route and parking shown in the selected design. Report a milestone only when confirmed by the city.",
+      "follow_up_sources": [
+        "https://engage.pittsburghpa.gov/jack-stack",
+        "https://engage.pittsburghpa.gov/park-playground-improvements"
+      ],
+      "live_verification": "Canonical article, Parks and Trails archive, RSS and both sitemaps verified.",
+      "indexing_preflight": {
+        "canonical_url": "https://www.thepittsburghwire.com/news/jack-stack-playground-improvements-pittsburgh",
+        "canonical_matches": true
+      },
+      "search_console": {
+        "status": "inspection pending",
+        "next_check": "2026-12-02",
+        "public_query": "Jack Stack Playground improvements Pittsburgh accessible playground"
+      }
     }
   ],
   "preflight": {
