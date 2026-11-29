@@ -2223,5 +2223,32 @@
       "items_with_publication_date": 74,
       "news_sitemap_urls_in_feed": 72
     }
+  },
+  "search_console_follow_up": {
+    "source": "Existing per-URL Google Search Console inspection records in this ledger. Counts cover entries with an explicit search_console field.",
+    "recorded_status_counts": {
+      "indexed": 9,
+      "unknown to Google": 15,
+      "inspection pending": 8
+    },
+    "priority_urls": [
+      {
+        "slug": "east-liberty-transit-district-phase-three-penn-shady",
+        "reason": "Confirm the time-sensitive public hearing and speaker registration coverage is discoverable."
+      },
+      {
+        "slug": "poketa-road-closure-penn-hills-detour-december-2026",
+        "reason": "Check before the planned December 1 closure."
+      },
+      {
+        "slug": "allegheny-county-property-reassessment-december-2-2026",
+        "reason": "Check before the December 2 Council action."
+      },
+      {
+        "slug": "active-allegheny-walking-biking-grant-december-4-2026",
+        "reason": "Check before the December 4 application deadline."
+      }
+    ],
+    "procedure": "Inspect the exact canonical URL in Google Search Console in the browser. Record the inspection time and Google-selected canonical if available. Keep publication verification separate from indexing."
   }
 }
