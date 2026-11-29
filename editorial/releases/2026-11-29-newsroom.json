@@ -1667,6 +1667,19 @@
       "checked_at_utc": "2026-11-29 10:32:10 UTC",
       "status": "browser unavailable",
       "summary": "Chrome automation could not open a new or existing tab. Exact-URL indexing and performance checks remain open."
+    },
+    "news_section_link_audit": {
+      "checked_at_utc": "2026-11-29 10:38:44 UTC",
+      "sections": {
+        "arts-culture": 27,
+        "parks": 24,
+        "transit": 30,
+        "resident-resources": 11,
+        "government": 13,
+        "schools": 7
+      },
+      "unique_story_links": 105,
+      "http_200": 105
     }
   },
   "parks_archive_verification": {
