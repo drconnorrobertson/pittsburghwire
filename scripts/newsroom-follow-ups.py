@@ -125,7 +125,7 @@ def main():
     print(f"{len(entries)} dated follow-ups due through {args.as_of}")
     for entry in entries:
         section = entry.get("section", "news")
-        label = f"/{section}/{entry['slug']}"
+        label = entry.get("url") or f"/{section}/{entry['slug']}"
         if entry.get("status") == "reporting_pending":
             label = f"Unpublished lead ({entry['slug']})"
         print(f"\n{entry['follow_up_check_from']} {label}")
@@ -137,7 +137,7 @@ def main():
         section = entry.get("section", "news")
         path = f"/{section}/{entry['slug']}"
         canonical = entry.get("indexing_preflight", {}).get("canonical_url")
-        print(f"\n{inspection['next_check']} {canonical or path}")
+        print(f"\n{inspection['next_check']} {canonical or entry.get('url') or path}")
         print(f"Last known status: {inspection.get('status', 'unknown')}")
         if inspection.get("public_query"):
             print(f"Google query: {inspection['public_query']}")
