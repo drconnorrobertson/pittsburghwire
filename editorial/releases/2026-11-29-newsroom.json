@@ -21,6 +21,15 @@
         "description_update": "published_verified",
         "commit": "af368a18d6e1835b485211a281773e0c69a844eb",
         "live_verification": "Public article links to the Frick Park guide and describes its listed location, amenities, and current park information links."
+      },
+      "visitor_access_check": {
+        "date": "2026-11-29",
+        "summary": "The city project page names the existing Sensory Nature Trail and Trackchair program. The Conservancy’s previously linked Trackchair program URL returned HTTP 410 through web retrieval, and no current official booking page was verified. Do not present reservations as open until the operator confirms current access.",
+        "follow_up": "Look for a new official Trackchair booking page or a dated opening announcement and verify the campus survey’s availability.",
+        "sources": [
+          "https://engage.pittsburghpa.gov/frick-ada",
+          "https://pittsburghparks.org/trackchair-program/"
+        ]
       }
     },
     {
