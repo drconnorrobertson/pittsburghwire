@@ -4565,10 +4565,20 @@
         "indexnow_http_status": 200,
         "brave_direct_confirmed": false,
         "brave_status": "Canonical URLs confirmed in live sitemap. Brave submission pending human verification."
+      },
+      {
+        "date": "2026-11-29",
+        "urls": [
+          "https://www.thepittsburghwire.com/news/main-streets-allegheny-technical-assistance-16-communities-2026",
+          "https://www.thepittsburghwire.com/news/larimer-vacant-land-pittsburgh-land-bank-november-2026"
+        ],
+        "indexnow_http_status": 200,
+        "brave_direct_confirmed": false,
+        "brave_status": "Canonical URLs confirmed in live sitemap. Brave submission pending human verification."
       }
     ],
     "reconciliation": {
-      "checked_at": "2026-11-29 18:18:06 UTC",
+      "checked_at": "2026-11-29 18:21:13 UTC",
       "indexnow_accepted_canonical_urls": 180,
       "brave_canonical_urls_with_direct_receipt": 17,
       "brave_urls_without_any_direct_receipt": 163,
@@ -5190,6 +5200,20 @@
         "commit": "e10acf950339462f1942e4c5f7fe3c816cebbab1",
         "status": "live_verified_editorial_review",
         "scope": "Verified land authorization and Mayflower project scope; corrected stale solicitation status and removed unverified funding."
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/news/main-streets-allegheny-technical-assistance-16-communities-2026",
+        "visible_main_words": 2093,
+        "commit": "2aad259a84b813736d8892788b612ee155c67039",
+        "status": "live_verified_editorial_review",
+        "scope": "Verified county roster, separate technical assistance and implementation tracks and eligibility."
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/news/larimer-vacant-land-pittsburgh-land-bank-november-2026",
+        "visible_main_words": 2123,
+        "commit": "dc6bcbc9ca30830c125234b5e8f73b2e805f8f9e",
+        "status": "live_verified_editorial_review",
+        "scope": "Verified 380 adopted block and lot pairs; clarified transfer and parcel record process."
       }
     ],
     "historical_release_sample": {
@@ -5267,11 +5291,11 @@
       }
     ],
     "current_snapshot": {
-      "checked_at": "2026-11-29 18:18:06 UTC",
+      "checked_at": "2026-11-29 18:21:13 UTC",
       "unique_urls_measured": 309,
-      "below_minimum": 226,
+      "below_minimum": 224,
       "pass_word_count_only": 0,
-      "live_verified_after_editorial_review_or_expansion": 83,
+      "live_verified_after_editorial_review_or_expansion": 85,
       "neighborhood_overview_words": {
         "north-side": 2126,
         "regent-square": 2053,
