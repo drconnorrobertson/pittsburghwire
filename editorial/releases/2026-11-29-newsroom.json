@@ -1795,6 +1795,17 @@
         "status": "inspection pending",
         "next_check": "2026-12-04",
         "public_query": "Nafasi on Centre Martin Luther King civil rights exhibition Pittsburgh December 11"
+      },
+      "public_search_baseline": {
+        "query": "Nafasi on Centre Martin Luther King civil rights exhibition Pittsburgh December 11",
+        "checked_at": "2026-11-29 12:15:08 UTC",
+        "surface": "Google desktop Chrome, pws=0; nonpersonalized",
+        "footer_location": "16066, Cranberry Township, PA, from IP",
+        "wire_article_on_first_page": false,
+        "leading_relevant_sites": [
+          "Hill Community Development Corporation social profiles and posts",
+          "Carnegie Museum of Art"
+        ]
       }
     }
   ],
@@ -1932,6 +1943,11 @@
           "slug": "allegheny-county-student-i-voted-sticker-contest-2026",
           "query": "Allegheny County I Voted sticker contest 2026",
           "next_check": "2026-12-06"
+        },
+        {
+          "slug": "nafasi-on-centre-mlk-civil-rights-art-call-pittsburgh-2026",
+          "query": "Nafasi on Centre Martin Luther King civil rights exhibition Pittsburgh December 11",
+          "next_check": "2026-12-04"
         }
       ]
     },
