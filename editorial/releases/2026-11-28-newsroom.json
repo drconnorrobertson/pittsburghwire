@@ -30,11 +30,22 @@
         "https://pittsburgh.legistar.com/MeetingDetail.aspx?G=B84377D7-CD7F-434A-A5AB-A7BCD775D91D&GID=115&LEGID=12146",
         "https://pittsburgh.legistar.com/LegislationDetail.aspx?ID=8313277&GUID=9C338D7A-8639-4E80-B2F9-A5837AE0A482",
         "https://pittsburgh.legistar.com/LegislationDetail.aspx?ID=8313276&GUID=E3F42BF2-8A79-4824-95E9-C0FEBA204934",
-        "https://www.pittsburghpa.gov/files/assets/city/v/1/omb/documents/operating-budgets/2027-mayors-operating-budget.pdf"
+        "https://www.pittsburghpa.gov/files/assets/city/v/1/omb/documents/operating-budgets/2027-mayors-operating-budget.pdf",
+        "https://pittsburgh.legistar.com/LegislationDetail.aspx?ID=8313286",
+        "https://pittsburgh.legistar.com/LegislationDetail.aspx?ID=8313287"
       ],
       "speaker_signup": {
         "deadline": "2026-12-10T08:00:00-05:00",
         "source": "https://www.pittsburghpa.gov/City-Government/The-City-Council/Clerks-Office/Council-Meeting-Schedule"
+      },
+      "hearing_preflight": {
+        "checked_at": "2026-11-29 00:07:57 UTC",
+        "agenda": "https://pittsburgh.legistar.com/MeetingDetail.aspx?G=B84377D7-CD7F-434A-A5AB-A7BCD775D91D&GID=115&LEGID=12146",
+        "agenda_status": "Final",
+        "venue": "Council Chambers",
+        "scheduled_start": "2026-12-10T10:00:00-05:00",
+        "listed_bills": "2026-1121 through 2026-1134 and 2026-1052",
+        "comparison": "The guide matches the introduced rate of 9.67 mills and the proposed 2% discount through February 10. Verify any amendments before publishing adopted terms."
       }
     },
     {
