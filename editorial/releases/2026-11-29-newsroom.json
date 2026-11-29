@@ -4399,10 +4399,20 @@
         "indexnow_http_status": 200,
         "brave_direct_confirmed": false,
         "brave_status": "Canonical URLs confirmed in live sitemap. Brave submission pending human verification."
+      },
+      {
+        "date": "2026-11-29",
+        "urls": [
+          "https://www.thepittsburghwire.com/news/pittsburgh-historic-district-design-guidelines-december-2026",
+          "https://www.thepittsburghwire.com/news/pittsburgh-2026-third-quarter-finances-december-7"
+        ],
+        "indexnow_http_status": 200,
+        "brave_direct_confirmed": false,
+        "brave_status": "Canonical URLs confirmed in live sitemap. Brave submission pending human verification."
       }
     ],
     "reconciliation": {
-      "checked_at": "2026-11-29 17:25:26 UTC",
+      "checked_at": "2026-11-29 17:28:34 UTC",
       "indexnow_accepted_canonical_urls": 180,
       "brave_canonical_urls_with_direct_receipt": 17,
       "brave_urls_without_any_direct_receipt": 163,
@@ -4814,6 +4824,20 @@
         "commit": "74e6e480bb8fd8edde1db6c93abc3c14052b35ec",
         "status": "live_verified_editorial_review",
         "scope": "Verified state detour and school bus resources; distinguished the municipal reopening estimate from a confirmed reopening."
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/news/pittsburgh-historic-district-design-guidelines-december-2026",
+        "visible_main_words": 2106,
+        "commit": "44492faf9dd45018bba460aa6b6e91ed564e8c2e",
+        "status": "live_verified_editorial_review",
+        "scope": "Verified revised hearing and testimony instructions, draft guidelines and exterior-review process; flagged conflicting calendar listing."
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/news/pittsburgh-2026-third-quarter-finances-december-7",
+        "visible_main_words": 2151,
+        "commit": "f73280f40386cdb2c02cabbdc6e1e1e8983cbf53",
+        "status": "live_verified_editorial_review",
+        "scope": "Verified briefing format, quarterly reporting columns and status of the proposed transfer."
       }
     ],
     "historical_release_sample": {
@@ -4891,11 +4915,11 @@
       }
     ],
     "current_snapshot": {
-      "checked_at": "2026-11-29 17:25:26 UTC",
+      "checked_at": "2026-11-29 17:28:34 UTC",
       "unique_urls_measured": 306,
-      "below_minimum": 253,
+      "below_minimum": 251,
       "pass_word_count_only": 0,
-      "live_verified_after_editorial_review_or_expansion": 53,
+      "live_verified_after_editorial_review_or_expansion": 55,
       "neighborhood_overview_words": {
         "north-side": 2126,
         "regent-square": 2053,
