@@ -224,6 +224,19 @@
         "clicks": 0,
         "impressions": 0,
         "query_rows": 0
+      },
+      "public_search_baseline": {
+        "checked_at": "2026-11-29 00:16:40 UTC",
+        "query": "Pittsburgh Public Schools 2027 budget hearing December 9",
+        "surface": "Google desktop web search, pws=0",
+        "footer_location": "16066, Cranberry Township, PA",
+        "wire_article_on_first_page": false,
+        "other_wire_result": "Allegheny County’s 2027 budget article",
+        "observed_results": [
+          "Pittsburgh Public Schools",
+          "Pittsburgh Post-Gazette",
+          "TribLIVE"
+        ]
       }
     },
     {
@@ -1139,6 +1152,11 @@
         {
           "slug": "pittsburgh-catch-basin-replacement-2027-storm-drains",
           "query": "Pittsburgh catch basin replacement 2027",
+          "next_check": "2026-12-06"
+        },
+        {
+          "slug": "pittsburgh-public-schools-2027-budget-hearing-december-9",
+          "query": "Pittsburgh Public Schools 2027 budget hearing December 9",
           "next_check": "2026-12-06"
         }
       ]
