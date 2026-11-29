@@ -4489,10 +4489,19 @@
         "indexnow_http_status": 200,
         "brave_direct_confirmed": false,
         "brave_status": "Canonical URLs confirmed in live sitemap. Brave submission pending human verification."
+      },
+      {
+        "date": "2026-11-29",
+        "urls": [
+          "https://www.thepittsburghwire.com/news/panhandle-bridge-rehabilitation-pittsburgh-light-rail-2027"
+        ],
+        "indexnow_http_status": 200,
+        "brave_direct_confirmed": false,
+        "brave_status": "Canonical URLs confirmed in live sitemap. Brave submission pending human verification."
       }
     ],
     "reconciliation": {
-      "checked_at": "2026-11-29 17:52:30 UTC",
+      "checked_at": "2026-11-29 17:56:49 UTC",
       "indexnow_accepted_canonical_urls": 180,
       "brave_canonical_urls_with_direct_receipt": 17,
       "brave_urls_without_any_direct_receipt": 163,
@@ -5030,6 +5039,13 @@
         "commit": "4eafb9304055ae4acd9d2d69b2c003bbedcfcb0a",
         "status": "live_verified_editorial_review",
         "scope": "Verified November drawings, grant, proposed feature locations and design status."
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/news/panhandle-bridge-rehabilitation-pittsburgh-light-rail-2027",
+        "visible_main_words": 2093,
+        "commit": "ca8914df069317cb8404c0a914ff7bdb5496de53",
+        "status": "live_verified_editorial_review",
+        "scope": "Verified construction phases, award, rail operations and rider notice guidance."
       }
     ],
     "historical_release_sample": {
@@ -5107,11 +5123,11 @@
       }
     ],
     "current_snapshot": {
-      "checked_at": "2026-11-29 17:52:30 UTC",
+      "checked_at": "2026-11-29 17:56:49 UTC",
       "unique_urls_measured": 307,
-      "below_minimum": 236,
+      "below_minimum": 235,
       "pass_word_count_only": 0,
-      "live_verified_after_editorial_review_or_expansion": 71,
+      "live_verified_after_editorial_review_or_expansion": 72,
       "neighborhood_overview_words": {
         "north-side": 2126,
         "regent-square": 2053,
