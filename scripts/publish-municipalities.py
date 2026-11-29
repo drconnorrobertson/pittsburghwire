@@ -1,8 +1,10 @@
 """Publish a county directory and jurisdiction references from county GIS data."""
 import json
 import sys
+from datetime import date, datetime
 from html import escape
 from pathlib import Path
+from zoneinfo import ZoneInfo
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
@@ -112,6 +114,12 @@ def publish():
                 "Main Streets Allegheny assistance",
             )
             details += f"<p>Read about the {main_streets} selected for {escape(name)} in November 2026.</p>"
+        if slug == "millvale-borough" and datetime.now(ZoneInfo("America/New_York")).date() <= date(2026, 12, 5):
+            workday = link(
+                "/news/free-things-to-do-pittsburgh-december-2026#december-volunteering",
+                "December 5 Girty’s Woods trail workday",
+            )
+            details += f"<p>Find meeting and registration details for the {workday}.</p>"
         if slug in EXISTING:
             details += f'<p>{link(EXISTING[slug], f"Explore the Wire’s local coverage of {name}")}.</p>'
         write(route, f"{name}, Pennsylvania", f"Find the Allegheny County profile for {name}, see bordering municipalities, and check jurisdiction by address.", details + boundaries)
