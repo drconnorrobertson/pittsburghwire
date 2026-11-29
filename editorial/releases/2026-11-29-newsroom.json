@@ -825,17 +825,18 @@
       "status": "published_verified",
       "release_commit": "5b891f10e23366f117db966666f54cbd8d113e43",
       "follow_up_check_from": "2026-12-03",
-      "follow_up": "Recheck December 5 hours, repair stations and the organizer’s recommended arrival time. Verify the January 2 listing before adding the next meetup.",
+      "follow_up": "Recheck December 5 hours, repair stations and recommended arrival time. Remove the weekend callout after December 5, or with the Brookline callout after December 6. Recheck the January 2 listing in late December.",
       "follow_up_sources": [
         "https://www.repaircafepgh.com/events/2026-dec-repair-cafe",
-        "https://www.repaircafepgh.com/events"
+        "https://www.repaircafepgh.com/events",
+        "https://www.repaircafepgh.com/events/2026-dec-repair-cafe-elgdf"
       ],
       "search_console": {
         "status": "inspection pending",
         "next_check": "2026-12-03",
         "public_query": "Pittsburgh Repair Cafe Construction Junction December 5 2026"
       },
-      "live_verification": "Production story, news archive, general sitemap, news sitemap and RSS returned HTTP 200 and included the story slug."
+      "live_verification": "Production story, news archive, general sitemap, news sitemap and RSS returned HTTP 200 and included the story slug. Weekend guide links to the story; the story includes the January 2 meetup and official listing."
     }
   ],
   "preflight": {
