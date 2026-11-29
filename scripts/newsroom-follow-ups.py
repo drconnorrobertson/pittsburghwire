@@ -89,6 +89,10 @@ def main():
         canonical = entry.get("indexing_preflight", {}).get("canonical_url")
         print(f"\n{inspection['next_check']} {canonical or path}")
         print(f"Last known status: {inspection.get('status', 'unknown')}")
+        if inspection.get("public_query"):
+            print(f"Google query: {inspection['public_query']}")
+        if inspection.get("measurement"):
+            print(inspection["measurement"])
         print("Use Google Search Console URL Inspection and update search_console.next_check.")
 
     print(f"\n{len(benchmarks)} search checks due through {args.as_of}")
