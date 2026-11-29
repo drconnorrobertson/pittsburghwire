@@ -571,9 +571,10 @@
         "label": "Allegheny County student sticker design submission"
       },
       "follow_up_check_from": "2027-01-05",
-      "follow_up": "Check the county contest page for the 10 finalists and published public voting dates before updating the guide.",
+      "follow_up": "Start January 5 by checking the county contest page for the 10 finalists and public voting dates. Verify the voting link and deadline before adding instructions. After voting closes, confirm the announced winner and which 2027 elections will distribute the sticker.",
       "follow_up_sources": [
-        "https://www.alleghenycounty.us/Government/Elections/I-Voted-Sticker-Contest"
+        "https://www.alleghenycounty.us/Government/Elections/I-Voted-Sticker-Contest",
+        "https://us.openforms.com/Form/6b6c7823-3b67-446b-b1f0-b731ab2ba3f7"
       ],
       "indexing_preflight": {
         "canonical_url": "https://www.thepittsburghwire.com/news/allegheny-county-student-i-voted-sticker-contest-2026"
@@ -583,7 +584,14 @@
         "next_check": "2026-12-02",
         "public_query": "Allegheny County I Voted sticker contest 2026"
       },
-      "live_verification": "Article, News archive, general sitemap, news sitemap and news RSS each returned HTTP 200 and contained the story slug. The county page confirms eligibility for residents in grades 9–12 and the December 31, 2026 11:59 p.m. deadline. Public voting is expected in January 2027."
+      "live_verification": "Article, News archive, general sitemap, news sitemap and news RSS each returned HTTP 200 and contained the story slug. The county page confirms eligibility for residents in grades 9–12 and the December 31, 2026 11:59 p.m. deadline. Public voting is expected in January 2027.",
+      "reader_access_update": {
+        "date": "2026-11-29",
+        "entry_form": "https://us.openforms.com/Form/6b6c7823-3b67-446b-b1f0-b731ab2ba3f7",
+        "entry_form_commit": "498cd654a30653d5b1cb2db5dba27457f2f0db31",
+        "winter_break_guide": "https://www.thepittsburghwire.com/news/pittsburgh-public-schools-winter-break-2026-2027",
+        "winter_break_commit": "df41ccd3c97bacb60ff1620cd6ef136142b571a2"
+      }
     },
     {
       "slug": "fourth-river-free-music-design-workshops-pittsburgh-december-2026",
