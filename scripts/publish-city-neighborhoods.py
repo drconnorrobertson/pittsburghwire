@@ -244,7 +244,7 @@ def reference(item, by_slug, city):
             "/news/pittsburgh-zoo-donation-day-december-2026",
             "Pittsburgh Zoo’s December 30, 2026 Donation Day",
         )
-        reporting += f"<p>See what the Food Bank can accept and how donation vouchers work at {zoo}.</p>"
+        reporting += f"<p>Plan a trip to {zoo}. See which food donations earn same-day admission, when collection ends and what else is on the zoo’s winter break calendar.</p>"
     if item["name"] == "Sheraden":
         sewer = link(
             "https://www.pgh2o.com/projects-maintenance/search-all-projects/sewer-rehabilitation-work-sheraden",
