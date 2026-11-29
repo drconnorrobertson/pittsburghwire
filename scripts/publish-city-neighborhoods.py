@@ -104,6 +104,9 @@ def reference(item, by_slug, city):
         sources.append(link(SNAPSHOTS, "City neighborhood snapshots"))
     related = REGIONAL_GUIDES.get(item["name"])
     reporting = f'<p>Read the Wire’s broader {link(*related)} coverage.</p>' if related else ""
+    if item["name"] in {"Beltzhoover", "Knoxville", "Bon Air"}:
+        grove = link("/news/mckinley-park-community-grove-hilltop-pittsburgh-2026", "McKinley Park Community Grove")
+        reporting += f"<p>Read about the opening of the {grove}, with a gathering lawn, sheltered seating, and improved trail connections.</p>"
     if item["name"] == "Greenfield":
         winter_break = link("/news/pittsburgh-public-schools-winter-break-2026-2027", "school winter break guide")
         reporting += f"<p>See the {winter_break} for Magee Recreation Center’s December 2026 camp dates and city recreation options.</p>"
