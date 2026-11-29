@@ -1939,10 +1939,13 @@
       ],
       "live_verification": "Public story, news archive, RSS and both sitemaps verified. Organizer signup page loads. Remaining capacity unverified.",
       "search_console": {
-        "status": "inspection pending",
+        "status": "unknown to Google",
         "next_check": "2026-11-30",
         "public_query": "Tree Pittsburgh Squirrel Hill pruning workshop December 12 2026",
-        "measurement": "Use direct Google Search Console URL Inspection. Check the same public Google query from the browser and record the Wire’s visibility alongside organizer results."
+        "measurement": "Use direct Google Search Console URL Inspection. Check the same public Google query from the browser and record the Wire’s visibility alongside organizer results.",
+        "checked_at": "2026-11-29 05:19:31 UTC",
+        "referring_sitemaps_detected": false,
+        "indexing_request": "Rejected by Google Search Console daily quota. Retry when quota is available."
       },
       "indexing_preflight": {
         "canonical_url": "https://www.thepittsburghwire.com/news/tree-pittsburgh-squirrel-hill-pruning-workshop-december-12-2026",
