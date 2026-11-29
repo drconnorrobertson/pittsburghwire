@@ -1363,6 +1363,16 @@
         }
       ],
       "interpretation": "Search Console displays a date without a fetch time. Counts do not establish whether individual new URLs were discovered. Confirm via URL Inspection."
+    },
+    "news_metadata_audit": {
+      "checked_at": "2026-11-29 00:36:12 UTC",
+      "urls_checked": 54,
+      "failures": 0,
+      "checks": [
+        "HTML canonical equals sitemap URL",
+        "NewsArticle structured-data URL equals sitemap URL",
+        "NewsArticle publication date matches news sitemap publication date"
+      ]
     }
   }
 }
