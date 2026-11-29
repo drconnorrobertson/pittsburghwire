@@ -4303,15 +4303,25 @@
         "indexnow_http_status": 200,
         "brave_direct_confirmed": false,
         "brave_status": "Canonical URLs confirmed in live sitemap. Brave submission pending human verification."
+      },
+      {
+        "date": "2026-11-29",
+        "urls": [
+          "https://www.thepittsburghwire.com/news/pittsburgh-craft-classes-glass-clay-fiber-three-studios",
+          "https://www.thepittsburghwire.com/news/pittsburgh-yarn-shops-two-project-class-options"
+        ],
+        "indexnow_http_status": 200,
+        "brave_direct_confirmed": false,
+        "brave_status": "Canonical URLs confirmed in live sitemap. Brave submission pending human verification."
       }
     ],
     "reconciliation": {
-      "checked_at": "2026-11-29 16:59:27 UTC",
-      "indexnow_accepted_canonical_urls": 176,
+      "checked_at": "2026-11-29 17:02:36 UTC",
+      "indexnow_accepted_canonical_urls": 178,
       "brave_canonical_urls_with_direct_receipt": 17,
-      "brave_urls_without_any_direct_receipt": 159,
-      "brave_urls_awaiting_direct_receipt_including_revisions": 167,
-      "live_main_sitemap_urls": 175,
+      "brave_urls_without_any_direct_receipt": 161,
+      "brave_urls_awaiting_direct_receipt_including_revisions": 169,
+      "live_main_sitemap_urls": 177,
       "live_parks_sitemap_only_urls": [
         "https://www.thepittsburghwire.com/parks/"
       ],
@@ -4606,6 +4616,20 @@
         "commit": "fbdf8ea60dffa2f773cf2ab45343a04b0648c231",
         "status": "live_verified_editorial_review",
         "scope": "Verified winter class listings, eligibility, deposits, supplies and pickup; flagged the conflicting glaze wording."
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/news/pittsburgh-craft-classes-glass-clay-fiber-three-studios",
+        "visible_main_words": 2124,
+        "commit": "ff1737fd45288412ce9e2b3fbf806ea169232a2c",
+        "status": "live_verified_editorial_review",
+        "scope": "Verified scheduling, accessible visits, costs, makeup and pickup practices with three local providers."
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/news/pittsburgh-yarn-shops-two-project-class-options",
+        "visible_main_words": 2148,
+        "commit": "0b322c9f12f167c437f4aa797762b7fdb6f37c4f",
+        "status": "live_verified_editorial_review",
+        "scope": "Verified current class and project help details. Cross-checked Oakmont address against contact page and flagged inconsistent cancellation terms."
       }
     ],
     "historical_release_sample": {
@@ -4683,11 +4707,11 @@
       }
     ],
     "current_snapshot": {
-      "checked_at": "2026-11-29 16:59:27 UTC",
+      "checked_at": "2026-11-29 17:02:36 UTC",
       "unique_urls_measured": 306,
-      "below_minimum": 268,
+      "below_minimum": 266,
       "pass_word_count_only": 0,
-      "live_verified_after_editorial_review_or_expansion": 38,
+      "live_verified_after_editorial_review_or_expansion": 40,
       "neighborhood_overview_words": {
         "north-side": 2126,
         "regent-square": 2053,
@@ -4710,7 +4734,7 @@
         "editorial/releases/2026-11-08-fiber-retail-batch.md"
       ],
       "urls_checked": 29,
-      "below_minimum": 19,
+      "below_minimum": 18,
       "method": "Counted public article-body or profile-copy text; checked HTTP status, exact canonical, main sitemap membership and robots directives. Editorial review remains open for these 29 URLs. The separately reviewed DIY resources guide appears in verified_expansions.",
       "urls": [
         {
@@ -4882,13 +4906,14 @@
         },
         {
           "url": "https://www.thepittsburghwire.com/news/pittsburgh-craft-classes-glass-clay-fiber-three-studios",
-          "visible_main_words": 730,
+          "visible_main_words": 2124,
           "source_cohort": "Arts and makers November 8",
-          "status": "below_minimum_review_pending",
+          "status": "live_verified_editorial_review",
           "http_status": 200,
           "canonical_matches": true,
           "sitemap_member": true,
-          "noindex": false
+          "noindex": false,
+          "verified_commit": "ff1737fd45288412ce9e2b3fbf806ea169232a2c"
         },
         {
           "url": "https://www.thepittsburghwire.com/directory/cut-and-sew-studio/",
