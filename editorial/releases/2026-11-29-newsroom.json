@@ -848,6 +848,20 @@
       "follow_up_sources": [
         "https://engage.pittsburghpa.gov/mckinley-park-community-grove"
       ]
+    },
+    {
+      "slug": "west-end-bridge-connectors-manchester-riverfront-pittsburgh",
+      "status": "reporting_pending",
+      "follow_up_check_from": "2026-12-03",
+      "follow_up": "Check for a November 17 open-house recap, updated design and next opportunity for resident input. Verify which connections have committed construction funding before reporting a timeline.",
+      "follow_up_sources": [
+        "https://engage.pittsburghpa.gov/west-end-connectors",
+        "https://engage.pittsburghpa.gov/west-end-connectors/riverlife-projects-update-meeting-1117-6pm",
+        "https://riverlifepgh.org/riverlife-raises-31-million-surpassing-goal-for-pittsburghs-riverfronts/"
+      ],
+      "source_check": {
+        "summary": "City lists the Manchester–West End riverfront project as open for engagement. Riverlife lists funding for planning under its $31 million multi-project campaign. The November 17 event notice confirms the open house was scheduled; a recap or construction start was not verified."
+      }
     }
   ],
   "preflight": {
