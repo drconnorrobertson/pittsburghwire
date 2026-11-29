@@ -850,6 +850,14 @@
         "status": "published_verified",
         "source": "https://www.trustarts.org/exhibit/32784/highmark-winter-glow",
         "live_verification": "New free holiday lights section appeared on the public school break guide. The linked Arts Landing visitor guide returned HTTP 200."
+      },
+      "public_search_follow_up": {
+        "query": "Pittsburgh Public Schools winter break 2026 2027",
+        "wire_web_result_position": 4,
+        "wire_article_on_first_page": true,
+        "footer_location": "16066, Cranberry Township, PA, from IP",
+        "checked_at": "2026-11-29 08:31:22 UTC",
+        "prior_observation": "November 28: absent from the observed first page at the same displayed location."
       }
     },
     {
@@ -930,6 +938,12 @@
       "outing_update": {
         "commit": "2e5c379c0fab9610e8d26d877ebe861071a1c555",
         "live_verification": "Public guide shows the December 19–20 overlap and links to the Arts Landing lights and district winter-break guides."
+      },
+      "public_search_baseline": {
+        "query": "Market Square Holiday Market Pittsburgh Christmas Eve hours 2026",
+        "wire_web_result_position": 2,
+        "wire_article_on_first_page": true,
+        "footer_location": "16066, Cranberry Township, PA, from IP"
       }
     },
     {
@@ -976,6 +990,18 @@
           "query": "Highmark Winter Glow Arts Landing Pittsburgh",
           "next_check": "2026-12-06",
           "capture": "Repeat the same Google All search with personalization disabled and record the displayed location, Wire position or absence, and changes in local sources."
+        },
+        {
+          "slug": "pittsburgh-public-schools-winter-break-2026-2027",
+          "query": "Pittsburgh Public Schools winter break 2026 2027",
+          "next_check": "2026-12-06",
+          "capture": "Repeat the exact desktop Google search with pws=0 and record first-page Web position, displayed location, and leading local sources. In Search Console, compare settled Web clicks and impressions for the three holiday URLs once their first publication week is available."
+        },
+        {
+          "slug": "pittsburgh-market-square-holiday-market-december-2026",
+          "query": "Market Square Holiday Market Pittsburgh Christmas Eve hours 2026",
+          "next_check": "2026-12-06",
+          "capture": "Repeat the exact desktop Google search with pws=0 and record first-page Web position, displayed location, and leading local sources. In Search Console, compare settled Web clicks and impressions for the three holiday URLs once their first publication week is available."
         }
       ]
     }
