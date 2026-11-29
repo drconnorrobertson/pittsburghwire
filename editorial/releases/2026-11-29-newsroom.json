@@ -352,18 +352,19 @@
     {
       "section": "guides",
       "slug": "plan-kamin-science-center-visit",
-      "status": "published",
+      "status": "published_verified",
       "release_commit": "d5085f0792b6baf788cdcd755e7d46eb04246f04",
       "follow_up_check_from": "2027-01-04",
       "follow_up": "Confirm the half-price offer has ended, then remove the dated promotion from the top of the evergreen visitor guide. Keep the news article available as a dated record.",
       "follow_up_sources": [
         "https://kaminsciencecenter.org/visit/pricing-and-tickets/"
-      ]
+      ],
+      "live_verification": "Production returned HTTP 200 with a matching self-referencing canonical."
     },
     {
       "section": "best/things-to-do",
       "slug": "this-weekend",
-      "status": "published",
+      "status": "published_verified",
       "follow_up_check_from": "2026-12-12",
       "follow_up": "Confirm the South Park skating event’s weather status and open-skate ticket availability before December 13.",
       "follow_up_sources": [
@@ -373,7 +374,8 @@
         "url": "https://www.thepittsburghwire.com/best/things-to-do/this-weekend/",
         "refresh_after": "2026-12-14",
         "refresh_instruction": "Remove the December 13 South Park skating recommendation after the event and replace it with a verified upcoming outing when available."
-      }
+      },
+      "live_verification": "Production returned HTTP 200 with a matching self-referencing canonical."
     },
     {
       "slug": "north-south-park-holiday-skating-december-2026",
@@ -599,12 +601,13 @@
     {
       "section": "neighborhoods",
       "slug": "north-side",
-      "status": "published",
+      "status": "published_verified",
       "service_guide": {
         "url": "https://www.thepittsburghwire.com/neighborhoods/north-side/",
         "refresh_after": "2026-12-13",
         "refresh_instruction": "Remove the December 12 King PreK–8 pickup as a current recommendation and keep the evergreen pantry and food assistance link."
-      }
+      },
+      "live_verification": "Production returned HTTP 200 with a matching self-referencing canonical."
     },
     {
       "slug": "highmark-first-night-pittsburgh-new-years-eve-2027",
