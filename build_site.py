@@ -513,6 +513,15 @@ def build_category_pages(repo, articles):
         <li><a href="/news/pittsburgh-public-schools-winter-break-2026-2027">Check winter break and return dates</a></li>
       </ul>
     </section>"""
+        elif slug == "neighborhoods":
+            reader_resources = """
+    <section aria-labelledby="neighborhood-resources">
+      <h2 id="neighborhood-resources">Volunteer in Pittsburgh</h2>
+      <ul>
+        <li><a href="/news/pittsburgh-snow-angels-sidewalk-help-2026-2027">Help a neighbor clear their sidewalk with Snow Angels</a></li>
+        <li><a href="https://www.treepittsburgh.org/ways-to-support/volunteer/">Find tree care and nursery volunteer opportunities</a></li>
+      </ul>
+    </section>"""
         body = f"""  <div class="breadcrumb">
     <a href="/">Home</a>
     <span>/</span>
