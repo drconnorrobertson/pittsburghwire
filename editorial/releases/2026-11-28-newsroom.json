@@ -839,12 +839,18 @@
     {
       "slug": "mellon-park-pathway-upgrades-pittsburgh-council-2026",
       "status": "published_verified",
-      "follow_up": "Recheck the city project page for a dated start notice that resolves the fall 2026 and spring 2027 language. Check path and entrance restrictions.",
+      "follow_up": "Recheck the city project page for a dated start notice that resolves the fall 2026 and spring 2027 language. Check path and entrance restrictions. Check the separate tennis support building for a dated contract award or construction notice and record any confirmed changes to public court access.",
       "follow_up_sources": [
         "https://pittsburgh.legistar.com/LegislationDetail.aspx?GUID=17E43EEE-A3F2-4CB2-9790-0DA7AEB38646&ID=8313263",
-        "https://engage.pittsburghpa.gov/mellon-park-action-plan/story/732/462"
+        "https://engage.pittsburghpa.gov/mellon-park-action-plan/story/732/462",
+        "https://engage.pittsburghpa.gov/mellon-park-tennis-support-building"
       ],
-      "follow_up_check_from": "2026-12-07"
+      "follow_up_check_from": "2026-12-07",
+      "tennis_building_update": {
+        "date": "2026-11-29",
+        "commit": "38303e55a14853a7a8da8abf4038e7ee2fba609b",
+        "verification": "Live story links to the city design and current court-time and clinic information. A construction start and opening date remain unconfirmed."
+      }
     },
     {
       "slug": "larimer-vacant-land-pittsburgh-land-bank-november-2026",
