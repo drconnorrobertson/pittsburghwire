@@ -586,17 +586,27 @@
     },
     {
       "slug": "highmark-first-night-pittsburgh-new-years-eve-2027",
-      "status": "reporting_pending",
+      "status": "published",
       "follow_up_check_from": "2026-12-03",
-      "follow_up": "Check for the Thursday, December 31, 2026 First Night schedule. Verify free public programming, ticketed shows, access and transit details. Treat the Wednesday December 31 schedule as the prior edition. If the current full program is still pending, use the dated show listings for a brief and label the rest pending.",
+      "follow_up": "Update the published preview when the Trust posts the December 31, 2026 festival schedule. Verify free public programming, fireworks, tickets, access and date-specific transit details.",
       "source_check": {
         "summary": "The Trust calendar confirms Harmon Brothers shows at 7:30, 9, and 10:30 p.m. and BANG BANG at 8 and 10:30 p.m. on Thursday, December 31, 2026. The First Night events landing page still shows Wednesday, December 31, which is the prior edition."
       },
       "follow_up_sources": [
         "https://firstnightpgh.trustarts.org/events",
         "https://www.trustarts.org/calendar?end_date=240&order_by=date&page=5",
-        "https://trustarts.org/production/111084/bang-bang-the-ultimate-variety-show"
-      ]
+        "https://trustarts.org/production/111084/bang-bang-the-ultimate-variety-show",
+        "https://trustarts.org/production/111016/the-harmon-brothers"
+      ],
+      "release_commit": "256144bfd69e77b30ec8a90c25830e2f01fb3469",
+      "indexing_preflight": {
+        "canonical_url": "https://www.thepittsburghwire.com/news/highmark-first-night-pittsburgh-new-years-eve-2027"
+      },
+      "search_console": {
+        "status": "inspection pending",
+        "next_check": "2026-12-03",
+        "public_query": "First Night Pittsburgh 2027 New Year's Eve"
+      }
     }
   ],
   "preflight": {
