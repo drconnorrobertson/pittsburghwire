@@ -146,6 +146,19 @@ archive_html = archive_html.replace(
 )
 archive.write_text(archive_html, encoding="utf-8")
 
+archive_urls = {
+    SITE + href
+    for href in re.findall(r'class="card-more" href="([^"]+)"', archive_html)
+}
+sitemap_urls = {
+    entry.findtext("{*}loc") for entry in ET.parse(sitemap).getroot()
+}
+for surface, published_urls in (("news archive", archive_urls), ("main sitemap", sitemap_urls)):
+    missing = news_sitemap_urls - published_urls
+    if missing:
+        missing_urls = "\n".join(sorted(missing))
+        raise SystemExit(f"Current news sitemap stories missing from {surface}:\n{missing_urls}")
+
 for slug in (*CATEGORIES.values(), *NEWS_BEATS):
     section_archive = ROOT / "news" / slug / "index.html"
     section_html = section_archive.read_text(encoding="utf-8")
