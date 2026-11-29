@@ -4225,15 +4225,25 @@
         "indexnow_http_status": 200,
         "brave_direct_confirmed": false,
         "brave_status": "Canonical URLs confirmed in live sitemap. Brave submission pending human verification."
+      },
+      {
+        "date": "2026-11-29",
+        "urls": [
+          "https://www.thepittsburghwire.com/news/pittsburgh-december-2026-artist-application-deadlines",
+          "https://www.thepittsburghwire.com/news/pittsburgh-craft-supply-donation-guide"
+        ],
+        "indexnow_http_status": 200,
+        "brave_direct_confirmed": false,
+        "brave_status": "Canonical URLs confirmed in live sitemap. Brave submission pending human verification."
       }
     ],
     "reconciliation": {
-      "checked_at": "2026-11-29 16:37:59 UTC",
-      "indexnow_accepted_canonical_urls": 166,
+      "checked_at": "2026-11-29 16:42:38 UTC",
+      "indexnow_accepted_canonical_urls": 167,
       "brave_canonical_urls_with_direct_receipt": 17,
-      "brave_urls_without_any_direct_receipt": 149,
-      "brave_urls_awaiting_direct_receipt_including_revisions": 157,
-      "live_main_sitemap_urls": 165,
+      "brave_urls_without_any_direct_receipt": 150,
+      "brave_urls_awaiting_direct_receipt_including_revisions": 158,
+      "live_main_sitemap_urls": 166,
       "live_parks_sitemap_only_urls": [
         "https://www.thepittsburghwire.com/parks/"
       ],
@@ -4444,6 +4454,20 @@
         "commit": "d230fe33f72ed46aaeeca2bcf4264d0cad4c0e77",
         "status": "live_verified_editorial_review",
         "scope": "Checked hearing docket, case-specific speaker cutoff, parcel history and separate conditional-use record."
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/news/pittsburgh-december-2026-artist-application-deadlines",
+        "visible_main_words": 2095,
+        "commit": "612035fd8c4ab508dd83aa339bde1beeb3a11e31",
+        "status": "live_verified_editorial_review",
+        "scope": "Checked organizer requirements, application materials and deadline distinctions. Added January Glass Center exhibition deadline from organizer application."
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/news/pittsburgh-craft-supply-donation-guide",
+        "visible_main_words": 2116,
+        "commit": "3299884d9cb9cd8e6f9c08a4914eb004d9568bd1",
+        "status": "live_verified_editorial_review",
+        "scope": "Checked household and business donation programs, appointments, material acceptance, holiday closure and alternate destinations."
       }
     ],
     "historical_release_sample": {
@@ -4521,11 +4545,11 @@
       }
     ],
     "current_snapshot": {
-      "checked_at": "2026-11-29 16:37:59 UTC",
+      "checked_at": "2026-11-29 16:42:38 UTC",
       "unique_urls_measured": 306,
-      "below_minimum": 280,
+      "below_minimum": 278,
       "pass_word_count_only": 0,
-      "live_verified_after_editorial_review_or_expansion": 26,
+      "live_verified_after_editorial_review_or_expansion": 28,
       "neighborhood_overview_words": {
         "north-side": 2126,
         "regent-square": 2053,
@@ -4548,7 +4572,7 @@
         "editorial/releases/2026-11-08-fiber-retail-batch.md"
       ],
       "urls_checked": 29,
-      "below_minimum": 29,
+      "below_minimum": 28,
       "method": "Counted public article-body or profile-copy text; checked HTTP status, exact canonical, main sitemap membership and robots directives. Editorial review remains open for these 29 URLs. The separately reviewed DIY resources guide appears in verified_expansions.",
       "urls": [
         {
@@ -4813,13 +4837,14 @@
         },
         {
           "url": "https://www.thepittsburghwire.com/news/pittsburgh-craft-supply-donation-guide",
-          "visible_main_words": 613,
+          "visible_main_words": 2116,
           "source_cohort": "Fiber retail November 8",
-          "status": "below_minimum_review_pending",
+          "status": "live_verified_editorial_review",
           "http_status": 200,
           "canonical_matches": true,
           "sitemap_member": true,
-          "noindex": false
+          "noindex": false,
+          "verified_commit": "3299884d9cb9cd8e6f9c08a4914eb004d9568bd1"
         },
         {
           "url": "https://www.thepittsburghwire.com/news/pittsburgh-independent-sewing-workspaces",
