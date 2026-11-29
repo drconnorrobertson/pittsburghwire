@@ -29,10 +29,23 @@ def due_assignments(releases, as_of, *, ledgers=None):
     for _, entry in by_story.values():
         check_from = entry.get("follow_up_check_from")
         completed_on = entry.get("follow_up_completed_on")
-        if completed_on and date.fromisoformat(completed_on) <= as_of:
-            continue
-        if check_from and date.fromisoformat(check_from) <= as_of:
+        if check_from and date.fromisoformat(check_from) <= as_of and (
+            not completed_on or date.fromisoformat(completed_on) > as_of
+        ):
             due.append(entry)
+        service = entry.get("service_guide", {})
+        refresh_on = service.get("refresh_after")
+        refreshed_on = service.get("refreshed_on")
+        if refresh_on and date.fromisoformat(refresh_on) <= as_of and (
+            not refreshed_on or date.fromisoformat(refreshed_on) > as_of
+        ):
+            due.append({
+                "section": entry.get("section", "news"),
+                "slug": entry["slug"],
+                "follow_up_check_from": refresh_on,
+                "follow_up": service["refresh_instruction"],
+                "follow_up_sources": [service["url"]],
+            })
     due.sort(key=lambda entry: (entry["follow_up_check_from"], entry["slug"]))
     search_due = [
         (benchmark, measurement)
