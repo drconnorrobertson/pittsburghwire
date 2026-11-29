@@ -5731,14 +5731,14 @@
       ]
     },
     "live_sitemap_coverage": {
-      "checked_at": "2026-11-29 16:39:07 UTC",
-      "unique_audited_canonicals": 306,
-      "main_sitemap_matches": 305,
-      "parks_sitemap_matches": 1,
+      "checked_at": "2026-11-29 18:37:49 UTC",
+      "unique_audited_canonicals": 309,
+      "main_sitemap_matches": 308,
+      "parks_sitemap_only_matches": 1,
       "directory_sitemap_matches": 17,
       "google_news_sitemap_matches": 129,
       "missing_from_all_checked_sitemaps": [],
-      "note": "Directory and Google News sitemap matches overlap the main inventory. Coverage is based on exact canonical URL equality against live XML and does not verify indexing."
+      "note": "Exact canonical matches, with directory and news entries overlapping the main sitemap. Sitemap presence does not verify indexing."
     },
     "live_title_verification": {
       "checked_at": "2026-11-29 16:43:22 UTC",
