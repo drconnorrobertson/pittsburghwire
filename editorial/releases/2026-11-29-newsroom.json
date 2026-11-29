@@ -1510,5 +1510,19 @@
         ]
       }
     ]
+  },
+  "november_30_queue_preflight": {
+    "checked_at": "2026-11-29 08:50:47 UTC",
+    "method": "Ran repository follow-up script with both current newsroom ledgers and as-of date November 30.",
+    "counts": {
+      "dated_follow_ups": 19,
+      "indexing_checks": 10,
+      "search_checks": 8
+    },
+    "cookie_tour": "Exact URL and quota-reset instructions appeared in the indexing queue.",
+    "housing_opportunity_fund": {
+      "source": "https://www.ura.org/pages/hof-meeting-agendas-and-minutes",
+      "verified": "December 1 at 2 p.m. Eastern, 412 Boulevard of the Allies or Zoom by email. Monday speaker registration closes at 4 p.m. Eastern. Board action remains pending."
+    }
   }
 }
