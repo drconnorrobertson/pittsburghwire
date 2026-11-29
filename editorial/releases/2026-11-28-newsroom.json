@@ -484,7 +484,10 @@
         "https://www.ura.org/news/connecting-homeowners-with-legal-services",
         "https://www.youtube.com/citychannelpittsburgh",
         "https://pittsburgh.legistar.com/LegislationDetail.aspx?GUID=992F34F8-B1A9-42AD-9EE5-27AE9335C019&ID=8313267",
-        "https://pittsburgh.legistar.com/MeetingDetail.aspx?G=B84377D7-CD7F-434A-A5AB-A7BCD775D91D&GID=115&LEGID=12165"
+        "https://pittsburgh.legistar.com/MeetingDetail.aspx?G=B84377D7-CD7F-434A-A5AB-A7BCD775D91D&GID=115&LEGID=12165",
+        "https://www.ura.org/pages/rental-gap-program",
+        "https://catapultpittsburgh.org/programs/",
+        "https://www.ura.org/pages/housing-legal-assistance"
       ],
       "search_console": {
         "status": "indexed",
@@ -521,6 +524,11 @@
       "latest_source_check": {
         "date": "2026-11-29",
         "summary": "URA meeting page and posted agenda confirm December 1 at 2 p.m. and November 30 at 4 p.m. speaker registration. Agenda lists 421 Seventh Avenue, a funding update and Catapult’s home repair and tangled title presentation. The official agenda reflects planned business; check meeting outcomes after December 1."
+      },
+      "application_deadline": {
+        "deadline": "2026-12-18T16:00:00-05:00",
+        "source": "https://www.ura.org/pages/rental-gap-program",
+        "label": "URA 2027 Low-Income Housing Tax Credit development pre-application"
       }
     },
     {
