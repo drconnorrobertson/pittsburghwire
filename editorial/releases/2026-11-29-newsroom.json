@@ -2200,6 +2200,19 @@
         "status": "inspection pending",
         "next_check": "2026-12-04"
       }
+    },
+    {
+      "slug": "oakland",
+      "section": "neighborhoods",
+      "url": "https://www.thepittsburghwire.com/neighborhoods/oakland/",
+      "status": "update_verified",
+      "live_verification": "Browser confirmed links to both December 6 open houses.",
+      "follow_up_check_from": "2026-12-07",
+      "follow_up": "Remove the dated December 6 callout after the open houses.",
+      "follow_up_sources": [
+        "https://www.nationalityrooms.pitt.edu/events/holiday-open-house-2026",
+        "https://lacc.lasaweb.org/events/holiday-open-house/"
+      ]
     }
   ],
   "preflight": {
