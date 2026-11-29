@@ -41,15 +41,16 @@ def due_assignments(releases, as_of, *, ledgers=None):
     ]
     search_due.sort(key=lambda item: (item[0]["next_check"], item[0]["slug"], item[0]["query"]))
     deadlines = [
-        (datetime.fromisoformat(details["deadline"]), entry["slug"], details, heading)
+        (details["deadline"], entry["slug"], details, heading)
         for _, entry in by_story.values()
-        for field, heading in (("speaker_signup", "Public participation"), ("application_deadline", "Application"))
+        for field, heading in (("speaker_signup", "Public participation"), ("application_deadline", "Application"),
+                               ("public_comment_deadline", "Written comment"))
         if (details := entry.get(field))
     ]
     deadlines = sorted(
         (when, slug, details["source"], details.get("label", ""), heading)
         for when, slug, details, heading in deadlines
-        if as_of <= when.date() <= as_of + timedelta(days=1)
+        if as_of <= date.fromisoformat(when[:10]) <= as_of + timedelta(days=1)
     )
     indexing_due = [
         (entry, inspection)
@@ -79,13 +80,18 @@ def main():
     if releases is None and ledgers is None:
         releases = Path(__file__).resolve().parents[1] / "editorial" / "releases"
     entries, benchmarks, deadlines, indexing_due = due_assignments(releases, args.as_of, ledgers=ledgers)
-    for heading in ("Public participation", "Application"):
+    for heading in ("Public participation", "Application", "Written comment"):
         upcoming = [item for item in deadlines if item[-1] == heading]
         if not upcoming:
             continue
         print(f"{heading} deadlines today and tomorrow (Eastern)")
         for when, slug, source, label, _ in upcoming:
-            print(f"{when.date()} {when.strftime('%I:%M %p').lstrip('0')} /news/{slug}")
+            day = when[:10]
+            time_label = "time unspecified"
+            if len(when) > 10:
+                eastern = datetime.fromisoformat(when).astimezone(ZoneInfo("America/New_York"))
+                time_label = eastern.strftime("%I:%M %p").lstrip("0")
+            print(f"{day} {time_label} /news/{slug}")
             if label:
                 print(label)
             print(source)
