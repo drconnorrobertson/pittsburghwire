@@ -4371,10 +4371,20 @@
         "indexnow_http_status": 200,
         "brave_direct_confirmed": false,
         "brave_status": "Canonical URLs confirmed in live sitemap. Brave submission pending human verification."
+      },
+      {
+        "date": "2026-11-29",
+        "urls": [
+          "https://www.thepittsburghwire.com/news/pittsburgh-airport-28x-bus-new-terminal",
+          "https://www.thepittsburghwire.com/news/pittsburgh-public-schools-magnet-lottery-january-8-2027"
+        ],
+        "indexnow_http_status": 200,
+        "brave_direct_confirmed": false,
+        "brave_status": "Canonical URLs confirmed in live sitemap. Brave submission pending human verification."
       }
     ],
     "reconciliation": {
-      "checked_at": "2026-11-29 17:18:24 UTC",
+      "checked_at": "2026-11-29 17:21:07 UTC",
       "indexnow_accepted_canonical_urls": 180,
       "brave_canonical_urls_with_direct_receipt": 17,
       "brave_urls_without_any_direct_receipt": 163,
@@ -4758,6 +4768,20 @@
         "commit": "d84b01b6810a59710dc057740f667bfa2a2b7a86",
         "status": "live_verified_editorial_review",
         "scope": "Verified county schedule and detour, corrected malformed demolition cost markup and expanded local access guidance."
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/news/pittsburgh-airport-28x-bus-new-terminal",
+        "visible_main_words": 2123,
+        "commit": "e8ceb08dbc0171054c675cad558554543d622766",
+        "status": "live_verified_editorial_review",
+        "scope": "Verified terminal boarding, fare, transfer and accessibility guidance."
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/news/pittsburgh-public-schools-magnet-lottery-january-8-2027",
+        "visible_main_words": 2105,
+        "commit": "96b00da9e54211536bea1aa58589ea84c588a824",
+        "status": "live_verified_editorial_review",
+        "scope": "Verified lottery deadline, enrollment prerequisites, grade-band options, CAPA and post-lottery process."
       }
     ],
     "historical_release_sample": {
@@ -4835,11 +4859,11 @@
       }
     ],
     "current_snapshot": {
-      "checked_at": "2026-11-29 17:18:24 UTC",
+      "checked_at": "2026-11-29 17:21:07 UTC",
       "unique_urls_measured": 306,
-      "below_minimum": 257,
+      "below_minimum": 255,
       "pass_word_count_only": 0,
-      "live_verified_after_editorial_review_or_expansion": 49,
+      "live_verified_after_editorial_review_or_expansion": 51,
       "neighborhood_overview_words": {
         "north-side": 2126,
         "regent-square": 2053,
