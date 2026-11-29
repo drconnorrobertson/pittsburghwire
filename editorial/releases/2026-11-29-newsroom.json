@@ -3525,6 +3525,11 @@
       "scope": "Same five live articles",
       "result": "Every page had one matching self-referencing canonical and one parseable NewsArticle record with the matching URL, visible headline and November 29 publication date.",
       "image": "None of the five records declared an image."
+    },
+    "crawl_directives": {
+      "checked_on": "2026-11-29",
+      "scope": "Same five article URLs and robots.txt",
+      "result": "All five returned HTTP 200 and index, follow, with no X-Robots-Tag. Public robots.txt allows crawling and lists the main and news sitemaps."
     }
   }
 }
