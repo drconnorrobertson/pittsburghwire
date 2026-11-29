@@ -14,6 +14,13 @@
         "status": "inspection pending",
         "next_check": "2026-12-01",
         "public_query": "Frick Environmental Center accessibility upgrades Pittsburgh"
+      },
+      "visitor_guide_link": {
+        "url": "https://www.thepittsburghwire.com/parks/frick-park/",
+        "status": "live",
+        "description_update": "deployment_pending",
+        "commit": "af368a18d6e1835b485211a281773e0c69a844eb",
+        "verify": "Check the live article describes the park guide's listed location, amenities and links to current park information."
       }
     },
     {
