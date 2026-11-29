@@ -27,5 +27,13 @@
         }
       ]
     }
+  },
+  "parks_archive_verification": {
+    "checked_at_utc": "2026-11-29 05:35:26 UTC",
+    "url": "https://www.thepittsburghwire.com/news/parks/",
+    "story_links_checked": 16,
+    "story_links_http_200": 16,
+    "stories_linking_back": 16,
+    "linked_from_news_archive": true
   }
 }
