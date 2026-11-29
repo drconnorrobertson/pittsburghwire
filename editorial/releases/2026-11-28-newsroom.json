@@ -344,7 +344,7 @@
       "pull_requests": [
         182
       ],
-      "follow_up": "On November 30, confirm the time and location on the district and Faison calendars and check the district booking link for changes. After the meeting, look for staff materials, maps and implementation dates for Faison and Lincoln. Check the 2027–28 address lookup against any newly posted assignment guidance. Verify when the district will send individual transportation eligibility, stops and schedules. Keep the follow-up open if those details are pending.",
+      "follow_up": "On November 30, confirm the time and location on the district and Faison calendars and check the district booking link for changes. After the meeting, look for staff materials, maps and implementation dates for Faison and Lincoln. Check the 2027–28 address lookup against any newly posted assignment guidance. Verify when the district will send individual transportation eligibility, stops and schedules. Keep the follow-up open if those details are pending. Check for a district-posted Faison presentation, handouts, an attendance-zone map, or a recording after the event. Attribute any boundary or transportation changes to the specific district document and record which school year it covers.",
       "follow_up_check_from": "2026-11-30",
       "follow_up_sources": [
         "https://www.pghschools.org/calendar",
@@ -373,6 +373,15 @@
       "booking_check": {
         "checked_at": "2026-11-29 00:06:03 UTC",
         "status": "Official form loaded in Chrome and showed the November 30 Pittsburgh Faison (East) session with a 5:30 p.m. slot available. District calendar separately lists 5–7:30 p.m.; recheck both before reporting a change."
+      },
+      "meeting_preflight": {
+        "checked_at": "2026-11-29 00:44:46 UTC",
+        "calendar_window": "2026-11-30 5–7:30 p.m. Eastern",
+        "material_status": "No Faison-specific presentation or recording identified on the district transition session page before the meeting.",
+        "sources": [
+          "https://www.pghschools.org/calendar",
+          "https://www.pghschools.org/about/future-ready-dashboard/regional-transition-update"
+        ]
       }
     },
     {
