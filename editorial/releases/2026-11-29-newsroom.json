@@ -1401,5 +1401,29 @@
       "https://rideprt.org/newsroom/news-releases/carnegie-station-improvements-public-meeting/",
       "https://engage.rideprt.org/carnegie"
     ]
+  },
+  "resident_service_search_benchmarks": {
+    "checked_at": "2026-11-29 08:42:31 UTC",
+    "method": "Desktop Chrome Google Search with pws=0. Footer confirmed non-personalized results and 16066 Cranberry Township, PA from IP.",
+    "results": [
+      {
+        "query": "how to check Pittsburgh PRT bus detours",
+        "wire_first_page": false,
+        "leading_sources": [
+          "PRT Service Alerts and Updates",
+          "PRT Detours",
+          "Pittsburgh Regional Transit"
+        ]
+      },
+      {
+        "query": "Pittsburgh rental assistance eviction prevention",
+        "wire_first_page": false,
+        "leading_sources": [
+          "RentHelpPGH",
+          "Allegheny Connect",
+          "Housing Stabilization Program"
+        ]
+      }
+    ]
   }
 }
