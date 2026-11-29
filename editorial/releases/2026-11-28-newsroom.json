@@ -724,7 +724,14 @@
         "action_status": "No action posted",
         "source": "https://pittsburgh.legistar.com/MeetingDetail.aspx?G=B84377D7-CD7F-434A-A5AB-A7BCD775D91D&GID=115&LEGID=12134"
       },
-      "live_verification": " Verified the live link to the companion hearing article and the City Channel upcoming-events listing."
+      "live_verification": " Verified the live link to the companion hearing article and the City Channel upcoming-events listing.",
+      "hearing_schedule_recheck": {
+        "checked_at_utc": "2026-11-29 05:14:57 UTC",
+        "hearing": "2026-11-30T14:30:00-05:00",
+        "speaker_signup": "2026-11-30T12:30:00-05:00",
+        "source": "https://www.pittsburghpa.gov/City-Government/The-City-Council/Clerks-Office/Council-Meeting-Schedule",
+        "status": "Clerk listing confirmed. Check the hearing record and subsequent legislative action separately."
+      }
     },
     {
       "slug": "allegheny-counts-2027-volunteer-homelessness-count-pittsburgh",
