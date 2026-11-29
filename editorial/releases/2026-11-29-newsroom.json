@@ -2761,6 +2761,26 @@
     "og_title_present": 110,
     "og_image_present": 1,
     "build_commit": "dee756a5b7967bfa97177e837c265d87174f0a3b",
-    "image_follow_up": "Most news pages lack a declared social preview image. Check for a suitable owned image or an approved article-specific image before adding it."
+    "image_follow_up": "Most news pages lack a declared social preview image. Check for a suitable owned image or an approved article-specific image before adding it.",
+    "image_deployment": {
+      "checked_at_utc": "2026-11-29 12:11:42 UTC",
+      "commit": "d3d3ede6b1001d447972018923f9b0d76c899768",
+      "checked": 110,
+      "fallback": 109,
+      "specific": [
+        [
+          "https://www.thepittsburghwire.com/news/rachel-carson-bridge-pittsburgh-100th-anniversary",
+          [
+            "https://www.thepittsburghwire.com/images/news/rachel-carson-bridge-jet-lowe-1999.jpg"
+          ]
+        ]
+      ],
+      "exceptions": [],
+      "fallback_url": "https://www.thepittsburghwire.com/images/news-share.png",
+      "dimensions": [
+        1200,
+        630
+      ]
+    }
   }
 }
