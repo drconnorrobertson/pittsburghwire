@@ -4469,10 +4469,20 @@
         "indexnow_http_status": 200,
         "brave_direct_confirmed": false,
         "brave_status": "Canonical URLs confirmed in live sitemap. Brave submission pending human verification."
+      },
+      {
+        "date": "2026-11-29",
+        "urls": [
+          "https://www.thepittsburghwire.com/news/california-avenue-bridge-pittsburgh-lane-shift-rehabilitation",
+          "https://www.thepittsburghwire.com/news/larimer-avenue-bridge-replacement-2027-pittsburgh-budget"
+        ],
+        "indexnow_http_status": 200,
+        "brave_direct_confirmed": false,
+        "brave_status": "Canonical URLs confirmed in live sitemap. Brave submission pending human verification."
       }
     ],
     "reconciliation": {
-      "checked_at": "2026-11-29 17:46:32 UTC",
+      "checked_at": "2026-11-29 17:49:36 UTC",
       "indexnow_accepted_canonical_urls": 180,
       "brave_canonical_urls_with_direct_receipt": 17,
       "brave_urls_without_any_direct_receipt": 163,
@@ -4982,6 +4992,20 @@
         "commit": "b5aec0bb496b83b71ef1e0f012a3fb6886c71128",
         "status": "live_verified_editorial_review",
         "scope": "Verified utility delay, proposed route, reimbursement authorization and related projects."
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/news/california-avenue-bridge-pittsburgh-lane-shift-rehabilitation",
+        "visible_main_words": 2134,
+        "commit": "b0ced744bd52f260500124a1611ac46f4d44eeb1",
+        "status": "live_verified_editorial_review",
+        "scope": "Verified lane shift, current access, agreements and distinct capital funding schedules."
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/news/larimer-avenue-bridge-replacement-2027-pittsburgh-budget",
+        "visible_main_words": 2142,
+        "commit": "dcc39493134fae664c20c0cd28f9a4a80d6c5613",
+        "status": "live_verified_editorial_review",
+        "scope": "Verified final design budget request, project scope and detour information sources."
       }
     ],
     "historical_release_sample": {
@@ -5059,11 +5083,11 @@
       }
     ],
     "current_snapshot": {
-      "checked_at": "2026-11-29 17:46:32 UTC",
+      "checked_at": "2026-11-29 17:49:36 UTC",
       "unique_urls_measured": 307,
-      "below_minimum": 240,
+      "below_minimum": 238,
       "pass_word_count_only": 0,
-      "live_verified_after_editorial_review_or_expansion": 67,
+      "live_verified_after_editorial_review_or_expansion": 69,
       "neighborhood_overview_words": {
         "north-side": 2126,
         "regent-square": 2053,
