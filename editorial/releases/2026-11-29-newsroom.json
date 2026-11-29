@@ -1806,6 +1806,26 @@
           "Hill Community Development Corporation social profiles and posts",
           "Carnegie Museum of Art"
         ]
+      },
+      "source_check": {
+        "date": "2026-11-29",
+        "summary": "The organizer application confirms the deadline, venue and exhibit dates. The retrieved organizer application description did not substantiate an artist award, which remains unpublished."
+      }
+    },
+    {
+      "slug": "one-day-walk-to-remember-schenley-plaza-pittsburgh-2026",
+      "status": "reporting_pending",
+      "follow_up_check_from": "2026-11-30",
+      "follow_up": "Open the organizer registration form in Chrome. Verify standard walker registration terms and any route or accessibility details before publishing. If the organizer provides no further details, use the confirmed gathering time and location, link the registration and donation options, and direct families to the nonprofit’s application page. After December 5, check the organizer for a recap.",
+      "follow_up_sources": [
+        "https://givebutter.com/onedaywalktoremember",
+        "https://givebutter.com/onedaywalktoremember/register",
+        "https://www.onedaytoremember.org/programs",
+        "https://www.onedaytoremember.org/apply"
+      ],
+      "source_check": {
+        "date": "2026-11-29",
+        "summary": "Organizer confirms the December 5 gathering at 9:30 a.m. Eastern at Schenley Plaza, 4100 Forbes Avenue. The organizer links registration and donations. The registration page rendered only a generic shell in the text fetch, so the pricing and route remain unverified. No exact article appeared in the production news sitemap."
       }
     }
   ],
