@@ -4333,10 +4333,19 @@
         "indexnow_http_status": 200,
         "brave_direct_confirmed": false,
         "brave_status": "Canonical URLs confirmed in live sitemap. Brave submission pending human verification."
+      },
+      {
+        "date": "2026-11-29",
+        "urls": [
+          "https://www.thepittsburghwire.com/news/allegheny-county-winter-shelter-pittsburgh-2026-2027"
+        ],
+        "indexnow_http_status": 200,
+        "brave_direct_confirmed": false,
+        "brave_status": "Canonical URLs confirmed in live sitemap. Brave submission pending human verification."
       }
     ],
     "reconciliation": {
-      "checked_at": "2026-11-29 17:08:03 UTC",
+      "checked_at": "2026-11-29 17:12:44 UTC",
       "indexnow_accepted_canonical_urls": 180,
       "brave_canonical_urls_with_direct_receipt": 17,
       "brave_urls_without_any_direct_receipt": 163,
@@ -4678,6 +4687,13 @@
         "commit": "7b0d7e231966c72be12e3f8e1ce58c0271da2068",
         "status": "live_verified_editorial_review",
         "scope": "Verified official agenda, proposal and live participation. Written testimony deadline requires confirmation with the board."
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/news/allegheny-county-winter-shelter-pittsburgh-2026-2027",
+        "visible_main_words": 2106,
+        "commit": "aeefd2740bfd3f12fcdb52378a7e0646dddb7d6a",
+        "status": "live_verified_editorial_review",
+        "scope": "Verified current county intake, overflow shelters, after-hours family routing and transportation."
       }
     ],
     "historical_release_sample": {
@@ -4755,11 +4771,11 @@
       }
     ],
     "current_snapshot": {
-      "checked_at": "2026-11-29 17:08:03 UTC",
+      "checked_at": "2026-11-29 17:12:44 UTC",
       "unique_urls_measured": 306,
-      "below_minimum": 262,
+      "below_minimum": 261,
       "pass_word_count_only": 0,
-      "live_verified_after_editorial_review_or_expansion": 44,
+      "live_verified_after_editorial_review_or_expansion": 45,
       "neighborhood_overview_words": {
         "north-side": 2126,
         "regent-square": 2053,
