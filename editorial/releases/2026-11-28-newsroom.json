@@ -1636,6 +1636,14 @@
       "missing_from_rss": 0,
       "missing_from_news_archive": 0,
       "method": "Compared exact XML URLs and HTML archive link destinations on production."
+    },
+    "news_publication_date_audit": {
+      "checked_at": "2026-11-29 01:22:25 UTC",
+      "total": 57,
+      "mismatches": 0,
+      "timezone": "America/New_York",
+      "production_check": "Compared RSS publication dates in Eastern time with news sitemap publication dates by exact URL.",
+      "rollover_test": "At 00:00 UTC the fixture retained November 27–28; at 05:00 UTC it rolled to November 28–29, matching midnight Eastern."
     }
   }
 }
