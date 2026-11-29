@@ -1773,6 +1773,29 @@
         "summary": "The organizer confirms the March 14 event, hours, location and free admission. The Arts Council lists a November 30 exhibitor cutoff. The organizer’s application page does not display a cutoff in the retrieved content, so the guide links its application page without publishing the deadline as confirmed."
       },
       "live_verification": "The Expo section and organizer links were verified in the live zine guide."
+    },
+    {
+      "slug": "nafasi-on-centre-mlk-civil-rights-art-call-pittsburgh-2026",
+      "status": "published_verified",
+      "url": "https://www.thepittsburghwire.com/news/nafasi-on-centre-mlk-civil-rights-art-call-pittsburgh-2026",
+      "follow_up_check_from": "2026-12-09",
+      "follow_up": "Confirm the December 11 5 p.m. submission cutoff and active form. After the deadline, verify closure or any extension. Before January 14, check organizer listings for exhibit hours, admission and accessibility.",
+      "follow_up_sources": [
+        "https://forms.monday.com/forms/e546a6639c1747c84106d4542205906e?r=use1",
+        "https://www.nafasioncentre.org/",
+        "https://www.hilldistrict.org/programs/nafasi/"
+      ],
+      "application_deadline": {
+        "deadline": "2026-12-11T17:00:00-05:00",
+        "source": "https://forms.monday.com/forms/e546a6639c1747c84106d4542205906e?r=use1",
+        "label": "Nafasi on Centre exhibition art submission"
+      },
+      "live_verification": "Production article, Arts and Culture archive, RSS, both sitemaps and Hill District visitor guide verified.",
+      "search_console": {
+        "status": "inspection pending",
+        "next_check": "2026-12-04",
+        "public_query": "Nafasi on Centre Martin Luther King civil rights exhibition Pittsburgh December 11"
+      }
     }
   ],
   "preflight": {
