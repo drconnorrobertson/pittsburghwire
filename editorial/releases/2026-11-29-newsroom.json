@@ -870,6 +870,22 @@
       },
       "release_commit": "2e1187d44bac2da534c1a9f8d9391ffa8ec1403e",
       "live_verification": "Canonical article, Transit archive, both sitemaps and RSS verified. Parks archive link verified on a fresh request after its successful deployment."
+    },
+    {
+      "slug": "homewood-entrepreneur-fridays-free-small-business-consulting",
+      "status": "published_verified",
+      "release_commit": "ce5528c59b30982abccd4ad8eba124fa01727df0",
+      "live_verification": "Production guide, Business archive, both sitemaps, and RSS returned HTTP 200 on fresh requests and included the story slug.",
+      "follow_up_check_from": "2026-12-14",
+      "follow_up": "Verify appointment availability and any holiday schedule updates on Pitt’s program page.",
+      "follow_up_sources": [
+        "https://www.cec.pitt.edu/homewood/programs/sbdc-entrepreneur-fridays"
+      ],
+      "search_console": {
+        "status": "inspection pending",
+        "next_check": "2026-12-03",
+        "public_query": "Homewood Entrepreneur Fridays small business consulting Pittsburgh"
+      }
     }
   ],
   "preflight": {
