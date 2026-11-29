@@ -160,12 +160,12 @@ def main():
         print(f"\n{benchmark['next_check']} /{section}/{benchmark['slug']}")
         print(f"Google query: {benchmark['query']}")
         key = (benchmark["slug"], benchmark["query"])
-        baseline = latest_baselines.get(key)
+        baseline = latest_baselines.get(key) or benchmark.get("baseline")
         if baseline:
-            position = baseline.get("wire_web_result_position")
+            position = baseline.get("wire_web_result_position", baseline.get("observed_web_result_position"))
             if position is not None:
                 print(f"Recorded baseline: web position {position}")
-            elif baseline.get("wire_article_on_first_page") is False:
+            elif baseline.get("wire_article_on_first_page", baseline.get("first_page_visible")) is False:
                 print("Recorded baseline: absent from the observed first page")
             if location := baseline.get("footer_location"):
                 print(f"Baseline location: {location}")
