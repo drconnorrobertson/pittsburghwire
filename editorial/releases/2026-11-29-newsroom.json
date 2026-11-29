@@ -2203,8 +2203,11 @@
         "https://www.grantinterface.com/Home/Logon?urlkey=thesampsonfoundation"
       ],
       "search_console": {
-        "status": "inspection pending",
-        "next_check": "2026-12-04"
+        "status": "Unknown to Google in indexed report; live test eligible",
+        "last_checked": "2026-11-29",
+        "source": "Direct Chrome Google Search Console URL Inspection",
+        "indexing_request": "Daily quota exceeded",
+        "next_check": "2026-11-30"
       }
     },
     {
