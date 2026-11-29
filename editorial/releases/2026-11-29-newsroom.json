@@ -4293,15 +4293,25 @@
         "indexnow_http_status": 200,
         "brave_direct_confirmed": false,
         "brave_status": "Canonical URLs confirmed in live sitemap. Brave submission pending human verification."
+      },
+      {
+        "date": "2026-11-29",
+        "urls": [
+          "https://www.thepittsburghwire.com/news/pittsburgh-group-clay-workshops-planning-guide",
+          "https://www.thepittsburghwire.com/news/pittsburgh-pottery-classes-three-wheel-options"
+        ],
+        "indexnow_http_status": 200,
+        "brave_direct_confirmed": false,
+        "brave_status": "Canonical URLs confirmed in live sitemap. Brave submission pending human verification."
       }
     ],
     "reconciliation": {
-      "checked_at": "2026-11-29 16:57:11 UTC",
-      "indexnow_accepted_canonical_urls": 174,
+      "checked_at": "2026-11-29 16:59:27 UTC",
+      "indexnow_accepted_canonical_urls": 176,
       "brave_canonical_urls_with_direct_receipt": 17,
-      "brave_urls_without_any_direct_receipt": 157,
-      "brave_urls_awaiting_direct_receipt_including_revisions": 165,
-      "live_main_sitemap_urls": 173,
+      "brave_urls_without_any_direct_receipt": 159,
+      "brave_urls_awaiting_direct_receipt_including_revisions": 167,
+      "live_main_sitemap_urls": 175,
       "live_parks_sitemap_only_urls": [
         "https://www.thepittsburghwire.com/parks/"
       ],
@@ -4582,6 +4592,20 @@
         "commit": "aa9d0cacbc08fd5ac2b2fb0b3f5234accd8a62c0",
         "status": "live_verified_editorial_review",
         "scope": "Verified local operator rules and expanded comparisons of independent work, studio access, firing and rental terms."
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/news/pittsburgh-group-clay-workshops-planning-guide",
+        "visible_main_words": 2133,
+        "commit": "7862ebc3dfdb670e5f373396eecdadbd6ef0f322",
+        "status": "live_verified_editorial_review",
+        "scope": "Verified local workshop options, booking, access, deposits, firing and pickup. Clarified finishing details to confirm."
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/news/pittsburgh-pottery-classes-three-wheel-options",
+        "visible_main_words": 2132,
+        "commit": "fbdf8ea60dffa2f773cf2ab45343a04b0648c231",
+        "status": "live_verified_editorial_review",
+        "scope": "Verified winter class listings, eligibility, deposits, supplies and pickup; flagged the conflicting glaze wording."
       }
     ],
     "historical_release_sample": {
@@ -4659,11 +4683,11 @@
       }
     ],
     "current_snapshot": {
-      "checked_at": "2026-11-29 16:57:11 UTC",
+      "checked_at": "2026-11-29 16:59:27 UTC",
       "unique_urls_measured": 306,
-      "below_minimum": 270,
+      "below_minimum": 268,
       "pass_word_count_only": 0,
-      "live_verified_after_editorial_review_or_expansion": 36,
+      "live_verified_after_editorial_review_or_expansion": 38,
       "neighborhood_overview_words": {
         "north-side": 2126,
         "regent-square": 2053,
@@ -4686,7 +4710,7 @@
         "editorial/releases/2026-11-08-fiber-retail-batch.md"
       ],
       "urls_checked": 29,
-      "below_minimum": 21,
+      "below_minimum": 19,
       "method": "Counted public article-body or profile-copy text; checked HTTP status, exact canonical, main sitemap membership and robots directives. Editorial review remains open for these 29 URLs. The separately reviewed DIY resources guide appears in verified_expansions.",
       "urls": [
         {
@@ -4836,23 +4860,25 @@
         },
         {
           "url": "https://www.thepittsburghwire.com/news/pittsburgh-group-clay-workshops-planning-guide",
-          "visible_main_words": 621,
+          "visible_main_words": 2133,
           "source_cohort": "Arts and makers November 8",
-          "status": "below_minimum_review_pending",
+          "status": "live_verified_editorial_review",
           "http_status": 200,
           "canonical_matches": true,
           "sitemap_member": true,
-          "noindex": false
+          "noindex": false,
+          "verified_commit": "7862ebc3dfdb670e5f373396eecdadbd6ef0f322"
         },
         {
           "url": "https://www.thepittsburghwire.com/news/pittsburgh-pottery-classes-three-wheel-options",
-          "visible_main_words": 761,
+          "visible_main_words": 2132,
           "source_cohort": "Arts and makers November 8",
-          "status": "below_minimum_review_pending",
+          "status": "live_verified_editorial_review",
           "http_status": 200,
           "canonical_matches": true,
           "sitemap_member": true,
-          "noindex": false
+          "noindex": false,
+          "verified_commit": "fbdf8ea60dffa2f773cf2ab45343a04b0648c231"
         },
         {
           "url": "https://www.thepittsburghwire.com/news/pittsburgh-craft-classes-glass-clay-fiber-three-studios",
