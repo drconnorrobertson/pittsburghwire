@@ -11,7 +11,7 @@ from xml.sax.saxutils import escape
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
 from build_site import (
-    SITE, TRANSIT_SLUG,
+    SITE, NEWS_BEATS,
     build_category_pages, build_news_index, build_news_sitemap, scan_articles,
     update_homepage,
 )
@@ -30,9 +30,10 @@ sitemap = ROOT / "sitemap.xml"
 xml = sitemap.read_text(encoding="utf-8")
 listed = set(re.findall(r"<loc>([^<]+)</loc>", xml))
 entries = []
-transit_url = f"{SITE}/news/{TRANSIT_SLUG}/"
-if transit_url not in listed:
-    entries.append(f"  <url><loc>{transit_url}</loc></url>\n")
+for slug in NEWS_BEATS:
+    url = f"{SITE}/news/{slug}/"
+    if url not in listed:
+        entries.append(f"  <url><loc>{url}</loc></url>\n")
 modified_dates = {}
 feed_discovery = '  <link rel="alternate" type="application/rss+xml" title="The Pittsburgh Wire News" href="/news-rss.xml" />\n'
 feed_limit = 60
