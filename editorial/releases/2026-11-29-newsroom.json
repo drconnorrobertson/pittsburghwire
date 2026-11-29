@@ -3475,5 +3475,18 @@
         "beat_archive": true
       }
     }
+  },
+  "january_feed_verification": {
+    "checked_on": "2026-11-29",
+    "source": "https://www.thepittsburghwire.com/news-rss.xml",
+    "publication_date": "2026-11-29",
+    "stories": [
+      "westmoreland-museum-mlk-day-open-house-january-2027",
+      "south-side-park-orchard-volunteer-january-2027",
+      "pittsburgh-spirit-of-king-awards-january-2027",
+      "pittsburgh-ballet-theatre-free-childrens-trial-january-2027",
+      "oakland-free-tax-prep-volunteer-reviewers-2027"
+    ],
+    "result": "Verified public item titles, canonical links and publication dates. January event dates appear in story copy and do not control RSS item dates."
   }
 }
