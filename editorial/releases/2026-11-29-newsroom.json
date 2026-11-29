@@ -2395,6 +2395,30 @@
     "tracked": 32,
     "paired": 20,
     "missing": 12,
-    "scope": "Unique exact slug and query pairs from both release ledgers. Paired counts exact matching observations in entry-level public_search_baseline or public_search_follow_up fields only. Other checkpoint notes may include relevant observations; capture or carry them into an entry when their query and location are verified."
+    "scope": "Unique exact slug and query pairs from both release ledgers. Paired counts exact matching observations in entry-level public_search_baseline or public_search_follow_up fields only. Other checkpoint notes may include relevant observations; capture or carry them into an entry when their query and location are verified.",
+    "queue_visible_recheck": {
+      "checked_at_utc": "2026-11-29 11:39:17 UTC",
+      "tracked": 32,
+      "paired": 28,
+      "missing": [
+        {
+          "slug": "pittsburgh-prt-bus-line-refresh-2027",
+          "query": "Pittsburgh PRT bus line refresh August 2027"
+        },
+        {
+          "slug": "frick-environmental-center-accessibility-upgrades-pittsburgh",
+          "query": "Frick Environmental Center accessibility upgrades Pittsburgh"
+        },
+        {
+          "slug": "jack-stack-playground-improvements-pittsburgh",
+          "query": "Jack Stack Playground improvements Pittsburgh accessible playground"
+        },
+        {
+          "slug": "spring-hill-park-improvements-pittsburgh",
+          "query": "Spring Hill Park improvements Pittsburgh spring 2027"
+        }
+      ],
+      "scope": "Counts exact query observations in story fields and inline benchmark baselines that the updated queue displays."
+    }
   }
 }
