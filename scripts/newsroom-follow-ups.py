@@ -2,7 +2,7 @@
 
 import argparse
 import json
-from datetime import date, datetime
+from datetime import date, datetime, timedelta
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
@@ -39,12 +39,12 @@ def due_assignments(releases, as_of):
     search_due.sort(key=lambda item: (item[0]["next_check"], item[0]["slug"], item[0]["query"]))
     deadlines = [
         (datetime.fromisoformat(entry["speaker_signup"]["deadline"]), entry)
-        for entry in due if entry.get("speaker_signup")
+        for _, entry in by_story.values() if entry.get("speaker_signup")
     ]
     deadlines = sorted(
         (when, entry["slug"], entry["speaker_signup"]["source"])
         for when, entry in deadlines
-        if when.date() == as_of
+        if as_of <= when.date() <= as_of + timedelta(days=1)
     )
     return due, search_due, deadlines
 
@@ -62,9 +62,9 @@ def main():
     args = parser.parse_args()
     entries, benchmarks, deadlines = due_assignments(args.releases, args.as_of)
     if deadlines:
-        print(f"Speaker signup deadlines on {args.as_of} (Eastern)")
+        print("Speaker signup deadlines today and tomorrow (Eastern)")
         for when, slug, source in deadlines:
-            print(f"{when.strftime('%I:%M %p').lstrip('0')} /news/{slug}")
+            print(f"{when.date()} {when.strftime('%I:%M %p').lstrip('0')} /news/{slug}")
             print(source)
         print()
     print(f"{len(entries)} dated follow-ups due through {args.as_of}")
