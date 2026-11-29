@@ -1422,6 +1422,15 @@
         "method": "Signed-out desktop Google in the in-app browser, pws=0",
         "pittsburgh_wire_on_observed_first_page": false,
         "observed": "Procurement listings dominated the observed first page."
+      },
+      "indexing_preflight": {
+        "canonical_url": "https://www.thepittsburghwire.com/news/lewis-park-hazelwood-two-public-art-calls-2026",
+        "checked_at_utc": "2026-11-29 10:15:29 UTC",
+        "discovery_surfaces": {
+          "main_sitemap": "one canonical entry",
+          "news_sitemap": "one canonical entry",
+          "rss": "one canonical entry"
+        }
       }
     },
     {
@@ -1453,6 +1462,15 @@
         "method": "Signed-out desktop Google in the in-app browser, pws=0",
         "pittsburgh_wire_on_observed_first_page": false,
         "observed": "Engage PGH and procurement listings appeared on the observed first page."
+      },
+      "indexing_preflight": {
+        "canonical_url": "https://www.thepittsburghwire.com/news/manchester-percent-for-art-call-for-artists-2026",
+        "checked_at_utc": "2026-11-29 10:15:29 UTC",
+        "discovery_surfaces": {
+          "main_sitemap": "one canonical entry",
+          "news_sitemap": "one canonical entry",
+          "rss": "one canonical entry"
+        }
       }
     },
     {
