@@ -627,7 +627,21 @@
         "summary": "The live sitemap already includes a digital reading and audiobooks guide, a RAD Pass guide, and a meeting-room guide. The library’s Swahili holiday schedule lists December 24 and 25 and January 1 closures and a 5 p.m. closing on December 31. Direct December event listings were not verified. The old county eLibrary homepage announces a November 23, 2026 discontinuation and directs readers to elibrarycals.org. The new homepage identifies itself as the Allegheny County eLibrary. This migration makes the link refresh time-sensitive."
       },
       "release_commit": "d8faa74a0c85f73408e0ded2ee7f22f4da9430e7",
-      "live_verification": "The public digital reading guide links directly to https://elibrarycals.org/ and no longer contains the previous eLibrary URL."
+      "live_verification": "The public digital reading guide links directly to https://elibrarycals.org/ and no longer contains the previous eLibrary URL.",
+      "related_guide_rollout": [
+        {
+          "path": "/guides/plan-library-audiobook-edition-playback/",
+          "status": "published_verified",
+          "commit": "fff0d7d8d6dd667ff2cde7878e4dc3e744fb4640"
+        },
+        {
+          "path": "/guides/read-library-digital-magazine-issues/",
+          "status": "deployment_pending",
+          "commit": "2e1fd9a4098f75cf0b13b57fb111f9c543d61669",
+          "deployment": "https://vercel.com/drconnorrobertsons-projects/pittsburghwire/4XtiXXeWj713eUHZMT7ZGWzaZT2Z",
+          "verify": "Confirm the public guide links to https://elibrarycals.org/digital-media/ and contains no links to elibrary.einetwork.net after rollout."
+        }
+      ]
     }
   ],
   "preflight": {
