@@ -642,6 +642,23 @@
           "live_verification": "Production returned HTTP 200, linked to https://elibrarycals.org/digital-media/, and contained no old eLibrary URLs. GitHub reported Vercel success."
         }
       ]
+    },
+    {
+      "slug": "brookline-festival-of-trees-lights-up-december-2026",
+      "status": "source_checked",
+      "follow_up_check_from": "2026-11-29",
+      "follow_up": "Publish a Brookline service story and link it from the Brookline neighborhood guide and upcoming weekend coverage. Recheck Saturday programming and parking before the event.",
+      "follow_up_sources": [
+        "https://trees.godlovesbrookline.com/visit/",
+        "https://trees.godlovesbrookline.com/"
+      ],
+      "source_check": {
+        "summary": "The organizer confirms the 10th annual festival at 1036 Brookline Boulevard. Free admission and walk-ins are available. Hours are 5–8 p.m. December 3–4, 11 a.m.–8 p.m. December 5, and 1–8 p.m. December 6. Organizers expect more than 100 trees. Saturday’s craft show runs 11 a.m.–5 p.m., the petting zoo 2–4 p.m., and free Santa photos 2–4:30 p.m. The venue has a ramp on the boulevard side and a single-floor display. Check the separate Brookline Together event page for the public tree lighting before publication. The live sitemap showed no dedicated Brookline festival story."
+      },
+      "search_console": {
+        "status": "not yet published",
+        "public_query": "Brookline Festival of Trees 2026 Pittsburgh"
+      }
     }
   ],
   "preflight": {
