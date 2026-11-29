@@ -45,6 +45,12 @@ CATEGORIES = OrderedDict([
     ("People", "people"),
     ("Neighborhoods", "neighborhoods"),
 ])
+TRANSIT_SLUG = "transit"
+TRANSIT_TITLE = "Pittsburgh Transit and Transportation News"
+TRANSIT_DESCRIPTION = "Pittsburgh Regional Transit, bus and light rail changes, bridges, and road closures across the Pittsburgh area."
+TRANSIT_STORY = re.compile(
+    r"(?:^|-)(?:prt|regional-transit|bus-line-refresh|light-rail|bridge|lane-restrictions|road-closure)(?:-|$)"
+)
 CATEGORY_BLURB = {
     "Business": "Companies, funding rounds, expansions, and the deals moving "
                 "Pittsburgh's economy forward.",
@@ -306,7 +312,7 @@ def scan_articles(repo):
     import json
     redirects = json.load(open(os.path.join(repo, 'scripts/story-consolidation.json')))
     redirected_slugs = {u.strip('/').split('/')[-1] for u in redirects}
-    reserved = set(CATEGORIES.values())      # generated category indexes
+    reserved = {*CATEGORIES.values(), TRANSIT_SLUG}  # generated section indexes
     articles = []
     for slug in sorted(os.listdir(news_dir)):
         if slug in reserved or slug in redirected_slugs or slug.startswith("."):
@@ -390,6 +396,8 @@ def cat_bar(active_slug=None):
     for label, slug in CATEGORIES.items():
         cls = ' active' if slug == active_slug else ''
         chips.append(f'      <a class="cat-chip{cls}" href="/news/{slug}/">{label}</a>')
+    transit_cls = ' active' if active_slug == TRANSIT_SLUG else ''
+    chips.append(f'      <a class="cat-chip{transit_cls}" href="/news/{TRANSIT_SLUG}/">Transit and Roads</a>')
     return '    <div class="cat-bar">\n' + "\n".join(chips) + '\n    </div>'
 
 
@@ -453,8 +461,14 @@ def build_news_index(repo, articles):
 
 def build_category_pages(repo, articles):
     made = []
-    for label, slug in CATEGORIES.items():
-        subset = [a for a in articles if a["cat"] == label]
+    sections = [
+        (label, slug, CATEGORY_SEARCH_TITLE[label], CATEGORY_BLURB[label],
+         [a for a in articles if a["cat"] == label])
+        for label, slug in CATEGORIES.items()
+    ]
+    sections.append(("Transit and Roads", TRANSIT_SLUG, TRANSIT_TITLE,
+                     TRANSIT_DESCRIPTION, [a for a in articles if TRANSIT_STORY.search(a["slug"])]))
+    for label, slug, title, blurb, subset in sections:
         body = f"""  <div class="breadcrumb">
     <a href="/">Home</a>
     <span>/</span>
@@ -465,8 +479,8 @@ def build_category_pages(repo, articles):
 
   <div class="page-head">
     <span class="page-eyebrow">Section</span>
-    <h1 class="page-title">{CATEGORY_SEARCH_TITLE[label]}</h1>
-    <p class="page-deck">{CATEGORY_BLURB[label]}</p>
+    <h1 class="page-title">{title}</h1>
+    <p class="page-deck">{blurb}</p>
     <p class="page-count">{len(subset)} {"story" if len(subset) == 1 else "stories"}</p>
   </div>
 
@@ -476,14 +490,15 @@ def build_category_pages(repo, articles):
 {flat_archive(subset)}
   </main>"""
         out = page_shell(
-            f"{CATEGORY_SEARCH_TITLE[label]} | The Pittsburgh Wire",
-            f"{CATEGORY_BLURB[label]} Pittsburgh {label.lower()} coverage from The Pittsburgh Wire.",
+            f"{title} | The Pittsburgh Wire",
+            blurb if slug == TRANSIT_SLUG else
+            f"{blurb} Pittsburgh {label.lower()} coverage from The Pittsburgh Wire.",
             f"{SITE}/news/{slug}/", body,
             active_nav=f"/news/{slug}/" if f"/news/{slug}/" in dict(NAV_LINKS) else "/news/")
         d = os.path.join(repo, "news", slug)
         os.makedirs(d, exist_ok=True)
         open(os.path.join(d, "index.html"), "w", encoding="utf-8").write(out)
-        made.append((label, len(subset)))
+        made.append((slug, len(subset)))
     return made
 
 
@@ -834,7 +849,7 @@ def build_sitemap(repo, articles):
     newest = articles[0]["date"] if articles else None
     add(f"{SITE}/", "1.0", "daily", newest)
     add(f"{SITE}/news/", "0.9", "daily", newest)
-    for slug in CATEGORIES.values():
+    for slug in (*CATEGORIES.values(), TRANSIT_SLUG):
         add(f"{SITE}/news/{slug}/", "0.8", "daily", newest)
     add(f"{SITE}/directory", "0.8", "weekly")
     add(f"{SITE}/neighborhoods", "0.8", "weekly")
@@ -960,8 +975,8 @@ def main(repo):
 
     build_news_index(repo, articles)
     print("  news/index.html")
-    for label, n in build_category_pages(repo, articles):
-        print(f"  news/{CATEGORIES[label]}/index.html  ({n} stories)")
+    for slug, n in build_category_pages(repo, articles):
+        print(f"  news/{slug}/index.html  ({n} stories)")
     print(f"  best/index.html  ({build_best_index(repo)} guides)")
     update_homepage(repo, articles)
     print("  index.html (homepage sections refreshed)")
