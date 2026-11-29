@@ -4525,10 +4525,20 @@
         "indexnow_http_status": 200,
         "brave_direct_confirmed": false,
         "brave_status": "Canonical URLs confirmed in live sitemap. Brave submission pending human verification."
+      },
+      {
+        "date": "2026-11-29",
+        "urls": [
+          "https://www.thepittsburghwire.com/news/maple-avenue-bridge-perry-south-2027-budget",
+          "https://www.thepittsburghwire.com/news/east-liberty-trid-phase-three-bakery-square-connector-plan"
+        ],
+        "indexnow_http_status": 200,
+        "brave_direct_confirmed": false,
+        "brave_status": "Canonical URLs confirmed in live sitemap. Brave submission pending human verification."
       }
     ],
     "reconciliation": {
-      "checked_at": "2026-11-29 18:02:49 UTC",
+      "checked_at": "2026-11-29 18:05:50 UTC",
       "indexnow_accepted_canonical_urls": 180,
       "brave_canonical_urls_with_direct_receipt": 17,
       "brave_urls_without_any_direct_receipt": 163,
@@ -5094,6 +5104,20 @@
         "commit": "9a7b4c396c1f0c2e4f7df36bc69423ab534a3cb6",
         "status": "live_verified_editorial_review",
         "scope": "Verified pending status, financing projections, proposed crossings and signals and source records."
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/news/maple-avenue-bridge-perry-south-2027-budget",
+        "visible_main_words": 2125,
+        "commit": "f196e966365f822c26122dd7c276e14dfdd895d9",
+        "status": "live_verified_editorial_review",
+        "scope": "Verified budget and earlier estimate differences, design, access and proposed detours."
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/news/east-liberty-trid-phase-three-bakery-square-connector-plan",
+        "visible_main_words": 2402,
+        "commit": "5d889309ee325ad396dd445fe4e51b3766ca8ac6",
+        "status": "live_verified_editorial_review",
+        "scope": "Verified draft route, bridge and crossings, and distinct current transit options."
       }
     ],
     "historical_release_sample": {
@@ -5171,11 +5195,11 @@
       }
     ],
     "current_snapshot": {
-      "checked_at": "2026-11-29 18:02:49 UTC",
+      "checked_at": "2026-11-29 18:05:50 UTC",
       "unique_urls_measured": 307,
-      "below_minimum": 232,
+      "below_minimum": 230,
       "pass_word_count_only": 0,
-      "live_verified_after_editorial_review_or_expansion": 75,
+      "live_verified_after_editorial_review_or_expansion": 77,
       "neighborhood_overview_words": {
         "north-side": 2126,
         "regent-square": 2053,
