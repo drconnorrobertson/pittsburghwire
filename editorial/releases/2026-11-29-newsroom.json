@@ -2300,5 +2300,16 @@
       "repository_paths_checked": 8,
       "result": "The default-branch GitHub commit history returned no commits for either the directory index or flat HTML form of any of the four legacy story paths. Exact slug searches sampled on the current default branch found references in the audit ledger only. The original story text and equivalent destinations remain unverified."
     }
+  },
+  "news_distribution_canonical_recheck": {
+    "checked_at_utc": "2026-11-29 11:31:39 UTC",
+    "news_sitemap_urls": 108,
+    "rss_items": 109,
+    "duplicate_news_sitemap_urls": 0,
+    "duplicate_rss_urls": 0,
+    "news_sitemap_urls_missing_from_rss": 0,
+    "news_sitemap_urls_missing_from_main_sitemap": 0,
+    "live_article_exceptions": 0,
+    "scope": "All 108 news sitemap URLs were fetched directly and checked for redirects, an exact self-canonical, no noindex directive in the robots meta or X-Robots-Tag header, and a link in the public news archive. These checks cover public discovery surfaces and do not establish Google indexing."
   }
 }
