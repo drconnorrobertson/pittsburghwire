@@ -1294,10 +1294,9 @@
         "canonical_url": "https://www.thepittsburghwire.com/news/free-things-to-do-pittsburgh-december-2026"
       },
       "search_console": {
-        "checked_at": "2026-11-29 09:00:19 UTC",
-        "status": "URL unknown to Google; no referring sitemap detected in URL Inspection.",
-        "next_check": "2026-11-30",
-        "measurement": "Recheck the exact canonical in Google Search Console. If still unknown and quota has reset, request indexing once. The public news sitemap already lists the article.",
+        "status": "Indexed in direct URL Inspection",
+        "next_check": "2026-12-04",
+        "measurement": "Check Web search performance for the exact canonical and repeat the nonpersonalized Chrome benchmark. Compare with the recorded launch-day baseline.",
         "performance_baseline": {
           "checked_at_utc": "2026-11-29 12:41:41 UTC",
           "source": "Direct Google Search Console Performance report in Chrome",
@@ -1310,7 +1309,7 @@
           "note": "Launch-day reading. Standard report ended November 27, before publication; no ranking trend can be inferred.",
           "next_check": "2026-12-04"
         },
-        "next_action": "Inspect the canonical URL and repeat the exact-page Web performance check. Record dates and wait for settled post-publication data before comparing results.",
+        "next_action": "Record settled post-publication data before assessing gains.",
         "latest_inspection": {
           "date": "2026-11-29",
           "status": "Page is indexed",
@@ -1324,6 +1323,10 @@
           "clicks": 0,
           "impressions": 0,
           "interpretation": "Early reading after indexing confirmation; no position measurement with zero impressions."
+        },
+        "initial_inspection": {
+          "checked_at": "2026-11-29 09:00:19 UTC",
+          "status": "URL unknown to Google; no referring sitemap detected in URL Inspection."
         }
       },
       "roundup_updates": [
