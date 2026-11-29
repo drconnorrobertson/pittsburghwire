@@ -743,6 +743,21 @@
       "source_check": {
         "summary": "IU1 lists the second annual student market at Range Resources’ Southpointe office on December 2 from 3 to 5 p.m., with December 8 as the snow date. This is a regional student entrepreneurship lead in Washington County."
       }
+    },
+    {
+      "slug": "breakthrough-pittsburgh-student-application-deadline-2026",
+      "status": "committed_pending_live_verification",
+      "release_commit": "495b32f32bf0595b8cb83cd951f70040bbb67f74",
+      "follow_up_check_from": "2026-11-29",
+      "follow_up": "Verify the production article, official application link, archive, sitemaps and RSS after deployment. Recheck the application deadline and interview dates in mid-December.",
+      "follow_up_sources": [
+        "https://breakthrough.tfaforms.net/306990"
+      ],
+      "search_console": {
+        "status": "inspection pending",
+        "next_check": "2026-12-03",
+        "public_query": "Breakthrough Pittsburgh application 2027 December 31"
+      }
     }
   ],
   "preflight": {
