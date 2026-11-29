@@ -1455,6 +1455,14 @@
           28005
         ],
         "follow_up": "Check availability and meeting times in the county activity listings before the December 5 hikes."
+      },
+      "millvale_sharpsburg_update": {
+        "status": "published_verified",
+        "commit": "6e28dba6365813c62a9cd42ed69ef95a184b5e7b",
+        "items": [
+          "Millvale guitar classes",
+          "Sharpsburg community mural"
+        ]
       }
     },
     {
@@ -2512,6 +2520,23 @@
       "follow_up_sources": [
         "https://acl.bibliocommons.com/v2/list/display/2333599029/2901863087",
         "https://www.westernalleghenylibrary.org/about-us/faqs.html"
+      ],
+      "search_console": {
+        "status": "inspection pending",
+        "next_check": "2026-12-02"
+      }
+    },
+    {
+      "slug": "eagles-landing-riverfront-park-baldwin-borough-opens",
+      "url": "https://www.thepittsburghwire.com/news/eagles-landing-riverfront-park-baldwin-borough-opens",
+      "status": "published_verified",
+      "release_commit": "664f32273bf6df70bdbe74394b2eb0e589869133",
+      "live_verification": "Canonical article, Parks and Trails hub, archive, RSS and both sitemaps verified.",
+      "follow_up_check_from": "2026-12-15",
+      "follow_up": "Check for any published ongoing parking guidance or confirmed phase two milestone.",
+      "follow_up_sources": [
+        "https://friendsoftheriverfront.org/trail_dev/baldwin-riverfront/",
+        "https://friendsoftheriverfront.org/event/ribbon-cutting-ceremony-eagles-landing-riverfront-park/"
       ],
       "search_console": {
         "status": "inspection pending",
@@ -3734,7 +3759,8 @@
         "https://www.thepittsburghwire.com/news/sewickley-light-up-night-santa-parade-december-2026",
         "https://www.thepittsburghwire.com/news/pittsburgh-spay-neuter-program-city-resident-application",
         "https://www.thepittsburghwire.com/news/pittsburgh-library-of-things-borrow-assistive-items",
-        "https://www.thepittsburghwire.com/guides/pittsburgh-snow-plow-map/"
+        "https://www.thepittsburghwire.com/guides/pittsburgh-snow-plow-map/",
+        "https://www.thepittsburghwire.com/news/eagles-landing-riverfront-park-baldwin-borough-opens"
       ],
       "supplemental": {
         "http_status": 200,
@@ -3867,6 +3893,17 @@
         "date": "2026-11-29",
         "urls": [
           "https://www.thepittsburghwire.com/guides/pittsburgh-snow-plow-map/"
+        ],
+        "indexnow_http_status": 200,
+        "brave_direct_confirmed": false,
+        "brave_status": "Pending human verification."
+      },
+      {
+        "date": "2026-11-29",
+        "urls": [
+          "https://www.thepittsburghwire.com/news/eagles-landing-riverfront-park-baldwin-borough-opens",
+          "https://www.thepittsburghwire.com/news/parks/",
+          "https://www.thepittsburghwire.com/news/free-things-to-do-pittsburgh-december-2026"
         ],
         "indexnow_http_status": 200,
         "brave_direct_confirmed": false,
