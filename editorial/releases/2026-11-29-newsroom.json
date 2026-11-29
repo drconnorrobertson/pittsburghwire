@@ -120,6 +120,21 @@
         "refresh_after": "2026-12-06",
         "refresh_instruction": "After the market ends on December 6, remove the dated feature from the weekend guide, preserving the news article and replacing the feature with another verified upcoming outing when available."
       }
+    },
+    {
+      "section": "news",
+      "slug": "arts-culture",
+      "status": "published_verified",
+      "release_commit": "f3acf662bcb16453ec8acad7a9c841c075556a1c",
+      "live_verification": "Public archive, self-referencing canonical, main news navigation, and sitemap verified. All 15 linked stories returned HTTP 200.",
+      "indexing_preflight": {
+        "canonical_url": "https://www.thepittsburghwire.com/news/arts-culture/"
+      },
+      "search_console": {
+        "status": "inspection pending",
+        "next_check": "2026-12-02",
+        "public_query": "Pittsburgh arts and culture news"
+      }
     }
   ],
   "preflight": {
