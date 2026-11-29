@@ -4123,10 +4123,19 @@
         "indexnow_http_status": 200,
         "brave_direct_confirmed": false,
         "brave_status": "Canonical URLs confirmed in live sitemap. Brave submission pending human verification."
+      },
+      {
+        "date": "2026-11-29",
+        "urls": [
+          "https://www.thepittsburghwire.com/news/pittsburgh-market-square-holiday-market-december-2026"
+        ],
+        "indexnow_http_status": 200,
+        "brave_direct_confirmed": false,
+        "brave_status": "Canonical URLs confirmed in live sitemap. Brave submission pending human verification."
       }
     ],
     "reconciliation": {
-      "checked_at": "2026-11-29 16:28:20 UTC",
+      "checked_at": "2026-11-29 16:30:37 UTC",
       "indexnow_accepted_canonical_urls": 100,
       "brave_canonical_urls_with_direct_receipt": 17,
       "brave_urls_without_any_direct_receipt": 83,
@@ -4307,6 +4316,13 @@
         "commit": "f274dc58081880aa69455ff1165cfc755a6aeff5",
         "status": "live_verified_editorial_review",
         "scope": "Checked school dates, dismissal and weather procedures, recreation care registration, food access, library and outing schedules."
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/news/pittsburgh-market-square-holiday-market-december-2026",
+        "visible_main_words": 2220,
+        "commit": "76d53d7ff602d3ae096bfa574665e9bd1e3c8abd",
+        "status": "live_verified_editorial_review",
+        "scope": "Checked organizer market hours and vendor dates, KidsPlay and Santa activities, transit, skating and family itinerary options."
       }
     ],
     "historical_release_sample": {
@@ -4384,11 +4400,11 @@
       }
     ],
     "current_snapshot": {
-      "checked_at": "2026-11-29 16:28:20 UTC",
+      "checked_at": "2026-11-29 16:30:37 UTC",
       "unique_urls_measured": 306,
-      "below_minimum": 285,
+      "below_minimum": 284,
       "pass_word_count_only": 0,
-      "live_verified_after_editorial_review_or_expansion": 21,
+      "live_verified_after_editorial_review_or_expansion": 22,
       "neighborhood_overview_words": {
         "north-side": 2126,
         "regent-square": 2053,
