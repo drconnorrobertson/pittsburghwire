@@ -210,12 +210,15 @@
       ]
     },
     {
-      "slug": "rachel-carson-bridge-centennial-allegheny-county",
-      "status": "reporting_pending",
+      "slug": "rachel-carson-bridge-pittsburgh-100th-anniversary",
+      "status": "published_verified",
       "follow_up_check_from": "2026-12-02",
-      "follow_up": "Verify the outcome of the December 1 council proclamation recognizing the November 26 bridge centennial. Check County Parks or Public Works for dated primary sources on the bridge’s opening and name, and confirm public walking access before adding visitor directions.",
+      "follow_up": "Check whether County Council adopted the centennial proclamation on December 1. Update the existing story with the confirmed outcome. Verify any new visitor directions against County Public Works.",
       "follow_up_sources": [
-        "https://alleghenycounty.legistar.com/MeetingDetail.aspx?GUID=D8D225FF-EC7E-4495-B348-C0B9EE113AFA&ID=1469405&Options=info%7C&Search="
+        "https://alleghenycounty.legistar.com/MeetingDetail.aspx?GUID=D8D225FF-EC7E-4495-B348-C0B9EE113AFA&ID=1469405&Options=info%7C&Search=",
+        "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa3800/pa3845/data/pa3845data.pdf",
+        "https://alleghenycounty.legistar.com/LegislationDetail.aspx?GUID=49D58273-1FFA-40AE-93E0-8B8840904B48&ID=1698819",
+        "https://rachelcarsontrails.org/Members/sgmentzer/archive/rcbridge200604"
       ]
     }
   ],
