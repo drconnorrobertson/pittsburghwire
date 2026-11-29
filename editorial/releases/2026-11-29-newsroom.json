@@ -1660,6 +1660,18 @@
         "status": "inspection pending",
         "next_check": "2026-12-04",
         "public_query": "New Hazlett Theater Community Supported Art 2027 2028 application"
+      },
+      "public_search_baseline": {
+        "query": "New Hazlett Theater Community Supported Art 2027 2028 application",
+        "checked_at": "2026-11-29 11:49:19 UTC",
+        "surface": "Google desktop Chrome, pws=0; nonpersonalized",
+        "footer_location": "16066, Cranberry Township, PA, from IP",
+        "wire_article_on_first_page": false,
+        "leading_relevant_sites": [
+          "New Hazlett Theater",
+          "Greater Pittsburgh Arts Council",
+          "OnStage Pittsburgh"
+        ]
       }
     }
   ],
@@ -1777,6 +1789,11 @@
           "query": "free Christmas Day meal Pittsburgh 2026",
           "next_check": "2026-12-06",
           "capture": "Repeat the exact Google desktop query with pws=0 and record first-page Web rank or absence, displayed location, and leading local sources."
+        },
+        {
+          "slug": "new-hazlett-theater-community-supported-art-december-2026",
+          "query": "New Hazlett Theater Community Supported Art 2027 2028 application",
+          "next_check": "2026-12-04"
         }
       ]
     },
