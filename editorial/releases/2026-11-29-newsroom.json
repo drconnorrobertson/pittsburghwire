@@ -228,9 +228,13 @@
         "https://www.loc.gov/item/pa3661/"
       ],
       "search_console": {
-        "status": "inspection pending",
+        "status": "Indexed; Google-selected canonical matches the inspected URL",
         "next_check": "2026-12-02",
-        "next_action": "Inspect the canonical story in Google Search Console and record exact-page Web clicks and impressions if reported."
+        "next_action": "Verify a fresh crawl after the photo update and record exact-page Web clicks and impressions if reported.",
+        "checked_at": "2026-11-29 06:37:49 UTC",
+        "last_crawl_display": "Nov 28, 2026, 6:17:14 PM",
+        "crawler": "Googlebot smartphone",
+        "sitemap": "https://www.thepittsburghwire.com/sitemap.xml"
       },
       "indexing_preflight": {
         "canonical_url": "https://www.thepittsburghwire.com/news/rachel-carson-bridge-pittsburgh-100th-anniversary"
