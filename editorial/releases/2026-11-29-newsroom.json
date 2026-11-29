@@ -1616,10 +1616,13 @@
       ],
       "live_verification": "Production article, news archive, Arts and Culture archive, December events guide, RSS and both public sitemaps verified.",
       "search_console": {
-        "status": "inspection pending",
+        "status": "unknown to Google",
         "next_check": "2026-12-04",
         "public_query": "Panama exhibition Latin American Cultural Center Pittsburgh",
-        "measurement": "Use direct Search Console URL Inspection and record observed desktop Google results with location and personalization settings."
+        "measurement": "Use direct Search Console URL Inspection and record observed desktop Google results with location and personalization settings.",
+        "checked_at_utc": "2026-11-29 11:32:31 UTC",
+        "referring_sitemaps_detected": false,
+        "note": "Direct Search Console URL Inspection. The Sitemaps screen reported Success and 83 discovered pages for news-sitemap.xml, last read November 29. Both live sitemaps list the canonical article. The prior same-day request for the December guide reached the daily quota."
       }
     }
   ],
