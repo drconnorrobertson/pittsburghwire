@@ -1209,5 +1209,36 @@
       "parks_sitemap_pages_from_release": 1,
       "sitemap_artifacts_excluded_from_html_count": 1
     }
+  },
+  "holiday_cluster_search_console": {
+    "checked_at": "2026-11-29 08:30:48 UTC",
+    "property": "https://www.thepittsburghwire.com/",
+    "news_sitemap": {
+      "status": "Success",
+      "last_read": "2026-11-29",
+      "discovered_pages": 83
+    },
+    "url_inspections": [
+      {
+        "slug": "pittsburgh-market-square-holiday-market-december-2026",
+        "status": "indexed",
+        "google_selected_canonical": "inspected URL",
+        "last_crawl_as_displayed": "Nov 29, 2026, 1:33:34 AM",
+        "sitemaps": "Temporary processing error; news sitemap listed as referring page"
+      },
+      {
+        "slug": "pittsburgh-public-schools-winter-break-2026-2027",
+        "status": "indexed",
+        "last_crawl_as_displayed": "Nov 28, 2026, 6:17:14 PM"
+      },
+      {
+        "slug": "highmark-winter-glow-arts-landing-pittsburgh-2026",
+        "status": "indexed",
+        "google_selected_canonical": "inspected URL",
+        "last_crawl_as_displayed": "Nov 29, 2026, 2:20:14 AM",
+        "sitemaps": "news-sitemap.xml"
+      }
+    ],
+    "scope": "Google confirms indexing for these three exact URLs. Recheck the Market Square and school calendar crawl after their latest edits. Rankings and click gains require separate measurement."
   }
 }
