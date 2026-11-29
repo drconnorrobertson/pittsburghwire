@@ -4263,15 +4263,25 @@
         "brave_direct_confirmed": false,
         "brave_status": "Live sitemap verified. Brave submission requires human verification.",
         "change": "Repaired bad internal RAD Pass destination."
+      },
+      {
+        "date": "2026-11-29",
+        "urls": [
+          "https://www.thepittsburghwire.com/news/pittsburgh-custom-rubber-parts-quote-guide",
+          "https://www.thepittsburghwire.com/news/pittsburgh-pcb-assembly-project-preparation"
+        ],
+        "indexnow_http_status": 200,
+        "brave_direct_confirmed": false,
+        "brave_status": "Canonical URLs confirmed in live sitemap. Brave submission pending human verification."
       }
     ],
     "reconciliation": {
-      "checked_at": "2026-11-29 16:51:05 UTC",
-      "indexnow_accepted_canonical_urls": 169,
+      "checked_at": "2026-11-29 16:51:24 UTC",
+      "indexnow_accepted_canonical_urls": 171,
       "brave_canonical_urls_with_direct_receipt": 17,
-      "brave_urls_without_any_direct_receipt": 152,
-      "brave_urls_awaiting_direct_receipt_including_revisions": 160,
-      "live_main_sitemap_urls": 168,
+      "brave_urls_without_any_direct_receipt": 154,
+      "brave_urls_awaiting_direct_receipt_including_revisions": 162,
+      "live_main_sitemap_urls": 170,
       "live_parks_sitemap_only_urls": [
         "https://www.thepittsburghwire.com/parks/"
       ],
@@ -4510,6 +4520,20 @@
         "commit": "4d841102d8e1758c4e8aa4da4c3a504f1d247751",
         "status": "live_verified_editorial_review",
         "scope": "Checked workspace equipment, fees, orientation, clearances, session planning and where to ask about machine access. Confirmed main copy before tags and directory links."
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/news/pittsburgh-custom-rubber-parts-quote-guide",
+        "visible_main_words": 2140,
+        "commit": "343c1c0fd5da6a89f575a585eaa81d2d0e4dd8f3",
+        "status": "live_verified_editorial_review",
+        "scope": "Verified published local supplier information; added quote preparation, process selection, comparison and inspection guidance."
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/news/pittsburgh-pcb-assembly-project-preparation",
+        "visible_main_words": 2121,
+        "commit": "2b4bb5136b68bba6ce57003909a5278892f754f1",
+        "status": "live_verified_editorial_review",
+        "scope": "Verified published local supplier information; added quote checklist, sourcing and pilot-to-production planning."
       }
     ],
     "historical_release_sample": {
@@ -4587,11 +4611,11 @@
       }
     ],
     "current_snapshot": {
-      "checked_at": "2026-11-29 16:48:23 UTC",
+      "checked_at": "2026-11-29 16:51:24 UTC",
       "unique_urls_measured": 306,
-      "below_minimum": 276,
+      "below_minimum": 274,
       "pass_word_count_only": 0,
-      "live_verified_after_editorial_review_or_expansion": 30,
+      "live_verified_after_editorial_review_or_expansion": 32,
       "neighborhood_overview_words": {
         "north-side": 2126,
         "regent-square": 2053,
@@ -4614,7 +4638,7 @@
         "editorial/releases/2026-11-08-fiber-retail-batch.md"
       ],
       "urls_checked": 29,
-      "below_minimum": 26,
+      "below_minimum": 24,
       "method": "Counted public article-body or profile-copy text; checked HTTP status, exact canonical, main sitemap membership and robots directives. Editorial review remains open for these 29 URLs. The separately reviewed DIY resources guide appears in verified_expansions.",
       "urls": [
         {
@@ -4669,23 +4693,25 @@
         },
         {
           "url": "https://www.thepittsburghwire.com/news/pittsburgh-pcb-assembly-project-preparation",
-          "visible_main_words": 607,
+          "visible_main_words": 2121,
           "source_cohort": "Manufacturing October 25",
-          "status": "below_minimum_review_pending",
+          "status": "live_verified_editorial_review",
           "http_status": 200,
           "canonical_matches": true,
           "sitemap_member": true,
-          "noindex": false
+          "noindex": false,
+          "verified_commit": "2b4bb5136b68bba6ce57003909a5278892f754f1"
         },
         {
           "url": "https://www.thepittsburghwire.com/news/pittsburgh-custom-rubber-parts-quote-guide",
-          "visible_main_words": 614,
+          "visible_main_words": 2140,
           "source_cohort": "Manufacturing October 25",
-          "status": "below_minimum_review_pending",
+          "status": "live_verified_editorial_review",
           "http_status": 200,
           "canonical_matches": true,
           "sitemap_member": true,
-          "noindex": false
+          "noindex": false,
+          "verified_commit": "343c1c0fd5da6a89f575a585eaa81d2d0e4dd8f3"
         },
         {
           "url": "https://www.thepittsburghwire.com/news/pittsburgh-soft-goods-product-development-guide",
