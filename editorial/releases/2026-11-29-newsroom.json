@@ -3771,7 +3771,11 @@
         "https://www.thepittsburghwire.com/municipalities/millvale-borough/",
         "https://www.thepittsburghwire.com/municipalities/sharpsburg-borough/",
         "https://www.thepittsburghwire.com/",
-        "https://www.thepittsburghwire.com/news/pittsburgh-diy-resources-tool-library-bike-shop-makerspace"
+        "https://www.thepittsburghwire.com/news/pittsburgh-diy-resources-tool-library-bike-shop-makerspace",
+        "https://www.thepittsburghwire.com/guides/read-pittsburgh-zines-issues-voices-access/",
+        "https://www.thepittsburghwire.com/news/pittsburgh-rad-pass-library-card-tickets-guide",
+        "https://www.thepittsburghwire.com/guides/plan-carnegie-library-visit/",
+        "https://www.thepittsburghwire.com/neighborhoods/oakland/"
       ],
       "supplemental": {
         "http_status": 200,
@@ -3803,7 +3807,7 @@
         "https://www.thepittsburghwire.com/news/pittsburgh-spay-neuter-program-city-resident-application",
         "https://www.thepittsburghwire.com/news/resident-resources/"
       ],
-      "remaining_direct_receipts": 64,
+      "remaining_direct_receipts": 76,
       "additional_accepted_sitemaps": [
         "https://www.thepittsburghwire.com/parks-sitemap.xml"
       ],
@@ -4039,20 +4043,32 @@
         "indexnow_http_status": 200,
         "brave_direct_confirmed": false,
         "brave_status": "Pending human verification."
+      },
+      {
+        "date": "2026-11-29",
+        "urls": [
+          "https://www.thepittsburghwire.com/guides/read-pittsburgh-zines-issues-voices-access/",
+          "https://www.thepittsburghwire.com/news/pittsburgh-rad-pass-library-card-tickets-guide",
+          "https://www.thepittsburghwire.com/guides/plan-carnegie-library-visit/",
+          "https://www.thepittsburghwire.com/neighborhoods/oakland/"
+        ],
+        "indexnow_http_status": 200,
+        "brave_direct_confirmed": false,
+        "brave_status": "Pending human verification."
       }
     ],
     "reconciliation": {
-      "checked_at": "2026-11-29 15:13:46 UTC",
-      "indexnow_accepted_canonical_urls": 80,
+      "checked_at": "2026-11-29 16:07:37 UTC",
+      "indexnow_accepted_canonical_urls": 93,
       "brave_canonical_urls_with_direct_receipt": 17,
-      "brave_urls_without_any_direct_receipt": 63,
-      "brave_urls_awaiting_direct_receipt_including_revisions": 67,
-      "live_main_sitemap_urls": 79,
+      "brave_urls_without_any_direct_receipt": 76,
+      "brave_urls_awaiting_direct_receipt_including_revisions": 83,
+      "live_main_sitemap_urls": 92,
       "live_parks_sitemap_only_urls": [
         "https://www.thepittsburghwire.com/parks/"
       ],
       "missing_from_both_live_sitemaps": [],
-      "note": "Sitemap membership was rechecked after the latest releases. Existing sitemap receipts do not confirm a refetch or current indexing."
+      "note": "Confirmed sitemap membership; search engine indexing remains a separate check."
     }
   },
   "arts_hub_discovery_update": {
@@ -4223,14 +4239,15 @@
       }
     ],
     "current_snapshot": {
-      "checked_at": "2026-11-29 15:41:49 UTC",
-      "unique_urls_measured": 232,
-      "below_minimum": 225,
-      "pass_word_count_only": 4,
-      "live_verified_after_editorial_review_or_expansion": 3,
+      "checked_at": "2026-11-29 16:07:37 UTC",
+      "unique_urls_measured": 306,
+      "below_minimum": 293,
+      "pass_word_count_only": 3,
+      "live_verified_after_editorial_review_or_expansion": 10,
       "neighborhood_overview_words": {
-        "north-side": 182,
-        "regent-square": 257
+        "north-side": 2126,
+        "regent-square": 2053,
+        "oakland": 170
       },
       "additional_portfolio_urls_measured": 30,
       "portfolio_source_records": [
@@ -4238,7 +4255,8 @@
         "editorial/releases/2026-11-08-arts-makers-batch.md",
         "editorial/releases/2026-11-08-fiber-retail-batch.md"
       ],
-      "scope_note": "Audit counts apply to the currently reconciled release cohorts. Remaining portfolio source reconciliation, semantic review and remediation are open."
+      "scope_note": "Includes confirmed November 28 and 29 published and updated releases plus earlier release cohorts. Portfolio reconciliation and remediation remain open.",
+      "newly_reconciled_release_urls": 74
     }
   },
   "snow_angels_expansion": {
