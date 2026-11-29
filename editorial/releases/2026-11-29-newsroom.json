@@ -926,7 +926,11 @@
         "https://downtownpittsburgh.com/holidays/peoples-gas-holiday-market/",
         "https://www.readingreadypittsburgh.org/dpil"
       ],
-      "live_verification": "Public article displayed all three December weekend date pairs, the new enrollment heading, and the November 29 dateModified."
+      "live_verification": "Public article displayed all three December weekend date pairs, the new enrollment heading, and the November 29 dateModified.",
+      "outing_update": {
+        "commit": "2e5c379c0fab9610e8d26d877ebe861071a1c555",
+        "live_verification": "Public guide shows the December 19–20 overlap and links to the Arts Landing lights and district winter-break guides."
+      }
     }
   ],
   "preflight": {
@@ -1082,7 +1086,18 @@
     "also_in_news_archive": 82,
     "total_rss_urls": 84,
     "total_archive_story_urls": 619,
-    "http_200_self_canonical_and_without_meta_noindex": 82
+    "http_200_self_canonical_and_without_meta_noindex": 82,
+    "recheck": {
+      "checked_at": "2026-11-29 08:29:55 UTC",
+      "unique_news_sitemap_urls": 96,
+      "also_in_main_sitemap": 96,
+      "also_in_rss": 96,
+      "also_linked_from_news_archive": 96,
+      "http_200_without_redirect": 96,
+      "matching_canonical": 96,
+      "pages_without_noindex_directives": 96,
+      "scope": "Public HTTP responses, canonical tags, robots meta and X-Robots-Tag headers. Public robots.txt allows crawling. Index status requires Search Console."
+    }
   },
   "live_news_crawl_directives_audit": {
     "checked_at": "2026-11-29 06:28:45 UTC",
