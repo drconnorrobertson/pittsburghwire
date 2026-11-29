@@ -1453,7 +1453,19 @@
         {
           "slug": "allegheny-county-property-owner-registration-act-29",
           "query": "Allegheny County non-owner occupied property registration",
-          "next_check": "2026-11-30"
+          "next_check": "2026-11-30",
+          "baseline": {
+            "checked_at": "2026-11-29 00:57:39 UTC",
+            "source": "Google desktop Chrome, pws=0",
+            "footer_location": "16066, Cranberry Township, PA",
+            "first_page_visible": false,
+            "observed_web_result_position": null,
+            "leading_relevant_sites": [
+              "Allegheny County",
+              "Leech Tishman",
+              "Ament Law Group"
+            ]
+          }
         }
       ]
     },
