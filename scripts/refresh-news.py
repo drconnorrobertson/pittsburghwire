@@ -110,6 +110,10 @@ for url, article in feed_items:
     # Articles store a Pittsburgh calendar date without an exact release time.
     local_midnight = datetime.combine(published, time.min, ZoneInfo("America/New_York"))
     ET.SubElement(item, "pubDate").text = format_datetime(local_midnight)
+missing_feed_urls = news_sitemap_urls - seen
+if missing_feed_urls:
+    missing_urls = "\n".join(sorted(missing_feed_urls))
+    raise SystemExit(f"Current news sitemap stories missing from RSS:\n{missing_urls}")
 ET.ElementTree(rss).write(ROOT / "news-rss.xml", encoding="utf-8", xml_declaration=True)
 
 archive_html = archive.read_text(encoding="utf-8")
