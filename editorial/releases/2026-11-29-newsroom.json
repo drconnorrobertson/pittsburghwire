@@ -1829,9 +1829,14 @@
       },
       "url": "https://www.thepittsburghwire.com/news/one-day-walk-to-remember-schenley-plaza-pittsburgh-2026",
       "search_console": {
-        "status": "inspection pending",
+        "status": "unknown to Google",
         "next_check": "2026-12-04",
-        "public_query": "One Day Walk to Remember Schenley Plaza December 5 Pittsburgh"
+        "public_query": "One Day Walk to Remember Schenley Plaza December 5 Pittsburgh",
+        "checked_at_utc": "2026-11-29 12:21:40 UTC",
+        "referring_sitemaps_detected": false,
+        "source": "Direct Google Search Console URL Inspection",
+        "indexing_request": "Daily quota exceeded; Google did not process the request",
+        "next_request_check": "2026-11-30"
       },
       "live_verification": "Article and registration and application links verified in production, along with discovery in Oakland, the news archive, Resident Resources, RSS and both sitemaps.",
       "public_search_baseline": {
@@ -2858,6 +2863,55 @@
         1200,
         630
       ]
+    }
+  },
+  "production_discovery_audit": {
+    "checked_at_utc": "2026-11-29 12:21:40 UTC",
+    "articles": {
+      "new-hazlett-theater-community-supported-art-december-2026": {
+        "canonical": true,
+        "indexable_meta": true,
+        "article_schema": true,
+        "card": true,
+        "main_sitemap": true,
+        "news_sitemap": true,
+        "rss": true,
+        "news_archive": true,
+        "beat_archive": true
+      },
+      "millvale-music-festival-2027-applications-deadlines": {
+        "canonical": true,
+        "indexable_meta": true,
+        "article_schema": true,
+        "card": true,
+        "main_sitemap": true,
+        "news_sitemap": true,
+        "rss": true,
+        "news_archive": true,
+        "beat_archive": true
+      },
+      "nafasi-on-centre-mlk-civil-rights-art-call-pittsburgh-2026": {
+        "canonical": true,
+        "indexable_meta": true,
+        "article_schema": true,
+        "card": true,
+        "main_sitemap": true,
+        "news_sitemap": true,
+        "rss": true,
+        "news_archive": true,
+        "beat_archive": true
+      },
+      "one-day-walk-to-remember-schenley-plaza-pittsburgh-2026": {
+        "canonical": true,
+        "indexable_meta": true,
+        "article_schema": true,
+        "card": true,
+        "main_sitemap": true,
+        "news_sitemap": true,
+        "rss": true,
+        "news_archive": true,
+        "beat_archive": true
+      }
     }
   }
 }
