@@ -92,6 +92,10 @@
     .footer-tagline{font-family:'Barlow Condensed',sans-serif;font-size:11px;letter-spacing:4px;text-transform:uppercase;color:#666;margin-bottom:20px;padding-bottom:20px;border-bottom:1px solid #222}
     .footer-copy{font-family:'Barlow Condensed',sans-serif;font-size:11px;letter-spacing:1px;color:#444}
     @media(max-width:900px){.article-layout{grid-template-columns:1fr}.article-body{padding:40px 0;border-right:none;border-bottom:1px solid var(--rule)}.article-sidebar{padding:32px 0}.more-grid{grid-template-columns:1fr}.topbar-links{display:none}}
+    .concert-schedule{width:100%;border-collapse:collapse;table-layout:fixed;font-size:clamp(.875rem,2vw,1rem);line-height:1.45;margin-bottom:1.25rem}
+    .concert-schedule caption{text-align:left;margin-bottom:.5rem}
+    .concert-schedule th,.concert-schedule td{text-align:left;vertical-align:top;padding:.45rem;overflow-wrap:anywhere;border-bottom:1px solid var(--rule)}
+    .concert-schedule thead th:first-child{width:25%}
   </style>
   <link rel="stylesheet" href="/css/site.css" />
   <link rel="stylesheet" href="/css/mobile.css" />
@@ -152,7 +156,7 @@
 <h2>When are the concerts?</h2>
 <p>The county lists two start times, noon and 12:50 p.m. A November 29 check of the county’s schedule confirmed the CAPA 6–12 Vocal Ensembles for the opening-day 12:50 p.m. slot. On Tuesday, December 1, Woodland Hills has both slots, with the chamber choir at noon and jazz band at 12:50 p.m. Pittsburgh CAPA’s jazz ensemble is scheduled for 12:50 p.m. December 7, after Moon Area’s chamber choir. Use the <a href="https://www.alleghenycounty.us/Parks-and-Events/Special-Events/Holiday-Music-Program/Holiday-Music-Program">county’s full performance calendar</a> to find a school and confirm its start time before heading out.</p>
 <h2>Full 2026 courthouse concert schedule</h2>
-<table><caption>School performances by date and Eastern start time</caption>
+<table class="concert-schedule"><caption>School performances by date and Eastern start time</caption>
 <thead><tr><th scope="col">Date</th><th scope="col">Noon</th><th scope="col">12:50 p.m.</th></tr></thead>
 <tbody>
 <tr><th scope="row">Monday, November 30</th><td>Quaker Valley High School Choirs</td><td>CAPA 6-12 Vocal Ensembles</td></tr>
