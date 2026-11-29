@@ -2216,6 +2216,12 @@
       "Direct HTTP 200 on exact canonical URL",
       "Self-canonical link and NewsArticle markup present",
       "Linked from the public news archive"
-    ]
+    ],
+    "rss": {
+      "checked_at_utc": "2026-11-29 04:32:36 UTC",
+      "unique_feed_items": 74,
+      "items_with_publication_date": 74,
+      "news_sitemap_urls_in_feed": 72
+    }
   }
 }
