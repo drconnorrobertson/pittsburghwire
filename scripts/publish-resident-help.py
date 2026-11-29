@@ -1,5 +1,7 @@
 """Publish the Pittsburgh resident help guides and connect them to the homepage."""
 import sys
+from datetime import date, datetime
+from zoneinfo import ZoneInfo
 from html import escape
 from pathlib import Path
 
@@ -190,5 +192,10 @@ html = home.read_text(encoding="utf-8")
 anchor = '<!-- buyer-intent-release:start -->'
 if f'href="{HELP}"' not in html:
     assert anchor in html, "Homepage content insertion point missing"
-    block = f'<section class="section" aria-labelledby="resident-help"><div class="wrap container prose"><h2 id="resident-help">Everyday Pittsburgh questions</h2><p>{link(HELP, "Resident FAQ")} · {link(REQUEST, "Report a city issue")} · {link(TRASH, "Find trash and recycling days")} · {link(SNOW, "Check snow plow routes")} · {link(RENT, "Find rental assistance")} · {link(HELP + "#water-bill", "Get help with a water bill")}</p></div></section>\n'
+    outings = link("/best/things-to-do/this-weekend/", "Plan a Pittsburgh weekend")
+    december = "/news/free-things-to-do-pittsburgh-december-2026"
+    if date(2026, 11, 29) <= datetime.now(ZoneInfo("America/New_York")).date() <= date(2026, 12, 31):
+        if (ROOT / december.strip("/") / "index.html").is_file():
+            outings += " · " + link(december, "Find free December events")
+    block = f'<section class="section" aria-labelledby="resident-help"><div class="wrap container prose"><h2 id="resident-help">Everyday Pittsburgh questions</h2><p>{link(HELP, "Resident FAQ")} · {link(REQUEST, "Report a city issue")} · {link(TRASH, "Find trash and recycling days")} · {link(SNOW, "Check snow plow routes")} · {link(RENT, "Find rental assistance")} · {link(HELP + "#water-bill", "Get help with a water bill")}</p><p>{outings}</p></div></section>\n'
     home.write_text(html.replace(anchor, block + anchor, 1), encoding="utf-8")
