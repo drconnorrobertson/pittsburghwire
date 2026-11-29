@@ -1,4 +1,4 @@
-"""Maintain links between stories, related guides, and topic archives."""
+"""Maintain focused reader paths from stories with demonstrated search demand."""
 from pathlib import Path
 from html import escape
 import re
@@ -29,13 +29,9 @@ PATHS = {
         ('/news/esplanade-phase-two-pittsburgh-north-side-2026/', 'Esplanade phase two coverage')],
 }
 
-def write(repo, arts_articles=()):
+def write(repo):
     root = Path(repo)
-    paths = dict(PATHS)
-    for slug in arts_articles:
-        paths[slug] = [*paths.get(slug, ()),
-                       ('/news/arts-culture/', 'Explore Pittsburgh arts and culture news')]
-    for slug, links in paths.items():
+    for slug, links in PATHS.items():
         page = root / 'news' / slug / 'index.html'
         source = page.read_text()
         source = re.sub(r'<!-- search-pathways -->.*?<!-- /search-pathways -->\n?', '', source, flags=re.S)
@@ -51,4 +47,4 @@ def write(repo, arts_articles=()):
         if marker not in source:
             raise ValueError(f'Missing article container: {slug}')
         page.write_text(source.replace(marker, body + marker, 1))
-    return len(paths)
+    return len(PATHS)

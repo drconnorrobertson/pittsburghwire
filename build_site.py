@@ -1061,6 +1061,9 @@ def main(repo):
     refreshed = neighborhood_hubs.update(repo, articles)
     print(f"  neighborhoods ({len(refreshed)} hubs refreshed from published pages)")
 
+    import search_pathways
+    print(f"  search pathways ({search_pathways.write(repo)} articles)")
+
     import service_buying_guides
     print(f"  service planning ({service_buying_guides.write(repo, page_shell)} guides)")
 
@@ -1068,11 +1071,6 @@ def main(repo):
     print("  news/index.html")
     for slug, n in build_category_pages(repo, articles):
         print(f"  news/{slug}/index.html  ({n} stories)")
-    import search_pathways
-    arts_pattern = NEWS_BEATS["arts-culture"][3]
-    arts_articles = [article["slug"] for article in articles if arts_pattern.search(article["slug"])]
-    linked = search_pathways.write(repo, arts_articles)
-    print(f"  search pathways ({linked} articles)")
     print(f"  best/index.html  ({build_best_index(repo)} guides)")
     update_homepage(repo, articles)
     print("  index.html (homepage sections refreshed)")
