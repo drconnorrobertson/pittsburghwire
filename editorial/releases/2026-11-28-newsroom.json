@@ -2404,6 +2404,12 @@
       "archive_links_found": 74,
       "rss_links_found": 74,
       "verification_limit": "Checked before the November 30 Eastern-date rollover. Verify retention in the main sitemap and archive again after that production build."
+    },
+    "archive_sitemap_coverage": {
+      "checked_at_utc": "2026-11-29 05:19:59 UTC",
+      "distinct_live_archive_story_links": 611,
+      "matched_in_public_main_sitemap": 611,
+      "method": "Compared public news archive story paths with main sitemap locations, ignoring trailing slash differences."
     }
   },
   "search_console_follow_up": {
