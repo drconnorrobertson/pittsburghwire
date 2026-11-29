@@ -46,6 +46,7 @@ faq_topics = (
         ("#water", "Water outages"),
         ("#water-bill", "Water bill help"),
         ("#parking", "Parking permits"),
+        ("#hybrid-parking", "Hybrid visitor parking"),
         ("#transit-alerts", "Bus and rail alerts"),
         ("#road-work", "Road work and detours"),
         ("#report-issue", "Report a city issue"),
