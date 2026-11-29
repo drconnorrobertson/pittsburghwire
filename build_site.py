@@ -46,6 +46,11 @@ CATEGORIES = OrderedDict([
     ("Neighborhoods", "neighborhoods"),
 ])
 NEWS_BEATS = {
+    "arts-culture": (
+        "Arts and Culture", "Pittsburgh Arts and Culture News",
+        "Meet Pittsburgh’s artists and makers and follow local exhibitions, performances, festivals, and ways to take part.",
+        re.compile(r"(?:^|-)(?:arts-landing|handmade-arcade|courthouse-holiday-concerts|children[s]?-(?:museum|theater)|folk-festival|movie-theaters|museums-rainy-day|music-lessons|record-shops|rad-pass|cultural-district|concert-venue|arts-showcase|art-showcase|arts-2026|monster-pumpkins-festival|holiday-market)(?:-|$)"),
+    ),
     "parks": (
         "Parks and Trails", "Pittsburgh Parks and Trails News",
         "Follow Pittsburgh-area park improvements, playgrounds, trails, accessibility projects, and volunteer opportunities.",
@@ -512,6 +517,17 @@ def build_category_pages(repo, articles, today=None):
         <li><a href="/news/pittsburgh-airport-28x-bus-new-terminal">Ride the 28X bus to Pittsburgh International Airport</a></li>
         <li><a href="/guides/pittsburgh-snow-plow-map">Check Pittsburgh’s snow plow map</a></li>
         <li><a href="/news/active-allegheny-walking-biking-grant-december-4-2026">{grant_label}</a></li>
+      </ul>
+    </section>"""
+        elif slug == "arts-culture":
+            reader_resources = """
+    <section aria-labelledby="arts-resources">
+      <h2 id="arts-resources">Find something to see or do</h2>
+      <ul>
+        <li><a href="/best/things-to-do/this-weekend/">Plan a Pittsburgh weekend</a></li>
+        <li><a href="/news/pittsburgh-rad-pass-library-card-tickets-guide">Find cultural tickets through RAD Pass with a library card</a></li>
+        <li><a href="/news/pittsburgh-museums-rainy-day-five-options">Compare five museums for an indoor outing</a></li>
+        <li><a href="/contact">Share a local arts or culture story with The Wire</a></li>
       </ul>
     </section>"""
         elif slug == "parks":
