@@ -3770,7 +3770,8 @@
         "https://www.thepittsburghwire.com/municipalities/baldwin-borough/",
         "https://www.thepittsburghwire.com/municipalities/millvale-borough/",
         "https://www.thepittsburghwire.com/municipalities/sharpsburg-borough/",
-        "https://www.thepittsburghwire.com/"
+        "https://www.thepittsburghwire.com/",
+        "https://www.thepittsburghwire.com/news/pittsburgh-diy-resources-tool-library-bike-shop-makerspace"
       ],
       "supplemental": {
         "http_status": 200,
@@ -3983,6 +3984,15 @@
         "indexnow_http_status": 200,
         "brave_direct_confirmed": false,
         "brave_status": "Pending human verification."
+      },
+      {
+        "date": "2026-11-29",
+        "urls": [
+          "https://www.thepittsburghwire.com/news/pittsburgh-diy-resources-tool-library-bike-shop-makerspace"
+        ],
+        "indexnow_http_status": 200,
+        "brave_direct_confirmed": false,
+        "brave_status": "Pending human verification."
       }
     ],
     "reconciliation": {
@@ -4109,6 +4119,13 @@
         "commit": "f9f32952d487d6d629af6aba1b5329cb7a41426d",
         "status": "live_verified_source_follow_up",
         "scope": "Rechecked restricted sources via organizer pages for Moon Township festival and parks, Downtown menorah lighting, Food Bank run, Lawrenceville Cookie Tour, Pittsburgh Zoo Donation Day, and Girty’s Woods workday. Allegheny Land Trust’s public event confirms dates and lists its signup link; the separate signup form itself could not be verified. Revised Moon and Cookie Tour links to year-specific organizer information."
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/news/pittsburgh-diy-resources-tool-library-bike-shop-makerspace",
+        "visible_main_words": 3923,
+        "commit": "d8831aec1b28204015f1e5ed28a186c98ca16f89",
+        "status": "live_verified_editorial_review",
+        "scope": "Reviewed distinct tool-lending, bicycle repair workspace and shared equipment clearance intents. Checked provider-facing official pages and moved sourcing and decision links to the opening. Existing fictional examples are labeled."
       }
     ],
     "current_snapshot": {
