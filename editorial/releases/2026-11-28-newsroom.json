@@ -1674,7 +1674,8 @@
       "follow_up": "Verify December 1 closure and posted detour. Check mid-December for a confirmed reopening or updated repair window before changing the live alert.",
       "follow_up_sources": [
         "https://www.pa.gov/agencies/penndot/news-and-media/newsroom/district-11/2026/route-2074-poketa-road-emergency-repair-project-begins-tuesday-i",
-        "https://www.511pa.com/"
+        "https://www.511pa.com/",
+        "https://pennhillspa.gov/bulletin-board/"
       ],
       "live_verification": "Article, news archive, RSS and both sitemaps verified.",
       "search_console": {
@@ -1696,6 +1697,20 @@
           "Route 2074 Poketa Road Emergency Repair Project",
           "Penn Hills Police Department traffic advisory"
         ]
+      },
+      "preclosure_check": {
+        "checked_at_utc": "2026-11-29 04:33:56 UTC",
+        "scheduled_start": "December 1 at 9 a.m. Eastern, weather permitting",
+        "closure_limits": "Rockcliff Road to Claymont Drive",
+        "west_to_east_detour": [
+          "Verona Road",
+          "Shannon Road",
+          "Hamil Road",
+          "Poketa Road"
+        ],
+        "east_to_west_detour": "Reverse route",
+        "expected_end": "PennDOT says mid-December. Penn Hills estimates approximately December 18. Verify actual reopening through PennDOT or 511PA.",
+        "source": "https://www.pa.gov/agencies/penndot/news-and-media/newsroom/district-11/2026/route-2074-poketa-road-emergency-repair-project-begins-tuesday-i"
       }
     },
     {
