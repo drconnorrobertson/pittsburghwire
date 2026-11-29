@@ -1410,18 +1410,20 @@
       "release_commit": "73934b8c4c1e0e29eb455878f7b84f1fab1f2d02"
     },
     {
-      "slug": "manchester-percent-for-art-call-for-artists",
-      "status": "reporting_pending",
+      "slug": "manchester-percent-for-art-call-for-artists-2026",
+      "status": "published",
       "follow_up_check_from": "2026-11-30",
-      "follow_up": "Open the city solicitation for Manchester’s public art commission in Chrome. Verify deadline, eligibility, project scope, and any amendments before publishing applicant instructions. The city’s project hub confirms planning, and the procurement portal returned HTTP 403 to automated retrieval.",
+      "follow_up": "Check OpenGov for current addenda against the city-authored original RFP-241 and update deadlines or eligibility if changed.",
       "follow_up_sources": [
         "https://procurement.opengov.com/portal/pittsburghpa/projects/321175",
-        "https://engage.pittsburghpa.gov/phad-projects"
+        "https://engage.pittsburghpa.gov/phad-projects",
+        "https://govtribe.com/file/government-file/percent-for-art-manchester-call-for-artists-dot-pdf"
       ],
       "source_access_check": {
         "date": "2026-11-29",
         "summary": "Chrome could not open a tab because local storage is full. Public listings agree on December 21 for RFP-241, but the official application requirements and amendments remain unverified."
-      }
+      },
+      "release_commit": "419a8e6a7b1f767b0cf445a7e85ef7695400c945"
     }
   ],
   "preflight": {
