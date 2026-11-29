@@ -46,6 +46,11 @@ CATEGORIES = OrderedDict([
     ("Neighborhoods", "neighborhoods"),
 ])
 NEWS_BEATS = {
+    "resident-resources": (
+        "Resident Resources", "Pittsburgh Resident Resources and Local Help",
+        "Find Pittsburgh-area assistance, food distributions, volunteer opportunities, and public programs with practical steps for residents.",
+        re.compile(r"(?:^|-)(?:snow-angels|winter-shelter|food-bank-distributions|water-bill-help|rental-assistance|property-tax-rent-rebate|allegheny-counts|paid-parental-leave|housing-opportunity-fund|emergency-solutions-grant)(?:-|$)"),
+    ),
     "arts-culture": (
         "Arts and Culture", "Pittsburgh Arts and Culture News",
         "Meet Pittsburgh’s artists and makers and follow local exhibitions, performances, festivals, and ways to take part.",
@@ -551,6 +556,15 @@ def build_category_pages(repo, articles, today=None):
         <li><a href="/guides/pittsburgh-resident-faq/#school-board">Find school board hearing and comment instructions</a></li>
         <li><a href="/news/pittsburgh-public-schools-winter-break-2026-2027">Check winter break and return dates</a></li>
         <li><a href="https://www.readingreadypittsburgh.org/dpil">Check eligibility for free books for children under five</a></li>
+      </ul>
+    </section>"""
+        elif slug == "resident-resources":
+            reader_resources = """
+    <section aria-labelledby="resident-resources">
+      <h2 id="resident-resources">Find the right local service</h2>
+      <ul>
+        <li><a href="/guides/pittsburgh-resident-faq/">Look up city and county services in the Pittsburgh resident FAQ</a></li>
+        <li><a href="/news/neighborhoods/">Browse Pittsburgh neighborhood coverage</a></li>
       </ul>
     </section>"""
         elif slug == "neighborhoods":
