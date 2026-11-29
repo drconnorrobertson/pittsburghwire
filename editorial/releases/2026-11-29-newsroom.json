@@ -229,7 +229,18 @@
       "follow_up_sources": [
         "https://www.treepittsburgh.org/events/tree-tender-course-6/",
         "https://action.treepittsburgh.org/a/tree-tender-course-december-2026-registration"
-      ]
+      ],
+      "street_tree_service_update": {
+        "status": "published_verified",
+        "article_commit": "e9a18eb9cd4b0bd082c0790d2f6bcce56a12f132",
+        "faq_commit": "49a11665698fe68f1c5a25a0ed05e06ec882520b",
+        "navigation_commit": "6ae25aad0a8aa1aa9983e1b661843175fa2b84bb",
+        "live_verification": "The Tree Tender article shows planting and maintenance guidance. The resident FAQ topic menu links to #street-tree. The 311 guide links directly to the FAQ section for new planting requests.",
+        "sources": [
+          "https://www.pittsburghpa.gov/Business-Development/Public-Works/Forestry-Division/Tree-Planting",
+          "https://www.pittsburghpa.gov/Business-Development/Public-Works/Forestry-Division/Forestry-FAQ"
+        ]
+      }
     },
     {
       "slug": "rachel-carson-bridge-pittsburgh-100th-anniversary",
