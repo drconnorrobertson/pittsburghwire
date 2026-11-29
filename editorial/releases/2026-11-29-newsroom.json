@@ -168,6 +168,11 @@
         "next_check": "2026-11-30",
         "public_query": "free art galleries downtown Pittsburgh",
         "next_action": "Inspect the canonical URL. If still unknown and quota is available, request indexing once, then check exact-page performance when reported."
+      },
+      "service_guide": {
+        "url": "https://www.thepittsburghwire.com/best/things-to-do/this-weekend/",
+        "refresh_after": "2027-03-08",
+        "refresh_instruction": "Revisit the two-gallery recommendation after Public Utility Commission’s scheduled March 7 closing. Link to a verified current two-gallery outing, or update the recommendation to feature the exhibition still open at 820 Gallery."
       }
     },
     {
