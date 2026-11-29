@@ -49,7 +49,7 @@ NEWS_BEATS = {
     "resident-resources": (
         "Resident Resources", "Pittsburgh Resident Resources and Local Help",
         "Find Pittsburgh-area assistance, food distributions, volunteer opportunities, and public programs with practical steps for residents.",
-        re.compile(r"(?:^|-)(?:snow-angels|winter-shelter|food-bank-distributions|toy-donations-volunteers|one-day-walk-to-remember|repair-cafe|water-bill-help|rental-assistance|property-tax-rent-rebate|allegheny-counts|paid-parental-leave|housing-opportunity-fund|emergency-solutions-grant)(?:-|$)"),
+        re.compile(r"(?:^|-)(?:spay-neuter-program|snow-angels|winter-shelter|food-bank-distributions|toy-donations-volunteers|one-day-walk-to-remember|repair-cafe|water-bill-help|rental-assistance|property-tax-rent-rebate|allegheny-counts|paid-parental-leave|housing-opportunity-fund|emergency-solutions-grant)(?:-|$)"),
     ),
     "arts-culture": (
         "Arts and Culture", "Pittsburgh Arts and Culture News",
