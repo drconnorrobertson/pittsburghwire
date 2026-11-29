@@ -1995,6 +1995,22 @@
           "Business social profile"
         ]
       }
+    },
+    {
+      "slug": "pittsburgh-winter-break-camps-december-2026",
+      "status": "reporting_pending",
+      "follow_up_check_from": "2026-11-29",
+      "follow_up": "Build a winter break camp comparison for families. Verify age or grade, hours, pricing, sold-out status and registration at each venue. Link Greenfield coverage and distinguish Museum day camps from the all-ages WinterTide event.",
+      "follow_up_sources": [
+        "https://www.pittsburghpa.gov/Recreation-Events/CitiParks/Recreation-Centers/Magee-Recreation-Center",
+        "https://assemblepgh.jumbula.com/day-camps",
+        "https://pittsburghkids.org/day-camps/",
+        "https://carnegiemnh.org/event/wintertide-2026/2026-12-28/"
+      ],
+      "source_check": {
+        "date": "2026-11-29",
+        "summary": "Magee lists Dec. 28–31 camp for ages 7–12. Assemble lists one grade-banded camp each day Dec. 28–30. Children’s Museum lists Dec. 28–30 day camps at $75 per child per day, or $65 for members. Verify registration and fees directly before publication."
+      }
     }
   ],
   "preflight": {
