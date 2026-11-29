@@ -1472,13 +1472,14 @@
     {
       "slug": "lewis-park-hazelwood-two-public-art-calls-2026",
       "status": "published_verified",
-      "follow_up_check_from": "2026-11-30",
+      "follow_up_check_from": "2026-12-04",
       "follow_up": "Recheck official OpenGov addenda for both RFP-239 and RFP-240. The two city-authored originals establish distinct December 14 and December 21 deadlines; current amendments remain unverified.",
       "follow_up_sources": [
         "https://procurement.opengov.com/portal/pittsburghpa/projects/320732",
         "https://engage.pittsburghpa.gov/phad-projects",
         "https://govtribe.com/file/government-file/percent-for-art-lewis-park-wall-mural-call-for-artists-dot-pdf",
-        "https://govtribe.com/file/government-file/percent-for-art-lewis-park-call-for-artists-dot-pdf"
+        "https://govtribe.com/file/government-file/percent-for-art-lewis-park-call-for-artists-dot-pdf",
+        "https://procurement.opengov.com/portal/pittsburghpa/projects/320733"
       ],
       "source_access_check": {
         "date": "2026-11-29",
@@ -1532,12 +1533,16 @@
           "source": "https://govtribe.com/file/government-file/percent-for-art-lewis-park-call-for-artists-dot-pdf",
           "label": "Separate Lewis Park artwork (RFP-240) questions · original solicitation; check city addenda"
         }
-      ]
+      ],
+      "source_check": {
+        "date": "2026-11-29",
+        "summary": "Direct official OpenGov pages loaded in Chrome and confirmed original dates. Each Addenda & Notices tab showed zero addenda and zero notices."
+      }
     },
     {
       "slug": "manchester-percent-for-art-call-for-artists-2026",
       "status": "published_verified",
-      "follow_up_check_from": "2026-11-30",
+      "follow_up_check_from": "2026-12-04",
       "follow_up": "Check OpenGov for current addenda against the city-authored original RFP-241 and update deadlines or eligibility if changed.",
       "follow_up_sources": [
         "https://procurement.opengov.com/portal/pittsburghpa/projects/321175",
@@ -1584,7 +1589,11 @@
           "source": "https://govtribe.com/file/government-file/percent-for-art-manchester-call-for-artists-dot-pdf",
           "label": "Manchester public art (RFP-241) questions · original solicitation; check city addenda"
         }
-      ]
+      ],
+      "source_check": {
+        "date": "2026-11-29",
+        "summary": "Direct official OpenGov pages loaded in Chrome and confirmed original dates. Each Addenda & Notices tab showed zero addenda and zero notices."
+      }
     },
     {
       "slug": "beechview-percent-for-art",
