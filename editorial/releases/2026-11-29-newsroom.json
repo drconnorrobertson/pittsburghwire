@@ -4113,20 +4113,30 @@
         "indexnow_http_status": 200,
         "brave_direct_confirmed": false,
         "brave_status": "Both canonical URLs confirmed in live sitemap. Brave submission pending human verification."
+      },
+      {
+        "date": "2026-11-29",
+        "urls": [
+          "https://www.thepittsburghwire.com/guides/pittsburgh-resident-faq/",
+          "https://www.thepittsburghwire.com/news/pittsburgh-public-schools-winter-break-2026-2027"
+        ],
+        "indexnow_http_status": 200,
+        "brave_direct_confirmed": false,
+        "brave_status": "Canonical URLs confirmed in live sitemap. Brave submission pending human verification."
       }
     ],
     "reconciliation": {
-      "checked_at": "2026-11-29 16:07:37 UTC",
-      "indexnow_accepted_canonical_urls": 93,
+      "checked_at": "2026-11-29 16:28:20 UTC",
+      "indexnow_accepted_canonical_urls": 100,
       "brave_canonical_urls_with_direct_receipt": 17,
-      "brave_urls_without_any_direct_receipt": 76,
-      "brave_urls_awaiting_direct_receipt_including_revisions": 83,
-      "live_main_sitemap_urls": 92,
+      "brave_urls_without_any_direct_receipt": 83,
+      "brave_urls_awaiting_direct_receipt_including_revisions": 91,
+      "live_main_sitemap_urls": 99,
       "live_parks_sitemap_only_urls": [
         "https://www.thepittsburghwire.com/parks/"
       ],
       "missing_from_both_live_sitemaps": [],
-      "note": "Confirmed sitemap membership; search engine indexing remains a separate check."
+      "note": "Confirmed sitemap membership and recorded IndexNow acceptance. Search engine indexing remains a separate check."
     }
   },
   "arts_hub_discovery_update": {
@@ -4283,6 +4293,20 @@
         "commit": "206fa546ff5111e3a959123b07fdc7509c95b736",
         "status": "live_verified_editorial_review",
         "scope": "Verified district session, feeder examples, assignment lookup, transition contacts and December notices."
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/guides/pittsburgh-resident-faq/",
+        "visible_main_words": 2133,
+        "commit": "e20c6b3d7ccf6439e9056b426a2249548b696319",
+        "status": "live_verified_editorial_review",
+        "scope": "Reviewed city and municipality routing. Added examples for documenting a nonemergency street issue, reporting collection problems and choosing the correct utility."
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/news/pittsburgh-public-schools-winter-break-2026-2027",
+        "visible_main_words": 2249,
+        "commit": "f274dc58081880aa69455ff1165cfc755a6aeff5",
+        "status": "live_verified_editorial_review",
+        "scope": "Checked school dates, dismissal and weather procedures, recreation care registration, food access, library and outing schedules."
       }
     ],
     "historical_release_sample": {
@@ -4360,11 +4384,11 @@
       }
     ],
     "current_snapshot": {
-      "checked_at": "2026-11-29 16:25:09 UTC",
+      "checked_at": "2026-11-29 16:28:20 UTC",
       "unique_urls_measured": 306,
-      "below_minimum": 287,
+      "below_minimum": 285,
       "pass_word_count_only": 0,
-      "live_verified_after_editorial_review_or_expansion": 19,
+      "live_verified_after_editorial_review_or_expansion": 21,
       "neighborhood_overview_words": {
         "north-side": 2126,
         "regent-square": 2053,
