@@ -231,10 +231,10 @@
       }
     },
     {
-      "slug": "sharpsburg-borough-bicentennial",
-      "status": "reporting_pending",
+      "slug": "sharpsburg-borough-bicentennial-walking-route",
+      "status": "published_verified",
       "follow_up_check_from": "2026-12-02",
-      "follow_up": "Check whether County Council adopted file 14132-26. Distinguish the 1826 milestone from the borough’s March 1842 charter. Build a reader itinerary around the published WalkWorks route after confirming access and current conditions, and link to the existing Sharpsburg municipal guide.",
+      "follow_up": "Check whether County Council adopted file 14132-26 and update the article with the confirmed outcome. Confirm current conditions before adding site-specific accessibility details for the published WalkWorks route.",
       "follow_up_sources": [
         "https://alleghenycounty.legistar.com/MeetingDetail.aspx?GUID=D8D225FF-EC7E-4495-B348-C0B9EE113AFA&ID=1469405&Options=info%7C&Search=",
         "https://allegheny.legistar.com/LegislationDetail.aspx?GUID=BBD33B3A-FCD4-414F-B45E-F9548EEF51F1&ID=8332826",
@@ -244,6 +244,16 @@
       ],
       "source_check": {
         "summary": "The borough history dates James Sharp’s arrival to 1826 and the borough charter to March 14, 1842. The borough announced a September rededication at Allegheny Cemetery. Pennsylvania WalkWorks documents a 1.83-mile route through Sharpsburg, including James Sharp Landing, Kennedy Park and the community library. The council proclamation is pending."
+      },
+      "release_commit": "d371b8302a5d8669e988c8705131ccc24b674310",
+      "live_verification": "Article, news archive, RSS and both sitemaps verified.",
+      "indexing_preflight": {
+        "canonical_url": "https://www.thepittsburghwire.com/news/sharpsburg-borough-bicentennial-walking-route"
+      },
+      "search_console": {
+        "status": "inspection pending",
+        "next_check": "2026-12-02",
+        "public_query": "Sharpsburg bicentennial walking route"
       }
     },
     {
