@@ -1560,6 +1560,24 @@
         "date": "2026-11-29",
         "summary": "Tree Pittsburgh confirms it operates the local Giving Grove affiliate and publishes a program contact. Its program page does not confirm this orchard’s address or planting date. Keep the site and participation checks open."
       }
+    },
+    {
+      "slug": "sokoya-east-liberty-japanese-izakaya-dinner",
+      "status": "published_verified",
+      "release_commit": "4503e994290420d049aabf2438096978db28ffde",
+      "live_verification": "Article, news archive, news sitemap and RSS verified.",
+      "follow_up_check_from": "2026-12-07",
+      "follow_up": "Recheck restaurant website, published menu, and booking hours. Update only verified changes.",
+      "follow_up_sources": [
+        "https://www.opentable.com/r/sokoya-pittsburgh",
+        "https://sokoyapgh.com/"
+      ],
+      "search_console": {
+        "status": "inspection pending",
+        "next_check": "2026-12-02",
+        "canonical_url": "https://www.thepittsburghwire.com/news/sokoya-east-liberty-japanese-izakaya-dinner",
+        "public_query": "Sokoya East Liberty dinner hours"
+      }
     }
   ],
   "preflight": {
