@@ -1510,7 +1510,13 @@
         "https://www.alleghenycounty.us/Projects-and-Initiatives/Public-Works/Projects-and-Closures",
         "https://www.alleghenycounty.us/News-Articles/Allegheny-County-Press-Releases/November-2026/11-6-26-Roberts-Hollow-Road",
         "https://www.pittsburghpa.gov/files/assets/city/v/1/dcp/documents/historic-review-commission/december-2026/revised-hrc-agenda-2026-12-02.pdf"
-      ]
+      ],
+      "internal_link_audit": {
+        "checked_at_utc": "2026-11-29 04:59:28 UTC",
+        "unique_internal_urls_http_200": 42,
+        "missing_same_page_anchors": 0,
+        "scope": "Relative site links and same-page anchors on the live resident FAQ."
+      }
     },
     {
       "section": "guides",
