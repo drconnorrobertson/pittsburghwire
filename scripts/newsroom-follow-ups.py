@@ -68,13 +68,15 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--as-of", type=date.fromisoformat,
                         default=datetime.now(ZoneInfo("America/New_York")).date())
-    parser.add_argument("--releases", type=Path,
-                        default=Path(__file__).resolve().parents[1] / "editorial" / "releases")
+    parser.add_argument("--releases", type=Path)
     parser.add_argument("--ledger-stdin", action="store_true",
                         help="read one newsroom ledger JSON object from standard input")
     args = parser.parse_args()
     ledgers = [json.load(sys.stdin)] if args.ledger_stdin else None
-    entries, benchmarks, deadlines, indexing_due = due_assignments(args.releases, args.as_of, ledgers=ledgers)
+    releases = args.releases
+    if releases is None and ledgers is None:
+        releases = Path(__file__).resolve().parents[1] / "editorial" / "releases"
+    entries, benchmarks, deadlines, indexing_due = due_assignments(releases, args.as_of, ledgers=ledgers)
     if deadlines:
         print("Speaker signup deadlines today and tomorrow (Eastern)")
         for when, slug, source in deadlines:
