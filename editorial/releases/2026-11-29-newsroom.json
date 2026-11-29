@@ -2337,10 +2337,12 @@
         "https://www.eventbrite.com/e/south-side-park-mass-smash-tickets-2004952997387"
       ],
       "search_console": {
-        "status": "URL is not on Google",
+        "status": "URL is unknown to Google in indexed report",
         "last_checked": "2026-11-29",
         "source": "Direct Google Search Console URL Inspection in Chrome",
-        "next_check": "2026-12-04"
+        "next_check": "2026-12-04",
+        "live_test": "URL is available to Google; page can be indexed",
+        "live_test_display": "Nov 29, 2026, 9:36 AM"
       }
     },
     {
