@@ -6021,7 +6021,17 @@
     "next_run_source_coverage": {
       "assignments_with_official_source_links": 21,
       "carried_forward": 3,
-      "unverified_registration_link": "Carnegie Station Microsoft Teams registration"
+      "unverified_registration_link": "Carnegie Station Microsoft Teams registration",
+      "carnegie_recheck": {
+        "checked_at": "2026-11-29 18:41:27 UTC",
+        "meeting": "December 1, 2026 at 6 p.m. Eastern on Microsoft Teams",
+        "registration": "Event-specific registration link and cutoff remain unverified. PRT release points to the project page, which shows general portal registration only.",
+        "official_contact": "engage@rideprt.org",
+        "sources": [
+          "https://rideprt.org/newsroom/news-releases/carnegie-station-improvements-public-meeting/",
+          "https://engage.rideprt.org/carnegie"
+        ]
+      }
     }
   }
 }
