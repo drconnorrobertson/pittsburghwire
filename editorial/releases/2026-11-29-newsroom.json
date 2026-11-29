@@ -907,6 +907,20 @@
         "next_check": "2026-12-03",
         "public_query": "Homewood Entrepreneur Fridays small business consulting Pittsburgh"
       }
+    },
+    {
+      "slug": "pittsburgh-market-square-holiday-market-december-2026",
+      "status": "published_verified",
+      "change": "Updated the existing Market Square story with remaining December KidsPlay dates and online free-book enrollment instructions.",
+      "commit": "b64b4db2ab2cea6bb9bf64edf162ccd2a4986797",
+      "follow_up_check_from": "2026-12-18",
+      "follow_up": "Recheck the final KidsPlay weekend and Christmas Eve market hours before families make plans.",
+      "follow_up_sources": [
+        "https://downtownpittsburgh.com/holidays/holiday-kidsplay/",
+        "https://downtownpittsburgh.com/holidays/peoples-gas-holiday-market/",
+        "https://www.readingreadypittsburgh.org/dpil"
+      ],
+      "live_verification": "Public article displayed all three December weekend date pairs, the new enrollment heading, and the November 29 dateModified."
     }
   ],
   "preflight": {
