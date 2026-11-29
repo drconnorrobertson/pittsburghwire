@@ -591,6 +591,18 @@
         "entry_form_commit": "498cd654a30653d5b1cb2db5dba27457f2f0db31",
         "winter_break_guide": "https://www.thepittsburghwire.com/news/pittsburgh-public-schools-winter-break-2026-2027",
         "winter_break_commit": "df41ccd3c97bacb60ff1620cd6ef136142b571a2"
+      },
+      "public_search_baseline": {
+        "query": "Allegheny County I Voted sticker contest 2026",
+        "checked_at": "2026-11-29 11:59:25 UTC",
+        "surface": "Google desktop Chrome, pws=0; nonpersonalized",
+        "footer_location": "16066, Cranberry Township, PA, from IP",
+        "wire_article_on_first_page": false,
+        "leading_relevant_sites": [
+          "Allegheny County contest page",
+          "Allegheny County announcement and contest archive",
+          "County social posts"
+        ]
       }
     },
     {
@@ -1868,6 +1880,11 @@
           "slug": "millvale-music-festival-2027-applications-deadlines",
           "query": "Millvale Music Festival 2027 applications deadlines",
           "next_check": "2026-12-04"
+        },
+        {
+          "slug": "allegheny-county-student-i-voted-sticker-contest-2026",
+          "query": "Allegheny County I Voted sticker contest 2026",
+          "next_check": "2026-12-06"
         }
       ]
     },
