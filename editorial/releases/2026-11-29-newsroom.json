@@ -492,5 +492,11 @@
     "allowed_for_googlebot_news": 82,
     "urls_with_x_robots_tag": 0,
     "scope": "Live robots.txt and final HTTP headers. Google indexing status is verified through Search Console."
+  },
+  "live_news_publication_date_audit": {
+    "checked_at": "2026-11-29 06:29:19 UTC",
+    "news_sitemap_urls": 82,
+    "matching_publication_dates_in_article_and_rss": 82,
+    "scope": "Compared the calendar date in the live news sitemap against the RSS publication date and datePublished in the live article."
   }
 }
