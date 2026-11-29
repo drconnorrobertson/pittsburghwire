@@ -146,6 +146,18 @@ archive_html = archive_html.replace(
     '<a href="/guides/pittsburgh-resident-faq/#school-board">School board</a></p>\n    <p class="page-count">',
     1,
 )
+# Show the current seasonal guide ahead of the chronological archive.
+local_date = datetime.now(ZoneInfo("America/New_York")).date()
+december_guide = "free-things-to-do-pittsburgh-december-2026"
+if date(2026, 11, 29) <= local_date <= date(2026, 12, 31) and any(
+    article["slug"] == december_guide for article in articles
+):
+    archive_html = archive_html.replace(
+        '<p class="page-count">',
+        f'<p><a href="/news/{december_guide}">Free December events in Pittsburgh</a></p>\n'
+        '    <p class="page-count">',
+        1,
+    )
 archive.write_text(archive_html, encoding="utf-8")
 
 archive_urls = {
