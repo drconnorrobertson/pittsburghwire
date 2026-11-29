@@ -84,6 +84,7 @@ def publish():
         if slug in {"north-versailles-township", "east-pittsburgh-borough", "mckeesport", "port-vue-borough"}:
             details += '<p>Road work coverage: <a href="/news/allegheny-county-overhead-sign-inspections-november-30-2026">November 30, 2026 Mon Valley sign inspections</a>.</p>'
         if slug == "penn-hills-municipality":
+            details += '<p>Family activities: <a href="/news/free-things-to-do-pittsburgh-december-2026#penn-hills-library-open-play">December 12 preschool open play at Penn Hills Library</a>. See the <a href="https://pennhills.librarycalendar.com/events/upcoming">library calendar</a> for upcoming programs.</p>'
             details += '<p>Local government: <a href="/news/penn-hills-2027-budget-hearings-property-tax-november-december-2026">2027 Penn Hills budget hearings and proposed property tax rate</a>.</p>'
             details += '<p>Road work coverage: <a href="/news/poketa-road-closure-penn-hills-detour-december-2026">Poketa Road emergency closure and detour</a>.</p>'
         if slug == "south-park-township":
