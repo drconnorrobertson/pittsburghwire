@@ -661,7 +661,13 @@
         "next_check": "2026-12-03",
         "public_query": "First Night Pittsburgh 2027 New Year's Eve"
       },
-      "live_verification": "Article, Arts & Culture archive, general sitemap, news sitemap and advertised news RSS feed each returned HTTP 200 and contained the story slug."
+      "live_verification": "Article, Arts & Culture archive, general sitemap, news sitemap and advertised news RSS feed each returned HTTP 200 and contained the story slug.",
+      "holiday_calendar_check": {
+        "date": "2026-11-29",
+        "commit": "c3f808d34665f0000765ab3c9caea5de54064b02",
+        "source": "https://www.visitpittsburgh.com/events-festivals/holidays/",
+        "summary": "Tourism calendar confirms dates and describes the parade and ball. Cultural Trust still shows the prior edition; keep the detailed lineup follow-up open."
+      }
     },
     {
       "slug": "pittsburgh-library-digital-reading-audiobooks",
