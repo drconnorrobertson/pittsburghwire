@@ -257,13 +257,24 @@
       }
     },
     {
-      "slug": "kamin-science-center-35th-anniversary",
-      "status": "reporting_pending",
+      "slug": "kamin-science-center-half-price-holiday-admission-pittsburgh-2026",
+      "status": "published",
       "follow_up_check_from": "2026-12-02",
-      "follow_up": "Check County Council file 14136-26 for disposition, then verify anniversary dates and any visitor programming with the Kamin Science Center before publishing.",
+      "follow_up": "Check County Council file 14136-26 for disposition and confirm the museum’s December 5 MessFest schedule and ticket terms.",
       "follow_up_sources": [
-        "https://alleghenycounty.legistar.com/MeetingDetail.aspx?GUID=D8D225FF-EC7E-4495-B348-C0B9EE113AFA&ID=1469405&Options=info%7C&Search="
-      ]
+        "https://alleghenycounty.legistar.com/MeetingDetail.aspx?GUID=D8D225FF-EC7E-4495-B348-C0B9EE113AFA&ID=1469405&Options=info%7C&Search=",
+        "https://kaminsciencecenter.org/wp-content/uploads/2026/11/2026_11_23_50-percent_off_general-admission.pdf",
+        "https://kaminsciencecenter.org/visit/hours-and-closures/"
+      ],
+      "release_commit": "432ac4607ca66643bcc8252d53ca52c58dec602d",
+      "indexing_preflight": {
+        "canonical_url": "https://www.thepittsburghwire.com/news/kamin-science-center-half-price-holiday-admission-pittsburgh-2026"
+      },
+      "search_console": {
+        "status": "inspection pending",
+        "next_check": "2026-12-02",
+        "public_query": "Kamin Science Center half price admission December 2026"
+      }
     }
   ],
   "preflight": {
