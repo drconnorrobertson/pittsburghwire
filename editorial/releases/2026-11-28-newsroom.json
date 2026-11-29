@@ -196,7 +196,9 @@
         "https://www.pghschools.org/budget",
         "https://www.pghschools.org/about/board-of-directors/home",
         "https://pghboe.az1.qualtrics.com/jfe/form/SV_3t2rKx6cJ1tqT1Y",
-        "https://resources.finalsite.net/images/v1794842412/pghschoolsorg/z3fn7avxuhzkge5ocscc/_2027PreliminaryBudgetBook111626-Public.pdf"
+        "https://resources.finalsite.net/images/v1794842412/pghschoolsorg/z3fn7avxuhzkge5ocscc/_2027PreliminaryBudgetBook111626-Public.pdf",
+        "https://www.pghschools.org/fs/resource-manager/view/9e9d5909-89f6-40ad-a6d6-16b17c4bc75e",
+        "https://www.pghschools.org/boarddocs"
       ],
       "preliminary_budget": {
         "spending": 740000714,
@@ -207,6 +209,12 @@
         "note": "The book’s overview says decrease, but its table shows 10.457 in both years and the district announcement says unchanged. Verify the adopted levy.",
         "minimum_unassigned_balance_policy": 37000036,
         "projected_gap_to_policy": 34952108
+      },
+      "vote_preflight": {
+        "checked_at": "2026-11-29 00:14:02 UTC",
+        "expected_vote_date": "2026-12-23",
+        "evidence": "District budget announcement says the board is expected to vote at its December 23 Legislative Meeting. Confirm the agenda and exact time through the board calendar or BoardDocs.",
+        "agenda_access": "The district BoardDocs shortcut redirects to its BoardDocs public page, which returned HTTP 403 to curl. Use Chrome if needed."
       }
     },
     {
