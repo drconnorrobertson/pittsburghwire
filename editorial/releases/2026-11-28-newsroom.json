@@ -2318,7 +2318,23 @@
         {
           "slug": "pittsburgh-prt-bus-line-refresh-2027",
           "query": "Pittsburgh PRT bus line refresh August 2027",
-          "next_check": "2026-12-02"
+          "next_check": "2026-12-02",
+          "baseline": {
+            "checked_at": "2026-11-28",
+            "source": "Chrome desktop Google, pws=0",
+            "first_page_visible": false,
+            "leading_relevant_sites": [
+              "PRT",
+              "Engage PRT",
+              "WTAE",
+              "Pittsburgh Morning",
+              "Mass Transit",
+              "Planetizen",
+              "CBS",
+              "Pittsburghers for Public Transit"
+            ],
+            "location_note": "The baseline report identifies Cranberry Township on its Banksville check; no per-query footer was recorded for this transit check."
+          }
         },
         {
           "slug": "pittsburgh-market-square-holiday-market-december-2026",
