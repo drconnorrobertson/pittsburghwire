@@ -4429,10 +4429,20 @@
         "indexnow_http_status": 200,
         "brave_direct_confirmed": false,
         "brave_status": "Canonical URLs confirmed in live sitemap. Brave submission pending human verification."
+      },
+      {
+        "date": "2026-11-29",
+        "urls": [
+          "https://www.thepittsburghwire.com/news/baxter-park-homewood-renovation-updated-design",
+          "https://www.thepittsburghwire.com/news/eileen-mccoy-park-renovation-pittsburgh"
+        ],
+        "indexnow_http_status": 200,
+        "brave_direct_confirmed": false,
+        "brave_status": "Canonical URLs confirmed in live sitemap. Brave submission pending human verification."
       }
     ],
     "reconciliation": {
-      "checked_at": "2026-11-29 17:34:12 UTC",
+      "checked_at": "2026-11-29 17:37:02 UTC",
       "indexnow_accepted_canonical_urls": 180,
       "brave_canonical_urls_with_direct_receipt": 17,
       "brave_urls_without_any_direct_receipt": 163,
@@ -4886,6 +4896,20 @@
         "commit": "4f98820f20b55c3c8b6667ddad288503ae4f321d",
         "status": "live_verified_editorial_review",
         "scope": "Verified dining and takeout hours, volunteer roles and separate county appointment-only meal delivery."
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/news/baxter-park-homewood-renovation-updated-design",
+        "visible_main_words": 2089,
+        "commit": "92cba93c42c7244208ce39e8c5f0c58bc8027886",
+        "status": "live_verified_editorial_review",
+        "scope": "Verified Council action and authorization cap, utility testing and project participation."
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/news/eileen-mccoy-park-renovation-pittsburgh",
+        "visible_main_words": 2115,
+        "commit": "2d01b65d88b294c5ddbf6d8636a6abd0622bcc4c",
+        "status": "live_verified_editorial_review",
+        "scope": "Reviewed official concept drawings and confirmed the status of project phases and design options."
       }
     ],
     "historical_release_sample": {
@@ -4963,11 +4987,11 @@
       }
     ],
     "current_snapshot": {
-      "checked_at": "2026-11-29 17:34:12 UTC",
+      "checked_at": "2026-11-29 17:37:02 UTC",
       "unique_urls_measured": 306,
-      "below_minimum": 247,
+      "below_minimum": 245,
       "pass_word_count_only": 0,
-      "live_verified_after_editorial_review_or_expansion": 59,
+      "live_verified_after_editorial_review_or_expansion": 61,
       "neighborhood_overview_words": {
         "north-side": 2126,
         "regent-square": 2053,
