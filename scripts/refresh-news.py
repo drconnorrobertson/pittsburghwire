@@ -21,6 +21,9 @@ archive = Path(build_news_index(repo, articles))
 list(build_category_pages(repo, articles))
 update_homepage(repo, articles)
 build_news_sitemap(repo, articles)
+news_sitemap_urls = {
+    entry.findtext("{*}loc") for entry in ET.parse(ROOT / "news-sitemap.xml").getroot()
+}
 
 sitemap = ROOT / "sitemap.xml"
 xml = sitemap.read_text(encoding="utf-8")
@@ -48,7 +51,7 @@ for article in articles:
             )
         if updated != html:
             page.write_text(updated, encoding="utf-8")
-        if len(feed_items) < feed_limit:
+        if len(feed_items) < feed_limit or canonical.group(1) in news_sitemap_urls:
             feed_items.append((canonical.group(1), article))
         url = escape(canonical.group(1))
         modified = re.search(r'"dateModified"\s*:\s*"(\d{4}-\d{2}-\d{2})', html)
