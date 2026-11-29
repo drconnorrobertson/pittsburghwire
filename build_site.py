@@ -514,6 +514,15 @@ def build_category_pages(repo, articles, today=None):
         <li><a href="/news/active-allegheny-walking-biking-grant-december-4-2026">{grant_label}</a></li>
       </ul>
     </section>"""
+        elif slug == "parks":
+            reader_resources = """
+    <section aria-labelledby="park-resources">
+      <h2 id="park-resources">Follow park projects and give feedback</h2>
+      <ul>
+        <li><a href="https://engage.pittsburghpa.gov/park-playground-improvements">Find Pittsburgh park and playground projects</a></li>
+        <li><a href="/news/frick-environmental-center-accessibility-upgrades-pittsburgh">Review Frick Environmental Center’s accessibility plans and survey</a></li>
+      </ul>
+    </section>"""
         elif slug == "schools":
             reader_resources = f"""
     <section aria-labelledby="school-resources">
