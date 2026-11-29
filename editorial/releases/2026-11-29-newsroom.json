@@ -746,10 +746,10 @@
     },
     {
       "slug": "breakthrough-pittsburgh-student-application-deadline-2026",
-      "status": "committed_pending_live_verification",
+      "status": "published_verified",
       "release_commit": "495b32f32bf0595b8cb83cd951f70040bbb67f74",
-      "follow_up_check_from": "2026-11-29",
-      "follow_up": "Verify the production article, official application link, archive, sitemaps and RSS after deployment. Recheck the application deadline and interview dates in mid-December.",
+      "follow_up_check_from": "2026-12-15",
+      "follow_up": "Recheck the December 31 application deadline and January 30 interview date against the official form.",
       "follow_up_sources": [
         "https://breakthrough.tfaforms.net/306990"
       ],
@@ -757,7 +757,8 @@
         "status": "inspection pending",
         "next_check": "2026-12-03",
         "public_query": "Breakthrough Pittsburgh application 2027 December 31"
-      }
+      },
+      "live_verification": "Public guide links to the official application. News archive, both sitemaps and news RSS contain the slug; all returned HTTP 200."
     }
   ],
   "preflight": {
