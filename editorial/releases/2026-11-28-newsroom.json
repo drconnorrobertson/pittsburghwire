@@ -2282,6 +2282,17 @@
       "schools",
       "government"
     ],
-    "implementation_priority": "Start with transit, schools and local government because recent original coverage already supports these beats. Reuse the existing archive layout and link readers from each beat to service guides. Keep existing article canonicals and allow stories to appear in a beat and their existing category."
+    "implementation_priority": "Start with transit, schools and local government because recent original coverage already supports these beats. Reuse the existing archive layout and link readers from each beat to service guides. Keep existing article canonicals and allow stories to appear in a beat and their existing category.",
+    "live_beat_verification": {
+      "checked_at_utc": "2026-11-29 04:39:40 UTC",
+      "story_counts": {
+        "transit": 24,
+        "schools": 4,
+        "government": 8
+      },
+      "distinct_story_links_returning_200": 35,
+      "expanded_membership_commit": "54da42f21d0f8a5ccb6e920ad74b13ee23a9823f",
+      "expanded_membership_status": "Pending live verification"
+    }
   }
 }
