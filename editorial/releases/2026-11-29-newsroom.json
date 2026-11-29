@@ -597,5 +597,20 @@
     "news_sitemap_urls": 82,
     "urls_with_open_graph_image": 0,
     "urls_with_article_structured_image": 0
+  },
+  "search_console_sitemap_follow_up": {
+    "checked_at": "2026-11-29 06:38:37 UTC",
+    "news_sitemap": {
+      "last_read": "2026-11-28",
+      "status": "Success",
+      "discovered_pages": 18,
+      "live_urls": 83
+    },
+    "main_sitemap": {
+      "last_read": "2026-11-29",
+      "status": "Success",
+      "discovered_pages": 4267,
+      "live_urls": 4277
+    }
   }
 }
