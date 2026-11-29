@@ -4021,6 +4021,15 @@
         "indexnow_http_status": 200,
         "brave_direct_confirmed": false,
         "brave_status": "Pending human verification."
+      },
+      {
+        "date": "2026-11-29",
+        "urls": [
+          "https://www.thepittsburghwire.com/neighborhoods/regent-square/"
+        ],
+        "indexnow_http_status": 200,
+        "brave_direct_confirmed": false,
+        "brave_status": "Pending human verification."
       }
     ],
     "reconciliation": {
@@ -4128,6 +4137,15 @@
         "visible_main_words": 2126,
         "commit": "bc55e54345db715adc3558f88c54717a95c6c3a2",
         "checked": "North Side and North Shore distinctions, city historic districts, actual venue and parking links, light rail, bridge and trail planning, museum admissions and accessibility, and several itinerary options. Removed obsolete pre-Draft wording.",
+        "release_status": "published_verified",
+        "indexnow_http_status": 200,
+        "brave_status": "pending human verification"
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/neighborhoods/regent-square/",
+        "visible_main_words": 2053,
+        "commit": "718abc6215baad63fb08460988c201b104c8940a",
+        "checked": "Verified civic association and municipal context, current 61B rider instructions, Frick entrances, city crossing project status, gallery, community center, and separate access links. Removed unsupported theater and farmers market claims.",
         "release_status": "published_verified",
         "indexnow_http_status": 200,
         "brave_status": "pending human verification"
