@@ -51,6 +51,14 @@ for article in articles:
         if 'property="og:title"' in head and 'property="og:url"' not in head:
             social_url = escape_html(canonical.group(1))
             updated = updated.replace("</head>", f'  <meta property="og:url" content="{social_url}" />\n</head>', 1)
+        if 'property="og:title"' in head and 'property="og:image"' not in head:
+            share_image = (
+                f'  <meta property="og:image" content="{SITE}/images/news-share.png" />\n'
+                '  <meta property="og:image:width" content="1200" />\n'
+                '  <meta property="og:image:height" content="630" />\n'
+                '  <meta property="og:image:alt" content="The Pittsburgh Wire masthead" />\n'
+            )
+            updated = updated.replace("</head>", share_image + "</head>", 1)
         if 'href="/news-rss.xml"' not in head:
             updated = updated.replace("</head>", feed_discovery + "</head>", 1)
         subscribe = '<li><a href="/news-rss.xml">Subscribe via RSS</a></li>'
