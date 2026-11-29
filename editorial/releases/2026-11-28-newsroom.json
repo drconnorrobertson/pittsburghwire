@@ -1342,6 +1342,27 @@
       "date_modified": "2026-11-28",
       "main_sitemap_lastmod": "2026-11-28",
       "update_instructions": "For substantive updates on a later Eastern date, advance the article’s dateModified and leave datePublished set to the original date. After deployment, verify main sitemap lastmod matches the substantive revision date. Check Search Console’s crawl date before attributing a change in visibility to the revision."
+    },
+    "sitemap_discovery_snapshot": {
+      "checked_at": "2026-11-29 00:34:11 UTC",
+      "source": "Google Search Console Sitemaps and production XML",
+      "sitemaps": [
+        {
+          "path": "/sitemap.xml",
+          "last_read": "2026-11-28",
+          "status": "Success",
+          "discovered_pages": 4175,
+          "live_urls": 4239
+        },
+        {
+          "path": "/news-sitemap.xml",
+          "last_read": "2026-11-28",
+          "status": "Success",
+          "discovered_pages": 18,
+          "live_urls": 54
+        }
+      ],
+      "interpretation": "Search Console displays a date without a fetch time. Counts do not establish whether individual new URLs were discovered. Confirm via URL Inspection."
     }
   }
 }
