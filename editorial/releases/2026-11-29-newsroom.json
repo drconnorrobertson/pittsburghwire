@@ -721,12 +721,13 @@
         "https://www.playitforwardpittsburgh.com/volunteer.html",
         "https://www.playitforwardpittsburgh.com/receive-toys.html"
       ],
-      "live_verification": "Public article, news archive, both sitemaps, and news RSS each returned HTTP 200 and contained the story slug.",
+      "live_verification": "Public article, news archive, both sitemaps, and news RSS each returned HTTP 200 and contained the story slug. The public Resident Resources archive links directly to the article.",
       "search_console": {
         "status": "inspection pending",
         "next_check": "2026-12-03",
         "public_query": "Play it Forward Pittsburgh toy donation December 2026"
-      }
+      },
+      "resident_resources_link_commit": "ae6528908e8c08b6dc44441b64c8859f3133cdf8"
     }
   ],
   "preflight": {
