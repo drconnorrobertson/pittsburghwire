@@ -1714,6 +1714,21 @@
           "Festival social posts"
         ]
       }
+    },
+    {
+      "slug": "sweetwater-hart-family-emerging-artist-scholarship-2026",
+      "status": "reporting_pending",
+      "follow_up_check_from": "2026-11-30",
+      "follow_up": "Verify the current Hart Family scholarship application with Sweetwater. Confirm the December 6 date, applicant age or grade, award details and a working public submission route before publishing a deadline guide. The separate general class scholarship has different terms.",
+      "follow_up_sources": [
+        "https://sweetwaterartcenter.org/oliver-family-endowment/",
+        "https://www.pittsburghartscouncil.org/blog/artistic-jobs-and-opportunities-roundup-november-2026",
+        "https://docs.google.com/forms/d/e/1FAIpQLSeGOLkFytxX7ocoWr-7bdhQUPd2cCBPIhIjRBk8GIXO7EVFxA/viewform"
+      ],
+      "source_check": {
+        "date": "2026-11-29",
+        "summary": "Sweetwater confirms the named scholarship. The Arts Council lists December 6 for high school students. Its linked form returned HTTP 401 on direct fetch, so public access and cycle-specific terms are unverified."
+      }
     }
   ],
   "preflight": {
