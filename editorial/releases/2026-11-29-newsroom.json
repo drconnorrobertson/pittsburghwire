@@ -440,7 +440,14 @@
       "search_console": {
         "status": "Success",
         "last_read": "2026-11-29",
-        "discovered_pages": 169
+        "discovered_pages": 169,
+        "sample": {
+          "url": "https://www.thepittsburghwire.com/parks/frick-park/",
+          "checked_on": "2026-11-29",
+          "status": "Discovered - currently not indexed",
+          "referring_sitemap": "https://www.thepittsburghwire.com/parks-sitemap.xml",
+          "crawl_recorded": false
+        }
       }
     },
     {
