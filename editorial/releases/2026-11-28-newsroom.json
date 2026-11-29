@@ -214,7 +214,8 @@
         "checked_at": "2026-11-29 00:14:02 UTC",
         "expected_vote_date": "2026-12-23",
         "evidence": "District budget announcement says the board is expected to vote at its December 23 Legislative Meeting. Confirm the agenda and exact time through the board calendar or BoardDocs.",
-        "agenda_access": "The district BoardDocs shortcut redirects to its BoardDocs public page, which returned HTTP 403 to curl. Use Chrome if needed."
+        "agenda_access": "BoardDocs opened in Chrome. The visible Meetings list showed November 24 as the latest legislative meeting and no December 23 agenda.",
+        "agenda_checked_at": "2026-11-29 00:14:46 UTC"
       }
     },
     {
