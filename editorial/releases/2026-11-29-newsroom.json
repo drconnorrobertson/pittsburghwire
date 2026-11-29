@@ -3752,7 +3752,8 @@
           "https://www.thepittsburghwire.com/news/free-things-to-do-pittsburgh-december-2026"
         ],
         "indexnow_http_status": 200,
-        "brave_status": "direct success for both URLs"
+        "brave_status": "direct success for both URLs",
+        "brave_direct_confirmed": true
       },
       {
         "date": "2026-11-29",
@@ -3761,7 +3762,8 @@
           "https://www.thepittsburghwire.com/news/resident-resources/"
         ],
         "indexnow_http_status": 200,
-        "brave_status": "direct success for both URLs"
+        "brave_status": "direct success for both URLs",
+        "brave_direct_confirmed": true
       },
       {
         "date": "2026-11-29",
@@ -3770,7 +3772,8 @@
         ],
         "change": "County ranger hikes",
         "indexnow_http_status": 200,
-        "brave_status": "Pending human verification for this revision; previous revision had direct success."
+        "brave_status": "Pending human verification for this revision; previous revision had direct success.",
+        "brave_direct_confirmed": false
       }
     ]
   }
