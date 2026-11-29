@@ -4103,6 +4103,16 @@
         "indexnow_http_status": 200,
         "brave_direct_confirmed": false,
         "brave_status": "Canonical URL confirmed in live sitemap. Brave submission pending human verification."
+      },
+      {
+        "date": "2026-11-29",
+        "urls": [
+          "https://www.thepittsburghwire.com/news/pittsburgh-i279-i579-lane-restrictions-november-30-december-4-2026",
+          "https://www.thepittsburghwire.com/news/pittsburgh-public-schools-future-ready-faison-november-30"
+        ],
+        "indexnow_http_status": 200,
+        "brave_direct_confirmed": false,
+        "brave_status": "Both canonical URLs confirmed in live sitemap. Brave submission pending human verification."
       }
     ],
     "reconciliation": {
@@ -4259,6 +4269,20 @@
         "commit": "a33acc51629da23ccf421ccad1a91e920c366386",
         "status": "live_verified_editorial_review",
         "scope": "Official milestone and program estimates, lead map versus material survey and testing, replacement coordination and restoration, reimbursement and December board notice."
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/news/pittsburgh-i279-i579-lane-restrictions-november-30-december-4-2026",
+        "visible_main_words": 2049,
+        "commit": "ea78d26a15e8d86240534536326cfea3907fa5c7",
+        "status": "live_verified_editorial_review",
+        "scope": "Verified PennDOT schedule and separated highway restrictions by direction, ramp and project."
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/news/pittsburgh-public-schools-future-ready-faison-november-30",
+        "visible_main_words": 2041,
+        "commit": "206fa546ff5111e3a959123b07fdc7509c95b736",
+        "status": "live_verified_editorial_review",
+        "scope": "Verified district session, feeder examples, assignment lookup, transition contacts and December notices."
       }
     ],
     "historical_release_sample": {
@@ -4336,11 +4360,11 @@
       }
     ],
     "current_snapshot": {
-      "checked_at": "2026-11-29 16:22:28 UTC",
+      "checked_at": "2026-11-29 16:25:09 UTC",
       "unique_urls_measured": 306,
-      "below_minimum": 289,
+      "below_minimum": 287,
       "pass_word_count_only": 0,
-      "live_verified_after_editorial_review_or_expansion": 17,
+      "live_verified_after_editorial_review_or_expansion": 19,
       "neighborhood_overview_words": {
         "north-side": 2126,
         "regent-square": 2053,
