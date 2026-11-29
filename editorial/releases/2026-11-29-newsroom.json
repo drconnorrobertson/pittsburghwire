@@ -4002,6 +4002,16 @@
         "indexnow_http_status": 200,
         "brave_direct_confirmed": false,
         "brave_status": "Pending human verification."
+      },
+      {
+        "date": "2026-11-29",
+        "urls": [
+          "https://www.thepittsburghwire.com/guides/plan-frick-pittsburgh-campus-visit/",
+          "https://www.thepittsburghwire.com/guides/plan-kamin-science-center-visit/"
+        ],
+        "indexnow_http_status": 200,
+        "brave_direct_confirmed": false,
+        "brave_status": "Pending human verification."
       }
     ],
     "reconciliation": {
@@ -4142,6 +4152,20 @@
         "commit": "5bb6006f5aea9ce8551354ad214307edf42eb413",
         "status": "live_verified_editorial_review",
         "scope": "Consolidated three overlapping sections while retaining both original jump targets, the stop confirmation steps, PRT alerts and TrueTime, 41411 TT/SC guidance, Ready2Ride, and the planned route change link. Added the operator’s standing shuttle example."
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/guides/plan-frick-pittsburgh-campus-visit/",
+        "visible_main_words": 3351,
+        "commit": "ecf2672fcaae9b6cfad816716009d63529b6c138",
+        "status": "live_verified_editorial_review",
+        "scope": "Reviewed free site admission, separate Clayton and gallery tickets, opening times and parking."
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/guides/plan-kamin-science-center-visit/",
+        "visible_main_words": 3679,
+        "commit": "f328fea650c97797ae0f336a1faf061fd47f2c76",
+        "status": "live_verified_editorial_review",
+        "scope": "Reviewed dated holiday hours, timed admission, planetarium shows and parking."
       }
     ],
     "current_snapshot": {
