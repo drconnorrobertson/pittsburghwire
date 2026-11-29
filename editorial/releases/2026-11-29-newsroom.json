@@ -157,9 +157,17 @@
         "summary": "The Trust lists no body at 820 Liberty Avenue through May 9, 2027 and Public Utility Commission at 812 Liberty Avenue through March 7, 2027. Both listings mark the exhibitions free. The Synaesthetic Systems closing dates currently shown are January 1 and January 10, 2027."
       },
       "release_commit": "1806cd94087ca9bd9e072669c9301238d1ea67c7",
-      "live_verification": "Public article, main and Arts and Culture archives, and both sitemaps verified.",
+      "live_verification": "Public article, main and Arts and Culture archives, RSS, both sitemaps and incoming weekend guide link verified.",
       "indexing_preflight": {
         "canonical_url": "https://www.thepittsburghwire.com/news/free-art-galleries-pittsburgh-cultural-district-winter-2026-2027"
+      },
+      "search_console": {
+        "status": "URL unknown to Google",
+        "request_status": "Daily quota exceeded; request not accepted",
+        "checked_at": "2026-11-29 06:05:19 UTC",
+        "next_check": "2026-11-30",
+        "public_query": "free art galleries downtown Pittsburgh",
+        "next_action": "Inspect the canonical URL. If still unknown and quota is available, request indexing once, then check exact-page performance when reported."
       }
     }
   ],
