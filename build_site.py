@@ -491,7 +491,7 @@ def build_category_pages(repo, articles):
       <ul>
         <li><a href="/guides/watch-pittsburgh-city-council-meetings#public-comment">Speak at a City Council hearing or send written comments</a></li>
         <li><a href="/news/active-allegheny-walking-biking-grant-december-4-2026">Learn about Allegheny County walking and biking grants</a></li>
-        <li><a href="/news/pittsburgh-resident-faq">Find Pittsburgh resident services and resources</a></li>
+        <li><a href="/guides/pittsburgh-resident-faq/">Find Pittsburgh resident services and resources</a></li>
       </ul>
     </section>"""
         body = f"""  <div class="breadcrumb">
