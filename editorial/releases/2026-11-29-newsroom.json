@@ -3646,7 +3646,13 @@
         "https://www.thepittsburghwire.com/news/tree-pittsburgh-tree-tender-course-december-5-2026",
         "https://www.thepittsburghwire.com/news/west-end-bridge-connectors-manchester-riverfront-pittsburgh",
         "https://www.thepittsburghwire.com/news/westmoreland-museum-mlk-day-open-house-january-2027"
-      ]
+      ],
+      "supplemental": {
+        "http_status": 200,
+        "canonical_urls": [
+          "https://www.thepittsburghwire.com/parks/"
+        ]
+      }
     },
     "brave": {
       "accepted_sitemap": "https://www.thepittsburghwire.com/sitemap.xml",
@@ -3657,7 +3663,10 @@
         "https://www.thepittsburghwire.com/news/jerry-pinkney-watercolors-frick-pittsburgh-2027",
         "https://www.thepittsburghwire.com/news/tina-williams-brewer-concept-art-gallery-december-2026"
       ],
-      "remaining_direct_receipts": 74
+      "remaining_direct_receipts": 74,
+      "additional_coverage_pending": [
+        "https://www.thepittsburghwire.com/parks/"
+      ]
     },
     "note": "Submission receipts are crawl signals. Indexing is unverified."
   }
