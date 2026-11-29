@@ -53,7 +53,7 @@ NEWS_BEATS = {
     ),
     "arts-culture": (
         "Arts and Culture", "Pittsburgh Arts and Culture News",
-        "Meet Pittsburgh’s artists and makers and follow local exhibitions, performances, festivals, and ways to take part.",
+        "Follow Pittsburgh’s public art projects, calls for artists, exhibitions, performances, and festivals. Find local artists and ways to take part.",
         re.compile(r"(?:^|-)(?:arts-landing|fourth-river|first-night-pittsburgh|sharpsburg-borough-bicentennial|handmade-arcade|courthouse-holiday-concerts|children[s]?-(?:museum|theater)|folk-festival|movie-theaters|museums-rainy-day|kamin-science-center|music-lessons|record-shops|rad-pass|cultural-district|concert-venue|arts-showcase|art-showcase|i-voted-sticker-contest|public-art|percent-for-art|arts-2026|monster-pumpkins-festival|holiday-market)(?:-|$)"),
     ),
     "parks": (
