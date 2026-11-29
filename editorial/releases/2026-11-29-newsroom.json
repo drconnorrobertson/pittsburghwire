@@ -760,6 +760,18 @@
         "public_query": "Breakthrough Pittsburgh application 2027 December 31"
       },
       "live_verification": "Public guide links to the official application. News archive, both sitemaps and news RSS contain the slug; all returned HTTP 200. The public Schools and Education News archive links directly to the guide. The guide also links to the national affiliate directory for future application cycles."
+    },
+    {
+      "slug": "active-allegheny-walking-biking-grant-december-4-2026",
+      "status": "published_verified",
+      "release_commit": "0ab18b30d5115d8611ee069c859691c18c4c3289",
+      "live_verification": "Production article explains the inconsistent cutoff times, and the Transit archive links to it.",
+      "follow_up_check_from": "2026-12-03",
+      "follow_up": "Recheck the county page and application portal for a reconciled cutoff prior to December 4. After the window closes, watch county announcements for awardees and distinguish planning and design from construction funding.",
+      "follow_up_sources": [
+        "https://www.alleghenycounty.us/Projects-and-Initiatives/Economic-Development/Communities/Active-Allegheny-Grant-Program",
+        "https://acedprograms.alleghenycounty.us/Programs/105"
+      ]
     }
   ],
   "preflight": {
