@@ -75,7 +75,15 @@
       "follow_up_sources": [
         "https://engage.pittsburghpa.gov/spring-hill"
       ],
-      "live_verification": "Public story, Parks and Trails archive, RSS and both sitemaps verified."
+      "live_verification": "Public story, Parks and Trails archive, RSS and both sitemaps verified. Reciprocal links between the article and Spring Hill–City View guide verified.",
+      "search_console": {
+        "status": "inspection pending",
+        "next_check": "2026-12-02",
+        "public_query": "Spring Hill Park improvements Pittsburgh spring 2027"
+      },
+      "indexing_preflight": {
+        "canonical_url": "https://www.thepittsburghwire.com/news/spring-hill-park-improvements-pittsburgh"
+      }
     }
   ],
   "preflight": {
@@ -89,6 +97,11 @@
         {
           "slug": "jack-stack-playground-improvements-pittsburgh",
           "query": "Jack Stack Playground improvements Pittsburgh accessible playground",
+          "next_check": "2026-12-02"
+        },
+        {
+          "slug": "spring-hill-park-improvements-pittsburgh",
+          "query": "Spring Hill Park improvements Pittsburgh spring 2027",
           "next_check": "2026-12-02"
         }
       ]
