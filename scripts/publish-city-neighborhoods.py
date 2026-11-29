@@ -104,6 +104,11 @@ def reference(item, by_slug, city):
         sources.append(link(SNAPSHOTS, "City neighborhood snapshots"))
     related = REGIONAL_GUIDES.get(item["name"])
     reporting = f'<p>Read the Wire’s broader {link(*related)} coverage.</p>' if related else ""
+    if item["name"] == "Carrick":
+        food_help = link("/guides/pittsburgh-resident-faq/#food", "food assistance and pantry directories")
+        pickup = link("/news/pittsburgh-food-bank-distributions-december-12-2026",
+                      "December 5, 2026 Carrick food pickup details")
+        reporting += f"<p>Find {food_help} or see the {pickup} at Love Community Pavilion.</p>"
     if item["slug"] == "spring-hill-city-view":
         park = link("/news/spring-hill-park-improvements-pittsburgh", "Spring Hill Park renovation")
         reporting += f"<p>Follow the {park} for the playground, sports facilities, and the city’s completion estimate.</p>"
