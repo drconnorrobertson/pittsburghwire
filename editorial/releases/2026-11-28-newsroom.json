@@ -1476,6 +1476,23 @@
               "Ament Law Group"
             ]
           }
+        },
+        {
+          "slug": "pittsburgh-rental-assistance/",
+          "section": "guides",
+          "query": "report unsafe rental conditions Pittsburgh",
+          "next_check": "2026-12-07",
+          "baseline": {
+            "checked_at": "2026-11-29 01:07:01 UTC",
+            "source": "Google desktop Chrome, pws=0",
+            "footer_location": "16066, Cranberry Township, PA",
+            "first_page_visible": false,
+            "observed_web_result_position": null,
+            "leading_relevant_sites": [
+              "Allegheny County",
+              "City of Pittsburgh"
+            ]
+          }
         }
       ]
     },
