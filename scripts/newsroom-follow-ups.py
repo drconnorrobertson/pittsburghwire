@@ -161,6 +161,19 @@ def main():
     print(f"\n{len(performance_due)} Google performance comparisons due through {args.as_of}")
     for entry, performance in performance_due:
         print(f"\n{performance['next_check']} {entry.get('url') or entry['slug']}")
+        window = performance.get("window")
+        if not window and performance.get("start") and performance.get("end"):
+            window = f"{performance['start']} to {performance['end']}"
+        if window:
+            print(f"Baseline reporting period: {window}")
+        fields = (("clicks", "clicks"), ("impressions", "impressions"),
+                  ("ctr_percent", "CTR (%)"), ("average_position", "average position"))
+        figures = [f"{label}: {performance[key]}" for key, label in fields
+                   if performance.get(key) is not None]
+        if figures:
+            print("Baseline metrics: " + ", ".join(figures))
+        if note := performance.get("note"):
+            print(note)
         if instructions := performance.get("comparison_instruction"):
             print(instructions)
         print("Open Search Console Performance in Chrome. Use the recorded page filter and Web reporting period.")
