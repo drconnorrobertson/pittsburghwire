@@ -2325,5 +2325,27 @@
         "2026-11-29": 34
       }
     }
+  },
+  "published_slate_recheck": {
+    "checked_at_utc": "2026-11-29 11:36:06 UTC",
+    "release_ledgers": [
+      "2026-11-28",
+      "2026-11-29"
+    ],
+    "unique_published_urls": 131,
+    "html_pages_verified": 130,
+    "xml_artifacts_verified": 1,
+    "summary": "All 130 HTML pages loaded, had matching canonicals with trailing slashes normalized, and appeared in at least one public sitemap. Eight guide, neighborhood and best-of entries use non-news URLs. The remaining publication record is the parks sitemap itself, which loaded and parsed with 169 entries.",
+    "non_news_html_paths": [
+      "/guides/pittsburgh-resident-faq/",
+      "/guides/pittsburgh-airport-parking/",
+      "/guides/plan-kamin-science-center-visit/",
+      "/best/things-to-do/this-weekend/",
+      "/neighborhoods/carrick/",
+      "/neighborhoods/north-side/",
+      "/guides/read-transit-service-alert/",
+      "/guides/pittsburgh-rental-assistance/"
+    ],
+    "xml_path": "/parks-sitemap.xml"
   }
 }
