@@ -348,7 +348,7 @@
     },
     {
       "slug": "highmark-winter-glow-arts-landing-pittsburgh-2026",
-      "status": "published",
+      "status": "published_verified",
       "release_commit": "ee31974bdf6c3cf037decf237b81efeab27bbcb1",
       "follow_up_check_from": "2026-12-16",
       "follow_up": "Recheck the Cultural Trust’s winter display and holiday concession hours before the holiday weekends.",
@@ -362,6 +362,12 @@
         "status": "inspection pending",
         "next_check": "2026-12-02",
         "public_query": "Highmark Winter Glow Arts Landing Pittsburgh"
+      },
+      "live_verification": "Public article, Arts and Culture archive, RSS and both sitemaps verified.",
+      "service_guide": {
+        "url": "https://www.thepittsburghwire.com/best/things-to-do/this-weekend/",
+        "refresh_after": "2027-01-11",
+        "refresh_instruction": "Remove the Winter Glow recommendation after the scheduled January 10 closing unless the Cultural Trust confirms an extension."
       }
     }
   ],
