@@ -2746,6 +2746,12 @@
     "nonempty_titles": 110,
     "duplicate_titles": 0,
     "publication_date_matches_live_article": 110,
-    "scope": "All current sitemap entries contain one news block. Publication days were compared to the article’s datePublished or published-time metadata. This check does not establish indexing or display in Google News."
+    "scope": "All current sitemap entries contain one news block. Publication days were compared to the article’s datePublished or published-time metadata. This check does not establish indexing or display in Google News.",
+    "headline_consistency": {
+      "checked_at_utc": "2026-11-29 12:07:31 UTC",
+      "entries_checked": 110,
+      "mismatches": 0,
+      "comparison": "News sitemap title, visible H1 and JSON-LD headline agree after HTML entity and whitespace normalization."
+    }
   }
 }
