@@ -221,9 +221,13 @@
         "https://www.rideprt.org/contact-us/"
       ],
       "registration_preflight": {
-        "checked_at": "2026-11-29 00:44:16 UTC",
-        "result": "Project page still shows no public registration link",
+        "checked_at": "2026-11-29 10:17:02 UTC",
+        "result": "Official release still directs attendees to the project page. The page says registration is above, but the public page and linked URLs checked show no meeting registration link. November 30 recheck remains open.",
         "source": "https://engage.rideprt.org/carnegie"
+      },
+      "access_update": {
+        "commit": "dca27391f7c98fcc38515a2eeb1cee54130e77a8",
+        "summary": "Verified live coverage of PRT’s Mansfield Boulevard access work, which depends on the separate rail-trail project."
       }
     },
     {
