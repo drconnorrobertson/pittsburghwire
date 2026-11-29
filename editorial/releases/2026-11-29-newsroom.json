@@ -9,7 +9,23 @@
       "follow_up_sources": [
         "https://engage.pittsburghpa.gov/frick-ada"
       ],
-      "live_verification": "Public article, archive, both sitemaps and RSS verified."
+      "live_verification": "Public article, archive, both sitemaps and RSS verified. Revised schematic design and survey directions verified in the live story. Squirrel Hill guide links to coverage.",
+      "search_console": {
+        "status": "inspection pending",
+        "next_check": "2026-12-01",
+        "public_query": "Frick Environmental Center accessibility upgrades Pittsburgh"
+      }
     }
-  ]
+  ],
+  "preflight": {
+    "repeatable_search_benchmarks": {
+      "entries": [
+        {
+          "slug": "frick-environmental-center-accessibility-upgrades-pittsburgh",
+          "query": "Frick Environmental Center accessibility upgrades Pittsburgh",
+          "next_check": "2026-12-01"
+        }
+      ]
+    }
+  }
 }
