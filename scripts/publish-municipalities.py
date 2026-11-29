@@ -75,6 +75,17 @@ def publish():
             walk = link("/news/sharpsburg-borough-bicentennial-walking-route",
                         "Walk Sharpsburg’s 1.83-mile Main and Canal route")
             details += f"<p>{walk} and learn what the borough’s bicentennial commemorated.</p>"
+            mural = link("/news/free-things-to-do-pittsburgh-december-2026#sharpsburg-library-mural",
+                         "Join the December 7 community mural session")
+            details += f"<p>{mural} at Sharpsburg Neighborhood Organization.</p>"
+        if slug == "baldwin-borough":
+            park = link("/news/eagles-landing-riverfront-park-baldwin-borough-opens",
+                        "Find the Eagle’s Landing Riverfront Park overlook")
+            details += f"<p>{park} along the Three Rivers Heritage Trail and Great Allegheny Passage.</p>"
+        if slug == "millvale-borough":
+            lessons = link("/news/free-things-to-do-pittsburgh-december-2026#millvale-guitar-lessons",
+                           "Find December’s free adult and tween guitar lessons")
+            details += f"<p>{lessons} at Millvale Community Library.</p>"
         if slug == "wilkinsburg-borough":
             details += '<p>Road work coverage: <a href="/news/pittsburgh-i279-i579-lane-restrictions-november-30-december-4-2026#wilkinsburg-ramps">I-376 ramp work at Wilkinsburg in December 2026</a>.</p>'
         if slug in {"collier-township", "robinson-township"}:
