@@ -1072,6 +1072,11 @@
         "request_indexing": "Daily quota exceeded. Google did not accept the request.",
         "next_check": "2026-11-30",
         "measurement": "Check URL Inspection again. If still unknown, verify public discovery links and retry the indexing request once quota has reset."
+      },
+      "reader_discovery": {
+        "checked_on": "2026-11-29",
+        "section_archive": "/news/neighborhoods/",
+        "linked_guide": "/neighborhoods/lawrenceville/"
       }
     },
     {
@@ -1084,7 +1089,12 @@
       "follow_up_sources": [
         "https://www.carsonstreetpgh.com/events",
         "https://www.eventbrite.com/e/south-side-winter-fest-tree-lighting-parade-ish-tickets-2004898086146"
-      ]
+      ],
+      "reader_discovery": {
+        "checked_on": "2026-11-29",
+        "section_archive": "/news/neighborhoods/",
+        "linked_guide": "/neighborhoods/south-side/"
+      }
     },
     {
       "slug": "free-things-to-do-pittsburgh-december-2026",
@@ -1103,11 +1113,18 @@
         "timing": "Prepublication baseline, November 29"
       },
       "follow_up_check_from": "2026-12-03",
-      "follow_up": "Verify the first weekend schedules and update the roundup if organizers change details.",
+      "follow_up": "Verify the first weekend schedules and update the roundup if organizers change details. After the December 20 KidsPlay weekend, keep the roundup available and highlight the two Downtown displays that continue into January. After January 10, remove its seasonal callout from the evergreen weekend guide.",
       "follow_up_sources": [
         "https://trees.godlovesbrookline.com/visit/",
-        "https://www.carsonstreetpgh.com/events"
-      ]
+        "https://www.carsonstreetpgh.com/events",
+        "https://www.trustarts.org/exhibit/32784/highmark-winter-glow",
+        "https://getinvolved.pittsburghpa.gov/gingerbread-house-competition"
+      ],
+      "reader_discovery": {
+        "checked_on": "2026-11-29",
+        "section_archive": "/news/neighborhoods/",
+        "linked_guide": "/best/things-to-do/this-weekend/"
+      }
     }
   ],
   "preflight": {
