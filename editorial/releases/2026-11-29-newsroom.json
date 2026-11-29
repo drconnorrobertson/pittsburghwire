@@ -751,14 +751,15 @@
       "follow_up_check_from": "2026-12-15",
       "follow_up": "Recheck the December 31 application deadline and January 30 interview date against the official form.",
       "follow_up_sources": [
-        "https://breakthrough.tfaforms.net/306990"
+        "https://breakthrough.tfaforms.net/306990",
+        "https://breakthroughcollaborative.org/apply-student/"
       ],
       "search_console": {
         "status": "inspection pending",
         "next_check": "2026-12-03",
         "public_query": "Breakthrough Pittsburgh application 2027 December 31"
       },
-      "live_verification": "Public guide links to the official application. News archive, both sitemaps and news RSS contain the slug; all returned HTTP 200. The public Schools and Education News archive links directly to the guide."
+      "live_verification": "Public guide links to the official application. News archive, both sitemaps and news RSS contain the slug; all returned HTTP 200. The public Schools and Education News archive links directly to the guide. The guide also links to the national affiliate directory for future application cycles."
     }
   ],
   "preflight": {
