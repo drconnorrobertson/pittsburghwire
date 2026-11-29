@@ -2401,6 +2401,38 @@
         "source": "Direct Google Search Console URL Inspection in Chrome",
         "next_check": "2026-12-04"
       }
+    },
+    {
+      "slug": "tina-williams-brewer-concept-art-gallery-december-2026",
+      "status": "published_verified",
+      "live_verification": "Article, news archive, main sitemap, news sitemap and RSS were checked on production.",
+      "follow_up_check_from": "2026-12-02",
+      "follow_up": "Check the gallery listing for any changes to the artist talk. After the talk, keep the exhibition end date prominent.",
+      "follow_up_sources": [
+        "https://www.conceptgallery.com/event/artist-talk-tina-williams-brewer-a-right-to-dream/",
+        "https://www.conceptgallery.com/exhibition/tina-williams-brewer-a-right-to-dream/"
+      ],
+      "search_console": {
+        "status": "inspection pending",
+        "next_check": "2026-12-02",
+        "public_query": "Tina Williams Brewer Concept Art Gallery Pittsburgh"
+      }
+    },
+    {
+      "slug": "jerry-pinkney-watercolors-frick-pittsburgh-2027",
+      "status": "published_verified",
+      "live_verification": "Article, news archive, main sitemap, news sitemap and RSS were checked on production.",
+      "follow_up_check_from": "2027-01-21",
+      "follow_up": "Check the lecture listing and exhibition opening details before the January talk.",
+      "follow_up_sources": [
+        "https://www.thefrickpittsburgh.org/Event-Soul-Sound-Voice-Watercolors-by-Jerry-Pinkney",
+        "https://www.thefrickpittsburgh.org/Event-The-Man-Behind-the-Page-The-Art-and-Legacy-of-Jerry-Pinkney"
+      ],
+      "search_console": {
+        "status": "inspection pending",
+        "next_check": "2026-12-02",
+        "public_query": "Jerry Pinkney exhibition Frick Pittsburgh"
+      }
     }
   ],
   "preflight": {
