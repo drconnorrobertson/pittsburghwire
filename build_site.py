@@ -49,7 +49,7 @@ NEWS_BEATS = {
     "transit": (
         "Transit and Roads", "Pittsburgh Transit and Transportation News",
         "Pittsburgh Regional Transit, bus and light rail changes, bridges, and road closures across the Pittsburgh area.",
-        re.compile(r"(?:^|-)(?:prt|regional-transit|bus-line-refresh|light-rail|bridge|lane-restrictions|road-closure)(?:-|$)"),
+        re.compile(r"(?:^|-)(?:prt|regional-transit|bus-line-refresh|28x-bus|transit-district|traffic-calming|avenue-safety-project|light-rail|bridge|lane-restrictions|road-closure)(?:-|$)"),
     ),
     "schools": (
         "Schools", "Pittsburgh Schools and Education News",
@@ -59,7 +59,7 @@ NEWS_BEATS = {
     "government": (
         "Local Government", "Pittsburgh and Allegheny County Government News",
         "Follow local budgets, public hearings, legislation, and decisions at Pittsburgh City Council and Allegheny County Council.",
-        re.compile(r"(?:^|-)(?:city-council|county-council|county-property|budget-hearing|rezoning-hearing|zoning-hearing|quarter-finances)(?:-|$)"),
+        re.compile(r"(?:^|-)(?:city-council|county-council|county-property|county-2027-budget|budget-hearings?|housing-opportunity-fund|rezoning-hearing|zoning-hearing|quarter-finances)(?:-|$)"),
     ),
 }
 CATEGORY_BLURB = {
