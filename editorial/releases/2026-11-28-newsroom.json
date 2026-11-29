@@ -1541,6 +1541,25 @@
               "City of Pittsburgh"
             ]
           }
+        },
+        {
+          "slug": "allegheny-county-paid-parental-leave-eligibility-timeline",
+          "query": "Allegheny County paid parental leave eligibility",
+          "next_check": "2026-12-07",
+          "baseline": {
+            "checked_at": "2026-11-29 01:25:04 UTC",
+            "source": "Google desktop Chrome, pws=0",
+            "footer_location": "16066, Cranberry Township, PA",
+            "first_page_visible": false,
+            "observed_web_result_position": null,
+            "leading_relevant_sites": [
+              "Allegheny County",
+              "Legal 500",
+              "Seyfarth Shaw",
+              "Buchanan Ingersoll & Rooney",
+              "Littler"
+            ]
+          }
         }
       ]
     },
