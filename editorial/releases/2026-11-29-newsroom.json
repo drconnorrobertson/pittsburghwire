@@ -2378,5 +2378,16 @@
       }
     ],
     "scheduled_execution": "This was a manual run."
+  },
+  "november_30_queue_output_verification": {
+    "checked_at_utc": "2026-11-29 11:37:54 UTC",
+    "as_of": "2026-11-30",
+    "run_type": "Manual test of the November 30 queue using both current release ledgers.",
+    "reporting_follow_ups": 21,
+    "google_indexing_checks": 12,
+    "search_checks": 8,
+    "november_30_public_participation_deadlines": 4,
+    "verified_non_news_url": "https://www.thepittsburghwire.com/parks-sitemap.xml",
+    "queue_script_commit": "affe04aef46b406698ba05bc70dd8f35cb6766a9"
   }
 }
