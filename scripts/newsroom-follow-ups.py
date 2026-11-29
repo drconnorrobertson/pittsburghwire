@@ -84,7 +84,7 @@ def main():
         standard = ledger.get("editorial_standard")
         if standard and date.fromisoformat(ledger["date"]) <= args.as_of:
             print("Editorial standard")
-            for field in ("scope", "focus", "selection"):
+            for field in ("scope", "focus", "selection", "reader_tips"):
                 if standard.get(field):
                     print(standard[field])
             print()
