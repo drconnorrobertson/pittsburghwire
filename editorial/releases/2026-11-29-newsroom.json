@@ -2098,13 +2098,14 @@
       "section": "guides",
       "status": "update_verified",
       "url": "https://www.thepittsburghwire.com/guides/plan-carnegie-library-visit/",
-      "live_verification": "Verified the Library of Things section, direct county catalog links for curling and bocce, museum experience kit search, and reciprocal link to the RAD Pass guide.",
+      "live_verification": "Verified the Library of Things section, direct county catalog links for curling and bocce, museum experience kit search, and reciprocal link to the RAD Pass guide. Verified the year-end holiday hours section in production, the linked digital reading article, and the visit guide’s canonical URL in the main sitemap.",
       "follow_up_check_from": "2026-12-15",
-      "follow_up": "Recheck catalog links and validate any current borrowing or branch pickup instructions before adding them. Confirm that the reciprocal RAD Pass links still resolve.",
+      "follow_up": "Recheck catalog links and validate any current borrowing or branch pickup instructions before adding them. Confirm that the reciprocal RAD Pass links still resolve. Before December 24, confirm the holiday closure dates and the December 31 early closing against the library’s schedule.",
       "follow_up_sources": [
         "https://acl.bibliocommons.com/v2/record/S209C4118286",
         "https://acl.bibliocommons.com/v2/record/S209C4118255",
-        "https://radpass.org/faq/"
+        "https://radpass.org/faq/",
+        "https://sw.carnegielibrary.org/about/holiday-closure-schedule/"
       ]
     },
     {
