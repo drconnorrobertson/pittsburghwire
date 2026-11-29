@@ -2355,5 +2355,28 @@
       "/guides/pittsburgh-rental-assistance/"
     ],
     "xml_path": "/parks-sitemap.xml"
+  },
+  "manual_queue_recheck": {
+    "checked_at_utc": "2026-11-29 11:37:07 UTC",
+    "as_of": "2026-11-29",
+    "release_dates": [
+      "2026-11-28",
+      "2026-11-29"
+    ],
+    "due_reporting": 3,
+    "upcoming_participation_deadlines": 4,
+    "due_indexing": 0,
+    "due_search": 0,
+    "source_checks": [
+      {
+        "url": "https://www.ura.org/pages/hof-meeting-agendas-and-minutes",
+        "result": "December 1 agenda remains posted. URA still directs commenters to register by 4 p.m. Monday before the meeting."
+      },
+      {
+        "url": "https://www.alleghenycounty.us/Government/Row-Offices/County-Council/Council-Meetings/Request-to-Comment",
+        "result": "County Council still requires written advance registration at least 24 hours before the meeting."
+      }
+    ],
+    "scheduled_execution": "This was a manual run."
   }
 }
