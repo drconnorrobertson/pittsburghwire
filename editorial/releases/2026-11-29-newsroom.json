@@ -313,6 +313,21 @@
         "refresh_after": "2026-12-14",
         "refresh_instruction": "Remove the December 13 South Park skating recommendation after the event and replace it with a verified upcoming outing when available."
       }
+    },
+    {
+      "slug": "north-south-park-holiday-skating-december-2026",
+      "status": "published_verified",
+      "follow_up_check_from": "2026-12-04",
+      "follow_up": "Check North Park’s December 6 skate for ticket links, rental availability, and weather updates. Recheck both park listings for newly posted links and keep the December 12 South Park weather and ticket check in the weekend guide queue.",
+      "follow_up_sources": [
+        "https://www.alleghenycounty.us/Parks-and-Events/Special-Events/Skate-into-the-Holidays",
+        "https://www.alleghenycounty.us/Parks-and-Events/Special-Events/Skate-into-the-Holidays/NP-Skate-into-the-Holidays",
+        "https://www.alleghenycounty.us/Parks-and-Events/Special-Events/Skate-into-the-Holidays/SP-Skate-into-the-Holidays"
+      ],
+      "source_check": {
+        "checked_at": "2026-11-29 06:26:04 UTC",
+        "summary": "The county’s combined event page says online registration is coming soon for both parks. The individual event pages say open-skate tickets will become available later and can also be purchased at the door."
+      }
     }
   ],
   "preflight": {
