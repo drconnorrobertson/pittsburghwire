@@ -875,11 +875,12 @@
       "slug": "homewood-entrepreneur-fridays-free-small-business-consulting",
       "status": "published_verified",
       "release_commit": "ce5528c59b30982abccd4ad8eba124fa01727df0",
-      "live_verification": "Production guide, Business archive, both sitemaps, and RSS returned HTTP 200 on fresh requests and included the story slug.",
+      "live_verification": "Production guide, Business archive, both sitemaps, and RSS returned HTTP 200 on fresh requests and included the story slug. Homewood North, South, and West link directly to the story, which links to Pitt’s booking calendar and the center’s email.",
       "follow_up_check_from": "2026-12-14",
       "follow_up": "Verify appointment availability and any holiday schedule updates on Pitt’s program page.",
       "follow_up_sources": [
-        "https://www.cec.pitt.edu/homewood/programs/sbdc-entrepreneur-fridays"
+        "https://www.cec.pitt.edu/homewood/programs/sbdc-entrepreneur-fridays",
+        "https://calendly.com/shealey325/pitt-engagement-center"
       ],
       "search_console": {
         "status": "inspection pending",
