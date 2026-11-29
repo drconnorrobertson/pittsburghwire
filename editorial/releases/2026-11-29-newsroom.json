@@ -1486,7 +1486,7 @@
         "summary": "OpenGov showed a security verification screen in the alternate browser. Listings disagree between December 14 (CivicIQ, RFP-239) and December 21 (Pennsylvania Bids, differently titled Lewis Park call). Confirm whether these are separate procurements or a revised deadline before publishing either date."
       },
       "release_commit": "73934b8c4c1e0e29eb455878f7b84f1fab1f2d02",
-      "live_verification": "Article, news archive, news sitemap and reciprocal Hazelwood guide links verified.",
+      "live_verification": "Article, news archive, news sitemap and reciprocal Hazelwood guide links verified. Verified in production: linked from Hazelwood neighborhood guide and Arts and Culture archive, listed in the news sitemap, and cross-linked with the other city public art guide.",
       "search_console": {
         "status": "inspection pending",
         "next_check": "2026-12-02",
@@ -1554,7 +1554,7 @@
         "summary": "Chrome could not open a tab because local storage is full. Public listings agree on December 21 for RFP-241, but the official application requirements and amendments remain unverified."
       },
       "release_commit": "419a8e6a7b1f767b0cf445a7e85ef7695400c945",
-      "live_verification": "Article, news archive, news sitemap and RSS verified after duplicate body fix (4ba27de).",
+      "live_verification": "Article, news archive, news sitemap and RSS verified after duplicate body fix (4ba27de). Verified in production: linked from Manchester neighborhood guide and Arts and Culture archive, listed in the news sitemap, and cross-linked with the other city public art guide.",
       "search_console": {
         "status": "inspection pending",
         "next_check": "2026-12-02",
