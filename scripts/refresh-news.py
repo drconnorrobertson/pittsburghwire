@@ -1,9 +1,9 @@
 """Refresh news discovery surfaces during the production build."""
 import re
 import sys
-from datetime import date
-from email.utils import formatdate
-from calendar import timegm
+from datetime import date, datetime, time
+from email.utils import format_datetime
+from zoneinfo import ZoneInfo
 from xml.etree import ElementTree as ET
 from pathlib import Path
 from xml.sax.saxutils import escape
@@ -104,7 +104,9 @@ for url, article in feed_items:
     ET.SubElement(item, "guid", isPermaLink="true").text = url
     ET.SubElement(item, "description").text = article["desc"]
     published = date.fromisoformat(article["date"])
-    ET.SubElement(item, "pubDate").text = formatdate(timegm(published.timetuple()), usegmt=True)
+    # Articles store a Pittsburgh calendar date without an exact release time.
+    local_midnight = datetime.combine(published, time.min, ZoneInfo("America/New_York"))
+    ET.SubElement(item, "pubDate").text = format_datetime(local_midnight)
 ET.ElementTree(rss).write(ROOT / "news-rss.xml", encoding="utf-8", xml_declaration=True)
 
 archive_html = archive.read_text(encoding="utf-8")
