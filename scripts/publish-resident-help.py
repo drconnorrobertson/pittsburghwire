@@ -17,6 +17,7 @@ SNOW = "/guides/pittsburgh-snow-plow-map/"
 SNOW_ANGELS = "/news/pittsburgh-snow-angels-sidewalk-help-2026-2027"
 RENT = "/guides/pittsburgh-rental-assistance/"
 POWER = "/guides/pittsburgh-power-outage-map/"
+AIRPORT_LOST = "/guides/pittsburgh-airport-lost-and-found/"
 
 def link(url, text):
     return f'<a href="{escape(url, quote=True)}">{escape(text)}</a>'
@@ -148,10 +149,24 @@ write(POWER, "Pittsburgh Power Outage Map and Reporting",
         f"<p>Use the <a href='https://www.duquesnelight.com/outages-safety/current-outages'>utility’s outage page</a> to find My Alerts for service updates. The outage report page also links to a separate streetlight report. For water interruptions or other city services, use the {link(HELP, 'Pittsburgh resident services guide')}.</p>"),
 ], checked="November 29, 2026")
 
-routes = (HELP, REQUEST, TRASH, SNOW, RENT, POWER)
+write(AIRPORT_LOST, "Pittsburgh Airport Lost and Found: Who to Contact",
+      "Find the right Pittsburgh International Airport or airline contact for a lost item at the TSA checkpoint, in the terminal, on a plane or in checked luggage.", [
+    section("Report a terminal or TSA checkpoint item to Pittsburgh International Airport",
+        "<p>Use <a href='https://flypittsburgh.com/pittsburgh-international-airport/contact-us/lost-found/'>PIT’s official Lost and Found page</a> for items left in a terminal common area, restaurant, parking lot, baggage claim area or at the TSA security checkpoint. The airport says filing its report is free. If you need to reach a representative, call <a href='tel:+14124723525'>412-472-3525</a> and choose extension 4.</p>"),
+    section("Contact your airline for items left on a plane, at a gate or at the ticket counter",
+        "<p>Give the airline your flight number, date, seat or gate if you know it, and a description. If your checked suitcase never arrived, contact the airline’s baggage service with the bag-tag number. A phone dropped while waiting by the carousel is a common-area item. A bag you checked with the airline belongs in the airline’s baggage process.</p>"),
+    section("What to gather before filing a report",
+        "<p>Write down when you last had the item, where you were, and useful identifying details such as color, model, case or distinctive marks. Include the flight number if it helps identify the route through the terminal. Use the official form for details rather than posting serial numbers or identity documents publicly.</p>"),
+    section("How to get an item back",
+        "<p>Keep your confirmation and check your junk folder for replies. The airport lists the pre-security information desk on the terminal’s first level for arranged pickup, and it describes shipping and pickup by an assignee. Check its current hours and ID requirements before traveling. PIT says recovered property is available for return for up to 30 days.</p>"),
+    section("Planning a return to the terminal?",
+        f"<p>Confirm collection instructions first. Then see {link('/news/pittsburgh-airport-pickup-free-wait-lot-guide', 'where to wait and which airport level to use')}.</p>"),
+], checked="November 29, 2026")
+
+routes = (HELP, REQUEST, TRASH, SNOW, RENT, POWER, AIRPORT_LOST)
 sitemap = ROOT / "sitemap.xml"
 xml = sitemap.read_text(encoding="utf-8")
-reviewed_dates = {HELP: "2026-11-29", RENT: "2026-11-28", POWER: "2026-11-29"}
+reviewed_dates = {HELP: "2026-11-29", RENT: "2026-11-28", POWER: "2026-11-29", AIRPORT_LOST: "2026-11-29"}
 entries = []
 for route in routes:
     location = f"<loc>{SITE}{route}</loc>"
