@@ -2022,9 +2022,14 @@
       "url": "https://www.thepittsburghwire.com/news/pittsburgh-winter-break-camps-december-2026",
       "live_verification": "Production article, main news archive, RSS and both sitemaps verified. The December roundup links to the camp guide. The live article contains three direct Assemble registrations and three date-specific Children’s Museum booking links.",
       "search_console": {
-        "status": "inspection pending",
+        "status": "unknown to Google",
         "next_check": "2026-12-04",
-        "public_query": "Pittsburgh winter break camps December 28 2026 kids"
+        "public_query": "Pittsburgh winter break camps December 28 2026 kids",
+        "checked_at_utc": "2026-11-29 13:04:11 UTC",
+        "referring_sitemaps_detected": false,
+        "listed_in_both_live_sitemaps": true,
+        "source": "Direct Google Search Console URL Inspection",
+        "next_action": "Reinspect on December 4 and record the first post-launch clicks and impressions if available."
       },
       "public_search_baseline": {
         "query": "Pittsburgh winter break camps December 28 2026 kids",
