@@ -1628,6 +1628,14 @@
       "last_run": null,
       "recorded_runs": 0,
       "source": "Codex scheduler state"
+    },
+    "news_distribution_latest": {
+      "checked_at": "2026-11-29 01:19:58 UTC",
+      "news_sitemap_urls": 57,
+      "missing_from_main_sitemap": 0,
+      "missing_from_rss": 0,
+      "missing_from_news_archive": 0,
+      "method": "Compared exact XML URLs and HTML archive link destinations on production."
     }
   }
 }
