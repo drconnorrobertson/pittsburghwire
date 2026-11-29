@@ -2054,18 +2054,26 @@
     "linked_from_news_archive": true
   },
   "search_console_sitemap_check": {
-    "checked_at_utc": "2026-11-29 05:36:42 UTC",
-    "news_sitemap": {
-      "status": "Success",
-      "last_read": "2026-11-28",
-      "discovered_pages": 18,
-      "live_urls": 75
-    },
-    "main_sitemap": {
-      "status": "Success",
-      "last_read": "2026-11-28",
-      "discovered_pages": 4175
-    }
+    "checked_at_utc": "2026-11-29 12:22:04 UTC",
+    "source": "Google Search Console Sitemaps report in Chrome",
+    "sitemaps": [
+      {
+        "path": "/news-sitemap.xml",
+        "last_read": "2026-11-29",
+        "status": "Success",
+        "discovered_pages": 83,
+        "live_xml_urls": 112
+      },
+      {
+        "path": "/sitemap.xml",
+        "last_read": "2026-11-29",
+        "status": "Success",
+        "discovered_pages": 4267,
+        "live_xml_urls": 4307
+      }
+    ],
+    "next_check": "2026-12-04",
+    "follow_up": "Compare current XML URL counts and Google’s last read and discovered counts. Use individual URL inspection to confirm indexing of recent articles."
   },
   "combined_queue_preflight": {
     "checked_at_utc": "2026-11-29 05:38:08 UTC",
