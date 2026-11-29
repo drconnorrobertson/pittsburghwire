@@ -490,7 +490,7 @@ def build_category_pages(repo, articles):
       <h2 id="government-resources">Get involved and find local help</h2>
       <ul>
         <li><a href="/guides/watch-pittsburgh-city-council-meetings#public-comment">Speak at a City Council hearing or send written comments</a></li>
-        <li><a href="/news/active-allegheny-walking-biking-grant-december-4-2026">Learn about Allegheny County walking and biking grants</a></li>
+        <li><a href="/news/active-allegheny-walking-biking-grant-december-4-2026">Check the December 4 deadline for walking and biking grants</a></li>
         <li><a href="/guides/pittsburgh-resident-faq/">Find Pittsburgh resident services and resources</a></li>
       </ul>
     </section>"""
@@ -501,7 +501,7 @@ def build_category_pages(repo, articles):
       <ul>
         <li><a href="/news/pittsburgh-airport-28x-bus-new-terminal">Ride the 28X bus to Pittsburgh International Airport</a></li>
         <li><a href="/guides/pittsburgh-snow-plow-map">Check Pittsburgh’s snow plow map</a></li>
-        <li><a href="/news/active-allegheny-walking-biking-grant-december-4-2026">Find walking and biking project funding through Active Allegheny</a></li>
+        <li><a href="/news/active-allegheny-walking-biking-grant-december-4-2026">Check the December 4 Active Allegheny grant deadline</a></li>
       </ul>
     </section>"""
         elif slug == "schools":
@@ -509,7 +509,7 @@ def build_category_pages(repo, articles):
     <section aria-labelledby="school-resources">
       <h2 id="school-resources">Plan for the school year</h2>
       <ul>
-        <li><a href="/news/pittsburgh-public-schools-magnet-lottery-january-8-2027">Check magnet school application dates</a></li>
+        <li><a href="/news/pittsburgh-public-schools-magnet-lottery-january-8-2027">Check the January 8 magnet school application deadline</a></li>
         <li><a href="/guides/pittsburgh-resident-faq/#school-assignment">Find the assigned public school for an address</a></li>
         <li><a href="/guides/pittsburgh-resident-faq/#school-board">Find school board hearing and comment instructions</a></li>
         <li><a href="/news/pittsburgh-public-schools-winter-break-2026-2027">Check winter break and return dates</a></li>
