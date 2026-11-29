@@ -140,7 +140,7 @@ archive_html = archive_html.replace(
 )
 archive_html = archive_html.replace(
     '<p class="page-count">',
-    '<p><a href="/news-rss.xml">Subscribe via RSS</a> · <a href="/guides/pittsburgh-resident-faq/">Resident FAQ and services</a></p>\n'
+    '<p><a href="/news-rss.xml">Subscribe via RSS</a> · <a href="/guides/pittsburgh-resident-faq/">Resident FAQ and services</a> · <a href="/contact/#story-tips">Share a good-news tip</a></p>\n'
     '    <p>Public meeting signup: <a href="/guides/pittsburgh-resident-faq/#city-council">City Council</a> · '
     '<a href="/guides/pittsburgh-resident-faq/#county-council">County Council</a> · '
     '<a href="/guides/pittsburgh-resident-faq/#school-board">School board</a></p>\n    <p class="page-count">',
