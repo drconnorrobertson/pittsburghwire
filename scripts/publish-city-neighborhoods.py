@@ -229,6 +229,8 @@ def reference(item, by_slug, city):
             "Manchester’s Percent for Art commission",
         )
         reporting += f"<p>See {art} for the proposal schedule, project budget and applicant requirements.</p>"
+        park_design = link("https://engage.pittsburghpa.gov/manchester", "Manchester Park’s final design")
+        reporting += f"<p>Public Works has also posted {park_design}, with play areas for ages 2–5 and 5–12, a spray feature and a pavilion.</p>"
     if item["name"] == "Hazelwood":
         lewis_park = link(
             "/news/lewis-park-hazelwood-two-public-art-calls-2026",
