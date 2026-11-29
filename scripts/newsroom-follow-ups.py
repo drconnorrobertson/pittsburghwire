@@ -41,13 +41,14 @@ def due_assignments(releases, as_of, *, ledgers=None):
     ]
     search_due.sort(key=lambda item: (item[0]["next_check"], item[0]["slug"], item[0]["query"]))
     deadlines = [
-        (datetime.fromisoformat(entry["speaker_signup"]["deadline"]), entry)
-        for _, entry in by_story.values() if entry.get("speaker_signup")
+        (datetime.fromisoformat(details["deadline"]), entry["slug"], details, heading)
+        for _, entry in by_story.values()
+        for field, heading in (("speaker_signup", "Public participation"), ("application_deadline", "Application"))
+        if (details := entry.get(field))
     ]
     deadlines = sorted(
-        (when, entry["slug"], entry["speaker_signup"]["source"],
-         entry["speaker_signup"].get("label"))
-        for when, entry in deadlines
+        (when, slug, details["source"], details.get("label", ""), heading)
+        for when, slug, details, heading in deadlines
         if as_of <= when.date() <= as_of + timedelta(days=1)
     )
     indexing_due = [
@@ -78,9 +79,12 @@ def main():
     if releases is None and ledgers is None:
         releases = Path(__file__).resolve().parents[1] / "editorial" / "releases"
     entries, benchmarks, deadlines, indexing_due = due_assignments(releases, args.as_of, ledgers=ledgers)
-    if deadlines:
-        print("Public participation deadlines today and tomorrow (Eastern)")
-        for when, slug, source, label in deadlines:
+    for heading in ("Public participation", "Application"):
+        upcoming = [item for item in deadlines if item[-1] == heading]
+        if not upcoming:
+            continue
+        print(f"{heading} deadlines today and tomorrow (Eastern)")
+        for when, slug, source, label, _ in upcoming:
             print(f"{when.date()} {when.strftime('%I:%M %p').lstrip('0')} /news/{slug}")
             if label:
                 print(label)
