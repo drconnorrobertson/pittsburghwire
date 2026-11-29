@@ -635,7 +635,12 @@
         "https://www.pittsburghpa.gov/files/assets/city/v/1/dcp/documents/zoning-board-of-adjustment/2026-12-10-zba-agenda.pdf",
         "https://www.pittsburghpa.gov/Business-Development/City-Planning/City-Planning-Meeting-Calendar/PC-Agendas/Planning-Commission-December-1-2026"
       ],
-      "follow_up_check_from": "2026-12-02"
+      "follow_up_check_from": "2026-12-02",
+      "speaker_signup": {
+        "deadline": "2026-12-09T12:00:00-05:00",
+        "source": "https://www.pittsburghpa.gov/Business-Development/City-Planning/City-Planning-Meetings",
+        "label": "Zoning Board email testimony deadline under City Planning’s general instructions. Verify case-specific changes and use the meeting instructions for live testimony."
+      }
     },
     {
       "slug": "main-streets-allegheny-technical-assistance-16-communities-2026",
