@@ -208,6 +208,15 @@
         "https://www.treepittsburgh.org/events/tree-tender-course-6/",
         "https://action.treepittsburgh.org/a/tree-tender-course-december-2026-registration"
       ]
+    },
+    {
+      "slug": "rachel-carson-bridge-centennial-allegheny-county",
+      "status": "reporting_pending",
+      "follow_up_check_from": "2026-12-02",
+      "follow_up": "Verify the outcome of the December 1 council proclamation recognizing the November 26 bridge centennial. Check County Parks or Public Works for dated primary sources on the bridge’s opening and name, and confirm public walking access before adding visitor directions.",
+      "follow_up_sources": [
+        "https://alleghenycounty.legistar.com/MeetingDetail.aspx?GUID=D8D225FF-EC7E-4495-B348-C0B9EE113AFA&ID=1469405&Options=info%7C&Search="
+      ]
     }
   ],
   "preflight": {
@@ -324,5 +333,22 @@
       "search_benchmarks": 0
     },
     "verification_required": "Observe the first scheduled report and confirm it reads current release ledgers and source-checks the due reporting before recording the recurring workflow as verified."
+  },
+  "public_participation_source_check": {
+    "checked_at": "2026-11-29 06:12:08 UTC",
+    "confirmed": [
+      {
+        "deadline": "2026-11-30T16:00:00-05:00",
+        "source": "https://www.ura.org/pages/hof-meeting-agendas-and-minutes",
+        "summary": "URA lists December 1 at 2 p.m. and registration by 4 p.m. the Monday before."
+      },
+      {
+        "deadline": "2026-11-30T17:00:00-05:00",
+        "source": "https://www.alleghenycounty.us/Government/Row-Offices/County-Council/Council-Meetings/Request-to-Comment",
+        "agenda": "https://alleghenycounty.legistar.com/MeetingDetail.aspx?GUID=D8D225FF-EC7E-4495-B348-C0B9EE113AFA&ID=1469405&Options=info%7C&Search=",
+        "summary": "Live agenda lists December 1 at 5 p.m. County rules require signup 24 hours prior."
+      }
+    ],
+    "city_checks_pending": "City-hosted notice and schedule could not be retrieved in the source check. The earlier shared Legistar meeting URL now redirects without meeting details. Confirm both hearings in the current City Council calendar before reaffirming either cutoff."
   }
 }
