@@ -1644,6 +1644,18 @@
         "checked_at_utc": "2026-11-29 11:32:31 UTC",
         "referring_sitemaps_detected": false,
         "note": "Direct Search Console URL Inspection. The Sitemaps screen reported Success and 83 discovered pages for news-sitemap.xml, last read November 29. Both live sitemaps list the canonical article. The prior same-day request for the December guide reached the daily quota."
+      },
+      "public_search_baseline": {
+        "query": "Panama exhibition Latin American Cultural Center Pittsburgh",
+        "checked_at": "2026-11-29 11:49:46 UTC",
+        "surface": "Google desktop Chrome, pws=0; nonpersonalized",
+        "footer_location": "16066, Cranberry Township, PA, from IP",
+        "wire_article_on_first_page": false,
+        "leading_relevant_sites": [
+          "Latin American Cultural Center",
+          "Artfluence",
+          "Pittsburgh Latino Magazine"
+        ]
       }
     },
     {
@@ -1793,6 +1805,11 @@
         {
           "slug": "new-hazlett-theater-community-supported-art-december-2026",
           "query": "New Hazlett Theater Community Supported Art 2027 2028 application",
+          "next_check": "2026-12-04"
+        },
+        {
+          "slug": "panama-exhibition-latin-american-cultural-center-pittsburgh-2027",
+          "query": "Panama exhibition Latin American Cultural Center Pittsburgh",
           "next_check": "2026-12-04"
         }
       ]
