@@ -636,10 +636,10 @@
         },
         {
           "path": "/guides/read-library-digital-magazine-issues/",
-          "status": "deployment_pending",
+          "status": "published_verified",
           "commit": "2e1fd9a4098f75cf0b13b57fb111f9c543d61669",
           "deployment": "https://vercel.com/drconnorrobertsons-projects/pittsburghwire/4XtiXXeWj713eUHZMT7ZGWzaZT2Z",
-          "verify": "Confirm the public guide links to https://elibrarycals.org/digital-media/ and contains no links to elibrary.einetwork.net after rollout."
+          "live_verification": "Production returned HTTP 200, linked to https://elibrarycals.org/digital-media/, and contained no old eLibrary URLs. GitHub reported Vercel success."
         }
       ]
     }
