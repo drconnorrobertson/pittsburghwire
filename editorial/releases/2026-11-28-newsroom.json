@@ -1905,6 +1905,10 @@
           "Allegheny County Holiday Laser Show",
           "North Park Holiday Laser Show 2026: Tickets & Visit Guide"
         ]
+      },
+      "source_check": {
+        "date": "2026-11-29",
+        "summary": "The county’s search listing still gives November 30 as the sale date. Direct source fetch returned HTTP 403 during this check. The live purchase URL, ticket availability and 2026 arrival instructions remain unverified. Keep the November 30 follow-up open."
       }
     },
     {
