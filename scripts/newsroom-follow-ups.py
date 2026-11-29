@@ -85,7 +85,9 @@ def main():
     print(f"\n{len(indexing_due)} Google indexing checks due through {args.as_of}")
     for entry, inspection in indexing_due:
         section = entry.get("section", "news")
-        print(f"\n{inspection['next_check']} /{section}/{entry['slug']}")
+        path = f"/{section}/{entry['slug']}"
+        canonical = entry.get("indexing_preflight", {}).get("canonical_url")
+        print(f"\n{inspection['next_check']} {canonical or path}")
         print(f"Last known status: {inspection.get('status', 'unknown')}")
         print("Use Google Search Console URL Inspection and update search_console.next_check.")
 
