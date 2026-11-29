@@ -2023,6 +2023,19 @@
         "status": "inspection pending",
         "next_check": "2026-12-04",
         "public_query": "Pittsburgh winter break camps December 28 2026 kids"
+      },
+      "public_search_baseline": {
+        "query": "Pittsburgh winter break camps December 28 2026 kids",
+        "checked_at": "2026-11-29 13:00:34 UTC",
+        "surface": "Google desktop Chrome, pws=0",
+        "footer_location": "16066, Cranberry Township, PA, from IP",
+        "wire_article_on_first_page": false,
+        "leading_relevant_sites": [
+          "Holiday Break Camps in and around Pittsburgh",
+          "MATO National Aviary camp listing",
+          "Children’s Museum day camps",
+          "National Aviary Camps"
+        ]
       }
     }
   ],
@@ -2189,6 +2202,12 @@
           "query": "Afters Cafe Squirrel Hill Lawrenceville Pittsburgh hours",
           "next_check": "2026-12-04",
           "capture": "Repeat the exact nonpersonalized desktop Chrome query and note first-page visibility, organic position if shown, leading sources and observed location."
+        },
+        {
+          "slug": "pittsburgh-winter-break-camps-december-2026",
+          "query": "Pittsburgh winter break camps December 28 2026 kids",
+          "next_check": "2026-12-04",
+          "capture": "Repeat in desktop Chrome with personalization disabled. Capture observed location, first-page visibility, organic position if shown, and leading results."
         }
       ]
     },
