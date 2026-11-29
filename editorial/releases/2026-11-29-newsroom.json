@@ -4076,6 +4076,15 @@
         "indexnow_http_status": 200,
         "brave_direct_confirmed": false,
         "brave_status": "Pending human verification."
+      },
+      {
+        "date": "2026-11-29",
+        "urls": [
+          "https://www.thepittsburghwire.com/news/allegheny-county-2027-budget-december-1-council"
+        ],
+        "indexnow_http_status": 200,
+        "brave_direct_confirmed": false,
+        "brave_status": "Pending human verification."
       }
     ],
     "reconciliation": {
@@ -4211,6 +4220,13 @@
         "commit": "2883bebd82bb0e35ecd6859aa88f950aa494aec3",
         "status": "live_verified_editorial_review",
         "scope": "Verified eligibility, offer restrictions, three redemption routes and cancellation language against RAD Pass. Added examples, venue accessibility questions, and links to existing library and visitor guides."
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/news/allegheny-county-2027-budget-december-1-council",
+        "visible_main_words": 2102,
+        "commit": "d92e73809ff166b0a7fd17755b2c143ce5255948",
+        "status": "live_verified_editorial_review",
+        "scope": "Confirmed official meeting and four measures. Added public comment examples, vote and adopted document tracking, and proposed levy calculation."
       }
     ],
     "historical_release_sample": {
@@ -4288,11 +4304,11 @@
       }
     ],
     "current_snapshot": {
-      "checked_at": "2026-11-29 16:15:10 UTC",
+      "checked_at": "2026-11-29 16:17:11 UTC",
       "unique_urls_measured": 306,
-      "below_minimum": 292,
+      "below_minimum": 291,
       "pass_word_count_only": 0,
-      "live_verified_after_editorial_review_or_expansion": 14,
+      "live_verified_after_editorial_review_or_expansion": 15,
       "neighborhood_overview_words": {
         "north-side": 2126,
         "regent-square": 2053,
