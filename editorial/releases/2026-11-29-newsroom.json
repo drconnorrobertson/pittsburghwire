@@ -1913,7 +1913,19 @@
         "next_check": "2026-12-04",
         "public_query": "Three Rivers Arts Festival 2027 Artist Market application January 31"
       },
-      "live_verification": "Production article, official ZAPP application link, news and Arts and Culture archives, RSS, and both sitemaps verified."
+      "live_verification": "Production article, official ZAPP application link, news and Arts and Culture archives, RSS, and both sitemaps verified.",
+      "public_search_baseline": {
+        "query": "Three Rivers Arts Festival 2027 Artist Market application January 31",
+        "checked_at": "2026-11-29 12:38:07 UTC",
+        "surface": "Google desktop Chrome, pws=0; footer confirms results are not personalized",
+        "footer_location": "16066, Cranberry Township, PA, from IP",
+        "wire_article_on_first_page": false,
+        "leading_relevant_sites": [
+          "Pittsburgh Cultural Trust Artist Market",
+          "ZAPP",
+          "Call for Artists listing"
+        ]
+      }
     }
   ],
   "preflight": {
@@ -2067,6 +2079,12 @@
           "query": "Sweetwater Hart Family Emerging Artist Scholarship December 6 Sewickley",
           "next_check": "2026-12-04",
           "capture": "Repeat the exact query in desktop Chrome with personalization disabled. Record the observed location, first-page visibility, organic position if shown, and leading local results."
+        },
+        {
+          "slug": "three-rivers-arts-festival-artist-market-2027-application",
+          "query": "Three Rivers Arts Festival 2027 Artist Market application January 31",
+          "next_check": "2026-12-04",
+          "capture": "Repeat in desktop Chrome with personalization disabled. Record first-page visibility, position if shown, leading results and observed location."
         }
       ]
     },
