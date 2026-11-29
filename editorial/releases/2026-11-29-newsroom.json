@@ -4205,15 +4205,25 @@
         "brave_direct_confirmed": false,
         "brave_status": "Verified live canonical HTML and main sitemap membership. Direct Brave receipts pending human verification.",
         "change": "November 28 and 29 published-release reconciliation."
+      },
+      {
+        "date": "2026-11-29",
+        "urls": [
+          "https://www.thepittsburghwire.com/news/carnegie-station-prt-public-meeting-december-1-2026",
+          "https://www.thepittsburghwire.com/news/pittsburgh-prt-bus-line-refresh-2027"
+        ],
+        "indexnow_http_status": 200,
+        "brave_direct_confirmed": false,
+        "brave_status": "Canonical URLs confirmed in live sitemap. Brave submission pending human verification."
       }
     ],
     "reconciliation": {
-      "checked_at": "2026-11-29 16:32:11 UTC",
-      "indexnow_accepted_canonical_urls": 164,
+      "checked_at": "2026-11-29 16:33:41 UTC",
+      "indexnow_accepted_canonical_urls": 166,
       "brave_canonical_urls_with_direct_receipt": 17,
-      "brave_urls_without_any_direct_receipt": 147,
-      "brave_urls_awaiting_direct_receipt_including_revisions": 155,
-      "live_main_sitemap_urls": 163,
+      "brave_urls_without_any_direct_receipt": 149,
+      "brave_urls_awaiting_direct_receipt_including_revisions": 157,
+      "live_main_sitemap_urls": 165,
       "live_parks_sitemap_only_urls": [
         "https://www.thepittsburghwire.com/parks/"
       ],
@@ -4396,6 +4406,20 @@
         "commit": "76d53d7ff602d3ae096bfa574665e9bd1e3c8abd",
         "status": "live_verified_editorial_review",
         "scope": "Checked organizer market hours and vendor dates, KidsPlay and Santa activities, transit, skating and family itinerary options."
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/news/carnegie-station-prt-public-meeting-december-1-2026",
+        "visible_main_words": 2213,
+        "commit": "4d508dec0ec9e78231a3172fb904642c11536c2b",
+        "status": "live_verified_editorial_review",
+        "scope": "Verified attendance, design and access. Corrected earlier misattribution of construction start and checked the agency's project record."
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/news/pittsburgh-prt-bus-line-refresh-2027",
+        "visible_main_words": 2469,
+        "commit": "e1956c8ab71131201a40936acec377e301b8aa4c",
+        "status": "live_verified_editorial_review",
+        "scope": "Verified approved plan, expected timing, route examples, accessibility, effective-date checks and official rider tools."
       }
     ],
     "historical_release_sample": {
@@ -4473,11 +4497,11 @@
       }
     ],
     "current_snapshot": {
-      "checked_at": "2026-11-29 16:30:37 UTC",
+      "checked_at": "2026-11-29 16:33:41 UTC",
       "unique_urls_measured": 306,
-      "below_minimum": 284,
+      "below_minimum": 282,
       "pass_word_count_only": 0,
-      "live_verified_after_editorial_review_or_expansion": 22,
+      "live_verified_after_editorial_review_or_expansion": 24,
       "neighborhood_overview_words": {
         "north-side": 2126,
         "regent-square": 2053,
