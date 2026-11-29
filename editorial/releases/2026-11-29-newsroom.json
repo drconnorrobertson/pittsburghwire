@@ -1603,6 +1603,24 @@
         "https://www.driftwoodoven.com/",
         "https://www.axios.com/local/pittsburgh/2026/11/24/pittsburgh-restaurant-openings-closings-2026"
       ]
+    },
+    {
+      "slug": "panama-exhibition-latin-american-cultural-center-pittsburgh-2027",
+      "status": "published_verified",
+      "follow_up_check_from": "2026-12-04",
+      "follow_up": "Recheck the December 6 free open house hours and gallery access information. After the open house, update the visitor guide to distinguish the past event from regular exhibition hours through June 27, 2027.",
+      "follow_up_sources": [
+        "https://lacc.lasaweb.org/events/holiday-open-house/",
+        "https://lacc.lasaweb.org/exhibitions/panama-crossroads-of-the-world/",
+        "https://lacc.lasaweb.org/visit/"
+      ],
+      "live_verification": "Production article, news archive, Arts and Culture archive, December events guide, RSS and both public sitemaps verified.",
+      "search_console": {
+        "status": "inspection pending",
+        "next_check": "2026-12-04",
+        "public_query": "Panama exhibition Latin American Cultural Center Pittsburgh",
+        "measurement": "Use direct Search Console URL Inspection and record observed desktop Google results with location and personalization settings."
+      }
     }
   ],
   "preflight": {
