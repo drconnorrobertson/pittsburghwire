@@ -345,6 +345,24 @@
         "refresh_after": "2026-12-07",
         "refresh_instruction": "Remove the December 6 North Park skate paragraph after the event and retitle the skating section for December 13. Keep the South Park listing through its own event date."
       }
+    },
+    {
+      "slug": "highmark-winter-glow-arts-landing-pittsburgh-2026",
+      "status": "published",
+      "release_commit": "ee31974bdf6c3cf037decf237b81efeab27bbcb1",
+      "follow_up_check_from": "2026-12-16",
+      "follow_up": "Recheck the Cultural Trust’s winter display and holiday concession hours before the holiday weekends.",
+      "follow_up_sources": [
+        "https://trustarts.org/exhibit/32784-2026/highmark-winter-glow"
+      ],
+      "indexing_preflight": {
+        "canonical_url": "https://www.thepittsburghwire.com/news/highmark-winter-glow-arts-landing-pittsburgh-2026"
+      },
+      "search_console": {
+        "status": "inspection pending",
+        "next_check": "2026-12-02",
+        "public_query": "Highmark Winter Glow Arts Landing Pittsburgh"
+      }
     }
   ],
   "preflight": {
