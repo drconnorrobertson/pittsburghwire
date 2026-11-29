@@ -131,6 +131,24 @@
         "source": "https://www.thepittsburghwire.com/neighborhoods/downtown/",
         "checked_at_utc": "2026-11-29 05:03:28 UTC",
         "status": "Live link verified"
+      },
+      "public_search_follow_up": {
+        "checked_at_utc": "2026-11-29 05:54:22 UTC",
+        "query": "Pittsburgh Market Square holiday market December 2026",
+        "surface": "Google desktop Web results, pws=0",
+        "footer_location": "16066, Cranberry Township, PA",
+        "prior_observation": "Absent from the observed first page on November 28.",
+        "wire_web_result_position": 3,
+        "observed_above": [
+          "VisitPittsburgh",
+          "Pittsburgh Downtown Partnership"
+        ],
+        "observed_below": [
+          "QBurgh",
+          "NEXTpittsburgh",
+          "Pittsburgh Everything"
+        ],
+        "scope": "Single repeat observation; no traffic or attribution claim."
       }
     },
     {
