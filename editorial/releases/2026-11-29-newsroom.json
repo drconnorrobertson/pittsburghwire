@@ -573,6 +573,16 @@
         "checked_at": "2026-11-29 07:05:11 UTC",
         "summary": "Both December 12 walk-in pickup locations and 10–11:30 a.m. hours match the Food Bank’s current calendar and the live Wire article."
       }
+    },
+    {
+      "section": "neighborhoods",
+      "slug": "north-side",
+      "status": "published",
+      "service_guide": {
+        "url": "https://www.thepittsburghwire.com/neighborhoods/north-side/",
+        "refresh_after": "2026-12-13",
+        "refresh_instruction": "Remove the December 12 King PreK–8 pickup as a current recommendation and keep the evergreen pantry and food assistance link."
+      }
     }
   ],
   "preflight": {
