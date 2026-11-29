@@ -1743,9 +1743,9 @@
     },
     {
       "slug": "sweetwater-hart-family-emerging-artist-scholarship-2026",
-      "status": "reporting_pending",
-      "follow_up_check_from": "2026-11-30",
-      "follow_up": "Verify the current Hart Family scholarship application with Sweetwater. Confirm the December 6 date, applicant age or grade, award details and a working public submission route before publishing a deadline guide. The separate general class scholarship has different terms.",
+      "status": "published_pending_verification",
+      "follow_up_check_from": "2026-12-04",
+      "follow_up": "Verify the form is still accepting applications and check whether Sweetwater clarified the reference count or exact cutoff time. Check for closure or extension after December 6.",
       "follow_up_sources": [
         "https://sweetwaterartcenter.org/oliver-family-endowment/",
         "https://www.pittsburghartscouncil.org/blog/artistic-jobs-and-opportunities-roundup-november-2026",
@@ -1753,7 +1753,13 @@
       ],
       "source_check": {
         "date": "2026-11-29",
-        "summary": "Sweetwater confirms the named scholarship. The Arts Council lists December 6 for high school students. Its linked form returned HTTP 401 on direct fetch, so public access and cycle-specific terms are unverified."
+        "summary": "Sweetwater’s form opened in signed-in Chrome and confirmed two $500 grants, a Sunday December 6 deadline, portfolio and personal statement requirements, and an in-person interview for finalists. The reference count conflicts within the form. Exact cutoff time is unspecified."
+      },
+      "url": "https://www.thepittsburghwire.com/news/sweetwater-hart-family-emerging-artist-scholarship-2026",
+      "search_console": {
+        "status": "inspection pending",
+        "next_check": "2026-12-04",
+        "public_query": "Sweetwater Hart Family Emerging Artist Scholarship December 6 Sewickley"
       }
     },
     {
