@@ -623,6 +623,15 @@
       "status": "Success",
       "discovered_pages": 4267,
       "live_urls": 4277
+    },
+    "news_sitemap_resubmission": {
+      "checked_at": "2026-11-29 06:43:12 UTC",
+      "submitted": "2026-11-29",
+      "last_read": "2026-11-29",
+      "status": "Success",
+      "discovered_pages": 83,
+      "previous_discovered_pages": 18,
+      "live_urls_at_previous_check": 83
     }
   },
   "parks_sitemap_submission": {
