@@ -49,7 +49,7 @@ NEWS_BEATS = {
     "parks": (
         "Parks and Trails", "Pittsburgh Parks and Trails News",
         "Follow Pittsburgh-area park improvements, playgrounds, trails, accessibility projects, and volunteer opportunities.",
-        re.compile(r"(?:^|-)(?:frick-environmental-center|park-(?:renovation|pathway|improvements)|baxter-park|fort-pitt-park|wabash-park|trolley-trail|pruning-workshop)(?:-|$)"),
+        re.compile(r"(?:^|-)(?:frick-environmental-center|park-(?:renovation|pathway|improvements)|baxter-park|fort-pitt-park|wabash-park|trolley-trail|pruning-workshop|leslie-park|mckinley-park|north-park-(?:holiday|latodami)|north-south-park-holiday-skating|heritage-trail|millvale-trail|gardens-park-spaces)(?:-|$)"),
     ),
     "transit": (
         "Transit and Roads", "Pittsburgh Transit and Transportation News",
