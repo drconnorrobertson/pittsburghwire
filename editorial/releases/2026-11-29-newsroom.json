@@ -1268,6 +1268,23 @@
       "delivery_update": {
         "commit": "b2dd7950aadeda63f3202dc3a02244dc487f3411",
         "status": "published_verified"
+      },
+      "public_search_baseline": {
+        "query": "free Christmas Day meal Pittsburgh 2026",
+        "checked_at": "2026-11-29 09:24:19 UTC",
+        "wire_article_on_first_page": false,
+        "footer_location": "16066, Cranberry Township, PA, from IP",
+        "first_page_sources": [
+          "University of Pittsburgh",
+          "NurturePA",
+          "Pittsburgh City Paper"
+        ],
+        "settings": "Desktop Google All with pws=0; footer confirmed no personalization."
+      },
+      "resident_faq_link": {
+        "status": "published_verified",
+        "url": "https://www.thepittsburghwire.com/guides/pittsburgh-resident-faq/#food",
+        "commit": "67382e8c44e897a117b8b17abe25496246b4b48c"
       }
     }
   ],
@@ -1344,6 +1361,12 @@
           "query": "Lev Kitchen Pittsburgh East Liberty hours",
           "next_check": "2026-12-06",
           "capture": "Repeat the exact search with personalization disabled. Record the displayed location, whether the Wire appears on the first page, and the leading official and local results."
+        },
+        {
+          "slug": "christmas-day-at-pitt-free-meal-volunteer-2026",
+          "query": "free Christmas Day meal Pittsburgh 2026",
+          "next_check": "2026-12-06",
+          "capture": "Repeat the exact Google desktop query with pws=0 and record first-page Web rank or absence, displayed location, and leading local sources."
         }
       ]
     }
