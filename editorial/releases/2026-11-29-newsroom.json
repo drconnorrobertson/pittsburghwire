@@ -1553,8 +1553,13 @@
       "follow_up": "Verify the selected orchard site, any planting or opening schedule, and how residents can take part. The city lists Giving Grove as active, and earlier Shade Tree Commission minutes record that soil conditions could require a site change.",
       "follow_up_sources": [
         "https://engage.pittsburghpa.gov/park-playground-improvements",
-        "https://www.pittsburghpa.gov/files/assets/city/v/1/bac/documents/stc/stc-meeting-minutes-august-20251758217033891.pdf"
-      ]
+        "https://www.pittsburghpa.gov/files/assets/city/v/1/bac/documents/stc/stc-meeting-minutes-august-20251758217033891.pdf",
+        "https://www.treepittsburgh.org/programs/giving-grove/"
+      ],
+      "source_check": {
+        "date": "2026-11-29",
+        "summary": "Tree Pittsburgh confirms it operates the local Giving Grove affiliate and publishes a program contact. Its program page does not confirm this orchard’s address or planting date. Keep the site and participation checks open."
+      }
     }
   ],
   "preflight": {
