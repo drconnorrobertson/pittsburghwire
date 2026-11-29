@@ -2656,6 +2656,31 @@
         "guides": 2,
         "news": 0
       }
+    },
+    "discovered_not_indexed_sample": {
+      "checked_at_utc": "2026-11-29 12:05:24 UTC",
+      "scope": "First 10 URL examples as displayed in the all-known Discovered - currently not indexed Search Console issue. Last crawl was N/A for each.",
+      "sample_paths": [
+        "/directory/accutrex-products/",
+        "/directory/advanced-basement-solutions/",
+        "/directory/ae-works/",
+        "/directory/aethon/",
+        "/directory/allegheny-records/",
+        "/directory/amplified-business/",
+        "/directory/apothika-day-spa-south-side/",
+        "/directory/ati-restoration/",
+        "/directory/attic-record-store/",
+        "/directory/baierl-toyota/"
+      ],
+      "current_direct_200": 10,
+      "self_canonical": 10,
+      "listed_in_live_sitemaps": 10,
+      "noindex_detected": 0,
+      "distribution": {
+        "directory": 10,
+        "guides": 0,
+        "news": 0
+      }
     }
   }
 }
