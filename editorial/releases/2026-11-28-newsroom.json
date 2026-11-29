@@ -1099,6 +1099,14 @@
       "missing_rss": 0,
       "missing_archive": 0,
       "news_duplicates": 0
+    },
+    "live_article_link_check": {
+      "checked_at": "2026-11-29 00:03:51 UTC",
+      "news_sitemap_articles": 50,
+      "distinct_same_site_body_link_destinations": 84,
+      "failed_http_destinations": 0,
+      "fragment_references": 11,
+      "missing_fragment_targets": 0
     }
   }
 }
