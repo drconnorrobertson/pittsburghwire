@@ -6016,7 +6016,8 @@
         "https://www.thepittsburghwire.com/news/west-north-avenue-hybrid-parking-pittsburgh-december-2026",
         "https://www.thepittsburghwire.com/news/westmoreland-museum-mlk-day-open-house-january-2027"
       ],
-      "scope": "The queue follows the latest recorded follow-up submission status per canonical. Some pages have a direct receipt for an earlier version. All queued URLs have live sitemap coverage."
+      "scope": "The queue follows the latest recorded follow-up submission status per canonical. Some pages have a direct receipt for an earlier version. All queued URLs have live sitemap coverage.",
+      "queue_verified_against_receipts": true
     },
     "next_run_source_coverage": {
       "assignments_with_official_source_links": 21,
@@ -6032,6 +6033,7 @@
           "https://engage.rideprt.org/carnegie"
         ]
       }
-    }
+    },
+    "closeout_reconciled_at": "2026-11-29 18:42:08 UTC"
   }
 }
