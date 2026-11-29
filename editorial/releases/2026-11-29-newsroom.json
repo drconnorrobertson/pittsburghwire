@@ -1701,6 +1701,18 @@
         "status": "inspection pending",
         "next_check": "2026-12-04",
         "public_query": "Millvale Music Festival 2027 applications deadlines"
+      },
+      "public_search_baseline": {
+        "query": "Millvale Music Festival 2027 applications deadlines",
+        "checked_at": "2026-11-29 11:54:31 UTC",
+        "surface": "Google desktop Chrome, pws=0; nonpersonalized",
+        "footer_location": "16066, Cranberry Township, PA, from IP",
+        "wire_article_on_first_page": false,
+        "leading_relevant_sites": [
+          "Millvale Music Festival submissions",
+          "Millvale Music Festival homepage and FAQ",
+          "Festival social posts"
+        ]
       }
     }
   ],
@@ -1827,6 +1839,11 @@
         {
           "slug": "panama-exhibition-latin-american-cultural-center-pittsburgh-2027",
           "query": "Panama exhibition Latin American Cultural Center Pittsburgh",
+          "next_check": "2026-12-04"
+        },
+        {
+          "slug": "millvale-music-festival-2027-applications-deadlines",
+          "query": "Millvale Music Festival 2027 applications deadlines",
           "next_check": "2026-12-04"
         }
       ]
