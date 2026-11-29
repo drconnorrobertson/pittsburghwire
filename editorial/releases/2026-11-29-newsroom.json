@@ -2302,6 +2302,12 @@
           "Lewis Park mural solicitation",
           "Pittsburgh Glass Corner exhibition proposal"
         ]
+      },
+      "new_hazlett_update": {
+        "status": "published_verified",
+        "commit": "728a612ed208dfa8e54ab03acd922bc21bbb9d41",
+        "source": "https://www.newhazletttheater.org/apply-for-csa",
+        "deadline": "2026-12-31T23:59:00-05:00"
       }
     },
     {
@@ -3842,6 +3848,15 @@
         "date": "2026-11-29",
         "urls": [
           "https://www.thepittsburghwire.com/news/pittsburgh-library-digital-reading-audiobooks"
+        ],
+        "indexnow_http_status": 200,
+        "brave_direct_confirmed": false,
+        "brave_status": "Pending human verification."
+      },
+      {
+        "date": "2026-11-29",
+        "urls": [
+          "https://www.thepittsburghwire.com/news/pittsburgh-december-2026-artist-application-deadlines"
         ],
         "indexnow_http_status": 200,
         "brave_direct_confirmed": false,
