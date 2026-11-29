@@ -1299,9 +1299,12 @@
       "follow_up_check_from": "2026-12-05",
       "follow_up": "Review the CitiParks schedule ahead of the first winter market and update any timing or access changes.",
       "search_console": {
-        "status": "inspection pending",
+        "status": "URL unknown to Google",
         "next_check": "2026-12-02",
-        "public_query": "Squirrel Hill Farmers Market December 2026 hours"
+        "public_query": "Squirrel Hill Farmers Market December 2026 hours",
+        "checked_at_utc": "2026-11-29 09:36:20 UTC",
+        "indexing_request": "Daily quota exceeded; request not accepted",
+        "referring_sitemaps_detected": false
       }
     }
   ],
