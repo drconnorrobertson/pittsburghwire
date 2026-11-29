@@ -140,5 +140,5 @@ html = home.read_text(encoding="utf-8")
 anchor = '<!-- buyer-intent-release:start -->'
 if f'href="{HELP}"' not in html:
     assert anchor in html, "Homepage content insertion point missing"
-    block = f'<section class="section" aria-labelledby="resident-help"><div class="wrap container prose"><h2 id="resident-help">Everyday Pittsburgh questions</h2><p>{link(HELP, "Resident FAQ")} · {link(REQUEST, "Report a city issue")} · {link(TRASH, "Find trash and recycling days")} · {link(SNOW, "Check snow plow routes")}</p></div></section>\n'
+    block = f'<section class="section" aria-labelledby="resident-help"><div class="wrap container prose"><h2 id="resident-help">Everyday Pittsburgh questions</h2><p>{link(HELP, "Resident FAQ")} · {link(REQUEST, "Report a city issue")} · {link(TRASH, "Find trash and recycling days")} · {link(SNOW, "Check snow plow routes")} · {link(RENT, "Find rental assistance")} · {link(HELP + "#water-bill", "Get help with a water bill")}</p></div></section>\n'
     home.write_text(html.replace(anchor, block + anchor, 1), encoding="utf-8")
