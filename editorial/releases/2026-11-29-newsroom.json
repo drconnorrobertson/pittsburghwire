@@ -4449,10 +4449,20 @@
         "indexnow_http_status": 200,
         "brave_direct_confirmed": false,
         "brave_status": "Canonical URLs confirmed in live sitemap. Brave submission pending human verification."
+      },
+      {
+        "date": "2026-11-29",
+        "urls": [
+          "https://www.thepittsburghwire.com/news/frick-environmental-center-accessibility-upgrades-pittsburgh",
+          "https://www.thepittsburghwire.com/news/fort-pitt-park-garfield-500000-rehabilitation-grant"
+        ],
+        "indexnow_http_status": 200,
+        "brave_direct_confirmed": false,
+        "brave_status": "Canonical URLs confirmed in live sitemap. Brave submission pending human verification."
       }
     ],
     "reconciliation": {
-      "checked_at": "2026-11-29 17:39:49 UTC",
+      "checked_at": "2026-11-29 17:42:39 UTC",
       "indexnow_accepted_canonical_urls": 180,
       "brave_canonical_urls_with_direct_receipt": 17,
       "brave_urls_without_any_direct_receipt": 163,
@@ -4934,6 +4944,20 @@
         "commit": "74fd6e2cba9c9657ebce22de39eccede1f5c3147",
         "status": "live_verified_editorial_review",
         "scope": "Verified preferred concept, community survey results and separately labeled proposed timing."
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/news/frick-environmental-center-accessibility-upgrades-pittsburgh",
+        "visible_main_words": 2297,
+        "commit": "424b4f23838c6464676e2074766c32859f673a56",
+        "status": "live_verified_editorial_review",
+        "scope": "Verified current open sensory trail and discovery space and distinguished the schematic campus accessibility project."
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/news/fort-pitt-park-garfield-500000-rehabilitation-grant",
+        "visible_main_words": 2135,
+        "commit": "ae25e9bc450ff828d08524646c6b72bc607a7a39",
+        "status": "live_verified_editorial_review",
+        "scope": "Verified grant award, city authorization and distinct planning, zoning and playground records."
       }
     ],
     "historical_release_sample": {
@@ -5011,11 +5035,11 @@
       }
     ],
     "current_snapshot": {
-      "checked_at": "2026-11-29 17:39:49 UTC",
+      "checked_at": "2026-11-29 17:42:39 UTC",
       "unique_urls_measured": 306,
-      "below_minimum": 243,
+      "below_minimum": 241,
       "pass_word_count_only": 0,
-      "live_verified_after_editorial_review_or_expansion": 63,
+      "live_verified_after_editorial_review_or_expansion": 65,
       "neighborhood_overview_words": {
         "north-side": 2126,
         "regent-square": 2053,
