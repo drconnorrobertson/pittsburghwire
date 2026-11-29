@@ -473,5 +473,15 @@
       }
     ],
     "city_checks_pending": "City-hosted notice and schedule could not be retrieved in the source check. The earlier shared Legistar meeting URL now redirects without meeting details. Confirm both hearings in the current City Council calendar before reaffirming either cutoff."
+  },
+  "live_news_distribution_audit": {
+    "checked_at": "2026-11-29 06:27:18 UTC",
+    "news_sitemap_urls": 82,
+    "also_in_main_sitemap": 82,
+    "also_in_rss": 82,
+    "also_in_news_archive": 82,
+    "total_rss_urls": 84,
+    "total_archive_story_urls": 619,
+    "http_200_self_canonical_and_without_meta_noindex": 82
   }
 }
