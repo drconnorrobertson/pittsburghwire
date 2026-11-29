@@ -965,6 +965,19 @@
         "https://getinvolved.pittsburghpa.gov/gingerbread-house-competition"
       ],
       "live_verification": "Public guide displayed the new December 8 menorah lighting section."
+    },
+    {
+      "slug": "tree-pittsburgh-squirrel-hill-pruning-workshop-december-12-2026",
+      "status": "published_verified",
+      "commit": "618a5c44546d822bf53ba86e4a400f10978275c1",
+      "change": "Added the organizer’s direct signup form and advised readers to confirm the meeting point and availability.",
+      "live_verification": "Public article links to the direct registration URL. The registration URL returned 200 and showed the matching event name.",
+      "follow_up_check_from": "2026-12-10",
+      "follow_up": "Recheck workshop date and signup status. Publish a meeting point only if the organizer lists it publicly.",
+      "follow_up_sources": [
+        "https://www.treepittsburgh.org/events/pruning-workshop-in-squirrel-hill/",
+        "https://www.mobilize.us/treepittsburgh/event/1081448/"
+      ]
     }
   ],
   "preflight": {
@@ -1357,5 +1370,13 @@
       ]
     },
     "follow_up": "Repeat with settled Search Console data to measure whether impressions and clicks persist. The 28-day and 24-hour windows are different lengths and the early sample is provisional."
+  },
+  "carnegie_meeting_registration_recheck": {
+    "checked_at": "2026-11-29 08:36:36 UTC",
+    "result": "PRT's announcement still lists December 1 at 6 p.m. on Teams. The linked Engage PRT project page still showed no meeting registration text. Existing coverage already provides the PRT customer service fallback.",
+    "sources": [
+      "https://rideprt.org/newsroom/news-releases/carnegie-station-improvements-public-meeting/",
+      "https://engage.rideprt.org/carnegie"
+    ]
   }
 }
