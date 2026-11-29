@@ -4351,10 +4351,20 @@
         "indexnow_http_status": 200,
         "brave_direct_confirmed": false,
         "brave_status": "Canonical URLs confirmed in live sitemap. Brave submission pending human verification."
+      },
+      {
+        "date": "2026-11-29",
+        "urls": [
+          "https://www.thepittsburghwire.com/news/pittsburgh-water-88-percent-lead-line-replacement-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-water-bill-help-debt-forgiveness"
+        ],
+        "indexnow_http_status": 200,
+        "brave_direct_confirmed": false,
+        "brave_status": "Canonical URLs confirmed in live sitemap. Brave submission pending human verification."
       }
     ],
     "reconciliation": {
-      "checked_at": "2026-11-29 17:13:18 UTC",
+      "checked_at": "2026-11-29 17:15:50 UTC",
       "indexnow_accepted_canonical_urls": 180,
       "brave_canonical_urls_with_direct_receipt": 17,
       "brave_urls_without_any_direct_receipt": 163,
@@ -4710,6 +4720,20 @@
         "commit": "29fdde6acedd1a855b3cc06ca9a39c84c140a100",
         "status": "live_verified_editorial_review",
         "scope": "Verified county volunteer logistics, training, weather backup and results sources. Preserved official email fallback while signup embed is unverified."
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/news/pittsburgh-water-88-percent-lead-line-replacement-2027",
+        "visible_main_words": 2374,
+        "commit": "8a8e61ca50f0b8bb6a14333f8c6052a8cc63714f",
+        "status": "live_verified_editorial_review",
+        "scope": "Verified new outage lookup, notifications and emergency dispatch section."
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/news/pittsburgh-water-bill-help-debt-forgiveness",
+        "visible_main_words": 2110,
+        "commit": "31b0a677be98b0063686f045c743e3ea14bc2ee4",
+        "status": "live_verified_editorial_review",
+        "scope": "Verified forgiveness, discounts, hardship, shutoff protections and leak credit program details."
       }
     ],
     "historical_release_sample": {
@@ -4787,11 +4811,11 @@
       }
     ],
     "current_snapshot": {
-      "checked_at": "2026-11-29 17:13:18 UTC",
+      "checked_at": "2026-11-29 17:15:50 UTC",
       "unique_urls_measured": 306,
-      "below_minimum": 260,
+      "below_minimum": 259,
       "pass_word_count_only": 0,
-      "live_verified_after_editorial_review_or_expansion": 46,
+      "live_verified_after_editorial_review_or_expansion": 47,
       "neighborhood_overview_words": {
         "north-side": 2126,
         "regent-square": 2053,
