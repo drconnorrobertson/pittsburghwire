@@ -770,6 +770,12 @@
         "verified_on": "2026-11-29",
         "commit": "f59cbd3865eee1f99b08d071275c9f87864ed9bf",
         "details": "Live guide includes child admission rules, estimated finish times for the late shows, and the Trust’s accommodation contact and advance-notice guidance."
+      },
+      "zoo_event_year_correction": {
+        "status": "published_verified",
+        "commit": "6461907a9a1fcb0e657c7301f48d15e8d266e909",
+        "summary": "Zoo calendar lists December 31 at 9:30 a.m. to 1 p.m.; the linked detail is for 2025, so the 2026 program and event admission are unverified.",
+        "source": "https://www.pittsburghzoo.org/experiences/events/"
       }
     },
     {
@@ -3932,6 +3938,15 @@
         "indexnow_http_status": 200,
         "brave_direct_confirmed": false,
         "brave_status": "Pending human verification."
+      },
+      {
+        "date": "2026-11-29",
+        "urls": [
+          "https://www.thepittsburghwire.com/news/highmark-first-night-pittsburgh-new-years-eve-2027"
+        ],
+        "indexnow_http_status": 200,
+        "brave_direct_confirmed": false,
+        "brave_status": "Pending human verification."
       }
     ],
     "reconciliation": {
@@ -4005,5 +4020,15 @@
       "/news/free-things-to-do-pittsburgh-december-2026"
     ],
     "follow_up": "Verify the December link ages out at the first production build on or after January 1, 2027."
+  },
+  "main_content_length_audit": {
+    "status": "in_progress",
+    "scope": "87 canonical URLs reconciled from the November 29 newsroom submission ledger. Additional portfolio inventory and qualitative review remain open.",
+    "method": "Count text from the public HTML article body or main region excluding identified shared components. Inspect pages with no recognized measured region manually.",
+    "minimum_words": 2000,
+    "meets_count_only": 4,
+    "below_minimum": 81,
+    "main_region_review_required": 2,
+    "manual_quality_review": "pending"
   }
 }
