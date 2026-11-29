@@ -2264,6 +2264,12 @@
       "paths_checked": 10,
       "http_404": 10,
       "summary": "All ten explicitly listed paths returned HTTP 404 after following redirects. The earlier aggregate gives nine 404s across 31 examples and conflicts with the recorded path list. This check confirms the ten named paths only. Reconcile the full cohort before reporting its totals. Current sitemap has related Hazelwood Green and Lawrenceville coverage, but no verified equivalent for the four legacy article URLs."
+    },
+    "legacy_story_history": {
+      "date": "2026-11-29",
+      "story_urls_checked": 4,
+      "repository_paths_checked": 8,
+      "result": "The default-branch GitHub commit history returned no commits for either the directory index or flat HTML form of any of the four legacy story paths. Exact slug searches sampled on the current default branch found references in the audit ledger only. The original story text and equivalent destinations remain unverified."
     }
   }
 }
