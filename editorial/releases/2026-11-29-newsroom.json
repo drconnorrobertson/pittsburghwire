@@ -1895,9 +1895,9 @@
     },
     {
       "slug": "three-rivers-arts-festival-artist-market-2027-application",
-      "status": "reporting_pending",
-      "follow_up_check_from": "2026-11-29",
-      "follow_up": "Publish a vendor application guide using the Cultural Trust’s official Artist Market and ZAPP links. Explain application versus booth costs and verify current emerging-artist scholarship terms before describing them. Cross-link the separate 820 Gallery exhibition guide when published.",
+      "status": "published_pending_verification",
+      "follow_up_check_from": "2027-01-26",
+      "follow_up": "Before January 31, check the official ZAPP entry deadline and emerging artist scholarship instructions. After the cutoff, verify closure or extension.",
       "follow_up_sources": [
         "https://traf.trustarts.org/traf_home/artists/artist-market-info",
         "https://www.zapplication.org/event-info.php?ID=14940",
@@ -1906,6 +1906,12 @@
       "source_check": {
         "date": "2026-11-29",
         "summary": "The Pittsburgh Cultural Trust confirms that Artist Market applications are open through January 31, with a $35 per-medium application fee, and links the live 2027 ZAPP listing. Its official Emerging Artist Scholarship page names EA2027 and a 150-mile limit. This vendor application is separate from the gallery exhibition."
+      },
+      "url": "https://www.thepittsburghwire.com/news/three-rivers-arts-festival-artist-market-2027-application",
+      "search_console": {
+        "status": "inspection pending",
+        "next_check": "2026-12-04",
+        "public_query": "Three Rivers Arts Festival 2027 Artist Market application January 31"
       }
     }
   ],

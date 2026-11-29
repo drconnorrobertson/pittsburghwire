@@ -54,7 +54,7 @@ NEWS_BEATS = {
     "arts-culture": (
         "Arts and Culture", "Pittsburgh Arts and Culture News",
         "Follow Pittsburgh’s public art projects, calls for artists, exhibitions, performances, and festivals. Find local artists and ways to take part.",
-        re.compile(r"(?:^|-)(?:arts-landing|fourth-river|first-night-pittsburgh|panama-exhibition-latin-american-cultural-center|new-hazlett-theater-community-supported-art|millvale-music-festival|nafasi-on-centre|sweetwater-hart-family|sharpsburg-borough-bicentennial|handmade-arcade|courthouse-holiday-concerts|children[s]?-(?:museum|theater)|folk-festival|movie-theaters|museums-rainy-day|kamin-science-center|music-lessons|record-shops|rad-pass|cultural-district|concert-venue|arts-showcase|art-showcase|i-voted-sticker-contest|public-art|percent-for-art|festival-of-trees|carnegie-celebrates-the-season|arts-2026|monster-pumpkins-festival|holiday-market)(?:-|$)"),
+        re.compile(r"(?:^|-)(?:arts-landing|fourth-river|first-night-pittsburgh|panama-exhibition-latin-american-cultural-center|new-hazlett-theater-community-supported-art|millvale-music-festival|nafasi-on-centre|sweetwater-hart-family|three-rivers-arts-festival|sharpsburg-borough-bicentennial|handmade-arcade|courthouse-holiday-concerts|children[s]?-(?:museum|theater)|folk-festival|movie-theaters|museums-rainy-day|kamin-science-center|music-lessons|record-shops|rad-pass|cultural-district|concert-venue|arts-showcase|art-showcase|i-voted-sticker-contest|public-art|percent-for-art|festival-of-trees|carnegie-celebrates-the-season|arts-2026|monster-pumpkins-festival|holiday-market)(?:-|$)"),
     ),
     "parks": (
         "Parks and Trails", "Pittsburgh Parks and Trails News",
