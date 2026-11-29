@@ -471,7 +471,12 @@ def build_news_index(repo, articles):
     return path
 
 
-def build_category_pages(repo, articles):
+def build_category_pages(repo, articles, today=None):
+    today = today or datetime.now(ZoneInfo("America/New_York")).date()
+    grant_label = ("Check the December 4 Active Allegheny grant deadline"
+                   if today <= date(2026, 12, 4) else "Read about the 2026 Active Allegheny grant round")
+    magnet_label = ("Check the January 8 magnet school application deadline"
+                    if today <= date(2027, 1, 8) else "Read about the 2027–28 magnet application round")
     made = []
     sections = [
         (label, slug, CATEGORY_SEARCH_TITLE[label], CATEGORY_BLURB[label],
@@ -485,31 +490,31 @@ def build_category_pages(repo, articles):
     for label, slug, title, blurb, subset in sections:
         reader_resources = ""
         if slug == "government":
-            reader_resources = """
+            reader_resources = f"""
     <section aria-labelledby="government-resources">
       <h2 id="government-resources">Get involved and find local help</h2>
       <ul>
         <li><a href="/guides/watch-pittsburgh-city-council-meetings#public-comment">Speak at a City Council hearing or send written comments</a></li>
-        <li><a href="/news/active-allegheny-walking-biking-grant-december-4-2026">Check the December 4 deadline for walking and biking grants</a></li>
+        <li><a href="/news/active-allegheny-walking-biking-grant-december-4-2026">{grant_label}</a></li>
         <li><a href="/guides/pittsburgh-resident-faq/">Find Pittsburgh resident services and resources</a></li>
       </ul>
     </section>"""
         elif slug == "transit":
-            reader_resources = """
+            reader_resources = f"""
     <section aria-labelledby="transit-resources">
       <h2 id="transit-resources">Plan a trip or improve a local route</h2>
       <ul>
         <li><a href="/news/pittsburgh-airport-28x-bus-new-terminal">Ride the 28X bus to Pittsburgh International Airport</a></li>
         <li><a href="/guides/pittsburgh-snow-plow-map">Check Pittsburgh’s snow plow map</a></li>
-        <li><a href="/news/active-allegheny-walking-biking-grant-december-4-2026">Check the December 4 Active Allegheny grant deadline</a></li>
+        <li><a href="/news/active-allegheny-walking-biking-grant-december-4-2026">{grant_label}</a></li>
       </ul>
     </section>"""
         elif slug == "schools":
-            reader_resources = """
+            reader_resources = f"""
     <section aria-labelledby="school-resources">
       <h2 id="school-resources">Plan for the school year</h2>
       <ul>
-        <li><a href="/news/pittsburgh-public-schools-magnet-lottery-january-8-2027">Check the January 8 magnet school application deadline</a></li>
+        <li><a href="/news/pittsburgh-public-schools-magnet-lottery-january-8-2027">{magnet_label}</a></li>
         <li><a href="/guides/pittsburgh-resident-faq/#school-assignment">Find the assigned public school for an address</a></li>
         <li><a href="/guides/pittsburgh-resident-faq/#school-board">Find school board hearing and comment instructions</a></li>
         <li><a href="/news/pittsburgh-public-schools-winter-break-2026-2027">Check winter break and return dates</a></li>
