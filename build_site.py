@@ -528,6 +528,7 @@ def build_category_pages(repo, articles, today=None):
       <ul>
         <li><a href="/news/pittsburgh-snow-angels-sidewalk-help-2026-2027">Help a neighbor clear their sidewalk with Snow Angels</a></li>
         <li><a href="https://www.treepittsburgh.org/ways-to-support/volunteer/">Find tree care and nursery volunteer opportunities</a></li>
+        <li><a href="/contact">Send us a tip about a neighborhood project, volunteer opportunity, or community milestone</a></li>
       </ul>
     </section>"""
         body = f"""  <div class="breadcrumb">
