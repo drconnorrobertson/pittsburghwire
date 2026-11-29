@@ -2327,6 +2327,14 @@
       "live_news_sitemap_urls": 74,
       "feed_items": 76,
       "news_sitemap_urls_missing_from_feed": 0
+    },
+    "rollover_preflight": {
+      "checked_at_utc": "2026-11-29 05:05:52 UTC",
+      "live_news_sitemap_urls": 74,
+      "exact_main_sitemap_entries": 74,
+      "archive_links_found": 74,
+      "rss_links_found": 74,
+      "verification_limit": "Checked before the November 30 Eastern-date rollover. Verify retention in the main sitemap and archive again after that production build."
     }
   },
   "search_console_follow_up": {
