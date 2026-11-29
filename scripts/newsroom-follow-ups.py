@@ -75,10 +75,20 @@ def main():
     parser.add_argument("--ledger-stdin", action="store_true",
                         help="read one newsroom ledger JSON object from standard input")
     args = parser.parse_args()
-    ledgers = [json.load(sys.stdin)] if args.ledger_stdin else None
-    releases = args.releases
-    if releases is None and ledgers is None:
-        releases = Path(__file__).resolve().parents[1] / "editorial" / "releases"
+    releases = args.releases or Path(__file__).resolve().parents[1] / "editorial" / "releases"
+    ledgers = (
+        [json.load(sys.stdin)] if args.ledger_stdin else
+        [json.loads(path.read_text(encoding="utf-8")) for path in sorted(releases.glob("*-newsroom.json"))]
+    )
+    for ledger in sorted(ledgers, key=lambda item: item["date"], reverse=True):
+        standard = ledger.get("editorial_standard")
+        if standard and date.fromisoformat(ledger["date"]) <= args.as_of:
+            print("Editorial standard")
+            for field in ("scope", "focus", "selection"):
+                if standard.get(field):
+                    print(standard[field])
+            print()
+            break
     entries, benchmarks, deadlines, indexing_due = due_assignments(releases, args.as_of, ledgers=ledgers)
     for heading in ("Public participation", "Application", "Written comment"):
         upcoming = [item for item in deadlines if item[-1] == heading]
