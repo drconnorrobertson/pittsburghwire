@@ -1186,6 +1186,18 @@
         "next_check": "2026-12-06",
         "measurement": "Check whether Google recrawled after the November 29 dinner-hours and metadata changes. Keep the title and traffic comparison separate until a later crawl is recorded."
       }
+    },
+    {
+      "slug": "lev-kitchen-east-liberty-pittsburgh-menu-hours",
+      "status": "published_verified",
+      "commit": "a26240ee1a6b49b4a19eb7e5dfb2e2f9bc460b2c",
+      "live_verification": "Article, Business archive, RSS, main sitemap and news sitemap checked.",
+      "follow_up_check_from": "2026-12-06",
+      "follow_up": "Recheck the East Liberty location’s official hours and menu, and confirm that its search result points to the Pittsburgh location.",
+      "follow_up_sources": [
+        "https://www.levkitchen.com/",
+        "https://toast.app/r/lev-kitchen-pittsburgh-5804-penn-avenue/order"
+      ]
     }
   ],
   "preflight": {
