@@ -1676,10 +1676,12 @@
       ],
       "live_verification": "Article, news archive, RSS and both sitemaps verified.",
       "search_console": {
-        "status": "inspection pending",
+        "status": "unknown to Google",
         "next_check": "2026-12-03",
         "public_query": "Poketa Road closure Penn Hills December 2026 detour",
-        "measurement": "Use Google Search Console URL Inspection and exact-page Web metrics. In a desktop browser record the Wire’s placement and competing results for the saved query, with location and personalization settings."
+        "measurement": "Use Google Search Console URL Inspection and exact-page Web metrics. In a desktop browser record the Wire’s placement and competing results for the saved query, with location and personalization settings.",
+        "checked_at": "2026-11-29T04:23:38.551Z",
+        "referring_sitemaps_detected": false
       }
     },
     {
@@ -1708,10 +1710,12 @@
       ],
       "live_verification": "Article, news archive, RSS and both sitemaps verified.",
       "search_console": {
-        "status": "inspection pending",
+        "status": "unknown to Google",
         "next_check": "2026-12-03",
         "public_query": "North Park holiday laser show December 2026 tickets",
-        "measurement": "Check direct Search Console URL Inspection and exact-URL Web impressions and clicks before the event. In the browser record the first-page results, location and personalization settings."
+        "measurement": "Check direct Search Console URL Inspection and exact-URL Web impressions and clicks before the event. In the browser record the first-page results, location and personalization settings.",
+        "checked_at": "2026-11-29T04:23:38.551Z",
+        "referring_sitemaps_detected": false
       }
     },
     {
