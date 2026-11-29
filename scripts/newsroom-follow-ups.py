@@ -14,7 +14,7 @@ def due_assignments(releases, as_of, *, ledgers=None):
                    for path in sorted(releases.glob("*-newsroom.json")))
     by_story = {}
     benchmarks = {}
-    for ledger in ledgers:
+    for ledger in sorted(ledgers, key=lambda item: item["date"]):
         if date.fromisoformat(ledger["date"]) > as_of:
             continue
         search = ledger.get("preflight", {}).get("repeatable_search_benchmarks", {})
