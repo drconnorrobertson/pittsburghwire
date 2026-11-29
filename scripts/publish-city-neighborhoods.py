@@ -110,8 +110,10 @@ def reference(item, by_slug, city):
     if item["name"] == "Spring Garden":
         playground = link("/news/spring-garden-playground-improvements-pittsburgh", "Spring Garden Playground plans")
         reporting += f"<p>See the {playground} for proposed equipment, safety surfacing, and access improvements.</p>"
+    if item["name"] == "Garfield":
+        reporting += '<p>Artists working along Penn Avenue can find Pittsburgh Glass Corner’s rolling exhibition call in our <a href="/news/pittsburgh-december-2026-artist-application-deadlines#glass-corner-proposals">artist application roundup</a>. It covers the proposal materials, gallery rental rates and submission link.</p>'
     if item["name"] == "Greenfield":
-        reporting += '<p><a href="https://www.pittsburghpa.gov/Recreation-Events/CitiParks/Recreation-Centers/Magee-Recreation-Center">Magee Recreation Center’s December programs</a> include Handmade Holidays on Tuesdays, December 1–22, from 6 to 7 p.m., and winter break camp December 28–31 from 9 a.m. to 3 p.m. Both are for ages 7–12 at 745 Greenfield Avenue. Call <a href="tel:+14124226546">412-422-6546</a> to confirm registration, availability and any fee. See the <a href="/news/pittsburgh-winter-break-camps-december-2026">winter break camp comparison</a> for Magee and two other Pittsburgh options.</p>'
+        reporting += '<p><a href="https://www.pittsburghpa.gov/Recreation-Events/CitiParks/Recreation-Centers/Magee-Recreation-Center">Magee Recreation Center’s December programs</a> include Handmade Holidays on Tuesdays, December 1–22, from 6 to 7 p.m., and winter break camp December 28–31 from 9 a.m. to 3 p.m. Both are for ages 7–12 at 745 Greenfield Avenue. Call <a href="tel:+14124226546">412-422-6546</a> to confirm registration, availability and any fee. See the <a href="/news/pittsburgh-winter-break-camps-december-2026">winter break camp comparison</a> for Magee and four other Pittsburgh-area options.</p>'
         winter_break = link("/news/pittsburgh-public-schools-winter-break-2026-2027", "school winter break guide")
         reporting += f"<p>See the {winter_break} for Magee Recreation Center’s December 2026 camp dates and city recreation options.</p>"
     if item["name"] == "Polish Hill":
