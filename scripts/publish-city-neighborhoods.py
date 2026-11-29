@@ -195,6 +195,8 @@ def reference(item, by_slug, city):
         hearing = link("/news/pittsburgh-zoning-hearing-strip-district-2801-liberty-december-2026", zoning_case)
         reporting += f"<p>See the December 10 zoning hearing coverage for the {hearing}.</p>"
     if item["name"] in {"Homewood North", "Homewood South", "Homewood West"}:
+        advising = link("/news/homewood-entrepreneur-fridays-free-small-business-consulting", "free small-business advising in Homewood")
+        reporting += f"<p>Starting or growing a business? See how to book {advising} through Pitt’s Community Engagement Center.</p>"
         school = link(
             "/news/pittsburgh-public-schools-future-ready-faison-november-30",
             "Faison and Lincoln school transition coverage",
