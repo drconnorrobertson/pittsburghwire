@@ -646,13 +646,19 @@
     },
     {
       "slug": "main-streets-allegheny-technical-assistance-16-communities-2026",
-      "status": "published",
+      "status": "published_verified",
       "follow_up": "Check Carnegie, Crafton, Homestead and Swissvale for published scope, surveys or meetings and later draft action plans. For technical assistance recipients, verify individual scopes with municipal records.",
       "follow_up_sources": [
         "https://www.alleghenycounty.us/Projects-and-Initiatives/Economic-Development/Businesses/Main-Streets-Allegheny",
-        "https://www.mainstreetsallegheny.com/tap"
+        "https://www.mainstreetsallegheny.com/tap",
+        "https://www.alleghenycounty.us/files/assets/county/v/1/government/economic-development/documents/business-development/main-streets-allegheny/2026-msa-technical-assistance-program-awardees.pdf",
+        "https://carnegieborough.com/government/agendas-minutes/",
+        "https://www.craftonborough.gov/agendasandminutes",
+        "https://homesteadborough.com/government/mayor-council/agendas-minutes/",
+        "https://www.swissvaleborough.com/AgendaCenter"
       ],
-      "follow_up_check_from": "2026-12-07"
+      "follow_up_check_from": "2026-12-07",
+      "live_verification": "Live article links to the county awardee PDF and the separate Open for Business eligibility and application page."
     },
     {
       "slug": "allegheny-county-courthouse-holiday-concerts-pittsburgh-2026",
