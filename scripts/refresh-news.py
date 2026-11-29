@@ -54,6 +54,15 @@ for article in articles:
                 updated,
                 count=1,
             )
+        beat_links = [
+            f'<li><a href="/news/{slug}/">{escape(label)}</a></li>'
+            for slug, (label, _, _, pattern) in NEWS_BEATS.items()
+            if pattern.search(article["slug"]) and f'href="/news/{slug}/"' not in updated
+        ]
+        if beat_links:
+            updated = updated.replace(
+                subscribe, subscribe + "\n            " + "\n            ".join(beat_links), 1
+            )
         if updated != html:
             page.write_text(updated, encoding="utf-8")
         if len(feed_items) < feed_limit or canonical.group(1) in news_sitemap_urls:
