@@ -3487,6 +3487,12 @@
       "pittsburgh-ballet-theatre-free-childrens-trial-january-2027",
       "oakland-free-tax-prep-volunteer-reviewers-2027"
     ],
-    "result": "Verified public item titles, canonical links and publication dates. January event dates appear in story copy and do not control RSS item dates."
+    "result": "Verified public item titles, canonical links and publication dates. January event dates appear in story copy and do not control RSS item dates.",
+    "article_metadata": {
+      "checked_on": "2026-11-29",
+      "scope": "Same five live articles",
+      "result": "Every page had one matching self-referencing canonical and one parseable NewsArticle record with the matching URL, visible headline and November 29 publication date.",
+      "image": "None of the five records declared an image."
+    }
   }
 }
