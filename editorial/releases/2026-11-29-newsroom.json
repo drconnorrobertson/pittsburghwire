@@ -678,5 +678,15 @@
       "last_read": "2026-11-29",
       "discovered_pages": 169
     }
+  },
+  "courthouse_concert_schedule_recheck": {
+    "checked_at": "2026-11-29 06:48:24 UTC",
+    "source": "https://www.alleghenycounty.us/Parks-and-Events/Special-Events/Holiday-Music-Program/Holiday-Music-Program",
+    "source_method": "Read the county’s live HTML; an older search snapshot still showed the second opening-day set as TBD.",
+    "opening_day": {
+      "noon": "Quaker Valley High School Choirs",
+      "12:50 p.m.": "CAPA 6-12 Vocal Ensembles"
+    },
+    "web_performance": "Exact-page Search Console report did not load during this check."
   }
 }
