@@ -558,6 +558,21 @@
         "refresh_after": "2026-12-06",
         "refresh_instruction": "Remove the dated December 5 pickup link from the Carrick neighborhood guide. Keep the evergreen food assistance and pantry directory link, and replace the pickup link only if the Food Bank confirms another Carrick date."
       }
+    },
+    {
+      "slug": "pittsburgh-food-bank-distributions-december-12-2026",
+      "status": "published_verified",
+      "follow_up": "On December 12 before 10 a.m. Eastern, check the Food Bank distribution calendar for the King PreK–8 and Faison K–5 events and verify any weather cancellation or pickup changes. After the events, clarify that the dates have passed and keep the pantry locator and provider information available. When updating after the events, reconfirm the West End, South Side and McKeesport listings and the Duquesne Market holiday hours.",
+      "follow_up_sources": [
+        "https://pittsburghfoodbank.org/what-we-do/individuals-families/distributions/",
+        "https://pittsburghfoodbank.org/find-food/get-help/",
+        "https://pittsburghfoodbank.org/find-food/the-market/"
+      ],
+      "follow_up_check_from": "2026-12-12",
+      "source_check": {
+        "checked_at": "2026-11-29 07:05:11 UTC",
+        "summary": "Both December 12 walk-in pickup locations and 10–11:30 a.m. hours match the Food Bank’s current calendar and the live Wire article."
+      }
     }
   ],
   "preflight": {
