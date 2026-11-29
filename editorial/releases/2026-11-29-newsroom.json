@@ -483,5 +483,14 @@
     "total_rss_urls": 84,
     "total_archive_story_urls": 619,
     "http_200_self_canonical_and_without_meta_noindex": 82
+  },
+  "live_news_crawl_directives_audit": {
+    "checked_at": "2026-11-29 06:28:45 UTC",
+    "news_sitemap_urls": 82,
+    "urls_without_redirects": 82,
+    "allowed_for_googlebot": 82,
+    "allowed_for_googlebot_news": 82,
+    "urls_with_x_robots_tag": 0,
+    "scope": "Live robots.txt and final HTTP headers. Google indexing status is verified through Search Console."
   }
 }
