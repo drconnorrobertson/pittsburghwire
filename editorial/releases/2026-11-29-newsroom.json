@@ -420,6 +420,17 @@
         ],
         "settings": "Google All results, pws=0, gl=us, hl=en; Pittsburgh, PA displayed above results."
       }
+    },
+    {
+      "section": "parks",
+      "slug": "sitemap",
+      "status": "reporting_pending",
+      "follow_up_check_from": "2026-11-30",
+      "follow_up": "Check the dedicated parks sitemap in Google Search Console. Google accepted submission on November 29 but initially showed Couldn’t fetch. If it persists, compare public XML and response behavior and inspect representative park URLs.",
+      "follow_up_sources": [
+        "https://www.thepittsburghwire.com/parks-sitemap.xml",
+        "https://search.google.com/search-console/sitemaps?resource_id=https%3A%2F%2Fwww.thepittsburghwire.com%2F"
+      ]
     }
   ],
   "preflight": {
@@ -612,5 +623,13 @@
       "discovered_pages": 4267,
       "live_urls": 4277
     }
+  },
+  "parks_sitemap_submission": {
+    "checked_at": "2026-11-29 06:39:51 UTC",
+    "url": "https://www.thepittsburghwire.com/parks-sitemap.xml",
+    "live_urls": 169,
+    "urls_outside_main_sitemap": 169,
+    "public_status": "HTTP 200, parseable XML, listed in robots.txt",
+    "search_console_submission": "Accepted; initial report could not fetch, no last read, 0 discovered."
   }
 }
