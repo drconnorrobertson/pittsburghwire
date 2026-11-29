@@ -483,6 +483,17 @@ def build_category_pages(repo, articles):
         for slug, (label, title, blurb, pattern) in NEWS_BEATS.items()
     )
     for label, slug, title, blurb, subset in sections:
+        reader_resources = ""
+        if slug == "government":
+            reader_resources = """
+    <section aria-labelledby="government-resources">
+      <h2 id="government-resources">Get involved and find local help</h2>
+      <ul>
+        <li><a href="/guides/watch-pittsburgh-city-council-meetings#public-comment">Speak at a City Council hearing or send written comments</a></li>
+        <li><a href="/news/active-allegheny-walking-biking-grant-december-4-2026">Learn about Allegheny County walking and biking grants</a></li>
+        <li><a href="/news/pittsburgh-resident-faq">Find Pittsburgh resident services and resources</a></li>
+      </ul>
+    </section>"""
         body = f"""  <div class="breadcrumb">
     <a href="/">Home</a>
     <span>/</span>
@@ -501,6 +512,7 @@ def build_category_pages(repo, articles):
 {cat_bar(slug)}
 
   <main class="archive">
+{reader_resources}
 {flat_archive(subset)}
   </main>"""
         out = page_shell(
