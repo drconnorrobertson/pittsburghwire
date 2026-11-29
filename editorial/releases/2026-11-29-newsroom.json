@@ -55,12 +55,17 @@
     {
       "slug": "spring-garden-playground-improvements-pittsburgh",
       "status": "reporting_pending",
-      "follow_up_check_from": "2026-11-29",
+      "follow_up_check_from": "2026-12-03",
       "follow_up": "Verify whether Public Works has selected Option 1 or Option 2 and whether work has begun. The project page lists shared upgrades with new play equipment, surfacing, a fence and gate along Spring Garden Avenue, and rebuilt rear steps. The page says 'this Fall' without an exact date. Check for a dated city update or construction notice before reporting that work has started or naming a reopening date.",
       "follow_up_sources": [
         "https://engage.pittsburghpa.gov/spring-garden",
-        "https://engage.pittsburghpa.gov/park-playground-improvements"
-      ]
+        "https://engage.pittsburghpa.gov/park-playground-improvements",
+        "https://www.thenorthsidechronicle.com/article/614%2Cdistrict-1-update-as-council-recess-begins-wilson-gives-project-updates"
+      ],
+      "source_check": {
+        "checked_at_utc": "2026-11-29 05:44:27 UTC",
+        "summary": "Councilmember Bobby Wilson's August 5 first-person district update said funding had been identified and construction was targeted for fall. It also gave August 14 as the design survey cutoff. The city project page still displays both options. A selected design, award, construction start and reopening were not verified."
+      }
     }
   ],
   "preflight": {
