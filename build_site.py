@@ -46,6 +46,11 @@ CATEGORIES = OrderedDict([
     ("Neighborhoods", "neighborhoods"),
 ])
 NEWS_BEATS = {
+    "parks": (
+        "Parks and Trails", "Pittsburgh Parks and Trails News",
+        "Follow Pittsburgh-area park improvements, playgrounds, trails, accessibility projects, and volunteer opportunities.",
+        re.compile(r"(?:^|-)(?:frick-environmental-center|park-(?:renovation|pathway|improvements)|baxter-park|fort-pitt-park|wabash-park|trolley-trail|pruning-workshop)(?:-|$)"),
+    ),
     "transit": (
         "Transit and Roads", "Pittsburgh Transit and Transportation News",
         "Pittsburgh Regional Transit, bus and light rail changes, bridges, and road closures across the Pittsburgh area.",
