@@ -2682,5 +2682,49 @@
         "news": 0
       }
     }
+  },
+  "news_sitemap_url_inspection_cohort": {
+    "checked_at_utc": "2026-11-29 12:05:57 UTC",
+    "live_news_sitemap_urls": 110,
+    "recorded_indexed": 9,
+    "recorded_unknown": 23,
+    "without_matching_record": 78,
+    "scope": "Exact URL join of the current public news sitemap and recorded URL Inspection observations in the Nov 28 and Nov 29 newsroom ledgers. Observations come from different timestamps and are a selected sample. This is not a current index-rate estimate.",
+    "indexed_slugs": [
+      "1070-banksville-avenue-rezoning-hearing-november-30-2026",
+      "pittsburgh-public-schools-2027-budget-hearing-december-9",
+      "pittsburgh-public-schools-future-ready-faison-november-30",
+      "pittsburgh-housing-opportunity-fund-2027-december-meeting",
+      "rachel-carson-bridge-pittsburgh-100th-anniversary",
+      "pittsburgh-public-schools-winter-break-2026-2027",
+      "pittsburgh-snow-angels-sidewalk-help-2026-2027",
+      "jacks-run-bridge-ross-replacement-detour-november-2026",
+      "campbells-run-road-construction-robinson-collier-closures"
+    ],
+    "unknown_slugs": [
+      "pittsburgh-catch-basin-replacement-2027-storm-drains",
+      "pittsburgh-water-bill-help-debt-forgiveness",
+      "pittsburgh-regional-transit-september-2026-ridership",
+      "pittsburgh-2026-third-quarter-finances-december-7",
+      "pittsburgh-property-tax-rent-rebate-december-31-2026",
+      "allegheny-county-property-reassessment-december-2-2026",
+      "allegheny-county-property-owner-registration-act-29",
+      "allegheny-county-paid-parental-leave-eligibility-timeline",
+      "east-liberty-transit-district-phase-three-penn-shady",
+      "north-oakland-hybrid-parking-winthrop-filmore",
+      "pittsburgh-emergency-solutions-grant-shelter-rehousing-2026",
+      "poketa-road-closure-penn-hills-detour-december-2026",
+      "north-park-holiday-laser-show-december-2026",
+      "pittsburgh-youth-climate-action-fund-december-2026-awards",
+      "tree-pittsburgh-squirrel-hill-pruning-workshop-december-12-2026",
+      "free-art-galleries-pittsburgh-cultural-district-winter-2026-2027",
+      "lawrenceville-cookie-tour-pittsburgh-december-2026",
+      "south-side-winter-fest-tree-lighting-pittsburgh-december-2026",
+      "free-things-to-do-pittsburgh-december-2026",
+      "squirrel-hill-farmers-market-december-2026",
+      "panama-exhibition-latin-american-cultural-center-pittsburgh-2027",
+      "new-hazlett-theater-community-supported-art-december-2026",
+      "millvale-music-festival-2027-applications-deadlines"
+    ]
   }
 }
