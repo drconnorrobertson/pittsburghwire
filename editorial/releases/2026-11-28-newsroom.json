@@ -1457,6 +1457,10 @@
       "speaker_signup": {
         "deadline": "2026-12-01T09:00:00-05:00",
         "source": "https://www.pittsburghpa.gov/City-Government/The-City-Council/Clerks-Office/Council-Meeting-Schedule"
+      },
+      "public_comment_deadline": {
+        "deadline": "2026-12-09",
+        "source": "https://www.pittsburghpa.gov/City-Government/Finance-Budget/Management-Budget/Community-Development/Public-Participation"
       }
     },
     {
@@ -1644,6 +1648,10 @@
         "next_check": "2026-12-03",
         "public_query": "138 Zara Street 304 Lonergan Street Pittsburgh demolition",
         "measurement": "Inspect the canonical in Google Search Console and record first Web impressions and clicks. In a browser record competing results, location and personalization for the same query. Compare again after the public comment deadline."
+      },
+      "public_comment_deadline": {
+        "deadline": "2026-12-04",
+        "source": "https://www.pittsburghpa.gov/files/assets/city/v/1/omb/documents/public-participation/public-notice-fall-demos-py26.pdf"
       }
     }
   ],
