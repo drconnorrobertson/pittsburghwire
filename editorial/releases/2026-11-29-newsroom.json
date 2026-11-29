@@ -1965,10 +1965,12 @@
       "slug": "afters-cafe-squirrel-hill-lawrenceville-pittsburgh",
       "status": "published_verified",
       "follow_up_check_from": "2026-12-06",
-      "follow_up": "Recheck location hours and both pickup routes on the café’s website.",
+      "follow_up": "Recheck posted hours and open each location’s pickup storefront. Confirm the street address and whether pickup hours are published separately. Update the guide if a storefront changes or posts different hours.",
       "follow_up_sources": [
         "https://afterscafe.com/",
-        "https://afterscafe.com/order-online"
+        "https://afterscafe.com/order-online",
+        "https://online.skytab.com/478de25c106a724d716677c1c0b33f80",
+        "https://online.skytab.com/2aeea814fba84bf90fc336d303319f0d"
       ],
       "source_check": {
         "date": "2026-11-29",
@@ -1980,7 +1982,7 @@
         "next_check": "2026-12-04",
         "public_query": "Afters Cafe Squirrel Hill Lawrenceville Pittsburgh hours"
       },
-      "live_verification": "Production article, both neighborhood guide destinations, Business and main news archives, RSS, and both sitemaps verified. Both neighborhood guide links back to the article were verified.",
+      "live_verification": "Production article, both neighborhood guide destinations, Business and main news archives, RSS, and both sitemaps verified. Both neighborhood guide links back to the article were verified. The two location-specific pickup menus were opened and matched to Murray Avenue and Butler Street, and their direct links were verified in the live article.",
       "public_search_baseline": {
         "query": "Afters Cafe Squirrel Hill Lawrenceville Pittsburgh hours",
         "checked_at": "2026-11-29 12:52:10 UTC",
