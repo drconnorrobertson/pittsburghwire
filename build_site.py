@@ -494,6 +494,16 @@ def build_category_pages(repo, articles):
         <li><a href="/guides/pittsburgh-resident-faq/">Find Pittsburgh resident services and resources</a></li>
       </ul>
     </section>"""
+        elif slug == "transit":
+            reader_resources = """
+    <section aria-labelledby="transit-resources">
+      <h2 id="transit-resources">Plan a trip or improve a local route</h2>
+      <ul>
+        <li><a href="/news/pittsburgh-airport-28x-bus-new-terminal">Ride the 28X bus to Pittsburgh International Airport</a></li>
+        <li><a href="/guides/pittsburgh-snow-plow-map">Check Pittsburgh’s snow plow map</a></li>
+        <li><a href="/news/active-allegheny-walking-biking-grant-december-4-2026">Find walking and biking project funding through Active Allegheny</a></li>
+      </ul>
+    </section>"""
         body = f"""  <div class="breadcrumb">
     <a href="/">Home</a>
     <span>/</span>
