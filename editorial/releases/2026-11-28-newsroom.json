@@ -701,6 +701,24 @@
         "source": "https://www.thepittsburghwire.com/neighborhoods/downtown/",
         "checked_at_utc": "2026-11-29 05:03:28 UTC",
         "status": "Live link verified"
+      },
+      "public_search_baseline": {
+        "checked_at_utc": "2026-11-29 05:18:12 UTC",
+        "query": "Allegheny County Courthouse holiday concerts December 2026",
+        "surface": "Google desktop Web results, pws=0",
+        "footer_location": "16066, Cranberry Township, PA",
+        "wire_article_on_first_page": true,
+        "wire_web_result_position": 4,
+        "observed_above": [
+          "Allegheny County Holiday Music Program",
+          "Allegheny County Holiday Music Program event detail",
+          "Pittsburgh Downtown Partnership December 11 event"
+        ],
+        "observed_below": [
+          "Pittsburgh Downtown Partnership December 4 event",
+          "WPXI"
+        ],
+        "note": "Counted linked Web result headings, excluding AI Overview and navigation. One observation."
       }
     },
     {
