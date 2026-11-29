@@ -86,7 +86,10 @@ function render(entry, published) {
   const coverage = park.slug === 'mckinley-park'
     ? '<section><h2>Community Grove</h2><p>' + link('/news/mckinley-park-community-grove-hilltop-pittsburgh-2026', 'Read about the Community Grove opening') + ' and its gathering lawn, sheltered seating, and trail connections.</p></section>'
     : '';
-  return document(entry, park.name + ', Pittsburgh', 'Find ' + park.name + ' in Pittsburgh, with its listed location and amenities.', details + resources + coverage +
+  const frickAccessibility = park.slug === 'frick-park'
+    ? '<section><h2>Frick Environmental Center accessibility plans</h2><p>' + link('/news/frick-environmental-center-accessibility-upgrades-pittsburgh', 'Read about the proposed accessibility upgrades') + ' to see plans for parking, accessible routes, restrooms and Trackchairs.</p></section>'
+    : '';
+  return document(entry, park.name + ', Pittsburgh', 'Find ' + park.name + ' in Pittsburgh, with its listed location and amenities.', details + resources + coverage + frickAccessibility +
     (nearby.length ? '<section><h2>Other parks listed in the same area</h2>' + list(nearby.map(parkLabel)) + '</section>' : ''));
 }
 
