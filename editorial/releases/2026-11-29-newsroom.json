@@ -822,7 +822,7 @@
     },
     {
       "slug": "pittsburgh-repair-cafe-construction-junction-december-2026",
-      "status": "committed_pending_live_verification",
+      "status": "published_verified",
       "release_commit": "5b891f10e23366f117db966666f54cbd8d113e43",
       "follow_up_check_from": "2026-12-03",
       "follow_up": "Recheck December 5 hours, repair stations and the organizer’s recommended arrival time. Verify the January 2 listing before adding the next meetup.",
@@ -834,7 +834,8 @@
         "status": "inspection pending",
         "next_check": "2026-12-03",
         "public_query": "Pittsburgh Repair Cafe Construction Junction December 5 2026"
-      }
+      },
+      "live_verification": "Production story, news archive, general sitemap, news sitemap and RSS returned HTTP 200 and included the story slug."
     }
   ],
   "preflight": {
