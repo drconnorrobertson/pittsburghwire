@@ -2317,7 +2317,13 @@
       "follow_up_sources": [
         "https://thewestmoreland.org/event/martin-luther-king-jr-day-open-house/",
         "https://thewestmoreland.org/location-and-hours/"
-      ]
+      ],
+      "search_console": {
+        "status": "URL is unknown to Google",
+        "last_checked": "2026-11-29",
+        "source": "Direct Google Search Console URL Inspection in Chrome",
+        "next_check": "2026-12-04"
+      }
     },
     {
       "slug": "south-side-park-orchard-volunteer-january-2027",
@@ -2329,7 +2335,13 @@
       "follow_up": "Confirm RSVP availability, meeting details and any weather-related update. After January 9, remove the dated workday callout from the South Side neighborhood guide.",
       "follow_up_sources": [
         "https://www.eventbrite.com/e/south-side-park-mass-smash-tickets-2004952997387"
-      ]
+      ],
+      "search_console": {
+        "status": "URL is not on Google",
+        "last_checked": "2026-11-29",
+        "source": "Direct Google Search Console URL Inspection in Chrome",
+        "next_check": "2026-12-04"
+      }
     },
     {
       "slug": "pittsburgh-spirit-of-king-awards-january-2027",
@@ -2342,7 +2354,13 @@
       "follow_up_sources": [
         "https://rideprt.org/king2027",
         "https://www.lebonature.org/new-events/winter-seed-sowing-mlk-day-2026-sj98b"
-      ]
+      ],
+      "search_console": {
+        "status": "URL is unknown to Google",
+        "last_checked": "2026-11-29",
+        "source": "Direct Google Search Console URL Inspection in Chrome",
+        "next_check": "2026-12-04"
+      }
     },
     {
       "slug": "oakland-free-tax-prep-volunteer-reviewers-2027",
@@ -2355,7 +2373,13 @@
       "follow_up_sources": [
         "https://pghcsi.org/get-involved/volunteer/",
         "https://pghcsi.org/free-tax-preparation-vita/"
-      ]
+      ],
+      "search_console": {
+        "status": "URL is unknown to Google",
+        "last_checked": "2026-11-29",
+        "source": "Direct Google Search Console URL Inspection in Chrome",
+        "next_check": "2026-12-04"
+      }
     },
     {
       "slug": "pittsburgh-ballet-theatre-free-childrens-trial-january-2027",
@@ -2368,7 +2392,13 @@
       "follow_up_sources": [
         "https://pbt.org/pbts/join-our-school/",
         "https://app.jackrabbitclass.com/regv2.asp?id=548793&preLoadClassID=22399508"
-      ]
+      ],
+      "search_console": {
+        "status": "URL is unknown to Google",
+        "last_checked": "2026-11-29",
+        "source": "Direct Google Search Console URL Inspection in Chrome",
+        "next_check": "2026-12-04"
+      }
     }
   ],
   "preflight": {
