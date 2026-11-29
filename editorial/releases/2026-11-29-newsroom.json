@@ -851,7 +851,7 @@
     },
     {
       "slug": "west-end-bridge-connectors-manchester-riverfront-pittsburgh",
-      "status": "reporting_pending",
+      "status": "published_verified",
       "follow_up_check_from": "2026-12-03",
       "follow_up": "Check for a November 17 open-house recap, updated design and next opportunity for resident input. Verify which connections have committed construction funding before reporting a timeline.",
       "follow_up_sources": [
@@ -861,7 +861,9 @@
       ],
       "source_check": {
         "summary": "City lists the Manchester–West End riverfront project as open for engagement. Riverlife lists funding for planning under its $31 million multi-project campaign. The November 17 event notice confirms the open house was scheduled; a recap or construction start was not verified."
-      }
+      },
+      "release_commit": "2e1187d44bac2da534c1a9f8d9391ffa8ec1403e",
+      "live_verification": "Canonical article, Transit archive, both sitemaps and RSS verified. Parks archive link verified on a fresh request after its successful deployment."
     }
   ],
   "preflight": {
