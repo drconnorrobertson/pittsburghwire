@@ -1111,6 +1111,20 @@
       "failed_http_destinations": 0,
       "fragment_references": 11,
       "missing_fragment_targets": 0
+    },
+    "external_article_link_check": {
+      "checked_at": "2026-11-29 00:07:14 UTC",
+      "articles": 50,
+      "distinct_destinations": 177,
+      "confirmed_broken_repaired": [
+        "PRT 28X PDF moved to official archive, replacement verified live"
+      ],
+      "browser_verified_after_http_errors": [
+        "Library of Congress Ninth Street Bridge record",
+        "New Pittsburgh Courier school transition article",
+        "PPS Microsoft Bookings form",
+        "Pittsburgh Water Bonfire solicitation"
+      ]
     }
   }
 }
