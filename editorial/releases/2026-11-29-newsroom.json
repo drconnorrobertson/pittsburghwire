@@ -1400,7 +1400,11 @@
       "follow_up_sources": [
         "https://procurement.opengov.com/portal/pittsburghpa/projects/320732",
         "https://engage.pittsburghpa.gov/phad-projects"
-      ]
+      ],
+      "source_access_check": {
+        "date": "2026-11-29",
+        "summary": "OpenGov showed a security verification screen in the alternate browser. Listings disagree between December 14 (CivicIQ, RFP-239) and December 21 (Pennsylvania Bids, differently titled Lewis Park call). Confirm whether these are separate procurements or a revised deadline before publishing either date."
+      }
     },
     {
       "slug": "manchester-percent-for-art-call-for-artists",
@@ -1410,7 +1414,11 @@
       "follow_up_sources": [
         "https://procurement.opengov.com/portal/pittsburghpa/projects/321175",
         "https://engage.pittsburghpa.gov/phad-projects"
-      ]
+      ],
+      "source_access_check": {
+        "date": "2026-11-29",
+        "summary": "Chrome could not open a tab because local storage is full. Public listings agree on December 21 for RFP-241, but the official application requirements and amendments remain unverified."
+      }
     }
   ],
   "preflight": {
