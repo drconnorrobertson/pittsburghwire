@@ -4323,10 +4323,20 @@
         "indexnow_http_status": 200,
         "brave_direct_confirmed": false,
         "brave_status": "Canonical URLs confirmed in live sitemap. Brave submission pending human verification."
+      },
+      {
+        "date": "2026-11-29",
+        "urls": [
+          "https://www.thepittsburghwire.com/news/pittsburgh-public-schools-2027-budget-hearing-december-9",
+          "https://www.thepittsburghwire.com/news/pittsburgh-zoning-hearing-strip-district-2801-liberty-december-2026"
+        ],
+        "indexnow_http_status": 200,
+        "brave_direct_confirmed": false,
+        "brave_status": "Canonical URLs confirmed in live sitemap. Brave submission pending human verification."
       }
     ],
     "reconciliation": {
-      "checked_at": "2026-11-29 17:04:55 UTC",
+      "checked_at": "2026-11-29 17:08:03 UTC",
       "indexnow_accepted_canonical_urls": 180,
       "brave_canonical_urls_with_direct_receipt": 17,
       "brave_urls_without_any_direct_receipt": 163,
@@ -4654,6 +4664,20 @@
         "commit": "a09d7e861ec5ce75e83b95ce1f0bb0be0a39ac3f",
         "status": "live_verified_editorial_review",
         "scope": "Verified service types, fitting and pickup guidance; corrected Old Flame walk-in hours and checked current Alberto address."
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/news/pittsburgh-public-schools-2027-budget-hearing-december-9",
+        "visible_main_words": 2152,
+        "commit": "2faf00eec74c58c12738dccc69e6c0537b093fce",
+        "status": "live_verified_editorial_review",
+        "scope": "Verified district budget calendar, financial tables and public hearing; flagged inconsistent millage wording."
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/news/pittsburgh-zoning-hearing-strip-district-2801-liberty-december-2026",
+        "visible_main_words": 2167,
+        "commit": "7b0d7e231966c72be12e3f8e1ce58c0271da2068",
+        "status": "live_verified_editorial_review",
+        "scope": "Verified official agenda, proposal and live participation. Written testimony deadline requires confirmation with the board."
       }
     ],
     "historical_release_sample": {
@@ -4731,11 +4755,11 @@
       }
     ],
     "current_snapshot": {
-      "checked_at": "2026-11-29 17:04:55 UTC",
+      "checked_at": "2026-11-29 17:08:03 UTC",
       "unique_urls_measured": 306,
-      "below_minimum": 264,
+      "below_minimum": 262,
       "pass_word_count_only": 0,
-      "live_verified_after_editorial_review_or_expansion": 42,
+      "live_verified_after_editorial_review_or_expansion": 44,
       "neighborhood_overview_words": {
         "north-side": 2126,
         "regent-square": 2053,
