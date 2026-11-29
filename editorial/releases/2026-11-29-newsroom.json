@@ -1436,6 +1436,17 @@
           "Pittsburgh Parent",
           "Visit Pittsburgh"
         ]
+      },
+      "ranger_hikes_update": {
+        "commit": "a473c2e32c7ae504c37965117828a80b733face5",
+        "status": "published_verified",
+        "activities": [
+          27994,
+          28004,
+          28011,
+          28005
+        ],
+        "follow_up": "Check availability and meeting times in the county activity listings before the December 5 hikes."
       }
     },
     {
@@ -3751,6 +3762,15 @@
         ],
         "indexnow_http_status": 200,
         "brave_status": "direct success for both URLs"
+      },
+      {
+        "date": "2026-11-29",
+        "urls": [
+          "https://www.thepittsburghwire.com/news/free-things-to-do-pittsburgh-december-2026"
+        ],
+        "change": "County ranger hikes",
+        "indexnow_http_status": 200,
+        "brave_status": "Pending human verification for this revision; previous revision had direct success."
       }
     ]
   }
