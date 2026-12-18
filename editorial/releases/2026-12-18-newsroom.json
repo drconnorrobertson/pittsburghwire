@@ -1,0 +1,938 @@
+{
+  "checked_on": "2026-12-18",
+  "status": "published_verified",
+  "production_commit": "7b43ef64d1b61997a27e9d00255353917ee5a5df",
+  "deployment_url": "https://vercel.com/drconnorrobertsons-projects/pittsburghwire/5944mmW4J7QxcFkzx1adnX8aj7ZB",
+  "indexnow_batch_receipt": {
+    "http_status": 200,
+    "utc": "2026-12-18T13:42:39.007126+00:00",
+    "count": 91
+  },
+  "brave_sitemap_receipts": [
+    {
+      "url": "https://www.thepittsburghwire.com/sitemap.xml",
+      "status": "Success",
+      "verified_batch_canonicals": 81
+    },
+    {
+      "url": "https://www.thepittsburghwire.com/parks-sitemap.xml",
+      "status": "Success",
+      "verified_batch_canonicals": 10
+    }
+  ],
+  "brave_direct_count": 91,
+  "brave_completed_at": "2026-12-18T13:55:27.939205+00:00",
+  "pages": [
+    {
+      "canonical_url": "https://www.thepittsburghwire.com/news/highmark-first-night-pittsburgh-new-years-eve-2027",
+      "body_sha256": "a1fcfb28200390d8b9d6cfd15fbd4b05df7d7bea32c7b4800115d4f6b35bd91d",
+      "main_content_words": 2477,
+      "live_verified": true,
+      "sitemap": "https://www.thepittsburghwire.com/sitemap.xml",
+      "indexnow_http_status": 200,
+      "brave_direct_receipt": "Success",
+      "brave_sitemap_receipt": "Success"
+    },
+    {
+      "canonical_url": "https://www.thepittsburghwire.com/news/pittsburgh-zoo-donation-day-december-2026",
+      "body_sha256": "20266ae8237cf9cd062a8890bbf754ff484e7c7b22dc80192f79c7a24369bf0c",
+      "main_content_words": 2285,
+      "live_verified": true,
+      "sitemap": "https://www.thepittsburghwire.com/sitemap.xml",
+      "indexnow_http_status": 200,
+      "brave_direct_receipt": "Success",
+      "brave_sitemap_receipt": "Success"
+    },
+    {
+      "canonical_url": "https://www.thepittsburghwire.com/news/pittsburgh-pgh2050-comprehensive-plan-public-comment",
+      "body_sha256": "5f8cf8fbef7d417443c5d33f2e77666db577224f6981cc66170d4367903950b6",
+      "main_content_words": 2181,
+      "live_verified": true,
+      "sitemap": "https://www.thepittsburghwire.com/sitemap.xml",
+      "indexnow_http_status": 200,
+      "brave_direct_receipt": "Success",
+      "brave_sitemap_receipt": "Success"
+    },
+    {
+      "canonical_url": "https://www.thepittsburghwire.com/news/active-allegheny-walking-biking-grant-december-4-2026",
+      "body_sha256": "c2d6037a977b6ed5d3ddc6ec04c695bd42dcbd4be79669420a9461dc7525e261",
+      "main_content_words": 2067,
+      "live_verified": true,
+      "sitemap": "https://www.thepittsburghwire.com/sitemap.xml",
+      "indexnow_http_status": 200,
+      "brave_direct_receipt": "Success",
+      "brave_sitemap_receipt": "Success"
+    },
+    {
+      "canonical_url": "https://www.thepittsburghwire.com/news/pittsburgh-youth-climate-action-fund-december-2026-awards",
+      "body_sha256": "1ed3c86907046b955bcdf51b2703ed413ab2226183370f776d8e15f12c9ff2f3",
+      "main_content_words": 2094,
+      "live_verified": true,
+      "sitemap": "https://www.thepittsburghwire.com/sitemap.xml",
+      "indexnow_http_status": 200,
+      "brave_direct_receipt": "Success",
+      "brave_sitemap_receipt": "Success"
+    },
+    {
+      "canonical_url": "https://www.thepittsburghwire.com/news/pittsburgh-winter-break-camps-december-2026",
+      "body_sha256": "4823930d5679963bc8c00a2d498b4861a31abce3d282c0be01bee7780e2411a2",
+      "main_content_words": 2026,
+      "live_verified": true,
+      "sitemap": "https://www.thepittsburghwire.com/sitemap.xml",
+      "indexnow_http_status": 200,
+      "brave_direct_receipt": "Success",
+      "brave_sitemap_receipt": "Success"
+    },
+    {
+      "canonical_url": "https://www.thepittsburghwire.com/news/free-things-to-do-pittsburgh-december-2026",
+      "body_sha256": "d0468c6ce4293455c78bc9b9f0cd69d4488c820f513e8c9394ff1f488ff022ea",
+      "main_content_words": 3485,
+      "live_verified": true,
+      "sitemap": "https://www.thepittsburghwire.com/sitemap.xml",
+      "indexnow_http_status": 200,
+      "brave_direct_receipt": "Success",
+      "brave_sitemap_receipt": "Success"
+    },
+    {
+      "canonical_url": "https://www.thepittsburghwire.com/guides/pittsburgh-trash-recycling-schedule/",
+      "body_sha256": "8960f8daf7d0420ac82dcae5cf0ae947faf6a72eebf168e406a3d251261e97ae",
+      "main_content_words": 2673,
+      "live_verified": true,
+      "sitemap": "https://www.thepittsburghwire.com/sitemap.xml",
+      "indexnow_http_status": 200,
+      "brave_direct_receipt": "Success",
+      "brave_sitemap_receipt": "Success"
+    },
+    {
+      "canonical_url": "https://www.thepittsburghwire.com/guides/pittsburgh-airport-parking/",
+      "body_sha256": "a1503516a578da048c2a81067923fe8d81c9169a746b73f7ac4ab02423c6b000",
+      "main_content_words": 2052,
+      "live_verified": true,
+      "sitemap": "https://www.thepittsburghwire.com/sitemap.xml",
+      "indexnow_http_status": 200,
+      "brave_direct_receipt": "Success",
+      "brave_sitemap_receipt": "Success"
+    },
+    {
+      "canonical_url": "https://www.thepittsburghwire.com/guides/pittsburgh-rental-assistance/",
+      "body_sha256": "57aedab6cf7696d8e1867b803071bb1ad6e74b7b17908d7d80e4b68cbd192b81",
+      "main_content_words": 2028,
+      "live_verified": true,
+      "sitemap": "https://www.thepittsburghwire.com/sitemap.xml",
+      "indexnow_http_status": 200,
+      "brave_direct_receipt": "Success",
+      "brave_sitemap_receipt": "Success"
+    },
+    {
+      "canonical_url": "https://www.thepittsburghwire.com/news/three-rivers-arts-festival-artist-market-2027-application",
+      "body_sha256": "4293ca3af0f9f76a36a1da8c28b1463232f60409cd001a5b3ab862e27852a404",
+      "main_content_words": 2240,
+      "live_verified": true,
+      "sitemap": "https://www.thepittsburghwire.com/sitemap.xml",
+      "indexnow_http_status": 200,
+      "brave_direct_receipt": "Success",
+      "brave_sitemap_receipt": "Success"
+    },
+    {
+      "canonical_url": "https://www.thepittsburghwire.com/news/wabash-park-randy-martini-renaming-hearing-pittsburgh-2026",
+      "body_sha256": "e8f9e9e79b1709a9b43005522603599d3f2016fa4c9f0ea8be4e74da060905c7",
+      "main_content_words": 2041,
+      "live_verified": true,
+      "sitemap": "https://www.thepittsburghwire.com/sitemap.xml",
+      "indexnow_http_status": 200,
+      "brave_direct_receipt": "Success",
+      "brave_sitemap_receipt": "Success"
+    },
+    {
+      "canonical_url": "https://www.thepittsburghwire.com/news/allegheny-county-model-aircraft-fields-boyce-north-south-park",
+      "body_sha256": "bd5dffabfc2937f1ff65c301f1a68a22c5323ffe9b1a8688b8fb140678d3391c",
+      "main_content_words": 2011,
+      "live_verified": true,
+      "sitemap": "https://www.thepittsburghwire.com/sitemap.xml",
+      "indexnow_http_status": 200,
+      "brave_direct_receipt": "Success",
+      "brave_sitemap_receipt": "Success"
+    },
+    {
+      "canonical_url": "https://www.thepittsburghwire.com/news/oliver-miller-homestead-south-park-county-council-december-2026",
+      "body_sha256": "86bb6a38cd239722fb34660f5be990f9104afbf00993ee98b019d45eb019eb76",
+      "main_content_words": 2110,
+      "live_verified": true,
+      "sitemap": "https://www.thepittsburghwire.com/sitemap.xml",
+      "indexnow_http_status": 200,
+      "brave_direct_receipt": "Success",
+      "brave_sitemap_receipt": "Success"
+    },
+    {
+      "canonical_url": "https://www.thepittsburghwire.com/news/boulevard-of-the-allies-downtown-renovation-grant-december-2026",
+      "body_sha256": "42a01a16ac275f58bc97c0c54b13290902f5198b4e7d1a9cea67f9ebe7da8bbc",
+      "main_content_words": 2051,
+      "live_verified": true,
+      "sitemap": "https://www.thepittsburghwire.com/sitemap.xml",
+      "indexnow_http_status": 200,
+      "brave_direct_receipt": "Success",
+      "brave_sitemap_receipt": "Success"
+    },
+    {
+      "canonical_url": "https://www.thepittsburghwire.com/news/grandview-tree-shed-maintenance-grant-pittsburgh-december-2026",
+      "body_sha256": "a93c5f4f771f994d9e8a22e15ca4bbb478ee9c4ea4b0ee133334698949871b94",
+      "main_content_words": 2047,
+      "live_verified": true,
+      "sitemap": "https://www.thepittsburghwire.com/sitemap.xml",
+      "indexnow_http_status": 200,
+      "brave_direct_receipt": "Success",
+      "brave_sitemap_receipt": "Success"
+    },
+    {
+      "canonical_url": "https://www.thepittsburghwire.com/news/nafasi-on-centre-mlk-civil-rights-art-call-pittsburgh-2026",
+      "body_sha256": "c35a186e0fa47a6902e97ceab645a7b1d30230723541ea6cf659af974f77aa6c",
+      "main_content_words": 2263,
+      "live_verified": true,
+      "sitemap": "https://www.thepittsburghwire.com/sitemap.xml",
+      "indexnow_http_status": 200,
+      "brave_direct_receipt": "Success",
+      "brave_sitemap_receipt": "Success"
+    },
+    {
+      "canonical_url": "https://www.thepittsburghwire.com/news/sweetwater-hart-family-emerging-artist-scholarship-2026",
+      "body_sha256": "7667554e098dcd9b4dc197dbedb66258b7f9dc12d72ef6466d7ead1474b49af6",
+      "main_content_words": 2015,
+      "live_verified": true,
+      "sitemap": "https://www.thepittsburghwire.com/sitemap.xml",
+      "indexnow_http_status": 200,
+      "brave_direct_receipt": "Success",
+      "brave_sitemap_receipt": "Success"
+    },
+    {
+      "canonical_url": "https://www.thepittsburghwire.com/news/pittsburgh-free-youth-volleyball-west-penn-winter-2027",
+      "body_sha256": "2198aab9b63dfd9a1a27028c9c72bb384e3e2cafb120f6ef3ddbc91be0a4c926",
+      "main_content_words": 2049,
+      "live_verified": true,
+      "sitemap": "https://www.thepittsburghwire.com/sitemap.xml",
+      "indexnow_http_status": 200,
+      "brave_direct_receipt": "Success",
+      "brave_sitemap_receipt": "Success"
+    },
+    {
+      "canonical_url": "https://www.thepittsburghwire.com/news/pittsburgh-citisports-winter-futsal-registration-2027",
+      "body_sha256": "017caf870cddd2bf96c7527911dbe82627fc4e950f029f4b11566db0744403e0",
+      "main_content_words": 2044,
+      "live_verified": true,
+      "sitemap": "https://www.thepittsburghwire.com/sitemap.xml",
+      "indexnow_http_status": 200,
+      "brave_direct_receipt": "Success",
+      "brave_sitemap_receipt": "Success"
+    },
+    {
+      "canonical_url": "https://www.thepittsburghwire.com/news/handmade-arcade-holiday-market-pittsburgh-december-2026",
+      "body_sha256": "3424f2b1dee57df033a0f94ab78732b2caf70d8a5fb056f458e78087335ca136",
+      "main_content_words": 2069,
+      "live_verified": true,
+      "sitemap": "https://www.thepittsburghwire.com/sitemap.xml",
+      "indexnow_http_status": 200,
+      "brave_direct_receipt": "Success",
+      "brave_sitemap_receipt": "Success"
+    },
+    {
+      "canonical_url": "https://www.thepittsburghwire.com/news/sewickley-light-up-night-santa-parade-december-2026",
+      "body_sha256": "126bcf2c99ed444af1d10cf580988d95ada3bae14490f1441620dafe68a19917",
+      "main_content_words": 2030,
+      "live_verified": true,
+      "sitemap": "https://www.thepittsburghwire.com/sitemap.xml",
+      "indexnow_http_status": 200,
+      "brave_direct_receipt": "Success",
+      "brave_sitemap_receipt": "Success"
+    },
+    {
+      "canonical_url": "https://www.thepittsburghwire.com/news/homewood-entrepreneur-fridays-free-small-business-consulting",
+      "body_sha256": "cd8922f0da03bca680589bd0455bc4a6c6e168e91de72bf3d370fb0c5d8ed5e2",
+      "main_content_words": 2034,
+      "live_verified": true,
+      "sitemap": "https://www.thepittsburghwire.com/sitemap.xml",
+      "indexnow_http_status": 200,
+      "brave_direct_receipt": "Success",
+      "brave_sitemap_receipt": "Success"
+    },
+    {
+      "canonical_url": "https://www.thepittsburghwire.com/news/spring-garden-playground-improvements-pittsburgh",
+      "body_sha256": "ca9cb5a9926af068f72588abd3708ba2a8cfd13b012d6778557863333f03af63",
+      "main_content_words": 2000,
+      "live_verified": true,
+      "sitemap": "https://www.thepittsburghwire.com/sitemap.xml",
+      "indexnow_http_status": 200,
+      "brave_direct_receipt": "Success",
+      "brave_sitemap_receipt": "Success"
+    },
+    {
+      "canonical_url": "https://www.thepittsburghwire.com/best/things-to-do/this-weekend/",
+      "body_sha256": "3ec3423b3fe75cb82240efdab37255a9199395e4c8502b4b5cf98d4143c07c0a",
+      "main_content_words": 2651,
+      "live_verified": true,
+      "sitemap": "https://www.thepittsburghwire.com/sitemap.xml",
+      "indexnow_http_status": 200,
+      "brave_direct_receipt": "Success",
+      "brave_sitemap_receipt": "Success"
+    },
+    {
+      "canonical_url": "https://www.thepittsburghwire.com/",
+      "body_sha256": "02a229f498eed4466479d0427e2050c924f22daa950854a13b3844ff81b3f6ca",
+      "main_content_words": 2163,
+      "live_verified": true,
+      "sitemap": "https://www.thepittsburghwire.com/sitemap.xml",
+      "indexnow_http_status": 200,
+      "brave_direct_receipt": "Success",
+      "brave_sitemap_receipt": "Success"
+    },
+    {
+      "canonical_url": "https://www.thepittsburghwire.com/news/pittsburgh-zara-lonergan-demolition-public-comment-december-2026",
+      "body_sha256": "a4182764eb73c436fddda3cd57440600a315aeba1c1c9553d9909823295f1157",
+      "main_content_words": 2046,
+      "live_verified": true,
+      "sitemap": "https://www.thepittsburghwire.com/sitemap.xml",
+      "indexnow_http_status": 200,
+      "brave_direct_receipt": "Success",
+      "brave_sitemap_receipt": "Success"
+    },
+    {
+      "canonical_url": "https://www.thepittsburghwire.com/news/downing-street-steps-herron-station-polish-hill",
+      "body_sha256": "27e8a6b99d8af17a3102329f61ca600c162191e81d0536050bc6927a1d41a99b",
+      "main_content_words": 2015,
+      "live_verified": true,
+      "sitemap": "https://www.thepittsburghwire.com/sitemap.xml",
+      "indexnow_http_status": 200,
+      "brave_direct_receipt": "Success",
+      "brave_sitemap_receipt": "Success"
+    },
+    {
+      "canonical_url": "https://www.thepittsburghwire.com/news/pittsburgh-city-steps-construction-contract-november-2026",
+      "body_sha256": "533eaae5b56ac92949c2d75611f2104a4f3e2597bdb93fc796abb44791d0d685",
+      "main_content_words": 2157,
+      "live_verified": true,
+      "sitemap": "https://www.thepittsburghwire.com/sitemap.xml",
+      "indexnow_http_status": 200,
+      "brave_direct_receipt": "Success",
+      "brave_sitemap_receipt": "Success"
+    },
+    {
+      "canonical_url": "https://www.thepittsburghwire.com/news/pittsburgh-christmas-new-years-holiday-services-2026-2027",
+      "body_sha256": "f58045d89c96af62c4513876c7d6ca699ac394500e9355d3c70a3fdc4840893a",
+      "main_content_words": 2276,
+      "live_verified": true,
+      "sitemap": "https://www.thepittsburghwire.com/sitemap.xml",
+      "indexnow_http_status": 200,
+      "brave_direct_receipt": "Success",
+      "brave_sitemap_receipt": "Success"
+    },
+    {
+      "canonical_url": "https://www.thepittsburghwire.com/news/south-side-winter-fest-tree-lighting-pittsburgh-december-2026",
+      "body_sha256": "56318fb4e6be9a5da91e27e7a6bd8223cc15eca050b6868f7aa6641efdece379",
+      "main_content_words": 2075,
+      "live_verified": true,
+      "sitemap": "https://www.thepittsburghwire.com/sitemap.xml",
+      "indexnow_http_status": 200,
+      "brave_direct_receipt": "Success",
+      "brave_sitemap_receipt": "Success"
+    },
+    {
+      "canonical_url": "https://www.thepittsburghwire.com/news/pittsburgh-eco-agriculture-food-grants-december-2026",
+      "body_sha256": "620d73d1c52673a587643dacff5218ca82106c8963cd19370afc9a9179854ef3",
+      "main_content_words": 2062,
+      "live_verified": true,
+      "sitemap": "https://www.thepittsburghwire.com/sitemap.xml",
+      "indexnow_http_status": 200,
+      "brave_direct_receipt": "Success",
+      "brave_sitemap_receipt": "Success"
+    },
+    {
+      "canonical_url": "https://www.thepittsburghwire.com/news/play-it-forward-pittsburgh-toy-donations-volunteers-december-2026",
+      "body_sha256": "d062a0ac19a76f51936c368a2b13c072c4dbf6389dfcf2815e0673995ec625f9",
+      "main_content_words": 2085,
+      "live_verified": true,
+      "sitemap": "https://www.thepittsburghwire.com/sitemap.xml",
+      "indexnow_http_status": 200,
+      "brave_direct_receipt": "Success",
+      "brave_sitemap_receipt": "Success"
+    },
+    {
+      "canonical_url": "https://www.thepittsburghwire.com/news/tree-pittsburgh-squirrel-hill-pruning-workshop-december-12-2026",
+      "body_sha256": "f4712ab45f7b3ebf8701773f69c75e0c1d2cb6d7192629b42e238b8d4c61b2cc",
+      "main_content_words": 2117,
+      "live_verified": true,
+      "sitemap": "https://www.thepittsburghwire.com/sitemap.xml",
+      "indexnow_http_status": 200,
+      "brave_direct_receipt": "Success",
+      "brave_sitemap_receipt": "Success"
+    },
+    {
+      "canonical_url": "https://www.thepittsburghwire.com/news/pittsburgh-repair-cafe-construction-junction-december-2026",
+      "body_sha256": "51b7d7a695c611d54a3f1df2f5ff7825a2fcf6f089fccb9471086d319752f5b4",
+      "main_content_words": 2100,
+      "live_verified": true,
+      "sitemap": "https://www.thepittsburghwire.com/sitemap.xml",
+      "indexnow_http_status": 200,
+      "brave_direct_receipt": "Success",
+      "brave_sitemap_receipt": "Success"
+    },
+    {
+      "canonical_url": "https://www.thepittsburghwire.com/news/pittsburgh-airport-pickup-free-wait-lot-guide",
+      "body_sha256": "e1014f5bf60364f40e2479cca1369802cc45a65ec88518f5da2a5d57f95534db",
+      "main_content_words": 2020,
+      "live_verified": true,
+      "sitemap": "https://www.thepittsburghwire.com/sitemap.xml",
+      "indexnow_http_status": 200,
+      "brave_direct_receipt": "Success",
+      "brave_sitemap_receipt": "Success"
+    },
+    {
+      "canonical_url": "https://www.thepittsburghwire.com/news/pittsburgh-spay-neuter-program-city-resident-application",
+      "body_sha256": "1d61b91fdc51d7027491af4579e30cd9259664ecf7bef13287a872b7a647248e",
+      "main_content_words": 2048,
+      "live_verified": true,
+      "sitemap": "https://www.thepittsburghwire.com/sitemap.xml",
+      "indexnow_http_status": 200,
+      "brave_direct_receipt": "Success",
+      "brave_sitemap_receipt": "Success"
+    },
+    {
+      "canonical_url": "https://www.thepittsburghwire.com/news/resident-resources/",
+      "body_sha256": "b7dac7fa801ed16767f909382acbac19b878c155e906afe895cf5a914b826d9b",
+      "main_content_words": 2183,
+      "live_verified": true,
+      "sitemap": "https://www.thepittsburghwire.com/sitemap.xml",
+      "indexnow_http_status": 200,
+      "brave_direct_receipt": "Success",
+      "brave_sitemap_receipt": "Success"
+    },
+    {
+      "canonical_url": "https://www.thepittsburghwire.com/news/breakthrough-pittsburgh-student-application-deadline-2026",
+      "body_sha256": "d6b6d65c0d37c3f559f5a9c82f1b89a44f9e64d838b71a80f21fa99a5b440cd2",
+      "main_content_words": 2024,
+      "live_verified": true,
+      "sitemap": "https://www.thepittsburghwire.com/sitemap.xml",
+      "indexnow_http_status": 200,
+      "brave_direct_receipt": "Success",
+      "brave_sitemap_receipt": "Success"
+    },
+    {
+      "canonical_url": "https://www.thepittsburghwire.com/news/millvale-music-festival-2027-applications-deadlines",
+      "body_sha256": "b9b5ea384f26f53ab037f112bfd20f436f77406fe93443a65af8309ff08fe280",
+      "main_content_words": 2030,
+      "live_verified": true,
+      "sitemap": "https://www.thepittsburghwire.com/sitemap.xml",
+      "indexnow_http_status": 200,
+      "brave_direct_receipt": "Success",
+      "brave_sitemap_receipt": "Success"
+    },
+    {
+      "canonical_url": "https://www.thepittsburghwire.com/news/fourth-river-free-music-design-workshops-pittsburgh-december-2026",
+      "body_sha256": "493e2a6df0ee72f24d3fcc4dc63855e8a394ebdca6ad68a4c422ef6dc310b1b0",
+      "main_content_words": 2179,
+      "live_verified": true,
+      "sitemap": "https://www.thepittsburghwire.com/sitemap.xml",
+      "indexnow_http_status": 200,
+      "brave_direct_receipt": "Success",
+      "brave_sitemap_receipt": "Success"
+    },
+    {
+      "canonical_url": "https://www.thepittsburghwire.com/news/squirrel-hill-farmers-market-december-2026",
+      "body_sha256": "b4b0823f08d8af2585180356552af86064d6c0617532d907d8876db9e0176879",
+      "main_content_words": 2141,
+      "live_verified": true,
+      "sitemap": "https://www.thepittsburghwire.com/sitemap.xml",
+      "indexnow_http_status": 200,
+      "brave_direct_receipt": "Success",
+      "brave_sitemap_receipt": "Success"
+    },
+    {
+      "canonical_url": "https://www.thepittsburghwire.com/news/pittsburgh-catch-basin-replacement-2027-storm-drains",
+      "body_sha256": "039ebc249ce24f8bc7a73a97bc0b34b9d30c33c47f49e5dd97dc0f21fe7a8183",
+      "main_content_words": 2430,
+      "live_verified": true,
+      "sitemap": "https://www.thepittsburghwire.com/sitemap.xml",
+      "indexnow_http_status": 200,
+      "brave_direct_receipt": "Success",
+      "brave_sitemap_receipt": "Success"
+    },
+    {
+      "canonical_url": "https://www.thepittsburghwire.com/news/prt-bus-on-time-performance-2026-pittsburgh",
+      "body_sha256": "f94f524da64b78cb78fefb4e36380687ea4fca1704b4e8094b719d1261a5b13e",
+      "main_content_words": 2314,
+      "live_verified": true,
+      "sitemap": "https://www.thepittsburghwire.com/sitemap.xml",
+      "indexnow_http_status": 200,
+      "brave_direct_receipt": "Success",
+      "brave_sitemap_receipt": "Success"
+    },
+    {
+      "canonical_url": "https://www.thepittsburghwire.com/news/pittsburgh-regional-transit-september-2026-ridership",
+      "body_sha256": "f1f26d66779ad4dee8c1660bf21e963fea4fd44fc00923b4ea8fc01ad49eff97",
+      "main_content_words": 2121,
+      "live_verified": true,
+      "sitemap": "https://www.thepittsburghwire.com/sitemap.xml",
+      "indexnow_http_status": 200,
+      "brave_direct_receipt": "Success",
+      "brave_sitemap_receipt": "Success"
+    },
+    {
+      "canonical_url": "https://www.thepittsburghwire.com/news/allegheny-county-paid-parental-leave-eligibility-timeline",
+      "body_sha256": "5592dfa161af3b48955a24a4f8dddd0ea8e0e7e5a8e01e7dffcdc023ed496185",
+      "main_content_words": 2090,
+      "live_verified": true,
+      "sitemap": "https://www.thepittsburghwire.com/sitemap.xml",
+      "indexnow_http_status": 200,
+      "brave_direct_receipt": "Success",
+      "brave_sitemap_receipt": "Success"
+    },
+    {
+      "canonical_url": "https://www.thepittsburghwire.com/news/allegheny-county-property-owner-registration-act-29",
+      "body_sha256": "9081e25c05af8f66f0ae7394c9237a08a83c2298bbde87fea286976ee48a47ca",
+      "main_content_words": 2150,
+      "live_verified": true,
+      "sitemap": "https://www.thepittsburghwire.com/sitemap.xml",
+      "indexnow_http_status": 200,
+      "brave_direct_receipt": "Success",
+      "brave_sitemap_receipt": "Success"
+    },
+    {
+      "canonical_url": "https://www.thepittsburghwire.com/news/pittsburgh-locksmith-rekey-after-moving",
+      "body_sha256": "ba3f76ddd02966376c0eb5a383de7a5f90a7823aebb6307a9596142a39ba61f4",
+      "main_content_words": 2098,
+      "live_verified": true,
+      "sitemap": "https://www.thepittsburghwire.com/sitemap.xml",
+      "indexnow_http_status": 200,
+      "brave_direct_receipt": "Success",
+      "brave_sitemap_receipt": "Success"
+    },
+    {
+      "canonical_url": "https://www.thepittsburghwire.com/news/pittsburgh-business-locksmith-access-handoff",
+      "body_sha256": "47c95be28eb5f64644314743c155a786cfb4408e45aae67b35adca3ea9ca0090",
+      "main_content_words": 2120,
+      "live_verified": true,
+      "sitemap": "https://www.thepittsburghwire.com/sitemap.xml",
+      "indexnow_http_status": 200,
+      "brave_direct_receipt": "Success",
+      "brave_sitemap_receipt": "Success"
+    },
+    {
+      "canonical_url": "https://www.thepittsburghwire.com/news/allegheny-county-overhead-sign-inspections-november-30-2026",
+      "body_sha256": "04e93f76ef7f6c0000b5acaad56069e7f7248b029b3c72a2e6f72f6be37a26c7",
+      "main_content_words": 2204,
+      "live_verified": true,
+      "sitemap": "https://www.thepittsburghwire.com/sitemap.xml",
+      "indexnow_http_status": 200,
+      "brave_direct_receipt": "Success",
+      "brave_sitemap_receipt": "Success"
+    },
+    {
+      "canonical_url": "https://www.thepittsburghwire.com/news/pittsburgh-city-council-gun-violence-discussion-december-14-2026",
+      "body_sha256": "8fa4f735712e8c17c65cb80ef24bf2a2794f2195c4fa5c98de25fcce362607ef",
+      "main_content_words": 2127,
+      "live_verified": true,
+      "sitemap": "https://www.thepittsburghwire.com/sitemap.xml",
+      "indexnow_http_status": 200,
+      "brave_direct_receipt": "Success",
+      "brave_sitemap_receipt": "Success"
+    },
+    {
+      "canonical_url": "https://www.thepittsburghwire.com/news/frick-environmental-center-accessibility-upgrades-pittsburgh",
+      "body_sha256": "2f0628491880e28b46078e2df2a1b60770c49a7775d0cb5572c1093690319d8c",
+      "main_content_words": 2329,
+      "live_verified": true,
+      "sitemap": "https://www.thepittsburghwire.com/sitemap.xml",
+      "indexnow_http_status": 200,
+      "brave_direct_receipt": "Success",
+      "brave_sitemap_receipt": "Success"
+    },
+    {
+      "canonical_url": "https://www.thepittsburghwire.com/neighborhoods/carrick/",
+      "body_sha256": "07a44c6f90aae0ee4663b21948a66ed6189a320ed71f49ac517de2259aaac698",
+      "main_content_words": 2133,
+      "live_verified": true,
+      "sitemap": "https://www.thepittsburghwire.com/sitemap.xml",
+      "indexnow_http_status": 200,
+      "brave_direct_receipt": "Success",
+      "brave_sitemap_receipt": "Success"
+    },
+    {
+      "canonical_url": "https://www.thepittsburghwire.com/neighborhoods/oakland/",
+      "body_sha256": "6e13c3ff2fb3e7ab489d967b0767af7fcf89f85d139ba3e7e582b59d37ad6239",
+      "main_content_words": 2072,
+      "live_verified": true,
+      "sitemap": "https://www.thepittsburghwire.com/sitemap.xml",
+      "indexnow_http_status": 200,
+      "brave_direct_receipt": "Success",
+      "brave_sitemap_receipt": "Success"
+    },
+    {
+      "canonical_url": "https://www.thepittsburghwire.com/neighborhoods/lawrenceville/",
+      "body_sha256": "427235c10cc5dead6aedec8210031cf20fd278d98744ffd31187a8a9f9465176",
+      "main_content_words": 2072,
+      "live_verified": true,
+      "sitemap": "https://www.thepittsburghwire.com/sitemap.xml",
+      "indexnow_http_status": 200,
+      "brave_direct_receipt": "Success",
+      "brave_sitemap_receipt": "Success"
+    },
+    {
+      "canonical_url": "https://www.thepittsburghwire.com/municipalities/baldwin-borough/",
+      "body_sha256": "42242a4cd09699e0204e8f87254e7ef2d9f56770a5242b06a3623b97aa617a73",
+      "main_content_words": 2042,
+      "live_verified": true,
+      "sitemap": "https://www.thepittsburghwire.com/sitemap.xml",
+      "indexnow_http_status": 200,
+      "brave_direct_receipt": "Success",
+      "brave_sitemap_receipt": "Success"
+    },
+    {
+      "canonical_url": "https://www.thepittsburghwire.com/municipalities/millvale-borough/",
+      "body_sha256": "6335a7541b4fc4e7c7dbbdadfced930d22b46732edafce3d589d278c3233e469",
+      "main_content_words": 2108,
+      "live_verified": true,
+      "sitemap": "https://www.thepittsburghwire.com/sitemap.xml",
+      "indexnow_http_status": 200,
+      "brave_direct_receipt": "Success",
+      "brave_sitemap_receipt": "Success"
+    },
+    {
+      "canonical_url": "https://www.thepittsburghwire.com/municipalities/sharpsburg-borough/",
+      "body_sha256": "09543c224ffe9e1414f3d97885fe88aebf7aae99b2441badd85ef99febbc34a7",
+      "main_content_words": 2051,
+      "live_verified": true,
+      "sitemap": "https://www.thepittsburghwire.com/sitemap.xml",
+      "indexnow_http_status": 200,
+      "brave_direct_receipt": "Success",
+      "brave_sitemap_receipt": "Success"
+    },
+    {
+      "canonical_url": "https://www.thepittsburghwire.com/parks/",
+      "body_sha256": "d8aab0f35ed63095b264d767376a4b27616181989983b52bde9177890e6eecbc",
+      "main_content_words": 2061,
+      "live_verified": true,
+      "sitemap": "https://www.thepittsburghwire.com/parks-sitemap.xml",
+      "indexnow_http_status": 200,
+      "brave_direct_receipt": "Success",
+      "brave_sitemap_receipt": "Success"
+    },
+    {
+      "canonical_url": "https://www.thepittsburghwire.com/parks/frick-park/",
+      "body_sha256": "fd6d6de36d869528bff208f532a4b8b6f5deceff53d8db278ff0a23b57c1fb26",
+      "main_content_words": 2095,
+      "live_verified": true,
+      "sitemap": "https://www.thepittsburghwire.com/parks-sitemap.xml",
+      "indexnow_http_status": 200,
+      "brave_direct_receipt": "Success",
+      "brave_sitemap_receipt": "Success"
+    },
+    {
+      "canonical_url": "https://www.thepittsburghwire.com/parks/playgrounds/",
+      "body_sha256": "aa45f962304b1e549000015b218dfd72c5c2bd8e461de650fa64aceba589ea36",
+      "main_content_words": 2053,
+      "live_verified": true,
+      "sitemap": "https://www.thepittsburghwire.com/parks-sitemap.xml",
+      "indexnow_http_status": 200,
+      "brave_direct_receipt": "Success",
+      "brave_sitemap_receipt": "Success"
+    },
+    {
+      "canonical_url": "https://www.thepittsburghwire.com/parks/dog-parks/",
+      "body_sha256": "c89f8528f931035e1934635e3a5787bd7b3cd379620a81586d6d89591656155d",
+      "main_content_words": 2083,
+      "live_verified": true,
+      "sitemap": "https://www.thepittsburghwire.com/parks-sitemap.xml",
+      "indexnow_http_status": 200,
+      "brave_direct_receipt": "Success",
+      "brave_sitemap_receipt": "Success"
+    },
+    {
+      "canonical_url": "https://www.thepittsburghwire.com/parks/courts-and-fields/",
+      "body_sha256": "7d31fb6c8bb397890db430487340bb8534461bc8158c2cd8052c13e08dfb0579",
+      "main_content_words": 2044,
+      "live_verified": true,
+      "sitemap": "https://www.thepittsburghwire.com/parks-sitemap.xml",
+      "indexnow_http_status": 200,
+      "brave_direct_receipt": "Success",
+      "brave_sitemap_receipt": "Success"
+    },
+    {
+      "canonical_url": "https://www.thepittsburghwire.com/parks/pools-and-spray-parks/",
+      "body_sha256": "db10710e82d4db870b09116971a3d7ec6f2adab47c5494b7d1d9e6c616a6d402",
+      "main_content_words": 2057,
+      "live_verified": true,
+      "sitemap": "https://www.thepittsburghwire.com/parks-sitemap.xml",
+      "indexnow_http_status": 200,
+      "brave_direct_receipt": "Success",
+      "brave_sitemap_receipt": "Success"
+    },
+    {
+      "canonical_url": "https://www.thepittsburghwire.com/parks/picnic-shelters/",
+      "body_sha256": "3aaa65f343afc01cd953b2b3c774029b076dc5ec34061ebd2c4b2adfce8f3bac",
+      "main_content_words": 2068,
+      "live_verified": true,
+      "sitemap": "https://www.thepittsburghwire.com/parks-sitemap.xml",
+      "indexnow_http_status": 200,
+      "brave_direct_receipt": "Success",
+      "brave_sitemap_receipt": "Success"
+    },
+    {
+      "canonical_url": "https://www.thepittsburghwire.com/parks/by-neighborhood/",
+      "body_sha256": "9783dc555415e2f0ba7c476b16c438025bae9f7d1f62b629633edb1ea80b0f27",
+      "main_content_words": 2056,
+      "live_verified": true,
+      "sitemap": "https://www.thepittsburghwire.com/parks-sitemap.xml",
+      "indexnow_http_status": 200,
+      "brave_direct_receipt": "Success",
+      "brave_sitemap_receipt": "Success"
+    },
+    {
+      "canonical_url": "https://www.thepittsburghwire.com/news/manchester-park-renovation-state-grant-2026",
+      "body_sha256": "a376749435f96527de72d0bf71e9dd2433087d1fead9c5b30eff2cdb8c95c764",
+      "main_content_words": 2083,
+      "live_verified": true,
+      "sitemap": "https://www.thepittsburghwire.com/sitemap.xml",
+      "indexnow_http_status": 200,
+      "brave_direct_receipt": "Success",
+      "brave_sitemap_receipt": "Success"
+    },
+    {
+      "canonical_url": "https://www.thepittsburghwire.com/news/riverview-park-improvements-watsons-cabin-survey",
+      "body_sha256": "ed3903edc7d17f4e18d4eedc4ec759a8008512f9a645b055bf5dc157c6b5d815",
+      "main_content_words": 2143,
+      "live_verified": true,
+      "sitemap": "https://www.thepittsburghwire.com/sitemap.xml",
+      "indexnow_http_status": 200,
+      "brave_direct_receipt": "Success",
+      "brave_sitemap_receipt": "Success"
+    },
+    {
+      "canonical_url": "https://www.thepittsburghwire.com/parks/manchester-park/",
+      "body_sha256": "7173fd6e9db723284bb4c095727fcea79ed2ac1c650c91fcf772677eae318265",
+      "main_content_words": 2095,
+      "live_verified": true,
+      "sitemap": "https://www.thepittsburghwire.com/parks-sitemap.xml",
+      "indexnow_http_status": 200,
+      "brave_direct_receipt": "Success",
+      "brave_sitemap_receipt": "Success"
+    },
+    {
+      "canonical_url": "https://www.thepittsburghwire.com/parks/riverview-park/",
+      "body_sha256": "9f9f27b0b8f1a4b2cd5bb68c67eb3822741c25611caf6e9f933596754b5fa93a",
+      "main_content_words": 2030,
+      "live_verified": true,
+      "sitemap": "https://www.thepittsburghwire.com/parks-sitemap.xml",
+      "indexnow_http_status": 200,
+      "brave_direct_receipt": "Success",
+      "brave_sitemap_receipt": "Success"
+    },
+    {
+      "canonical_url": "https://www.thepittsburghwire.com/news/pittsburgh-locksmiths-shop-mobile-service-three-options",
+      "body_sha256": "329bac9430a6271e131d795a5713e4a4930a37f4215bf1264553a8865a33d7b5",
+      "main_content_words": 2044,
+      "live_verified": true,
+      "sitemap": "https://www.thepittsburghwire.com/sitemap.xml",
+      "indexnow_http_status": 200,
+      "brave_direct_receipt": "Success",
+      "brave_sitemap_receipt": "Success"
+    },
+    {
+      "canonical_url": "https://www.thepittsburghwire.com/news/opal-grand-buffet-waterfront-homestead-pittsburgh",
+      "body_sha256": "e35d47ca6b2710b8d135df692b89504a0bbb6baa0401074cad6dfda8e07efa08",
+      "main_content_words": 2167,
+      "live_verified": true,
+      "sitemap": "https://www.thepittsburghwire.com/sitemap.xml",
+      "indexnow_http_status": 200,
+      "brave_direct_receipt": "Success",
+      "brave_sitemap_receipt": "Success"
+    },
+    {
+      "canonical_url": "https://www.thepittsburghwire.com/news/pittsburgh-buffet-restaurants-three-options",
+      "body_sha256": "52978e85b69d3eb396b60f151cce8ed36bfd59d1826c723e5c11d003ddc61b0f",
+      "main_content_words": 2051,
+      "live_verified": true,
+      "sitemap": "https://www.thepittsburghwire.com/sitemap.xml",
+      "indexnow_http_status": 200,
+      "brave_direct_receipt": "Success",
+      "brave_sitemap_receipt": "Success"
+    },
+    {
+      "canonical_url": "https://www.thepittsburghwire.com/directory/elia-estiatorio/",
+      "body_sha256": "3a7a6f856c8912dff827f5867d24ed0e2b65f616e01b0fc41cff044bb487a654",
+      "main_content_words": 2059,
+      "live_verified": true,
+      "sitemap": "https://www.thepittsburghwire.com/sitemap.xml",
+      "indexnow_http_status": 200,
+      "brave_direct_receipt": "Success",
+      "brave_sitemap_receipt": "Success"
+    },
+    {
+      "canonical_url": "https://www.thepittsburghwire.com/news/cafe-raymond-brentwood-brownsville-road-october-2026",
+      "body_sha256": "8c4280b775670f67013c23305b9164005a6f5076047cf460f58f7c2b40e2d4f7",
+      "main_content_words": 2129,
+      "live_verified": true,
+      "sitemap": "https://www.thepittsburghwire.com/sitemap.xml",
+      "indexnow_http_status": 200,
+      "brave_direct_receipt": "Success",
+      "brave_sitemap_receipt": "Success"
+    },
+    {
+      "canonical_url": "https://www.thepittsburghwire.com/news/homestead-waterfront-new-development-pittsburgh/",
+      "body_sha256": "f3b71e19af66fef29df3d84a07c3db8af2d9bf0b7f685978acc1ac8539327e1c",
+      "main_content_words": 2134,
+      "live_verified": true,
+      "sitemap": "https://www.thepittsburghwire.com/sitemap.xml",
+      "indexnow_http_status": 200,
+      "brave_direct_receipt": "Success",
+      "brave_sitemap_receipt": "Success"
+    },
+    {
+      "canonical_url": "https://www.thepittsburghwire.com/news/isalys-strip-district-pittsburgh-summer-2026",
+      "body_sha256": "ca6c750def8fe8e8b4796b4ff209569a9cfc5af247434ad3e9a88bf2d6ace070",
+      "main_content_words": 2091,
+      "live_verified": true,
+      "sitemap": "https://www.thepittsburghwire.com/sitemap.xml",
+      "indexnow_http_status": 200,
+      "brave_direct_receipt": "Success",
+      "brave_sitemap_receipt": "Success"
+    },
+    {
+      "canonical_url": "https://www.thepittsburghwire.com/news/allegheny-library-community-support-december-2026",
+      "body_sha256": "87f9fa43211fb91fcbc0a7206333d76e7b0b4020b2c36203e8cb7cdfb92728f5",
+      "main_content_words": 2076,
+      "live_verified": true,
+      "sitemap": "https://www.thepittsburghwire.com/sitemap.xml",
+      "indexnow_http_status": 200,
+      "brave_direct_receipt": "Success",
+      "brave_sitemap_receipt": "Success"
+    },
+    {
+      "canonical_url": "https://www.thepittsburghwire.com/news/grable-foundation-youth-grants-2027",
+      "body_sha256": "195b1219b56d122f2f78ffde5bec0395950ea2f587b5c2195ce025f6ef2b25d4",
+      "main_content_words": 2078,
+      "live_verified": true,
+      "sitemap": "https://www.thepittsburghwire.com/sitemap.xml",
+      "indexnow_http_status": 200,
+      "brave_direct_receipt": "Success",
+      "brave_sitemap_receipt": "Success"
+    },
+    {
+      "canonical_url": "https://www.thepittsburghwire.com/news/north-south-park-holiday-skating-december-2026",
+      "body_sha256": "7bbefbfbe2b5384938c9ea80482ba74654831fa4bb114e626bb134738307489a",
+      "main_content_words": 2116,
+      "live_verified": true,
+      "sitemap": "https://www.thepittsburghwire.com/sitemap.xml",
+      "indexnow_http_status": 200,
+      "brave_direct_receipt": "Success",
+      "brave_sitemap_receipt": "Success"
+    },
+    {
+      "canonical_url": "https://www.thepittsburghwire.com/news/garfield-bloomfield-winter-coat-giveaway-december-19-2026",
+      "body_sha256": "2181b409ccc24cc5a1a341a45d335240fa063a3897f326b2a8dc4a970784c14d",
+      "main_content_words": 2145,
+      "live_verified": true,
+      "sitemap": "https://www.thepittsburghwire.com/sitemap.xml",
+      "indexnow_http_status": 200,
+      "brave_direct_receipt": "Success",
+      "brave_sitemap_receipt": "Success"
+    },
+    {
+      "canonical_url": "https://www.thepittsburghwire.com/news/pittsburgh-foundation-scholarships-2027-applications",
+      "body_sha256": "357fd959ffb96490c1677889e3bc9b47d83b183d2389cc5e1d83ec1572a9f541",
+      "main_content_words": 2136,
+      "live_verified": true,
+      "sitemap": "https://www.thepittsburghwire.com/sitemap.xml",
+      "indexnow_http_status": 200,
+      "brave_direct_receipt": "Success",
+      "brave_sitemap_receipt": "Success"
+    },
+    {
+      "canonical_url": "https://www.thepittsburghwire.com/news/lawrenceville-cookie-tour-pittsburgh-december-2026",
+      "body_sha256": "1792d1c8d19822eeab2fa69dbdf39163de32d2c4128667c5499fe57fe06d5ea6",
+      "main_content_words": 2079,
+      "live_verified": true,
+      "sitemap": "https://www.thepittsburghwire.com/sitemap.xml",
+      "indexnow_http_status": 200,
+      "brave_direct_receipt": "Success",
+      "brave_sitemap_receipt": "Success"
+    },
+    {
+      "canonical_url": "https://www.thepittsburghwire.com/news/sokoya-east-liberty-japanese-izakaya-dinner",
+      "body_sha256": "e26eff62b5e36da038c2020795a63eb8a3d1b71b1cf66dab054fab89e2445e23",
+      "main_content_words": 2055,
+      "live_verified": true,
+      "sitemap": "https://www.thepittsburghwire.com/sitemap.xml",
+      "indexnow_http_status": 200,
+      "brave_direct_receipt": "Success",
+      "brave_sitemap_receipt": "Success"
+    },
+    {
+      "canonical_url": "https://www.thepittsburghwire.com/news/pittsburgh-veterans-day-closures-trash-prt-november-11-2026",
+      "body_sha256": "8ef119549be3aea23d8d6d6d6769b9b9a0d0918c555d373e3ee9da87bf9c3ed5",
+      "main_content_words": 2065,
+      "live_verified": true,
+      "sitemap": "https://www.thepittsburghwire.com/sitemap.xml",
+      "indexnow_http_status": 200,
+      "brave_direct_receipt": "Success",
+      "brave_sitemap_receipt": "Success"
+    },
+    {
+      "canonical_url": "https://www.thepittsburghwire.com/directory/cut-and-sew-studio/",
+      "body_sha256": "289d3cc0da2af281ef0e9b51e2c55853f1ac3a7830f621267c6c312e04380453",
+      "main_content_words": 2044,
+      "live_verified": true,
+      "sitemap": "https://www.thepittsburghwire.com/sitemap.xml",
+      "indexnow_http_status": 200,
+      "brave_direct_receipt": "Success",
+      "brave_sitemap_receipt": "Success"
+    },
+    {
+      "canonical_url": "https://www.thepittsburghwire.com/directory/firecracker-fabrics/",
+      "body_sha256": "d93aa830d1a1e5c7ab3ebfb29b1d09d2b0b873b84441f95faadf401e0950970d",
+      "main_content_words": 2047,
+      "live_verified": true,
+      "sitemap": "https://www.thepittsburghwire.com/sitemap.xml",
+      "indexnow_http_status": 200,
+      "brave_direct_receipt": "Success",
+      "brave_sitemap_receipt": "Success"
+    },
+    {
+      "canonical_url": "https://www.thepittsburghwire.com/directory/pittsburgh-center-for-creative-reuse/",
+      "body_sha256": "cb83d0090e3ab925aace6d04b3c20804395472cc69918385836c89ece7adf60b",
+      "main_content_words": 2005,
+      "live_verified": true,
+      "sitemap": "https://www.thepittsburghwire.com/sitemap.xml",
+      "indexnow_http_status": 200,
+      "brave_direct_receipt": "Success",
+      "brave_sitemap_receipt": "Success"
+    },
+    {
+      "canonical_url": "https://www.thepittsburghwire.com/news/pittsburgh-market-square-holiday-market-december-2026",
+      "body_sha256": "a53ba1ae7b62e4b1fee76acd1cf9ba6178fc8a990c841b8b5cf40e38ef8373ef",
+      "main_content_words": 2293,
+      "live_verified": true,
+      "sitemap": "https://www.thepittsburghwire.com/sitemap.xml",
+      "indexnow_http_status": 200,
+      "brave_direct_receipt": "Success",
+      "brave_sitemap_receipt": "Success"
+    },
+    {
+      "canonical_url": "https://www.thepittsburghwire.com/news/pittsburgh-2027-budget-hearing-december-10",
+      "body_sha256": "7d8a075f15dc6e6540e731c0366ea0e449ec0b11ea3b2e78feb2bc2514e9cc15",
+      "main_content_words": 2891,
+      "live_verified": true,
+      "sitemap": "https://www.thepittsburghwire.com/sitemap.xml",
+      "indexnow_http_status": 200,
+      "brave_direct_receipt": "Success",
+      "brave_sitemap_receipt": "Success"
+    },
+    {
+      "canonical_url": "https://www.thepittsburghwire.com/news/pittsburgh-zoo-penguins-on-parade-winter-2026-2027",
+      "body_sha256": "f79c8553438837089567c8976eca430c7c1f9a7ddb7572c15b07f6f7ed78b795",
+      "main_content_words": 2032,
+      "live_verified": true,
+      "sitemap": "https://www.thepittsburghwire.com/sitemap.xml",
+      "indexnow_http_status": 200,
+      "brave_direct_receipt": "Success",
+      "brave_sitemap_receipt": "Success"
+    }
+  ],
+  "follow_up": "Continue positive Pittsburgh newsroom coverage daily. Verify updated sources and 2,000 visible words, deploy and verify live canonical URLs, then submit to both engines. Search ranking and indexing remain separate measurements."
+}
