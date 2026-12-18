@@ -50,6 +50,7 @@ def publish():
     by_slug = {item["slug"]: item for item in items}
     if len(by_slug) != 130 or len({item["id"] for item in items}) != 130:
         raise ValueError("Expected 130 unique municipal records")
+    guides = ROOT / "data/municipality-guides"
     routes = [HUB]
     directory = []
     for item in items:
@@ -142,7 +143,11 @@ def publish():
             details += f"<p>Find the {festival} for performers, artists, vendors and volunteers.</p>"
         if slug in EXISTING:
             details += f'<p>{link(EXISTING[slug], f"Explore the Wire’s local coverage of {name}")}.</p>'
-        write(route, f"{name}, Pennsylvania", f"Find the Allegheny County profile for {name}, see bordering municipalities, and check jurisdiction by address.", details + boundaries)
+        guide = guides / (slug + ".html.inc")
+        coverage = ""
+        if guide.is_file():
+            coverage = '<section class="municipality-local-guide">' + guide.read_text(encoding="utf-8") + '</section>'
+        write(route, f"{name}, Pennsylvania", f"Find the Allegheny County profile for {name}, see bordering municipalities, and check jurisdiction by address.", details + boundaries + coverage)
     write(HUB, "Allegheny County Municipalities", "Find all 130 cities, boroughs, towns, and townships in Allegheny County and check which jurisdiction serves an address.",
           '<ul>' + "".join(directory) + f'</ul><p>{link(COUNTY + "MuniList.asp", "Source: Allegheny County municipality list")}.</p>')
     index = ROOT / "neighborhoods/index.html"

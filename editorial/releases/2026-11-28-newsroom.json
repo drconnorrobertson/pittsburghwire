@@ -221,6 +221,16 @@
         "https://engage.rideprt.org/sip",
         "https://www.rideprt.org/contact-us/"
       ],
+      "december_presentation_source_check": {
+        "checked_at": "2026-12-11T12:59:54Z",
+        "status": "official_presentation_verified_revision_pending",
+        "sources": [
+          "https://engage.rideprt.org/carnegie",
+          "https://engage.rideprt.org/download_file/2242/2374",
+          "https://www.youtube.com/watch?v=tMyOl1iyKPs"
+        ],
+        "result": "The presentation PDF, slides 13 and 16, anticipates roughly 18 months of phased construction in 2028–29. PRT plans to keep the park-and-ride open with fewer spaces, use temporary stops and change signed pedestrian and vehicle routes by phase. Exact stop locations, capacity, and phase dates remain pending. PRT has also linked a recording. The live article still leads with the pre-meeting instructions. The project timeline still shows design through summer 2027, so retain date qualifiers and check for the final procurement schedule."
+      },
       "registration_preflight": {
         "checked_at": "2026-11-29 10:17:02 UTC",
         "result": "Official release still directs attendees to the project page. The page says registration is above, but the public page and linked URLs checked show no meeting registration link. November 30 recheck remains open.",
@@ -652,6 +662,10 @@
     {
       "slug": "grandview-tree-shed-maintenance-grant-pittsburgh-december-2026",
       "status": "published_verified",
+      "speaker_signup": {
+        "deadline": "2026-12-02T09:00:00-05:00",
+        "source": "https://www.pittsburghpa.gov/City-Government/The-City-Council/Clerks-Office/Council-Meeting-Schedule"
+      },
       "follow_up": "After December 2, check Council file 2026-1187 for a committee recommendation or final action. If authorized, verify the state grant decision separately and look for work boundaries, dates and public access changes.",
       "follow_up_sources": [
         "https://pittsburgh.legistar.com/MeetingDetail.aspx?G=B84377D7-CD7F-434A-A5AB-A7BCD775D91D&GID=115&LEGID=12165",
@@ -662,9 +676,14 @@
     {
       "slug": "boulevard-of-the-allies-downtown-renovation-grant-december-2026",
       "status": "published_verified",
+      "speaker_signup": {
+        "deadline": "2026-12-02T09:00:00-05:00",
+        "source": "https://www.pittsburghpa.gov/City-Government/The-City-Council/Clerks-Office/Council-Meeting-Schedule"
+      },
       "follow_up": "After December 2, check file 2026-1188 for committee recommendation and final action. Verify any Local Share Account award separately from the $3 million PennDOT agreement. Look for a project map, construction dates and travel restrictions.",
       "follow_up_sources": [
         "https://pittsburgh.legistar.com/MeetingDetail.aspx?G=B84377D7-CD7F-434A-A5AB-A7BCD775D91D&GID=115&LEGID=12165",
+        "https://pittsburgh.legistar.com/LegislationDetail.aspx?GUID=E71F3456-59EA-4DFC-9CE7-714A5DE56E27&ID=8327453",
         "https://pittsburgh.legistar.com/LegislationDetail.aspx?FullText=1&GUID=C12C013A-8393-429D-9CEC-094E562EEB71&ID=8210795"
       ],
       "follow_up_check_from": "2026-12-03"
@@ -1657,7 +1676,7 @@
     {
       "slug": "pittsburgh-historic-district-design-guidelines-december-2026",
       "status": "published_verified",
-      "speaker_signup": {
+      "public_comment_deadline": {
         "deadline": "2026-12-01T12:00:00-05:00",
         "source": "https://www.pittsburghpa.gov/files/assets/city/v/1/dcp/documents/historic-review-commission/december-2026/revised-hrc-agenda-2026-12-02.pdf",
         "label": "Email testimony deadline. In-person and Zoom testimony follow the meeting instructions."

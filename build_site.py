@@ -49,7 +49,7 @@ NEWS_BEATS = {
     "resident-resources": (
         "Resident Resources", "Pittsburgh Resident Resources and Local Help",
         "Find Pittsburgh-area assistance, food distributions, volunteer opportunities, and public programs with practical steps for residents.",
-        re.compile(r"(?:^|-)(?:library-of-things|free-tax-prep-volunteer-reviewers|spay-neuter-program|snow-angels|winter-shelter|food-bank-distributions|toy-donations-volunteers|one-day-walk-to-remember|repair-cafe|water-bill-help|rental-assistance|property-tax-rent-rebate|allegheny-counts|paid-parental-leave|housing-opportunity-fund|emergency-solutions-grant)(?:-|$)"),
+        re.compile(r"(?:^|-)(?:library-of-things|library-community-support|winter-coat-giveaway|grable-foundation-youth-grants|pittsburgh-foundation-scholarships|free-tax-prep-volunteer-reviewers|spay-neuter-program|snow-angels|winter-shelter|food-bank-distributions|toy-donations-volunteers|one-day-walk-to-remember|repair-cafe|water-bill-help|rental-assistance|property-tax-rent-rebate|allegheny-counts|paid-parental-leave|housing-opportunity-fund|emergency-solutions-grant)(?:-|$)"),
     ),
     "arts-culture": (
         "Arts and Culture", "Pittsburgh Arts and Culture News",
@@ -69,7 +69,7 @@ NEWS_BEATS = {
     "schools": (
         "Schools", "Pittsburgh Schools and Education News",
         "Follow Pittsburgh Public Schools budgets, school changes, enrollment deadlines, and district calendars.",
-        re.compile(r"(?:^|-)(?:public-schools|school-board|school-district|breakthrough-pittsburgh|i-voted-sticker-contest|courthouse-holiday-concerts)(?:-|$)"),
+        re.compile(r"(?:^|-)(?:public-schools|school-board|school-district|pittsburgh-foundation-scholarships|breakthrough-pittsburgh|i-voted-sticker-contest|courthouse-holiday-concerts)(?:-|$)"),
     ),
     "government": (
         "Local Government", "Pittsburgh and Allegheny County Government News",
@@ -562,6 +562,51 @@ def build_category_pages(repo, articles, today=None):
             reader_resources = """
     <section aria-labelledby="resident-resources">
       <h2 id="resident-resources">Find the right local service</h2>
+      <h3>Start with the location and the type of help</h3>
+      <p>For a nonemergency issue at an address inside Pittsburgh, City 311 can help route the request. Start with the exact location and what you need the city to look at. If the issue is outside Pittsburgh, check the municipality that serves the address. The City publishes a ten-digit number for callers outside city limits who need to reach Pittsburgh’s 311 office. That number still reaches Pittsburgh’s service desk.</p>
+      <p>Use the service that matches the problem. A missed city trash pickup, a damaged public staircase or a street tree that needs evaluation can start with the City’s service request process. For an immediate emergency, use 911. If your question is about groceries, rent or other household help, start with the relevant resource below and ask the provider which intake it uses.</p>
+      <h3>Get help finding and applying for local services</h3>
+      <p>Allegheny County library staff can help you request free assistance from a Community Support Specialist. Use the program to look for local resources, ask about referrals or get help with an application. Check your branch for the current ways to connect by appointment, phone, video or email. <a href="/news/allegheny-library-community-support-december-2026">How to ask for library community support</a></p>
+      <h3>Find education funding for students and youth programs</h3>
+      <p>Students looking for individual awards can compare eligibility and deadlines in the <a href="/news/pittsburgh-foundation-scholarships-2027-applications">Pittsburgh Foundation scholarship guide</a>. Schools and nonprofits planning youth programs can use the <a href="/news/grable-foundation-youth-grants-2027">Grable Foundation grant guide</a> to check inquiry dates and proposal requirements.</p>
+      <h3>How to send and track a City 311 request</h3>
+      <p>Within Pittsburgh, dial 311. The City lists 412-255-2621 for callers outside Pittsburgh and regular live operator hours of 8 a.m. to 6 p.m., Monday through Friday. The contact page also links to the online request form and lists an email address and app. Use the online options if you are filing outside the published phone hours. <a href="https://www.pittsburghpa.gov/Resident-Services/311/Contacting-311">Official Pittsburgh 311 contact options</a></p>
+      <p>Include the street address or nearest intersection, which side of the street it is on, and what you observed. For a street tree, describe the tree’s position relative to a driveway or corner. For a missed pickup, include the date, the material and where you set it out. Describe the problem from a safe location and keep any photos focused on the issue. If you want a response, give contact information the city can use.</p>
+      <p>The City says it emails a Ticket Number when you provide a valid email address. A representative will also provide a Service Request ID if the submission generates a service request. Save both if you receive both. If you follow up, give the city the identifiers it sent, the original location and any change since you reported it. The request number helps staff find the item. It does not give a date for the work. <a href="https://www.pittsburghpa.gov/Resident-Services/311">City 311 request and tracking guidance</a></p>
+      <p>For a blocked or damaged street inlet, the <a href="/news/pittsburgh-catch-basin-replacement-2027-storm-drains">Pittsburgh catch-basin guide</a> explains which details to give the city or Pittsburgh Water and how to follow the 2027 replacement project.</p>
+      <h3>Use the guide for the service you need</h3>
+      <p>For trash or recycling, look up your collection day and check whether a holiday changed it before reporting a missed pickup. If your concern is a bus stop or a detour, start with Pittsburgh Regional Transit’s route and service alerts. If you need rental assistance or help finding food, use the dedicated guides below for the documents, contacts and geographic coverage that apply. Keep city service requests separate from applications for household help so each one reaches the office handling it.</p>
+      <h3>Trash, recycling and things that need a special drop-off</h3>
+      <p>Start with the collection calendar for your address. A recycling week and a normal trash day are different facts, and holiday changes can move a scheduled collection to another day. Check which material was due and whether you share a collection point with another address. If the service is municipal and the pickup appears to have been missed, use 311 and describe when and where you set the material out. <a href="/guides/pittsburgh-trash-recycling-schedule/">Pittsburgh trash and recycling schedule guide</a></p>
+      <p>For electronics, batteries or another item that needs separate handling, check the city’s disposal resources before loading it into your vehicle. Confirm the current accepted list and whether the location requires an appointment. If a business and a City drop-off share the same address, check which operator accepts the material. That can prevent a trip to a site that has the right address but the wrong intake rules. <a href="https://www.pittsburghpa.gov/Resident-Services/Trash-Recycling">City trash and recycling resources</a></p>
+      <p>For the 2026–27 holiday period, check the <a href="/news/pittsburgh-christmas-new-years-holiday-services-2026-2027">Pittsburgh Christmas and New Year’s city services guide</a> for dated collection changes, city office schedules and transit guidance.</p>
+      <h3>Rent, food and other household support</h3>
+      <p>For rent help, identify whether you need help with an upcoming payment, an existing balance or a notice that includes a deadline. Use the rental assistance guide to identify programs that serve your address and check their application status. If you are preparing to contact a provider, write down the date and type of notice and ask what documents it needs. Keep personal paperwork for the official intake process. <a href="/guides/pittsburgh-rental-assistance/">Pittsburgh rental assistance guide</a></p>
+      <p>For food assistance, look up a provider by location and confirm the time and intake instructions before traveling. A pantry, a meal site and a grocery distribution may offer different kinds of help. If you will need a ride or help carrying groceries, check whether the provider requires an appointment so you can plan the trip. The resident FAQ links to resources for finding providers in Pittsburgh. <a href="/guides/pittsburgh-resident-faq/#food">Food assistance in the resident FAQ</a></p>
+      <h3>Bus routes and changes at a stop</h3>
+      <p>If your regular bus stop looks closed or your route is taking a different street, check Pittsburgh Regional Transit’s service alerts for your route, direction and date. Confirm the temporary boarding location and the return stop separately. If you contact the agency about an issue, give the route number, the direction you were traveling and the stop or intersection. A street maintenance request can go through the municipality, while PRT can explain where the bus is running. <a href="/guides/read-transit-service-alert/#check-prt-detours">How to read a PRT service alert</a> · <a href="https://rideprt.org/detours/">Current PRT alerts</a></p>
+      <h3>Pet services and public tree care</h3>
+      <p>For Pittsburgh’s spay and neuter program, first check the current application year, funding status and residency requirements. The city uses different intake for an owned pet and a community-cat trapper. Dog owners may need a current city license and other documentation. Use the program’s form for any records it requires. <a href="/news/pittsburgh-spay-neuter-program-city-resident-application">Pittsburgh spay and neuter application guide</a></p>
+      <p>For work on a city street or park tree, send a request through 311 so the Forestry Division can assess the site. Include the closest address and identify the tree precisely if there is more than one. For a new planting, use Forestry’s planting instructions to check the site review process. If your goal is to volunteer or learn about tree care, local organizations offer separate events. <a href="https://www.pittsburghpa.gov/Business-Development/Public-Works/Forestry-Division/Request-Tree-Work">Request public tree work</a></p>
+      <h3>When the address and the agency don’t line up</h3>
+      <p>Start with where the issue occurs, even if you are reporting it from somewhere else. A pothole outside a workplace and a trash pickup at home can belong to different municipalities. If the mailing address says Pittsburgh and you are unsure who serves it, use the address lookup for the service you need or ask the municipal office to confirm. For trash, start with the collection calendar. For transit, use the stop identifier, route and direction. For a public tree, give the exact spot so the city can determine whether it is responsible.</p>
+      <p>Some situations involve two separate questions. If a bus no longer stops at its usual location while road work is underway, ask PRT where to board. If you also see damage to the sidewalk, report the physical location through the city’s service process if it is within Pittsburgh. Give each office the part it can act on. If one office redirects you, write down the department or contact it recommends.</p>
+      <h3>What to write when the issue has happened more than once</h3>
+      <p>Give the original date and the latest date, along with what changed. For a missed recycling pickup, record the address, the scheduled day after any holiday shift and whether the problem affects one address or a shared collection point. If you previously contacted 311, use the Ticket Number or Service Request ID from that response so the city can find your first report. If you are describing a different issue nearby, say which address or feature has changed.</p>
+      <p>For a damaged public staircase, identify the street at each end if you can. If the damage is visible from only one entrance, say which entrance and describe the nearby landing or intersection. For a public tree, note the nearest house number and whether the tree is closest to a driveway, sidewalk or corner. A location description lets staff find the item even when a map pin or photograph is hard to interpret. For a tree on city property, use the Forestry request page to choose the kind of work you want the city to assess. <a href="https://www.pittsburghpa.gov/Business-Development/Public-Works/Forestry-Division/Request-Tree-Work">Forestry request categories</a></p>
+      <p>A good follow-up gives a staff member what they need to reopen the conversation. Include the identifier they sent, one sentence describing the original issue, and the new information. If you don’t have a number, give the address and approximate date of the first report. If someone else filed it, ask what reference they received before submitting a duplicate. If the original request concerned no longer visible conditions, tell the office what has changed since the report.</p>
+      <h3>When you’re helping a neighbor with an application</h3>
+      <p>Start by asking what the person wants help doing. You might look up the correct form, explain how to find the document list, or help them prepare questions for a phone call. Use the applicant’s own contact details where the program requires them. Before submitting, check whose name appears on the application and who will receive scheduling or eligibility messages. Keep copies in a place the applicant can access without sharing private records more broadly.</p>
+      <p>For housing or food assistance, confirm the address the program serves and whether the intake is currently open. Help the person name the kind of support they need before they call. They may need to ask about food for this week, an upcoming rent payment, or a dated notice. Those questions can go to different providers even when the household is working on them at the same time. The linked guides provide local starting points.</p>
+      <h3>Plan the next step before making a trip</h3>
+      <p>Write down the office or site name and the service you expect to use there. Check the address and public hours, then look for any separate drop-off window or appointment instruction. A site that is open for shopping may have shorter donation hours. A program that shares a building with another provider may have a different entrance. Ask about access or unloading before you carry a bulky item across town.</p>
+      <p>If your trip depends on a bus, check service alerts after confirming the appointment. Save the stop for both the outward and return journeys. If you need help reaching the counter or finding a step-free entrance, ask the facility about it directly and share the answer with whoever is going with you. If you can complete the request online, check what the form needs before asking someone to travel.</p>
+      <h3>Examples of a request staff can locate</h3>
+      <p>For a missed pickup, a useful summary might say that recycling was set out at the usual curb on the holiday-adjusted pickup date and is still there the next morning. Include the service address, material and pickup location in the request fields. If the building uses a private hauler, ask the building manager for its collection instructions first.</p>
+      <p>For a damaged public staircase, name the upper and lower streets and say which end you used. Describe the part that needs attention, such as the railing near an intermediate landing. If a neighbor has already opened a ticket about that same railing, use the reference when adding anything new. If your concern is a different flight or another landing, make that distinction clear.</p>
+      <p>For a transit detour, record the route, direction and posted stop, then check the agency’s notice for the temporary boarding point. If the sign at the temporary stop is hard to find, describe where you looked when contacting PRT.</p>
+      <h3>Know which information to keep for later</h3>
+      <p>Keep the date, contact, request number and next step in one place. If the provider gives you a different contact, add the reason for the referral. A list that says “called about trash” may be hard to use later. A note that names the collection date, address and response number gives you something concrete to reference. If you receive instructions about a deadline or an appointment, keep the original message and check it before moving it to your calendar.</p>
       <ul>
         <li><a href="/guides/pittsburgh-resident-faq/">Look up city and county services in the Pittsburgh resident FAQ</a></li>
         <li><a href="/guides/pittsburgh-rental-assistance/">Find rental assistance and eviction prevention resources</a></li>
@@ -785,9 +830,14 @@ def build_best_index(repo):
 # ---------------------------------------------------------------------------
 # HOMEPAGE SECTIONS  (text only)
 # ---------------------------------------------------------------------------
+def promotion_expiry(article):
+    expires = article.get("promotion_expires")
+    return f' data-alert-promotion-expires="{esc(expires)}"' if expires else ""
+
+
 def gen_ticker(articles):
     top = articles[:6]
-    spans = "".join(f'      <span>{esc(a["title"])}</span>\n' for a in top + top[:2])
+    spans = "".join(f'      <span{promotion_expiry(a)}>{esc(a["title"])}</span>\n' for a in top + top[:2])
     return spans
 
 
@@ -795,14 +845,14 @@ def gen_lead(articles):
     a0, a1, a2 = articles[0], articles[1], articles[2]
     side = ""
     for a in (a1, a2):
-        side += f"""          <div class="sidebar-story">
+        side += f"""          <div class="sidebar-story"{promotion_expiry(a)}>
             <span class="story-label">{esc(a["cat"])}</span>
             <p class="sidebar-headline"><a href="/news/{a["slug"]}">{esc(a["title"])}</a></p>
             <p class="sidebar-deck">{excerpt(a, 150)}</p>
           </div>
 """
     return f"""
-        <div class="lead-main">
+        <div class="lead-main"{promotion_expiry(a0)}>
           <span class="story-label">{esc(a0["cat"])}</span>
           <h2 class="lead-headline">
             <a href="/news/{a0["slug"]}">{esc(a0["title"])}</a>
@@ -819,7 +869,7 @@ def gen_threecol(articles):
     out = ""
     for a in articles[3:6]:
         out += f"""
-        <div class="col-story">
+        <div class="col-story"{promotion_expiry(a)}>
           <span class="story-label">{esc(a["cat"])}</span>
           <p class="col-headline"><a href="/news/{a["slug"]}">{esc(a["title"])}</a></p>
           <p class="col-deck">{excerpt(a, 175)}</p>
@@ -836,7 +886,7 @@ def gen_belt(articles):
     out = ""
     for a in picks:
         out += f"""
-          <div class="belt-item">
+          <div class="belt-item"{promotion_expiry(a)}>
             <div class="belt-cat">{esc(a["cat"])}</div>
             <p class="belt-headline"><a href="/news/{a["slug"]}" style="color:inherit">{esc(a["title"])}</a></p>
             <p class="belt-byline">{a["display_date"]}</p>
@@ -857,7 +907,7 @@ def gen_people(articles):
     out = ""
     for a in picks:
         out += f"""
-        <div class="person-card">
+        <div class="person-card"{promotion_expiry(a)}>
           <p class="person-title">{esc(a["cat"])} &bull; {a["display_date"]}</p>
           <p class="person-name"><a href="/news/{a["slug"]}">{esc(a["title"])}</a></p>
           <p class="person-desc">{excerpt(a, 190)}</p>
@@ -869,7 +919,7 @@ def gen_more_cards(articles):
     """More from The Wire -- text-only cards, no thumbnails."""
     out = ""
     for a in articles[10:40]:
-        out += f"""          <div class="more-card">
+        out += f"""          <div class="more-card"{promotion_expiry(a)}>
             <span class="more-card-label">{esc(a["cat"])}</span>
             <p class="more-card-headline"><a href="/news/{a["slug"]}">{esc(a["title"])}</a></p>
             <p class="more-card-date">By {esc(a["byline"])} &bull; {a["display_date"]}</p>

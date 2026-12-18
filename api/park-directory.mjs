@@ -2,6 +2,7 @@ import { createRequire } from 'node:module';
 
 const require = createRequire(import.meta.url);
 const parks = require('../data/pittsburgh-parks.json');
+const guides = require('../data/pittsburgh-park-guides.json');
 const shell = require('../scripts/parks-shell.cjs');
 const SITE = 'https://www.thepittsburghwire.com';
 const CITY = 'https://www.pittsburghpa.gov/Recreation-Events/CitiParks/Our-Parks';
@@ -52,6 +53,8 @@ function parkLabel(entry) {
   return link(entry.path, entry.park.name) + ' · ' + escape(entry.park.address);
 }
 function render(entry, published) {
+  const guide = guides[entry.slug];
+  const guideSection = guide ? '<section class="park-local-guide">' + guide.content.join('\n') + '</section>' : '';
   const parkEntries = published.filter(item => item.kind === 'park');
   if (entry.kind === 'hub') {
     const categoryLinks = published.filter(item => item.kind === 'group').map(item => link(item.path, item.group.title));
@@ -59,7 +62,7 @@ function render(entry, published) {
       (parkEntries.length ? '<h2>Browse park profiles</h2>' + list(parkEntries.map(parkLabel)) : '') +
       '<p>Addresses and facilities come from the city’s parks directory. Check current conditions before traveling.</p>' +
       '<p>' + link('/news/parks/', 'Follow Pittsburgh parks and trails news') + '</p>' +
-      '<p>' + link(CITY, 'Official CitiParks directory') + '</p>';
+      '<p>' + link(CITY, 'Official CitiParks directory') + '</p>' + guideSection;
     return document(entry, 'Pittsburgh Parks Directory', 'Find Pittsburgh parks by location, playgrounds, courts, pools, dog areas, and shelters.', content);
   }
   if (entry.kind === 'group') {
@@ -72,7 +75,7 @@ function render(entry, published) {
       const label = match ? parkLabel(match) : escape(park.name + ' · ' + park.address);
       return label + ' · ' + escape(park[field]);
     }));
-    return document(entry, title, description, summary + '<p>' + link(CITY, 'Check the full city directory for facility details') + '.</p>');
+    return document(entry, title, description, summary + '<p>' + link(CITY, 'Check the full city directory for facility details') + '.</p>' + guideSection);
   }
   const park = entry.park;
   const facts = [['Address', [park.address, park.zip].filter(Boolean).join(', ')], ['Neighborhood', park.neighborhood],
@@ -88,7 +91,7 @@ function render(entry, published) {
     'frick-park': '<section><h2>Frick Environmental Center accessibility plans</h2><p>' + link('/news/frick-environmental-center-accessibility-upgrades-pittsburgh', 'Read about the proposed accessibility upgrades') + ' to see plans for parking, accessible routes, restrooms and Trackchairs.</p></section>',
     'spring-hill-park': '<section><h2>Spring Hill Park improvements</h2><p>' + link('/news/spring-hill-park-improvements-pittsburgh', 'Read about the park improvements') + ' for the latest reported construction schedule and plans for the playground, field and restrooms.</p></section>',
   }[park.slug] ?? '';
-  return document(entry, park.name + ', Pittsburgh', 'Find ' + park.name + ' in Pittsburgh, with its listed location and amenities.', details + resources + coverage +
+  return document(entry, park.name + ', Pittsburgh', 'Find ' + park.name + ' in Pittsburgh, with its listed location and amenities.', details + resources + coverage + guideSection +
     (nearby.length ? '<section><h2>Other parks listed in the same area</h2>' + list(nearby.map(parkLabel)) + '</section>' : ''));
 }
 
@@ -107,7 +110,7 @@ export function serve(request, now = Date.now()) {
   if (slug === 'sitemap' || url.pathname === '/parks-sitemap.xml') {
     const xml = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">' +
       published.map(entry => '<url><loc>' + SITE + entry.path + '</loc><lastmod>' +
-        new Date(entry.time).toISOString() + '</lastmod></url>').join('') + '</urlset>';
+        (guides[entry.slug]?.modified ?? new Date(entry.time).toISOString()) + '</lastmod></url>').join('') + '</urlset>';
     return send(request, xml, 200, 'application/xml; charset=utf-8');
   }
   const entry = bySlug.get(slug);

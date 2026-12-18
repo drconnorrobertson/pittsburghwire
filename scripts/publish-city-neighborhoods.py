@@ -272,17 +272,25 @@ def reference(item, by_slug, city):
 <p>{link(INDEX + "#all-city-neighborhoods", "See all 90 Pittsburgh neighborhoods")}</p></section>'''
 
 
+def local_guide(path):
+    if not path.is_file():
+        return ""
+    return '<section class="city-reference city-local-guide">' + path.read_text(encoding="utf-8") + '</section>'
+
+
 def publish():
     data = json.loads((ROOT / "data/city-neighborhood-boundaries.json").read_text())
     items = data["neighborhoods"]
     by_slug = {item["slug"]: item for item in items}
     if len(items) != 90 or len(by_slug) != len(items):
         raise ValueError("Expected 90 distinct city neighborhoods")
+    guides = ROOT / "data/neighborhood-guides"
     added = 0
     for item in items:
         url = route(item["slug"])
         path = ROOT / url.strip("/") / "index.html"
         content = reference(item, by_slug, data["city"])
+        content += local_guide(guides / (item["slug"] + ".html.inc"))
         if item["existing"]:
             inject(path, content)
             continue
@@ -295,6 +303,11 @@ def publish():
         path.parent.mkdir(parents=True, exist_ok=True)
         path.write_text(page.replace("</head>", STYLE + "</head>", 1))
         added += 1
+
+    for slug in ("oakland", "lawrenceville"):
+        guide = local_guide(guides / (slug + ".html.inc"))
+        if guide:
+            inject(ROOT / "neighborhoods" / slug / "index.html", guide)
 
     navigation = '<section class="city-reference" id="all-city-neighborhoods"><h2>All 90 Pittsburgh city neighborhoods</h2>'
     navigation += '<p>Browse the city’s mapped neighborhood boundaries. Each entry links to a map and the official sources for checking addresses.</p>'

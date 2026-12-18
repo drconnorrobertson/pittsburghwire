@@ -1,0 +1,942 @@
+{
+  "date": "2026-12-10",
+  "entries": [
+    {
+      "slug": "highmark-first-night-pittsburgh-new-years-eve-2027",
+      "status": "revision_staged",
+      "follow_up_check_from": "2026-12-16",
+      "follow_up": "Confirm the Harmon Brothers age policy and free indoor registration instructions. Check whether the organizer publishes an accessible outdoor viewing or arrival point. Recheck the outdoor schedule and closures before New Year’s Eve.",
+      "source_check": {
+        "summary": "The Trust calendar confirms Harmon Brothers shows at 7:30, 9, and 10:30 p.m. and BANG BANG at 8 and 10:30 p.m. on Thursday, December 31, 2026. The First Night events landing page still shows Wednesday, December 31, which is the prior edition. The announcement page says 2027 programming is forthcoming; the undated visitor page is insufficient to confirm this edition’s fireworks times."
+      },
+      "follow_up_sources": [
+        "https://trustarts.org/pct_home/first-night/plan-your-visit",
+        "https://trustarts.org/event/32865-2026/silent-buster-keaton-shorts",
+        "https://trustarts.org/event/32877-2026/delana-flowers",
+        "https://trustarts.org/production/111016/the-harmon-brothers",
+        "https://trustarts.org/pct_home/visit/accessibility",
+        "https://www.pittsburghzoo.org/event/noon-years-eve/"
+      ],
+      "release_commit": "256144bfd69e77b30ec8a90c25830e2f01fb3469",
+      "indexing_preflight": {
+        "canonical_url": "https://www.thepittsburghwire.com/news/highmark-first-night-pittsburgh-new-years-eve-2027"
+      },
+      "search_console": {
+        "status": "indexed",
+        "next_check": "2026-12-03",
+        "public_query": "First Night Pittsburgh 2027 New Year's Eve",
+        "last_checked": "2026-11-29",
+        "last_crawl_display": "Nov 29, 2026, 2:20:14 AM",
+        "crawler": "Googlebot smartphone",
+        "fetch": "Successful",
+        "google_selected_canonical": "https://www.thepittsburghwire.com/news/highmark-first-night-pittsburgh-new-years-eve-2027",
+        "source": "Direct Search Console URL Inspection in Chrome"
+      },
+      "live_verification": "Staged December 10 revision requires production verification.",
+      "holiday_calendar_check": {
+        "date": "2026-11-29",
+        "commit": "c3f808d34665f0000765ab3c9caea5de54064b02",
+        "source": "https://www.visitpittsburgh.com/events-festivals/holidays/",
+        "summary": "Tourism calendar confirms dates and describes the parade and ball. Cultural Trust still shows the prior edition; keep the detailed lineup follow-up open."
+      },
+      "public_schedule_check": {
+        "date": "2026-11-29",
+        "status": "pending",
+        "summary": "The Cultural Trust main events listing still displays Wednesday, December 31, the prior edition. Its calendar confirms the previously reported Harmon Brothers and BANG BANG performances on Thursday, December 31, 2026. No new 2027 free program times verified.",
+        "sources": [
+          "https://firstnightpgh.trustarts.org/events",
+          "https://firstnightpgh.trustarts.org/fn_home/event-announcement"
+        ]
+      },
+      "public_search_baseline": {
+        "date": "2026-11-29",
+        "query": "First Night Pittsburgh 2027 December 31 2026",
+        "surface": "Desktop Chrome Google; not personalized",
+        "location": "16066 Cranberry Township, PA (IP)",
+        "wire_on_first_page": true,
+        "observed_competitors": [
+          "Pittsburgh Downtown Partnership",
+          "Visit Pittsburgh",
+          "Pittsburgh Cultural Trust",
+          "In Pittsburgh"
+        ]
+      },
+      "visitor_planning_update": {
+        "status": "published_verified",
+        "verified_on": "2026-11-29",
+        "commit": "f59cbd3865eee1f99b08d071275c9f87864ed9bf",
+        "details": "Live guide includes child admission rules, estimated finish times for the late shows, and the Trust’s accommodation contact and advance-notice guidance."
+      },
+      "zoo_event_year_correction": {
+        "status": "published_verified",
+        "commit": "6461907a9a1fcb0e657c7301f48d15e8d266e909",
+        "summary": "Zoo calendar lists December 31 at 9:30 a.m. to 1 p.m.; the linked detail is for 2025, so the 2026 program and event admission are unverified.",
+        "source": "https://www.pittsburghzoo.org/experiences/events/"
+      },
+      "staged_source_review": {
+        "date": "2026-12-10",
+        "summary": "Official outdoor and free indoor schedules confirmed; Zoo now confirms the 2026 Aquarium program. Harmon Brothers venue and production age rules still differ.",
+        "visible_article_words": 2477,
+        "built_article_sha256": "a1fcfb28200390d8b9d6cfd15fbd4b05df7d7bea32c7b4800115d4f6b35bd91d"
+      },
+      "public_search_follow_up": {
+        "date": "2026-12-10",
+        "query": "First Night Pittsburgh 2027 New Year's Eve",
+        "wire_article_on_first_page": false,
+        "footer_location": "Zelienople, Pennsylvania, from IP",
+        "method": "Chrome Google Web; pws=0; results not personalized",
+        "prior_observation": "Pre-release First Night guide absent from the observed first page.",
+        "visible_sources": [
+          "Pittsburgh Cultural Trust",
+          "Rivers and Steel City Homes",
+          "Kidsburgh",
+          "MATO",
+          "WPXI",
+          "Pittsburgh Downtown Partnership"
+        ]
+      }
+    },
+    {
+      "slug": "play-it-forward-pittsburgh-toy-donations-volunteers-december-2026",
+      "status": "revision_staged",
+      "release_commit": "2531762054d46ab79c7163a5a0fd45c4dcf6e5e9",
+      "deployment": "https://vercel.com/drconnorrobertsons-projects/pittsburghwire/CWnTspC2NLAZuEQZNs2DGqSY7W16",
+      "follow_up_check_from": "2026-12-12",
+      "follow_up": "Before noon, check for any changes to walk-in pickup. After the event, mark 2026 pickup closed and confirm any organizer-reported outcomes before adding them.",
+      "follow_up_sources": [
+        "https://www.playitforwardpittsburgh.com/drop-off-locations.html",
+        "https://www.playitforwardpittsburgh.com/volunteer.html",
+        "https://www.playitforwardpittsburgh.com/receive-toys.html"
+      ],
+      "live_verification": "Staged December 10 revision requires production verification.",
+      "search_console": {
+        "status": "inspection pending",
+        "next_check": "2026-12-03",
+        "public_query": "Play it Forward Pittsburgh toy donation December 2026"
+      },
+      "resident_resources_link_commit": "ae6528908e8c08b6dc44441b64c8859f3133cdf8",
+      "volunteer_check_in_update": {
+        "date": "2026-11-29",
+        "commit": "c1ccc84a9cdf81d661d1b8f807c653a7c4b3c46b",
+        "source": "https://www.playitforwardpittsburgh.com/volunteer.html",
+        "summary": "Added West Hall entrance on 10th Street, first-floor Hall E sign-in, adult supervision and example volunteer assignments."
+      },
+      "staged_source_review": {
+        "date": "2026-12-10",
+        "summary": "Organizer lists December 12 noon–2 walk-in pickup and full reservations. Three toys per child is an organizer target. Removed the 2025 family limit.",
+        "visible_article_words": 2030,
+        "built_article_sha256": "55cdae1fe2eaa38b5e113ef2e4836f9338e63b432be8949a4e98e6df881bab9b"
+      }
+    },
+    {
+      "slug": "pittsburgh-pgh2050-comprehensive-plan-public-comment",
+      "status": "revision_staged",
+      "follow_up_check_from": "2026-12-15",
+      "follow_up": "Check the policy briefing, publicly accessible draft, survey closing date, formal comment channel and office hours. Confirm the January 12 briefing separately.",
+      "follow_up_sources": [
+        "https://www.pittsburghpa.gov/Business-Development/City-Planning/City-Planning-Meeting-Calendar/PC-Agendas/Planning-Commission-December-1-2026",
+        "https://www.pittsburghpa.gov/files/assets/city/v/1/dcp/documents/planning-commission/pc-december-1-2026/pgh2050-pc-briefing-presentation-_-section-2-_-2026-12-01.pdf",
+        "https://engage.pittsburghpa.gov/citywide-comprehensive-plan",
+        "https://pgh2050.com/"
+      ],
+      "search_console": {
+        "status": "inspection pending",
+        "next_check": "2026-12-03",
+        "public_query": "Pittsburgh PGH2050 comprehensive plan public comment December 2026",
+        "measurement": "Record exact-URL Web clicks and impressions in direct Search Console and the Wire’s placement, if visible, and local competing domains for the saved Google query. Record browser location and personalization settings and repeat in equal windows."
+      },
+      "live_verification": "Staged December 10 revision requires production verification.",
+      "indexing_preflight": {
+        "canonical_url": "https://www.thepittsburghwire.com/news/pittsburgh-pgh2050-comprehensive-plan-public-comment",
+        "canonical_matches": true,
+        "listed_in": [
+          "main sitemap",
+          "news sitemap",
+          "news RSS"
+        ]
+      },
+      "staged_source_review": {
+        "date": "2026-12-10",
+        "summary": "Official hub lists separate draft survey and general comment form. Survey submissions and deadline unverified. EngagePGH redirected to sign-in. Search metadata reflects the draft feedback guide.",
+        "visible_article_words": 2112,
+        "built_article_sha256": "8d34e425a0cb8a2307d248f04d6efd26c1222e80f4299146226b9360f09a542b"
+      }
+    },
+    {
+      "slug": "pittsburgh-eco-agriculture-food-grants-december-2026",
+      "url": "https://www.thepittsburghwire.com/news/pittsburgh-eco-agriculture-food-grants-december-2026",
+      "status": "revision_staged",
+      "release_commit": "c0933b931404dbe714cfa54444f8cdea69af966d",
+      "live_verification": "Staged December 10 revision requires production verification.",
+      "follow_up_check_from": "2026-12-17",
+      "follow_up": "Check for any deadline extension or closure. Around January 18, verify the next application stage.",
+      "follow_up_sources": [
+        "https://www.peali.org/request-for-proposals",
+        "https://www.grantinterface.com/Home/Logon?urlkey=thesampsonfoundation"
+      ],
+      "search_console": {
+        "status": "Unknown to Google in indexed report; live test eligible",
+        "last_checked": "2026-11-29",
+        "source": "Direct Chrome Google Search Console URL Inspection",
+        "indexing_request": "Daily quota exceeded",
+        "next_check": "2026-11-30"
+      },
+      "staged_source_review": {
+        "date": "2026-12-10",
+        "summary": "Sponsor lists December 16 at 11:59 p.m. without a time zone. Replaced expired session instructions with the sponsor FAQ and applicant support.",
+        "visible_article_words": 2013,
+        "built_article_sha256": "972daf9d768193ad0734accc10f955925ac57988e8ec76bfd5d624e41ff57bf4"
+      },
+      "application_deadline": {
+        "deadline": "2026-12-16",
+        "label": "PEALI letter of intent. Sponsor lists 11:59 p.m. without a time zone.",
+        "source": "https://www.peali.org/request-for-proposals"
+      }
+    },
+    {
+      "slug": "tree-pittsburgh-squirrel-hill-pruning-workshop-december-12-2026",
+      "status": "revision_staged",
+      "commit": "618a5c44546d822bf53ba86e4a400f10978275c1",
+      "change": "Added the organizer’s direct signup form and advised readers to confirm the meeting point and availability.",
+      "live_verification": "Staged December 10 revision requires production verification.",
+      "follow_up_check_from": "2026-12-11",
+      "follow_up": "Check signup and any weather or arrival change. Use the organizer’s confirmation for meeting specifics.",
+      "follow_up_sources": [
+        "https://www.treepittsburgh.org/events/pruning-workshop-in-squirrel-hill/",
+        "https://www.mobilize.us/treepittsburgh/event/1081448/"
+      ],
+      "meeting_point_update": {
+        "date": "2026-11-29",
+        "commit": "1358f7b247793c255a6802f8012d0ced1d02bb07",
+        "source": "https://www.mobilize.us/treepittsburgh/event/1081448/",
+        "summary": "Tree Pittsburgh’s registration page lists Murray Avenue and Forbes Avenue as the meeting point. Added to the story. Keep the availability and day-of logistics follow-up open."
+      },
+      "staged_source_review": {
+        "date": "2026-12-10",
+        "summary": "Organizer confirms December 12 9 a.m.–noon, ages and equipment. Registration link resolves, remaining spaces unverified. Reframed December 5 training as past.",
+        "visible_article_words": 2061,
+        "built_article_sha256": "a7322977d555fbd38ac1b09a000375d0cae2d010e5433261e286f226e588da27"
+      }
+    },
+    {
+      "slug": "lawrenceville-cookie-tour-pittsburgh-december-2026",
+      "status": "revision_staged",
+      "commit": "8e83ab45f0bb5126b4297d012eebd1a01e30cd05",
+      "live_verification": "Article, news archive, RSS, main sitemap and news sitemap checked live.",
+      "follow_up_check_from": "2026-12-12",
+      "follow_up": "Check organizer changes before noon and confirm map, shuttle and tree lighting. After the event, mark the 2026 tour elapsed and check for organizer-reported outcomes.",
+      "follow_up_sources": [
+        "https://lawrencevilletogether.org/lawrenceville-cookie-tour/",
+        "https://alleghenycemetery.com/event/tree-lighting-lawrenceville-cookie-walk/"
+      ],
+      "public_search_baseline": {
+        "query": "Lawrenceville Cookie Tour December 12 2026 Pittsburgh",
+        "checked_at": "2026-11-29 08:49:24 UTC",
+        "wire_article_on_first_page": false,
+        "footer_location": "16066, Cranberry Township, PA, from IP",
+        "settings": "Google desktop All results with pws=0; footer indicated no personalization.",
+        "sources": [
+          "Lawrenceville Together",
+          "Allegheny Cemetery",
+          "Allison Pochapin",
+          "Deep Arrival"
+        ]
+      },
+      "neighborhood_guide_link": {
+        "status": "published_verified",
+        "url": "https://www.thepittsburghwire.com/neighborhoods/lawrenceville/",
+        "commit": "8a58fac253691bd3063f3ecf4dc1a6b8850fbbd9"
+      },
+      "indexing_preflight": {
+        "canonical_url": "https://www.thepittsburghwire.com/news/lawrenceville-cookie-tour-pittsburgh-december-2026"
+      },
+      "search_console": {
+        "checked_at": "2026-11-29 08:50:13 UTC",
+        "status": "URL unknown to Google; no referring sitemap detected",
+        "request_indexing": "Daily quota exceeded. Google did not accept the request.",
+        "next_check": "2026-11-30",
+        "measurement": "Check URL Inspection again. If still unknown, verify public discovery links and retry the indexing request once quota has reset."
+      },
+      "reader_discovery": {
+        "checked_on": "2026-11-29",
+        "section_archive": "/news/neighborhoods/",
+        "linked_guide": "/neighborhoods/lawrenceville/"
+      },
+      "public_search_follow_up": {
+        "date": "2026-12-10",
+        "query": "Lawrenceville Cookie Tour December 12 2026 Pittsburgh",
+        "wire_web_result_position": 2,
+        "footer_location": "Zelienople, Pennsylvania, from IP",
+        "method": "Chrome Google Web; pws=0; results not personalized",
+        "prior_observation": "Absent from observed first page at Cranberry Township baseline. Different footer location limits comparison.",
+        "visible_sources": [
+          "Lawrenceville Together (1)",
+          "The Pittsburgh Wire (2)",
+          "MATO (3)"
+        ]
+      },
+      "staged_source_review": {
+        "date": "2026-12-10",
+        "summary": "Organizer calendar, map, shuttle, parking and event times verified.",
+        "visible_article_words": 2027,
+        "built_article_sha256": "7e985a69fb213432d1737f6e1cc334777e16b421782ce63575bb09fc0b4c33de"
+      }
+    },
+    {
+      "slug": "frick-environmental-center-accessibility-upgrades-pittsburgh",
+      "status": "revision_staged",
+      "follow_up_check_from": "2026-12-17",
+      "follow_up": "Check whether the revised schematic survey can be submitted, whether it has a closing date, and whether the Conservancy publishes Trackchair reservation dates. Verify dated funding or construction information before updating the project timeline.",
+      "follow_up_sources": [
+        "https://engage.pittsburghpa.gov/frick-ada",
+        "https://engage.pittsburghpa.gov/fec-sensory-classroom"
+      ],
+      "live_verification": "December 10 revision requires production verification.",
+      "search_console": {
+        "status": "inspection pending",
+        "next_check": "2026-12-01",
+        "public_query": "Frick Environmental Center accessibility upgrades Pittsburgh"
+      },
+      "visitor_guide_link": {
+        "url": "https://www.thepittsburghwire.com/parks/frick-park/",
+        "status": "live",
+        "description_update": "published_verified",
+        "commit": "af368a18d6e1835b485211a281773e0c69a844eb",
+        "live_verification": "Public article links to the Frick Park guide and describes its listed location, amenities, and current park information links."
+      },
+      "visitor_access_check": {
+        "date": "2026-11-29",
+        "summary": "The city project page names the existing Sensory Nature Trail and Trackchair program. The Conservancy’s previously linked Trackchair program URL returned HTTP 410 through web retrieval, and no current official booking page was verified. Do not present reservations as open until the operator confirms current access.",
+        "follow_up": "Look for a new official Trackchair booking page or a dated opening announcement and verify the campus survey’s availability.",
+        "sources": [
+          "https://engage.pittsburghpa.gov/frick-ada",
+          "https://pittsburghparks.org/trackchair-program/"
+        ]
+      },
+      "public_search_baseline": {
+        "date": "2026-11-29",
+        "query": "Frick Environmental Center accessibility upgrades Pittsburgh",
+        "method": "Chrome, Google Web, personalization disabled, 16066 Cranberry Township PA IP location",
+        "visible_sources": [
+          "Engage PGH",
+          "Pittsburgh Parks Conservancy",
+          "WTAE",
+          "WESA"
+        ],
+        "wire_article_on_first_page": false,
+        "footer_location": "16066, Cranberry Township, PA"
+      },
+      "staged_source_review": {
+        "date": "2026-12-10",
+        "summary": "Schematic is available. Survey form and deadline remain unverified. Replaced unavailable Trackchair booking link with city visitor resources.",
+        "visible_article_words": 2329,
+        "built_article_sha256": "2f0628491880e28b46078e2df2a1b60770c49a7775d0cb5572c1093690319d8c"
+      }
+    },
+    {
+      "section": "best/things-to-do",
+      "slug": "this-weekend",
+      "status": "revision_staged",
+      "follow_up_check_from": "2026-12-14",
+      "follow_up": "After the weekend, replace the December 12–13 listings and the South Park holiday skate with current outings. Verify each replacement against the organizer’s date, venue and participation instructions.",
+      "follow_up_sources": [
+        "https://www.visitpittsburgh.com/events-festivals/"
+      ],
+      "live_verification": "December 10 revision awaits production verification.",
+      "url": "https://www.thepittsburghwire.com/best/things-to-do/this-weekend/"
+    },
+    {
+      "slug": "fourth-river-free-music-design-workshops-pittsburgh-december-2026",
+      "status": "revision_staged",
+      "follow_up_check_from": "2026-12-11",
+      "follow_up": "Recheck public panel reservations and workshop timing. If the organizer resolves the conflicting time, update the article.",
+      "source_check": {
+        "summary": "The Trust lists a December 4 album-design panel at 5:30 p.m. at Wood Street Galleries and two free December 12 listings at Tech25 in Mount Oliver. The hands-on Resolume workshop is for adults 18 and older, requires an application, and asks participants to bring a laptop. The Fourth River application confirms the workshop is noon to 3 p.m. and the panel is 4 to 6 p.m. Eastern."
+      },
+      "follow_up_sources": [
+        "https://ra.co/events/2573067"
+      ],
+      "release_commit": "d177df63b5adb86280b291aad63f516ecc908564",
+      "indexing_preflight": {
+        "canonical_url": "https://www.thepittsburghwire.com/news/fourth-river-free-music-design-workshops-pittsburgh-december-2026"
+      },
+      "service_guide": {
+        "url": "https://www.thepittsburghwire.com/news/free-art-galleries-pittsburgh-cultural-district-winter-2026-2027",
+        "refresh_after": "2026-12-05",
+        "refresh_instruction": "Remove the dated December 4 album-design panel recommendation from the gallery itinerary after the panel. Keep the Fourth River article available for readers planning the December 12 events."
+      },
+      "live_verification": "December 10 revision awaits production verification."
+    },
+    {
+      "slug": "pittsburgh-repair-cafe-construction-junction-december-2026",
+      "status": "revision_staged",
+      "release_commit": "5b891f10e23366f117db966666f54cbd8d113e43",
+      "follow_up_check_from": "2026-12-29",
+      "follow_up": "Check whether the January 2 Repair Café and its entrance are confirmed despite the announced store inventory closure.",
+      "follow_up_sources": [
+        "https://www.repaircafepgh.com/events/2026-dec-repair-cafe-elgdf"
+      ],
+      "search_console": {
+        "status": "inspection pending",
+        "next_check": "2026-12-03",
+        "public_query": "Pittsburgh Repair Cafe Construction Junction December 5 2026"
+      },
+      "live_verification": "December 10 revision awaits production verification."
+    },
+    {
+      "slug": "manchester-park-renovation-state-grant-2026",
+      "status": "revision_staged",
+      "follow_up_check_from": "2027-02-15",
+      "follow_up": "Check for procurement, the spring construction schedule and a dated notice on park access.",
+      "follow_up_sources": [
+        "https://www.pittsburghpa.gov/News-articles/Homepage/City-Receives-125000-State-Grant-for-Manchester-Park-Renovation"
+      ],
+      "live_verification": "Staged article awaits production verification.",
+      "staged_source_review": {
+        "date": "2026-12-10",
+        "visible_article_words": 2083,
+        "built_article_sha256": "a376749435f96527de72d0bf71e9dd2433087d1fead9c5b30eff2cdb8c95c764"
+      }
+    },
+    {
+      "slug": "riverview-park-improvements-watsons-cabin-survey",
+      "status": "revision_staged",
+      "follow_up_check_from": "2026-12-17",
+      "follow_up": "Check for a posted survey closing date and any meeting materials. Verify the current survey listing before promoting participation again.",
+      "follow_up_sources": [
+        "https://engage.pittsburghpa.gov/watsons-cabin"
+      ],
+      "live_verification": "Staged article awaits production verification.",
+      "staged_source_review": {
+        "date": "2026-12-10",
+        "summary": "The city page now lists December 10 as the survey start and marks the activity active.",
+        "visible_article_words": 2143,
+        "built_article_sha256": "ed3903edc7d17f4e18d4eedc4ec759a8008512f9a645b055bf5dc157c6b5d815"
+      },
+      "indexing_preflight": {
+        "canonical_url": "https://www.thepittsburghwire.com/news/riverview-park-improvements-watsons-cabin-survey"
+      }
+    },
+    {
+      "slug": "pittsburgh-locksmiths-shop-mobile-service-three-options",
+      "url": "https://www.thepittsburghwire.com/news/pittsburgh-locksmiths-shop-mobile-service-three-options",
+      "status": "revision_staged",
+      "live_verification": "Staged December 10 revision awaits production verification.",
+      "staged_source_review": {
+        "date": "2026-12-10",
+        "visible_article_words": 2044,
+        "built_article_sha256": "329bac9430a6271e131d795a5713e4a4930a37f4215bf1264553a8865a33d7b5"
+      },
+      "search_console": {
+        "performance_baseline": {
+          "start": "2026-11-09",
+          "end": "2026-12-06",
+          "clicks": 0,
+          "impressions": 17722,
+          "ctr_percent": 0,
+          "average_position": 9.3,
+          "next_check": "2027-01-11",
+          "note": "The query “best locksmith in pittsburgh” accounted for 17,566 impressions, zero clicks and average position 9.3.",
+          "comparison_instruction": "Wait for 28 complete days after the new article is verified live before comparing. Use Web, this exact page, and the same query filter for the query-level comparison."
+        }
+      }
+    },
+    {
+      "slug": "opal-grand-buffet-waterfront-homestead-pittsburgh",
+      "url": "https://www.thepittsburghwire.com/news/opal-grand-buffet-waterfront-homestead-pittsburgh",
+      "status": "revision_staged",
+      "follow_up_check_from": "2026-12-12",
+      "follow_up": "Recheck any public grand-opening instructions and whether the restaurant posts current hours or buffet rates.",
+      "follow_up_sources": [
+        "https://opalbuffetusa.com/",
+        "https://www.waterfrontpgh.com/stores/opal-grand-buffet/",
+        "https://www.flite.city/e/niiko-x-swae",
+        "https://www.rideprt.org/globalassets/active-schedules/64.pdf"
+      ],
+      "live_verification": "Staged December 10 revision awaits production verification.",
+      "staged_source_review": {
+        "date": "2026-12-10",
+        "visible_article_words": 2167,
+        "built_article_sha256": "e35d47ca6b2710b8d135df692b89504a0bbb6baa0401074cad6dfda8e07efa08",
+        "summary": "Opal and The Waterfront confirm dinner hours. Adult and child prices remain unposted. Promoter listing confirms the separate nightclub event, and official PRT timetable supplies Saturday arrival/return context."
+      },
+      "search_console": {
+        "performance_baseline": {
+          "start": "2026-11-09",
+          "end": "2026-12-06",
+          "clicks": 763,
+          "impressions": 49593,
+          "ctr_percent": 1.5,
+          "average_position": 8.2,
+          "next_check": "2027-01-11",
+          "note": "Menu, price and location queries were visible in the page-filtered report. The short price query earned 98 clicks from 1,781 impressions; the menu query earned 54 from 2,302.",
+          "comparison_instruction": "Use the exact page and Web search type after 28 complete days of the revision verified live. Keep branded, price and menu queries separate."
+        }
+      }
+    },
+    {
+      "slug": "pittsburgh-airport-pickup-free-wait-lot-guide",
+      "section": "news",
+      "url": "https://www.thepittsburghwire.com/news/pittsburgh-airport-pickup-free-wait-lot-guide",
+      "status": "revision_staged",
+      "live_verification": "Staged revision awaits production verification.",
+      "staged_source_review": {
+        "date": "2026-12-10",
+        "visible_article_words": 2020,
+        "built_article_sha256": "e1014f5bf60364f40e2479cca1369802cc45a65ec88518f5da2a5d57f95534db"
+      },
+      "search_console": {
+        "performance_baseline": {
+          "start": "2026-11-09",
+          "end": "2026-12-06",
+          "clicks": 159,
+          "impressions": "4.09K",
+          "ctr_percent": 3.9,
+          "average_position": 6,
+          "next_check": "2027-01-11",
+          "comparison_instruction": "Use the exact page filter and Web search type after 28 complete days of the revision verified live."
+        }
+      }
+    },
+    {
+      "slug": "pittsburgh-buffet-restaurants-three-options",
+      "section": "news",
+      "url": "https://www.thepittsburghwire.com/news/pittsburgh-buffet-restaurants-three-options",
+      "status": "revision_staged",
+      "live_verification": "Staged revision awaits production verification.",
+      "staged_source_review": {
+        "date": "2026-12-10",
+        "visible_article_words": 2051,
+        "built_article_sha256": "52978e85b69d3eb396b60f151cce8ed36bfd59d1826c723e5c11d003ddc61b0f"
+      },
+      "search_console": {
+        "performance_baseline": {
+          "start": "2026-11-09",
+          "end": "2026-12-06",
+          "clicks": 60,
+          "impressions": 5309,
+          "ctr_percent": 1.1,
+          "average_position": 8.6,
+          "next_check": "2027-01-11",
+          "comparison_instruction": "Use the exact page filter and Web search type after 28 complete days of the revision verified live."
+        }
+      }
+    },
+    {
+      "slug": "elia-estiatorio",
+      "section": "directory",
+      "url": "https://www.thepittsburghwire.com/directory/elia-estiatorio/",
+      "status": "revision_staged",
+      "live_verification": "Staged revision awaits production verification.",
+      "staged_source_review": {
+        "date": "2026-12-10",
+        "visible_article_words": 2059,
+        "built_article_sha256": "3a7a6f856c8912dff827f5867d24ed0e2b65f616e01b0fc41cff044bb487a654"
+      },
+      "search_console": {
+        "performance_baseline": {
+          "start": "2026-11-09",
+          "end": "2026-12-06",
+          "clicks": 7,
+          "impressions": 6129,
+          "ctr_percent": 0.1,
+          "average_position": 8.4,
+          "next_check": "2027-01-11",
+          "comparison_instruction": "Use the exact page filter and Web search type after 28 complete days of the revision verified live."
+        }
+      }
+    },
+    {
+      "slug": "cafe-raymond-brentwood-brownsville-road-october-2026",
+      "url": "https://www.thepittsburghwire.com/news/cafe-raymond-brentwood-brownsville-road-october-2026",
+      "status": "revision_staged",
+      "live_verification": "Staged revision awaits production verification.",
+      "follow_up_check_from": "2026-12-17",
+      "follow_up": "Check Brentwood’s official current hours, service cutoff and order availability.",
+      "follow_up_sources": [
+        "https://caferaymond.com/"
+      ],
+      "staged_source_review": {
+        "date": "2026-12-10",
+        "visible_article_words": 2129,
+        "built_article_sha256": "8c4280b775670f67013c23305b9164005a6f5076047cf460f58f7c2b40e2d4f7"
+      },
+      "search_console": {
+        "performance_baseline": {
+          "start": "2026-11-09",
+          "end": "2026-12-06",
+          "clicks": 96,
+          "impressions": 2087,
+          "ctr_percent": 4.6,
+          "average_position": 4.3,
+          "next_check": "2027-01-11",
+          "comparison_instruction": "Use the exact page filter and Web search type after 28 complete days of the revision verified live."
+        }
+      }
+    },
+    {
+      "slug": "homestead-waterfront-new-development-pittsburgh",
+      "url": "https://www.thepittsburghwire.com/news/homestead-waterfront-new-development-pittsburgh/",
+      "status": "revision_staged",
+      "live_verification": "Staged revision awaits production verification.",
+      "follow_up_check_from": "2027-01-07",
+      "follow_up": "Check current developer, borough and tenant records for any dated leasing or tenant-opening announcements.",
+      "follow_up_sources": [
+        "https://www.waterfrontpgh.com/"
+      ],
+      "staged_source_review": {
+        "date": "2026-12-10",
+        "visible_article_words": 2134,
+        "built_article_sha256": "f3b71e19af66fef29df3d84a07c3db8af2d9bf0b7f685978acc1ac8539327e1c"
+      },
+      "search_console": {
+        "performance_baseline": {
+          "start": "2026-11-09",
+          "end": "2026-12-06",
+          "clicks": 76,
+          "impressions": 776,
+          "ctr_percent": 9.8,
+          "average_position": 5.5,
+          "next_check": "2027-01-11",
+          "comparison_instruction": "Use the exact page filter and Web search type after 28 complete days of the revision verified live."
+        }
+      }
+    },
+    {
+      "slug": "isalys-strip-district-pittsburgh-summer-2026",
+      "url": "https://www.thepittsburghwire.com/news/isalys-strip-district-pittsburgh-summer-2026",
+      "status": "revision_staged",
+      "live_verification": "Staged revision awaits production verification.",
+      "follow_up_check_from": "2026-12-17",
+      "follow_up": "Check for a dated public opening notice, first-week hours and a published opening menu.",
+      "follow_up_sources": [
+        "https://isalys.com/retro-store/"
+      ],
+      "staged_source_review": {
+        "date": "2026-12-10",
+        "visible_article_words": 2091,
+        "built_article_sha256": "ca6c750def8fe8e8b4796b4ff209569a9cfc5af247434ad3e9a88bf2d6ace070"
+      },
+      "search_console": {
+        "performance_baseline": {
+          "start": "2026-11-09",
+          "end": "2026-12-06",
+          "clicks": 59,
+          "impressions": 2343,
+          "ctr_percent": 2.5,
+          "average_position": 6.8,
+          "next_check": "2027-01-11",
+          "comparison_instruction": "Use the exact page filter and Web search type after 28 complete days of the revision verified live."
+        }
+      }
+    },
+    {
+      "slug": "allegheny-library-community-support-december-2026",
+      "status": "new_story_staged",
+      "follow_up_check_from": "2026-12-12",
+      "follow_up": "Confirm whether a new branch-by-branch rotation has been posted. After December 12, describe the prior schedule as elapsed and direct residents to branch staff for a current appointment. Keep the countywide request instructions unless the association changes them.",
+      "follow_up_sources": [
+        "https://aclalibraries.org/what-we-do/community-support-services/"
+      ],
+      "indexing_preflight": {
+        "canonical_url": "https://www.thepittsburghwire.com/news/allegheny-library-community-support-december-2026"
+      },
+      "staged_source_review": {
+        "date": "2026-12-10",
+        "summary": "The association lists countywide requests and an in-person rotation through December 12.",
+        "visible_article_words": 2076,
+        "built_article_sha256": "87f9fa43211fb91fcbc0a7206333d76e7b0b4020b2c36203e8cb7cdfb92728f5"
+      }
+    },
+    {
+      "slug": "grable-foundation-youth-grants-2027",
+      "status": "revision_staged",
+      "follow_up_check_from": "2027-01-04",
+      "follow_up": "Confirm January 15 is still the deadline for invited proposals and April 10 is still the July-cycle inquiry deadline.",
+      "follow_up_sources": [
+        "https://grable.org/apply-for-a-grant/"
+      ],
+      "indexing_preflight": {
+        "canonical_url": "https://www.thepittsburghwire.com/news/grable-foundation-youth-grants-2027"
+      },
+      "staged_source_review": {
+        "date": "2026-12-10",
+        "summary": "Official March proposal and July inquiry dates confirmed; March inquiry date retained for context.",
+        "visible_article_words": 2078,
+        "built_article_sha256": "195b1219b56d122f2f78ffde5bec0395950ea2f587b5c2195ce025f6ef2b25d4"
+      }
+    },
+    {
+      "slug": "north-south-park-holiday-skating-december-2026",
+      "status": "revision_staged",
+      "follow_up_check_from": "2026-12-13",
+      "follow_up": "Check the county event listing and Parks weather updates before the event, then shift the article to regular skating after December 13. Add an event outcome only if the county confirms it.",
+      "follow_up_sources": [
+        "https://www.alleghenycounty.us/Parks-and-Events/Special-Events/Skate-into-the-Holidays/SP-Skate-into-the-Holidays"
+      ],
+      "indexing_preflight": {
+        "canonical_url": "https://www.thepittsburghwire.com/news/north-south-park-holiday-skating-december-2026"
+      },
+      "staged_source_review": {
+        "date": "2026-12-10",
+        "summary": "The county still lists 3 to 7 p.m. Sunday at South Park, weather permitting, with event ticket links and door sales.",
+        "visible_article_words": 2071,
+        "built_article_sha256": "86a78f1f0e145f3af64d73cf6f047a31096801d6b9b2deaf6addd6069d4d597e"
+      }
+    },
+    {
+      "slug": "garfield-bloomfield-winter-coat-giveaway-december-19-2026",
+      "status": "new_story_staged",
+      "follow_up_check_from": "2026-12-18",
+      "follow_up": "Before pickup day, check organizer instructions and registration availability. After the event, update pickup status and confirm any organizer-reported outcomes.",
+      "follow_up_sources": [
+        "https://bloomfield-garfield.org/community/holiday-cheer-2026/"
+      ],
+      "indexing_preflight": {
+        "canonical_url": "https://www.thepittsburghwire.com/news/garfield-bloomfield-winter-coat-giveaway-december-19-2026"
+      },
+      "staged_source_review": {
+        "date": "2026-12-10",
+        "visible_article_words": 2085,
+        "built_article_sha256": "a9cba6c470a468a91b14126c543013ee12ed0ca6a4263eafa6c39dbda1fd20cb"
+      }
+    },
+    {
+      "slug": "boulevard-of-the-allies-downtown-renovation-grant-december-2026",
+      "status": "revision_staged",
+      "follow_up_check_from": "2027-01-11",
+      "follow_up": "Check for the state award decision and separate design or construction notices. Keep the September PennDOT agreement distinct.",
+      "follow_up_sources": [
+        "https://pittsburgh.openpennsylvania.org/meetings/2026-12-08-city-council-december-8-2026-a499916c-adae-4871-8fb9-5c7caa7b0967"
+      ],
+      "indexing_preflight": {
+        "canonical_url": "https://www.thepittsburghwire.com/news/boulevard-of-the-allies-downtown-renovation-grant-december-2026"
+      },
+      "staged_source_review": {
+        "date": "2026-12-10",
+        "visible_article_words": 2051,
+        "built_article_sha256": "42a01a16ac275f58bc97c0c54b13290902f5198b4e7d1a9cea67f9ebe7da8bbc"
+      }
+    },
+    {
+      "slug": "grandview-tree-shed-maintenance-grant-pittsburgh-december-2026",
+      "status": "revision_staged",
+      "follow_up_check_from": "2027-01-11",
+      "follow_up": "Check for a state award decision, tree work limits and any overlook access notice.",
+      "follow_up_sources": [
+        "https://pittsburgh.openpennsylvania.org/meetings/2026-12-08-city-council-december-8-2026-a499916c-adae-4871-8fb9-5c7caa7b0967"
+      ],
+      "indexing_preflight": {
+        "canonical_url": "https://www.thepittsburghwire.com/news/grandview-tree-shed-maintenance-grant-pittsburgh-december-2026"
+      },
+      "staged_source_review": {
+        "date": "2026-12-10",
+        "visible_article_words": 2047,
+        "built_article_sha256": "a93c5f4f771f994d9e8a22e15ca4bbb478ee9c4ea4b0ee133334698949871b94"
+      }
+    },
+    {
+      "slug": "wabash-park-randy-martini-renaming-hearing-pittsburgh-2026",
+      "status": "revision_staged",
+      "follow_up_check_from": "2027-01-11",
+      "follow_up": "Check whether CitiParks and reservation records now show the approved Randy C. Martini names. Confirm any signage timetable with the city.",
+      "follow_up_sources": [
+        "https://pittsburgh.openpennsylvania.org/meetings/2026-12-08-city-council-december-8-2026-a499916c-adae-4871-8fb9-5c7caa7b0967"
+      ],
+      "indexing_preflight": {
+        "canonical_url": "https://www.thepittsburghwire.com/news/wabash-park-randy-martini-renaming-hearing-pittsburgh-2026"
+      },
+      "staged_source_review": {
+        "date": "2026-12-10",
+        "visible_article_words": 2041,
+        "built_article_sha256": "e8f9e9e79b1709a9b43005522603599d3f2016fa4c9f0ea8be4e74da060905c7"
+      }
+    },
+    {
+      "slug": "pittsburgh-foundation-scholarships-2027-applications",
+      "status": "new_story_staged",
+      "follow_up_check_from": "2027-01-06",
+      "follow_up": "Check official opening dates and whether the listed funds are accepting applications. Verify the deadline for each fund directly.",
+      "follow_up_sources": [
+        "https://pittsburghfoundation.org/scholarships"
+      ],
+      "indexing_preflight": {
+        "canonical_url": "https://www.thepittsburghwire.com/news/pittsburgh-foundation-scholarships-2027-applications"
+      },
+      "staged_source_review": {
+        "date": "2026-12-10",
+        "summary": "The program page lists January reopening. Sample fund pages display January 6 and February 17.",
+        "visible_article_words": 2136,
+        "built_article_sha256": "357fd959ffb96490c1677889e3bc9b47d83b183d2389cc5e1d83ec1572a9f541"
+      }
+    },
+    {
+      "slug": "nafasi-on-centre-mlk-civil-rights-art-call-pittsburgh-2026",
+      "application_deadline": {
+        "deadline": "2026-12-11T17:00:00-05:00",
+        "source": "https://forms.monday.com/forms/e546a6639c1747c84106d4542205906e?r=use1",
+        "label": "Nafasi on Centre exhibition art submission"
+      },
+      "search_console": {
+        "status": "inspection pending",
+        "next_check": "2026-12-04",
+        "public_query": "Nafasi on Centre Martin Luther King civil rights exhibition Pittsburgh December 11"
+      },
+      "public_search_baseline": {
+        "query": "Nafasi on Centre Martin Luther King civil rights exhibition Pittsburgh December 11",
+        "checked_at": "2026-11-29 12:15:08 UTC",
+        "surface": "Google desktop Chrome, pws=0; nonpersonalized",
+        "footer_location": "16066, Cranberry Township, PA, from IP",
+        "wire_article_on_first_page": false,
+        "leading_relevant_sites": [
+          "Hill Community Development Corporation social profiles and posts",
+          "Carnegie Museum of Art"
+        ]
+      },
+      "status": "revision_staged",
+      "follow_up_check_from": "2026-12-12",
+      "follow_up": "Check whether the deadline passed or was extended. Before January 14, verify gallery hours, any opening event, admission and accessibility.",
+      "follow_up_sources": [
+        "https://www.nafasioncentre.org/",
+        "https://forms.monday.com/forms/e546a6639c1747c84106d4542205906e?r=use1",
+        "https://www.hilldistrict.org/"
+      ],
+      "indexing_preflight": {
+        "canonical_url": "https://www.thepittsburghwire.com/news/nafasi-on-centre-mlk-civil-rights-art-call-pittsburgh-2026"
+      },
+      "staged_source_review": {
+        "date": "2026-12-10",
+        "summary": "Exhibition dates come from the artist call. Hill CDC announces acquisition and separately lists December 15 programming.",
+        "visible_article_words": 2193,
+        "built_article_sha256": "0e2186566dd5d5171afd0bf4ddc0cbfa6f0b20a9abcd2ecf5295c113bc33ad59"
+      }
+    },
+    {
+      "slug": "sokoya-east-liberty-japanese-izakaya-dinner",
+      "status": "revision_staged",
+      "follow_up_check_from": "2027-01-11",
+      "follow_up": "Confirm dinner hours, booking options and any published itemized menu or change in the official website.",
+      "follow_up_sources": [
+        "https://www.opentable.com/r/sokoya-pittsburgh"
+      ],
+      "indexing_preflight": {
+        "canonical_url": "https://www.thepittsburghwire.com/news/sokoya-east-liberty-japanese-izakaya-dinner"
+      },
+      "staged_source_review": {
+        "date": "2026-12-10",
+        "summary": "Restaurant reservation profile verified for hours, seat labels and booking. Itemized menu unavailable.",
+        "visible_article_words": 2055,
+        "built_article_sha256": "e26eff62b5e36da038c2020795a63eb8a3d1b71b1cf66dab054fab89e2445e23"
+      }
+    },
+    {
+      "slug": "pittsburgh-veterans-day-closures-trash-prt-november-11-2026",
+      "status": "revision_staged",
+      "follow_up_check_from": "2027-10-25",
+      "follow_up": "Check City, County and PRT notices for the upcoming Veterans Day. Keep 2026 coverage dated as an archive.",
+      "follow_up_sources": [
+        "https://www.rideprt.org/service-alerts-and-updates/holiday-schedules/"
+      ],
+      "indexing_preflight": {
+        "canonical_url": "https://www.thepittsburghwire.com/news/pittsburgh-veterans-day-closures-trash-prt-november-11-2026"
+      },
+      "staged_source_review": {
+        "date": "2026-12-10",
+        "summary": "Verified 2026 city and county closures, refuse calendar, PRT schedule and Veterans Services contacts.",
+        "visible_article_words": 2065,
+        "built_article_sha256": "8ef119549be3aea23d8d6d6d6769b9b9a0d0918c555d373e3ee9da87bf9c3ed5"
+      }
+    },
+    {
+      "slug": "pittsburgh-market-square-holiday-market-december-2026",
+      "status": "revision_staged",
+      "follow_up_check_from": "2026-12-18",
+      "follow_up": "Confirm final-week vendor roster, December 23–24 market hours and Santa photo details. After Christmas Eve, label the 2026 market concluded and retain the current calendar for longer-running Downtown events.",
+      "follow_up_sources": [
+        "https://downtownpittsburgh.com/holidays/peoples-gas-holiday-market/",
+        "https://downtownpittsburgh.com/holidays/santas-house/",
+        "https://downtownpittsburgh.com/holidays/getting-here/"
+      ],
+      "indexing_preflight": {
+        "canonical_url": "https://www.thepittsburghwire.com/news/pittsburgh-market-square-holiday-market-december-2026"
+      },
+      "staged_source_review": {
+        "date": "2026-12-10",
+        "summary": "Remaining hours and vendor dates, family stops, Market Square access and route details verified against organizer sources.",
+        "visible_article_words": 2293,
+        "built_article_sha256": "a53ba1ae7b62e4b1fee76acd1cf9ba6178fc8a990c841b8b5cf40e38ef8373ef"
+      }
+    },
+    {
+      "slug": "pittsburgh-2027-budget-hearing-december-10",
+      "status": "revision_staged",
+      "follow_up_check_from": "2026-12-15",
+      "follow_up": "Check official line-item vote for amendments and the December 17 final vote for disposition. Verify final attachments before calling the budget adopted.",
+      "follow_up_sources": [
+        "https://pittsburgh.legistar.com/MeetingDetail.aspx?GUID=AF345AE2-8468-4DA6-AA5F-262C278AE6CC&ID=1473562",
+        "https://pittsburgh.legistar.com/MeetingDetail.aspx?GUID=BB314255-DAD3-4C9A-A6A1-8BF807A62CBF&ID=1473563"
+      ],
+      "indexing_preflight": {
+        "canonical_url": "https://www.thepittsburghwire.com/news/pittsburgh-2027-budget-hearing-december-10"
+      },
+      "staged_source_review": {
+        "date": "2026-12-10",
+        "summary": "December 10 public hearing time passed. December 15 and December 17 votes scheduled. Hearing outcome remains unconfirmed.",
+        "visible_article_words": 2852,
+        "built_article_sha256": "4d335542212a90b5186272bbd871c052b39ffe6833f269dd77faac56d7289e05"
+      }
+    },
+    {
+      "slug": "pittsburgh-zoo-donation-day-december-2026",
+      "status": "revision_staged",
+      "follow_up_check_from": "2026-12-29",
+      "follow_up": "Confirm December 30 intake hours, same-day voucher conditions and any weather changes.",
+      "follow_up_sources": [
+        "https://www.pittsburghzoo.org/event/donation-day/"
+      ],
+      "indexing_preflight": {
+        "canonical_url": "https://www.thepittsburghwire.com/news/pittsburgh-zoo-donation-day-december-2026"
+      },
+      "staged_source_review": {
+        "date": "2026-12-10",
+        "visible_article_words": 2285,
+        "built_article_sha256": "20266ae8237cf9cd062a8890bbf754ff484e7c7b22dc80192f79c7a24369bf0c"
+      }
+    },
+    {
+      "slug": "pittsburgh-zoo-penguins-on-parade-winter-2026-2027",
+      "status": "new_story_staged",
+      "follow_up_check_from": "2026-12-12",
+      "follow_up": "Before the first listed dates, check the Zoo page for a weather decision. Keep the weekend schedule conditional and verify any date-specific change.",
+      "follow_up_sources": [
+        "https://www.pittsburghzoo.org/event/penguins-on-parade/"
+      ],
+      "indexing_preflight": {
+        "canonical_url": "https://www.thepittsburghwire.com/news/pittsburgh-zoo-penguins-on-parade-winter-2026-2027"
+      },
+      "staged_source_review": {
+        "date": "2026-12-10",
+        "visible_article_words": 2032,
+        "built_article_sha256": "f79c8553438837089567c8976eca430c7c1f9a7ddb7572c15b07f6f7ed78b795"
+      }
+    }
+  ],
+  "preflight": {
+    "repeatable_search_benchmarks": {
+      "entries": [
+        {
+          "slug": "lawrenceville-cookie-tour-pittsburgh-december-2026",
+          "query": "Lawrenceville Cookie Tour December 12 2026 Pittsburgh",
+          "next_check": "2026-12-14",
+          "capture": "Repeat desktop Google with pws=0 and record the displayed location, first-page Web rank or absence, and the leading local sources."
+        },
+        {
+          "slug": "highmark-first-night-pittsburgh-new-years-eve-2027",
+          "query": "First Night Pittsburgh 2027 New Year's Eve",
+          "next_check": "2026-12-23",
+          "capture": "Repeat desktop Google with pws=0 and record the displayed location, first-page Web rank or absence, and leading local sources."
+        }
+      ]
+    }
+  }
+}

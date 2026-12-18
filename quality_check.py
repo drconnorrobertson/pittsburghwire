@@ -6,6 +6,7 @@ from urllib.parse import unquote, urlsplit, urljoin
 import html
 import json
 import re
+import subprocess
 import xml.etree.ElementTree as ET
 from datetime import date, timedelta
 
@@ -57,8 +58,29 @@ def parse(path):
     return page
 
 
+def published_park_paths(config):
+    rewrites = {rule["source"]: rule["destination"] for rule in config.get("rewrites", [])}
+    if any(rewrites.get(route) != f"/api/park-directory?page={page}"
+           for route, page in (("/parks/", "index"), ("/parks/:page/", ":page"),
+                               ("/parks-sitemap.xml", "sitemap"))):
+        return set()
+    script = """
+        import { serve } from './api/park-directory.mjs';
+        const response = serve(new Request(process.argv[1]));
+        if (!response.ok) throw new Error('Park sitemap returned ' + response.status);
+        process.stdout.write(await response.text());
+    """
+    xml = subprocess.check_output(
+        ["node", "--input-type=module", "-e", script, SITE + "/parks-sitemap.xml"],
+        cwd=ROOT, text=True,
+    )
+    return {urlsplit(loc.text).path for loc in ET.fromstring(xml).findall(".//{*}loc")}
+
+
 def check():
     errors = []
+    config = json.loads((ROOT / "vercel.json").read_text())
+    park_paths = published_park_paths(config)
     pages = {}
     links_checked = 0
     schema_urls_checked = 0
@@ -103,15 +125,17 @@ def check():
                         continue
                     schema_urls_checked += 1
                     local = ROOT / unquote(parsed.path).lstrip("/")
-                    if not (local.is_file() or (local / "index.html").is_file()):
+                    if not (local.is_file() or (local / "index.html").is_file() or
+                            unquote(parsed.path) in park_paths):
                         errors.append(f"Broken structured-data URL {path.relative_to(ROOT)} -> {url}")
             for href in page.links:
                 if not href.startswith("/") or href.startswith("//"):
                     continue
                 links_checked += 1
-                local = ROOT / unquote(urlsplit(href).path).lstrip("/")
-                if not (local.is_file() or (local / "index.html").is_file() or
-                        (ROOT / (unquote(urlsplit(href).path).lstrip("/") + ".html")).is_file()):
+                path_part = unquote(urlsplit(href).path)
+                local = ROOT / path_part.lstrip("/")
+                if not (path_part in park_paths or local.is_file() or (local / "index.html").is_file() or
+                        (ROOT / (path_part.lstrip("/") + ".html")).is_file()):
                     errors.append(f"Broken link {path.relative_to(ROOT)} -> {href}")
         except Exception as exc:
             errors.append(f"Invalid page {path.relative_to(ROOT)}: {exc}")
@@ -139,7 +163,7 @@ def check():
         for alias in aliases:
             route_files[alias] = file
     redirects = {r["source"]: r["destination"]
-                 for r in json.loads((ROOT / "vercel.json").read_text()).get("redirects", [])
+                 for r in config.get("redirects", [])
                  if "has" not in r and ":" not in r["source"] and "(" not in r["source"]}
 
     def destination(url):
@@ -181,6 +205,8 @@ def check():
             errors.append(f"Invalid news sitemap URL: {url}")
         recent.add(url)
 
+    geography = json.loads((ROOT / "data/city-neighborhood-boundaries.json").read_text())
+    reference_slugs = {item["slug"] for item in geography["neighborhoods"] if not item["existing"]}
     for page_path in sorted((ROOT / "neighborhoods").glob("*/index.html")):
         source = page_path.read_text(encoding="utf-8")
         news_cards = re.findall(r'<a href="/news/([^"/]+)/?" class="article-card">', source)
@@ -196,6 +222,8 @@ def check():
             if slug not in VERIFIED or profile_path not in pages or "noindex" in pages[profile_path].robots:
                 errors.append(f"Neighborhood promotes unverified profile: {page_path.relative_to(ROOT)} -> {slug}")
         counts = re.findall(r'<span class="section-label-count">(\d+) (?:Articles?|Business(?:es)?)</span>', source)
+        if page_path.parent.name in reference_slugs and not (news_cards or business_cards or counts):
+            continue
         if len(counts) < 2 or [int(n) for n in counts[:2]] != [len(news_cards), len(business_cards)]:
             errors.append(f"Neighborhood card counts drift: {page_path.relative_to(ROOT)}")
 

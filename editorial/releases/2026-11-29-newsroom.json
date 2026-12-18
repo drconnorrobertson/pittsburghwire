@@ -151,7 +151,7 @@
       "status": "published_verified",
       "release_commit": "314792f36516b23ea67532fb8143a75c25c58b62",
       "follow_up_check_from": "2026-12-03",
-      "follow_up": "Check organizer updates for ticket availability, the Sunday 10–11 a.m. sensory-friendly hour and hands-on activities.",
+      "follow_up": "Check ticket inventory, Sunday sensory-friendly entry and re-entry terms, and the hands-on lineup against the dated 2026 listing.",
       "follow_up_sources": [
         "https://www.handmadearcade.org/holiday-market",
         "https://www.handmadearcade.org/calendar/2026-holiday-market",
@@ -430,6 +430,26 @@
     },
     {
       "section": "best/things-to-do",
+      "slug": "this-weekend-december-4-6-refresh",
+      "url": "https://www.thepittsburghwire.com/best/things-to-do/this-weekend/",
+      "status": "published_verified",
+      "follow_up_check_from": "2026-12-03",
+      "follow_up": "Before the December 4–6 weekend, verify event hours, weather-sensitive plans and ticket availability for the current weekend guide. Confirm any changed access instructions with organizers.",
+      "follow_up_sources": [
+        "https://trees.godlovesbrookline.com/visit/",
+        "https://www.handmadearcade.org/calendar/2026-holiday-market",
+        "https://www.sewickleyborough.org/400/Events-and-Activities",
+        "https://www.alleghenycounty.us/Parks-and-Events/Special-Events/Skate-into-the-Holidays",
+        "https://www.visitpittsburgh.com/events-festivals/this-week-in-pittsburgh/"
+      ],
+      "service_guide": {
+        "url": "https://www.thepittsburghwire.com/best/things-to-do/this-weekend/",
+        "refresh_after": "2026-12-07",
+        "refresh_instruction": "Replace the expired December 4–6 itinerary and related dated callouts with verified upcoming outings. Retain reusable travel and access advice and seasonal options still in date."
+      }
+    },
+    {
+      "section": "best/things-to-do",
       "slug": "this-weekend",
       "status": "published_verified",
       "follow_up_check_from": "2026-12-12",
@@ -683,6 +703,17 @@
         "https://pittsburghfoodbank.org/find-food/the-market/"
       ],
       "follow_up_check_from": "2026-12-12",
+      "december_12_calendar_recheck": {
+        "checked_at": "2026-12-12T12:56:08Z",
+        "summary": "The recipient calendar still lists both December 12 walk-ins for 10–11:30 a.m. at King PreK–8 and Faison K–5. It also lists January 9, 2027 walk-ins at both schools at the same hours. Keep the post-event refresh open.",
+        "source": "https://pittsburghfoodbank.org/what-we-do/individuals-families/distributions/"
+      },
+      "december_14_recipient_calendar": {
+        "checked_at": "2026-12-14T12:59:14Z",
+        "status": "post_event_revision_pending",
+        "summary": "The December 12 pickup windows have passed. The official recipient calendar lists Langley K–8 on December 15 and Southside Market House on December 16, both walk-ins from 5:30–7 p.m., and Founders Hall Middle School in McKeesport on December 19, drive-up from 10–11:30 a.m. It lists the next King and Faison walk-ins on January 9 from 10–11:30 a.m. Keep the pantry locator and verify Duquesne Market holiday hours independently before reporting them.",
+        "source": "https://pittsburghfoodbank.org/what-we-do/individuals-families/distributions/"
+      },
       "source_check": {
         "checked_at": "2026-11-29 07:05:11 UTC",
         "summary": "Both December 12 walk-in pickup locations and 10–11:30 a.m. hours match the Food Bank’s current calendar and the live Wire article."
@@ -709,7 +740,7 @@
       "slug": "highmark-first-night-pittsburgh-new-years-eve-2027",
       "status": "published_verified",
       "follow_up_check_from": "2026-12-03",
-      "follow_up": "Update the published preview when the Trust posts the December 31, 2026 festival schedule. Verify free public programming, fireworks, tickets, access and date-specific transit details.",
+      "follow_up": "Check the explicitly dated Thursday, December 31, 2026 outdoor schedule and confirm Harmon Brothers age eligibility with the box office.",
       "source_check": {
         "summary": "The Trust calendar confirms Harmon Brothers shows at 7:30, 9, and 10:30 p.m. and BANG BANG at 8 and 10:30 p.m. on Thursday, December 31, 2026. The First Night events landing page still shows Wednesday, December 31, which is the prior edition. The announcement page says 2027 programming is forthcoming; the undated visitor page is insufficient to confirm this edition’s fireworks times."
       },
@@ -962,7 +993,7 @@
       "status": "published_verified",
       "release_commit": "832a9ee37c832cddd39df52a5e311ea67d9a801e",
       "follow_up_check_from": "2026-12-18",
-      "follow_up": "Recheck the city registration page for availability and the noon December 27 cutoff before the holiday.",
+      "follow_up": "Confirm capacity by grade group, the noon December 27 cutoff and the Sunday entrance at West Penn.",
       "follow_up_sources": [
         "https://www.pittsburghpa.gov/Recreation-Events/CitiParks/CitiSports/Volleyball",
         "https://www.pittsburghpa.gov/Recreation-Events/CitiParks/Recreation-Centers/West-Penn-Recreation-Center"
@@ -986,7 +1017,7 @@
       "live_verification": "Production article, news archive, general sitemap, news sitemap, news RSS, and Parks and Trails archive verified.",
       "parks_archive_commit": "7f8577f8762b5779f22b2dc273394d447f3c1f7b",
       "follow_up_check_from": "2026-12-11",
-      "follow_up": "Recheck the city schedule, fees and December 14 at 6 p.m. Eastern registration deadline.",
+      "follow_up": "Recheck age eligibility, division availability, fees and the December 14 registration cutoff.",
       "follow_up_sources": [
         "https://www.pittsburghpa.gov/Recreation-Events/CitiParks/CitiSports/Futsal"
       ],
@@ -2491,9 +2522,10 @@
       "status": "published_verified",
       "live_verification": "Canonical article, archive, main sitemap, news sitemap, RSS and December events cross-link verified.",
       "follow_up_check_from": "2026-12-04",
-      "follow_up": "Check the borough schedule for changes to event times and fireworks.",
+      "follow_up": "Confirm Friday street closures, fireworks and event-specific Route 14 stops. Recheck Saturday parade and Santa visit before travel.",
       "follow_up_sources": [
-        "https://www.sewickleyborough.org/400/2026-Light-Up-Night-Events-and-Activitie"
+        "https://www.sewickleyborough.org/400/Events-and-Activities",
+        "https://rideprt.org/Detours"
       ],
       "search_console": {
         "status": "inspection pending",
