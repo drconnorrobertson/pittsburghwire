@@ -1,0 +1,77 @@
+{
+  "date": "2026-12-19",
+  "status": "published_verified",
+  "production_commit": "f9566795030bcb8c01715de35e89a73f7e29b649",
+  "deployment_url": "https://vercel.com/drconnorrobertsons-projects/pittsburghwire/GoMbDHXxXD2dm3p5PUDMMpRnibWD",
+  "indexnow_http_status": 200,
+  "brave_direct_receipts": 4,
+  "recorded_at": "2026-12-19T13:05:20.075641+00:00",
+  "pages": [
+    {
+      "canonical_url": "https://www.thepittsburghwire.com/news/mellon-square-smithfield-street-restaurant-grant-pittsburgh",
+      "built_article_sha256": "e867d992928e092d77d6f29759728481123f95f795088e0af37d801ae548cd22",
+      "visible_content_words": "2232",
+      "content_region": "",
+      "status": "published_verified",
+      "indexnow_http": "200",
+      "brave_receipt": "Success",
+      "verified_date": "2026-12-19",
+      "sources": [
+        "https://www.pittsburghpa.gov/News-articles/Homepage/O%E2%80%99Connor-Administration-Awarded-6.12M-by-Richard-King-Mellon-Foundation-for-Transformative-Project-in-Mellon-Square",
+        "https://www.ura.org/proposals/mellon-square-retail-consulting-services",
+        "https://engage.pittsburghpa.gov/smithfield-street-project"
+      ],
+      "follow_up": "Recheck Council grant action, URA design milestones, operator and construction timeline after next public record."
+    },
+    {
+      "canonical_url": "https://www.thepittsburghwire.com/news/pittsburgh-youth-climate-action-fund-december-2026-awards",
+      "built_article_sha256": "eb23a43618cceb76750711d6190f0654a308a10b315e58faa7ad2d9612150770",
+      "visible_content_words": "2338",
+      "content_region": "",
+      "status": "published_verified",
+      "indexnow_http": "200",
+      "brave_receipt": "Success",
+      "verified_date": "2026-12-19",
+      "sources": [
+        "https://www.pittsburghpa.gov/News-articles/Homepage/City-of-Pittsburgh-Selects-10-Local-Youth-Led-Climate-Projects-to-Receive-Bloomberg-Philanthropies%E2%80%99-Youth-Climate-Action-Fund-Microgrants"
+      ],
+      "follow_up": "Recheck sponsor announcements and participation opportunities during implementation through April 2027."
+    },
+    {
+      "canonical_url": "https://www.thepittsburghwire.com/news/carnegie-station-prt-public-meeting-december-1-2026",
+      "built_article_sha256": "9d4b2f38f378ee66ea73d935ec7143a786f2286a59d0b61b527467dfe75c4e76",
+      "visible_content_words": "2383",
+      "content_region": "",
+      "status": "published_verified",
+      "indexnow_http": "200",
+      "brave_receipt": "Success",
+      "verified_date": "2026-12-19",
+      "sources": [
+        "https://engage.rideprt.org/carnegie",
+        "https://engage.rideprt.org/download_file/2242/2374",
+        "https://www.youtube.com/watch?v=tMyOl1iyKPs"
+      ],
+      "follow_up": "Look for exact phase dates, reduced parking capacity, accessible wayfinding and temporary stops."
+    },
+    {
+      "canonical_url": "https://www.thepittsburghwire.com/news/pittsburgh-food-bank-distributions-december-12-2026",
+      "built_article_sha256": "cdef90cf92be99a3c6a55274a93c5b039b12469e3ea6fe24589380a7951277c3",
+      "visible_content_words": "2268",
+      "content_region": "",
+      "status": "published_verified",
+      "indexnow_http": "200",
+      "brave_receipt": "Success",
+      "verified_date": "2026-12-19",
+      "sources": [
+        "https://pittsburghfoodbank.org/what-we-do/individuals-families/distributions/"
+      ],
+      "follow_up": "Recheck January pickups before travel and December Market holiday hours."
+    }
+  ],
+  "follow_up_pending": [
+    "Final city budget documents and mayoral disposition",
+    "December 23 Pittsburgh Public Schools budget vote",
+    "Christmas collection superseding notice"
+  ],
+  "notes": "All four canonical content fingerprints and main sitemap entries match the production build. New Mellon Square story also in RSS, news sitemap and news archive. Carnegie Borough link verified."
+}
