@@ -1,0 +1,91 @@
+{
+  "date": "2026-12-20",
+  "status": "published_verified",
+  "production_commit": "267b9e73eb9ec4ce4bdd9816ca7a60ac5c518674",
+  "deployment_url": "https://vercel.com/drconnorrobertsons-projects/pittsburghwire/FkeYUQyHPPpKCXyBS8NKHNUQ47jh",
+  "indexnow_http_status": 200,
+  "brave_direct_receipts": 5,
+  "recorded_at": "2026-12-20T13:04:44.515798+00:00",
+  "pages": [
+    {
+      "canonical_url": "https://www.thepittsburghwire.com/news/station-square-pittsburgh-redevelopment-tif-plan-december-2026",
+      "built_article_sha256": "063eb4e757083d30d4e6a75d82b37c5d5d823c3cffdc33c418fb6d8eb94f7095",
+      "visible_content_words": "2062",
+      "content_region": "",
+      "status": "published_verified",
+      "indexnow_http": "200",
+      "brave_receipt": "Success",
+      "verified_date": "2026-12-20",
+      "sources": [
+        "https://www.ura.org/pages/board-meeting-notices-agendas-and-minutes",
+        "https://www.wsdevelopment.com/our-properties/station-square/",
+        "https://www.ura.org/pages/tax-diversion-programs"
+      ],
+      "follow_up": "Recheck URA minutes and Jan 21 meeting; verify taxing-body actions, leasing and phased construction notices."
+    },
+    {
+      "canonical_url": "https://www.thepittsburghwire.com/news/north-park-holiday-laser-show-december-2026",
+      "built_article_sha256": "976c6d3cc7cf7efc600bcc58dbfa3b92f84d7ecffe4bea1b3f2883cef503c474",
+      "visible_content_words": "2165",
+      "content_region": "",
+      "status": "published_verified",
+      "indexnow_http": "200",
+      "brave_receipt": "Success",
+      "verified_date": "2026-12-20",
+      "sources": [
+        "https://www.alleghenycounty.us/Parks-and-Events/Special-Events/Holiday-Laser-Show/Holiday-Laser-Shows"
+      ],
+      "follow_up": "Recheck ticket and weather notices; archive active invitation after December 23."
+    },
+    {
+      "canonical_url": "https://www.thepittsburghwire.com/news/allegheny-county-courthouse-holiday-concerts-pittsburgh-2026",
+      "built_article_sha256": "4a29d12f04422fb0f2a7ac922a1397e45109ca80af7b3fc809029eb1ad54c1ce",
+      "visible_content_words": "2211",
+      "content_region": "",
+      "status": "published_verified",
+      "indexnow_http": "200",
+      "brave_receipt": "Success",
+      "verified_date": "2026-12-20",
+      "sources": [
+        "https://www.alleghenycounty.us/Parks-and-Events/Special-Events/Holiday-Music-Program/Holiday-Music-Program"
+      ],
+      "follow_up": "Recheck final December 21–22 performance listings and archive active invitations after December 22."
+    },
+    {
+      "canonical_url": "https://www.thepittsburghwire.com/news/pittsburgh-christmas-new-years-holiday-services-2026-2027",
+      "built_article_sha256": "7f9d4efeb7ce191fd8ad662e170b1fab53c56555c9dc765ddbe5d9924e58d6e3",
+      "visible_content_words": "2240",
+      "content_region": "",
+      "status": "published_verified",
+      "indexnow_http": "200",
+      "brave_receipt": "Success",
+      "verified_date": "2026-12-20",
+      "sources": [
+        "https://www.pittsburghpa.gov/News-articles/Homepage/Public-Works-to-Open-11-Christmas-Tree-Recycling-Drop-Off-Locations-on-December-26-2026",
+        "https://www.pittsburghpa.gov/Resident-Services/Trash-Recycling/Collection-Schedule-and-Newsletter"
+      ],
+      "follow_up": "Recheck city holiday services and PRT holiday notices before Christmas."
+    },
+    {
+      "canonical_url": "https://www.thepittsburghwire.com/guides/pittsburgh-trash-recycling-schedule/",
+      "built_article_sha256": "7783df42eca424b944d633a8aad320887c541ef81737d3ce9533fdacc49f76ad",
+      "visible_content_words": "2778",
+      "content_region": "",
+      "status": "published_verified",
+      "indexnow_http": "200",
+      "brave_receipt": "Success",
+      "verified_date": "2026-12-20",
+      "sources": [
+        "https://www.pittsburghpa.gov/News-articles/Homepage/Public-Works-to-Open-11-Christmas-Tree-Recycling-Drop-Off-Locations-on-December-26-2026",
+        "https://www.pittsburghpa.gov/Resident-Services/Trash-Recycling/Collection-Schedule-and-Newsletter"
+      ],
+      "follow_up": "Recheck city collection and tree recycling notices; verify spring mulch distribution when published."
+    }
+  ],
+  "pending_checks": [
+    "PPS Dec23 final General Fund budget vote and adopted materials; public hearing Dec21.",
+    "City Council budget minutes remain draft; exact final amendments and mayoral disposition pending.",
+    "North Park Laser Show ticket inventory not independently verified."
+  ],
+  "notes": "Five canonical content fingerprints and main sitemap entries verified live. New Station Square story appears in RSS, news sitemap and news archive. Quality check 4,902 pages, zero errors."
+}
