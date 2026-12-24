@@ -21,7 +21,7 @@ def due_assignments(releases, as_of, *, ledgers=None):
         for benchmark in search.get("entries", []):
             key = (benchmark["slug"], benchmark["query"])
             benchmarks[key] = (benchmark, search.get("measurement"))
-        for entry in ledger["entries"]:
+        for entry in ledger.get("entries", []):
             key = (entry.get("section", "news"), entry["slug"])
             if key not in by_story or ledger["date"] >= by_story[key][0]:
                 by_story[key] = (ledger["date"], entry)
@@ -184,7 +184,7 @@ def main():
     latest_follow_ups = {}
     for ledger in sorted(ledgers, key=lambda item: item["date"]):
         if date.fromisoformat(ledger["date"]) <= args.as_of:
-            for entry in ledger["entries"]:
+            for entry in ledger.get("entries", []):
                 if baseline := entry.get("public_search_baseline"):
                     latest_baselines[entry["slug"], baseline["query"]] = baseline
                 if observation := entry.get("public_search_follow_up"):
