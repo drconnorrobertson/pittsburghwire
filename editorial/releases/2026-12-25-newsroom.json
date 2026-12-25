@@ -1,0 +1,44 @@
+{
+  "date": "2026-12-25",
+  "production_commit": "34b628c7d115ef1bb232dd5e9c0ec370c2218dce",
+  "status": "published_verified",
+  "entries": [
+    {
+      "slug": "first-day-hikes-near-pittsburgh-january-1-2027",
+      "section": "news",
+      "follow_up_check_from": "2026-12-30",
+      "follow_up": "Check DCNR registration, Raccoon Creek duration discrepancy, meeting instructions and cancellations 2026-12-30 and repeat on 2027-01-01.",
+      "follow_up_sources": [
+        "https://events.dcnr.pa.gov/event/first-day-hike-2240",
+        "https://events.dcnr.pa.gov/event/first-day-hike-at-moraine-state-park-3542",
+        "https://www.pa.gov/agencies/dcnr/recreation/where-to-go/state-parks/find-a-park/point-state-park/hiking",
+        "https://events.dcnr.pa.gov/first-day-hikes"
+      ]
+    }
+  ],
+  "pages": [
+    {
+      "canonical_url": "https://www.thepittsburghwire.com/news/first-day-hikes-near-pittsburgh-january-1-2027",
+      "built_article_sha256": "0c201c8bd95aa995c20ea206853756c983feb2b24fc2c9774921a5ba63c201e4",
+      "visible_content_words": 2170,
+      "content_region": "",
+      "status": "published_verified",
+      "verified_date": "2026-12-25",
+      "sources": [
+        "https://events.dcnr.pa.gov/event/first-day-hike-2240",
+        "https://events.dcnr.pa.gov/event/first-day-hike-at-moraine-state-park-3542",
+        "https://www.pa.gov/agencies/dcnr/recreation/where-to-go/state-parks/find-a-park/point-state-park/hiking",
+        "https://events.dcnr.pa.gov/first-day-hikes"
+      ],
+      "review": "Compared January 1 guided hike lengths, registration, parking and pet rules with a self-guided Downtown option. Flagged conflicting Raccoon Creek times. Verified HTTP 200, canonical, article digest, archive, RSS and both general and news sitemaps.",
+      "indexnow_http": 200,
+      "brave_direct_receipt": "Success Thank you for your submission.",
+      "submitted_date": "2026-12-25"
+    }
+  ],
+  "checks": [
+    "City collection calendar confirms Saturday December 26 for Friday Christmas pickup. Existing coverage stands.",
+    "PPS budget records checked. Detailed adopted General Fund comparison pending.",
+    "Post-release Web measurement pending settled December 26 data."
+  ]
+}
