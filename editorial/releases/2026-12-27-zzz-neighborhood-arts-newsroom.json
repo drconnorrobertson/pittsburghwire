@@ -1,0 +1,727 @@
+{
+  "date": "2026-12-27",
+  "status": "published_verified",
+  "production_commit": "5dcd8138a9d87f2c280f3b0ad201131e2c8812e3",
+  "production_commits": [
+    "7e83c949fe295b2c1a5bcdfac5d7a0bea90ffb24",
+    "5dcd8138a9d87f2c280f3b0ad201131e2c8812e3"
+  ],
+  "quality_check": "Two isolated builds and both production deployments successful. Last build 4913 HTML pages, 224095 local links, 51429 structured-data URLs and 4345 sitemap URLs. No errors. Verified live body hash, discovery, Chrome visible paragraphs, canonical, structured publication dates, zero broken fragments and no horizontal overflow. Two primary submissions with eight direct Brave success messages in Chrome. New leads converted to reported stories on December 27. Check submission acceptance separately from actual indexing.",
+  "entries": [
+    {
+      "section": "news",
+      "slug": "envisioning-a-just-pittsburgh-home-art-showcase-2027",
+      "url": "https://www.thepittsburghwire.com/news/envisioning-a-just-pittsburgh-home-art-showcase-2027",
+      "status": "published_verified",
+      "production_commit": "7e83c949fe295b2c1a5bcdfac5d7a0bea90ffb24",
+      "content_review": "Matched Home theme, Oakland Hall of Architecture venue and February 25–March 13 span with Carnegie’s fourth-edition page and the opening invitation. Chrome confirmed January 4 registration notice and pending winners. Distinguished two meeting spaces, February 27 independent art talk and the general admission policy.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/envisioning-a-just-pittsburgh-home-art-showcase-2027",
+        "verified_at": "2026-12-27T18:11:58.619357+00:00",
+        "http": 200,
+        "words": 2233,
+        "body_sha256": "927fa272ed0b43cecace229e5e8671a14b4c492bc4179ccd9de9b57ce16f3f17",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-27"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_paragraph_words_chrome": 2233,
+        "horizontal_overflow_px": 0,
+        "missing_fragments": 0,
+        "news_sitemap_occurrences": 1,
+        "main_sitemap_occurrences": 1,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission."
+      },
+      "follow_up_check_from": "2027-01-04",
+      "follow_up": "Check the reservation button for the February 25 showcase, free seats and organizer list of honorees. Confirm the after-hours accessible entrance, program sequence and reception. Recheck February 22 and March 13.",
+      "follow_up_sources": [
+        "https://carnegiemuseums.org/envisioning-a-just-pittsburgh-showcase/",
+        "https://carnegiemuseums.org/envisioning-a-just-pittsburgh-4/",
+        "https://carnegieart.org/exhibition/copy-paste/",
+        "https://carnegiemuseums.org/envisioning-a-just-pittsburgh-2025/",
+        "https://carnegiemuseums.org/envisioning-a-just-pittsburgh-4/youth-arts/",
+        "https://carnegieart.org/visit/come-visit/",
+        "https://www.rideprt.org/",
+        "https://carnegieart.org/visit/come-visit/frequently-asked-questions/",
+        "https://carnegiemuseums.org/membership/free-teen-membership/",
+        "https://carnegieart.org/event/in-conversation-anthony-olubunmi-akinbola-and-derrick-austin/"
+      ],
+      "search_console": {
+        "source": "Google Search Console URL Inspection in Chrome on the www property",
+        "checked_at": "2026-12-27",
+        "status": "unknown to Google",
+        "inspection_result": "Page is not indexed: URL is unknown to Google",
+        "request_result": "Inspection only. Previous Google request limit reached, direct Brave and IndexNow receipts recorded.",
+        "next_check": "2026-12-28",
+        "next_request_check": "2026-12-28"
+      },
+      "source_check": {
+        "date": "2026-12-27",
+        "summary": "Matched Home theme, Oakland Hall of Architecture venue and February 25–March 13 span with Carnegie’s fourth-edition page and the opening invitation. Chrome confirmed January 4 registration notice and pending winners. Distinguished two meeting spaces, February 27 independent art talk and the general admission policy."
+      }
+    },
+    {
+      "section": "news",
+      "slug": "nafasi-on-centre-mlk-civil-rights-art-call-pittsburgh-2026",
+      "url": "https://www.thepittsburghwire.com/news/nafasi-on-centre-mlk-civil-rights-art-call-pittsburgh-2026",
+      "status": "update_verified",
+      "production_commit": "7e83c949fe295b2c1a5bcdfac5d7a0bea90ffb24",
+      "content_review": "Closed submissions December 11 despite a form still displaying its submit control. Organizer lists free reception at 5 p.m. January 14, ending 7:30, while its ticketing page says 7. Kept both times attributed and avoided promises of holiday hours or individual works. Connected local history to the opening in the Hill District.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/nafasi-on-centre-mlk-civil-rights-art-call-pittsburgh-2026",
+        "verified_at": "2026-12-27T18:11:58.627313+00:00",
+        "http": 200,
+        "words": 2282,
+        "body_sha256": "2a2f81713425095640ec30219f9b2b271d7f7e41e430259b66a302cacb66726c",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-27"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_paragraph_words_chrome": 2282,
+        "horizontal_overflow_px": 0,
+        "missing_fragments": 0,
+        "news_sitemap_occurrences": 0,
+        "main_sitemap_occurrences": 1,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission."
+      },
+      "follow_up_check_from": "2027-01-06",
+      "follow_up": "Confirm January 14 reservations, Hill CDC and Eventbrite end times, accessible entrance, regular visiting hours and the last day. Recheck before opening and on February 28.",
+      "follow_up_sources": [
+        "https://www.hilldistrict.org/event/martin-luther-king-jr-and-civil-rights-exhibit/",
+        "https://www.eventbrite.com/e/martin-luther-king-jr-and-civil-rights-exhibit-tickets-2007166818987",
+        "https://www.hilldistrict.org/venue/nafasi-on-centre/",
+        "https://www.rideprt.org/",
+        "https://www.nafasioncentre.org/",
+        "https://www.hilldistrict.org/programs/nafasi/",
+        "https://www.nafasioncentre.org/about",
+        "https://www.hilldistrict.org/programs2021/",
+        "https://www.hilldistrict.org/",
+        "https://carnegieart.org/exhibition/charles-teenie-harris-archive-gallery/",
+        "https://www.heinzhistorycenter.org/blog/general-the-history-and-legacy-of-the-freedom-house/",
+        "https://carnegieart.org/art/charles-teenie-harris-archive/",
+        "https://forms.monday.com/forms/e546a6639c1747c84106d4542205906e?r=use1",
+        "https://www.nafasioncentre.org/creatives"
+      ],
+      "search_console": {
+        "source": "Google Search Console URL Inspection in Chrome on the www property",
+        "checked_at": "2026-12-27",
+        "status": "indexed",
+        "inspection_result": "URL is on Google. Page is indexed.",
+        "request_result": "Inspection only. Previous Google request limit reached, direct Brave and IndexNow receipts recorded.",
+        "next_check": "2027-01-10"
+      }
+    },
+    {
+      "section": "news",
+      "slug": "pittsburgh-december-2026-artist-application-deadlines",
+      "url": "https://www.thepittsburghwire.com/news/pittsburgh-december-2026-artist-application-deadlines",
+      "status": "update_verified",
+      "production_commit": "7e83c949fe295b2c1a5bcdfac5d7a0bea90ffb24",
+      "content_review": "Checked Janel Young 3-of-5 instructions and January notification on active Google form, ACRE questions, gate on the Opportunity Fund portal, Nafasi organizer listing and three city deadlines on OpenGov. Separated projects by location, student eligibility, business stage, registration method and cutoff.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/pittsburgh-december-2026-artist-application-deadlines",
+        "verified_at": "2026-12-27T18:11:58.633471+00:00",
+        "http": 200,
+        "words": 2676,
+        "body_sha256": "b026dd6da3ee5c8ead21250f35953c96320bbc6dfe15e1a4179a4db649732465",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-27"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_paragraph_words_chrome": 2676,
+        "horizontal_overflow_px": 0,
+        "missing_fragments": 0,
+        "news_sitemap_occurrences": 0,
+        "main_sitemap_occurrences": 1,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission."
+      },
+      "follow_up_check_from": "2026-12-30",
+      "follow_up": "Check the three December 31 entries and verify ACRE emailed steps and CSA. Retire expired opportunities January 1. Recheck the next January 15 and January 31 deadlines separately.",
+      "follow_up_sources": [
+        "https://www.janel-young.com/scholarship",
+        "https://www.pittsburghartscouncil.org/blog/artistic-jobs-and-opportunities-roundup-december-2026",
+        "https://docs.google.com/forms/d/e/1FAIpQLSciprhhjZXy1y3a87WIJYzTLLp-5TlAIUBk0za0eNkJHMnwGQ/viewform",
+        "https://www.newhazletttheater.org/apply-for-csa",
+        "https://www.newhazletttheater.org/csa-application",
+        "https://www.acrepartners.org/acre-swpa-cohort/",
+        "https://www.surveymonkey.com/r/W2LGD6Q",
+        "https://www.ascenderpgh.com/firstleap",
+        "https://theopportunityfund.org/",
+        "https://theopportunityfund.org/application-faqs/",
+        "https://www.artworkarchive.com/call-for-submission/pittsburgh-glass-center/pittsburgh-is-craft-exhibition-call-for-entry",
+        "https://www.pittsburghglasscenter.org/corner/",
+        "https://www.artworkarchive.com/call-for-submission/pittsburgh-glass-center/pittsburgh-glass-corner-exhibitions-proposal",
+        "https://procurement.opengov.com/portal/pittsburghpa/projects/320732",
+        "https://procurement.opengov.com/portal/pittsburghpa/projects/320733",
+        "https://procurement.opengov.com/portal/pittsburghpa/projects/321175"
+      ],
+      "search_console": {
+        "source": "Google Search Console URL Inspection in Chrome on the www property",
+        "checked_at": "2026-12-27",
+        "status": "indexed",
+        "inspection_result": "URL is on Google. Page is indexed.",
+        "request_result": "Inspection only. Previous Google request limit reached, direct Brave and IndexNow receipts recorded.",
+        "next_check": "2027-01-10"
+      }
+    },
+    {
+      "section": "news",
+      "slug": "pittsburgh-snow-angels-sidewalk-help-2026-2027",
+      "url": "https://www.thepittsburghwire.com/news/pittsburgh-snow-angels-sidewalk-help-2026-2027",
+      "status": "update_verified",
+      "production_commit": "7e83c949fe295b2c1a5bcdfac5d7a0bea90ffb24",
+      "content_review": "City listing says registration open. Reviewed both live ArcGIS forms in Chrome. Recipient introduction, agreement and public eligibility differ on veterans. Route this question to 311. Checked individual and group options, residential sidewalk versus public street help, equipment and address lookup. No match totals verified.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/pittsburgh-snow-angels-sidewalk-help-2026-2027",
+        "verified_at": "2026-12-27T18:11:58.638784+00:00",
+        "http": 200,
+        "words": 2179,
+        "body_sha256": "93be447831d47ff553f1c1f6765185fdc0a3d9bffad0657969656378784bdf08",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-27"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_paragraph_words_chrome": 2179,
+        "horizontal_overflow_px": 0,
+        "missing_fragments": 0,
+        "news_sitemap_occurrences": 0,
+        "main_sitemap_occurrences": 1,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission."
+      },
+      "follow_up_check_from": "2027-01-04",
+      "follow_up": "Recheck the city eligibility section and agreements, registration status and any neighborhood matching figures. Keep all new service instructions aligned with the City.",
+      "follow_up_sources": [
+        "https://www.pittsburghpa.gov/Resident-Services/Community-Programming/Snow-Angels",
+        "https://survey123.arcgis.com/share/3adc108eaa904fd09637adeaa190f758",
+        "https://survey123.arcgis.com/share/72575abb76ef4f5598abf06c25731047",
+        "https://www.arcgis.com/apps/mapviewer/index.html?extent=-80.2364%2C40.3049%2C-79.7293%2C40.5524&amp;webmap=8cd8b2e14a18488f88c231a45effa315",
+        "https://engage.pittsburghpa.gov/snow-angels",
+        "https://www.pittsburghpa.gov/Resident-Services/311/Contacting-311",
+        "https://www.pa211.org/",
+        "https://www.alleghenycounty.us/Services/Seniors/SeniorLine",
+        "https://www.rideprt.org/detours/",
+        "https://www.pittsburghpa.gov/Resident-Services/Snow-Removal/Snow-Ice",
+        "https://www.pgh2o.com/projects-maintenance/hydrants",
+        "https://www.pittsburghpa.gov/Business-Development/Permits-Licenses-and-Inspections/Enforcement",
+        "https://www.pittsburghpa.gov/Resident-Services/Snow-Removal/Snow-Response-Updates"
+      ],
+      "search_console": {
+        "source": "Google Search Console URL Inspection in Chrome on the www property",
+        "checked_at": "2026-12-27",
+        "status": "indexed",
+        "inspection_result": "URL is on Google. Page is indexed.",
+        "request_result": "Inspection only. Previous Google request limit reached, direct Brave and IndexNow receipts recorded.",
+        "next_check": "2027-01-10"
+      }
+    },
+    {
+      "section": "news",
+      "slug": "sweetwater-hart-family-emerging-artist-scholarship-2026",
+      "url": "https://www.thepittsburghwire.com/news/sweetwater-hart-family-emerging-artist-scholarship-2026",
+      "status": "update_verified",
+      "production_commit": "7e83c949fe295b2c1a5bcdfac5d7a0bea90ffb24",
+      "content_review": "The Hart form explicitly stopped accepting. Compared the public scholarship page with the PDF it still provides, including separate tuition and supply costs plus one versus two weeks’ notice. Confirmed age bands, address, entrances and center phone. Preserved original portfolio context for December applicants.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/sweetwater-hart-family-emerging-artist-scholarship-2026",
+        "verified_at": "2026-12-27T18:11:58.643737+00:00",
+        "http": 200,
+        "words": 2395,
+        "body_sha256": "2f0a416525aebad68406f8f4cee2a77fd4de4e55fe3778e8a539110283486b4f",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-27"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_paragraph_words_chrome": 2395,
+        "horizontal_overflow_px": 0,
+        "missing_fragments": 0,
+        "news_sitemap_occurrences": 0,
+        "main_sitemap_occurrences": 1,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission."
+      },
+      "follow_up_check_from": "2027-01-06",
+      "follow_up": "Check for Hart finalist or grant announcement and whether Sweetwater has reconciled the one-week web and two-week form instructions. Update if new session dates, application or award details appear.",
+      "follow_up_sources": [
+        "https://docs.google.com/forms/d/e/1FAIpQLSeGOLkFytxX7ocoWr-7bdhQUPd2cCBPIhIjRBk8GIXO7EVFxA/viewform",
+        "https://sweetwaterartcenter.org/oliver-family-endowment/",
+        "https://www.pittsburghartscouncil.org/blog/artistic-jobs-and-opportunities-roundup-november-2026",
+        "https://sweetwaterartcenter.org/classes/",
+        "https://sweetwaterartcenter.org/classes/scholarship-information/",
+        "https://sweetwaterartcenter.org/wp-content/uploads/Scholarship-Application2024.pdf",
+        "https://sweetwaterartcenter.org/contact/"
+      ],
+      "search_console": {
+        "source": "Google Search Console URL Inspection in Chrome on the www property",
+        "checked_at": "2026-12-27",
+        "status": "indexed",
+        "inspection_result": "URL is on Google. Page is indexed.",
+        "request_result": "Inspection only. Previous Google request limit reached, direct Brave and IndexNow receipts recorded.",
+        "next_check": "2027-01-10"
+      }
+    },
+    {
+      "section": "news",
+      "slug": "three-rivers-arts-festival-artist-market-2027-application",
+      "url": "https://www.thepittsburghwire.com/news/three-rivers-arts-festival-artist-market-2027-application",
+      "status": "update_verified",
+      "production_commit": "7e83c949fe295b2c1a5bcdfac5d7a0bea90ffb24",
+      "content_review": "Performing arts Formstack explicitly closed and Special Projects still showed submission fields. Rechecked organizer’s market calendar, fees, booth variations and fellowship. Added separate link for the gallery program and retained the November 29 publication date.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/three-rivers-arts-festival-artist-market-2027-application",
+        "verified_at": "2026-12-27T18:11:58.648531+00:00",
+        "http": 200,
+        "words": 2810,
+        "body_sha256": "75bfa13eb0483f9af416e7e14e2a526ee62c498b97c522b91b5460e22e72b410",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-27"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_paragraph_words_chrome": 2810,
+        "horizontal_overflow_px": 0,
+        "missing_fragments": 0,
+        "news_sitemap_occurrences": 0,
+        "main_sitemap_occurrences": 1,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission."
+      },
+      "follow_up_check_from": "2026-12-30",
+      "follow_up": "Verify Special Projects status, any performing arts update and booth fee terms, then recheck January 26 and January 31 before the market cutoff.",
+      "follow_up_sources": [
+        "https://www.zapplication.org/event-info.php?ID=14940",
+        "https://pct.formstack.com/forms/traf_performing_arts_2027",
+        "https://pct.formstack.com/forms/traf_special_projects_2027",
+        "https://traf.trustarts.org/traf_home/artists",
+        "https://opportunities.wearecreativewest.org/opportunity/14940/ZAPP",
+        "https://traf.trustarts.org/traf_home/artists/emerging-artist-scholarship-program",
+        "https://traf.trustarts.org/traf_home/artists/performing-arts",
+        "https://traf.trustarts.org/traf_home/artists/special-project-and-collaborations",
+        "https://aap.slideroom.com/#/login/program/92140",
+        "https://trustarts.org/exhibit/32764/dollar-bank-three-rivers-art-festivals-juried-visual-arts-exhibition-2027"
+      ],
+      "search_console": {
+        "source": "Google Search Console URL Inspection in Chrome on the www property",
+        "checked_at": "2026-12-27",
+        "status": "indexed",
+        "inspection_result": "URL is on Google. Page is indexed.",
+        "request_result": "Inspection only. Previous Google request limit reached, direct Brave and IndexNow receipts recorded.",
+        "next_check": "2027-01-10"
+      }
+    },
+    {
+      "section": "news",
+      "slug": "three-rivers-arts-festival-juried-visual-art-exhibition-2027",
+      "url": "https://www.thepittsburghwire.com/news/three-rivers-arts-festival-juried-visual-art-exhibition-2027",
+      "status": "published_verified",
+      "production_commit": "7e83c949fe295b2c1a5bcdfac5d7a0bea90ffb24",
+      "content_review": "Checked the 2027 named SlideRoom entry, gallery and dates against the Trust. Read the full public preview in Chrome. Distinguished three works from five media assets, explained file sizes, artist radius and prize split. Preview has an earlier year. Fee, exact cutoff time and delivery arrangements pending.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/three-rivers-arts-festival-juried-visual-art-exhibition-2027",
+        "verified_at": "2026-12-27T18:11:58.652735+00:00",
+        "http": 200,
+        "words": 2294,
+        "body_sha256": "d4e9da804468cb78ae18c93b57c2120ad2791bab14f9e58ebd26f034f92bbd4c",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-27"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_paragraph_words_chrome": 2294,
+        "horizontal_overflow_px": 0,
+        "missing_fragments": 0,
+        "news_sitemap_occurrences": 1,
+        "main_sitemap_occurrences": 1,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission."
+      },
+      "follow_up_check_from": "2027-01-04",
+      "follow_up": "Revisit the 2027 SlideRoom heading and older year in question preview, fee, delivery and deadline hour. Recheck February 22, February 28 and May 28.",
+      "follow_up_sources": [
+        "https://aap.slideroom.com/#/login/program/92140",
+        "https://www.aapgh.org/",
+        "https://trustarts.org/exhibit/32764/dollar-bank-three-rivers-art-festivals-juried-visual-arts-exhibition-2027",
+        "https://www.aapgh.org/contact-1",
+        "https://help.liaisonedu.com/SlideRoom_Applicant_Help_Center/Completing_Your_SlideRoom_Application/03_Working_with_Your_Portfolio",
+        "https://help.liaisonedu.com/SlideRoom_Applicant_Help_Center/Completing_Your_SlideRoom_Application/05_Submitting_Your_Application",
+        "https://trustarts.org/exhibit/30741/juried-visual-arts-exhibition-2026",
+        "https://trustarts.org/venues/820-gallery"
+      ],
+      "search_console": {
+        "source": "Google Search Console URL Inspection in Chrome on the www property",
+        "checked_at": "2026-12-27",
+        "status": "unknown to Google",
+        "inspection_result": "Page is not indexed: URL is unknown to Google",
+        "request_result": "Inspection only. Previous Google request limit reached, direct Brave and IndexNow receipts recorded.",
+        "next_check": "2026-12-28",
+        "next_request_check": "2026-12-28"
+      },
+      "source_check": {
+        "date": "2026-12-27",
+        "summary": "Checked the 2027 named SlideRoom entry, gallery and dates against the Trust. Read the full public preview in Chrome. Distinguished three works from five media assets, explained file sizes, artist radius and prize split. Preview has an earlier year. Fee, exact cutoff time and delivery arrangements pending."
+      }
+    },
+    {
+      "section": "news",
+      "slug": "california-kirkbride-community-orchard",
+      "url": "https://www.thepittsburghwire.com/news/california-kirkbride-community-orchard",
+      "status": "published_verified",
+      "production_commit": "5dcd8138a9d87f2c280f3b0ad201131e2c8812e3",
+      "content_review": "Resolved an unpublished North Side lead. The August 2025 commission minutes questioned a prior site. The subsequent city record identifies the parcel at 2000 Sedgwick St. Tree Pittsburgh identifies spring 2027. Matched its link to the current community feedback form in Chrome, verified contact route, and distinguished county scale from local planting targets. No submission or registration made.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/california-kirkbride-community-orchard",
+        "verified_at": "2026-12-27T18:20:25.035946+00:00",
+        "http": 200,
+        "words": 2392,
+        "body_sha256": "46d974de85c18b878e0376700d85a149c33feaad91d39c046d834a5954e44266",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-27"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_paragraph_words_chrome": 2392,
+        "horizontal_overflow_px": 0,
+        "missing_fragments": 0,
+        "news_sitemap_occurrences": 1,
+        "main_sitemap_occurrences": 1,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission."
+      },
+      "follow_up_check_from": "2027-01-11",
+      "follow_up": "Check for an announced planting date and posted workday, site drawing, volunteer training, confirmed species, gate access and harvesting arrangements. Recheck before spring planting.",
+      "follow_up_sources": [
+        "https://engage.pittsburghpa.gov/california-kirkbride-community-orchard",
+        "https://www.treepittsburgh.org/programs/releaf-california-kirkbride/",
+        "https://docs.google.com/forms/d/e/1FAIpQLSeYHOMFsRJEmftKYr71aR08dHhC8Dey6DMzT6IFQuH_RR_mPg/viewform",
+        "https://www.pittsburghpa.gov/files/assets/city/v/1/bac/documents/stc/stc-meeting-minutes-august-20251758217033891.pdf",
+        "https://www.treepittsburgh.org/programs/giving-grove/",
+        "https://www.treepittsburgh.org/ways-to-support/volunteer/group-volunteers/",
+        "https://www.treepittsburgh.org/ways-to-support/volunteer/individual-volunteers/",
+        "https://www.treepittsburgh.org/programs/tree-tenders-volunteer-program/",
+        "https://www.treepittsburgh.org/resources/basic-tree-care-and-maintenance/"
+      ],
+      "search_console": {
+        "source": "Google Search Console URL Inspection in Chrome on the www property",
+        "checked_at": "2026-12-27",
+        "status": "unknown to Google",
+        "inspection_result": "Page is not indexed: URL is unknown to Google",
+        "request_result": "Inspection only. Previous Google request limit reached, direct Brave and IndexNow receipts recorded.",
+        "next_check": "2026-12-28",
+        "next_request_check": "2026-12-28"
+      },
+      "source_check": {
+        "date": "2026-12-27",
+        "summary": "Resolved an unpublished North Side lead. The August 2025 commission minutes questioned a prior site. The subsequent city record identifies the parcel at 2000 Sedgwick St. Tree Pittsburgh identifies spring 2027. Matched its link to the current community feedback form in Chrome, verified contact route, and distinguished county scale from local planting targets. No submission or registration made."
+      }
+    },
+    {
+      "slug": "driftwood-oven-north-side-western-avenue",
+      "status": "reporting_pending",
+      "follow_up_check_from": "2027-01-04",
+      "follow_up": "Check the restaurant's official channels for a dated opening announcement, North Side hours and a location-specific menu or booking link. Verify 917 Western Avenue before publishing visitor instructions.",
+      "source_check": {
+        "date": "2026-12-27",
+        "summary": "Driftwood Oven’s official homepage and FAQ continue to list 3615 Butler St. No dated confirmation of a North Side opening or its own service schedule found on those pages. Hold the draft."
+      },
+      "follow_up_sources": [
+        "https://www.driftwoodoven.com/",
+        "https://www.axios.com/local/pittsburgh/2026/11/24/pittsburgh-restaurant-openings-closings-2026",
+        "https://www.driftwoodoven.com/frequently-asked-questions"
+      ],
+      "follow_up_completed_on": "2026-12-27"
+    },
+    {
+      "slug": "iu1-student-holiday-market-southpointe-december-2026",
+      "status": "reporting_pending",
+      "follow_up_check_from": "2027-01-04",
+      "follow_up": "Check IU1 or Range Resources for a dated recap, participating schools, and student examples. Confirm whether the December 2 event took place or moved to December 8. Publish only if specific student participation can be sourced. The organizer describes employees as the shoppers, so avoid presenting this as a public market.",
+      "follow_up_sources": [
+        "https://sites.google.com/iu1.org/innovationanddesign/student-programs"
+      ],
+      "source_check": {
+        "date": "2026-12-27",
+        "summary": "IU1 still lists a December 2 student market and December 8 snow date at Range Resources. No dated school or company account verified attendance or what students sold. Keep as a tip pending direct evidence."
+      },
+      "follow_up_completed_on": "2026-12-27"
+    },
+    {
+      "slug": "beechview-percent-for-art",
+      "status": "reporting_pending",
+      "follow_up_check_from": "2027-01-04",
+      "source_check": {
+        "date": "2026-12-27",
+        "summary": "The Beechview Engage project page shows the multilingual concept. Neither the project nor the public art overview provided a new dated installation or design decision on this check."
+      },
+      "follow_up": "Check for a dated design approval, a confirmed installation location or schedule, and any new opportunities for public input.",
+      "follow_up_sources": [
+        "https://engage.pittsburghpa.gov/phad-projects/beechview-public-art",
+        "https://engage.pittsburghpa.gov/phad-projects"
+      ],
+      "follow_up_completed_on": "2026-12-27"
+    },
+    {
+      "slug": "hill-district-percent-for-art",
+      "status": "reporting_pending",
+      "follow_up_check_from": "2027-01-04",
+      "source_check": {
+        "date": "2026-12-27",
+        "summary": "The Hill District source still describes resident Dinner and Design sessions and the November 17, 2025 DAM meeting. Those details predate this check. Further fabrication and approval dates remain open."
+      },
+      "follow_up": "Check city public art commission records and Engage PGH for a new approval, fabrication or installation milestone.",
+      "follow_up_sources": [
+        "https://engage.pittsburghpa.gov/phad-projects/hill-district-public-art",
+        "https://engage.pittsburghpa.gov/phad-projects"
+      ],
+      "follow_up_completed_on": "2026-12-27"
+    }
+  ],
+  "preflight": {
+    "repeatable_search_benchmarks": {
+      "measurement": "Repeat the exact query in Google Chrome pws=0, recording search footer, absent or visible Wire URL, first regular result and relevant competing news sources.",
+      "entries": [
+        {
+          "slug": "envisioning-a-just-pittsburgh-home-art-showcase-2027",
+          "query": "Envisioning a Just Pittsburgh Home showcase February 25 2027",
+          "baseline": {
+            "checked_at": "2026-12-27",
+            "footer_location": "Zelienople, Pennsylvania",
+            "source": "Chrome Web pws=0. Launch sample. Google’s indexed titles and crawl can predate this revision.",
+            "wire_article_on_first_page": false,
+            "wire_web_result_position": null,
+            "leading_relevant_sites": [
+              "Carnegie Museums",
+              "Carnegie Museum of Art"
+            ]
+          },
+          "next_check": "2027-01-03",
+          "capture": "Repeat query, exact URL, location, visible desktop publishers and result position separately from Google Search Console."
+        },
+        {
+          "slug": "nafasi-on-centre-mlk-civil-rights-art-call-pittsburgh-2026",
+          "query": "Nafasi on Centre Martin Luther King civil rights opening January Pittsburgh 2027",
+          "baseline": {
+            "checked_at": "2026-12-27",
+            "footer_location": "Zelienople, Pennsylvania",
+            "source": "Chrome Web pws=0. Launch sample. Google’s indexed titles and crawl can predate this revision.",
+            "wire_article_on_first_page": true,
+            "wire_web_result_position": null,
+            "leading_relevant_sites": [
+              "Eventbrite",
+              "AllEvents"
+            ]
+          },
+          "next_check": "2027-01-03",
+          "capture": "Repeat query, exact URL, location, visible desktop publishers and result position separately from Google Search Console."
+        },
+        {
+          "slug": "pittsburgh-december-2026-artist-application-deadlines",
+          "query": "Pittsburgh artists application deadlines December 31 2026",
+          "baseline": {
+            "checked_at": "2026-12-27",
+            "footer_location": "Zelienople, Pennsylvania",
+            "source": "Chrome Web pws=0. Launch sample. Google’s indexed titles and crawl can predate this revision.",
+            "wire_article_on_first_page": true,
+            "wire_web_result_position": 1,
+            "leading_relevant_sites": [
+              "Greater Pittsburgh Arts Council",
+              "Associated Artists of Pittsburgh"
+            ]
+          },
+          "next_check": "2027-01-03",
+          "capture": "Repeat query, exact URL, location, visible desktop publishers and result position separately from Google Search Console."
+        },
+        {
+          "slug": "pittsburgh-snow-angels-sidewalk-help-2026-2027",
+          "query": "Pittsburgh Snow Angels sidewalk help",
+          "baseline": {
+            "checked_at": "2026-12-27",
+            "footer_location": "Zelienople, Pennsylvania",
+            "source": "Chrome Web pws=0. Launch sample. Google’s indexed titles and crawl can predate this revision.",
+            "wire_article_on_first_page": false,
+            "wire_web_result_position": null,
+            "leading_relevant_sites": [
+              "City of Pittsburgh",
+              "EngagePGH"
+            ]
+          },
+          "next_check": "2027-01-03",
+          "capture": "Repeat query, exact URL, location, visible desktop publishers and result position separately from Google Search Console."
+        },
+        {
+          "slug": "sweetwater-hart-family-emerging-artist-scholarship-2026",
+          "query": "Sweetwater Hart Family Emerging Artist Scholarship Sewickley",
+          "baseline": {
+            "checked_at": "2026-12-27",
+            "footer_location": "Zelienople, Pennsylvania",
+            "source": "Chrome Web pws=0. Launch sample. Google’s indexed titles and crawl can predate this revision.",
+            "wire_article_on_first_page": true,
+            "wire_web_result_position": 1,
+            "leading_relevant_sites": [
+              "Sweetwater Center for the Arts",
+              "Facebook"
+            ]
+          },
+          "next_check": "2027-01-03",
+          "capture": "Repeat query, exact URL, location, visible desktop publishers and result position separately from Google Search Console."
+        },
+        {
+          "slug": "three-rivers-arts-festival-artist-market-2027-application",
+          "query": "Three Rivers Arts Festival 2027 Artist Market application January 31",
+          "baseline": {
+            "checked_at": "2026-12-27",
+            "footer_location": "Zelienople, Pennsylvania",
+            "source": "Chrome Web pws=0. Launch sample. Google’s indexed titles and crawl can predate this revision.",
+            "wire_article_on_first_page": true,
+            "wire_web_result_position": 1,
+            "leading_relevant_sites": [
+              "Pittsburgh Cultural Trust",
+              "ZAPP"
+            ]
+          },
+          "next_check": "2027-01-03",
+          "capture": "Repeat query, exact URL, location, visible desktop publishers and result position separately from Google Search Console."
+        },
+        {
+          "slug": "three-rivers-arts-festival-juried-visual-art-exhibition-2027",
+          "query": "Three Rivers Arts Festival juried visual art exhibition 2027",
+          "baseline": {
+            "checked_at": "2026-12-27",
+            "footer_location": "Zelienople, Pennsylvania",
+            "source": "Chrome Web pws=0. Launch sample. Google’s indexed titles and crawl can predate this revision.",
+            "wire_article_on_first_page": false,
+            "wire_web_result_position": null,
+            "leading_relevant_sites": [
+              "Pittsburgh Cultural Trust",
+              "Artist Opportunities"
+            ]
+          },
+          "next_check": "2027-01-03",
+          "capture": "Repeat query, exact URL, location, visible desktop publishers and result position separately from Google Search Console."
+        },
+        {
+          "slug": "california-kirkbride-community-orchard",
+          "query": "California-Kirkbride community orchard Sedgwick Street 2027",
+          "baseline": {
+            "checked_at": "2026-12-27",
+            "footer_location": "Zelienople, Pennsylvania",
+            "source": "Chrome Web pws=0. Launch sample. Google’s indexed titles and crawl can predate this revision.",
+            "wire_article_on_first_page": false,
+            "wire_web_result_position": null,
+            "leading_relevant_sites": [
+              "EngagePGH",
+              "Tree Pittsburgh",
+              "NEXTpittsburgh",
+              "PublicSource"
+            ]
+          },
+          "next_check": "2027-01-03",
+          "capture": "Repeat query, exact URL, location, visible desktop publishers and result position separately from Google Search Console."
+        }
+      ]
+    }
+  },
+  "search_submission_receipts": {
+    "date": "2026-12-27",
+    "indexnow": {
+      "http_status": 200,
+      "canonical_urls": [
+        "https://www.thepittsburghwire.com/news/envisioning-a-just-pittsburgh-home-art-showcase-2027",
+        "https://www.thepittsburghwire.com/news/nafasi-on-centre-mlk-civil-rights-art-call-pittsburgh-2026",
+        "https://www.thepittsburghwire.com/news/pittsburgh-december-2026-artist-application-deadlines",
+        "https://www.thepittsburghwire.com/news/pittsburgh-snow-angels-sidewalk-help-2026-2027",
+        "https://www.thepittsburghwire.com/news/sweetwater-hart-family-emerging-artist-scholarship-2026",
+        "https://www.thepittsburghwire.com/news/three-rivers-arts-festival-artist-market-2027-application",
+        "https://www.thepittsburghwire.com/news/three-rivers-arts-festival-juried-visual-art-exhibition-2027",
+        "https://www.thepittsburghwire.com/news/california-kirkbride-community-orchard"
+      ],
+      "receipts": [
+        {
+          "urls": [
+            "https://www.thepittsburghwire.com/news/envisioning-a-just-pittsburgh-home-art-showcase-2027",
+            "https://www.thepittsburghwire.com/news/nafasi-on-centre-mlk-civil-rights-art-call-pittsburgh-2026",
+            "https://www.thepittsburghwire.com/news/pittsburgh-december-2026-artist-application-deadlines",
+            "https://www.thepittsburghwire.com/news/pittsburgh-snow-angels-sidewalk-help-2026-2027",
+            "https://www.thepittsburghwire.com/news/sweetwater-hart-family-emerging-artist-scholarship-2026",
+            "https://www.thepittsburghwire.com/news/three-rivers-arts-festival-artist-market-2027-application",
+            "https://www.thepittsburghwire.com/news/three-rivers-arts-festival-juried-visual-art-exhibition-2027"
+          ],
+          "submitted": "2026-12-27T18:11:59.426128+00:00",
+          "key_checked": true,
+          "http": 200,
+          "response": ""
+        },
+        {
+          "urls": [
+            "https://www.thepittsburghwire.com/news/california-kirkbride-community-orchard"
+          ],
+          "submitted": "2026-12-27T18:20:25.897177+00:00",
+          "key_checked": true,
+          "http": 200,
+          "response": ""
+        }
+      ]
+    },
+    "brave": {
+      "directly_accepted_urls": [
+        "https://www.thepittsburghwire.com/news/envisioning-a-just-pittsburgh-home-art-showcase-2027",
+        "https://www.thepittsburghwire.com/news/nafasi-on-centre-mlk-civil-rights-art-call-pittsburgh-2026",
+        "https://www.thepittsburghwire.com/news/pittsburgh-december-2026-artist-application-deadlines",
+        "https://www.thepittsburghwire.com/news/pittsburgh-snow-angels-sidewalk-help-2026-2027",
+        "https://www.thepittsburghwire.com/news/sweetwater-hart-family-emerging-artist-scholarship-2026",
+        "https://www.thepittsburghwire.com/news/three-rivers-arts-festival-artist-market-2027-application",
+        "https://www.thepittsburghwire.com/news/three-rivers-arts-festival-juried-visual-art-exhibition-2027",
+        "https://www.thepittsburghwire.com/news/california-kirkbride-community-orchard"
+      ],
+      "confirmation": "Success. Thank you for your submission."
+    },
+    "follow_up_batches": [
+      {
+        "date": "2026-12-27",
+        "urls": [
+          "https://www.thepittsburghwire.com/news/envisioning-a-just-pittsburgh-home-art-showcase-2027",
+          "https://www.thepittsburghwire.com/news/nafasi-on-centre-mlk-civil-rights-art-call-pittsburgh-2026",
+          "https://www.thepittsburghwire.com/news/pittsburgh-december-2026-artist-application-deadlines",
+          "https://www.thepittsburghwire.com/news/pittsburgh-snow-angels-sidewalk-help-2026-2027",
+          "https://www.thepittsburghwire.com/news/sweetwater-hart-family-emerging-artist-scholarship-2026",
+          "https://www.thepittsburghwire.com/news/three-rivers-arts-festival-artist-market-2027-application",
+          "https://www.thepittsburghwire.com/news/three-rivers-arts-festival-juried-visual-art-exhibition-2027"
+        ],
+        "indexnow_http_status": 200,
+        "brave_direct_confirmed": true
+      },
+      {
+        "date": "2026-12-27",
+        "urls": [
+          "https://www.thepittsburghwire.com/news/california-kirkbride-community-orchard"
+        ],
+        "indexnow_http_status": 200,
+        "brave_direct_confirmed": true
+      }
+    ]
+  },
+  "direct_brave_remaining": 0
+}
