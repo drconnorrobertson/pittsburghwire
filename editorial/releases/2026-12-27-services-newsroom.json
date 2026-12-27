@@ -1,0 +1,162 @@
+{
+  "date": "2026-12-27",
+  "production_commit": "9386a55e84a45fd118eb1450439731a18d5a6eb5",
+  "status": "production_verified",
+  "quality_check": "4,906 pages, 223,735 local links, 51,415 structured URLs, 4,338 sitemap URLs, zero errors. Chrome visible article paragraphs excluding dates, related links, headers and navigation matched the three local counts.",
+  "indexnow_batch": {
+    "urls": [
+      "https://www.thepittsburghwire.com/guides/read-transit-service-alert/",
+      "https://www.thepittsburghwire.com/guides/pittsburgh-rental-assistance/",
+      "https://www.thepittsburghwire.com/news/pittsburgh-christmas-new-years-holiday-services-2026-2027"
+    ],
+    "submitted": "2026-12-27T14:23:00.947076+00:00",
+    "key_checked": true,
+    "http": 200,
+    "response": ""
+  },
+  "brave_direct_receipts": 3,
+  "direct_outstanding": [],
+  "entries": [
+    {
+      "section": "guides",
+      "slug": "read-transit-service-alert",
+      "url": "https://www.thepittsburghwire.com/guides/read-transit-service-alert/",
+      "status": "update_verified",
+      "commit": "9386a55e84a45fd118eb1450439731a18d5a6eb5",
+      "change": "Riders finding a boarding point. Replaced imagined future notices with route 54 in Polish Hill, 28X station directions in Oakland, tracker gaps, step-free questions and late connections. Kept both linked fragment IDs.",
+      "live_verification": {
+        "url": "https://www.thepittsburghwire.com/guides/read-transit-service-alert/",
+        "verified_at": "2026-12-27T14:23:00.159847+00:00",
+        "http": 200,
+        "words": 2423,
+        "body_sha256": "ed0dc810bab813713b4d49e178bfc46de9aa79e2010214e3787d22efe61bd028",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-27"
+        ],
+        "linked_from_faq_or_news": true,
+        "eligible": true,
+        "body_match": true
+      },
+      "visible_article_paragraph_words": 2423,
+      "brave": "Direct URL, Submitted, Success, Thank you for your submission.",
+      "indexnow": 200,
+      "follow_up_check_from": "2026-12-30",
+      "follow_up": "Recheck the active bridge and Oakland boarding lists including any new station IDs. Review the holiday example after January 2.",
+      "follow_up_sources": [
+        "https://www.rideprt.org/detours/",
+        "https://rideprt.org/service-alerts-and-updates/detours/detail/28114/route/54/",
+        "https://www.rideprt.org/Detours/Detail/28193/Route/28X",
+        "https://truetime.rideprt.org/bustime/home.jsp",
+        "https://rideprt.org/newsroom/news-releases/holiday-service-information--pittsburgh-regional-transit/"
+      ],
+      "search_console": {
+        "performance_baseline": {
+          "source": "Google Search Console via Chrome, www.thepittsburghwire.com, Web, exact page",
+          "start": "2026-11-28",
+          "end": "2026-12-25",
+          "impressions": 6,
+          "clicks": 0,
+          "position": 5,
+          "next_check": "2027-01-26",
+          "instruction": "After December 28 through January 24 settles, compare the same URL and query group against November 29 through December 26. Report differences in coverage, location and data lag separately."
+        }
+      },
+      "benchmark": {
+        "query": "how to check Pittsburgh PRT bus detours",
+        "observed": "2026-12-26",
+        "location": "Zelienople PA",
+        "page_one": false,
+        "next_check": "2027-01-02",
+        "comparison": "Repeat the existing nonpersonalized Google sample in Chrome, note geography and record result domains."
+      }
+    },
+    {
+      "section": "guides",
+      "slug": "pittsburgh-rental-assistance",
+      "url": "https://www.thepittsburghwire.com/guides/pittsburgh-rental-assistance/",
+      "status": "update_verified",
+      "commit": "9386a55e84a45fd118eb1450439731a18d5a6eb5",
+      "change": "Renters seeking assistance by municipality and filing stage. Separated rent and legal income tests, mediation and court help, payment and award timelines, housing and utilities. Retained repair and discrimination deep links.",
+      "live_verification": {
+        "url": "https://www.thepittsburghwire.com/guides/pittsburgh-rental-assistance/",
+        "verified_at": "2026-12-27T14:23:00.170391+00:00",
+        "http": 200,
+        "words": 2590,
+        "body_sha256": "0eee7a0de3e9849f5ec2734a2ee02b7cd712a3fc7566059bf86c74601c923f4c",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-27"
+        ],
+        "linked_from_faq_or_news": true,
+        "eligible": true,
+        "body_match": true
+      },
+      "visible_article_paragraph_words": 2590,
+      "brave": "Direct URL, Submitted, Success, Thank you for your submission.",
+      "indexnow": 200,
+      "follow_up_check_from": "2027-01-04",
+      "follow_up": "Recheck ACTION-Housing intake, eligibility and response estimates, Just Mediation wait and court filing guidance.",
+      "follow_up_sources": [
+        "https://connect.alleghenycounty.us/housing-shelter/rent-and-utility-resources/",
+        "https://www.ura.org/pages/housing-stabilization-program",
+        "https://www.ura.org/pages/housing-legal-assistance",
+        "https://actionhousing.org/our-services/allegheny-housing-stabilization-collaborative/allegheny-housing-stabilization-collaborative-f-a-q/",
+        "https://www.justmediationpgh.org/faq",
+        "https://www.alleghenycourts.us/civil/about/housing-court/",
+        "https://actionhousing.org/our-services/allegheny-housing-stabilization-collaborative/"
+      ],
+      "search_console": {
+        "performance_baseline": {
+          "source": "Google Search Console via Chrome, www.thepittsburghwire.com, Web, exact page",
+          "start": "2026-11-28",
+          "end": "2026-12-25",
+          "impressions": 70,
+          "clicks": 0,
+          "position": 21.5,
+          "next_check": "2027-01-26",
+          "instruction": "After December 28 through January 24 settles, compare the same URL and query group against November 29 through December 26. Report differences in coverage, location and data lag separately."
+        }
+      },
+      "benchmark": {
+        "query": "Pittsburgh rental assistance eviction prevention",
+        "observed": "2026-12-26",
+        "location": "Zelienople PA",
+        "page_one": false,
+        "next_check": "2027-01-02",
+        "comparison": "Repeat the existing nonpersonalized Google sample in Chrome, note geography and record result domains."
+      }
+    },
+    {
+      "section": "news",
+      "slug": "pittsburgh-christmas-new-years-holiday-services-2026-2027",
+      "url": "https://www.thepittsburghwire.com/news/pittsburgh-christmas-new-years-holiday-services-2026-2027",
+      "status": "update_verified",
+      "commit": "9386a55e84a45fd118eb1450439731a18d5a6eb5",
+      "change": "Updated New Year’s bus service with the new PRT holiday statement. Added a Downtown to Oakland evening transfer example and call hours. Kept the original release date and linked both guides to the holiday schedules.",
+      "live_verification": {
+        "url": "https://www.thepittsburghwire.com/news/pittsburgh-christmas-new-years-holiday-services-2026-2027",
+        "verified_at": "2026-12-27T14:23:00.177476+00:00",
+        "http": 200,
+        "words": 2391,
+        "body_sha256": "a79a1080eb5e917c61c2e903fd735df7ab296338c7a529c9c89c8be8b46464bd",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-27"
+        ],
+        "linked_from_faq_or_news": true,
+        "eligible": true,
+        "body_match": true
+      },
+      "visible_article_paragraph_words": 2391,
+      "brave": "Direct URL, Submitted, Success, Thank you for your submission.",
+      "indexnow": 200,
+      "follow_up_check_from": "2026-12-30",
+      "follow_up": "Review the latest PRT First Night stop bulletins, rail service and city holiday collection before December 31.",
+      "follow_up_sources": [
+        "https://rideprt.org/newsroom/news-releases/holiday-service-information--pittsburgh-regional-transit/",
+        "https://rideprt.org/globalassets/active-schedules/rail/2026-holiday-schedule/red_silver-holiday-eff-10.18.26-thxxmasnyd.pdf"
+      ]
+    }
+  ]
+}
