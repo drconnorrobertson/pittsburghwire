@@ -1,0 +1,310 @@
+{
+  "date": "2026-12-27",
+  "status": "published_verified",
+  "production_commit": "98fb7ac1a8b5680d2048e81b421166dee4baa4a6",
+  "quality_check": "One new report and two editorial updates. Build checked 4920 pages and 224436 local links with zero errors. Live digests matched the generated release, source reviews, rendered word counts, links, sitemap and submissions verified. A stale first historic guide response delayed all submissions until live articles matched.",
+  "entries": [
+    {
+      "section": "news",
+      "slug": "heinz-history-center-third-thursdays-hours-rad-pass-pittsburgh-2027",
+      "url": "https://www.thepittsburghwire.com/news/heinz-history-center-third-thursdays-hours-rad-pass-pittsburgh-2027",
+      "status": "published_verified",
+      "production_commit": "98fb7ac1a8b5680d2048e81b421166dee4baa4a6",
+      "content_review": "Matched both dated events to museum prices and RAD rules. The general pass page limits admission to 5 while the events promote free passes until evening. Supplied questions for late arrivals, admissions examples, three local exhibit routes, parking and access.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/heinz-history-center-third-thursdays-hours-rad-pass-pittsburgh-2027",
+        "verified_at": "2026-12-27T20:31:24.218669+00:00",
+        "http": 200,
+        "words": 2268,
+        "body_sha256": "2d63b804fe1099b6b2e9c415f31dd9876bf1f8633ec57880307ed558f60a4d42",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-27"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_paragraph_words_chrome": 2268,
+        "horizontal_overflow_px": 0,
+        "missing_fragments": 0,
+        "news_sitemap_occurrences": 1,
+        "main_sitemap_occurrences": 1,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission."
+      },
+      "follow_up_check_from": "2027-01-04",
+      "follow_up": "Look for dated RAD redemption hours for January 21 and February 18 and check exhibit closures. Check January 20, January 22 and February 19 for changes and elapsed dates.",
+      "follow_up_sources": [
+        "https://www.heinzhistorycenter.org/event/third-thursdays-01212027/",
+        "https://www.heinzhistorycenter.org/event/third-thursdays-02182027/",
+        "https://www.heinzhistorycenter.org/visit/heinz-history-center/",
+        "https://radpass.org/",
+        "https://radpass.org/participating-organizations/",
+        "https://radpass.org/faq/",
+        "https://www.heinzhistorycenter.org/whats-on/history-center/exhibits/discovery-place/",
+        "https://www.heinzhistorycenter.org/families/",
+        "https://www.heinzhistorycenter.org/whats-on/history-center/exhibits/mr-rogers-neighborhood/",
+        "https://www.heinzhistorycenter.org/whats-on/sports-museum/",
+        "https://www.heinzhistorycenter.org/visit/heinz-history-center/directions-parking/",
+        "https://www.heinzhistorycenter.org/visit/accessibility/",
+        "https://www.heinzhistorycenter.org/research/detre-library-archives/"
+      ],
+      "source_check": {
+        "date": "2026-12-27",
+        "summary": "Matched both dated events to museum prices and RAD rules. The general pass page limits admission to 5 while the events promote free passes until evening. Supplied questions for late arrivals, admissions examples, three local exhibit routes, parking and access."
+      },
+      "search_console": {
+        "source": "Google Search Console in Chrome for the www property",
+        "status": "inspection pending",
+        "inspection_result": "Property quota reached before this release.",
+        "next_check": "2026-12-28",
+        "next_request_check": "2026-12-28",
+        "request_result": "No repeat requests after the property limit."
+      }
+    },
+    {
+      "section": "news",
+      "slug": "pittsburgh-historic-district-design-guidelines-december-2026",
+      "url": "https://www.thepittsburghwire.com/news/pittsburgh-historic-district-design-guidelines-december-2026",
+      "status": "update_verified",
+      "production_commit": "98fb7ac1a8b5680d2048e81b421166dee4baa4a6",
+      "content_review": "Replaced elapsed December hearing guidance with city packet examples for windows and solar panels. Distinguished an application from an issued certificate. The city had no approved minutes on its meeting page.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/pittsburgh-historic-district-design-guidelines-december-2026",
+        "verified_at": "2026-12-27T20:31:24.226664+00:00",
+        "http": 200,
+        "words": 2323,
+        "body_sha256": "0968e1a0b6ab5517a48f7aa0d9b3c58ccacddcf08dbc10f76196453eb43a9f38",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-27"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_paragraph_words_chrome": 2323,
+        "horizontal_overflow_px": 0,
+        "missing_fragments": 0,
+        "news_sitemap_occurrences": 0,
+        "main_sitemap_occurrences": 1,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission."
+      },
+      "follow_up_check_from": "2027-01-04",
+      "follow_up": "Check commission minutes, district texts, effective dates and the separate facade question on the January docket.",
+      "follow_up_sources": [
+        "https://www.pittsburghpa.gov/files/assets/city/v/1/dcp/documents/historic-review-commission/december-2026/bda-2026-09573-1222-palo-alto.pdf",
+        "https://www.pittsburghpa.gov/Business-Development/City-Planning/City-Planning-Meeting-Calendar/HRC-Agendas/HRC-December-2026",
+        "https://www.pittsburghpa.gov/Business-Development/City-Planning/Historic-Preservation-Program/Historic-Designations-and-Districts",
+        "https://engage.pittsburghpa.gov/historic-preservation-program/mexican-war-streets-historic-district",
+        "https://engage.pittsburghpa.gov/historic-preservation-program/mexican-war-streets-expansion-historic-district",
+        "https://www.pittsburghpa.gov/files/assets/city/v/2/dcp/documents/historic-review-commission/december-2026/design-guidelines-december-2026-hrc-ha.pdf",
+        "https://www.pittsburghpa.gov/files/assets/city/v/1/dcp/documents/historic-review-commission/december-2026/bda-2025-00898-2018-e-carson-street-hrc-presentation.pdf",
+        "https://www.pittsburghpa.gov/files/assets/city/v/1/dcp/documents/historic-review-commission/december-2026/bda-2026-09562-1321-reddour-street-hrc-presentation.pdf",
+        "https://www.pittsburghpa.gov/files/assets/city/v/1/dcp/documents/historic-review-commission/december-2026/revised-hrc-agenda-2026-12-02-2.pdf",
+        "https://www.pittsburghpa.gov/Business-Development/City-Planning/Historic-Preservation-Program/Apply-for-Historic-Review",
+        "https://www.pittsburghpa.gov/files/assets/city/v/8/dcp/documents/historic-preservation/certificate-of-appropriateness-process-guide.pdf",
+        "https://onestoppgh.pittsburghpa.gov/pghprod/pub/lmswebui/",
+        "https://www.pittsburghpa.gov/Business-Development/City-Planning/City-Planning-Meeting-Calendar"
+      ],
+      "source_check": {
+        "date": "2026-12-27",
+        "summary": "Replaced elapsed December hearing guidance with city packet examples for windows and solar panels. Distinguished an application from an issued certificate. The city had no approved minutes on its meeting page."
+      },
+      "search_console": {
+        "previous_observation": {
+          "status": "inspection pending",
+          "next_check": "2026-12-02",
+          "public_query": "Pittsburgh historic district design guidelines Manchester Mexican War Streets December 2026",
+          "measurement": "Check the exact URL in Google Search Console and record available Web clicks and impressions. Record which official and local publisher results appear for the desktop query, with location and personalization settings."
+        },
+        "status": "indexed",
+        "inspection_result": "URL is on Google. Page is indexed.",
+        "checked_at": "2026-12-27",
+        "source": "Google Search Console URL Inspection in Chrome, www URL-prefix property. Exact inspected URL verified before reading page indexing.",
+        "next_check": "2027-01-10"
+      }
+    },
+    {
+      "section": "guides",
+      "slug": "pittsburgh-resident-faq",
+      "url": "https://www.thepittsburghwire.com/guides/pittsburgh-resident-faq/",
+      "status": "update_verified",
+      "production_commit": "98fb7ac1a8b5680d2048e81b421166dee4baa4a6",
+      "content_review": "Replaced an old food event, testimony prompts and detour information. Reviewed the two January recycling calendars, 11 tree sites, magnet school registration and constituent service contacts.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/guides/pittsburgh-resident-faq/",
+        "verified_at": "2026-12-27T20:31:24.380017+00:00",
+        "http": 200,
+        "words": 2568,
+        "body_sha256": "f949436f4b8402ca061123ce9ff485d1c90025707455eaf35328e9c8c1caacf7",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-27"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_paragraph_words_chrome": 2574,
+        "horizontal_overflow_px": 0,
+        "missing_fragments": 0,
+        "news_sitemap_occurrences": 0,
+        "main_sitemap_occurrences": 1,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission."
+      },
+      "follow_up_check_from": "2026-12-31",
+      "follow_up": "Check food hours, pickup schedules, January 8 lottery cutoff and January 26 tree drop sites.",
+      "follow_up_sources": [
+        "https://www.pittsburghpa.gov/Resident-Services",
+        "https://www.alleghenycounty.us/News-Articles/Allegheny-County-Press-Releases/October-2026/10-22-26-Innamorato-Signs-Paid-Parental-Leave-Bill",
+        "https://www.alleghenycounty.us/files/assets/county/v/1/government/health/documents/paid-sick-leave/article-xxiv-paid-sick-and-parental-leave.pdf#page=17",
+        "https://pittsburghfoodbank.org/find-food/get-help/",
+        "https://pittsburghfoodbank.org/what-we-do/individuals-families/distributions/",
+        "https://www.pa211.org/food-resources/",
+        "https://www.pittsburghparking.com/Enforcement-and-Metered-Parking/Residential-Parking-Permit-Program",
+        "https://ecode360.com/45464164",
+        "https://www.rideprt.org/detours",
+        "https://truetime.rideprt.org/bustime/home.jsp",
+        "https://www.511pa.com/",
+        "https://www.alleghenycounty.us/Projects-and-Initiatives/Public-Works/Projects-and-Closures",
+        "https://www.511pa.com/about/faq",
+        "https://www.pittsburghpa.gov/Business-Development/Mobility-and-Infrastructure/Maps",
+        "https://downtownpittsburgh.com/getting-around/construction-updates/",
+        "https://www.rideprt.org/",
+        "https://www.rideprt.org/newsroom/news-releases/wabash-tunnel-to-permanently-close-dec.-1--pittsburgh-regional-transit",
+        "https://www.pittsburghpa.gov/Resident-Services/311/Contacting-311",
+        "https://www.pittsburghpa.gov/Business-Development/Public-Works/Forestry-Division/Tree-Planting",
+        "https://www.pittsburghpa.gov/Resident-Services/Trash-Recycling/Collection-Schedule-and-Newsletter",
+        "https://www.pittsburghpa.gov/News-articles/Homepage/Public-Works-to-Open-11-Christmas-Tree-Recycling-Drop-Off-Locations-on-December-26-2026",
+        "https://www.pghschools.org/",
+        "https://www.pghschools.org/about/enrollment/welcome-wednesdays",
+        "https://www.pghschools.org/about/enrollment/magnet-schools-homepage/magnet-registration",
+        "https://www.pghschools.org/calendar",
+        "https://www.pittsburghpa.gov/Recreation-Events/Park-Facilities/Recreation-Centers",
+        "https://www.pghschools.org/about/board-of-directors/home",
+        "https://www.pghschools.org/about/board-of-directors/public-hearing-procedures",
+        "https://www.alleghenycounty.us/Government/Row-Offices/County-Council/Council-Meetings",
+        "https://www.alleghenycounty.us/Government/Row-Offices/County-Council/Council-Meetings/Request-to-Comment",
+        "https://www.alleghenycounty.us/Government/Row-Offices/County-Council",
+        "https://alleghenycounty.legistar.com/calendar.aspx",
+        "https://www.pittsburghpa.gov/Business-Development/City-Planning/City-Planning-Meeting-Calendar",
+        "https://www.pittsburghpa.gov/City-Government/The-City-Council/Clerks-Office/Council-Meeting-Schedule",
+        "https://www.pittsburghpa.gov/City-Government/Finance-Budget/Management-Budget/Budgets-and-Reports"
+      ],
+      "source_check": {
+        "date": "2026-12-27",
+        "summary": "Replaced an old food event, testimony prompts and detour information. Reviewed the two January recycling calendars, 11 tree sites, magnet school registration and constituent service contacts."
+      }
+    }
+  ],
+  "preflight": {
+    "repeatable_search_benchmarks": {
+      "measurement": "Exact queries in Chrome with pws=0, visible Web headings, IP location and URL versus leading sources. Observe rank independently from submissions. Use direct GSC for clicks and impressions.",
+      "entries": [
+        {
+          "section": "news",
+          "slug": "heinz-history-center-third-thursdays-hours-rad-pass-pittsburgh-2027",
+          "query": "Heinz History Center third Thursdays Pittsburgh January 2027 RAD Pass hours",
+          "baseline": {
+            "checked_at": "2026-12-27",
+            "footer_location": "Zelienople, Pennsylvania",
+            "source": "Chrome Google Web pws=0, results not personalized. Position among visible linked web headings. Release-day result may reflect an earlier version.",
+            "wire_article_on_first_page": false,
+            "wire_web_result_position": null,
+            "leading_relevant_sites": [
+              "downtownpittsburgh.com",
+              "heinzhistorycenter.org",
+              "planomato.com",
+              "evntally.com"
+            ]
+          },
+          "next_check": "2027-01-03",
+          "capture": "Check unchanged query and exact article on Google Web in Chrome, record footer, normal result position, competing outlets and GSC URL metrics separately."
+        },
+        {
+          "section": "news",
+          "slug": "pittsburgh-historic-district-design-guidelines-december-2026",
+          "query": "Pittsburgh Manchester Mexican War Streets design guidelines December 2026",
+          "baseline": {
+            "checked_at": "2026-12-27",
+            "footer_location": "Zelienople, Pennsylvania",
+            "source": "Chrome Google Web pws=0, results not personalized. Position among visible linked web headings. Release-day result may reflect an earlier version.",
+            "wire_article_on_first_page": true,
+            "wire_web_result_position": 1,
+            "leading_relevant_sites": [
+              "thepittsburghwire.com",
+              "engage.pittsburghpa.gov",
+              "pittsburghpa.gov"
+            ]
+          },
+          "next_check": "2027-01-03",
+          "capture": "Check unchanged query and exact article on Google Web in Chrome, record footer, normal result position, competing outlets and GSC URL metrics separately."
+        },
+        {
+          "section": "guides",
+          "slug": "pittsburgh-resident-faq",
+          "query": "Pittsburgh resident FAQ 311 recycling schedule 2027",
+          "baseline": {
+            "checked_at": "2026-12-27",
+            "footer_location": "Zelienople, Pennsylvania",
+            "source": "Chrome Google Web pws=0, results not personalized. Position among visible linked web headings. Release-day result may reflect an earlier version.",
+            "wire_article_on_first_page": false,
+            "wire_web_result_position": null,
+            "leading_relevant_sites": [
+              "pittsburghpa.gov",
+              "thepittsburghwire.com (other page)"
+            ]
+          },
+          "next_check": "2027-01-03",
+          "capture": "Check unchanged query and exact article on Google Web in Chrome, record footer, normal result position, competing outlets and GSC URL metrics separately."
+        }
+      ]
+    }
+  },
+  "search_submission_receipts": {
+    "date": "2026-12-27",
+    "indexnow": {
+      "http_status": 200,
+      "canonical_urls": [
+        "https://www.thepittsburghwire.com/news/heinz-history-center-third-thursdays-hours-rad-pass-pittsburgh-2027",
+        "https://www.thepittsburghwire.com/news/pittsburgh-historic-district-design-guidelines-december-2026",
+        "https://www.thepittsburghwire.com/guides/pittsburgh-resident-faq/"
+      ],
+      "receipts": [
+        {
+          "urls": [
+            "https://www.thepittsburghwire.com/news/heinz-history-center-third-thursdays-hours-rad-pass-pittsburgh-2027",
+            "https://www.thepittsburghwire.com/news/pittsburgh-historic-district-design-guidelines-december-2026",
+            "https://www.thepittsburghwire.com/guides/pittsburgh-resident-faq/"
+          ],
+          "submitted": "2026-12-27T20:31:25.089400+00:00",
+          "key_checked": true,
+          "http": 200,
+          "response": ""
+        }
+      ]
+    },
+    "brave": {
+      "directly_accepted_urls": [
+        "https://www.thepittsburghwire.com/news/heinz-history-center-third-thursdays-hours-rad-pass-pittsburgh-2027",
+        "https://www.thepittsburghwire.com/news/pittsburgh-historic-district-design-guidelines-december-2026",
+        "https://www.thepittsburghwire.com/guides/pittsburgh-resident-faq/"
+      ],
+      "confirmation": "Success. Thank you for your submission."
+    },
+    "follow_up_batches": [
+      {
+        "date": "2026-12-27",
+        "urls": [
+          "https://www.thepittsburghwire.com/news/heinz-history-center-third-thursdays-hours-rad-pass-pittsburgh-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-historic-district-design-guidelines-december-2026",
+          "https://www.thepittsburghwire.com/guides/pittsburgh-resident-faq/"
+        ],
+        "indexnow_http_status": 200,
+        "brave_direct_confirmed": true
+      }
+    ]
+  },
+  "direct_brave_remaining": 0
+}
