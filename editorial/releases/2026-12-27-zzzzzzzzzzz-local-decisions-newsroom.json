@@ -1,0 +1,797 @@
+{
+  "date": "2026-12-27",
+  "status": "published_verified",
+  "production_commit": "676597f7058a7f005b7e17577ed43023aa18514f",
+  "quality_check": "Seven distinct updates over three production commits. Initial seven search confirmations plus one reissued finance report after detecting a discrepancy on PDF p1. Final build: 4921 pages, 224483 local links, 51445 structured addresses, 4353 main map addresses, 0 errors. Verified canonical, public body, archive and status for every page. Dates preserved. Desktop on contacts, mobile viewport not available.",
+  "entries": [
+    {
+      "section": "news",
+      "slug": "tina-williams-brewer-concept-art-gallery-december-2026",
+      "url": "https://www.thepittsburghwire.com/news/tina-williams-brewer-concept-art-gallery-december-2026",
+      "status": "update_verified",
+      "production_commit": "e68478d493a5c81619db4885339a552c6cc007c6",
+      "content_review": "Checked both Concept pages and distinguished the extension heading from the old date field. Verified the holiday shutdown, January 5 reopening, the artist retrospective, the Harris archive and Columbia exhibit process. Removed expired talk prompts.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/tina-williams-brewer-concept-art-gallery-december-2026",
+        "verified_at": "2026-12-27T21:29:12.008497+00:00",
+        "http": 200,
+        "words": 2252,
+        "body_sha256": "07d237fc489c260cb6dcde38df74bf66e559476d97c233290b92e9f5dc532549",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-27"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_paragraph_words_chrome": 2252,
+        "horizontal_overflow_px": 0,
+        "missing_fragments": 0,
+        "news_sitemap_occurrences": 0,
+        "main_sitemap_occurrences": 1,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission.",
+        "word_count_basis": "Conservative published article paragraphs only, excluding heading text, list and table text, related links, shared navigation and tags. Rendered count tracked separately."
+      },
+      "follow_up_check_from": "2027-01-04",
+      "follow_up": "Check that Concept has reopened January 5 after its posted holiday closure. Recheck the date mismatch January 4, January 9 and January 30 before moving the final visit date into past coverage.",
+      "follow_up_sources": [
+        "https://www.conceptgallery.com/exhibition/tina-williams-brewer-a-right-to-dream/",
+        "https://www.conceptgallery.com/exhibitions/",
+        "https://www.conceptgallery.com/contact/",
+        "https://www.rideprt.org/",
+        "https://www.columbiamuseum.org/news/columbia-museum-art-acquires-story-quilt-artist-tina-williams-brewer",
+        "https://art.state.gov/personnel/tina_williams_brewer/",
+        "https://pittsburghfoundation.org/tinawilliamsbrewer",
+        "https://tinawilliamsbrewer.com/gallery/",
+        "https://tinawilliamsbrewer.com/wp-content/uploads/2019/03/courier-project.pdf",
+        "https://carnegieart.org/art/charles-teenie-harris-archive/",
+        "https://www.conceptgallery.com/event/artist-talk-tina-williams-brewer-a-right-to-dream/",
+        "https://www.sharbreonplummer.com/bio",
+        "https://www.sharbreonplummer.com/writing",
+        "https://www.chroniclebooks.com/products/stories-in-the-seams",
+        "https://www.youtube.com/watch?v=RotWMjPMv7g",
+        "https://www.uag.pitt.edu/wp-content/uploads/2022/07/Exhibition-Catalogue_WomenofVisions.pdf"
+      ],
+      "source_check": {
+        "date": "2026-12-27",
+        "summary": "Checked both Concept pages and distinguished the extension heading from the old date field. Verified the holiday shutdown, January 5 reopening, the artist retrospective, the Harris archive and Columbia exhibit process. Removed expired talk prompts."
+      },
+      "search_console": {
+        "previous_observation": {
+          "status": "inspection pending",
+          "next_check": "2026-12-02",
+          "public_query": "Tina Williams Brewer Concept Art Gallery Pittsburgh"
+        },
+        "status": "indexed",
+        "inspection_result": "URL is on Google. Page is indexed.",
+        "checked_at": "2026-12-27",
+        "source": "Google Search Console URL Inspection in Chrome, www URL-prefix property. Exact inspected URL verified before reading page indexing.",
+        "next_check": "2027-01-10"
+      }
+    },
+    {
+      "section": "news",
+      "slug": "north-oakland-hybrid-parking-winthrop-filmore",
+      "url": "https://www.thepittsburghwire.com/news/north-oakland-hybrid-parking-winthrop-filmore",
+      "status": "update_verified",
+      "production_commit": "e68478d493a5c81619db4885339a552c6cc007c6",
+      "content_review": "Confirmed final limits in signed Resolution 804, December 15 passage and December 17 effect. Compared the two old boundaries, the current code, Parking Authority fee page, three-day guest rule and parking office. Added permit examples for shared units. Meter rollout remains unconfirmed.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/north-oakland-hybrid-parking-winthrop-filmore",
+        "verified_at": "2026-12-27T21:29:12.017296+00:00",
+        "http": 200,
+        "words": 2463,
+        "body_sha256": "fc8199d7022411b211c824f8babe76ac2c93012dc77aa955656a6a6b2f29d9b9",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-27"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_paragraph_words_chrome": 2479,
+        "horizontal_overflow_px": 0,
+        "missing_fragments": 0,
+        "news_sitemap_occurrences": 0,
+        "main_sitemap_occurrences": 1,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission.",
+        "council_record": {
+          "resolution": 804,
+          "passed": "2026-12-15",
+          "effective": "2026-12-17"
+        },
+        "word_count_basis": "Conservative published article paragraphs only, excluding heading text, list and table text, related links, shared navigation and tags. Rendered count tracked separately."
+      },
+      "follow_up_check_from": "2026-12-30",
+      "follow_up": "Check Area Q implementation and posted curb hours. Confirm a start date only with the city or authority. Recheck January 6 if outstanding.",
+      "follow_up_sources": [
+        "https://pittsburgh.legistar.com/LegislationDetail.aspx?GUID=2BDE2EBB-5EB2-4D96-B430-343BE4797F1E&ID=8331872",
+        "https://pittsburgh.legistar.com/LegislationDetail.aspx?GUID=2BDE2EBB-5EB2-4D96-B430-343BE4797F1E&ID=8331872&FullText=1",
+        "https://ecode360.com/45464164",
+        "https://engage.pittsburghpa.gov/residential-parking-permit-zones",
+        "https://ecode360.com/45463977",
+        "https://www.pittsburghparking.com/files/sharedassets/public/v/2/enforcement-and-policies/documents/faq-pay-by-license-plate-meters.pdf",
+        "https://www.pittsburghparking.com/Enforcement-and-Metered-Parking/Go-Mobile-Pittsburgh",
+        "https://www.pittsburghparking.com/Enforcement-and-Metered-Parking/Residential-Parking-Permit-Program",
+        "https://www.pittsburghparking.com/Enforcement-and-Metered-Parking/Residential-Parking-Permit-Program/RPP-Help-FAQ",
+        "https://www.pittsburghparking.com/Enforcement-and-Metered-Parking/Enforcement",
+        "https://www.pc.pitt.edu/visitor-and-daily-parking",
+        "https://www.pittsburghparking.com/Facilities/Forbes-Semple-Garage",
+        "https://www.pittsburghparking.com/Facilities",
+        "https://pittsburgh.legistar.com/View.ashx?M=F&ID=16166473&GUID=7A22DAE3-980A-48AA-AB0C-E3EB2F038E27",
+        "https://www.pittsburghparking.com/Contact"
+      ],
+      "source_check": {
+        "date": "2026-12-27",
+        "summary": "Confirmed final limits in signed Resolution 804, December 15 passage and December 17 effect. Compared the two old boundaries, the current code, Parking Authority fee page, three-day guest rule and parking office. Added permit examples for shared units. Meter rollout remains unconfirmed."
+      },
+      "search_console": {
+        "previous_observation": {
+          "status": "unknown to Google",
+          "next_check": "2026-12-02",
+          "public_query": "North Oakland hybrid parking Winthrop Filmore Pittsburgh",
+          "measurement": "Check canonical indexing and exact-URL Web clicks and impressions directly in Search Console. Record visible competing domains and Wire placement for the same desktop Google query, using a consistent location and personalization setting. Repeat after 28 days for a like-for-like comparison.",
+          "checked_at": "2026-11-29T01:49:53.584Z",
+          "referring_sitemaps_detected": false
+        },
+        "status": "indexed",
+        "inspection_result": "URL is on Google. Page is indexed.",
+        "checked_at": "2026-12-27",
+        "source": "Google Search Console URL Inspection in Chrome, www URL-prefix property. Exact inspected URL verified before reading page indexing.",
+        "next_check": "2027-01-10"
+      }
+    },
+    {
+      "section": "news",
+      "slug": "east-liberty-transit-district-phase-three-penn-shady",
+      "url": "https://www.thepittsburghwire.com/news/east-liberty-transit-district-phase-three-penn-shady",
+      "status": "update_verified",
+      "production_commit": "676597f7058a7f005b7e17577ed43023aa18514f",
+      "content_review": "Read the signed version of Resolution 783 and October 30 attachment, including pages 1, 2, 3, 5, 7 and 8. Recomputed six cost lines, school, county and city shares, 70/30 split and gross-to-net difference. Distinguished forecast from city pledge. The six uses sum to 10,065,500, exceeding the 10,065,000 printed total by 500. Page eight gross minus issue costs yields 10,064,999. Clarification published and resubmitted.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/east-liberty-transit-district-phase-three-penn-shady",
+        "verified_at": "2026-12-27T21:29:12.024124+00:00",
+        "http": 200,
+        "words": 2830,
+        "body_sha256": "b1b2402a897c33b2b740ec13876b56a76db75ec5057722e0ab056a5ae4773244",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-27"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_paragraph_words_chrome": 2858,
+        "horizontal_overflow_px": 0,
+        "missing_fragments": 0,
+        "news_sitemap_occurrences": 0,
+        "main_sitemap_occurrences": 1,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission.",
+        "council_record": {
+          "resolution": 783,
+          "version": 2,
+          "passed": "2026-12-08",
+          "effective": "2026-12-14",
+          "plan_checked": "2026-10-30 attachment reviewed in Chrome, sections 1,3,5,6 and 8 of signed resolution."
+        },
+        "budget_crosscheck": {
+          "page_1_allocations": [
+            3120800,
+            2180700,
+            2124000,
+            1540000,
+            1000000,
+            100000
+          ],
+          "subtotal": 10065500,
+          "printed": 10065000,
+          "over_by": 500,
+          "page_8_net_before_rounding": 10064999,
+          "earlier_version": "e68478d493a5c81619db4885339a552c6cc007c6",
+          "initial_submission": "2026-12-27T21:14:07.617853+00:00",
+          "clarified_in": "676597f7058a7f005b7e17577ed43023aa18514f",
+          "second_indexnow_http": 200,
+          "second_brave_confirmed": true
+        },
+        "word_count_basis": "Conservative published article paragraphs only, excluding heading text, list and table text, related links, shared navigation and tags. Rendered count tracked separately."
+      },
+      "follow_up_check_from": "2027-01-04",
+      "follow_up": "Check East Liberty Phase III county and school district votes, a cooperation agreement and the six budget lines for a correction to the 500-dollar difference found December 27. Next review January 11 if pending.",
+      "follow_up_sources": [
+        "https://pittsburgh.legistar.com/LegislationDetail.aspx?GUID=BC14F747-4977-4D0D-ACCF-1AADBCF765A7&ID=8305969&Options=&Search=&FullText=1",
+        "https://pittsburgh.legistar.com/View.ashx?GUID=AC697D38-862B-457A-BFD8-1EE66D17EE61&ID=16127861&M=F#page=1",
+        "https://pittsburgh.legistar.com/LegislationDetail.aspx?GUID=BC14F747-4977-4D0D-ACCF-1AADBCF765A7&ID=8305969&Options=&Search=",
+        "https://pittsburgh.legistar.com/View.ashx?GUID=AC697D38-862B-457A-BFD8-1EE66D17EE61&ID=16127861&M=F",
+        "https://pittsburgh.legistar.com/View.ashx?GUID=AC697D38-862B-457A-BFD8-1EE66D17EE61&ID=16127861&M=F#page=2",
+        "https://www.rideprt.org/Detours",
+        "https://pittsburgh.legistar.com/View.ashx?GUID=AC697D38-862B-457A-BFD8-1EE66D17EE61&ID=16127861&M=F#page=3",
+        "https://pittsburgh.legistar.com/View.ashx?GUID=AC697D38-862B-457A-BFD8-1EE66D17EE61&ID=16127861&M=F#page=8",
+        "https://pittsburgh.legistar.com/View.ashx?GUID=AC697D38-862B-457A-BFD8-1EE66D17EE61&ID=16127861&M=F#page=5",
+        "https://www.alleghenycounty.us/Government/Row-Offices/County-Council/Council-Meetings",
+        "https://www.pghschools.org/about/board-of-directors/agenda-review-meetings",
+        "https://www.ura.org/pages/east-liberty-transit-oriented-development",
+        "https://pittsburgh.legistar.com/View.ashx?GUID=AC697D38-862B-457A-BFD8-1EE66D17EE61&ID=16127861&M=F#page=7",
+        "https://pittsburgh.legistar.com/View.ashx?GUID=AC697D38-862B-457A-BFD8-1EE66D17EE61&ID=16127861&M=F#page=6"
+      ],
+      "source_check": {
+        "date": "2026-12-27",
+        "summary": "Read the signed version of Resolution 783 and October 30 attachment, including pages 1, 2, 3, 5, 7 and 8. Recomputed six cost lines, school, county and city shares, 70/30 split and gross-to-net difference. Distinguished forecast from city pledge. The six uses sum to 10,065,500, exceeding the 10,065,000 printed total by 500. Page eight gross minus issue costs yields 10,064,999. Clarification published and resubmitted."
+      },
+      "search_console": {
+        "previous_observation": {
+          "status": "unknown to Google",
+          "next_check": "2026-12-02",
+          "public_query": "East Liberty transit revitalization district phase 3 Pittsburgh",
+          "measurement": "Check canonical indexing and exact-URL Web clicks and impressions directly in Search Console. Record visible competing domains and Wire placement for the same desktop Google query, using a consistent location and personalization setting. Repeat after 28 days for a like-for-like comparison. On this query, note which of the two Wire URLs Google shows, if either. Compare exact-URL clicks and impressions for this article and /news/east-liberty-trid-phase-three-bakery-square-connector-plan over the same dates. Track whether the older URA story appears for Bakery Square searches and this follow-up appears for Council and financing searches before changing either URL.",
+          "checked_at": "2026-11-29T01:49:53.580Z",
+          "referring_sitemaps_detected": false
+        },
+        "status": "indexed",
+        "inspection_result": "URL is on Google. Page is indexed.",
+        "checked_at": "2026-12-27",
+        "source": "Google Search Console URL Inspection in Chrome, www URL-prefix property. Exact inspected URL verified before reading page indexing.",
+        "next_check": "2027-01-10"
+      }
+    },
+    {
+      "section": "news",
+      "slug": "east-liberty-trid-phase-three-bakery-square-connector-plan",
+      "url": "https://www.thepittsburghwire.com/news/east-liberty-trid-phase-three-bakery-square-connector-plan",
+      "status": "update_verified",
+      "production_commit": "e68478d493a5c81619db4885339a552c6cc007c6",
+      "content_review": "Compared page 7 location labels 1 through 10 with the district map, city action history and existing station, PRT bicycle instructions and safety plan. Kept historic plan links and separated a shopping plaza entrance, boulevard bridge and street crossing.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/east-liberty-trid-phase-three-bakery-square-connector-plan",
+        "verified_at": "2026-12-27T21:29:12.030653+00:00",
+        "http": 200,
+        "words": 2769,
+        "body_sha256": "55c2c60d5e9ff394c577ff54c2c4d2834eba0c596a54bc6d482c6f5bec73de54",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-27"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_paragraph_words_chrome": 2769,
+        "horizontal_overflow_px": 0,
+        "missing_fragments": 0,
+        "news_sitemap_occurrences": 0,
+        "main_sitemap_occurrences": 1,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission.",
+        "council_record": {
+          "resolution": 783,
+          "version": 2,
+          "passed": "2026-12-08",
+          "effective": "2026-12-14",
+          "plan_checked": "2026-10-30 attachment reviewed in Chrome, sections 1,3,5,6 and 8 of signed resolution."
+        },
+        "word_count_basis": "Conservative published article paragraphs only, excluding heading text, list and table text, related links, shared navigation and tags. Rendered count tracked separately."
+      },
+      "follow_up_check_from": "2027-01-05",
+      "follow_up": "Check final pedestrian and traffic designs, any hearing or engineering notices and transit changes. Keep bridge and pedestrian crossings distinct from work open to use.",
+      "follow_up_sources": [
+        "https://pittsburgh.legistar.com/View.ashx?GUID=AC697D38-862B-457A-BFD8-1EE66D17EE61&ID=16127861&M=F#page=7",
+        "https://www.ura.org/media/W1siZiIsIjIwMjYvMTAvMDYvOTdraWJ1cDRtal9PQ1RPQkVSXzIwMjZfVVJBX1JFR1VMQVJfQk9BUkRfTUVFVElOR19BR0VOREFfRklOQUwucGRmIl1d/OCTOBER%202026%20URA%20REGULAR%20BOARD%20MEETING%20AGENDA%20-FINAL.pdf",
+        "https://www.ura.org/pages/board-meeting-notices-agendas-and-minutes",
+        "https://pittsburgh.legistar.com/LegislationDetail.aspx?ID=8305969&FullText=1",
+        "https://pittsburgh.legistar.com/View.ashx?GUID=AC697D38-862B-457A-BFD8-1EE66D17EE61&ID=16127861&M=F#page=1",
+        "https://pittsburgh.legistar.com/View.ashx?GUID=AC697D38-862B-457A-BFD8-1EE66D17EE61&ID=16127861&M=F",
+        "https://www.pittsburghpa.gov/files/assets/city/v/1/dcp/documents/planning-commission/25342_updated_pldp_dcp_mpzc-2023-00941_2024-07-09.pdf",
+        "https://www.pittsburghpa.gov/files/assets/city/v/1/dcp/documents/specially-planned-districts/bakery-square-sp-9.pdf",
+        "https://www.rideprt.org/globalassets/active-schedules/P1.pdf",
+        "https://www.ura.org/pages/east-liberty-transit-oriented-development",
+        "https://rideprt.org/Services/bikes/",
+        "https://engage.pittsburghpa.gov/east-liberty-safety-plan",
+        "https://engage.pittsburghpa.gov/mellon-park-action-plan/story/732/467",
+        "https://www.rideprt.org/Detours"
+      ],
+      "source_check": {
+        "date": "2026-12-27",
+        "summary": "Compared page 7 location labels 1 through 10 with the district map, city action history and existing station, PRT bicycle instructions and safety plan. Kept historic plan links and separated a shopping plaza entrance, boulevard bridge and street crossing."
+      }
+    },
+    {
+      "section": "news",
+      "slug": "poketa-road-closure-penn-hills-detour-december-2026",
+      "url": "https://www.thepittsburghwire.com/news/poketa-road-closure-penn-hills-detour-december-2026",
+      "status": "update_verified",
+      "production_commit": "e68478d493a5c81619db4885339a552c6cc007c6",
+      "content_review": "Reviewed the November 12 municipal notice, November 25 and 30 state releases, municipal board and school sources. Treated access as unconfirmed and supplied verification steps and an example for a December 28 pickup.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/poketa-road-closure-penn-hills-detour-december-2026",
+        "verified_at": "2026-12-27T21:29:12.035766+00:00",
+        "http": 200,
+        "words": 2209,
+        "body_sha256": "9ce815f7ca3957add50fe7cf664610f83f68289c2efb50b3f796a7ef2ac3e0e6",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-27"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_paragraph_words_chrome": 2209,
+        "horizontal_overflow_px": 0,
+        "missing_fragments": 0,
+        "news_sitemap_occurrences": 0,
+        "main_sitemap_occurrences": 1,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission.",
+        "refresh_review": "First Chrome response carried the original December 1 headline. Reload returned the December 27 status report before Brave submission.",
+        "word_count_basis": "Conservative published article paragraphs only, excluding heading text, list and table text, related links, shared navigation and tags. Rendered count tracked separately."
+      },
+      "follow_up_check_from": "2026-12-28",
+      "follow_up": "Check District 11, Penn Hills and 511PA for a dated reopening, extension or detour revision and expire December 28 food event after 2 p.m. Recheck school assignments after break.",
+      "follow_up_sources": [
+        "https://www.511pa.com/list/events/traffic",
+        "https://www.pa.gov/agencies/penndot/regional-offices/district-11",
+        "https://pennhillspa.gov/penndot-road-closure-notice-poketa-road-sr-2074/",
+        "https://www.pa.gov/agencies/penndot/news-and-media/newsroom/district-11/2026/route-2074-poketa-road-emergency-repair-project-begins-tuesday-i",
+        "https://www.pa.gov/agencies/penndot/news-and-media/newsroom/district-11/2026/reminder--route-2074-poketa-road-emergency-repair-project-begins",
+        "https://pennhillspa.gov/bulletin-board/",
+        "https://www.511pa.com/",
+        "https://www.511pa.com/about/faq",
+        "https://www.511pa.com/about/help",
+        "https://www.phsd.org/departments/transportation",
+        "https://www.phsd.org/departments/transportation/bus-status",
+        "https://lms.phsd.org/about-us/newsroomlms/news-detailslms/~board/superintendent/post/phamily-holiday-food-drive-distribution-set-for-dec-28",
+        "https://www.pa.gov/agencies/penndot/news-and-media/newsroom/district-11/2026/shannon-road--poketa-road-improvement-project-begins-tuesday-in-",
+        "https://www.pa.gov/services/penndot/report-a-roadway-concern",
+        "https://pennhillspa.gov/public-works/"
+      ],
+      "source_check": {
+        "date": "2026-12-27",
+        "summary": "Reviewed the November 12 municipal notice, November 25 and 30 state releases, municipal board and school sources. Treated access as unconfirmed and supplied verification steps and an example for a December 28 pickup."
+      },
+      "search_console": {
+        "previous_observation": {
+          "status": "unknown to Google",
+          "next_check": "2026-12-03",
+          "public_query": "Poketa Road closure Penn Hills December 2026 detour",
+          "measurement": "Use Google Search Console URL Inspection and exact-page Web metrics. In a desktop browser record the Wire’s placement and competing results for the saved query, with location and personalization settings.",
+          "checked_at": "2026-11-29T04:23:38.551Z",
+          "referring_sitemaps_detected": false
+        },
+        "status": "indexed",
+        "inspection_result": "URL is on Google. Page is indexed.",
+        "checked_at": "2026-12-27",
+        "source": "Google Search Console URL Inspection in Chrome, www URL-prefix property. Exact inspected URL verified before reading page indexing.",
+        "next_check": "2027-01-10"
+      }
+    },
+    {
+      "section": "news",
+      "slug": "campbells-run-road-construction-robinson-collier-closures",
+      "url": "https://www.thepittsburghwire.com/news/campbells-run-road-construction-robinson-collier-closures",
+      "status": "update_verified",
+      "production_commit": "e68478d493a5c81619db4885339a552c6cc007c6",
+      "content_review": "Checked county engagement and project maps, adopted road capital budget, Collier notice, spring interstate bulletin and utility records. Separated $9M of $22.7M from total cost and preliminary phases from verified site conditions.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/campbells-run-road-construction-robinson-collier-closures",
+        "verified_at": "2026-12-27T21:29:12.040746+00:00",
+        "http": 200,
+        "words": 2691,
+        "body_sha256": "3e2c6c7901f1a5ff1a02e3491f8adff41c2ceb29a3d847e3c6ce850925f63c64",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-27"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_paragraph_words_chrome": 2691,
+        "horizontal_overflow_px": 0,
+        "missing_fragments": 0,
+        "news_sitemap_occurrences": 0,
+        "main_sitemap_occurrences": 1,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission.",
+        "word_count_basis": "Conservative published article paragraphs only, excluding heading text, list and table text, related links, shared navigation and tags. Rendered count tracked separately."
+      },
+      "follow_up_check_from": "2026-12-30",
+      "follow_up": "Recheck project limits December 31 and January 2. Check first directional shift, Vista Drive, access to stores and new county alerts before giving new traffic dates.",
+      "follow_up_sources": [
+        "https://engagement.alleghenycounty.us/campbells-run-road-improvement-project",
+        "https://colliertownship.net/alerts/campbells-run-road-improvement-project-in-collier-and-robinson-to-begin-on-monday-march-9th-click-for-more-information/",
+        "https://alcogis.maps.arcgis.com/apps/mapviewer/index.html?webmap=e40476ba89004073b13e16397ca91a29",
+        "https://www.alleghenycounty.us/News-Articles/Allegheny-County-Press-Releases/February-2026-PR/2-23-26-Campbells-Run-Road-Improvement-Project-in-Collier-and-Robinson-to-Begin-on-March-9",
+        "https://www.pa.gov/agencies/penndot/news-and-media/newsroom/district-11/2026/i-376-parkway-west-overnight-lane-closures-begin-monday-night",
+        "https://www.pa.gov/agencies/penndot/projects-near-you/district-11-projects/i-376-boyce-rd-to-i-79",
+        "https://www.511pa.com/",
+        "https://www.alleghenycounty.us/files/assets/county/v/2/government/budget-amp-finance/2027/final_capital_grants_sa_trust-agency_2027-comprehensive-fiscal-plan.pdf#page=22",
+        "https://www.alleghenycounty.us/Projects-and-Initiatives/Public-Works/Projects-and-Closures",
+        "https://www.alleghenycounty.us/Government/Records/Open-Records"
+      ],
+      "source_check": {
+        "date": "2026-12-27",
+        "summary": "Checked county engagement and project maps, adopted road capital budget, Collier notice, spring interstate bulletin and utility records. Separated $9M of $22.7M from total cost and preliminary phases from verified site conditions."
+      },
+      "search_console": {
+        "status": "indexed",
+        "checked_at": "2026-11-28 23:27:58 UTC",
+        "last_crawl_as_displayed": "Nov 28, 2026, 6:17:14 PM",
+        "google_canonical": "Inspected URL"
+      }
+    },
+    {
+      "section": "news",
+      "slug": "pittsburgh-locksmiths-shop-mobile-service-three-options",
+      "url": "https://www.thepittsburghwire.com/news/pittsburgh-locksmiths-shop-mobile-service-three-options",
+      "status": "update_verified",
+      "production_commit": "1c4affbb746e906a5f0ddf2620b1d284ced48820",
+      "content_review": "Rebuilt the page from six providers and BBB guidance with distinct phone links, three store locations, actual weekend limits, two examples of an invoice and a written quote comparison. Data from direct Chrome Search Console led the assignment.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/pittsburgh-locksmiths-shop-mobile-service-three-options",
+        "verified_at": "2026-12-27T21:29:12.045381+00:00",
+        "http": 200,
+        "words": 2255,
+        "body_sha256": "91cece40de709c2fdc0df37b73a93041d3fec0b20106dd51c5a08565b2b84e5c",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-27"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_paragraph_words_chrome": 2255,
+        "horizontal_overflow_px": 0,
+        "missing_fragments": 0,
+        "news_sitemap_occurrences": 0,
+        "main_sitemap_occurrences": 1,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission.",
+        "tap_to_call": {
+          "distinct_numbers": 6,
+          "mismatches": 0,
+          "viewport": "1714 CSS px; 390 override still measured 1714. Phone width unverified."
+        },
+        "word_count_basis": "Conservative published article paragraphs only, excluding heading text, list and table text, related links, shared navigation and tags. Rendered count tracked separately.",
+        "phone_recheck": "Chrome desktop 1714px, six unique phone targets matching all visible link text. 390px override remained desktop in the connected session."
+      },
+      "follow_up_check_from": "2027-01-04",
+      "follow_up": "Check January counter hours, Friday conflict, vehicle booking limits, verified phone numbers, visitor options and price inclusions. Compare January results and check 28 completed days once final.",
+      "follow_up_sources": [
+        "https://www.murrayavelocksmith.com/",
+        "https://www.murrayavelocksmith.com/newkey",
+        "https://acelockinc.com/contact-us/",
+        "https://acelockinc.com/locksmith-services/",
+        "https://acelockinc.com/electronic-security/",
+        "https://www.northhillslockandsafe.com/",
+        "https://www.northhillslockandsafe.com/contact-us",
+        "https://timchaksafeandlock.com/contact-us/",
+        "https://timchaksafeandlock.com/about-us/",
+        "https://www.cslocksmithservices.com/about",
+        "https://www.cslocksmithservices.com/",
+        "https://www.popalock.com/franchise/pittsburgh-pa/pittsburgh-pa/automotive-vehicles/",
+        "https://www.bbb.org/article/news-releases/22797-bbb-scam-alert-locked-out-dont-fall-for-a-locksmith-cons"
+      ],
+      "source_check": {
+        "date": "2026-12-27",
+        "summary": "Rebuilt the page from six providers and BBB guidance with distinct phone links, three store locations, actual weekend limits, two examples of an invoice and a written quote comparison. Data from direct Chrome Search Console led the assignment."
+      },
+      "search_console": {
+        "source": "Direct www property in Chrome, Web, Pages, then URL filter and Queries",
+        "status": "Web activity verified, inspection pending",
+        "inspection_result": "Prior property quota reached. Current-period impression data covers the old page and is not a fresh inspection.",
+        "next_check": "2026-12-28",
+        "next_request_check": "2026-12-28",
+        "request_result": "Await quota reset.",
+        "performance_baseline": {
+          "through": "2026-12-25",
+          "start": "2026-11-28",
+          "previous_start": "2026-10-31",
+          "previous_end": "2026-11-27",
+          "impressions": 4714,
+          "previous_impressions": 13212,
+          "clicks": 0,
+          "previous_clicks": 0,
+          "position": 8.3,
+          "previous_position": 9.7,
+          "query": "best locksmith in pittsburgh",
+          "query_clicks": 0,
+          "query_impressions": 4599,
+          "query_position": 8.3,
+          "next_check": "2027-01-26"
+        }
+      }
+    }
+  ],
+  "preflight": {
+    "repeatable_search_benchmarks": {
+      "measurement": "Exact queries in Chrome with pws=0, visible Web headings, IP location and URL versus leading sources. Observe rank independently from submissions. Use direct GSC for clicks and impressions.",
+      "entries": [
+        {
+          "section": "news",
+          "slug": "tina-williams-brewer-concept-art-gallery-december-2026",
+          "query": "Tina Williams Brewer Pittsburgh Concept Gallery January 2027 closing date",
+          "baseline": {
+            "checked_at": "2026-12-27",
+            "footer_location": "Zelienople, Pennsylvania",
+            "source": "Chrome Google Web pws=0, results not personalized. Position among visible linked web headings. Release-day result may reflect an earlier version.",
+            "wire_article_on_first_page": true,
+            "wire_web_result_position": 2,
+            "leading_relevant_sites": [
+              "conceptgallery.com",
+              "thepittsburghwire.com",
+              "artfluence.app"
+            ],
+            "linked_web_headings_checked": 8
+          },
+          "next_check": "2027-01-03",
+          "capture": "Check unchanged query and exact article on Google Web in Chrome, record footer, normal result position, competing outlets and GSC URL metrics separately."
+        },
+        {
+          "section": "news",
+          "slug": "north-oakland-hybrid-parking-winthrop-filmore",
+          "query": "Pittsburgh North Oakland hybrid permit parking Winthrop Filmore 2026",
+          "baseline": {
+            "checked_at": "2026-12-27",
+            "footer_location": "Zelienople, Pennsylvania",
+            "source": "Chrome Google Web pws=0, results not personalized. Position among visible linked web headings. Release-day result may reflect an earlier version.",
+            "wire_article_on_first_page": true,
+            "wire_web_result_position": 1,
+            "leading_relevant_sites": [
+              "thepittsburghwire.com",
+              "cmu.edu"
+            ],
+            "linked_web_headings_checked": 8
+          },
+          "next_check": "2027-01-03",
+          "capture": "Check unchanged query and exact article on Google Web in Chrome, record footer, normal result position, competing outlets and GSC URL metrics separately."
+        },
+        {
+          "section": "news",
+          "slug": "east-liberty-transit-district-phase-three-penn-shady",
+          "query": "Pittsburgh East Liberty 2026 TRID $10.1 million city vote",
+          "baseline": {
+            "checked_at": "2026-12-27",
+            "footer_location": "Zelienople, Pennsylvania",
+            "source": "Chrome Google Web pws=0, results not personalized. Position among visible linked web headings. Release-day result may reflect an earlier version.",
+            "wire_article_on_first_page": true,
+            "wire_web_result_position": 1,
+            "leading_relevant_sites": [
+              "thepittsburghwire.com",
+              "cbsnews.com",
+              "triblive.com",
+              "pennpolicy.org"
+            ],
+            "linked_web_headings_checked": 9
+          },
+          "next_check": "2027-01-03",
+          "capture": "Check unchanged query and exact article on Google Web in Chrome, record footer, normal result position, competing outlets and GSC URL metrics separately."
+        },
+        {
+          "section": "news",
+          "slug": "east-liberty-trid-phase-three-bakery-square-connector-plan",
+          "query": "East Liberty Bakery Square pedestrian bridge East Liberty Boulevard plan 2026",
+          "baseline": {
+            "checked_at": "2026-12-27",
+            "footer_location": "Zelienople, Pennsylvania",
+            "source": "Chrome Google Web pws=0, results not personalized. Position among visible linked web headings. Release-day result may reflect an earlier version.",
+            "wire_article_on_first_page": true,
+            "wire_web_result_position": 1,
+            "leading_relevant_sites": [
+              "thepittsburghwire.com",
+              "eastliberty.org",
+              "engage.pittsburghpa.gov"
+            ],
+            "linked_web_headings_checked": 8
+          },
+          "next_check": "2027-01-03",
+          "capture": "Check unchanged query and exact article on Google Web in Chrome, record footer, normal result position, competing outlets and GSC URL metrics separately."
+        },
+        {
+          "section": "news",
+          "slug": "poketa-road-closure-penn-hills-detour-december-2026",
+          "query": "Poketa Road Penn Hills open December 2026 repair detour",
+          "baseline": {
+            "checked_at": "2026-12-27",
+            "footer_location": "Zelienople, Pennsylvania",
+            "source": "Chrome Google Web pws=0, results not personalized. Position among visible linked web headings. Release-day result may reflect an earlier version.",
+            "wire_article_on_first_page": true,
+            "wire_web_result_position": 1,
+            "leading_relevant_sites": [
+              "thepittsburghwire.com",
+              "pa.gov",
+              "Facebook",
+              "pennhillspa.gov"
+            ],
+            "linked_web_headings_checked": 9
+          },
+          "next_check": "2027-01-03",
+          "capture": "Check unchanged query and exact article on Google Web in Chrome, record footer, normal result position, competing outlets and GSC URL metrics separately."
+        },
+        {
+          "section": "news",
+          "slug": "campbells-run-road-construction-robinson-collier-closures",
+          "query": "Campbells Run Road Robinson construction 2027 detour budget",
+          "baseline": {
+            "checked_at": "2026-12-27",
+            "footer_location": "Zelienople, Pennsylvania",
+            "source": "Chrome Google Web pws=0, results not personalized. Position among visible linked web headings. Release-day result may reflect an earlier version.",
+            "wire_article_on_first_page": true,
+            "wire_web_result_position": 1,
+            "leading_relevant_sites": [
+              "thepittsburghwire.com",
+              "alleghenycounty.us",
+              "Yahoo",
+              "colliertownship.net"
+            ],
+            "linked_web_headings_checked": 9
+          },
+          "next_check": "2027-01-03",
+          "capture": "Check unchanged query and exact article on Google Web in Chrome, record footer, normal result position, competing outlets and GSC URL metrics separately."
+        },
+        {
+          "section": "news",
+          "slug": "pittsburgh-locksmiths-shop-mobile-service-three-options",
+          "query": "best locksmith in pittsburgh",
+          "baseline": {
+            "checked_at": "2026-12-27",
+            "footer_location": "Zelienople, Pennsylvania",
+            "source": "Google Web in Chrome, pws=0, results not personalized, immediately before revision. Local sponsored listings and map placed above standard results.",
+            "wire_article_on_first_page": false,
+            "wire_web_result_position": null,
+            "leading_relevant_sites": [
+              "Yelp",
+              "Murray Avenue Locksmith",
+              "Angi",
+              "fieldd.co",
+              "r/pittsburgh",
+              "Pop-A-Lock",
+              "North Hills Lock & Safe",
+              "Timchak Safe & Lock"
+            ],
+            "prior_search_console_impressions": 4599,
+            "prior_search_console_clicks": 0,
+            "linked_web_headings_checked": "At least 8 external results"
+          },
+          "next_check": "2027-01-03",
+          "capture": "Check unchanged query and exact article on Google Web in Chrome, record footer, normal result position, competing outlets and GSC URL metrics separately."
+        }
+      ]
+    }
+  },
+  "search_submission_receipts": {
+    "date": "2026-12-27",
+    "indexnow": {
+      "http_status": 200,
+      "canonical_urls": [
+        "https://www.thepittsburghwire.com/news/tina-williams-brewer-concept-art-gallery-december-2026",
+        "https://www.thepittsburghwire.com/news/north-oakland-hybrid-parking-winthrop-filmore",
+        "https://www.thepittsburghwire.com/news/east-liberty-transit-district-phase-three-penn-shady",
+        "https://www.thepittsburghwire.com/news/east-liberty-trid-phase-three-bakery-square-connector-plan",
+        "https://www.thepittsburghwire.com/news/poketa-road-closure-penn-hills-detour-december-2026",
+        "https://www.thepittsburghwire.com/news/campbells-run-road-construction-robinson-collier-closures",
+        "https://www.thepittsburghwire.com/news/pittsburgh-locksmiths-shop-mobile-service-three-options"
+      ],
+      "receipts": [
+        {
+          "urls": [
+            "https://www.thepittsburghwire.com/news/tina-williams-brewer-concept-art-gallery-december-2026",
+            "https://www.thepittsburghwire.com/news/north-oakland-hybrid-parking-winthrop-filmore",
+            "https://www.thepittsburghwire.com/news/east-liberty-transit-district-phase-three-penn-shady",
+            "https://www.thepittsburghwire.com/news/east-liberty-trid-phase-three-bakery-square-connector-plan",
+            "https://www.thepittsburghwire.com/news/poketa-road-closure-penn-hills-detour-december-2026",
+            "https://www.thepittsburghwire.com/news/campbells-run-road-construction-robinson-collier-closures"
+          ],
+          "submitted": "2026-12-27T21:14:07.617853+00:00",
+          "key_checked": true,
+          "http": 200,
+          "response": ""
+        },
+        {
+          "urls": [
+            "https://www.thepittsburghwire.com/news/pittsburgh-locksmiths-shop-mobile-service-three-options"
+          ],
+          "submitted": "2026-12-27T21:25:44.234718+00:00",
+          "key_checked": true,
+          "http": 200,
+          "response": ""
+        },
+        {
+          "urls": [
+            "https://www.thepittsburghwire.com/news/east-liberty-transit-district-phase-three-penn-shady"
+          ],
+          "submitted": "2026-12-27T21:29:12.744030+00:00",
+          "key_checked": true,
+          "http": 200,
+          "response": ""
+        }
+      ]
+    },
+    "brave": {
+      "directly_accepted_urls": [
+        "https://www.thepittsburghwire.com/news/tina-williams-brewer-concept-art-gallery-december-2026",
+        "https://www.thepittsburghwire.com/news/north-oakland-hybrid-parking-winthrop-filmore",
+        "https://www.thepittsburghwire.com/news/east-liberty-transit-district-phase-three-penn-shady",
+        "https://www.thepittsburghwire.com/news/east-liberty-trid-phase-three-bakery-square-connector-plan",
+        "https://www.thepittsburghwire.com/news/poketa-road-closure-penn-hills-detour-december-2026",
+        "https://www.thepittsburghwire.com/news/campbells-run-road-construction-robinson-collier-closures",
+        "https://www.thepittsburghwire.com/news/pittsburgh-locksmiths-shop-mobile-service-three-options"
+      ],
+      "confirmation": "Success. Thank you for your submission."
+    },
+    "follow_up_batches": [
+      {
+        "date": "2026-12-27",
+        "urls": [
+          "https://www.thepittsburghwire.com/news/tina-williams-brewer-concept-art-gallery-december-2026",
+          "https://www.thepittsburghwire.com/news/north-oakland-hybrid-parking-winthrop-filmore",
+          "https://www.thepittsburghwire.com/news/east-liberty-transit-district-phase-three-penn-shady",
+          "https://www.thepittsburghwire.com/news/east-liberty-trid-phase-three-bakery-square-connector-plan",
+          "https://www.thepittsburghwire.com/news/poketa-road-closure-penn-hills-detour-december-2026",
+          "https://www.thepittsburghwire.com/news/campbells-run-road-construction-robinson-collier-closures"
+        ],
+        "indexnow_http_status": 200,
+        "brave_direct_confirmed": true
+      },
+      {
+        "date": "2026-12-27",
+        "urls": [
+          "https://www.thepittsburghwire.com/news/pittsburgh-locksmiths-shop-mobile-service-three-options"
+        ],
+        "indexnow_http_status": 200,
+        "brave_direct_confirmed": true
+      },
+      {
+        "date": "2026-12-27",
+        "urls": [
+          "https://www.thepittsburghwire.com/news/east-liberty-transit-district-phase-three-penn-shady"
+        ],
+        "indexnow_http_status": 200,
+        "brave_direct_confirmed": true
+      }
+    ]
+  },
+  "direct_brave_remaining": 0,
+  "related_commits": [
+    "e68478d493a5c81619db4885339a552c6cc007c6",
+    "1c4affbb746e906a5f0ddf2620b1d284ced48820",
+    "676597f7058a7f005b7e17577ed43023aa18514f"
+  ],
+  "field_check_notes": {
+    "date": "2026-12-27",
+    "focus": "East Liberty District 3",
+    "agencies": "Version 2, Resolution 783, pages 1–3, 5, 7 and 8 reviewed in the City Clerk viewer. Final municipal commitment verified. County and schools require separate tracking.",
+    "budget_sums_in_usd": {
+      "first_page_addition": 10065500,
+      "printed_total": 10065000,
+      "projected_loan_net": 10064999,
+      "difference": 500
+    },
+    "revised_body_after_initial_confirmation": "https://www.thepittsburghwire.com/news/east-liberty-transit-district-phase-three-penn-shady"
+  },
+  "gsc_28_day_reader_demand": {
+    "source": "Public www property opened directly in Chrome, Google Search Console Web page contains /news/. Distinct 693 visible comparison rows from the Pages table. Daily chart verified date range. No property forecast or attribution of gains to revision-day changes.",
+    "through": "2026-12-25",
+    "start": "2026-11-28",
+    "previous_start": "2026-10-31",
+    "previous_end": "2026-11-27",
+    "current": {
+      "clicks": 2218,
+      "impressions": 188812,
+      "urls_with_impressions": 676,
+      "urls_with_clicks": 329,
+      "displayed_position": 8.7
+    },
+    "previous": {
+      "clicks": 2174,
+      "impressions": 174576,
+      "urls_with_impressions": 537,
+      "urls_with_clicks": 258,
+      "displayed_position": 8.7
+    },
+    "restaurant_page": {
+      "current_clicks": 208,
+      "previous_clicks": 860,
+      "slug": "opal-grand-buffet-waterfront-homestead-pittsburgh"
+    },
+    "next_settled_report": "2027-01-26"
+  }
+}
