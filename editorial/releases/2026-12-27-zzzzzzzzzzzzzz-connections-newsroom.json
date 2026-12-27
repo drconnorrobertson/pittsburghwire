@@ -1,0 +1,465 @@
+{
+  "date": "2026-12-27",
+  "status": "published_verified",
+  "production_commit": "a609cd347539e21624d6d1ae792617ec02118418",
+  "quality_check": "Four November 28 reports reviewed and updated December 27. Original dates preserved. Checked 4922 pages, 224527 internal links, 51447 structured URLs, 4354 sitemap URLs, zero errors. External HTTP and canonical, public digest, archive links, December 27 lastmods, paragraphs, live proof and direct submission confirmations checked separately.",
+  "entries": [
+    {
+      "section": "news",
+      "slug": "pittsburgh-zoning-hearing-strip-district-2801-liberty-december-2026",
+      "url": "https://www.thepittsburghwire.com/news/pittsburgh-zoning-hearing-strip-district-2801-liberty-december-2026",
+      "status": "update_verified",
+      "production_commit": "a609cd347539e21624d6d1ae792617ec02118418",
+      "content_review": "Reconciled apartment counts by matching agenda page 3, parcel 25-K-308 and the city plan with December 10 hearing coverage and the business report. Checked the 24/15/13 breakdown and agency funding notice, nearby case 161, public search tools and rental guide. No written disposition located for this address on December 27.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/pittsburgh-zoning-hearing-strip-district-2801-liberty-december-2026",
+        "verified_at": "2026-12-27T22:33:36.804085+00:00",
+        "http": 200,
+        "words": 2529,
+        "body_sha256": "29baa670ae405170e5a4b8ac3ffc3aa75d408893b54a4faa148d266f0ff6a28e",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-27"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_paragraph_words_chrome": 2529,
+        "horizontal_overflow_px": 0,
+        "missing_fragments": 0,
+        "news_sitemap_occurrences": 0,
+        "main_sitemap_occurrences": 1,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission.",
+        "footer_cleanup": {
+          "before_indexnow": "2026-12-27T22:31:00.046882+00:00",
+          "reverified_indexnow": "2026-12-27T22:33:37.345864+00:00",
+          "note": "Removed a December 1 meeting reminder after the tags. Submitted the corrected copy to Brave once after the final online inspection. Earlier IndexNow HTTP 200 and an additional HTTP 200 for the final page are both recorded."
+        }
+      },
+      "follow_up_check_from": "2027-01-04",
+      "follow_up": "Find decision under case 160 of 2026, BDA-2026-10062. Check weekly through January 25. Confirm approved unit mix, operator, any conditions and PHFA date, then watch February 17 for actual applications.",
+      "follow_up_sources": [
+        "https://www.pittsburghpa.gov/files/assets/city/v/1/dcp/documents/zoning-board-of-adjustment/2026-12-10-zba-agenda.pdf",
+        "https://www.pittsburghpa.gov/files/assets/city/v/1/dcp/documents/zoning-board-of-adjustment/bda-2026-10062-2801-liberty-ave-zba-2026-12-10.pdf",
+        "https://www.prohousingpgh.org/commissions/zoning-board-of-adjustment-meeting-summary-december-10-2026",
+        "https://www.bizjournals.com/pittsburgh/news/2026/12/10/strip-district-woda-cooper-affordable-housing.html",
+        "https://phfa.org/renters/",
+        "https://www.pittsburghpa.gov/Business-Development/City-Planning/Zoning/Zoning-FAQ",
+        "https://www.rideprt.org/",
+        "https://www.phfa.org/forms/press_releases/2026/2026-11-9-qap_released.pdf#page=1",
+        "https://www.phfa.org/forms/multifamily_news/news/2026/2027-2028-lihtc-qap.pdf#page=51",
+        "https://www.pittsburghpa.gov/Business-Development/City-Planning/City-Planning-Meetings",
+        "https://www.pittsburghpa.gov/Business-Development/City-Planning/Commissions-Boards",
+        "https://www.pittsburghpa.gov/Business-Development/City-Planning/Zoning/Planning-Applications-and-Processes",
+        "https://www.pittsburghpa.gov/Business-Development/Permits-Licenses-and-Inspections/OneStopPGH-Permit-Center/What-is-the-Status-of-My-Permit"
+      ],
+      "source_check": {
+        "date": "2026-12-27",
+        "summary": "Reconciled apartment counts by matching agenda page 3, parcel 25-K-308 and the city plan with December 10 hearing coverage and the business report. Checked the 24/15/13 breakdown and agency funding notice, nearby case 161, public search tools and rental guide. No written disposition located for this address on December 27."
+      }
+    },
+    {
+      "section": "news",
+      "slug": "mellon-park-pathway-upgrades-pittsburgh-council-2026",
+      "url": "https://www.thepittsburghwire.com/news/mellon-park-pathway-upgrades-pittsburgh-council-2026",
+      "status": "update_verified",
+      "production_commit": "a6244c7e2c5c0c493c8871ed8ce1640baea518c0",
+      "content_review": "Verified signed 2026-1108, 9–0 Council action November 23 and November 25 effectiveness. Separated the new spring 2027 target from earlier timing, checked primary park access documents, tennis holiday hours, maps, transit and art destinations.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/mellon-park-pathway-upgrades-pittsburgh-council-2026",
+        "verified_at": "2026-12-27T22:33:36.813981+00:00",
+        "http": 200,
+        "words": 2771,
+        "body_sha256": "12cc6fc4a7672317671d9f8cb7cd9fbe9c28a6c92b7660c24024890d40e5cfa2",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-27"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_paragraph_words_chrome": 2771,
+        "horizontal_overflow_px": 0,
+        "missing_fragments": 0,
+        "news_sitemap_occurrences": 0,
+        "main_sitemap_occurrences": 1,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission."
+      },
+      "follow_up_check_from": "2026-12-31",
+      "follow_up": "Retire the December 31 tennis closing after 1 p.m. Verify pathways and holiday hours January 4 and recheck EngagePGH for the first dated access or construction notice.",
+      "follow_up_sources": [
+        "https://engage.pittsburghpa.gov/mellon-park-action-plan",
+        "https://pittsburgh.legistar.com/LegislationDetail.aspx?GUID=17E43EEE-A3F2-4CB2-9790-0DA7AEB38646&ID=8313263",
+        "https://www.pittsburghpa.gov/files/assets/city/v/1/omb/documents/capital-budgets/23657_2024_capital_budget.pdf#page=188",
+        "https://pittsburgh.legistar.com/MeetingDetail.aspx?GUID=79F5F235-6318-4E96-BF26-25FFB23EF5EE&ID=1467962",
+        "https://www.pittsburghpa.gov/Business-Development/City-Planning/Public-Art/Mellon-Park",
+        "https://engage.pittsburghpa.gov/mellon-park-action-plan/story/732/462",
+        "https://www.pittsburghpa.gov/Recreation-Events/CitiParks/Tennis/Mellon-Park-Tennis-Center",
+        "https://engage.pittsburghpa.gov/mellon-park-tennis-support-building",
+        "https://www.pittsburghpa.gov/Recreation-Events/CitiParks/Our-Parks/About-Parks/Parks-Rules",
+        "https://www.pittsburghpa.gov/Recreation-Events/CitiParks/Our-Parks/Mellon-Park",
+        "https://www.phipps.conservatory.org/visit-and-explore/visit/phipps-garden-center/",
+        "https://www.phipps.conservatory.org/assets/documents/garden-center-map.pdf",
+        "https://www.rideprt.org/globalassets/active-schedules/71c.pdf",
+        "https://www.rideprt.org/Services/plan-your-trip/",
+        "https://www.rideprt.org/service-alerts-and-updates/detours/",
+        "https://www.pittsburghpa.gov/files/assets/city/v/1/dcp/documents/public-art-amp-civic-design/feb-2026/bda-2025-09613_mellon-park-pathway-lighting-and-entrance-improvements_hearingandaction_presentation.pdf",
+        "https://www.pittsburghpa.gov/Business-Development/City-Planning/City-Planning-Meetings/PACD-Agendas/PACD-February-25-2026/Presentations/Mellon-Park",
+        "https://www.pittsburghpa.gov/Recreation-Events/CitiParks/Our-Parks/About-Parks/Park-Maintenance",
+        "https://www.pittsburghpa.gov/Resident-Services/311"
+      ],
+      "source_check": {
+        "date": "2026-12-27",
+        "summary": "Verified signed 2026-1108, 9–0 Council action November 23 and November 25 effectiveness. Separated the new spring 2027 target from earlier timing, checked primary park access documents, tennis holiday hours, maps, transit and art destinations."
+      }
+    },
+    {
+      "section": "news",
+      "slug": "south-negley-avenue-bridge-replacement-pittsburgh",
+      "url": "https://www.thepittsburghwire.com/news/south-negley-avenue-bridge-replacement-pittsburgh",
+      "status": "update_verified",
+      "production_commit": "a6244c7e2c5c0c493c8871ed8ce1640baea518c0",
+      "content_review": "Reconciled the November 24 SPC entries with signed City capital records. Separated the South Negley bridge bid forecast and future funds from the public safety work to its north. Checked the street crossing, access, rider alternatives and future PRT dates.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/south-negley-avenue-bridge-replacement-pittsburgh",
+        "verified_at": "2026-12-27T22:33:36.821057+00:00",
+        "http": 200,
+        "words": 2835,
+        "body_sha256": "ac68c1bbd4260cb8a4595b38813337786c69c7521a57584b71c437a6e1ad0328",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-27"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_paragraph_words_chrome": 2835,
+        "horizontal_overflow_px": 0,
+        "missing_fragments": 0,
+        "news_sitemap_occurrences": 0,
+        "main_sitemap_occurrences": 1,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission."
+      },
+      "follow_up_check_from": "2027-01-02",
+      "follow_up": "Remove holiday service lines. Check the regional listing and the nearby intersection project by January 5 for a revised January 8 milestone. Verify any changes to bid notices, closings and dates before publishing them.",
+      "follow_up_sources": [
+        "https://www.spcregion.org/wp-content/uploads/2026/08/TIP-200-Report-November-2026.pdf#page=15",
+        "https://engage.pittsburghpa.gov/negley-avenue-bridge",
+        "https://www.spcregion.org/wp-content/uploads/2026/06/Appendix-VIa.-ALCO.pdf#page=82",
+        "https://www.spcregion.org/programs-services/transportation/smartmoves-long-range-plan-transportation-improvement-program/",
+        "https://pittsburgh.legistar.com/LegislationDetail.aspx?FullText=1&GUID=E3F42BF2-8A79-4824-95E9-C0FEBA204934&ID=8313276",
+        "https://www.pittsburghpa.gov/files/assets/city/v/2/omb/documents/capital-budgets/2026-capital-budget.pdf#page=74",
+        "https://www.pittsburghpa.gov/City-Government/Finance-Budget/Management-Budget/Budgets-and-Reports/Capital-Budgets",
+        "https://rideprt.org/about-us/projects-and-programs/negley-station-improvement-project/",
+        "https://rideprt.org/globalassets/our-organization/projects-and-programs/negley-executive-summary.pdf",
+        "https://www.rideprt.org/Services/view-all-schedules/",
+        "https://www.rideprt.org/service-alerts-and-updates/",
+        "https://www.rideprt.org/newsroom/news-releases/holiday-service-information--pittsburgh-regional-transit/",
+        "https://www.spcregion.org/wp-content/uploads/2026/08/TIP-200-Report-November-2026.pdf#page=57",
+        "https://engage.pittsburghpa.gov/negley-avenue-implementation-project-friendship-ave-rural-st",
+        "https://www.pittsburghpa.gov/Resident-Services/311",
+        "https://www.pittsburghpa.gov/Business-Development/Mobility-and-Infrastructure/Plans/City-Bridges",
+        "https://www.rideprt.org/"
+      ],
+      "source_check": {
+        "date": "2026-12-27",
+        "summary": "Reconciled the November 24 SPC entries with signed City capital records. Separated the South Negley bridge bid forecast and future funds from the public safety work to its north. Checked the street crossing, access, rider alternatives and future PRT dates."
+      }
+    },
+    {
+      "section": "news",
+      "slug": "west-end-trolley-trail-pittsburgh-utility-delay",
+      "url": "https://www.thepittsburghwire.com/news/west-end-trolley-trail-pittsburgh-utility-delay",
+      "status": "update_verified",
+      "production_commit": "a6244c7e2c5c0c493c8871ed8ce1640baea518c0",
+      "content_review": "Checked trail delay notice against area feasibility language, November 4 street designs and project limits. Reviewed the nearby park vote, current bus stops, holiday and lunch dates, Wabash destinations and named contact routes. A winter street meeting remains undated.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/west-end-trolley-trail-pittsburgh-utility-delay",
+        "verified_at": "2026-12-27T22:33:36.827145+00:00",
+        "http": 200,
+        "words": 2781,
+        "body_sha256": "a2809cc935f8af894d798645ff372f1164aa955b6ac5670bb14214ff4a3cfc9a",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-27"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_paragraph_words_chrome": 2781,
+        "horizontal_overflow_px": 0,
+        "missing_fragments": 0,
+        "news_sitemap_occurrences": 0,
+        "main_sitemap_occurrences": 1,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission.",
+        "visible_extra_related_link_paragraph": true
+      },
+      "follow_up_check_from": "2027-01-04",
+      "follow_up": "Retire January 1 holiday hours. Reopen DOMI construction update and utility status, Wabash meeting date, bus timetable and current trail access before calling it open.",
+      "follow_up_sources": [
+        "https://engage.pittsburghpa.gov/west-end-trolley-trail-project",
+        "https://engage.pittsburghpa.gov/steuben-wabash-corridor-designs",
+        "https://engage.pittsburghpa.gov/",
+        "https://engage.pittsburghpa.gov/download_file/26721/2552#page=29",
+        "https://engage.pittsburghpa.gov/download_file/26721/2552#page=33",
+        "https://www.pittsburghpa.gov/Recreation-Events/CitiParks/For-Seniors/Senior-Community-Centers/West-End-Senior-Healthy-Active-Living-Center",
+        "https://www.pittsburghpa.gov/Recreation-Events/CitiParks/For-Seniors/Senior-Community-Centers",
+        "https://www.pittsburghpa.gov/News-articles/Homepage/City-Closures-for-Christmas-Day-and-New-Years-Day-Holidays",
+        "https://pittsburgh.legistar.com/LegislationDetail.aspx?GUID=C402802B-7059-447D-A38B-10AB06B90092&ID=8291873",
+        "https://pittsburgh.openpennsylvania.org/meetings/2026-12-08-city-council-december-8-2026-a499916c-adae-4871-8fb9-5c7caa7b0967",
+        "https://www.pittsburghpa.gov/Recreation-Events/CitiParks/Our-Parks",
+        "https://www.rideprt.org/globalassets/active-schedules/27.pdf#page=2",
+        "https://www.rideprt.org/Services/plan-your-trip/",
+        "https://rideprt.org/detours/",
+        "https://www.pittsburghpa.gov/Resident-Services/311",
+        "https://pittsburgh.legistar.com/LegislationDetail.aspx?GUID=C3417917-921B-4E37-A9FB-9E9978471FF1&ID=8031288&Options=&Search=",
+        "https://www.pittsburghpa.gov/files/assets/city/v/1/bac/documents/eorc/eorc-2025-q1-report.pdf#page=13",
+        "https://www.pittsburghpa.gov/files/assets/city/v/3/omb/documents/capital-budgets/2025-capital-budget-final.pdf#page=87",
+        "https://engage.pittsburghpa.gov/west-end-connectors/Saw-Mill-Run-Gateway",
+        "https://engage.pittsburghpa.gov/west-end-connectors",
+        "https://rideprt.org/newsroom/news-releases/wabash-tunnel-to-permanently-close-dec.-1--pittsburgh-regional-transit",
+        "https://pittsburgh.legistar.com/LegislationDetail.aspx?G=B84377D7-CD7F-434A-A5AB-A7BCD775D91D&GUID=2B4FD349-C2D9-4A54-918C-DADDA7D063A7&ID=7729382&Options=&Search=",
+        "https://engage.pittsburghpa.gov/west-pittsburgh-mobility-plan"
+      ],
+      "source_check": {
+        "date": "2026-12-27",
+        "summary": "Checked trail delay notice against area feasibility language, November 4 street designs and project limits. Reviewed the nearby park vote, current bus stops, holiday and lunch dates, Wabash destinations and named contact routes. A winter street meeting remains undated."
+      }
+    }
+  ],
+  "preflight": {
+    "repeatable_search_benchmarks": {
+      "measurement": "Exact queries in Chrome with pws=0, visible Web headings, IP location and URL versus leading sources. Observe rank independently from submissions. Use direct GSC for clicks and impressions.",
+      "entries": [
+        {
+          "section": "news",
+          "slug": "pittsburgh-zoning-hearing-strip-district-2801-liberty-december-2026",
+          "query": "2801 Liberty Avenue Strip District Pittsburgh affordable apartments 52",
+          "baseline": {
+            "checked_at": "2026-12-27",
+            "footer_location": "Zelienople, Pennsylvania",
+            "source": "Chrome Google Web pws=0, results not personalized. Position among visible linked web headings. Release-day result may reflect an earlier version.",
+            "wire_article_on_first_page": false,
+            "wire_web_result_position": null,
+            "leading_relevant_sites": [
+              "www.bizjournals.com",
+              "www.facebook.com",
+              "www.linkedin.com",
+              "www.prohousingpgh.org",
+              "www.instagram.com"
+            ],
+            "linked_web_headings_checked": 9
+          },
+          "next_check": "2027-01-03",
+          "capture": "Check unchanged query and exact article on Google Web in Chrome, record footer, normal result position, competing outlets and GSC URL metrics separately."
+        },
+        {
+          "section": "news",
+          "slug": "mellon-park-pathway-upgrades-pittsburgh-council-2026",
+          "query": "Mellon Park Pittsburgh pathway upgrades spring 2027 entrances",
+          "baseline": {
+            "checked_at": "2026-12-27",
+            "footer_location": "Zelienople, Pennsylvania",
+            "source": "Chrome Google Web pws=0, results not personalized. Position among visible linked web headings. Release-day result may reflect an earlier version.",
+            "wire_article_on_first_page": false,
+            "wire_web_result_position": null,
+            "leading_relevant_sites": [
+              "engage.pittsburghpa.gov",
+              "pittsburghparks.org",
+              "engage.pittsburghpa.gov",
+              "pittsburghparks.org",
+              "pittsburghparks.org"
+            ],
+            "linked_web_headings_checked": 8
+          },
+          "next_check": "2027-01-03",
+          "capture": "Check unchanged query and exact article on Google Web in Chrome, record footer, normal result position, competing outlets and GSC URL metrics separately."
+        },
+        {
+          "section": "news",
+          "slug": "south-negley-avenue-bridge-replacement-pittsburgh",
+          "query": "South Negley Avenue bridge replacement bid date Pittsburgh 2028",
+          "baseline": {
+            "checked_at": "2026-12-27",
+            "footer_location": "Zelienople, Pennsylvania",
+            "source": "Chrome Google Web pws=0, results not personalized. Position among visible linked web headings. Release-day result may reflect an earlier version.",
+            "wire_article_on_first_page": true,
+            "wire_web_result_position": 2,
+            "leading_relevant_sites": [
+              "engage.pittsburghpa.gov",
+              "www.thepittsburghwire.com",
+              "chasedesk.com",
+              "infraday.com",
+              "www.reddit.com"
+            ],
+            "linked_web_headings_checked": 9
+          },
+          "next_check": "2027-01-03",
+          "capture": "Check unchanged query and exact article on Google Web in Chrome, record footer, normal result position, competing outlets and GSC URL metrics separately."
+        },
+        {
+          "section": "news",
+          "slug": "west-end-trolley-trail-pittsburgh-utility-delay",
+          "query": "Pittsburgh West End Trolley Trail utility delay access Wabash",
+          "baseline": {
+            "checked_at": "2026-12-27",
+            "footer_location": "Zelienople, Pennsylvania",
+            "source": "Chrome Google Web pws=0, results not personalized. Position among visible linked web headings. Release-day result may reflect an earlier version.",
+            "wire_article_on_first_page": false,
+            "wire_web_result_position": null,
+            "leading_relevant_sites": [
+              "engage.pittsburghpa.gov",
+              "www.wpxi.com",
+              "www.yahoo.com",
+              "www.wesa.fm",
+              "www.thepittsburghwire.com"
+            ],
+            "linked_web_headings_checked": 9
+          },
+          "next_check": "2027-01-03",
+          "capture": "Check unchanged query and exact article on Google Web in Chrome, record footer, normal result position, competing outlets and GSC URL metrics separately."
+        }
+      ]
+    }
+  },
+  "search_submission_receipts": {
+    "date": "2026-12-27",
+    "indexnow": {
+      "http_status": 200,
+      "canonical_urls": [
+        "https://www.thepittsburghwire.com/news/pittsburgh-zoning-hearing-strip-district-2801-liberty-december-2026",
+        "https://www.thepittsburghwire.com/news/mellon-park-pathway-upgrades-pittsburgh-council-2026",
+        "https://www.thepittsburghwire.com/news/south-negley-avenue-bridge-replacement-pittsburgh",
+        "https://www.thepittsburghwire.com/news/west-end-trolley-trail-pittsburgh-utility-delay"
+      ],
+      "receipts": [
+        {
+          "urls": [
+            "https://www.thepittsburghwire.com/news/pittsburgh-zoning-hearing-strip-district-2801-liberty-december-2026",
+            "https://www.thepittsburghwire.com/news/mellon-park-pathway-upgrades-pittsburgh-council-2026",
+            "https://www.thepittsburghwire.com/news/south-negley-avenue-bridge-replacement-pittsburgh",
+            "https://www.thepittsburghwire.com/news/west-end-trolley-trail-pittsburgh-utility-delay"
+          ],
+          "submitted": "2026-12-27T22:31:00.046882+00:00",
+          "key_checked": true,
+          "http": 200,
+          "response": ""
+        },
+        {
+          "urls": [
+            "https://www.thepittsburghwire.com/news/pittsburgh-zoning-hearing-strip-district-2801-liberty-december-2026"
+          ],
+          "submitted": "2026-12-27T22:33:37.345864+00:00",
+          "key_checked": true,
+          "http": 200,
+          "response": ""
+        }
+      ]
+    },
+    "brave": {
+      "directly_accepted_urls": [
+        "https://www.thepittsburghwire.com/news/pittsburgh-zoning-hearing-strip-district-2801-liberty-december-2026",
+        "https://www.thepittsburghwire.com/news/mellon-park-pathway-upgrades-pittsburgh-council-2026",
+        "https://www.thepittsburghwire.com/news/south-negley-avenue-bridge-replacement-pittsburgh",
+        "https://www.thepittsburghwire.com/news/west-end-trolley-trail-pittsburgh-utility-delay"
+      ],
+      "confirmation": "Success. Thank you for your submission."
+    },
+    "follow_up_batches": [
+      {
+        "date": "2026-12-27",
+        "urls": [
+          "https://www.thepittsburghwire.com/news/pittsburgh-zoning-hearing-strip-district-2801-liberty-december-2026",
+          "https://www.thepittsburghwire.com/news/mellon-park-pathway-upgrades-pittsburgh-council-2026",
+          "https://www.thepittsburghwire.com/news/south-negley-avenue-bridge-replacement-pittsburgh",
+          "https://www.thepittsburghwire.com/news/west-end-trolley-trail-pittsburgh-utility-delay"
+        ],
+        "indexnow_http_status": 200,
+        "brave_direct_confirmed": true
+      },
+      {
+        "date": "2026-12-27",
+        "urls": [
+          "https://www.thepittsburghwire.com/news/pittsburgh-zoning-hearing-strip-district-2801-liberty-december-2026"
+        ],
+        "indexnow_http_status": 200,
+        "brave_direct_confirmed": true
+      }
+    ]
+  },
+  "direct_brave_remaining": 0,
+  "related_commits": [
+    "a6244c7e2c5c0c493c8871ed8ce1640baea518c0",
+    "a609cd347539e21624d6d1ae792617ec02118418"
+  ],
+  "holiday_query_rechecks": {
+    "checked_at": "2026-12-27",
+    "method": "Desktop Chrome Google Web pws=0. Visible linked result titles only, counting the exact canonical address. Seasonal observations vary by time, location and result mix. Earlier comparison rows preserved separately from release-day results.",
+    "entries": [
+      [
+        "First Night Pittsburgh 2027 New Year's Eve",
+        "highmark-first-night-pittsburgh-new-years-eve-2027",
+        "2026-12-10",
+        "Zelienople, Pennsylvania",
+        null,
+        5,
+        7,
+        [
+          "trustarts.org",
+          "triblive.com",
+          "downtownpittsburgh.com",
+          "www.facebook.com",
+          "www.thepittsburghwire.com"
+        ]
+      ],
+      [
+        "Pittsburgh Public Schools winter break 2026 2027",
+        "pittsburgh-public-schools-winter-break-2026-2027",
+        "2026-11-29",
+        "Cranberry Township, PA",
+        4,
+        null,
+        9,
+        [
+          "www.pghschools.org",
+          "resources.finalsite.net",
+          "go.boarddocs.com",
+          "www.pghschools.org",
+          "www.usatoday.com"
+        ]
+      ],
+      [
+        "Pittsburgh Market Square holiday market December 2026",
+        "pittsburgh-market-square-holiday-market-december-2026",
+        "2026-11-29",
+        "Cranberry Township, PA",
+        3,
+        3,
+        8,
+        [
+          "www.visitpittsburgh.com",
+          "downtownpittsburgh.com",
+          "www.thepittsburghwire.com",
+          "downtownpittsburgh.com",
+          "www.facebook.com"
+        ]
+      ]
+    ],
+    "columns": [
+      "query",
+      "slug",
+      "prior_date",
+      "previous_IP_location",
+      "prior_web_position",
+      "dec_27_web_position",
+      "headings_checked",
+      "leading_linked_domains"
+    ],
+    "current_IP_location": "Zelienople, Pennsylvania",
+    "interpretation": "First Night was absent before release and visible at five on December 27, both Zelienople. School winter break disappeared and the holiday market stayed at three in a different IP locality from November 29."
+  }
+}
