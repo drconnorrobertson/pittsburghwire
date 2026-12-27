@@ -47,7 +47,22 @@
         "https://www.thepittsburghwire.com/news/free-art-galleries-pittsburgh-cultural-district-winter-2026-2027"
       ],
       "confirmation": "Success. Thank you for your submission."
-    }
+    },
+    "follow_up_batches": [
+      {
+        "date": "2026-12-27",
+        "urls": [
+          "https://www.thepittsburghwire.com/guides/pittsburgh-snow-plow-map/",
+          "https://www.thepittsburghwire.com/guides/plan-carnegie-library-visit/",
+          "https://www.thepittsburghwire.com/guides/plan-frick-pittsburgh-campus-visit/",
+          "https://www.thepittsburghwire.com/guides/plan-kamin-science-center-visit/",
+          "https://www.thepittsburghwire.com/guides/read-pittsburgh-zines-issues-voices-access/"
+        ],
+        "brave_direct_confirmed": true,
+        "brave_receipt": "Submitted. Success. Thank you for your submission.",
+        "scope": "Historical guides. Existing accepted IndexNow receipts retained. Each production URL was checked before submitting to Brave."
+      }
+    ]
   },
   "entries": [
     {
@@ -219,10 +234,11 @@
       "short_main_body_screen": 23,
       "lists_tables_and_other_visible_content_for_review": 63,
       "method": "Production HTML screen with article or main text, headers and navigation excluded where marked. A mixed-content estimate requires rendered page inspection before deciding on edits. The 91-page verification uses its release-specific content selectors.",
-      "direct_receipts_missing_across_older_records": 107,
+      "direct_receipts_missing_across_older_records": 102,
       "dated_source_reviews_due": 130,
       "url_inspection_reviews_due": 61,
-      "search_samples_due": 43
+      "search_samples_due": 43,
+      "historical_direct_brave_receipts_closed": 5
     }
   }
 }
