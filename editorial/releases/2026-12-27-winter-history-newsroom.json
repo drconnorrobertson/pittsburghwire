@@ -1,0 +1,416 @@
+{
+  "date": "2026-12-27",
+  "production_commit": "a2c6f7b9ae0e725202f08ce6de4e8c34085b0a46",
+  "status": "updated_verified",
+  "quality_check": "Full isolated repository build and live URL checks. Verified article text hash, archives, self-canonical status, sitemap last-change date and direct delivery. Initial publication dates retained.",
+  "preflight": {
+    "repeatable_search_benchmarks": {
+      "measurement": "Use Chrome Google Web with personalization off. Record the exact query, region and top organic publishers. Single result samples do not establish citywide leadership.",
+      "entries": [
+        {
+          "section": "news",
+          "slug": "manchester-percent-for-art-call-for-artists-2026",
+          "query": "Manchester Pittsburgh Percent for Art 2026",
+          "next_check": "2027-01-03",
+          "baseline": {
+            "date": "2026-12-27",
+            "query": "Manchester Pittsburgh Percent for Art 2026",
+            "measurement": "Google Web in desktop Chrome with personalization disabled. Exclude ads, local pack and entity panels. Earlier headline still displayed where visible.",
+            "footer_location": "Zelienople, Pennsylvania",
+            "wire_article_on_first_page": true,
+            "wire_web_result_position": null,
+            "other_publishers": [
+              "City of Pittsburgh OpenGov",
+              "CivicIQ",
+              "EngagePGH"
+            ],
+            "note": "Wire listed on observed first page after municipal procurement and CivicIQ. Exact position not assigned. OpenGov 241 showed PENDING. Both addenda and notices were zero as checked on December 27."
+          }
+        },
+        {
+          "section": "news",
+          "slug": "rachel-carson-bridge-pittsburgh-100th-anniversary",
+          "query": "Rachel Carson Bridge 100th anniversary Pittsburgh",
+          "next_check": "2027-01-03",
+          "baseline": {
+            "date": "2026-12-27",
+            "query": "Rachel Carson Bridge 100th anniversary Pittsburgh",
+            "measurement": "Google Web in desktop Chrome with personalization disabled. Exclude ads, local pack and entity panels. Earlier headline still displayed where visible.",
+            "footer_location": "Zelienople, Pennsylvania",
+            "wire_article_on_first_page": false,
+            "wire_web_result_position": null,
+            "other_publishers": [
+              "90.5 WESA",
+              "David Pohl"
+            ]
+          }
+        },
+        {
+          "section": "news",
+          "slug": "sharpsburg-borough-bicentennial-walking-route",
+          "query": "Sharpsburg PA bicentennial walking route",
+          "next_check": "2027-01-03",
+          "baseline": {
+            "date": "2026-12-27",
+            "query": "Sharpsburg PA bicentennial walking route",
+            "measurement": "Google Web in desktop Chrome with personalization disabled. Exclude ads, local pack and entity panels. Earlier headline still displayed where visible.",
+            "footer_location": "Zelienople, Pennsylvania",
+            "wire_article_on_first_page": true,
+            "wire_web_result_position": 1,
+            "other_publishers": [
+              "Commonwealth of Pennsylvania",
+              "TrailLink",
+              "Pittsburgh Post-Gazette"
+            ]
+          }
+        },
+        {
+          "section": "news",
+          "slug": "tree-pittsburgh-tree-tender-course-december-5-2026",
+          "query": "Tree Pittsburgh Tree Tender course December 2026",
+          "next_check": "2026-12-30",
+          "baseline": {
+            "date": "2026-12-27",
+            "query": "Tree Pittsburgh Tree Tender course December 2026",
+            "measurement": "Google Web in desktop Chrome with personalization disabled. Exclude ads, local pack and entity panels. Earlier headline still displayed where visible.",
+            "footer_location": "Zelienople, Pennsylvania",
+            "wire_article_on_first_page": false,
+            "wire_web_result_position": null,
+            "other_publishers": [
+              "Tree Pittsburgh",
+              "Planomato"
+            ]
+          }
+        }
+      ]
+    }
+  },
+  "entries": [
+    {
+      "section": "news",
+      "slug": "manchester-percent-for-art-call-for-artists-2026",
+      "url": "https://www.thepittsburghwire.com/news/manchester-percent-for-art-call-for-artists-2026",
+      "status": "update_verified",
+      "content_review": "Lead checked OpenGov December 27 in Chrome. PENDING, 2026-RFP-241, questions December 14 at 5 p.m., proposals December 21 at 3 p.m., zero notices and addenda. Confirmed tentative January scoring and February award. Reviewed plan, original terms, neighborhood history, domestic North Side music program and January ticket pages.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/manchester-percent-for-art-call-for-artists-2026",
+        "verified_at": "2026-12-27T16:57:06.993115+00:00",
+        "http": 200,
+        "words": 2856,
+        "body_sha256": "2697c2580b4dd9596968bab18418434cc4c03ac8467f25b5df79e2e65196f007",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-27"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Submitted. Success. Thank you for your submission.",
+        "visible_paragraph_words_chrome": 2856,
+        "overflow_px": 0,
+        "broken_article_fragments": 0
+      },
+      "follow_up_check_from": "2027-01-03",
+      "follow_up": "Check Manchester’s city art page and OpenGov for any new notice. Remove or refresh jazz enrollment by January 4 close and concert by January 7 at 8:30 p.m. Verify acceptance, public conversations and confirmed site separately when published. Monitor vendor outcomes in February.",
+      "follow_up_sources": [
+        "https://procurement.opengov.com/portal/pittsburghpa/projects/321175",
+        "https://engage.pittsburghpa.gov/phad-projects/percent-art-manchester",
+        "https://www.pittsburghpa.gov/Business-Development/Procurement/Beacon",
+        "https://www.pittsburghpa.gov/Business-Development/City-Planning/Master-Neighborhood-Plans/Manchester-Chateau-Neighborhood-Plan",
+        "https://phlf.org/preservation/neighborhoods/manchester/",
+        "https://govtribe.com/file/government-file/percent-for-art-manchester-call-for-artists-dot-pdf",
+        "https://www.manchesterbidwell.org/about",
+        "https://www.mcgyouth.org/winter-2027",
+        "https://www.mcgyouth.org/contact-us",
+        "https://cityofasylum.org/program/thursday-night-jazz-legendary-drummer-roger-humphries-rh-factor/"
+      ],
+      "search_console": {
+        "inspection_date": "2026-12-27",
+        "inspection": "URL is on Google. URL Inspection in Chrome before this update.",
+        "request_result": "Deferred Google refresh after prior URL inspection reached the daily quota.",
+        "next_request_check": "2026-12-28",
+        "next_check": "2026-12-30",
+        "prior_inspection": "inspection pending"
+      },
+      "public_search_baseline": {
+        "date": "2026-12-27",
+        "query": "Manchester Pittsburgh Percent for Art 2026",
+        "measurement": "Google Web in desktop Chrome with personalization disabled. Exclude ads, local pack and entity panels. Earlier headline still displayed where visible.",
+        "footer_location": "Zelienople, Pennsylvania",
+        "wire_article_on_first_page": true,
+        "wire_web_result_position": null,
+        "other_publishers": [
+          "City of Pittsburgh OpenGov",
+          "CivicIQ",
+          "EngagePGH"
+        ],
+        "note": "Wire listed on observed first page after municipal procurement and CivicIQ. Exact position not assigned. OpenGov 241 showed PENDING. Both addenda and notices were zero as checked on December 27."
+      }
+    },
+    {
+      "section": "news",
+      "slug": "rachel-carson-bridge-pittsburgh-100th-anniversary",
+      "url": "https://www.thepittsburghwire.com/news/rachel-carson-bridge-pittsburgh-100th-anniversary",
+      "status": "update_verified",
+      "content_review": "Opened approved council minutes and county file 14135-26 with full GUID. Read and filed Dec 1. Matched date and 1928 sidewalk history to HAER PA-490 and county inspections. Preserved the original article date. Checked museum, T stations and Carson biography.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/rachel-carson-bridge-pittsburgh-100th-anniversary",
+        "verified_at": "2026-12-27T16:57:07.001286+00:00",
+        "http": 200,
+        "words": 2615,
+        "body_sha256": "b44a9e21b38bf91dd2c20efd680b6a9eaf5c12ed041e79d902586dcb37ce5049",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-27"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Submitted. Success. Thank you for your submission.",
+        "visible_paragraph_words_chrome": 2615,
+        "overflow_px": 0,
+        "broken_article_fragments": 0
+      },
+      "follow_up_check_from": "2027-01-10",
+      "follow_up": "Check county public notices for winter inspection or access work. Confirm the downtown public walking route before spring. Keep the 1928 Clemente pedestrian opening and vehicle openings distinct.",
+      "follow_up_sources": [
+        "https://alleghenycounty.legistar.com/LegislationDetail.aspx?ID=8332829&amp;GUID=C5894A85-C27B-44B7-8806-ECB5B3EFD9CD&amp;Options=&amp;Search=",
+        "https://alleghenycounty.legistar.com/MeetingDetail.aspx?GUID=D8D225FF-EC7E-4495-B348-C0B9EE113AFA&amp;ID=1469405&amp;Options=info%7C&amp;Search=",
+        "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa3800/pa3845/data/pa3845data.pdf#page=38",
+        "https://www.warhol.org/visit/",
+        "https://www.loc.gov/item/pa3661/",
+        "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa3800/pa3845/data/pa3845data.pdf#page=34",
+        "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa3800/pa3845/data/pa3845data.pdf#page=6",
+        "https://www.alleghenycounty.us/News-Articles/Allegheny-County-Press-Releases/May-2026-PR/5-29-2026-Allegheny-County-Announces-Andy-Warhol-Bridge-100th-Birthday-Bash",
+        "https://alleghenycounty.legistar.com/LegislationDetail.aspx?GUID=49D58273-1FFA-40AE-93E0-8B8840904B48&amp;ID=1698819",
+        "https://rachelcarsontrails.org/Members/sgmentzer/archive/rcbridge200604",
+        "https://www.nps.gov/people/rachel-carson.htm",
+        "https://www.rideprt.org/Services/riding-the-t/",
+        "https://www.alleghenycounty.us/News-Articles/Allegheny-County-Press-Releases/June-2025-Press-Releases/6-12-25-Rachel-Carson-Bridge-in-Pittsburgh-to-Close-June-16-20-and-June-23-27-for-Routine-Inspection",
+        "https://www.alleghenycounty.us/News-Articles/Allegheny-County-Press-Releases/November-2026/11-13-26-Sister-Bridges",
+        "https://www.alleghenycounty.us/News-Articles/Allegheny-County-Press-Releases"
+      ],
+      "search_console": {
+        "inspection_date": "2026-12-27",
+        "inspection": "URL is on Google. URL Inspection in Chrome before this update.",
+        "request_result": "Deferred Google refresh after prior URL inspection reached the daily quota.",
+        "next_request_check": "2026-12-28",
+        "next_check": "2026-12-30",
+        "prior_inspection": "Indexed; Google-selected canonical matches the inspected URL"
+      },
+      "public_search_baseline": {
+        "date": "2026-12-27",
+        "query": "Rachel Carson Bridge 100th anniversary Pittsburgh",
+        "measurement": "Google Web in desktop Chrome with personalization disabled. Exclude ads, local pack and entity panels. Earlier headline still displayed where visible.",
+        "footer_location": "Zelienople, Pennsylvania",
+        "wire_article_on_first_page": false,
+        "wire_web_result_position": null,
+        "other_publishers": [
+          "90.5 WESA",
+          "David Pohl"
+        ]
+      }
+    },
+    {
+      "section": "news",
+      "slug": "sharpsburg-borough-bicentennial-walking-route",
+      "url": "https://www.thepittsburghwire.com/news/sharpsburg-borough-bicentennial-walking-route",
+      "status": "update_verified",
+      "content_review": "Original Nov 29, 2026 publication preserved. Dec 1 County Council meeting summary official row for 14132-26 “Presented” in original calendar result. County legislation file identifies the sponsor. Confirmed in its Allegheny County listing. Direct open of both Legistar pages had errors via web tool despite full official indexed meeting row, so recheck via browser if available. Avoid calling it enacted, approved or voted. Sept 8 Allegheny Cemetery announcement and Sept 19 drone invitation are attributed as scheduled. No representation of witnessing events. Borough founding arrival 1826 vs charter March 14 1842. No claim of trail being ADA accessible or continuing rail crossings. Listed ages, deadlines, program hours, registration vs drop-in on library calendar. Parking instructions branch recommendation only. Current borough directory governs park addresses. Historic WalkWorks card and municipal directory conflict on Kennedy Park, explicitly noted. Do not imply reservations or winter water access. No research or item submissions. Original loop mileage excludes parking approaches and short alternatives.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/sharpsburg-borough-bicentennial-walking-route",
+        "verified_at": "2026-12-27T16:57:07.008242+00:00",
+        "http": 200,
+        "words": 3368,
+        "body_sha256": "6797dadfaf0e7980bd127d3904106d12bce702e2b4f4c7e9c6c3f897de536763",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-27"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Submitted. Success. Thank you for your submission.",
+        "visible_paragraph_words_chrome": 3368,
+        "overflow_px": 0,
+        "broken_article_fragments": 0
+      },
+      "follow_up_check_from": "2026-12-30",
+      "follow_up": "On Dec 30 recheck Saturday Jan 2 Pokémon Club at Sharpsburg Community Library, 91 Main/Canal trip alerts and any closures approaching the landing. After Jan 2 close the noon invitation and retain the Jan 11 and 12 grade-specific sessions. Recheck Jan 10 and Jan 13. Replace Dec 28–30 week and expired holiday copy on next pass. Before spring check park hours, visitor access, restrooms and operating conditions with borough. No season-specific conditions observed in person.",
+      "follow_up_sources": [
+        "https://alleghenycounty.legistar.com/MeetingDetail.aspx?GUID=D8D225FF-EC7E-4495-B348-C0B9EE113AFA&amp;ID=1469405",
+        "https://www.pa.gov/content/dam/copapwp-pagov/en/health/documents/topics/documents/programs/walk-works/Card-Inserts_Sharpsburg_081018-final.pdf#page=1",
+        "https://coopersiegel.librarycalendar.com/event/pokemon-club-47241",
+        "https://sharpsburgborough.com/history/",
+        "https://sharpsburgborough.com/bicentennial-memorial-rededication/",
+        "https://alleghenycemetery.com/event/sharpsburg-founder-headstone-rededication/",
+        "https://sharpsburgborough.com/join-us-tomorrow-for-the-drone-show/",
+        "https://alleghenycounty.legistar.com/LegislationDetail.aspx?GUID=BBD33B3A-FCD4-414F-B45E-F9548EEF51F1&amp;ID=8332826",
+        "https://sharpsburgborough.com/parks-and-recreational-facilities/",
+        "https://www.rideprt.org/globalassets/active-schedules/91.pdf#page=1",
+        "https://www.rideprt.org/Services/plan-your-trip/",
+        "https://sharpsburgborough.com/historical-commission/",
+        "https://www.hmdb.org/m.asp?m=72852",
+        "https://www.nps.gov/common/uploads/teachers/lessonplans/French-and-Indian-WarBiographyCards.pdf#page=11",
+        "https://tile.loc.gov/storage-services/service/mss/mgw/mgwd/wd02/wd02.pdf#page=259",
+        "https://www.heinzhistorycenter.org/research/collection-highlights/h-j-heinz-company/",
+        "https://www.thehenryford.org/collections/explore/artifact/25779",
+        "https://www.thehenryford.org/collections/explore/sets/detail/where-we-began-the-heinz-house",
+        "https://christthekingpgh.org/saint-mary-church",
+        "https://www.diopitt.org/saint-mary-german-sharpsburg",
+        "https://sharpsburgborough.com/wp-content/uploads/2023/04/Sharpsburg-Community-Vision-Plan.pdf#page=104",
+        "https://sharpsburgborough.com/",
+        "https://coopersiegelcommunitylibrary.org/location/sharpsburg/",
+        "https://coopersiegel.librarycalendar.com/event/maker-monday-51606",
+        "https://coopersiegel.librarycalendar.com/event/little-hands-prek-storytime-51586",
+        "https://sharpsburgborough.com/contact-us/"
+      ],
+      "search_console": {
+        "inspection_date": "2026-12-27",
+        "inspection": "URL is on Google. URL Inspection in Chrome before this update.",
+        "request_result": "Deferred Google refresh after prior URL inspection reached the daily quota.",
+        "next_request_check": "2026-12-28",
+        "next_check": "2026-12-30",
+        "prior_inspection": "inspection pending"
+      },
+      "public_search_baseline": {
+        "date": "2026-12-27",
+        "query": "Sharpsburg PA bicentennial walking route",
+        "measurement": "Google Web in desktop Chrome with personalization disabled. Exclude ads, local pack and entity panels. Earlier headline still displayed where visible.",
+        "footer_location": "Zelienople, Pennsylvania",
+        "wire_article_on_first_page": true,
+        "wire_web_result_position": 1,
+        "other_publishers": [
+          "Commonwealth of Pennsylvania",
+          "TrailLink",
+          "Pittsburgh Post-Gazette"
+        ]
+      }
+    },
+    {
+      "section": "news",
+      "slug": "tree-pittsburgh-tree-tender-course-december-5-2026",
+      "url": "https://www.thepittsburghwire.com/news/tree-pittsburgh-tree-tender-course-december-5-2026",
+      "status": "update_verified",
+      "content_review": "December 27, 2026. Tree Pittsburgh lists the Dec 5 class and Dec 12 Squirrel Hill session as expired. Events archive showed no replacement date when checked. Applications for the Community Forestry Team Member, One Tree Per Child and Tree Adoption posts listed on live jobs page. Checked three supporting PDFs for pay, benefits, schedule, tasks, qualifications, deadlines and stipends upon satisfactory completion. The youth posting summary and PDF differ on the initial date: the PDF and 10-hour entry on the HTML page agree. The adoption PDF explicitly caps at 200 hours, 18 or older, most Saturdays required. Seasonal adoption examples from fall 2026 labeled past. City FAQ verifies site analysis, watering and irrigation time, planting windows, 311 route, contractor permit, right-of-way ownership, utility clearance, and priority for stump removal ahead of new plantings. City and electric utility storm guidance read. Two existing Wire service slugs checked against origin/main. No event attendance, seat, offer or planting approval claimed.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/tree-pittsburgh-tree-tender-course-december-5-2026",
+        "verified_at": "2026-12-27T16:57:07.014432+00:00",
+        "http": 200,
+        "words": 2884,
+        "body_sha256": "e58c0565a74f35ed70e79566fb43c1788bfbee253cbae0af96965ea379e241b3",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-27"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Submitted. Success. Thank you for your submission.",
+        "visible_paragraph_words_chrome": 2884,
+        "overflow_px": 0,
+        "broken_article_fragments": 0
+      },
+      "follow_up_check_from": "2026-12-30",
+      "follow_up": "Check the jobs page first on December 30 and immediately after December 31. Retire the field job call to apply once expired. Repeat January 8 for education and January 22 at 5 p.m. Eastern for adoption. Replace expired positions with verified updates. Watch ongoing Tree Tender program, 2027 registration, adoption dates and events before switching to fresh spring invitations.",
+      "follow_up_sources": [
+        "https://www.treepittsburgh.org/ways-to-support/employment-and-internships/",
+        "https://www.treepittsburgh.org/ways-to-support/volunteer/individual-volunteers/",
+        "https://www.treepittsburgh.org/wp-content/uploads/2026/12/Community-Forestry-Team-Member-Job-Description-2027.pdf",
+        "https://www.treepittsburgh.org/wp-content/uploads/2026/12/Spring-2027-OneTreePerChild-Program-Intern.pdf",
+        "https://www.treepittsburgh.org/wp-content/uploads/2026/12/Spring-2027-Tree-Adoption-Program-Intern.docx.pdf",
+        "https://www.treepittsburgh.org/events/tree-tender-course-6/",
+        "https://www.treepittsburgh.org/events/pruning-workshop-in-squirrel-hill/",
+        "https://www.treepittsburgh.org/events/",
+        "https://www.treepittsburgh.org/programs/tree-tenders-volunteer-program/",
+        "https://www.treepittsburgh.org/ways-to-support/volunteer/",
+        "https://www.treepittsburgh.org/ways-to-support/volunteer/group-volunteers/",
+        "https://www.treepittsburgh.org/resources/basic-tree-care-and-maintenance/",
+        "https://extension.psu.edu/smart-salting-softens-adverse-impacts",
+        "https://www.pittsburghpa.gov/Resident-Services/Snow-Removal/Snow-Ice",
+        "https://www.pittsburghpa.gov/Safety/Alerts/Emergency-Updates",
+        "https://duquesnelight.com/outages-safety/downed-power-lines",
+        "https://www.pittsburghpa.gov/Business-Development/Public-Works/Forestry-Division/Request-Tree-Work",
+        "https://www.pittsburghpa.gov/Resident-Services/311",
+        "https://www.pittsburghpa.gov/Business-Development/Public-Works/Forestry-Division/Forestry-FAQ",
+        "https://www.pittsburghpa.gov/Business-Development/Public-Works/Forestry-Division/Tree-Planting",
+        "https://www.treepittsburgh.org/programs/tree-adoption/"
+      ],
+      "search_console": {
+        "inspection_date": "2026-12-27",
+        "inspection": "URL is on Google. URL Inspection in Chrome before this update.",
+        "request_result": "Deferred Google refresh after prior URL inspection reached the daily quota.",
+        "next_request_check": "2026-12-28",
+        "next_check": "2026-12-30",
+        "prior_inspection": null
+      },
+      "public_search_baseline": {
+        "date": "2026-12-27",
+        "query": "Tree Pittsburgh Tree Tender course December 2026",
+        "measurement": "Google Web in desktop Chrome with personalization disabled. Exclude ads, local pack and entity panels. Earlier headline still displayed where visible.",
+        "footer_location": "Zelienople, Pennsylvania",
+        "wire_article_on_first_page": false,
+        "wire_web_result_position": null,
+        "other_publishers": [
+          "Tree Pittsburgh",
+          "Planomato"
+        ]
+      }
+    }
+  ],
+  "search_submission_receipts": {
+    "date": "2026-12-27",
+    "indexnow": {
+      "http_status": 200,
+      "canonical_urls": [
+        "https://www.thepittsburghwire.com/news/manchester-percent-for-art-call-for-artists-2026",
+        "https://www.thepittsburghwire.com/news/rachel-carson-bridge-pittsburgh-100th-anniversary",
+        "https://www.thepittsburghwire.com/news/sharpsburg-borough-bicentennial-walking-route",
+        "https://www.thepittsburghwire.com/news/tree-pittsburgh-tree-tender-course-december-5-2026"
+      ],
+      "submitted": "2026-12-27T16:57:07.701016+00:00"
+    },
+    "brave": {
+      "directly_accepted_urls": [
+        "https://www.thepittsburghwire.com/news/manchester-percent-for-art-call-for-artists-2026",
+        "https://www.thepittsburghwire.com/news/rachel-carson-bridge-pittsburgh-100th-anniversary",
+        "https://www.thepittsburghwire.com/news/sharpsburg-borough-bicentennial-walking-route",
+        "https://www.thepittsburghwire.com/news/tree-pittsburgh-tree-tender-course-december-5-2026"
+      ],
+      "confirmation": "Success. Thank you for your submission."
+    },
+    "follow_up_batches": [
+      {
+        "date": "2026-12-27",
+        "urls": [
+          "https://www.thepittsburghwire.com/news/manchester-percent-for-art-call-for-artists-2026",
+          "https://www.thepittsburghwire.com/news/rachel-carson-bridge-pittsburgh-100th-anniversary",
+          "https://www.thepittsburghwire.com/news/sharpsburg-borough-bicentennial-walking-route",
+          "https://www.thepittsburghwire.com/news/tree-pittsburgh-tree-tender-course-december-5-2026"
+        ],
+        "indexnow_http_status": 200,
+        "brave_direct_confirmed": true
+      },
+      {
+        "date": "2026-12-27",
+        "urls": [
+          "https://www.thepittsburghwire.com/news/eagles-landing-riverfront-park-baldwin-borough-opens",
+          "https://www.thepittsburghwire.com/news/pittsburgh-airport-28x-bus-new-terminal",
+          "https://www.thepittsburghwire.com/news/pittsburgh-clothing-alterations-three-options",
+          "https://www.thepittsburghwire.com/news/pittsburgh-independent-sewing-workspaces",
+          "https://www.thepittsburghwire.com/news/pittsburgh-pottery-classes-three-wheel-options",
+          "https://www.thepittsburghwire.com/news/pittsburgh-prototype-manufacturing-partner-guide",
+          "https://www.thepittsburghwire.com/news/pittsburgh-yarn-shops-two-project-class-options"
+        ],
+        "brave_direct_confirmed": true,
+        "scope": "Direct receipts recovered for eight older IndexNow-accepted addresses. Confirmed exact canonicals and visible article paragraphs in Chrome.",
+        "brave_receipt": "Success. Thank you for your submission."
+      }
+    ]
+  },
+  "direct_brave_remaining": 69
+}

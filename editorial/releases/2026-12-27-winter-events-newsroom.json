@@ -1,0 +1,324 @@
+{
+  "date": "2026-12-27",
+  "production_commit": "70e6fe154b3d828b7d939971fbbea6a6e1af1e41",
+  "status": "updated_verified",
+  "quality_check": "Build of eight updates after article-only QA. Last three verified on this deployment. Checked 4908 pages, 223847 local links, 51419 structured-data URLs and 4340 sitemap URLs. Zero errors. Publication dates retained.",
+  "preflight": {
+    "repeatable_search_benchmarks": {
+      "measurement": "Use Chrome Google Web with personalization off. Record the exact query, region and top organic publishers. Single result samples do not establish citywide leadership.",
+      "entries": [
+        {
+          "section": "news",
+          "slug": "highmark-winter-glow-arts-landing-pittsburgh-2026",
+          "query": "Highmark Winter Glow Arts Landing Pittsburgh",
+          "next_check": "2027-01-03",
+          "baseline": {
+            "query": "Highmark Winter Glow Arts Landing Pittsburgh",
+            "observed_at": "2026-11-29 06:36:32 UTC",
+            "displayed_location": "Pittsburgh, PA",
+            "wire_article_on_first_page": false,
+            "first_page_sources": [
+              "Pittsburgh Cultural Trust",
+              "Pittsburgh Downtown Partnership",
+              "PGH Events",
+              "Kidsburgh"
+            ],
+            "settings": "Google All results, pws=0, gl=us, hl=en; Pittsburgh, PA displayed above results."
+          }
+        },
+        {
+          "section": "news",
+          "slug": "oakland-free-tax-prep-volunteer-reviewers-2027",
+          "query": "Pittsburgh free tax prep volunteer reviewers 2027",
+          "next_check": "2026-12-30",
+          "baseline": {
+            "date": "2026-12-27",
+            "query": "Pittsburgh free tax prep volunteer reviewers 2027",
+            "measurement": "Google Web in desktop Chrome with personalization disabled. Exclude ads, local pack and entity panels. Earlier headline still displayed where visible.",
+            "footer_location": "Zelienople, Pennsylvania",
+            "wire_article_on_first_page": true,
+            "wire_web_result_position": 2,
+            "other_publishers": [
+              "Pittsburgh Community Services Inc.",
+              "Pittsburgh Cares",
+              "United Way of Southwestern Pennsylvania"
+            ]
+          }
+        },
+        {
+          "section": "news",
+          "slug": "panama-exhibition-latin-american-cultural-center-pittsburgh-2027",
+          "query": "Panama exhibition Latin American Cultural Center Pittsburgh",
+          "next_check": "2027-01-03",
+          "baseline": {
+            "query": "Panama exhibition Latin American Cultural Center Pittsburgh",
+            "checked_at": "2026-11-29 11:49:46 UTC",
+            "surface": "Google desktop Chrome, pws=0; nonpersonalized",
+            "footer_location": "16066, Cranberry Township, PA, from IP",
+            "wire_article_on_first_page": false,
+            "leading_relevant_sites": [
+              "Latin American Cultural Center",
+              "Artfluence",
+              "Pittsburgh Latino Magazine"
+            ]
+          }
+        }
+      ]
+    }
+  },
+  "entries": [
+    {
+      "section": "news",
+      "slug": "highmark-winter-glow-arts-landing-pittsburgh-2026",
+      "url": "https://www.thepittsburghwire.com/news/highmark-winter-glow-arts-landing-pittsburgh-2026",
+      "status": "update_verified",
+      "content_review": "Trust event page and park rules checked against the separate December 31 plan, weather exceptions, concessions, Garden Walk, restroom and gathering rules. Verified Free Fare Zone and the January 10 exhibition deadline.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/highmark-winter-glow-arts-landing-pittsburgh-2026",
+        "verified_at": "2026-12-27T16:21:59.654843+00:00",
+        "http": 200,
+        "words": 2313,
+        "body_sha256": "31f526124ee473b064a502d7f27a3508a66804e589082d57c4c5a645d0aeada1",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-27"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Submitted. Success. Thank you for your submission.",
+        "visible_paragraph_words_chrome": 2313,
+        "overflow_px": 0,
+        "broken_article_fragments": 0
+      },
+      "follow_up_check_from": "2026-12-30",
+      "follow_up": "Check the light display hours and First Night street map. Remove expired restrictions January 1. Mark show closed after 10 p.m. January 10 and link to the current gallery calendar.",
+      "follow_up_sources": [
+        "https://trustarts.org/exhibit/32784-2026/highmark-winter-glow",
+        "https://trustarts.org/pct_home/arts-landing/about",
+        "https://trustarts.org/pct_home/first-night/plan-your-visit",
+        "https://trustarts.org/event/32874-2026/citizens-new-years-eve-bash",
+        "https://trustarts.org/event/32875-2026/visit-pa-countdown-to-midnight-and-future-of-pittsburgh-grand-finale",
+        "https://trustarts.org/pct_home/arts-landing/visit-rules",
+        "https://www.parkpgh.org/",
+        "https://www.rideprt.org/Services/riding-the-t/",
+        "https://www.rideprt.org/service-alerts-and-updates/holiday-schedules/",
+        "https://trustarts.org/exhibit/31739-2026/public-art-self-guided-tours"
+      ],
+      "search_console": {
+        "inspection_date": "2026-12-27",
+        "inspection": "URL is on Google. Direct URL Inspection in Chrome after deployment. Google's report does not establish that the new article body has been recrawled.",
+        "request_result": "Deferred Google refresh after prior URL inspection reached the daily quota.",
+        "next_request_check": "2026-12-28",
+        "next_check": "2026-12-30",
+        "prior_inspection": "inspection pending"
+      },
+      "public_search_follow_up": {
+        "date": "2026-12-27",
+        "query": "Highmark Winter Glow Arts Landing Pittsburgh",
+        "measurement": "Google Web in desktop Chrome with personalization disabled. Exclude ads, local pack and entity panels. Earlier headline still displayed where visible.",
+        "footer_location": "Zelienople, Pennsylvania",
+        "wire_article_on_first_page": false,
+        "wire_web_result_position": null,
+        "other_publishers": [
+          "Pittsburgh Cultural Trust",
+          "Pittsburgh Downtown Partnership"
+        ],
+        "prior_observation": "Absent on first page November 29, 2026. Location differs, so treat as regional observations rather than a precise ranking shift."
+      }
+    },
+    {
+      "section": "news",
+      "slug": "oakland-free-tax-prep-volunteer-reviewers-2027",
+      "url": "https://www.thepittsburghwire.com/news/oakland-free-tax-prep-volunteer-reviewers-2027",
+      "status": "update_verified",
+      "content_review": "December 27, 2026. Both North Oakland pages read directly. Pittsburgh Community Services Inc. volunteer page still lists four reviewers for the 2027 season, prior preparation preferred and optional, Just Harvest free training in January, two exam attempts, weekly Monday or Thursday shifts 2–5 or 5–8 p.m., late January through April 15 and free parking. Calculated approximate seasonal commitment using 12 shifts plus training. Appointment page lists Monday/Thursday 2–8 p.m., 211 booking, free parking, site coordinator and eligibility caveats. United Way registration runs through year-end for regional preparers/greeters only. Just Harvest's Jan 20 scheduling notice does not specify Oakland slots. Separated the general VITA income reference from United Way's local criteria. IRS publications checked for program ethics, review responsibilities, conditional credit and checklist. No sign-up, opening count, individualized advice, professional credit, eligibility or appointment availability guaranteed.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/oakland-free-tax-prep-volunteer-reviewers-2027",
+        "verified_at": "2026-12-27T16:21:59.663746+00:00",
+        "http": 200,
+        "words": 2415,
+        "body_sha256": "9935bdf6b52ebc0988853bf69f5bc1655d9df40fb4f0a7082991708c698422ff",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-27"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Submitted. Success. Thank you for your submission.",
+        "visible_paragraph_words_chrome": 2415,
+        "overflow_px": 0,
+        "broken_article_fragments": 0
+      },
+      "follow_up_check_from": "2026-12-30",
+      "follow_up": "Confirm the four listed reviewer positions, training and any cutoff with PCSI. Revisit United Way's regional year-end registration by December 31 and retire stale registration wording on January 1. Check January 19–20 for site-specific 211 scheduling, exact resident criteria and hours. Reassess April 15 or upon a closure, shift change or cancellation.",
+      "follow_up_sources": [
+        "https://pghcsi.org/get-involved/volunteer/",
+        "https://pghcsi.org/free-tax-preparation-vita/",
+        "https://www.justharvest.org/freetaxprep",
+        "https://pghcsi.org/contact-us/",
+        "https://www.irs.gov/pub/irs-pdf/p5683.pdf",
+        "https://www.irs.gov/individuals/free-tax-return-preparation-for-qualifying-taxpayers",
+        "https://www.irs.gov/individuals/link-and-learn-taxes",
+        "https://www.irs.gov/pub/irs-pdf/p5362.pdf",
+        "https://unitedwayswpa.org/news-releases/united-way-seeking-free-tax-prep-volunteers-for-2027/",
+        "https://unitedwayswpa.org/our-impact/community-change-collaboratives/free-tax-prep/",
+        "https://www.irs.gov/pub/irs-pdf/p3676bsp.pdf",
+        "https://www.irs.gov/individuals/checklist-for-free-tax-return-preparation"
+      ],
+      "search_console": {
+        "inspection_date": "2026-12-27",
+        "inspection": "URL is on Google. Direct URL Inspection in Chrome after deployment. Google's report does not establish that the new article body has been recrawled.",
+        "request_result": "Deferred Google refresh after prior URL inspection reached the daily quota.",
+        "next_request_check": "2026-12-28",
+        "next_check": "2026-12-30",
+        "prior_inspection": "URL is unknown to Google"
+      },
+      "public_search_baseline": {
+        "date": "2026-12-27",
+        "query": "Pittsburgh free tax prep volunteer reviewers 2027",
+        "measurement": "Google Web in desktop Chrome with personalization disabled. Exclude ads, local pack and entity panels. Earlier headline still displayed where visible.",
+        "footer_location": "Zelienople, Pennsylvania",
+        "wire_article_on_first_page": true,
+        "wire_web_result_position": 2,
+        "other_publishers": [
+          "Pittsburgh Community Services Inc.",
+          "Pittsburgh Cares",
+          "United Way of Southwestern Pennsylvania"
+        ]
+      }
+    },
+    {
+      "section": "news",
+      "slug": "panama-exhibition-latin-american-cultural-center-pittsburgh-2027",
+      "url": "https://www.thepittsburghwire.com/news/panama-exhibition-latin-american-cultural-center-pittsburgh-2027",
+      "status": "update_verified",
+      "content_review": "On December 27, 2026 LACC’s visit, event and exhibition pages showed closed Dec 11 to Jan 5. Tuesday through Saturday hours and dates treated as normal calendar, no seat availability claimed. First regular Saturday Jan 9 and final regular Saturday June 26. Holiday open house Dec 6 archived on center. Prices including groups ages and free admission, parking Pitt garage estimates, mobility support and contact verified. No claim that either special exhibition is wheelchair accessible. RAD partner checked via RAD and LACC. Independent HAER MD-88 Glendale Road Bridge engineering report, pp 10-11, for McClintic-Marshall of Pittsburgh with works in Rankin, Gatun and Cathedral steel. J&L credited from LACC English and Spanish label. U.S. project witnesses, Carnegie Museum catalog numbers, post cards, names, lender credits and Darién photo captions verified via official bilingual exhibit. Oakland internal guide path verified. PANCANAL shipping notice dated 2026-12-02, 49 feet effective 2026-12-27 for Neopanamax, no forecast implied. Canal authority's expansion page confirms additional lane in 2016; avoid LACC caption about original locks being replaced.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/panama-exhibition-latin-american-cultural-center-pittsburgh-2027",
+        "verified_at": "2026-12-27T16:21:59.670915+00:00",
+        "http": 200,
+        "words": 3155,
+        "body_sha256": "b194a3233cc009a5f9feb5454ae4c81eab722d5ee98f992bebea0e2713d3ce48",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-27"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Submitted. Success. Thank you for your submission.",
+        "visible_paragraph_words_chrome": 3155,
+        "overflow_px": 0,
+        "broken_article_fragments": 0
+      },
+      "follow_up_check_from": "2027-01-05",
+      "follow_up": "Recheck museum announcement Jan 5 and Jan 6 before calling building reopened or introducing any presumed onsite dates. Confirm ticket day/time selections for Jan 6 or 9 from center. Revisit access, garage rates and holiday calendar in spring and check for special Sunday hours for advertised June 27. Keep Dec 2 advisory as a dated story. Check Panama Canal notices if updating current drafts.",
+      "follow_up_sources": [
+        "https://pancanal.com/wp-content/uploads/2026/12/ADV-44-26-Adjustment-to-the-Maximum-Allowable-Draft-in-the-Neopanamax-Locks.pdf#page=1",
+        "https://panama.lasaweb.org/en/",
+        "https://panama.lasaweb.org/es/",
+        "https://lacc.lasaweb.org/",
+        "https://lacc.lasaweb.org/exhibitions/panama-crossroads-of-the-world/",
+        "https://lacc.lasaweb.org/visit/",
+        "https://lacc.lasaweb.org/exhibitions/",
+        "https://radpass.org/",
+        "https://radpass.org/faq/",
+        "https://www.pc.pitt.edu/visitor-and-daily-parking",
+        "https://www.rideprt.org/Services/plan-your-trip/",
+        "https://panama.lasaweb.org/en/building-the-panama-canal/",
+        "https://tile.loc.gov/storage-services/master/pnp/habshaer/md/md1300/md1334/data/md1334data.pdf#page=12",
+        "https://pancanal.com/en/design-of-the-locks/",
+        "https://pancanal.com/en/discover-the-expanded-canal/",
+        "https://pancanal.com/en/the-panama-canal-announces-draft-adjustment-as-part-of-its-operational-water-strategy/",
+        "https://panama.lasaweb.org/en/biological-diversity/",
+        "https://panama.lasaweb.org/en/acknowledgments/",
+        "https://www.pittwire.pitt.edu/pittwire/pittmagazine/features-articles/2024/10/29/martha-mantilla-eduardo-lozano-latin-american-collection",
+        "https://lacc.lasaweb.org/about/",
+        "https://panama.lasaweb.org/en/arts-and-culture/",
+        "https://lacc.lasaweb.org/artist-spotlight-luis-carlos-garcia-captures-the-spirit-of-panamas-traditional-culture/",
+        "https://panama.lasaweb.org/en/the-first-europeans/",
+        "https://lacc.lasaweb.org/exhibitions/desperation-highway-crossing-the-darien/",
+        "https://lacc.lasaweb.org/artist-spotlight-federico-rios-escobar-photojournalist-of-the-book-darien/",
+        "https://panama.lasaweb.org/en/desperation-highway-crossing-the-darien/",
+        "https://lacc.lasaweb.org/education/school-tour-inquiries/",
+        "https://lacc.lasaweb.org/education/",
+        "https://panama.lasaweb.org/es/building-the-panama-canal/"
+      ],
+      "search_console": {
+        "inspection_date": "2026-12-27",
+        "inspection": "URL is on Google. Direct URL Inspection in Chrome after deployment. Google's report does not establish that the new article body has been recrawled.",
+        "request_result": "Deferred Google refresh after prior URL inspection reached the daily quota.",
+        "next_request_check": "2026-12-28",
+        "next_check": "2026-12-30",
+        "prior_inspection": "unknown to Google"
+      },
+      "public_search_follow_up": {
+        "date": "2026-12-27",
+        "query": "Panama exhibition Latin American Cultural Center Pittsburgh",
+        "measurement": "Google Web in desktop Chrome with personalization disabled. Exclude ads, local pack and entity panels. Earlier headline still displayed where visible.",
+        "footer_location": "Zelienople, Pennsylvania",
+        "wire_article_on_first_page": true,
+        "wire_web_result_position": null,
+        "other_publishers": [
+          "Latin American Cultural Center",
+          "Artfluence"
+        ],
+        "note": "Wire found on first page after the center and Artfluence. Mixed display with business panel. No exact rank assigned.",
+        "prior_observation": "Absent on first page November 29, 2026. Location differs, so treat as regional observations rather than a precise ranking shift."
+      }
+    }
+  ],
+  "search_submission_receipts": {
+    "date": "2026-12-27",
+    "indexnow": {
+      "http_status": 200,
+      "canonical_urls": [
+        "https://www.thepittsburghwire.com/news/highmark-winter-glow-arts-landing-pittsburgh-2026",
+        "https://www.thepittsburghwire.com/news/oakland-free-tax-prep-volunteer-reviewers-2027",
+        "https://www.thepittsburghwire.com/news/panama-exhibition-latin-american-cultural-center-pittsburgh-2027"
+      ],
+      "submitted": "2026-12-27T16:22:00.432451+00:00"
+    },
+    "brave": {
+      "directly_accepted_urls": [
+        "https://www.thepittsburghwire.com/news/highmark-winter-glow-arts-landing-pittsburgh-2026",
+        "https://www.thepittsburghwire.com/news/oakland-free-tax-prep-volunteer-reviewers-2027",
+        "https://www.thepittsburghwire.com/news/panama-exhibition-latin-american-cultural-center-pittsburgh-2027"
+      ],
+      "confirmation": "Success. Thank you for your submission."
+    },
+    "follow_up_batches": [
+      {
+        "date": "2026-12-27",
+        "urls": [
+          "https://www.thepittsburghwire.com/news/highmark-winter-glow-arts-landing-pittsburgh-2026",
+          "https://www.thepittsburghwire.com/news/oakland-free-tax-prep-volunteer-reviewers-2027",
+          "https://www.thepittsburghwire.com/news/panama-exhibition-latin-american-cultural-center-pittsburgh-2027"
+        ],
+        "indexnow_http_status": 200,
+        "brave_direct_confirmed": true
+      },
+      {
+        "date": "2026-12-27",
+        "urls": [
+          "https://www.thepittsburghwire.com/guides/pittsburgh-resident-faq/",
+          "https://www.thepittsburghwire.com/news/baxter-park-homewood-renovation-updated-design",
+          "https://www.thepittsburghwire.com/news/eileen-mccoy-park-renovation-pittsburgh",
+          "https://www.thepittsburghwire.com/news/fort-pitt-park-garfield-500000-rehabilitation-grant",
+          "https://www.thepittsburghwire.com/news/leslie-park-lawrenceville-pool-playground-renovation",
+          "https://www.thepittsburghwire.com/news/pittsburgh-prt-bus-line-refresh-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-water-88-percent-lead-line-replacement-2027"
+        ],
+        "brave_direct_confirmed": true,
+        "scope": "Direct receipts recovered for seven older IndexNow-accepted addresses. Confirmed self-canonical production and visible headline in Chrome.",
+        "brave_receipt": "Success. Thank you for your submission."
+      }
+    ]
+  },
+  "direct_brave_remaining": 88
+}

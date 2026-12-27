@@ -1,0 +1,394 @@
+{
+  "date": "2026-12-27",
+  "production_commit": "bacd57e722b54618aa4acd0897db5e32d3bc8c1d",
+  "status": "updated_verified",
+  "quality_check": "Four production article updates. Full build checked 4908 pages, 223850 local links, 51419 structured-data URLs and 4340 sitemap URLs. Zero errors. Preserved original publication dates and exposed December 27 updates. Verified archive references, live hashes, paragraph counts and search eligibility.",
+  "preflight": {
+    "repeatable_search_benchmarks": {
+      "measurement": "Use Chrome Google Web with personalization off. Record the exact query, region and top organic publishers. Single result samples do not establish citywide leadership.",
+      "entries": [
+        {
+          "section": "news",
+          "slug": "lewis-park-hazelwood-two-public-art-calls-2026",
+          "query": "Lewis Park Hazelwood public art Pittsburgh",
+          "next_check": "2027-01-03",
+          "baseline": {
+            "date": "2026-12-27",
+            "query": "Lewis Park Hazelwood public art Pittsburgh",
+            "measurement": "Google Web in desktop Chrome with personalization disabled. Exclude ads, local pack and entity panels. Earlier headline still displayed where visible.",
+            "footer_location": "Zelienople, Pennsylvania",
+            "wire_article_on_first_page": false,
+            "wire_web_result_position": null,
+            "other_publishers": [
+              "OpenGov Pittsburgh",
+              "EngagePGH"
+            ]
+          }
+        },
+        {
+          "section": "news",
+          "slug": "mckinley-park-community-grove-hilltop-pittsburgh-2026",
+          "query": "McKinley Park Community Grove Pittsburgh",
+          "next_check": "2027-01-03",
+          "baseline": {
+            "date": "2026-12-27",
+            "query": "McKinley Park Community Grove Pittsburgh",
+            "measurement": "Google Web in desktop Chrome with personalization disabled. Exclude ads, local pack and entity panels. Earlier headline still displayed where visible.",
+            "footer_location": "Zelienople, Pennsylvania",
+            "wire_article_on_first_page": false,
+            "wire_web_result_position": null,
+            "other_publishers": [
+              "City of Pittsburgh",
+              "EngagePGH"
+            ]
+          }
+        },
+        {
+          "section": "news",
+          "slug": "pittsburgh-gingerbread-house-competition-2026-registration",
+          "query": "Pittsburgh gingerbread house display hours 2026",
+          "next_check": "2026-12-30",
+          "baseline": {
+            "date": "2026-12-27",
+            "query": "Pittsburgh gingerbread house display hours 2026",
+            "measurement": "Google Web in desktop Chrome with personalization disabled. Exclude ads, local pack and entity panels. Earlier headline still displayed where visible.",
+            "footer_location": "Zelienople, Pennsylvania",
+            "wire_article_on_first_page": true,
+            "wire_web_result_position": 2,
+            "other_publishers": [
+              "Get Involved Pittsburgh",
+              "Pittsburgh Special Events"
+            ]
+          }
+        },
+        {
+          "section": "news",
+          "slug": "pittsburgh-greenways-volunteer-stewardship-garden-program",
+          "query": "Pittsburgh greenways volunteer stewardship program",
+          "next_check": "2027-01-03",
+          "baseline": {
+            "date": "2026-12-27",
+            "query": "Pittsburgh greenways volunteer stewardship program",
+            "measurement": "Google Web in desktop Chrome with personalization disabled. Exclude ads, local pack and entity panels. Earlier headline still displayed where visible.",
+            "footer_location": "Zelienople, Pennsylvania",
+            "wire_article_on_first_page": true,
+            "wire_web_result_position": 2,
+            "other_publishers": [
+              "City of Pittsburgh",
+              "ArcGIS Survey123"
+            ]
+          }
+        }
+      ]
+    }
+  },
+  "entries": [
+    {
+      "section": "news",
+      "slug": "lewis-park-hazelwood-two-public-art-calls-2026",
+      "url": "https://www.thepittsburghwire.com/news/lewis-park-hazelwood-two-public-art-calls-2026",
+      "status": "update_verified",
+      "content_review": "Checked both municipal procurement dashboards in Chrome December 27. Evaluation for 239 and Pending for 240, both past deadline with zero addenda or notices. Matched individual budgets, tentative month targets, neighborhood participation and independent January workshop signup.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/lewis-park-hazelwood-two-public-art-calls-2026",
+        "verified_at": "2026-12-27T16:40:55.441946+00:00",
+        "http": 200,
+        "words": 2668,
+        "body_sha256": "0617a904b8d8f916197986088e79d3db803b64d665d083bf31f98adab09dca4d",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-27"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Submitted. Success. Thank you for your submission.",
+        "visible_paragraph_words_chrome": 2668,
+        "overflow_px": 0,
+        "broken_article_fragments": 0
+      },
+      "follow_up_check_from": "2027-01-05",
+      "follow_up": "Check project status in both OpenGov records, Hazelwood Percent for Art engagement schedule and winter neighborhood agenda. Verify Ascender deadline and remove live application invitation January 16. Recheck February contract targets, design presentations and confirmed park reopening separately. Do not infer hearing date, status, reopening or award from proposed timetable.",
+      "follow_up_sources": [
+        "https://engage.pittsburghpa.gov/phad-projects/hazelwood-public-art",
+        "https://engage.pittsburghpa.gov/lewis",
+        "https://procurement.opengov.com/portal/pittsburghpa/projects/320732",
+        "https://procurement.opengov.com/portal/pittsburghpa/projects/320733",
+        "https://www.pittsburghpa.gov/Business-Development/Procurement/Beacon",
+        "https://govtribe.com/file/government-file/percent-for-art-lewis-park-call-for-artists-dot-pdf",
+        "https://govtribe.com/file/government-file/percent-for-art-lewis-park-wall-mural-call-for-artists-dot-pdf",
+        "https://www.hazelwoodinitiative.org/events",
+        "https://www.hazelwoodinitiative.org/post/design-teams-present-ideas-for-the-gladstone-annex-monongahela-marsden-the-homepage",
+        "https://www.hazelwoodinitiative.org/post/july-2026-community-meeting-hazelwood-public-art-trail-in-the-works-for-a-september-launch-the-ho",
+        "https://www.pittsburghpa.gov/Business-Development/City-Planning/Master-Neighborhood-Plans/Greater-Hazelwood-Neighborhood-Plan",
+        "https://engage.pittsburghpa.gov/greater-hazelwood-neighborhood-plan/greater-hazelwood-implementation",
+        "https://www.pittsburghpa.gov/Business-Development/City-Planning/City-Planning-Meeting-Calendar",
+        "https://www.ascenderpgh.com/firstleap"
+      ],
+      "search_console": {
+        "inspection_date": "2026-12-27",
+        "inspection": "URL is on Google. URL Inspection in Chrome before this update.",
+        "request_result": "Deferred Google refresh after prior URL inspection reached the daily quota.",
+        "next_request_check": "2026-12-28",
+        "next_check": "2026-12-30",
+        "prior_inspection": "inspection pending"
+      },
+      "public_search_baseline": {
+        "date": "2026-12-27",
+        "query": "Lewis Park Hazelwood public art Pittsburgh",
+        "measurement": "Google Web in desktop Chrome with personalization disabled. Exclude ads, local pack and entity panels. Earlier headline still displayed where visible.",
+        "footer_location": "Zelienople, Pennsylvania",
+        "wire_article_on_first_page": false,
+        "wire_web_result_position": null,
+        "other_publishers": [
+          "OpenGov Pittsburgh",
+          "EngagePGH"
+        ]
+      }
+    },
+    {
+      "section": "news",
+      "slug": "mckinley-park-community-grove-hilltop-pittsburgh-2026",
+      "url": "https://www.thepittsburghwire.com/news/mckinley-park-community-grove-hilltop-pittsburgh-2026",
+      "status": "update_verified",
+      "content_review": "Live city status confirms October 24 opening (completed improvements and EngagePgh ribbon gallery). The future art notice lists no workshop, completion, artist or proposal deadline. October 2026 WPXI confirms backstop posts retained, 20-foot hexagon, new paths and drains, plantings expected spring 2027. City launch gives funding and public partnership amounts. Master plan field history and hydrology tied to primary evidence. Grade, step free route, walls and drainage elements explicitly described as design documents, no current certification or winter passability. City’s RecDesk records checked Dec 27. No existing shelter permit equated to new smaller structure. Group capacity and $162 rental fee and fee, lead time and 2027 application examples checked via official sources and date arithmetic. Two internal guidance links already in origin/main. No first-person interviews or tours represented.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/mckinley-park-community-grove-hilltop-pittsburgh-2026",
+        "verified_at": "2026-12-27T16:40:55.450434+00:00",
+        "http": 200,
+        "words": 3132,
+        "body_sha256": "4c3bd08f12a254e6c56b4f2c4a49df55518f2af2d62c82c2a35110b79157d475",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-27"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Submitted. Success. Thank you for your submission.",
+        "visible_paragraph_words_chrome": 3132,
+        "overflow_px": 0,
+        "broken_article_fragments": 0
+      },
+      "follow_up_check_from": "2027-01-12",
+      "follow_up": "Check EngagePgh and Public Art and Civic Design Commission in January for resident art call or workshop. Check again before the April 24 seasonal window, verify current permitted facility names, rates, seasonal sanitation, accessibility of actual constructed trail and spring plantings with DPW. Check on-site notices before publishing route details.",
+      "follow_up_sources": [
+        "https://engage.pittsburghpa.gov/mckinley-park-community-grove",
+        "https://engage.pittsburghpa.gov/download_file/24131/1668",
+        "https://www.pittsburghpa.gov/Recreation-Events/CitiParks/Our-Parks/McKinley%C2%A0Park",
+        "https://www.pittsburghpa.gov/Recreation-Events/CitiParks/Our-Parks",
+        "https://pittsburghparks.org/wp-content/uploads/2020/10/RxInsertMcKinley_Upper-1-1.pdf#page=1",
+        "https://www.rideprt.org/Services/plan-your-trip/",
+        "https://www.wpxi.com/news/local/city-pittsburgh-celebrates-opening-mckinley-park-community-grove/J7FBFE5NHBBPZIHFAVCK27AKEY/",
+        "https://engage.pittsburghpa.gov/download_file/24142/1668",
+        "https://www.pittsburghpa.gov/Resident-Services/Americans-with-Disabilities-Act-ADA-Disability-Rights/Make-an-Accommodations-Request",
+        "https://pittsburgh.recdesk.com/Community/Facility/Detail?facilityId=347",
+        "https://pittsburgh.recdesk.com/Community/Facility/Detail?facilityId=348",
+        "https://www.pittsburghpa.gov/Recreation-Events/CitiParks/Park-Permits/Reserve-Park-Shelter",
+        "https://www.pittsburghpa.gov/Recreation-Events/CitiParks/Park-Permits/Reserve-Park-Shelter/Frequently-Asked-Questions",
+        "https://www.pittsburghpa.gov/Recreation-Events/CitiParks/Our-Parks/About-Parks/Parks-FAQ",
+        "https://www.pittsburghpa.gov/Recreation-Events/Park-Permits/Reserve-Park-Shelter/Picnic-Shelter-Regulations-Guidelines",
+        "https://pittsburgh.recdesk.com/Community/Home",
+        "https://engage.pittsburghpa.gov/download_file/10369/1668",
+        "https://pittsburghparks.org/wp-content/uploads/2024/02/FINAL_McKinley-Park-Master-Plan-Report-2017_0119-reduced-file.pdf#page=8",
+        "https://www.pittsburghpa.gov/City-Government/The-City-Council/Clerks-Office/Records-Management-Division",
+        "https://pittsburghparks.org/wp-content/uploads/2024/02/FINAL_McKinley-Park-Master-Plan-Report-2017_0119-reduced-file.pdf#page=22",
+        "https://www.pittsburghpa.gov/News-articles/Homepage/City-of-Pittsburgh-and-Pittsburgh-Parks-Conservancy-Launch-McKinley-Park-Community-Grove-Project",
+        "https://engage.pittsburghpa.gov/park-playground-improvements",
+        "https://www.pittsburghpa.gov/Recreation-Events/CitiParks/Our-Parks/About-Parks/Park-Rangers",
+        "https://www.pittsburghpa.gov/Resident-Services/311",
+        "https://www.pittsburghpa.gov/Resident-Services/311/Contacting-311"
+      ],
+      "search_console": {
+        "inspection_date": "2026-12-27",
+        "inspection": "URL is on Google. URL Inspection in Chrome before this update.",
+        "request_result": "Deferred Google refresh after prior URL inspection reached the daily quota.",
+        "next_request_check": "2026-12-28",
+        "next_check": "2026-12-30",
+        "prior_inspection": null
+      },
+      "public_search_baseline": {
+        "date": "2026-12-27",
+        "query": "McKinley Park Community Grove Pittsburgh",
+        "measurement": "Google Web in desktop Chrome with personalization disabled. Exclude ads, local pack and entity panels. Earlier headline still displayed where visible.",
+        "footer_location": "Zelienople, Pennsylvania",
+        "wire_article_on_first_page": false,
+        "wire_web_result_position": null,
+        "other_publishers": [
+          "City of Pittsburgh",
+          "EngagePGH"
+        ]
+      }
+    },
+    {
+      "section": "news",
+      "slug": "pittsburgh-gingerbread-house-competition-2026-registration",
+      "url": "https://www.thepittsburghwire.com/news/pittsburgh-gingerbread-house-competition-2026-registration",
+      "status": "update_verified",
+      "content_review": "Cross-checked the competition page, city special events listing, ballot, release, prize categories and building history. Retained the overlapping visiting hours. Alerted readers to a closing-time discrepancy and a year typo. December 8 lighting moved out of active coverage.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/pittsburgh-gingerbread-house-competition-2026-registration",
+        "verified_at": "2026-12-27T16:40:55.456905+00:00",
+        "http": 200,
+        "words": 2332,
+        "body_sha256": "28b2992f0ab7380d17b8485c7cfb54e306ccc83d9dd1f0ec0c73729836247d25",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-27"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Submitted. Success. Thank you for your submission.",
+        "visible_paragraph_words_chrome": 2332,
+        "overflow_px": 0,
+        "broken_article_fragments": 0
+      },
+      "follow_up_check_from": "2026-12-31",
+      "follow_up": "Verify final People’s Choice voting access. After December 31 take out ballot instructions and link the public winner when announced. Recheck the January 1 closure. Archive after January 8.",
+      "follow_up_sources": [
+        "https://getinvolved.pittsburghpa.gov/gingerbread-house-competition",
+        "https://www.pittsburghpa.gov/News-articles/Homepage/24th-Annual-Gingerbread-Display-and-Competition-Announces-Official-List-of-Winners-opens-People%E2%80%99s-Choice-Award-Voting",
+        "https://www.pittsburghpa.gov/Recreation-Events/Special-Events",
+        "https://utimes.pitt.edu/news/pitt-making-high-flying",
+        "https://www.pittsburghpa.gov/City-Government/The-Mayor/City-County-Building"
+      ],
+      "search_console": {
+        "inspection_date": "2026-12-27",
+        "inspection": "URL is on Google. URL Inspection in Chrome before this update.",
+        "request_result": "Deferred Google refresh after prior URL inspection reached the daily quota.",
+        "next_request_check": "2026-12-28",
+        "next_check": "2026-12-30",
+        "prior_inspection": null
+      },
+      "public_search_baseline": {
+        "date": "2026-12-27",
+        "query": "Pittsburgh gingerbread house display hours 2026",
+        "measurement": "Google Web in desktop Chrome with personalization disabled. Exclude ads, local pack and entity panels. Earlier headline still displayed where visible.",
+        "footer_location": "Zelienople, Pennsylvania",
+        "wire_article_on_first_page": true,
+        "wire_web_result_position": 2,
+        "other_publishers": [
+          "Get Involved Pittsburgh",
+          "Pittsburgh Special Events"
+        ]
+      }
+    },
+    {
+      "section": "news",
+      "slug": "pittsburgh-greenways-volunteer-stewardship-garden-program",
+      "url": "https://www.thepittsburghwire.com/news/pittsburgh-greenways-volunteer-stewardship-garden-program",
+      "status": "update_verified",
+      "content_review": "December 27, 2026. Pittsburgh’s Our Greenways directory dated December 16 supplies six access examples and one conservation-only contrast. The city list distinguishes routine tasks, trail upkeep under an agreement and garden intake. City Farms lists five-year leases, first come first served and a two- to three-month estimate. City application details from DPW PDF linked via Volunteer Applications. Grow Pittsburgh currently limits its group policy to Adopt-A-Lot community food gardens. Allegheny CleanWays describes weekly sign-up updates. No particular work party, site opening, permit or insurance promised. Parent editor confirmed Survey123 volunteer form and City Farms intake screens in Chrome, and separate cleanup application for every city bag pickup. No form submitted. Existing internal 311 guide and tree volunteer guide confirmed in origin/main.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/pittsburgh-greenways-volunteer-stewardship-garden-program",
+        "verified_at": "2026-12-27T16:40:55.462689+00:00",
+        "http": 200,
+        "words": 2762,
+        "body_sha256": "d1410415df1ffff555d064ca1a0b45c5a65cbbf742bb8afe27a10e0b5cd83423",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-27"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Submitted. Success. Thank you for your submission.",
+        "visible_paragraph_words_chrome": 2762,
+        "overflow_px": 0,
+        "broken_article_fragments": 0
+      },
+      "follow_up_check_from": "2027-01-06",
+      "follow_up": "Check the City Greenways volunteer, DPW agreement, Forestry and Garden links for form revisions, intake status and winter instructions. Check the DPW public calendar and local partners for named open workdays, then verify any date directly. Confirm City Farms site map and insurance partner eligibility before the planting season. Refresh any site access restrictions.",
+      "follow_up_sources": [
+        "https://www.pittsburghpa.gov/Resident-Services/Trash-Recycling/Environmental-Enforcement/Volunteer-Applications",
+        "https://www.pittsburghpa.gov/Business-Development/City-Planning/City-Planning-Programs/Greenways-Stewardship-Program",
+        "https://www.alleghenycleanways.org/getinvolved.html",
+        "https://www.alleghenycleanways.org/land-based-cleanups.html",
+        "https://www.pittsburghpa.gov/Business-Development/City-Planning/City-Planning-Programs/Our-Greenways",
+        "https://www.pittsburghpa.gov/files/assets/city/v/1/dpw/documents/anti-litter/download-volunteer-pdf-clean-up-application.pdf",
+        "https://www.pittsburghpa.gov/Resident-Services/Trash-Recycling/Environmental-Enforcement",
+        "https://www.pittsburghpa.gov/Business-Development/City-Planning/City-Planning-Programs/City-Farms-Garden-Program",
+        "https://realestate.alleghenycounty.us/",
+        "https://www.pittsburghpa.gov/Business-Development/City-Planning/City-Planning-Programs/RCO",
+        "https://www.growpittsburgh.org/growers-library99/urbanagpolicy/garden-insurance/"
+      ],
+      "search_console": {
+        "inspection_date": "2026-12-27",
+        "inspection": "URL is on Google. URL Inspection in Chrome before this update.",
+        "request_result": "Deferred Google refresh after prior URL inspection reached the daily quota.",
+        "next_request_check": "2026-12-28",
+        "next_check": "2026-12-30",
+        "prior_inspection": null
+      },
+      "public_search_baseline": {
+        "date": "2026-12-27",
+        "query": "Pittsburgh greenways volunteer stewardship program",
+        "measurement": "Google Web in desktop Chrome with personalization disabled. Exclude ads, local pack and entity panels. Earlier headline still displayed where visible.",
+        "footer_location": "Zelienople, Pennsylvania",
+        "wire_article_on_first_page": true,
+        "wire_web_result_position": 2,
+        "other_publishers": [
+          "City of Pittsburgh",
+          "ArcGIS Survey123"
+        ]
+      }
+    }
+  ],
+  "search_submission_receipts": {
+    "date": "2026-12-27",
+    "indexnow": {
+      "http_status": 200,
+      "canonical_urls": [
+        "https://www.thepittsburghwire.com/news/lewis-park-hazelwood-two-public-art-calls-2026",
+        "https://www.thepittsburghwire.com/news/mckinley-park-community-grove-hilltop-pittsburgh-2026",
+        "https://www.thepittsburghwire.com/news/pittsburgh-gingerbread-house-competition-2026-registration",
+        "https://www.thepittsburghwire.com/news/pittsburgh-greenways-volunteer-stewardship-garden-program"
+      ],
+      "submitted": "2026-12-27T16:40:56.257485+00:00"
+    },
+    "brave": {
+      "directly_accepted_urls": [
+        "https://www.thepittsburghwire.com/news/lewis-park-hazelwood-two-public-art-calls-2026",
+        "https://www.thepittsburghwire.com/news/mckinley-park-community-grove-hilltop-pittsburgh-2026",
+        "https://www.thepittsburghwire.com/news/pittsburgh-gingerbread-house-competition-2026-registration",
+        "https://www.thepittsburghwire.com/news/pittsburgh-greenways-volunteer-stewardship-garden-program"
+      ],
+      "confirmation": "Success. Thank you for your submission."
+    },
+    "follow_up_batches": [
+      {
+        "date": "2026-12-27",
+        "urls": [
+          "https://www.thepittsburghwire.com/news/lewis-park-hazelwood-two-public-art-calls-2026",
+          "https://www.thepittsburghwire.com/news/mckinley-park-community-grove-hilltop-pittsburgh-2026",
+          "https://www.thepittsburghwire.com/news/pittsburgh-gingerbread-house-competition-2026-registration",
+          "https://www.thepittsburghwire.com/news/pittsburgh-greenways-volunteer-stewardship-garden-program"
+        ],
+        "indexnow_http_status": 200,
+        "brave_direct_confirmed": true
+      },
+      {
+        "date": "2026-12-27",
+        "urls": [
+          "https://www.thepittsburghwire.com/news/pittsburgh-adult-sewing-lessons-three-learning-options",
+          "https://www.thepittsburghwire.com/news/pittsburgh-ceramics-independent-studio-firing-options",
+          "https://www.thepittsburghwire.com/news/pittsburgh-craft-classes-glass-clay-fiber-three-studios",
+          "https://www.thepittsburghwire.com/news/pittsburgh-craft-supply-donation-guide",
+          "https://www.thepittsburghwire.com/news/pittsburgh-diy-resources-tool-library-bike-shop-makerspace",
+          "https://www.thepittsburghwire.com/news/pittsburgh-fabric-shopping-project-guide",
+          "https://www.thepittsburghwire.com/news/pittsburgh-group-clay-workshops-planning-guide",
+          "https://www.thepittsburghwire.com/news/pittsburgh-library-digital-reading-audiobooks"
+        ],
+        "brave_direct_confirmed": true,
+        "scope": "Direct receipts recovered for eight older IndexNow-accepted addresses. Confirmed exact canonicals and visible article paragraphs in Chrome.",
+        "brave_receipt": "Success. Thank you for your submission."
+      }
+    ]
+  },
+  "direct_brave_remaining": 76
+}
