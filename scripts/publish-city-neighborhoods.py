@@ -126,9 +126,7 @@ def reference(item, by_slug, city):
         reporting += f"<p>Read about {festival} and the neighborhood’s Saturday tree lighting.</p>"
     if item["name"] == "Carrick":
         food_help = link("/guides/pittsburgh-resident-faq/#food", "food assistance and pantry directories")
-        pickup = link("/news/pittsburgh-food-bank-distributions-december-12-2026",
-                      "December 5, 2026 Carrick food pickup details")
-        reporting += f"<p>Find {food_help} or see the {pickup} at Love Community Pavilion.</p>"
+        reporting += f'<p>Find {food_help} or see <a href="#carrick-food">food pickup times on Brownsville Road</a>.</p>'
     if item["slug"] == "spring-hill-city-view":
         park = link("/news/spring-hill-park-improvements-pittsburgh", "Spring Hill Park renovation")
         reporting += f"<p>Follow the {park} for the playground, sports facilities, and the city’s completion estimate.</p>"
@@ -326,7 +324,10 @@ def publish():
     for item in items:
         loc = f'<loc>{SITE}{route(item["slug"])}</loc>'
         if loc not in xml:
-            entries.append(f"  <url>{loc}</url>\n")
+            source = guides / (item["slug"] + ".html.inc")
+            reviewed = re.search(r'<time datetime="(\d{4}-\d\d-\d\d)">', source.read_text()) if source.is_file() else None
+            stamp = f"<lastmod>{reviewed[1]}</lastmod>" if reviewed else ""
+            entries.append(f"  <url>{loc}{stamp}</url>\n")
     sitemap.write_text(xml.replace("</urlset>", "".join(entries) + "</urlset>", 1))
     return added
 
