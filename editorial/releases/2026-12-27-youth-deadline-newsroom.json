@@ -1,0 +1,109 @@
+{
+  "date": "2026-12-27",
+  "production_commit": "d4b6bbfec10789c9a8efb781bcb9d6308a1e127d",
+  "status": "update_verified",
+  "quality_check": "4908 pages. 223849 internal links checked. 51419 structured URLs and 4340 sitemap entries. No errors. Confirmed 12:00 local deadline in the city listing and grade windows, reloaded the same city-supplied form immediately after noon. No participant details or submissions.",
+  "entries": [
+    {
+      "section": "news",
+      "slug": "pittsburgh-free-youth-volleyball-west-penn-winter-2027",
+      "status": "update_verified",
+      "follow_up_check_from": "2027-01-07",
+      "follow_up": "Recheck Sunday entry instructions, first-session times, PRT detours and any city weather notice before January 10. Keep registration closed unless the city explicitly reopens. Refresh the next clinic date after each session.",
+      "follow_up_sources": [
+        "https://www.pittsburghpa.gov/Recreation-Events/CitiParks/CitiSports/Volleyball",
+        "https://www.pittsburghpa.gov/Recreation-Events/CitiParks/Recreation-Centers/West-Penn-Recreation-Center",
+        "https://www.rideprt.org/globalassets/active-schedules/54.pdf",
+        "https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=F3n09QTJaEORINMnzxdVkQuv7jg6QpNItuZlur_FoHxURjFBVk0yVUExNUNNQkNBNzVaSVFaTjAyWS4u",
+        "https://www.pittsburghpa.gov/Recreation-Events/CitiParks/CitiSports",
+        "https://www.pittsburghpa.gov/Recreation-Events/CitiParks/For-Kids/KidSMART-Club",
+        "https://www.pittsburghpa.gov/Recreation-Events/CitiParks/Recreation-Centers",
+        "https://www.pittsburghpa.gov/Recreation-Events/CitiParks/CitiSports/Futsal",
+        "https://usavolleyball.org/resource/teach-novice-players-the-love-of-volleyball/",
+        "https://www.renaissancevolleyball.com/training"
+      ],
+      "search_console": {
+        "status": "Page is indexed",
+        "checked_on": "2026-12-27",
+        "next_check": "2027-01-04",
+        "public_query": "Pittsburgh free youth volleyball West Penn winter 2027",
+        "request_result": "Today’s earlier version was inspected. The noon update awaits a fresh crawl after the property quota resets.",
+        "next_request_check": "2026-12-28"
+      },
+      "production_commit": "d4b6bbfec10789c9a8efb781bcb9d6308a1e127d",
+      "url": "https://www.thepittsburghwire.com/news/pittsburgh-free-youth-volleyball-west-penn-winter-2027",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/pittsburgh-free-youth-volleyball-west-penn-winter-2027",
+        "verified_at": "2026-12-27T17:01:15.576408+00:00",
+        "http": 200,
+        "words": 2271,
+        "body_sha256": "49c8409b7a1f715fa583e5f9bbfcad3fce7bef5f08f3bcb80f04961de18d9d7f",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-27"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Submitted. Success. Thank you for your submission.",
+        "visible_paragraph_words_chrome": 2271,
+        "overflow_px": 0,
+        "closed_form_link_removed": true
+      },
+      "content_review": "Grade, opening date, deadline and municipal contact reconfirmed from CitiSports. In Chrome before noon the form showed a start button. After noon the same city link stopped accepting submissions. Removed the expired registration action and kept practical contact and transit details. No roster or waitlist inference.",
+      "deadline_checked_at": "2026-12-27T12:00:04-05:00",
+      "previous_deadline": {
+        "deadline": "2026-12-27T12:00:00-05:00",
+        "label": "CitiSports West Penn youth volleyball registration",
+        "source": "https://www.pittsburghpa.gov/Recreation-Events/CitiParks/CitiSports/Volleyball"
+      }
+    }
+  ],
+  "search_submission_receipts": {
+    "indexnow": {
+      "http_status": 200,
+      "canonical_urls": [
+        "https://www.thepittsburghwire.com/news/pittsburgh-free-youth-volleyball-west-penn-winter-2027"
+      ],
+      "submitted": "2026-12-27T17:01:16.471938+00:00"
+    },
+    "brave": {
+      "directly_accepted_urls": [
+        "https://www.thepittsburghwire.com/news/pittsburgh-free-youth-volleyball-west-penn-winter-2027"
+      ],
+      "confirmation": "Success. Thank you for your submission."
+    },
+    "follow_up_batches": [
+      {
+        "date": "2026-12-27",
+        "urls": [
+          "https://www.thepittsburghwire.com/news/pittsburgh-free-youth-volleyball-west-penn-winter-2027"
+        ],
+        "indexnow_http_status": 200,
+        "brave_direct_confirmed": true
+      },
+      {
+        "date": "2026-12-27",
+        "urls": [
+          "https://www.thepittsburghwire.com/news/allegheny-counts-2027-volunteer-homelessness-count-pittsburgh",
+          "https://www.thepittsburghwire.com/news/allegheny-county-winter-shelter-pittsburgh-2026-2027",
+          "https://www.thepittsburghwire.com/news/jerry-pinkney-watercolors-frick-pittsburgh-2027",
+          "https://www.thepittsburghwire.com/news/main-streets-allegheny-technical-assistance-16-communities-2026",
+          "https://www.thepittsburghwire.com/news/pittsburgh-library-of-things-borrow-assistive-items",
+          "https://www.thepittsburghwire.com/news/pittsburgh-property-tax-rent-rebate-december-31-2026",
+          "https://www.thepittsburghwire.com/news/pittsburgh-public-schools-magnet-lottery-january-8-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-public-schools-winter-break-2026-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-rad-pass-library-card-tickets-guide",
+          "https://www.thepittsburghwire.com/news/pittsburgh-snow-angels-sidewalk-help-2026-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-water-bill-help-debt-forgiveness",
+          "https://www.thepittsburghwire.com/news/tina-williams-brewer-concept-art-gallery-december-2026"
+        ],
+        "brave_direct_confirmed": true,
+        "scope": "Prior IndexNow confirmations. In Chrome confirmed exact canonical and visible main content, including lists and guide sections. No changes or duplicate IndexNow requests. Captured each direct Brave success.",
+        "brave_receipt": "Success. Thank you for your submission."
+      }
+    ]
+  },
+  "direct_brave_remaining": 53
+}

@@ -1,0 +1,320 @@
+{
+  "date": "2026-12-27",
+  "production_commit": "442ed506405b1db60848d2fbcc1c296f03568a86",
+  "status": "updated_verified",
+  "quality_check": "Four historical stub URLs replaced in place with current reader reporting. Retain 2026-11-29 publication dates. All verified in desktop Chrome and via exact production article hashes.",
+  "entries": [
+    {
+      "section": "news",
+      "slug": "afters-cafe-squirrel-hill-lawrenceville-pittsburgh",
+      "url": "https://www.thepittsburghwire.com/news/afters-cafe-squirrel-hill-lawrenceville-pittsburgh",
+      "status": "update_verified",
+      "content_review": "Dec 27, 2026. Site home identifies two locations, daily hours and founders. Official Afters search result indexed yesterday showed its full extended menu. SkyTab provider links read by lead in Chrome had branded unavailable messages at both storefronts. No café prices, promised availability, kitchen hours, private contact, holiday opening prediction, or firsthand tasting. Source for Green Light was the primary roaster product page and company site. County library association searches identified branch addresses. Official theater listings and policy site verified addresses, Manor Wednesday, Jan 1 program and runtimes, estimates from screening starts plus duration only, and Row House outside food policy. PRT timetable 93 direction-dependent timepoints effective June 28, 2026, current schedule PDF. Wire book and transit paths checked in origin/main. Verify CLA deep links, which the direct Web connector could open on first request but gave an internal error on subsequent navigations. The ACLA index also links both verified branches.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/afters-cafe-squirrel-hill-lawrenceville-pittsburgh",
+        "verified_at": "2026-12-27T17:25:52.044457+00:00",
+        "http": 200,
+        "words": 2729,
+        "body_sha256": "e3e564233a759b04ffb7a939fd2127ecaace01df039c4ec51980d552ebcc4d2a",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-27"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Submitted. Success. Thank you for your submission.",
+        "visible_paragraph_words_chrome": 2729,
+        "overflow_px": 0,
+        "broken_article_fragments": 0
+      },
+      "follow_up_check_from": "2026-12-30",
+      "follow_up": "Reconnect to both ordering links before New Year and record any holiday availability or revised owner hours. Recheck the film listings. Retire Dec 30 theater reference and remove Jan 1 timetable after New Year’s Day, leaving evergreen venue links and verified hours. Recheck PRT 93 timepoints next service change.",
+      "follow_up_sources": [
+        "https://afterscafe.com/",
+        "https://aclalibraries.org/clp-squirrel-hill/",
+        "https://www.manorpgh.com/meet-the-manor/",
+        "https://www.manorpgh.com/",
+        "https://www.manorpgh.com/theater-info/",
+        "https://rowhousecinemas.com/lawrenceville/",
+        "https://aclalibraries.org/clp-lawrenceville/",
+        "https://rowhousecinemas.com/lawrenceville/parking/",
+        "https://rowhousecinemas.com/lawrenceville/accessibility/",
+        "https://rowhousecinemas.com/lawrenceville/policies/",
+        "https://rowhousecinemas.com/lawrenceville/film-series/public-domain-day/",
+        "https://www.19coffee.com/",
+        "https://www.19coffee.com/shopforcoffee/p/green-light-espresso",
+        "https://www.rideprt.org/globalassets/active-schedules/93.pdf",
+        "https://www.rideprt.org/Services/plan-your-trip/",
+        "https://afterscafe.com/order-online",
+        "https://online.skytab.com/478de25c106a724d716677c1c0b33f80",
+        "https://online.skytab.com/2aeea814fba84bf90fc336d303319f0d"
+      ],
+      "search_console": {
+        "request_result": "Indexing refresh deferred. Property request quota reached on December 27.",
+        "next_request_check": "2026-12-28",
+        "next_check": "2026-12-30"
+      }
+    },
+    {
+      "section": "news",
+      "slug": "lev-kitchen-east-liberty-pittsburgh-menu-hours",
+      "url": "https://www.thepittsburghwire.com/news/lev-kitchen-east-liberty-pittsburgh-menu-hours",
+      "status": "update_verified",
+      "content_review": "December 27, 2026 primary location page shows Pittsburgh Thu–Tue 10:30 a.m.–9 p.m., Wed closed. Pittsburgh Toast status shows 8:30 a.m.–9 p.m. Public order-online button at levkitchen.com opened 222 E State St Ithaca when checked. Compared jam and vegetables on both. Local chicken listing down 20 cents from November Wire, halloumi unchanged, 2 sample subtotals $34.50 and $32.45 before sales tax and fees. Verified operator origins through Cornell and value of Mercato market inspiration through contemporaneous founder interview. Event location separate from studio. No food service, alcohol, seat, early breakfast, holiday service, catering, or disability claims guaranteed.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/lev-kitchen-east-liberty-pittsburgh-menu-hours",
+        "verified_at": "2026-12-27T17:25:52.052608+00:00",
+        "http": 200,
+        "words": 2879,
+        "body_sha256": "358bd537d5b125b19133f7e7c107c9bdcffb13cb2703ba45c2b99b2864379f20",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-27"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Submitted. Success. Thank you for your submission.",
+        "visible_paragraph_words_chrome": 2879,
+        "overflow_px": 0,
+        "broken_article_fragments": 0
+      },
+      "follow_up_check_from": "2026-12-30",
+      "follow_up": "Check the Pittsburgh listing, general homepage button destination, Wednesday and any holiday notice, morning discrepancy, prices and availability of merguez. Refresh Jan 4 and retire event plans after Jan 18. Keep restaurant opening in November.",
+      "follow_up_sources": [
+        "https://toast.app/r/lev-kitchen-pittsburgh-5804-penn-avenue/order",
+        "https://www.axios.com/local/pittsburgh/2026/11/24/pittsburgh-restaurant-openings-closings-2026",
+        "https://www.levkitchen.com/",
+        "https://order.toasttab.com/online/lev-kitchen",
+        "https://www.discovertheburgh.com/lev-kitchen-review/",
+        "https://www.cornellsun.com/article/2022/02/lev-kitchen-brings-holistically-sustainable-middle-eastern-food-to-ithaca-commons",
+        "https://www.lawschool.cornell.edu/news/lev-kitchen-opens-with-assistance-from-entrepreneurship-law-clinic/",
+        "https://www.levkitchen.com/the-menu",
+        "https://kelly-strayhorn.org/contact/",
+        "https://kelly-strayhorn.org/events/let-freedom-sing-2027/",
+        "https://www.pittsburghparking.com/Enforcement-and-Metered-Parking/Meter-Policies"
+      ],
+      "search_console": {
+        "request_result": "Indexing refresh deferred. Property request quota reached on December 27.",
+        "next_request_check": "2026-12-28",
+        "next_check": "2026-12-30"
+      }
+    },
+    {
+      "section": "news",
+      "slug": "one-day-walk-to-remember-schenley-plaza-pittsburgh-2026",
+      "url": "https://www.thepittsburghwire.com/news/one-day-walk-to-remember-schenley-plaza-pittsburgh-2026",
+      "status": "update_verified",
+      "content_review": "Dec. 5 schedule and organizer campaign snapshot, family eligibility, oncology clearance, 48 to 72 hour initial contact estimate, home option, referral channels, volunteer projects, Cancer Bridges, UPMC Hillman and PA 211 details.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/one-day-walk-to-remember-schenley-plaza-pittsburgh-2026",
+        "verified_at": "2026-12-27T17:25:52.059031+00:00",
+        "http": 200,
+        "words": 2590,
+        "body_sha256": "a5747e173cb6bd8f678760fd2d04d274cd8cebeb7890ca07b81d609542d1dba9",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-27"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Submitted. Success. Thank you for your submission.",
+        "visible_paragraph_words_chrome": 2590,
+        "overflow_px": 0,
+        "broken_article_fragments": 0
+      },
+      "follow_up_check_from": "2027-01-05",
+      "follow_up": "Check with organizer for a final campaign total, attendance and the next Pittsburgh walk date. Review family application paths and contact details before reuse.",
+      "follow_up_sources": [
+        "https://www.onedaytoremember.org/apply-for-yourself",
+        "https://www.onedaytoremember.org/refer-someone-you-love",
+        "https://www.onedaytoremember.org/contact",
+        "https://www.visitpittsburgh.com/events/one-day-walk-to-remember/",
+        "https://givebutter.com/onedaywalktoremember",
+        "https://www.onedaytoremember.org/apply",
+        "https://www.onedaytoremember.org/odtrevents",
+        "https://www.onedaytoremember.org/our-mission",
+        "https://www.onedaytoremember.org/faq",
+        "https://www.onedaytoremember.org/programs",
+        "https://cancerbridges.org/family-youth-page/",
+        "https://cancerbridges.org/",
+        "https://hillman.upmc.com/patients/community-support/education",
+        "https://hillman.upmc.com/patients/community-support/education/contact-us",
+        "https://www.pa211.org/faqs/",
+        "https://www.onedaytoremember.org/bringjoy",
+        "https://www.onedaytoremember.org/volunteer",
+        "https://www.onedaytoremember.org/for-photographers"
+      ],
+      "search_console": {
+        "request_result": "Indexing refresh deferred. Property request quota reached on December 27.",
+        "next_request_check": "2026-12-28",
+        "next_check": "2026-12-30"
+      }
+    },
+    {
+      "section": "news",
+      "slug": "west-end-bridge-connectors-manchester-riverfront-pittsburgh",
+      "url": "https://www.thepittsburghwire.com/news/west-end-bridge-connectors-manchester-riverfront-pittsburgh",
+      "status": "update_verified",
+      "content_review": "ALCOSAN released October launch and current site trackers list O14 and O41 prep and May 2032 estimates for wastewater sites, including named Riverlife coordination at both sites. No bridge connector opening or groundbreaking claimed. City $1 million July funding for Chateau slope engineering and construction distinct from regional Riverlife $31 million campaign with bridge planning. Friends’ detour starts at N Franklin and Branchport on Metropolitan and remains marked active, while city describes damage Branchport–Columbus. Never tell users to cross the existing bridge by steps, tunnel, rail approaches or at construction sites. Manchester, Saw Mill Run and Station Square are city renderings on EngagePgh. Scope of old 2025 RFP is dated, separated neighborhood design, West End Trolley and Saw Mill Run Trail work. City points to surface improvements along Station Square directional corridor. North Shore waterfront confirms low-grade promenade, restroom hours depend on museum. T trip to Allegheny is free within zone. Tariff and service exceptions from PRT, read direct before dates. Recommended examples are planning exercises, not field inspection.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/west-end-bridge-connectors-manchester-riverfront-pittsburgh",
+        "verified_at": "2026-12-27T17:25:52.065330+00:00",
+        "http": 200,
+        "words": 3442,
+        "body_sha256": "150bda3981f30d2ddadac2b6bfaf73b832f845a2d5c2c7a2bdc12c78600a84b7",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-27"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Submitted. Success. Thank you for your submission.",
+        "visible_paragraph_words_chrome": 3442,
+        "overflow_px": 0,
+        "broken_article_fragments": 0
+      },
+      "follow_up_check_from": "2027-01-04",
+      "follow_up": "Review West End Bridge Connectors and ALCOSAN’s O14 and O41 trackers on January 4, 2027. Check Friends trail alerts again before recommending a trip. If the Chateau closure lifts, remove detour directions and cite the dated reopening bulletin. Check for a design contract, progress report, public review date or utility notice independently. Recheck science center calendar, Riverfront Park event access and PRT service for holiday visitors.",
+      "follow_up_sources": [
+        "https://engage.pittsburghpa.gov/west-end-connectors/riverlife-projects-update-meeting-1117-6pm",
+        "https://engage.pittsburghpa.gov/west-end-connectors",
+        "https://alcosandigscleanwater.com/tunnels/ohio-river-tunnel/o14-site",
+        "https://alcosandigscleanwater.com/tunnels/ohio-river-tunnel/o41-site",
+        "https://alcosandigscleanwater.com/news?topic=closure%2Cnotice",
+        "https://www.alcosan.org/news-and-events/featured-news/news/2026/10/22/alcosan-breaks-ground-on-historic-ohio-river-tunnel-project",
+        "https://riverlifepgh.org/riverlife-raises-31-million-surpassing-goal-for-pittsburghs-riverfronts/",
+        "https://riverlifepgh.org/wp-content/uploads/2025/07/RFP-West-End-Trail.pdf",
+        "https://riverlifepgh.org/west-end-bridge-connector-expansion/",
+        "https://riverlifepgh.org/completing-the-loop-the-west-end-bridge-gap/",
+        "https://riverlifepgh.org/new-renderings-offer-a-glimpse-into-a-possible-future-for-pedestrian-access-to-the-west-end-bridge/",
+        "https://engage.pittsburghpa.gov/state-route-65-feasibility-study",
+        "https://engage.pittsburghpa.gov/west-end-connectors/Saw-Mill-Run-Gateway",
+        "https://engage.pittsburghpa.gov/west-end-trolley-trail-project",
+        "https://riverlifepgh.org/riverfront-guide/north-shore-riverfront-park-trail/",
+        "https://rideprt.org/Services/riding-the-t/",
+        "https://kaminsciencecenter.org/visit/parking/",
+        "https://www.rideprt.org/",
+        "https://friendsoftheriverfront.org/wp-content/uploads/2024/07/2024-Map-and-Guide_web_01-1.pdf",
+        "https://www.pgh-sea.com/index.php?path=park-rf-park",
+        "https://www.pgh-sea.com/index.php?path=art-ns",
+        "https://friendsoftheriverfront.org/accessibility-resource/",
+        "https://kaminsciencecenter.org/visit/hours-and-closures/",
+        "https://www.pittsburghpa.gov/News-articles/Homepage/City-Awarded-2.3-Million-Grants-for-Bloomfields-Liberty-at-Main-Intersection-Improvements-and-Chateau%E2%80%99s-Riverfront-Trail-Stabilization",
+        "https://friendsoftheriverfront.org/trail_alert/temporary-closure-in-chateau/",
+        "https://friendsoftheriverfront.org/friends-of-the-riverfront/three-rivers-heritage-trail/trail-alerts/",
+        "https://friendsoftheriverfront.org/three-rivers-heritage-trail/",
+        "https://friendsoftheriverfront.org/about-us/frequently-asked-questions/",
+        "https://www.pittsburghpa.gov/Resident-Services/311"
+      ],
+      "search_console": {
+        "request_result": "Indexing refresh deferred. Property request quota reached on December 27.",
+        "next_request_check": "2026-12-28",
+        "next_check": "2026-12-30"
+      }
+    }
+  ],
+  "search_submission_receipts": {
+    "date": "2026-12-27",
+    "indexnow": {
+      "http_status": 200,
+      "canonical_urls": [
+        "https://www.thepittsburghwire.com/news/afters-cafe-squirrel-hill-lawrenceville-pittsburgh",
+        "https://www.thepittsburghwire.com/news/lev-kitchen-east-liberty-pittsburgh-menu-hours",
+        "https://www.thepittsburghwire.com/news/one-day-walk-to-remember-schenley-plaza-pittsburgh-2026",
+        "https://www.thepittsburghwire.com/news/west-end-bridge-connectors-manchester-riverfront-pittsburgh"
+      ],
+      "submitted": "2026-12-27T17:25:52.868511+00:00"
+    },
+    "brave": {
+      "directly_accepted_urls": [
+        "https://www.thepittsburghwire.com/news/afters-cafe-squirrel-hill-lawrenceville-pittsburgh",
+        "https://www.thepittsburghwire.com/news/lev-kitchen-east-liberty-pittsburgh-menu-hours",
+        "https://www.thepittsburghwire.com/news/one-day-walk-to-remember-schenley-plaza-pittsburgh-2026",
+        "https://www.thepittsburghwire.com/news/west-end-bridge-connectors-manchester-riverfront-pittsburgh"
+      ],
+      "confirmation": "Success. Thank you for your submission."
+    },
+    "follow_up_batches": [
+      {
+        "date": "2026-12-27",
+        "urls": [
+          "https://www.thepittsburghwire.com/news/afters-cafe-squirrel-hill-lawrenceville-pittsburgh",
+          "https://www.thepittsburghwire.com/news/lev-kitchen-east-liberty-pittsburgh-menu-hours",
+          "https://www.thepittsburghwire.com/news/one-day-walk-to-remember-schenley-plaza-pittsburgh-2026",
+          "https://www.thepittsburghwire.com/news/west-end-bridge-connectors-manchester-riverfront-pittsburgh"
+        ],
+        "indexnow_http_status": 200,
+        "brave_direct_confirmed": true
+      },
+      {
+        "date": "2026-12-27",
+        "urls": [
+          "https://www.thepittsburghwire.com/neighborhoods/north-side/",
+          "https://www.thepittsburghwire.com/neighborhoods/regent-square/",
+          "https://www.thepittsburghwire.com/news/arts-culture/",
+          "https://www.thepittsburghwire.com/news/parks/",
+          "https://www.thepittsburghwire.com/news/pittsburgh-custom-rubber-parts-quote-guide",
+          "https://www.thepittsburghwire.com/news/pittsburgh-pcb-assembly-project-preparation",
+          "https://www.thepittsburghwire.com/news/pittsburgh-soft-goods-product-development-guide",
+          "https://www.thepittsburghwire.com/news/mellon-park-pathway-upgrades-pittsburgh-council-2026",
+          "https://www.thepittsburghwire.com/news/smithfield-street-phase-2-design-downtown-pittsburgh"
+        ],
+        "brave_direct_confirmed": true,
+        "scope": "Nine historical URLs accepted directly by Brave. Prior IndexNow receipts retained."
+      },
+      {
+        "date": "2026-12-27",
+        "urls": [
+          "https://www.thepittsburghwire.com/news/1070-banksville-avenue-rezoning-hearing-november-30-2026",
+          "https://www.thepittsburghwire.com/news/allegheny-county-air-permits-blawnox-fox-chapel-december-2026",
+          "https://www.thepittsburghwire.com/news/allegheny-county-courthouse-holiday-concerts-pittsburgh-2026",
+          "https://www.thepittsburghwire.com/news/allegheny-county-property-reassessment-december-2-2026",
+          "https://www.thepittsburghwire.com/news/california-avenue-bridge-pittsburgh-lane-shift-rehabilitation",
+          "https://www.thepittsburghwire.com/news/campbells-run-road-construction-robinson-collier-closures",
+          "https://www.thepittsburghwire.com/news/carnegie-station-prt-public-meeting-december-1-2026",
+          "https://www.thepittsburghwire.com/news/christmas-day-at-pitt-free-meal-volunteer-2026",
+          "https://www.thepittsburghwire.com/news/crane-avenue-traffic-calming-brashear-high-school",
+          "https://www.thepittsburghwire.com/news/east-liberty-transit-district-phase-three-penn-shady",
+          "https://www.thepittsburghwire.com/news/east-liberty-trid-phase-three-bakery-square-connector-plan",
+          "https://www.thepittsburghwire.com/news/jacks-run-bridge-ross-replacement-detour-november-2026",
+          "https://www.thepittsburghwire.com/news/larimer-avenue-bridge-replacement-2027-pittsburgh-budget",
+          "https://www.thepittsburghwire.com/news/larimer-vacant-land-pittsburgh-land-bank-november-2026",
+          "https://www.thepittsburghwire.com/news/lincoln-avenue-safety-project-atwell-verona",
+          "https://www.thepittsburghwire.com/news/maple-avenue-bridge-perry-south-2027-budget",
+          "https://www.thepittsburghwire.com/news/negley-avenue-safety-project-east-liberty",
+          "https://www.thepittsburghwire.com/news/new-granada-centre-avenue-county-tax-abatement",
+          "https://www.thepittsburghwire.com/news/north-oakland-hybrid-parking-winthrop-filmore",
+          "https://www.thepittsburghwire.com/news/north-park-holiday-laser-show-december-2026",
+          "https://www.thepittsburghwire.com/news/north-park-latodami-christmas-bird-count-december-2026",
+          "https://www.thepittsburghwire.com/news/panhandle-bridge-rehabilitation-pittsburgh-light-rail-2027",
+          "https://www.thepittsburghwire.com/news/penn-hills-2027-budget-hearings-property-tax-november-december-2026",
+          "https://www.thepittsburghwire.com/news/pittsburgh-2026-third-quarter-finances-december-7",
+          "https://www.thepittsburghwire.com/news/pittsburgh-december-2026-artist-application-deadlines",
+          "https://www.thepittsburghwire.com/news/pittsburgh-emergency-solutions-grant-shelter-rehousing-2026",
+          "https://www.thepittsburghwire.com/news/pittsburgh-historic-district-design-guidelines-december-2026",
+          "https://www.thepittsburghwire.com/news/pittsburgh-housing-opportunity-fund-2027-december-meeting",
+          "https://www.thepittsburghwire.com/news/pittsburgh-i279-i579-lane-restrictions-november-30-december-4-2026",
+          "https://www.thepittsburghwire.com/news/pittsburgh-public-schools-future-ready-faison-november-30",
+          "https://www.thepittsburghwire.com/news/pittsburgh-zoning-hearing-strip-district-2801-liberty-december-2026",
+          "https://www.thepittsburghwire.com/news/poketa-road-closure-penn-hills-detour-december-2026",
+          "https://www.thepittsburghwire.com/news/south-negley-avenue-bridge-replacement-pittsburgh",
+          "https://www.thepittsburghwire.com/news/squirrel-hill-north-area-mm-parking-permit-expansion",
+          "https://www.thepittsburghwire.com/news/wabash-tunnel-closure-proposal-prt-board-october-23-2026",
+          "https://www.thepittsburghwire.com/news/west-end-trolley-trail-pittsburgh-utility-delay",
+          "https://www.thepittsburghwire.com/news/west-north-avenue-hybrid-parking-pittsburgh-december-2026"
+        ],
+        "brave_direct_confirmed": true,
+        "scope": "Historical news archive. Each exact URL received the Brave Success and Thank you for your submission confirmation in Chrome. IndexNow previously accepted these URLs. No new publication or modification date for submission."
+      }
+    ]
+  },
+  "direct_brave_remaining": 0
+}

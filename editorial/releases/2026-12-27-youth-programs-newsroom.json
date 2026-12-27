@@ -1,0 +1,245 @@
+{
+  "date": "2026-12-27",
+  "production_commit": "e29ef217472bedcd556d69af97f421bd035b8697",
+  "status": "updated_verified",
+  "quality_check": "Full isolated build: 4908 pages, 223852 local links, 51419 structured-data URLs and 4340 sitemap URLs. No errors. Four historical stub URLs replaced in place with current reader reporting. Retain 2026-11-29 publication dates. All verified in desktop Chrome and via exact production article hashes.",
+  "entries": [
+    {
+      "section": "news",
+      "slug": "allegheny-county-student-i-voted-sticker-contest-2026",
+      "url": "https://www.thepittsburghwire.com/news/allegheny-county-student-i-voted-sticker-contest-2026",
+      "status": "update_verified",
+      "content_review": "Confirmed official contest date and rules, latest published voting data and county help contacts. Chrome showed a live application and matching first-party form URL. No entry or user information was submitted.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/allegheny-county-student-i-voted-sticker-contest-2026",
+        "verified_at": "2026-12-27T17:18:22.724009+00:00",
+        "http": 200,
+        "words": 2873,
+        "body_sha256": "78d78be0b5ac34c9b398d198c0123aaa6a4fbd2099562c8bfdd14ae49377eaca",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-27"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Submitted. Success. Thank you for your submission.",
+        "visible_paragraph_words_chrome": 2873,
+        "overflow_px": 0,
+        "broken_article_fragments": 0
+      },
+      "follow_up_check_from": "2026-12-30",
+      "follow_up": "Verify final form availability on Dec 30. Retire invitation and pending signup prompts on Jan 1 after deadline. Check January county page for the exact dates, all finalists and current voting URL, then early February 2027 for the county-confirmed new winner and public participation. Preserve 2025 numbers separately.",
+      "follow_up_sources": [
+        "https://www.alleghenycounty.us/Government/Elections/I-Voted-Sticker-Contest",
+        "https://helpx.adobe.com/photoshop/desktop/crop-resize-transform/resize-adjust-resolution/image-size-resolution-and-resampling.html",
+        "https://us.openforms.com/Form/6b6c7823-3b67-446b-b1f0-b731ab2ba3f7",
+        "https://content.govdelivery.com/accounts/PAALLEGHENYCO/bulletins/3d0b951",
+        "https://www.alleghenycounty.us/Government/Elections/I-Voted-Sticker-Contest/I-Voted-Sticker-Contest-Past-Winners",
+        "https://www.alleghenycounty.us/Events-Directory/Elections/I-Voted-Sticker-Contest",
+        "https://www.alleghenycounty.us/Government/Elections/Student-Poll-Worker-Program",
+        "https://www.alleghenycounty.us/files/assets/county/v/1/government/elections/documents/student-poll-worker-program-description_spwp.pdf",
+        "https://www.alleghenycounty.us/files/assets/county/v/1/government/elections/documents/student-faqs_spwp.pdf",
+        "https://www.pa.gov/agencies/vote/programs/civic-engagement-award"
+      ],
+      "search_console": {
+        "request_result": "Indexing refresh deferred. Property request quota reached on December 27.",
+        "next_request_check": "2026-12-28",
+        "next_check": "2026-12-30"
+      }
+    },
+    {
+      "section": "news",
+      "slug": "brookline-festival-of-trees-lights-up-december-2026",
+      "url": "https://www.thepittsburghwire.com/news/brookline-festival-of-trees-lights-up-december-2026",
+      "status": "update_verified",
+      "content_review": "Rechecked the city recycling calendar and Brookline Recreation Center address. Matched its phone and the Teen Outreach office against their respective pages. December 3–6 displays are in the past. Emphasize December 26–January 26 collection and volunteer opportunities.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/brookline-festival-of-trees-lights-up-december-2026",
+        "verified_at": "2026-12-27T17:18:22.731998+00:00",
+        "http": 200,
+        "words": 3019,
+        "body_sha256": "429b642176dc9e4af4f5e88b94b94021dfaf4410e6b726844de641cdcd630b64",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-27"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Submitted. Success. Thank you for your submission.",
+        "visible_paragraph_words_chrome": 3019,
+        "overflow_px": 0,
+        "broken_article_fragments": 0
+      },
+      "follow_up_check_from": "2026-12-30",
+      "follow_up": "Look for any 2026 results on church press page and city recycling site for changes. Recheck January 4 program hours and the January 11 community meeting before treating it as confirmed. Archive tree pickup and Tuesday basketball after January 26, art after January 28 and winter Friday program after February 26. Check for a new sponsor call before inviting decorators in 2027.",
+      "follow_up_sources": [
+        "https://www.pittsburghpa.gov/Recreation-Events/CitiParks/Recreation-Centers/Brookline-Recreation-Center",
+        "https://trees.godlovesbrookline.com/press/2026-release/",
+        "https://trees.godlovesbrookline.com/visit/",
+        "https://www.brooklinetogether.org/brookline-lights-up",
+        "https://trees.godlovesbrookline.com/history/",
+        "https://brooklineteenoutreach.org/2026/12/08/bringing-color-and-community-to-brookline-our-mural-is-complete/",
+        "https://brooklineteenoutreach.org/our-services/for-teens/",
+        "https://brooklineteenoutreach.org/contact-us/",
+        "https://brooklineteenoutreach.org/2026/08/13/school-year-kickoff-whats-happening-at-bto-this-fall/",
+        "https://brooklineteenoutreach.org/our-services/community-service/",
+        "https://trees.godlovesbrookline.com/community-service/",
+        "https://www.brooklinetogether.org/volunteer",
+        "https://www.brooklinetogether.org/events",
+        "https://www.brooklinetogether.org/membership",
+        "https://www.pittsburghpa.gov/News-articles/Homepage/Public-Works-to-Open-11-Christmas-Tree-Recycling-Drop-Off-Locations-on-December-26-2026",
+        "https://www.pittsburghpa.gov/Resident-Services/Trash-Recycling/Drop-Off-Info-Additional-Resources/Christmas-Tree-Recycling",
+        "https://trees.godlovesbrookline.com/design-a-tree/",
+        "https://trees.godlovesbrookline.com/"
+      ],
+      "search_console": {
+        "request_result": "Indexing refresh deferred. Property request quota reached on December 27.",
+        "next_request_check": "2026-12-28",
+        "next_check": "2026-12-30"
+      }
+    },
+    {
+      "section": "news",
+      "slug": "carnegie-celebrates-the-season-library-december-2026",
+      "url": "https://www.thepittsburghwire.com/news/carnegie-celebrates-the-season-library-december-2026",
+      "status": "update_verified",
+      "content_review": "Verified two conflicting registration statements in Chrome December 27. Paired the live calendar with each host listing and gallery collection details. Retired past Santa hours and expired holiday directions. Ten a.m. opening matches the family event. January 9 historical program has a separate link and time.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/carnegie-celebrates-the-season-library-december-2026",
+        "verified_at": "2026-12-27T17:18:22.738146+00:00",
+        "http": 200,
+        "words": 2458,
+        "body_sha256": "83d6c40b3b07ac62cea9c1fe970e4626085460bafa441d6a0ab5a4fae2170610",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-27"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Submitted. Success. Thank you for your submission.",
+        "visible_paragraph_words_chrome": 2458,
+        "overflow_px": 0,
+        "broken_article_fragments": 0
+      },
+      "follow_up_check_from": "2027-01-01",
+      "follow_up": "Check Studio schedule for January 2, check January 9 booking page and clarify walk-in language before the program. Revisit January weekday dates on January 10. Remove expired leads and keep the event history for returning visitors.",
+      "follow_up_sources": [
+        "https://carnegiecarnegie.org/event/pongal-tales-kolam-trails-a-pongal-storytime-celebration/",
+        "https://acfree.librarycalendar.com/event/pongal-tales-kolam-trails-pongal-storytime-celebration-9235",
+        "https://acfree.librarycalendar.com/event/hold-carnegie-celebrates-season-4970",
+        "https://carnegiecarnegie.org/event/2nd-saturday-civil-war-series-our-onward-march-the-grand-army-of-the-republic-in-the-progressive-era-with-jonathan-d-neu/",
+        "https://carnegiecarnegie.org/civil-war-room/2nd-saturday-civil-war-series/",
+        "https://carnegiecarnegie.org/civil-war-room/",
+        "https://carnegiecarnegie.org/civil-war-room/the-lincoln-gallery/",
+        "https://carnegiecarnegie.org/event/carnegie-crafters-27/2027-01-02/",
+        "https://carnegiecarnegie.org/event/kitchen-dancing-freeform-movement-for-adults-50-13/2027-01-12/",
+        "https://acfree.librarycalendar.com/event/stay-play-drop-playtime-ages-0-5-9680",
+        "https://carnegiecarnegie.org/about-us/hours-and-holidays/",
+        "https://acfree.librarycalendar.com/events/month"
+      ],
+      "search_console": {
+        "request_result": "Indexing refresh deferred. Property request quota reached on December 27.",
+        "next_request_check": "2026-12-28",
+        "next_check": "2026-12-30"
+      }
+    },
+    {
+      "section": "news",
+      "slug": "mister-rogers-sweater-drive-pittsburgh-november-2026",
+      "url": "https://www.thepittsburghwire.com/news/mister-rogers-sweater-drive-pittsburgh-november-2026",
+      "status": "update_verified",
+      "content_review": "Chrome confirmed the November 30 cutoff, same-day offer and household cap, posted ticket costs and holiday exception. The Tissue Issue confirmed plans to distribute donations in January. Verified current donation pathways.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/mister-rogers-sweater-drive-pittsburgh-november-2026",
+        "verified_at": "2026-12-27T17:18:22.743964+00:00",
+        "http": 200,
+        "words": 2726,
+        "body_sha256": "8c8e6d61f91c0df4181407c88f46edcf974a745548c4774efaf5bc301c86f3db",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-27"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Submitted. Success. Thank you for your submission.",
+        "visible_paragraph_words_chrome": 2726,
+        "overflow_px": 0,
+        "broken_article_fragments": 0
+      },
+      "follow_up_check_from": "2026-12-30",
+      "follow_up": "Recheck December holiday program and countdown ticket rules, package donation cutoff, partner closures and pantry hours. At 3 p.m. Dec 31 remove current collection/admission language. Jan 1 recheck any January collection with a year/date from museum. Confirm planned January Tissue Issue distribution before reporting success. Recheck Jan 3 Rogers exhibit ending and Jan 16 Pigeon show. Update sweater total only with separate 2026 figure from museum.",
+      "follow_up_sources": [
+        "https://www.thetissueissue.org/",
+        "https://pittsburghkids.org/sweaterdrive/",
+        "https://pittsburghkids.org/wp-content/uploads/2026/11/Sweater-Drive-Press-Release-11.2.2026.pdf",
+        "https://misterrogers.org/articles/the-television-house/",
+        "https://pittsburghkids.org/collection/",
+        "https://www.eecm.org/give",
+        "https://www.thomasmertoncenter.org/thrifty",
+        "https://www.nhco.org/food-pantry",
+        "https://www.eecm.org/gethelp",
+        "https://www.pa211.org/winter-resources/",
+        "https://pittsburghkids.org/visit/plan-your-visit/admission-discounts/",
+        "https://pittsburghkids.org/tickets/",
+        "https://pittsburghkids.org/privatecal/month/2027-01/",
+        "https://pittsburghkids.org/privatecal/art-making-in-dec/",
+        "https://pittsburghkids.org/exhibit/the-kindness-gallery/",
+        "https://pittsburghkids.org/privatecal/month/2026-12/",
+        "https://pittsburghkids.org/exhibit/beautifulday/",
+        "https://pittsburghkids.org/exhibit/pigeon-comes-to-pittsburgh/",
+        "https://pittsburghkids.org/visit/plan-your-visit/directions-and-parking/",
+        "https://pittsburghkids.org/visit/plan-your-visit/accessibility/",
+        "https://pittsburghkids.org/visit/plan-your-visit/"
+      ],
+      "search_console": {
+        "request_result": "Indexing refresh deferred. Property request quota reached on December 27.",
+        "next_request_check": "2026-12-28",
+        "next_check": "2026-12-30"
+      }
+    }
+  ],
+  "search_submission_receipts": {
+    "date": "2026-12-27",
+    "indexnow": {
+      "http_status": 200,
+      "canonical_urls": [
+        "https://www.thepittsburghwire.com/news/allegheny-county-student-i-voted-sticker-contest-2026",
+        "https://www.thepittsburghwire.com/news/brookline-festival-of-trees-lights-up-december-2026",
+        "https://www.thepittsburghwire.com/news/carnegie-celebrates-the-season-library-december-2026",
+        "https://www.thepittsburghwire.com/news/mister-rogers-sweater-drive-pittsburgh-november-2026"
+      ],
+      "submitted": "2026-12-27T17:18:23.445268+00:00"
+    },
+    "brave": {
+      "directly_accepted_urls": [
+        "https://www.thepittsburghwire.com/news/allegheny-county-student-i-voted-sticker-contest-2026",
+        "https://www.thepittsburghwire.com/news/brookline-festival-of-trees-lights-up-december-2026",
+        "https://www.thepittsburghwire.com/news/carnegie-celebrates-the-season-library-december-2026",
+        "https://www.thepittsburghwire.com/news/mister-rogers-sweater-drive-pittsburgh-november-2026"
+      ],
+      "confirmation": "Success. Thank you for your submission."
+    },
+    "follow_up_batches": [
+      {
+        "date": "2026-12-27",
+        "urls": [
+          "https://www.thepittsburghwire.com/news/allegheny-county-student-i-voted-sticker-contest-2026",
+          "https://www.thepittsburghwire.com/news/brookline-festival-of-trees-lights-up-december-2026",
+          "https://www.thepittsburghwire.com/news/carnegie-celebrates-the-season-library-december-2026",
+          "https://www.thepittsburghwire.com/news/mister-rogers-sweater-drive-pittsburgh-november-2026"
+        ],
+        "indexnow_http_status": 200,
+        "brave_direct_confirmed": true
+      }
+    ]
+  },
+  "direct_brave_remaining": 49
+}
