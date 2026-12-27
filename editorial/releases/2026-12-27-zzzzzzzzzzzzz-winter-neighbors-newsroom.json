@@ -1,0 +1,675 @@
+{
+  "date": "2026-12-27",
+  "status": "published_verified",
+  "production_commit": "b58c6319428dc32a3bdc1eccbf393e77c16cd9e6",
+  "quality_check": "One new story and five archive updates. Build validated 4922 pages, 224531 local links, 51447 structured data URLs and 4354 sitemap locations. Six body hashes, Chrome reading checks, eligible responses and discovery links, four directory pages verified separately. Direct submissions after correcting the zines guide lastmod and transit link. Discovery receipts share one ten-URL batch. No indexing inference.",
+  "entries": [
+    {
+      "section": "news",
+      "slug": "pittsburgh-mlk-day-of-service-volunteer-january-2027",
+      "url": "https://www.thepittsburghwire.com/news/pittsburgh-mlk-day-of-service-volunteer-january-2027",
+      "status": "published_verified",
+      "production_commit": "bbd6b89853a5eae7a1953ba2bb56724ddcd4acd1",
+      "content_review": "Compared Hunger Free America and Jubilee shift instructions and youth policies. Checked full HARP registration against weekend donation hours. Cross-checked University of Pittsburgh student eligibility, January 11 deadline, school RSVP, seed workshop and separate church and meal addresses. Connected the Hill exhibit and land trust projects.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/pittsburgh-mlk-day-of-service-volunteer-january-2027",
+        "verified_at": "2026-12-27T22:13:23.605733+00:00",
+        "http": 200,
+        "words": 2325,
+        "body_sha256": "721e3a3280b9533c4369c77e5678c40118ae93fc2b09535e65d4ae6218a20109",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-27"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_paragraph_words_chrome": 2325,
+        "horizontal_overflow_px": 0,
+        "missing_fragments": 0,
+        "news_sitemap_occurrences": 1,
+        "main_sitemap_occurrences": 1,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission."
+      },
+      "follow_up_check_from": "2027-01-04",
+      "follow_up": "Verify Jubilee capacity and dates, Mt. Lebanon RSVP and student signup now and January 10. Update after January 11, check HARP closure hours January 15 and retire shifts after each date.",
+      "follow_up_sources": [
+        "https://www.idealist.org/en/volunteer-opportunity/3ef98ee7b6c94e41b546c461e2724c9a-mlk-serve-a-thon-clothing-room-volunteers-jubilee-kitchen-hunger-free-america-pittsburgh",
+        "https://www.idealist.org/en/volunteer-opportunity/10e819fd129c403d8ac37ecdce2579a7-jubilee-kitchen-kitchen-volunteers-mlk-serve-a-thon-hunger-free-america-pittsburgh",
+        "https://jubileekitchen.org/volunteer-2/",
+        "https://jubileekitchen.org/contact/",
+        "https://lifeinpittsburgh.com/volunteerpgh/opportunities/782",
+        "https://lifeinpittsburgh.com/volunteerpgh/opportunities/780",
+        "https://mtlebanon.org/whats-trending/mlk-jr-day-in-mt-lebanon/",
+        "https://www.lebonature.org/new-events/winter-seed-sowing-mlk-day-2026-sj98b",
+        "https://extension.psu.edu/starting-seeds-in-winter",
+        "https://calendar.pitt.edu/event/martin-luther-king-jr-day-of-service",
+        "https://www.shadysidepres.org/event/mlk-day-of-service/",
+        "https://humaneanimalrescue.org/event/family-volunteer-night-mlk-day/",
+        "https://humaneanimalrescue.org/gifts-of-supplies/"
+      ],
+      "source_check": {
+        "date": "2026-12-27",
+        "summary": "Compared Hunger Free America and Jubilee shift instructions and youth policies. Checked full HARP registration against weekend donation hours. Cross-checked University of Pittsburgh student eligibility, January 11 deadline, school RSVP, seed workshop and separate church and meal addresses. Connected the Hill exhibit and land trust projects."
+      },
+      "search_console": {
+        "source": "Google Search Console in Chrome for the www property",
+        "status": "inspection pending",
+        "inspection_result": "Property quota reached before this release.",
+        "next_check": "2026-12-28",
+        "next_request_check": "2026-12-28",
+        "request_result": "No repeat requests after the property limit."
+      }
+    },
+    {
+      "section": "news",
+      "slug": "pittsburgh-water-88-percent-lead-line-replacement-2027",
+      "url": "https://www.thepittsburghwire.com/news/pittsburgh-water-88-percent-lead-line-replacement-2027",
+      "status": "update_verified",
+      "production_commit": "bbd6b89853a5eae7a1953ba2bb56724ddcd4acd1",
+      "content_review": "Checked Pittsburgh Water letters, 88 percent estimate, November count and construction map. Separated utility and private portions, testing, reimbursement timing and affected blocks. Checked meeting notice, December agenda on testing, urgent work and PENNVEST, and minutes status.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/pittsburgh-water-88-percent-lead-line-replacement-2027",
+        "verified_at": "2026-12-27T22:13:23.615895+00:00",
+        "http": 200,
+        "words": 2698,
+        "body_sha256": "35c1c9c7c6822a740942cc294999ae54d03cd0ede7983d4b903cdab7636e644b",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-27"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_paragraph_words_chrome": 2698,
+        "horizontal_overflow_px": 0,
+        "missing_fragments": 0,
+        "news_sitemap_occurrences": 0,
+        "main_sitemap_occurrences": 1,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission."
+      },
+      "follow_up_check_from": "2027-01-04",
+      "follow_up": "Verify January 5 registration and block limits. Check recording January 6 and December board votes after minutes post. Track service letters and schedule.",
+      "follow_up_sources": [
+        "https://www.pgh2o.com/news-events/events-meetings/2027-01-05-neighborhood-lead-service-line-replacement-projects",
+        "https://www.pgh2o.com/news-events/news/newsletter/2026-12-15-ceo-briefing-building-stronger-water-system-our-community",
+        "https://www.pgh2o.com/news-events/news/newsletter/2026-11-24-investment-over-114-million-strengthens-water-sewer-service",
+        "https://www.pgh2o.com/your-water/community-lead-response/questions-about-your-service-line-material-letter",
+        "https://www.pgh2o.com/news-events/news/press-release/2026-01-22-pittsburgh-water-secures-315-million-pennvest-funding",
+        "https://www.pa.gov/agencies/pennvest/pennvest-newsroom/historic-single-round-pennvest-award----559-4-million-investment",
+        "https://www.pgh2o.com/news-events/news/press-release/2026-11-05-pittsburgh-water-advances-system-transformation-28",
+        "https://www.pgh2o.com/your-water/community-lead-response",
+        "https://www.pgh2o.com/your-water/community-lead-response/identify-private-service-line-material",
+        "https://www.pgh2o.com/leadform",
+        "https://www.pgh2o.com/news-events/news/press-release/2026-10-07-pittsburgh-water-enters-final-push-eliminate-residential",
+        "https://www.pgh2o.com/news-events/news/newsletter/2026-11-20-icymi-mayors-civic-leadership-academy-visits-pittsburgh",
+        "https://www.pgh2o.com/sites/default/files/2026-12/AGENDA_12_18_2026.pdf",
+        "https://www.pgh2o.com/about-us/board-board-meetings/board-minutes-agendas",
+        "https://www.pgh2o.com/projects-maintenance/search-all-projects/neighborhood-lead-line-replacement-projects",
+        "https://www.pgh2o.com/construction-maintenance/lead-line-replacement-programs",
+        "https://www.pgh2o.com/residential-commercial-customers/customer-assistance-programs/lead-service-line-replacement",
+        "https://www.pgh2o.com/projects-maintenance/service-outages",
+        "https://www.pgh2o.com/report-an-issue",
+        "https://www.pgh2o.com/residential-commercial-customers/account-billing-info/update-contact-information",
+        "https://www.pgh2o.com/your-water/community-lead-response/flushing-reduce-lead",
+        "https://www.epa.gov/ground-water-and-drinking-water/basic-information-about-lead-drinking-water",
+        "https://www.pgh2o.com/construction-maintenance/restoration"
+      ],
+      "source_check": {
+        "date": "2026-12-27",
+        "summary": "Checked Pittsburgh Water letters, 88 percent estimate, November count and construction map. Separated utility and private portions, testing, reimbursement timing and affected blocks. Checked meeting notice, December agenda on testing, urgent work and PENNVEST, and minutes status."
+      },
+      "gsc_before_update": {
+        "source": "Google Search Console direct Chrome, Web, 28 days 11/28–12/25 against 10/31–11/27. Exact page comparison.",
+        "current_vs_previous_clicks": [
+          0,
+          1
+        ],
+        "current_vs_previous_impressions": [
+          61,
+          54
+        ]
+      }
+    },
+    {
+      "section": "news",
+      "slug": "pittsburgh-airport-28x-bus-new-terminal",
+      "url": "https://www.thepittsburghwire.com/news/pittsburgh-airport-28x-bus-new-terminal",
+      "status": "update_verified",
+      "production_commit": "bbd6b89853a5eae7a1953ba2bb56724ddcd4acd1",
+      "content_review": "Compared airport and PRT terminal signage and door numbers with each active schedule. Read holiday versus weekday first airport arrivals and last departures. Checked ticketing, access, missed flights and the separate August 2027 proposal.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/pittsburgh-airport-28x-bus-new-terminal",
+        "verified_at": "2026-12-27T22:13:23.625087+00:00",
+        "http": 200,
+        "words": 2796,
+        "body_sha256": "69a2b5efed11b1cd892bed10665420d2a43def4fa21f8d21f4b77c94c2effcb4",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-27"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_paragraph_words_chrome": 2796,
+        "horizontal_overflow_px": 0,
+        "missing_fragments": 0,
+        "news_sitemap_occurrences": 0,
+        "main_sitemap_occurrences": 1,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission."
+      },
+      "follow_up_check_from": "2026-12-30",
+      "follow_up": "Check holiday 28X detours, holiday timetable and any extra service. Update January 2 after the holiday. Follow route-level details for the 2027 redesign.",
+      "follow_up_sources": [
+        "https://www.rideprt.org/globalassets/active-schedules/28x.pdf",
+        "https://www.rideprt.org/service-alerts-and-updates/holiday-schedules/",
+        "https://www.rideprt.org/detours",
+        "https://flypittsburgh.com/pittsburgh-international-airport/contact-us/pit-faqs/",
+        "https://www.rideprt.org/schedule-finder",
+        "https://www.rideprt.org/services/airport-service/",
+        "https://truetime.rideprt.org/",
+        "https://flypittsburgh.com/pittsburgh-international-airport/ground-transport/",
+        "https://archive.rideprt.org/siteassets/inside-the-pa/media-center/press-releases/2025/11172025airportflyer.pdf",
+        "https://www.rideprt.org/fares-and-payment",
+        "https://rideprt.org/fares-and-payment/ready2ride/ready2ride-user-guide/",
+        "https://rideprt.org/fares-and-payment/ready2ride/ready2ride-faqs/",
+        "https://flypittsburgh.com/pittsburgh-international-airport/accessibility/",
+        "https://engage.rideprt.org/buslineredesign",
+        "https://engage.rideprt.org/buslineredesign/BLR-route-28X"
+      ],
+      "source_check": {
+        "date": "2026-12-27",
+        "summary": "Compared airport and PRT terminal signage and door numbers with each active schedule. Read holiday versus weekday first airport arrivals and last departures. Checked ticketing, access, missed flights and the separate August 2027 proposal."
+      },
+      "gsc_before_update": {
+        "source": "Google Search Console direct Chrome, Web, 28 days 11/28–12/25 against 10/31–11/27. Exact page comparison.",
+        "current_vs_previous_clicks": [
+          3,
+          0
+        ],
+        "current_vs_previous_impressions": [
+          394,
+          0
+        ]
+      }
+    },
+    {
+      "section": "guides",
+      "slug": "read-pittsburgh-zines-issues-voices-access",
+      "url": "https://www.thepittsburghwire.com/guides/read-pittsburgh-zines-issues-voices-access/",
+      "status": "update_verified",
+      "production_commit": "b58c6319428dc32a3bdc1eccbf393e77c16cd9e6",
+      "content_review": "Verified free holiday access and January handoff, permanent holdings versus rotating collections, borrowing, donations and local artists. Removed dead expo links, explained how to confirm with venue, reviewed printed and digital examples and a practical project.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/guides/read-pittsburgh-zines-issues-voices-access/",
+        "verified_at": "2026-12-27T22:13:23.633480+00:00",
+        "http": 200,
+        "words": 3236,
+        "body_sha256": "25ffded1640727a7d56ff18a3c34c57f0fb6dc4cdfa7d33b49bfd3fc91d373c0",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-27"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_paragraph_words_chrome": 3223,
+        "horizontal_overflow_px": 0,
+        "missing_fragments": 0,
+        "news_sitemap_occurrences": 0,
+        "main_sitemap_occurrences": 1,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission."
+      },
+      "follow_up_check_from": "2026-12-30",
+      "follow_up": "Retire holiday MuseumLab hours after December 31. Check Pitt hours and CLP branch location January 4, new Penn Hills sessions and March expo organizer status.",
+      "follow_up_sources": [
+        "https://museumlab.org/visit/",
+        "https://www.publicsource.org/cmu-students-east-liberty-zines/",
+        "https://www.publicsource.org/open-call-for-pittsburgh-zines/",
+        "https://carnegielibrary.libguides.com/civicclp/zines",
+        "https://aclalibraries.org/carnegie-library-of-pittsburgh/",
+        "https://library.pitt.edu/information-non-pitt-visitors",
+        "https://library.pitt.edu/frick-fine-arts-library",
+        "https://pitt.libguides.com/artistsbooks/zinelibrary",
+        "https://pennhillslibrary.org/zine-collection/",
+        "https://pennhillslibrary.org/location/visit/",
+        "https://pennhills.librarycalendar.com/event/zine-workshop-20937",
+        "https://pennhills.librarycalendar.com/events/month",
+        "https://www.publicsource.org/pittsburgh-oakland-zine/",
+        "https://www.publicsource.org/pittsburgh-north-side-zine/",
+        "https://www.design.cmu.edu/news/word-neighborhood-mission-and-47-zines",
+        "https://www.heinzhistorycenter.org/visit/heinz-history-center/",
+        "https://art.cmu.edu/news/school/pittsburgh-indie-expo-2026/",
+        "https://www.pghzinefair.com/"
+      ],
+      "source_check": {
+        "date": "2026-12-27",
+        "summary": "Verified free holiday access and January handoff, permanent holdings versus rotating collections, borrowing, donations and local artists. Removed dead expo links, explained how to confirm with venue, reviewed printed and digital examples and a practical project."
+      },
+      "gsc_before_update": {
+        "status": "No matching row in guide comparison. Absence does not establish indexing status."
+      }
+    },
+    {
+      "section": "news",
+      "slug": "negley-avenue-safety-project-east-liberty",
+      "url": "https://www.thepittsburghwire.com/news/negley-avenue-safety-project-east-liberty",
+      "status": "update_verified",
+      "production_commit": "bbd6b89853a5eae7a1953ba2bb56724ddcd4acd1",
+      "content_review": "Read council resolution 2026-0043 and matched both federal construction lines to the published authorization. Checked December 27 DOMI status, the PRT timetable for route 87 at Penn in both directions and 311. The city still lists the recording as forthcoming. Prior meeting details retained with attribution. No construction start announced on the project page.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/negley-avenue-safety-project-east-liberty",
+        "verified_at": "2026-12-27T22:13:23.640039+00:00",
+        "http": 200,
+        "words": 2651,
+        "body_sha256": "5bd3fa35280aa4a8afe5d0f3af21d2467d3e438e128adf4b18443780c4fd6f90",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-27"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_paragraph_words_chrome": 2694,
+        "horizontal_overflow_px": 0,
+        "missing_fragments": 0,
+        "news_sitemap_occurrences": 0,
+        "main_sitemap_occurrences": 1,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission.",
+        "document_access": "Current project page and city funding file readable. City presentation attachment could not be reopened. November slide findings retained with attribution to prior coverage."
+      },
+      "follow_up_check_from": "2027-01-07",
+      "follow_up": "Check the city project page for the recording, revised street design, any PennDOT procurement or dated stop notice. Recheck PRT 87 schedule if detours change.",
+      "follow_up_sources": [
+        "https://pittsburgh.legistar.com/LegislationDetail.aspx?G=B84377D7-CD7F-434A-A5AB-A7BCD775D91D&GUID=4A264E2F-B72E-4B8E-9137-2AEA04E3C952&ID=7807447&Options=&Search=",
+        "https://www.rideprt.org/globalassets/active-schedules/oct-2026/88_EFF_10.18.26.pdf#page=2",
+        "https://www.rideprt.org/detours/",
+        "https://engage.pittsburghpa.gov/negley-avenue-implementation-project-friendship-ave-rural-st",
+        "https://engage.pittsburghpa.gov/download_file/26717/2598",
+        "https://engage.pittsburghpa.gov/download_file/26636/2598",
+        "https://engage.pittsburghpa.gov/download_file/26718/2598",
+        "https://www.pittsburghpa.gov/Resident-Services/311"
+      ],
+      "source_check": {
+        "date": "2026-12-27",
+        "summary": "Read council resolution 2026-0043 and matched both federal construction lines to the published authorization. Checked December 27 DOMI status, the PRT timetable for route 87 at Penn in both directions and 311. The city still lists the recording as forthcoming. Prior meeting details retained with attribution. No construction start announced on the project page."
+      },
+      "gsc_before_update": {
+        "source": "Google Search Console direct Chrome, Web, 28 days 11/28–12/25 against 10/31–11/27. Exact page comparison.",
+        "current_vs_previous_clicks": [
+          3,
+          0
+        ],
+        "current_vs_previous_impressions": [
+          27,
+          0
+        ]
+      }
+    },
+    {
+      "section": "guides",
+      "slug": "pittsburgh-snow-plow-map",
+      "url": "https://www.thepittsburghwire.com/guides/pittsburgh-snow-plow-map/",
+      "status": "update_verified",
+      "production_commit": "b58c6319428dc32a3bdc1eccbf393e77c16cd9e6",
+      "content_review": "Confirmed current city map options, three delayed coverage areas, street responsibility, route markings and 311 holiday notices. Checked DPW hearing calendar and the 2027 operating book on routing, trucks and salt records, separate sidewalk and state services. Aligned the Transit directory link with the slash canonical.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/guides/pittsburgh-snow-plow-map/",
+        "verified_at": "2026-12-27T22:13:23.646012+00:00",
+        "http": 200,
+        "words": 2820,
+        "body_sha256": "a7edd1dcf468764f9cb33a1a596d7842b4d112ada55c21f11db7a7d32bf0439e",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-27"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_paragraph_words_chrome": 2820,
+        "horizontal_overflow_px": 0,
+        "missing_fragments": 0,
+        "news_sitemap_occurrences": 0,
+        "main_sitemap_occurrences": 1,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission.",
+        "alternate_form": {
+          "http": 200,
+          "canonical": "https://www.thepittsburghwire.com/guides/pittsburgh-snow-plow-map/",
+          "identical_rendered_article": true,
+          "url": "https://www.thepittsburghwire.com/guides/pittsburgh-snow-plow-map"
+        },
+        "source_path": "scripts/publish-resident-help.py"
+      },
+      "follow_up_check_from": "2026-12-29",
+      "follow_up": "Recheck street maps, map delay warnings, holiday and meter service December 29, January 1 staffing and January 2 changes, then remove expired examples January 3.",
+      "follow_up_sources": [
+        "https://cloud.samsara.com/o/75990/live_share/coverage_map/hSVWTUC0yY8by59K9vXK?duration=43200&bounds=40.334528%2C-80.304903%2C40.560004%2C-79.645723&z=12",
+        "https://pittsburghpa.maps.arcgis.com/apps/dashboards/0dcad55f65b14d38b6e0bcf4804fcd1c",
+        "https://www.pittsburghpa.gov/Resident-Services/Snow-Removal/Snow-Response-Updates",
+        "https://www.pittsburghpa.gov/News-articles/Homepage/PNC-Foundation-Contributes-2-Million-for-New-Snow-Removal-Equipment-to-City-of-Pittsburgh",
+        "https://www.pittsburghpa.gov/files/assets/city/v/2/clerk/documents/2027-council-budget-hearings_version-4.pdf",
+        "https://www.pittsburghpa.gov/files/assets/city/v/1/omb/documents/operating-budgets/2027-operating-budget.pdf#page=198",
+        "https://www.pittsburghpa.gov/files/assets/city/v/1/omb/documents/operating-budgets/2027-operating-budget.pdf#page=79",
+        "https://www.wpxi.com/news/local/pittsburgh-overhauls-plow-routes-promises-improvement-over-last-winter/5EEP3MVIBRHHTILKOPW2JD2OJE/",
+        "https://www.pittsburghpa.gov/Resident-Services/Snow-Removal/Snow-Ice",
+        "https://www.pittsburghpa.gov/Resident-Services/311/Contacting-311",
+        "https://www.pittsburghpa.gov/Resident-Services/311",
+        "https://www.alleghenycounty.us/Projects-and-Initiatives/Public-Works/Who-Plows-My-Road",
+        "https://www.alleghenycounty.us/Projects-and-Initiatives/Public-Works/Roads",
+        "https://www.511pa.com/",
+        "https://www.pa.gov/agencies/penndot/traveling-in-pa/winter/wheres-my-plow",
+        "https://www.pa.gov/agencies/penndot/traveling-in-pa/winter/winter-event-vehicle-restrictions",
+        "https://www.pittsburghpa.gov/News-articles/Homepage/City-Closures-for-Christmas-Day-and-New-Years-Day-Holidays",
+        "https://www.pittsburghpa.gov/files/assets/city/v/1/dpw/documents/10-removal-snow-ice-1.pdf",
+        "https://www.pittsburghpa.gov/Resident-Services/Community-Programming/Snow-Angels",
+        "https://rideprt.org/detours/",
+        "https://truetime.rideprt.org/bustime/home.jsp"
+      ],
+      "source_check": {
+        "date": "2026-12-27",
+        "summary": "Confirmed current city map options, three delayed coverage areas, street responsibility, route markings and 311 holiday notices. Checked DPW hearing calendar and the 2027 operating book on routing, trucks and salt records, separate sidewalk and state services. Aligned the Transit directory link with the slash canonical."
+      },
+      "search_console": {
+        "previous_observation": {
+          "status": "inspection pending",
+          "next_check": "2026-12-02",
+          "public_query": "Pittsburgh snow plow map who plows my road",
+          "measurement": "Check canonical discovery and record exact-URL Search Console Web clicks and impressions. Record the visible local and official results for the public query, with location and personalization settings. Repeat after 28 days using matching settings and windows."
+        },
+        "status": "indexed",
+        "inspection_result": "URL is on Google. Page is indexed.",
+        "checked_at": "2026-12-27",
+        "source": "Google Search Console URL Inspection in Chrome, www URL-prefix property. Exact inspected URL verified before reading page indexing.",
+        "next_check": "2027-01-10"
+      },
+      "gsc_before_update": {
+        "source": "Google Search Console direct Chrome, Web, 28 days 11/28–12/25 against 10/31–11/27. Exact page comparison.",
+        "current_vs_previous_clicks": [
+          0,
+          0
+        ],
+        "current_vs_previous_impressions": [
+          216,
+          0
+        ],
+        "without_slash": {
+          "clicks": 1,
+          "impressions": 26,
+          "average_position": 6.2
+        }
+      }
+    }
+  ],
+  "preflight": {
+    "repeatable_search_benchmarks": {
+      "measurement": "Exact queries in Chrome with pws=0, visible Web headings, IP location and URL versus leading sources. Observe rank independently from submissions. Use direct GSC for clicks and impressions.",
+      "entries": [
+        {
+          "section": "news",
+          "slug": "pittsburgh-mlk-day-of-service-volunteer-january-2027",
+          "query": "Pittsburgh MLK Day service volunteer Jubilee Kitchen January 2027",
+          "baseline": {
+            "checked_at": "2026-12-27",
+            "footer_location": "Zelienople, Pennsylvania",
+            "source": "Chrome Google Web pws=0, results not personalized. Position among visible linked web headings. Release-day result may reflect an earlier version.",
+            "wire_article_on_first_page": false,
+            "wire_web_result_position": null,
+            "leading_relevant_sites": [
+              "lifeinpittsburgh.com",
+              "www.idealist.org",
+              "lifeinpittsburgh.com",
+              "www.idealist.org"
+            ],
+            "linked_web_headings_checked": 9
+          },
+          "next_check": "2027-01-03",
+          "capture": "Check unchanged query and exact article on Google Web in Chrome, record footer, normal result position, competing outlets and GSC URL metrics separately."
+        },
+        {
+          "section": "news",
+          "slug": "pittsburgh-water-88-percent-lead-line-replacement-2027",
+          "query": "Pittsburgh Water Shadyside lead service line January 5 meeting",
+          "baseline": {
+            "checked_at": "2026-12-27",
+            "footer_location": "Zelienople, Pennsylvania",
+            "source": "Chrome Google Web pws=0, results not personalized. Position among visible linked web headings. Release-day result may reflect an earlier version.",
+            "wire_article_on_first_page": false,
+            "wire_web_result_position": null,
+            "leading_relevant_sites": [
+              "www.pgh2o.com",
+              "www.instagram.com",
+              "x.com",
+              "www.facebook.com"
+            ],
+            "linked_web_headings_checked": 9
+          },
+          "next_check": "2027-01-03",
+          "capture": "Check unchanged query and exact article on Google Web in Chrome, record footer, normal result position, competing outlets and GSC URL metrics separately."
+        },
+        {
+          "section": "news",
+          "slug": "pittsburgh-airport-28x-bus-new-terminal",
+          "query": "Pittsburgh airport 28X first bus holiday time",
+          "baseline": {
+            "checked_at": "2026-12-27",
+            "footer_location": "Zelienople, Pennsylvania",
+            "source": "Chrome Google Web pws=0, results not personalized. Position among visible linked web headings. Release-day result may reflect an earlier version.",
+            "wire_article_on_first_page": false,
+            "wire_web_result_position": null,
+            "leading_relevant_sites": [
+              "www.rideprt.org",
+              "deeparrival.com",
+              "urbaneel.com",
+              "www.rideprt.org"
+            ],
+            "linked_web_headings_checked": 8
+          },
+          "next_check": "2027-01-03",
+          "capture": "Check unchanged query and exact article on Google Web in Chrome, record footer, normal result position, competing outlets and GSC URL metrics separately."
+        },
+        {
+          "section": "guides",
+          "slug": "read-pittsburgh-zines-issues-voices-access",
+          "query": "where can I borrow zines in Pittsburgh library",
+          "baseline": {
+            "checked_at": "2026-12-27",
+            "footer_location": "Zelienople, Pennsylvania",
+            "source": "Chrome Google Web pws=0, results not personalized. Position among visible linked web headings. Release-day result may reflect an earlier version.",
+            "wire_article_on_first_page": false,
+            "wire_web_result_position": null,
+            "leading_relevant_sites": [
+              "carnegielibrary.org",
+              "carnegielibrary.libguides.com",
+              "pitt.libguides.com",
+              "carnegielibrary.org"
+            ],
+            "linked_web_headings_checked": 9
+          },
+          "next_check": "2027-01-03",
+          "capture": "Check unchanged query and exact article on Google Web in Chrome, record footer, normal result position, competing outlets and GSC URL metrics separately."
+        },
+        {
+          "section": "news",
+          "slug": "negley-avenue-safety-project-east-liberty",
+          "query": "Negley Avenue East Liberty safety project Penn Avenue signal",
+          "baseline": {
+            "checked_at": "2026-12-27",
+            "footer_location": "Zelienople, Pennsylvania",
+            "source": "Chrome Google Web pws=0, results not personalized. Position among visible linked web headings. Release-day result may reflect an earlier version.",
+            "wire_article_on_first_page": true,
+            "wire_web_result_position": 1,
+            "leading_relevant_sites": [
+              "www.thepittsburghwire.com",
+              "engage.pittsburghpa.gov",
+              "engage.pittsburghpa.gov",
+              "www.facebook.com"
+            ],
+            "linked_web_headings_checked": 9
+          },
+          "next_check": "2027-01-03",
+          "capture": "Check unchanged query and exact article on Google Web in Chrome, record footer, normal result position, competing outlets and GSC URL metrics separately."
+        },
+        {
+          "section": "guides",
+          "slug": "pittsburgh-snow-plow-map",
+          "query": "Pittsburgh snow plow map how to check if my street was plowed",
+          "baseline": {
+            "checked_at": "2026-12-27",
+            "footer_location": "Zelienople, Pennsylvania",
+            "source": "Chrome Google Web pws=0, results not personalized. Position among visible linked web headings. Release-day result may reflect an earlier version.",
+            "wire_article_on_first_page": true,
+            "wire_web_result_position": 6,
+            "leading_relevant_sites": [
+              "www.pittsburghpa.gov",
+              "www.pa.gov",
+              "www.pittsburghpa.gov",
+              "bikepgh.org"
+            ],
+            "linked_web_headings_checked": 9
+          },
+          "next_check": "2027-01-03",
+          "capture": "Check unchanged query and exact article on Google Web in Chrome, record footer, normal result position, competing outlets and GSC URL metrics separately."
+        }
+      ]
+    }
+  },
+  "search_submission_receipts": {
+    "date": "2026-12-27",
+    "indexnow": {
+      "http_status": 200,
+      "canonical_urls": [
+        "https://www.thepittsburghwire.com/news/pittsburgh-mlk-day-of-service-volunteer-january-2027",
+        "https://www.thepittsburghwire.com/news/pittsburgh-water-88-percent-lead-line-replacement-2027",
+        "https://www.thepittsburghwire.com/news/pittsburgh-airport-28x-bus-new-terminal",
+        "https://www.thepittsburghwire.com/guides/read-pittsburgh-zines-issues-voices-access/",
+        "https://www.thepittsburghwire.com/news/negley-avenue-safety-project-east-liberty",
+        "https://www.thepittsburghwire.com/guides/pittsburgh-snow-plow-map/"
+      ],
+      "receipts": [
+        {
+          "urls": [
+            "https://www.thepittsburghwire.com/news/pittsburgh-mlk-day-of-service-volunteer-january-2027",
+            "https://www.thepittsburghwire.com/news/pittsburgh-water-88-percent-lead-line-replacement-2027",
+            "https://www.thepittsburghwire.com/news/pittsburgh-airport-28x-bus-new-terminal",
+            "https://www.thepittsburghwire.com/guides/read-pittsburgh-zines-issues-voices-access/",
+            "https://www.thepittsburghwire.com/news/negley-avenue-safety-project-east-liberty",
+            "https://www.thepittsburghwire.com/guides/pittsburgh-snow-plow-map/",
+            "https://www.thepittsburghwire.com/",
+            "https://www.thepittsburghwire.com/news/",
+            "https://www.thepittsburghwire.com/news/neighborhoods/",
+            "https://www.thepittsburghwire.com/news/transit/"
+          ],
+          "submitted": "2026-12-27T22:13:24.358857+00:00",
+          "key_checked": true,
+          "http": 200,
+          "response": ""
+        }
+      ]
+    },
+    "brave": {
+      "directly_accepted_urls": [
+        "https://www.thepittsburghwire.com/news/pittsburgh-mlk-day-of-service-volunteer-january-2027",
+        "https://www.thepittsburghwire.com/news/pittsburgh-water-88-percent-lead-line-replacement-2027",
+        "https://www.thepittsburghwire.com/news/pittsburgh-airport-28x-bus-new-terminal",
+        "https://www.thepittsburghwire.com/guides/read-pittsburgh-zines-issues-voices-access/",
+        "https://www.thepittsburghwire.com/news/negley-avenue-safety-project-east-liberty",
+        "https://www.thepittsburghwire.com/guides/pittsburgh-snow-plow-map/"
+      ],
+      "confirmation": "Success. Thank you for your submission."
+    },
+    "follow_up_batches": [
+      {
+        "date": "2026-12-27",
+        "urls": [
+          "https://www.thepittsburghwire.com/news/pittsburgh-mlk-day-of-service-volunteer-january-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-water-88-percent-lead-line-replacement-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-airport-28x-bus-new-terminal",
+          "https://www.thepittsburghwire.com/guides/read-pittsburgh-zines-issues-voices-access/",
+          "https://www.thepittsburghwire.com/news/negley-avenue-safety-project-east-liberty",
+          "https://www.thepittsburghwire.com/guides/pittsburgh-snow-plow-map/"
+        ],
+        "indexnow_http_status": 200,
+        "brave_direct_confirmed": true
+      }
+    ]
+  },
+  "direct_brave_remaining": 0,
+  "related_commits": [
+    "bbd6b89853a5eae7a1953ba2bb56724ddcd4acd1",
+    "b58c6319428dc32a3bdc1eccbf393e77c16cd9e6"
+  ],
+  "updated_navigation": {
+    "verification": [
+      {
+        "url": "https://www.thepittsburghwire.com/",
+        "contains": "https://www.thepittsburghwire.com/news/pittsburgh-mlk-day-of-service-volunteer-january-2027",
+        "http": 200,
+        "checked": "2026-12-27T22:13:23.130433+00:00",
+        "canonical": true
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/news/",
+        "contains": "https://www.thepittsburghwire.com/news/pittsburgh-mlk-day-of-service-volunteer-january-2027",
+        "http": 200,
+        "checked": "2026-12-27T22:13:23.302989+00:00",
+        "canonical": true
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/news/neighborhoods/",
+        "contains": "https://www.thepittsburghwire.com/news/pittsburgh-mlk-day-of-service-volunteer-january-2027",
+        "http": 200,
+        "checked": "2026-12-27T22:13:23.468721+00:00",
+        "canonical": true
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/news/transit/",
+        "contains": "https://www.thepittsburghwire.com/guides/pittsburgh-snow-plow-map/",
+        "http": 200,
+        "checked": "2026-12-27T22:13:23.595147+00:00",
+        "canonical": true
+      }
+    ],
+    "indexnow_http": 200,
+    "brave_direct_confirmed": true,
+    "submission_utc": "2026-12-27T22:13:24.358857+00:00",
+    "scope": "Four supporting discovery surfaces distinct from the six story URLs. Combined receipt in search_submission_receipts.indexnow.receipts[0]."
+  },
+  "gsc_guide_comparison": {
+    "property": "https://www.thepittsburghwire.com/",
+    "report": "Google Search Console Web in Chrome, page contains /guides/, 194 rows including variations. December 27 release follows both windows.",
+    "previous": [
+      "2026-10-31",
+      "2026-11-27",
+      4,
+      1440,
+      9.2
+    ],
+    "current": [
+      "2026-11-28",
+      "2026-12-25",
+      30,
+      6357,
+      11.4
+    ],
+    "columns": [
+      "start",
+      "end",
+      "clicks",
+      "impressions",
+      "displayed_position"
+    ],
+    "impressions_with_zero_clicks": {
+      "airport_parking": 1544,
+      "Phipps": 257,
+      "snow_map_slash": 216,
+      "airport_lost_found": 194
+    },
+    "next_comparison": "2027-01-26"
+  }
+}
