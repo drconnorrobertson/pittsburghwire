@@ -1,0 +1,211 @@
+{
+  "date": "2026-12-27",
+  "production_commit": "a3ff6c676030ff89f51ba4f4bf52e7ce7b3bfbb3",
+  "status": "published_verified",
+  "quality_check": "4,905 pages, 223,688 local links, 51,412 structured-data URLs, 4,337 sitemap URLs and 0 errors. Article-only counts exclude related stories and site chrome.",
+  "indexnow_http_status": 200,
+  "brave_direct_receipts": 2,
+  "direct_outstanding": [],
+  "entries": [
+    {
+      "slug": "free-pittsburgh-teen-museum-events-wintertide-kamin-2027",
+      "section": "news",
+      "status": "published_verified",
+      "follow_up_check_from": "2026-12-28",
+      "follow_up": "Check Oakland Dec 29 lounge reservation instructions, waitlist or closure. On January 7 check Kamin registration for February 11, April 15 and May 27. Recheck accommodation dates January 28, April 1 and May 13.",
+      "follow_up_sources": [
+        "https://carnegiemnh.org/event/wintertide-teen-lounge/",
+        "https://kaminsciencecenter.org/events/teen-nights/",
+        "https://carnegiemnh.org/event/wintertide-2026-2026-12-29/",
+        "https://carnegiemnh.org/visitor-information/",
+        "https://carnegiemnh.org/visitor-policies/",
+        "https://kaminsciencecenter.org/exhibits/sports360/",
+        "https://kaminsciencecenter.org/visit/accessibility/",
+        "https://kaminsciencecenter.org/visit/parking/",
+        "https://www.rideprt.org/Services/riding-the-t/",
+        "https://carnegiemuseums.org/membership/free-teen-membership/"
+      ]
+    },
+    {
+      "slug": "larimer-housing-initiative-pittsburgh-2026",
+      "status": "update_verified",
+      "pull_requests": [
+        142,
+        143,
+        144
+      ],
+      "follow_up": "Verify property-level Mayflower prices, applications, buyer requirements and actual handoffs. Check December 10 URA actions separately from seven-team 212 parcel proposal and review January 21 board materials when posted.",
+      "follow_up_check_from": "2027-01-04",
+      "follow_up_sources": [
+        "https://www.eastliberty.org/news-mayflower-street-affordable-homeownership-program-brings-26-new-homes-to-larimer/",
+        "https://www.eastliberty.org/where-to-live/houses-for-sale/",
+        "https://www.pittsburghpa.gov/News-articles/Homepage/Mayor-O%E2%80%99Connor-and-URA-Advance-Work-to-Build-Housing-on-212-Vacant-Lots-in-Larimer",
+        "https://www.ura.org/media/W1siZiIsIjIwMjYvMTIvMDkvM2Z0bHc1dDgyel9ERUNFTUJFUl8yMDI2X1VSQV9SRUdVTEFSX0JPQVJEX01FRVRJTkdfQUdFTkRBX0ZJTkFMX3YyLnBkZiJdXQ/DECEMBER%202026%2B%20URA%20REGULAR%20BOARD%20MEETING%20AGENDA%20-FINAL-v2.pdf",
+        "https://www.ura.org/pages/board-meeting-notices-agendas-and-minutes",
+        "https://www.ura.org/proposals/larimer-scattered-sites",
+        "https://www.pittsburghpa.gov/News-articles?dlv_OC+CL+City+News+Listing=%28dd_OC+News+Categories%3DAnnouncements%29",
+        "https://www.ura.org/media/W1siZiIsIjIwMjYvMTAvMDYvOTdraWJ1cDRtal9PQ1RPQkVSXzIwMjZfVVJBX1JFR1VMQVJfQk9BUkRfTUVFVElOR19BR0VOREFfRklOQUwucGRmIl1d/OCTOBER%202026%20URA%20REGULAR%20BOARD%20MEETING%20AGENDA%20-FINAL.pdf",
+        "https://www.ura.org/media/W1siZiIsIjIwMjYvMTEvMTMvOGcwc2I0cjE4eV9PQ1RPQkVSXzIwMjZfVVJBX1JFR1VMQVJfQk9BUkRfTUVFVElOR19NSU5VVEVTX19GSU5BTC5wZGYiXV0/OCTOBER_2026_URA_REGULAR_BOARD_MEETING_MINUTES_-FINAL.pdf"
+      ]
+    }
+  ],
+  "pages": [
+    {
+      "canonical_url": "https://www.thepittsburghwire.com/news/free-pittsburgh-teen-museum-events-wintertide-kamin-2027",
+      "status": "published_verified",
+      "visible_content_words": 2499,
+      "built_article_sha256": "c91eb699172d27fb17451b0dcc7d0f554b95a87a67c31793829f2ef7ac03108b",
+      "content_region": "",
+      "verified_date": "2026-12-27",
+      "production_commit": "c90f6ccc9b7d10ff4bf6c3bff635464725813b06",
+      "deployment": "https://vercel.com/drconnorrobertsons-projects/pittsburghwire/EjTwr6RFjzZvhbqYhwuQ5rYeig2e",
+      "sources": [
+        "https://carnegiemnh.org/event/wintertide-teen-lounge/",
+        "https://kaminsciencecenter.org/events/teen-nights/",
+        "https://carnegiemnh.org/event/wintertide-2026-2026-12-29/",
+        "https://carnegiemnh.org/visitor-information/",
+        "https://carnegiemnh.org/visitor-policies/",
+        "https://kaminsciencecenter.org/exhibits/sports360/",
+        "https://kaminsciencecenter.org/visit/accessibility/",
+        "https://kaminsciencecenter.org/visit/parking/",
+        "https://www.rideprt.org/Services/riding-the-t/",
+        "https://carnegiemuseums.org/membership/free-teen-membership/"
+      ],
+      "review": "Original local coverage of free teen events Dec 29 and Feb 11, Apr 15 and May 27. Compared ticket eligibility versus general admission, age, adult, family, cost, return travel and disability deadlines. Verified Carnegie and Kamin event listings, visitor details and PRT fare zone. Separate from daytime camps. Registration capacity unconfirmed.",
+      "verification": "Vercel success. Public HTTP 200, self canonical, indexable, normalized article digest matches local release, news archive link, main sitemap exactly once. Verified news RSS and news sitemap inclusion.",
+      "submitted_date": "2026-12-27",
+      "indexnow_http": 200,
+      "brave_direct_receipt": "Submitted. Success Thank you for your submission.",
+      "direct_outstanding": []
+    },
+    {
+      "canonical_url": "https://www.thepittsburghwire.com/news/larimer-housing-initiative-pittsburgh-2026",
+      "status": "published_verified",
+      "visible_content_words": 2850,
+      "built_article_sha256": "0f179b89ef914d06af6fc25d8d6c1fca4a9665d8be2509852cf5a2ec92c310c0",
+      "content_region": "",
+      "verified_date": "2026-12-27",
+      "production_commit": "a3ff6c676030ff89f51ba4f4bf52e7ce7b3bfbb3",
+      "deployment": "https://vercel.com/drconnorrobertsons-projects/pittsburghwire/F47Cfn9F9napA6hLASG2FXnrXZ83",
+      "sources": [
+        "https://www.eastliberty.org/news-mayflower-street-affordable-homeownership-program-brings-26-new-homes-to-larimer/",
+        "https://www.eastliberty.org/where-to-live/houses-for-sale/",
+        "https://www.pittsburghpa.gov/News-articles/Homepage/Mayor-O%E2%80%99Connor-and-URA-Advance-Work-to-Build-Housing-on-212-Vacant-Lots-in-Larimer",
+        "https://www.ura.org/media/W1siZiIsIjIwMjYvMTIvMDkvM2Z0bHc1dDgyel9ERUNFTUJFUl8yMDI2X1VSQV9SRUdVTEFSX0JPQVJEX01FRVRJTkdfQUdFTkRBX0ZJTkFMX3YyLnBkZiJdXQ/DECEMBER%202026%2B%20URA%20REGULAR%20BOARD%20MEETING%20AGENDA%20-FINAL-v2.pdf",
+        "https://www.ura.org/pages/board-meeting-notices-agendas-and-minutes",
+        "https://www.ura.org/proposals/larimer-scattered-sites"
+      ],
+      "review": "Updated existing reporting and kept original June 23 publication. Matched Mayflower construction status, financing, applicant information and inventory contact with ELDI, reconciled seven development groups and the eighth single lot to the City plan and agenda. Reader examples distinguish mortgage averages from sale prices and negotiation windows from sales. Confirmed existing neighborhood anchor in public guide. Reviewed original June RFI and prior URA records, retained outstanding eligibility check and distinguished public contact from buyer application.",
+      "verification": "Vercel success. Public HTTP 200, self canonical, indexable, normalized article digest matches local release, news archive link, main sitemap exactly once. Verified /neighborhoods/larimer/ link and #mayflower-follow-up. June 23 original remains out of current news RSS.",
+      "submitted_date": "2026-12-27",
+      "indexnow_http": 200,
+      "brave_direct_receipt": "Submitted. Success Thank you for your submission.",
+      "direct_outstanding": []
+    }
+  ],
+  "checks": [
+    {
+      "date": "2026-12-27",
+      "url": "https://www.pittsburghpa.gov/News-articles/Homepage/O%E2%80%99Connor-Administration-Awarded-6.12M-by-Richard-King-Mellon-Foundation-for-Transformative-Project-in-Mellon-Square",
+      "result": "City Dec 15 grant of $6.12M confirmed for Smithfield at Mellon Square, already reported Dec 19. Await restaurant selection or opening."
+    },
+    {
+      "date": "2026-12-27",
+      "url": "https://pittsburghfoodbank.org/what-we-do/individuals-families/distributions/",
+      "result": "Hill District, Hilltop, Homewood, Northside and Carrick January 8–9 calendar matches December 26 refresh. Existing URL retained."
+    },
+    {
+      "date": "2026-12-27",
+      "url": "https://www.pittsburghpa.gov/Recreation-Events/CitiParks/CitiSports/Volleyball",
+      "result": "City lists Dec 27 noon cutoff. No extension or guaranteed capacity verified. Check for waitlist and school-year clinic changes Dec 28."
+    },
+    {
+      "date": "2026-12-27",
+      "url": "https://engage.rideprt.org/carnegie",
+      "result": "Presentation already covered. Carnegie Borough link verified. No new boarding details observed. Confirmed /municipalities/carnegie-borough/ links to the report."
+    },
+    {
+      "date": "2026-12-27",
+      "url": "https://www.rideprt.org/Services/park-and-ride",
+      "result": "December 1 PRT permanent closure plan and continuing 160-space parking at 155 West Carson verified. Physical barrier installation pending."
+    },
+    {
+      "date": "2026-12-27",
+      "url": "https://engage.rideprt.org/buslineredesign",
+      "result": "August 2027 planned. Route detail and final timetables pending."
+    },
+    {
+      "date": "2026-12-27",
+      "url": "https://engage.pittsburghpa.gov/negley-avenue-implementation-project-friendship-ave-rural-st",
+      "result": "Nov 19 drawings posted. Recording still forthcoming. No new confirmed construction dates. Confirmed /neighborhoods/east-liberty/ links to current article."
+    },
+    {
+      "date": "2026-12-27",
+      "url": "https://www.ura.org/pages/hof-meeting-agendas-and-minutes",
+      "result": "December 1 advisory agenda posted. Minutes and recommendations pending. URA Board considered separately."
+    },
+    {
+      "date": "2026-12-27",
+      "url": "https://www.ura.org/pages/board-meeting-notices-agendas-and-minutes",
+      "result": "Dec 10 agenda and video listed. Await minutes on separate board approvals."
+    },
+    {
+      "date": "2026-12-27",
+      "url": "https://www.pghschools.org/departments/budget-finance/office-of-budget-development",
+      "result": "Preliminary book and capital plan identified. Final General Fund table still needed. District minutes reviewed the next month per https://www.pghschools.org/about/board-of-directors/board-minutes ."
+    },
+    {
+      "date": "2026-12-27",
+      "url": "https://www.pittsburghpa.gov/City-Government/Finance-Budget/Management-Budget/Budgets-and-Reports/Operating-Budgets",
+      "result": "Pre-vote November 16 operating PDF. December 17 Legistar details returned 403. Signed operating and capital comparisons pending independent primary confirmation.",
+      "additional_sources": [
+        "https://www.pittsburghpa.gov/files/assets/city/v/1/omb/documents/operating-budgets/2027-operating-budget.pdf",
+        "https://pittsburgh.legistar.com/MeetingDetail.aspx?GUID=BB314255-DAD3-4C9A-A6A1-8BF807A62CBF&ID=1473563"
+      ]
+    },
+    {
+      "date": "2026-12-27",
+      "url": "https://pittsburgh.legistar.com/MeetingDetail.aspx?G=B84377D7-CD7F-434A-A5AB-A7BCD775D91D&GID=115&LEGID=12165",
+      "result": "Official committee record shows separate affirmative recommendations for 2026-1011 Banksville and 2026-1005 Wabash on Dec 2. Dec 8 secondary reports corroborate passage. Direct final roll call check pending on each. Separate Wabash report already records 9–0.",
+      "additional_sources": [
+        "https://pittsburgh.legistar.com/MeetingDetail.aspx?GUID=8E118B2E-C02B-4C0E-BDCE-F485E0583AF6&ID=1473094&Options=info%7C&Search=",
+        "https://www.zonewire.co/meetings/pittsburgh/13224",
+        "https://pittsburgh.openpennsylvania.org/meetings/2026-12-08-city-council-december-8-2026-a499916c-adae-4871-8fb9-5c7caa7b0967"
+      ]
+    },
+    {
+      "date": "2026-12-27",
+      "url": "https://www.alleghenycounty.us/Government/Department-Directory/Budget-and-Finance/Comprehensive-Fiscal-Plan",
+      "result": "2027 documents still marked proposed. All four December 1 measures 14093–96 passed for executive signature, as covered December 26. Published adopted operating total $1,251,267,037 at https://apps.alleghenycounty.us/2027OperatingBudget/. Signed levy, capital and grants schedules pending.",
+      "additional_sources": [
+        "https://www.alleghenycounty.us/Government/Department-Directory/Budget-and-Finance/County-Budgets",
+        "https://apps.alleghenycounty.us/2027OperatingBudget/"
+      ]
+    }
+  ],
+  "search_console_observation": {
+    "observed": "2026-12-27",
+    "source": "Google Search Console via Chrome, https://www.thepittsburghwire.com/",
+    "period": [
+      "2026-11-28",
+      "2026-12-25"
+    ],
+    "scope": "Unfiltered Web, 28 days",
+    "clicks": 2741,
+    "impressions": 505938,
+    "ctr_pct": 0.5,
+    "avg_position": 10.1,
+    "qualification": "Early observation. December 26 outside reported dates. Defer November 29 to December 26 comparison and matched section and guide filters until settled. Last weekly competitor and market and Banksville checks recorded Dec 26."
+  },
+  "pending": [
+    "149 dated follow-ups at start. Keep remaining follow-ups open pending primary evidence.",
+    "December 29 Teen Lounge ticket capacity and 2027 science registration opening pending.",
+    "Mayflower buyer opening, individual delivery schedule and final URA records pending.",
+    "Full settled Search Console measurement through Dec 26 pending."
+  ],
+  "indexnow_url_list": [
+    "https://www.thepittsburghwire.com/news/free-pittsburgh-teen-museum-events-wintertide-kamin-2027",
+    "https://www.thepittsburghwire.com/news/larimer-housing-initiative-pittsburgh-2026"
+  ],
+  "receipts_cover": "Submission responses only. Google URL inspection separate."
+}
