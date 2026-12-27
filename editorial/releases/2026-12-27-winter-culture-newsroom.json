@@ -1,0 +1,429 @@
+{
+  "date": "2026-12-27",
+  "production_commit": "0202a0f34bdd558d04b4cda9a0c9d249ebf03e06",
+  "status": "updated_verified",
+  "quality_check": "4,908 pages, 223,847 local links, 51,419 structured-data URLs and 4,340 sitemap URLs. Zero errors. Retained publication dates. Exact body hashes checked on production before notifying engines.",
+  "preflight": {
+    "repeatable_search_benchmarks": {
+      "measurement": "Use Chrome Google Web with personalization off. Record the exact query, region and top organic publishers. Single result samples do not establish citywide leadership.",
+      "entries": [
+        {
+          "section": "news",
+          "slug": "kamin-science-center-half-price-holiday-admission-pittsburgh-2026",
+          "query": "Kamin Science Center half price holiday admission",
+          "baseline": {
+            "date": "2026-12-27",
+            "query": "Kamin Science Center half price holiday admission",
+            "measurement": "Chrome Google Web desktop with personalization off, before recrawl. Ordinary results only, no paid listings or local packs.",
+            "footer_location": "Zelienople, Pennsylvania",
+            "wire_article_on_first_page": true,
+            "wire_web_result_position": 2,
+            "other_publishers": [
+              "Kamin Science Center",
+              "Herald-Star"
+            ]
+          },
+          "next_check": "2027-01-03"
+        },
+        {
+          "section": "news",
+          "slug": "pittsburgh-spirit-of-king-awards-january-2027",
+          "query": "Spirit of King Awards Pittsburgh 2027",
+          "baseline": {
+            "date": "2026-12-27",
+            "query": "Spirit of King Awards Pittsburgh 2027",
+            "measurement": "Chrome Google Web desktop with personalization off, before recrawl. Ordinary results only, no paid listings or local packs.",
+            "footer_location": "Zelienople, Pennsylvania",
+            "wire_article_on_first_page": true,
+            "wire_web_result_position": 2,
+            "other_publishers": [
+              "Pittsburgh Regional Transit",
+              "The Soul Pitt",
+              "New Pittsburgh Courier"
+            ]
+          },
+          "next_check": "2027-01-03"
+        },
+        {
+          "section": "news",
+          "slug": "south-side-park-orchard-volunteer-january-2027",
+          "query": "South Side Park orchard volunteer Pittsburgh January 2027",
+          "baseline": {
+            "date": "2026-12-27",
+            "query": "South Side Park orchard volunteer Pittsburgh January 2027",
+            "measurement": "Chrome Google Web desktop with personalization off, before recrawl. Ordinary results only, no paid listings or local packs.",
+            "footer_location": "Zelienople, Pennsylvania",
+            "wire_article_on_first_page": true,
+            "wire_web_result_position": 1,
+            "other_publishers": [
+              "Eventbrite",
+              "AllEvents"
+            ]
+          },
+          "next_check": "2027-01-03"
+        },
+        {
+          "section": "news",
+          "slug": "westmoreland-museum-mlk-day-open-house-january-2027",
+          "query": "Greensburg Westmoreland Museum MLK Day 2027",
+          "baseline": {
+            "date": "2026-12-27",
+            "query": "Greensburg Westmoreland Museum MLK Day 2027",
+            "measurement": "Chrome Google Web desktop with personalization off, before recrawl. Ordinary results only, no paid listings or local packs.",
+            "footer_location": "Zelienople, Pennsylvania",
+            "wire_article_on_first_page": true,
+            "wire_web_result_position": 2,
+            "other_publishers": [
+              "The Westmoreland Museum of American Art",
+              "VisitPittsburgh"
+            ]
+          },
+          "next_check": "2027-01-03"
+        }
+      ]
+    }
+  },
+  "entries": [
+    {
+      "section": "news",
+      "slug": "kamin-science-center-half-price-holiday-admission-pittsburgh-2026",
+      "url": "https://www.thepittsburghwire.com/news/kamin-science-center-half-price-holiday-admission-pittsburgh-2026",
+      "status": "update_verified",
+      "content_review": "Reread the dated Center calendar and the offer. Lead with Dec 27 closure, December 29 opening and December 31 early finish. Compare price by age and family, show extras, parking, separate submarine availability and the Bellevue model with the original library history.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/kamin-science-center-half-price-holiday-admission-pittsburgh-2026",
+        "verified_at": "2026-12-27T16:12:39.891680+00:00",
+        "http": 200,
+        "words": 2439,
+        "body_sha256": "604792407bcc51abafc427d1b094f6fe02e3e57c5a0351fc3154535e723dd346",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-27"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Submitted. Success. Thank you for your submission.",
+        "visible_paragraph_words_chrome": 2439,
+        "overflow_px": 0,
+        "broken_article_fragments": 0
+      },
+      "follow_up_check_from": "2026-12-28",
+      "follow_up": "Check the Monday reopening, half-price booking availability and dates, move the Sunday closure below the booking details, and check again before the January 3 offer ends.",
+      "follow_up_sources": [
+        "https://kaminsciencecenter.org/holiday/",
+        "https://kaminsciencecenter.org/visit/hours-and-closures/",
+        "https://www.steelers.com/news/week-16-blog-allar-rush-will-be-ready",
+        "https://kaminsciencecenter.org/visit/pricing-and-tickets/",
+        "https://kaminsciencecenter.org/exhibits/requin-submarine/",
+        "https://kaminsciencecenter.org/exhibits/miniature-railroad/",
+        "https://baynelibrary.org/about/history/",
+        "https://kaminsciencecenter.org/exhibits/little-learner-clubhouse/",
+        "https://kaminsciencecenter.org/visit/parking/",
+        "https://kaminsciencecenter.org/visit/",
+        "https://kaminsciencecenter.org/visit/accessibility/"
+      ],
+      "search_console": {
+        "inspection_date": "2026-12-27",
+        "inspection": "URL is on Google, pre-release version.",
+        "next_check": "2026-12-30",
+        "request_result": "Indexing requested. Added to priority crawl queue."
+      },
+      "public_search_baseline": {
+        "date": "2026-12-27",
+        "query": "Kamin Science Center half price holiday admission",
+        "measurement": "Chrome Google Web desktop with personalization off, before recrawl. Ordinary results only, no paid listings or local packs.",
+        "footer_location": "Zelienople, Pennsylvania",
+        "wire_article_on_first_page": true,
+        "wire_web_result_position": 2,
+        "other_publishers": [
+          "Kamin Science Center",
+          "Herald-Star"
+        ]
+      }
+    },
+    {
+      "section": "news",
+      "slug": "pittsburgh-spirit-of-king-awards-january-2027",
+      "url": "https://www.thepittsburghwire.com/news/pittsburgh-spirit-of-king-awards-january-2027",
+      "status": "update_verified",
+      "content_review": "Transit sponsor confirms January 14 and posthumous eligibility. Checked form and co-sponsors, archives and the municipal RSVP for MLK Day. Omitted an unconfirmed stream announcement.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/pittsburgh-spirit-of-king-awards-january-2027",
+        "verified_at": "2026-12-27T16:12:39.899648+00:00",
+        "http": 200,
+        "words": 2615,
+        "body_sha256": "77f67a247f8dd60b67963d46d704865e509d0c5bc864b36fe28bf04992ddd7d0",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-27"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Submitted. Success. Thank you for your submission.",
+        "visible_paragraph_words_chrome": 2615,
+        "overflow_px": 0,
+        "broken_article_fragments": 0
+      },
+      "follow_up_check_from": "2027-01-04",
+      "follow_up": "January 4, 2027 and again January 11 look for official honorees, program start time, captions, viewing link, room and guest details, and nomination cycle. Confirm new RSVP status for Mt. Lebanon and Jan 18 museum program. Check again January 14 for live stream or archival video and family responses. Keep history, nominations and venue distinct.",
+      "follow_up_sources": [
+        "https://www.rideprt.org/about-us/spirit-of-king-awards/",
+        "https://newpittsburghcourier.com/2026/01/25/rev-samson-m-cooper-wendell-freeland-2026-spirit-of-king-honorees/",
+        "https://archive.rideprt.org/siteassets/inside-the-pa/community-involvement/spirit-of-king/spirit-of-king-2026-commemorative-book.pdf#page=5",
+        "https://newpittsburghcourier.com/2018/01/14/katie-everette-johnson-the-2018-spirit-of-king-honoree/",
+        "https://www.heinzhistorycenter.org/blog/detre-library-archives-rev-leroy-patrick/",
+        "https://carnegieart.org/uncategorized/charles-teenie-harris-archive-timeline-captions/",
+        "https://ulpgh.org/the-passing-of-mr-wendell-g-freeland-esq/",
+        "https://collection.carnegieart.org/objects/bdebae59-fe8c-4000-924b-be8e835956da",
+        "https://blogs.loc.gov/music/2019/03/mary-cardwell-dawson-first-lady-of-opera/",
+        "https://library.pitt.edu/rob-penny-papers",
+        "https://library.pitt.edu/cam-doing-research",
+        "https://carnegieart.org/art/charles-teenie-harris-archive/",
+        "https://mtlebanon.org/whats-trending/mlk-jr-day-in-mt-lebanon/",
+        "https://www.lebonature.org/new-events/winter-seed-sowing-mlk-day-2026-sj98b",
+        "https://thewestmoreland.org/event/martin-luther-king-jr-day-open-house/"
+      ],
+      "search_console": {
+        "inspection_date": "2026-12-27",
+        "inspection": "URL is on Google, pre-release version.",
+        "next_check": "2026-12-30",
+        "request_result": "Deferred after daily quota was reached on another URL.",
+        "next_request_check": "2026-12-28"
+      },
+      "public_search_baseline": {
+        "date": "2026-12-27",
+        "query": "Spirit of King Awards Pittsburgh 2027",
+        "measurement": "Chrome Google Web desktop with personalization off, before recrawl. Ordinary results only, no paid listings or local packs.",
+        "footer_location": "Zelienople, Pennsylvania",
+        "wire_article_on_first_page": true,
+        "wire_web_result_position": 2,
+        "other_publishers": [
+          "Pittsburgh Regional Transit",
+          "The Soul Pitt",
+          "New Pittsburgh Courier"
+        ]
+      }
+    },
+    {
+      "section": "news",
+      "slug": "south-side-park-orchard-volunteer-january-2027",
+      "url": "https://www.thepittsburghwire.com/news/south-side-park-orchard-volunteer-january-2027",
+      "status": "update_verified",
+      "content_review": "December 27, 2026. Ranger listing confirms 10 a.m.–noon Saturday January 9, 2027, in parking lot 2000 Julia Street, PGH, 15210, equipment provided, required sturdy shoes and weather gear, hills, stairs, uneven ground, organizers and orchard focus. Contrasted event with FOSSPark 9 a.m. Saturdays and usual paved loop, map starts at a different entrance and third Saturday workday. City corroborates address, park history and garden. USDA and Penn State support identification, old case exit holes, feeding, transport and limits of ground searches. City and state guidance verified for inspections and reports. No claims of registration inventory, price, minimum age, parking capacity, accessible route, crop loss or turnout.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/south-side-park-orchard-volunteer-january-2027",
+        "verified_at": "2026-12-27T16:12:39.905987+00:00",
+        "http": 200,
+        "words": 2480,
+        "body_sha256": "0f4ce9c77d4f0265f7c7403bdabc4e8fbba4bd44ae96e667746eb69ca1afc6f6",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-27"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Submitted. Success. Thank you for your submission.",
+        "visible_paragraph_words_chrome": 2480,
+        "overflow_px": 0,
+        "broken_article_fragments": 0
+      },
+      "follow_up_check_from": "2027-01-06",
+      "follow_up": "Recheck the PGH Park Rangers event listing and Friends group for weather, terrain, registration and date changes before January 9. After noon January 9 move the invitation to past tense, verify any outcome or postponement directly and keep the year-round Friends contact and winter identification guidance current.",
+      "follow_up_sources": [
+        "https://www.eventbrite.com/e/south-side-park-mass-smash-tickets-2004952997387",
+        "https://www.pittsburghpa.gov/Recreation-Events/CitiParks/Our-Parks/South-Side-Park",
+        "https://www.fosspark.org/map-1",
+        "https://www.rideprt.org/Services/plan-your-trip/",
+        "https://www.fosspark.org/get-involved",
+        "https://www.aphis.usda.gov/plant-pests-diseases/slf",
+        "https://www.psu.edu/news/impact/story/penn-state-experts-address-what-should-be-done-lanternfly-egg-masses",
+        "https://extension.psu.edu/what-should-you-do-with-spotted-lanternfly-egg-masses",
+        "https://extension.psu.edu/spotted-lanternfly-management-guide",
+        "https://www.pittsburghpa.gov/Business-Development/Public-Works/Forestry-Division",
+        "https://services.agriculture.pa.gov/slfreport/",
+        "https://www.pa.gov/agencies/pda/plants-land-water/spotted-lanternfly/spotted-lanternfly-alert",
+        "https://www.fosspark.org/"
+      ],
+      "search_console": {
+        "inspection_date": "2026-12-27",
+        "inspection": "URL is on Google, pre-release version.",
+        "next_check": "2026-12-30",
+        "request_result": "Daily quota exceeded for orchard. Other three revisions deferred after Google reported the limit.",
+        "next_request_check": "2026-12-28"
+      },
+      "public_search_baseline": {
+        "date": "2026-12-27",
+        "query": "South Side Park orchard volunteer Pittsburgh January 2027",
+        "measurement": "Chrome Google Web desktop with personalization off, before recrawl. Ordinary results only, no paid listings or local packs.",
+        "footer_location": "Zelienople, Pennsylvania",
+        "wire_article_on_first_page": true,
+        "wire_web_result_position": 1,
+        "other_publishers": [
+          "Eventbrite",
+          "AllEvents"
+        ]
+      }
+    },
+    {
+      "section": "news",
+      "slug": "westmoreland-museum-mlk-day-open-house-january-2027",
+      "url": "https://www.thepittsburghwire.com/news/westmoreland-museum-mlk-day-open-house-january-2027",
+      "status": "update_verified",
+      "content_review": "Confirmed Monday exception, event hours and program categories, both ticket waivers, ordinary family and group terms, $30 nonmember comparison, parking, visitor access, three January 18 exhibition closure dates and seasonal projection limits. MLK context grounded in Stanford and The Westmoreland on community action and Black artists. No claimed performer names, assured seating or holiday café hours. Added Dec 28 and 29 holiday openings, distinguished the special photographic exhibit waiver for January 18.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/westmoreland-museum-mlk-day-open-house-january-2027",
+        "verified_at": "2026-12-27T16:12:39.912006+00:00",
+        "http": 200,
+        "words": 2741,
+        "body_sha256": "25dafb4019c25c36934696dc86286b8f7db65d0d9511d9f37b4bb1485087dad7",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-27"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Submitted. Success. Thank you for your submission.",
+        "visible_paragraph_words_chrome": 2741,
+        "overflow_px": 0,
+        "broken_article_fragments": 0
+      },
+      "follow_up_check_from": "2027-01-08",
+      "follow_up": "Verify January 18 performers, activity start times, any registration changes and holiday Winter Tales hours. Recheck January 16 for weather and entry. After 3 p.m. Jan 18, archive the event and update closing dates and ticket details.",
+      "follow_up_sources": [
+        "https://thewestmoreland.org/event/martin-luther-king-jr-day-open-house/",
+        "https://thewestmoreland.org/series/special-holiday-open-days/",
+        "https://thewestmoreland.org/exhibitions/ansel-adams-majestic-lands/",
+        "https://thewestmoreland.org/group-tours/",
+        "https://kinginstitute.stanford.edu/montgomery-bus-boycott",
+        "https://thewestmoreland.org/exhibitions/clementine-hunter-as-i-saw-it/",
+        "https://thewestmoreland.org/exhibitions/steel-valley-visions/",
+        "https://thewestmoreland.org/exhibitions/shaping-the-american-landscape/",
+        "https://thewestmoreland.org/exhibitions/winter-tales-an-immersive-experience/",
+        "https://thewestmoreland.org/exhibitions/victoria-sambunaris-altered-lands/",
+        "https://thewestmoreland.org/exhibitions/play-ball-the-art-of-george-sosnak/",
+        "https://thewestmoreland.org/exhibitions/",
+        "https://thewestmoreland.org/location-and-hours/",
+        "https://thewestmoreland.org/cafe-marchand/"
+      ],
+      "search_console": {
+        "inspection_date": "2026-12-27",
+        "inspection": "URL is on Google, pre-release version.",
+        "next_check": "2026-12-30",
+        "request_result": "Deferred after daily quota was reached on another URL.",
+        "next_request_check": "2026-12-28"
+      },
+      "public_search_baseline": {
+        "date": "2026-12-27",
+        "query": "Greensburg Westmoreland Museum MLK Day 2027",
+        "measurement": "Chrome Google Web desktop with personalization off, before recrawl. Ordinary results only, no paid listings or local packs.",
+        "footer_location": "Zelienople, Pennsylvania",
+        "wire_article_on_first_page": true,
+        "wire_web_result_position": 2,
+        "other_publishers": [
+          "The Westmoreland Museum of American Art",
+          "VisitPittsburgh"
+        ]
+      }
+    },
+    {
+      "section": "guides",
+      "slug": "plan-kamin-science-center-visit",
+      "url": "https://www.thepittsburghwire.com/guides/plan-kamin-science-center-visit/",
+      "status": "update_verified",
+      "content_review": "Replace fictional cases with a practical North Shore route, show selection, visitor passes, accessibility and Ground Floor submarine logistics. Original publication date kept. Superseded December schedule removed.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/guides/plan-kamin-science-center-visit/",
+        "verified_at": "2026-12-27T16:12:39.917715+00:00",
+        "http": 200,
+        "words": 3544,
+        "body_sha256": "e44bc22827d9a0518cc1f11d233f1e45eb7f6e6521cec25b749e0640990926ab",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-27"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Submitted. Success. Thank you for your submission.",
+        "visible_paragraph_words_chrome": 3544,
+        "overflow_px": 0,
+        "broken_article_fragments": 0
+      },
+      "follow_up_check_from": "2027-01-04",
+      "follow_up": "Check rates, construction ramps, January vessel closure, 1st floor changing table and café access. Verify Requin reopening on the museum calendar in March and avoid claiming an exact date until posted.",
+      "follow_up_sources": [
+        "https://kaminsciencecenter.org/visit/hours-and-closures/",
+        "https://kaminsciencecenter.org/visit/pricing-and-tickets/",
+        "https://kaminsciencecenter.org/visit/pricing-and-tickets/faqs/",
+        "https://kaminsciencecenter.org/visit/accessibility/",
+        "https://kaminsciencecenter.org/visit/special-offers-and-discounts/",
+        "https://rideprt.org/Services/riding-the-t/",
+        "https://kaminsciencecenter.org/visit/parking/",
+        "https://kaminsciencecenter.org/construction/pardon-our-stardust/",
+        "https://kaminsciencecenter.org/visit/floor-maps/",
+        "https://kaminsciencecenter.org/exhibits/requin-submarine/",
+        "https://kaminsciencecenter.org/calendar/",
+        "https://kaminsciencecenter.org/planetarium/",
+        "https://kaminsciencecenter.org/live-demonstration-theaters/",
+        "https://kaminsciencecenter.org/rangos-giant-cinema/",
+        "https://kaminsciencecenter.org/exhibits/bny-fab-lab/flash/",
+        "https://kaminsciencecenter.org/visit/dining/",
+        "https://kaminsciencecenter.org/visit/"
+      ],
+      "search_console": {
+        "inspection_date": "2026-12-27",
+        "inspection": "URL is on Google, pre-release version.",
+        "next_check": "2026-12-30",
+        "request_result": "Deferred after daily quota was reached on another URL.",
+        "next_request_check": "2026-12-28"
+      }
+    }
+  ],
+  "search_submission_receipts": {
+    "date": "2026-12-27",
+    "indexnow": {
+      "http_status": 200,
+      "canonical_urls": [
+        "https://www.thepittsburghwire.com/news/kamin-science-center-half-price-holiday-admission-pittsburgh-2026",
+        "https://www.thepittsburghwire.com/news/pittsburgh-spirit-of-king-awards-january-2027",
+        "https://www.thepittsburghwire.com/news/south-side-park-orchard-volunteer-january-2027",
+        "https://www.thepittsburghwire.com/news/westmoreland-museum-mlk-day-open-house-january-2027",
+        "https://www.thepittsburghwire.com/guides/plan-kamin-science-center-visit/"
+      ],
+      "submitted": "2026-12-27T16:12:40.814036+00:00"
+    },
+    "brave": {
+      "directly_accepted_urls": [
+        "https://www.thepittsburghwire.com/news/kamin-science-center-half-price-holiday-admission-pittsburgh-2026",
+        "https://www.thepittsburghwire.com/news/pittsburgh-spirit-of-king-awards-january-2027",
+        "https://www.thepittsburghwire.com/news/south-side-park-orchard-volunteer-january-2027",
+        "https://www.thepittsburghwire.com/news/westmoreland-museum-mlk-day-open-house-january-2027",
+        "https://www.thepittsburghwire.com/guides/plan-kamin-science-center-visit/"
+      ],
+      "confirmation": "Success. Thank you for your submission."
+    },
+    "follow_up_batches": [
+      {
+        "date": "2026-12-27",
+        "urls": [
+          "https://www.thepittsburghwire.com/news/kamin-science-center-half-price-holiday-admission-pittsburgh-2026",
+          "https://www.thepittsburghwire.com/news/pittsburgh-spirit-of-king-awards-january-2027",
+          "https://www.thepittsburghwire.com/news/south-side-park-orchard-volunteer-january-2027",
+          "https://www.thepittsburghwire.com/news/westmoreland-museum-mlk-day-open-house-january-2027",
+          "https://www.thepittsburghwire.com/guides/plan-kamin-science-center-visit/"
+        ],
+        "indexnow_http_status": 200,
+        "brave_direct_confirmed": true
+      }
+    ]
+  }
+}
