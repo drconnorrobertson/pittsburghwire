@@ -1,0 +1,228 @@
+{
+  "date": "2026-12-27",
+  "production_commit": "aa24bc1c2b770ba0bde59556b8fad144b0dbe52d",
+  "status": "updated_verified",
+  "quality_check": "4908 pages, 223843 local links, 51419 structured-data URLs and 4340 sitemap URLs. Zero errors.",
+  "preflight": {
+    "repeatable_search_benchmarks": {
+      "measurement": "Use Chrome Google Web with personalization off. Confirm the IP location and separate ordinary results from maps and sponsored listings.",
+      "entries": [
+        {
+          "section": "news",
+          "slug": "free-art-galleries-pittsburgh-cultural-district-winter-2026-2027",
+          "query": "free art galleries downtown Pittsburgh",
+          "baseline": {
+            "date": "2026-12-27",
+            "query": "free art galleries downtown Pittsburgh",
+            "measurement": "Chrome Google Web desktop, single IP-location sample",
+            "footer_location": "Zelienople, Pennsylvania",
+            "wire_article_on_first_page": false,
+            "wire_web_result_position": null,
+            "other_publishers": [
+              "Pittsburgh Cultural Trust",
+              "VisitPittsburgh",
+              "Yelp",
+              "Greater Pittsburgh Arts Council"
+            ]
+          },
+          "next_check": "2027-01-03"
+        }
+      ]
+    }
+  },
+  "search_submission_receipts": {
+    "indexnow": {
+      "http_status": 200,
+      "submitted_at": "2026-12-27T15:37:44.217858+00:00",
+      "canonical_urls": [
+        "https://www.thepittsburghwire.com/news/spring-hill-park-improvements-pittsburgh",
+        "https://www.thepittsburghwire.com/news/pittsburgh-ballet-theatre-free-childrens-trial-january-2027",
+        "https://www.thepittsburghwire.com/news/free-art-galleries-pittsburgh-cultural-district-winter-2026-2027"
+      ]
+    },
+    "brave": {
+      "directly_accepted_urls": [
+        "https://www.thepittsburghwire.com/news/spring-hill-park-improvements-pittsburgh",
+        "https://www.thepittsburghwire.com/news/pittsburgh-ballet-theatre-free-childrens-trial-january-2027",
+        "https://www.thepittsburghwire.com/news/free-art-galleries-pittsburgh-cultural-district-winter-2026-2027"
+      ],
+      "confirmation": "Success. Thank you for your submission."
+    }
+  },
+  "entries": [
+    {
+      "section": "news",
+      "slug": "spring-hill-park-improvements-pittsburgh",
+      "url": "https://www.thepittsburghwire.com/news/spring-hill-park-improvements-pittsburgh",
+      "status": "update_verified",
+      "review": "Help North Side families distinguish the visitor entrance from construction addresses. Compared the scope, funding records and revised target with city documents. Distinguished a target from an opening and supplied nearby recreation options.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/spring-hill-park-improvements-pittsburgh",
+        "verified_at": "2026-12-27T15:37:43.486916+00:00",
+        "http": 200,
+        "words": 2664,
+        "body_sha256": "c92619638c340b99199bc9c40551dfb1711262ddebbd7a488f0fd955770b1d22",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-27"
+        ],
+        "linked_from_faq_or_news": true,
+        "eligible": true,
+        "body_match": true,
+        "indexnow_http_status": 200,
+        "brave_direct_receipt": "Submitted. Success. Thank you for your submission.",
+        "chrome_article_paragraph_words": 2664,
+        "horizontal_overflow_px": 0,
+        "broken_article_fragments": 0
+      },
+      "follow_up_check_from": "2027-01-18",
+      "follow_up": "Look for a dated Spring Hill construction milestone or a confirmed reopening. Check access, drainage and rink scope separately.",
+      "follow_up_sources": [
+        "https://engage.pittsburghpa.gov/spring-hill",
+        "https://www.pittsburghpa.gov/Recreation-Events/CitiParks/Our-Parks",
+        "https://www.pittsburghpa.gov/files/assets/city/v/1/bac/documents/eorc/synopsis-2511-04.pdf",
+        "https://engage.pittsburghpa.gov/marmaduke-playground",
+        "https://www.pittsburghpa.gov/files/assets/city/v/1/parks/documents/23762_dpw_field_information_updated_1.16.24.pdf",
+        "https://www.pittsburghpa.gov/Recreation-Events/Park-Permits/Sports-Field-Permit",
+        "https://www.pittsburghpa.gov/files/assets/city/v/1/bac/documents/eorc/synopsis-2511-02.pdf",
+        "https://www.pittsburghpa.gov/Recreation-Events/CitiParks/Aquatics/Spray-Parks",
+        "https://pittsburgh.legistar.com/LegislationDetail.aspx?GUID=6C43E376-30B0-4743-B0D8-BAF3AF64D40D&ID=6649220&Options=&Search=",
+        "https://pittsburgh.legistar.com/LegislationDetail.aspx?G=B84377D7-CD7F-434A-A5AB-A7BCD775D91D&GUID=2703899B-CF62-46A4-8982-12C90CCAD44F&ID=7045876&Options=&Search=",
+        "https://www.pittsburghpa.gov/files/assets/city/v/1/bac/documents/eorc/minutes-of-november-20-2025-eorc-meeting.pdf",
+        "https://www.pittsburghpa.gov/files/assets/city/v/1/bac/documents/eorc/synopsis-2511-03.pdf",
+        "https://pittsburgh.legistar.com/LegislationDetail.aspx?G=B84377D7-CD7F-434A-A5AB-A7BCD775D91D&GUID=6ADE6BDD-4A8A-4CB5-8B3E-F3EBE90F070F&ID=7942582&Options=&Search=",
+        "https://www.pittsburghpa.gov/Business-Development/City-Planning/City-Planning-Programs/Our-Greenways"
+      ],
+      "search_console": {
+        "inspection_date": "2026-12-27",
+        "inspection": "URL is on Google. Page is indexed.",
+        "request_result": "Indexing requested. Added to priority crawl queue.",
+        "next_check": "2026-12-30"
+      }
+    },
+    {
+      "section": "news",
+      "slug": "pittsburgh-ballet-theatre-free-childrens-trial-january-2027",
+      "url": "https://www.thepittsburghwire.com/news/pittsburgh-ballet-theatre-free-childrens-trial-january-2027",
+      "status": "update_verified",
+      "review": "Match children to class dates, age groups and the school's new-student rule. Checked all five forms and covered the trip to the studio, clothing, adaptive options and the separate choice of enrollment.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/pittsburgh-ballet-theatre-free-childrens-trial-january-2027",
+        "verified_at": "2026-12-27T15:37:43.494851+00:00",
+        "http": 200,
+        "words": 2817,
+        "body_sha256": "18d98990e8c3d4f35a08edae78db3a0a2ffd9c55b058cad446fa796a507e211d",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-27"
+        ],
+        "linked_from_faq_or_news": true,
+        "eligible": true,
+        "body_match": true,
+        "indexnow_http_status": 200,
+        "brave_direct_receipt": "Submitted. Success. Thank you for your submission.",
+        "chrome_article_paragraph_words": 2817,
+        "horizontal_overflow_px": 0,
+        "broken_article_fragments": 0
+      },
+      "follow_up_check_from": "2027-01-04",
+      "follow_up": "Recheck the January 9 class forms for age limits, availability and registration changes before the first visit. Advance dates as each class passes.",
+      "follow_up_sources": [
+        "https://pbt.org/pbts/join-our-school/",
+        "https://pbt.org/pbts/childrens-division/",
+        "https://pbt.org/pbts/information/byhamcenter/",
+        "https://pbt.org/wp-content/uploads/2017/08/Pre-Visit-Story-Taking-a-dance-class-at-PBT.pdf",
+        "https://pbt.org/contact/",
+        "https://pbt.org/pbts/pbts-building-policy/",
+        "https://pbt.org/cysagreement26-27/",
+        "https://pbt.org/pbts/dynamicboys/",
+        "https://pbt.org/pbts/school-year-programs/adaptive-dance/"
+      ],
+      "search_console": {
+        "inspection_date": "2026-12-27",
+        "inspection": "URL is on Google. Page is indexed.",
+        "request_result": "Indexing requested. Added to priority crawl queue.",
+        "next_check": "2026-12-30"
+      }
+    },
+    {
+      "section": "news",
+      "slug": "free-art-galleries-pittsburgh-cultural-district-winter-2026-2027",
+      "url": "https://www.thepittsburghwire.com/news/free-art-galleries-pittsburgh-cultural-district-winter-2026-2027",
+      "status": "update_verified",
+      "review": "Plan one short free stop or a longer walk across five exhibits. Reconciled overlapping shows, midday breaks, closing dates and accessibility. Separated indoor hours and holiday schedules from outdoor art.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/free-art-galleries-pittsburgh-cultural-district-winter-2026-2027",
+        "verified_at": "2026-12-27T15:37:43.501651+00:00",
+        "http": 200,
+        "words": 3056,
+        "body_sha256": "7b4cc44b8d2f1a0c30ef03b22e2d510b359ffa0a3e31690f9555727550c31ab4",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-27"
+        ],
+        "linked_from_faq_or_news": true,
+        "eligible": true,
+        "body_match": true,
+        "indexnow_http_status": 200,
+        "brave_direct_receipt": "Submitted. Success. Thank you for your submission.",
+        "chrome_article_paragraph_words": 3056,
+        "horizontal_overflow_px": 0,
+        "broken_article_fragments": 0
+      },
+      "follow_up_check_from": "2026-12-30",
+      "follow_up": "Verify holiday closures, exhibit end dates and the current Visual Arts list before New Year's Eve. Move any expired show below the live itinerary.",
+      "follow_up_sources": [
+        "https://trustarts.org/exhibit/32773-2026/synaesthetic-systems-a-strangeloop-studios-retrospective",
+        "https://trustarts.org/pct_home/visual-arts/visit",
+        "https://trustarts.org/contact/phone",
+        "https://trustarts.org/exhibit/32784-2026/highmark-winter-glow",
+        "https://trustarts.org/pct_home/first-night/plan-your-visit",
+        "https://trustarts.org/exhibit/32743/no-body",
+        "https://mikekelleyfoundation.org/news/2025/extracurricular-activity-projective-reconstructions-photographs",
+        "https://trustarts.org/exhibit/32224-2026/public-utility-commission",
+        "https://trustarts.org/exhibit/30963-2026/hprizm-sound-of-the-city",
+        "https://pioneerworks.org/news/pioneer-works-presents-sound-of-the-city",
+        "https://trustarts.org/exhibit/31992-2026/charlie-wallace-the-stars-are-watching",
+        "https://www.vaultartstudio.org/charliewallace",
+        "https://trustarts.org/exhibit/31739-2026/public-art-self-guided-tours",
+        "https://www.trustarts.org/pct_home/visit/accessibility",
+        "https://parkpgh.org/",
+        "https://trustarts.org/pct_home/arts-landing/visit-rules",
+        "https://trustarts.org/exhibit/31584-2026/john-pena-local-time-and-weather",
+        "https://trustarts.org/pct_home/visual-arts/current",
+        "https://trustarts.org/pct_home/visual-arts/gallery-crawls"
+      ],
+      "search_console": {
+        "inspection_date": "2026-12-27",
+        "inspection": "URL is on Google. Page is indexed.",
+        "request_result": "Indexing requested. Added to priority crawl queue.",
+        "next_check": "2026-12-30"
+      }
+    }
+  ],
+  "daily_reconciliation": {
+    "date": "2026-12-27",
+    "unique_urls": 21,
+    "revisions_including_second_update_to_holiday_services": 22,
+    "new_stories": 4,
+    "updated_pages": 17,
+    "scope": "December 27 page releases, excluding unchanged source checks. One holiday services page received two batches. Each batch received HTTP 200 from IndexNow and direct confirmations from Brave.",
+    "initial_91_checked_live": 91,
+    "initial_91_revised_today": 9,
+    "direct_brave_receipts_due_for_initial_91": 0,
+    "archive_verification": {
+      "scope": "Entries, portfolio pages, and canonical URLs from IndexNow batches in newsroom ledgers through December 27. A recorded source review alone does not establish a publication.",
+      "http_200": 218,
+      "self_canonical_indexable_and_single_sitemap_occurrence": 217,
+      "discovery_xml": 1,
+      "short_main_body_screen": 23,
+      "lists_tables_and_other_visible_content_for_review": 63,
+      "method": "Production HTML screen with article or main text, headers and navigation excluded where marked. A mixed-content estimate requires rendered page inspection before deciding on edits. The 91-page verification uses its release-specific content selectors.",
+      "direct_receipts_missing_across_older_records": 107,
+      "dated_source_reviews_due": 130,
+      "url_inspection_reviews_due": 61,
+      "search_samples_due": 43
+    }
+  }
+}
