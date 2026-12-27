@@ -1,0 +1,140 @@
+{
+  "date": "2026-12-27",
+  "production_commit": "35c7912ee3565ceaea5b38fd3f38d9ee00ae3f66",
+  "status": "update_verified",
+  "quality_check": "The transit, admission and address details were reviewed against public event schedules. Full isolated build 4913 pages, 224086 local links, 51429 structured-data addresses, 4345 sitemap entries. Zero errors. Canonical, dated lastmod, visible word count, content digest, related links and live guide verified. No publication date reset. News sitemap excludes service guide.",
+  "entries": [
+    {
+      "section": "best/things-to-do",
+      "slug": "this-weekend",
+      "url": "https://www.thepittsburghwire.com/best/things-to-do/this-weekend/",
+      "status": "update_verified",
+      "content_review": "Replaced past December 18–20 and December 12–13 recommendations in full. Reconciled Frick registration versus Meetup cutoff and New Year service exceptions, Beechwood Avenue in Carnegie versus Beechwood Boulevard in Frick Park, Western PA model show hours and contributions, final general admission discount with price math, Arts Landing hours versus concessions, and the T free fare zone. Current internal routes and organizer links reviewed. Confirmed the parent guide still links to the trailing-slash canonical. Replaced lastmod for the one affected URL.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/best/things-to-do/this-weekend/",
+        "verified_at": "2026-12-27T18:31:59.375602+00:00",
+        "http": 200,
+        "words": 2592,
+        "body_sha256": "a4721d0ec23a9533d5b72ca17261d6b38e870fbac6574ca876600936ca91fd83",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-27"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_paragraph_words_chrome": 2592,
+        "missing_fragments": 0,
+        "horizontal_overflow_px": 0,
+        "news_sitemap_occurrences": 0,
+        "regular_sitemap_occurrences": 1,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Submitted. Success. Thank you for your submission."
+      },
+      "follow_up_check_from": "2026-12-30",
+      "follow_up": "Recheck Meetup cutoff at noon December 30 and Jan 1 hike organizer notice, Carnegie Library January 2 Studio listing, January 2–3 model show schedule, museum ticket availability and dated exceptions, Trust winter hours and PRT. After Sunday Jan 3 replace the entire dated itinerary with January 8–10. Maintain more than 2,000 visible editorial words, no expired picks or last-week callouts. Update the sitemap lastmod, verify Chrome and confirm both receipts for each substantive change. Repeat every Monday for the next weekend and confirm Friday morning.",
+      "follow_up_sources": [
+        "https://act.sierraclub.org/events/details?formcampaignid=701Po00002R4pUoIAJ",
+        "https://www.meetup.com/going-outside-with-the-sierra-club/events/317862289/",
+        "https://carnegiecarnegie.org/event/carnegie-crafters-27/2027-01-02/",
+        "https://carnegiecarnegie.org/",
+        "https://wpmrm.org/?page_id=217",
+        "https://wpmrm.org/?page_id=22",
+        "https://wpmrm.org/?page_id=427",
+        "https://kaminsciencecenter.org/holiday/",
+        "https://kaminsciencecenter.org/visit/hours-and-closures/",
+        "https://kaminsciencecenter.org/visit/pricing-and-tickets/",
+        "https://kaminsciencecenter.org/exhibits/miniature-railroad/",
+        "https://kaminsciencecenter.org/visit/accessibility/",
+        "https://trustarts.org/exhibit/32784-2026/highmark-winter-glow",
+        "https://trustarts.org/pct_home/arts-landing/about",
+        "https://trustarts.org/pct_home/arts-landing/visit-rules",
+        "https://kaminsciencecenter.org/visit/parking/",
+        "https://www.rideprt.org/Services/riding-the-t/",
+        "https://rideprt.org/newsroom/news-releases/holiday-service-information--pittsburgh-regional-transit/",
+        "https://www.visitpittsburgh.com/events-festivals/this-week-in-pittsburgh/"
+      ],
+      "service_guide": {
+        "url": "https://www.thepittsburghwire.com/best/things-to-do/this-weekend/",
+        "refresh_after": "2027-01-04",
+        "refresh_instruction": "Recheck Meetup cutoff at noon December 30 and Jan 1 hike organizer notice, Carnegie Library January 2 Studio listing, January 2–3 model show schedule, museum ticket availability and dated exceptions, Trust winter hours and PRT. After Sunday Jan 3 replace the entire dated itinerary with January 8–10. Maintain more than 2,000 visible editorial words, no expired picks or last-week callouts. Update the sitemap lastmod, verify Chrome and confirm both receipts for each substantive change. Repeat every Monday for the next weekend and confirm Friday morning."
+      },
+      "search_console": {
+        "status": "indexed",
+        "inspection_result": "URL is on Google. Page is indexed. No evidence yet that Google has recrawled the December 27 change.",
+        "checked_at": "2026-12-27",
+        "source": "Google Search Console URL Inspection in Chrome on the www property",
+        "request_result": "Inspected. Property indexing request limit reached earlier today.",
+        "next_check": "2027-01-02"
+      }
+    },
+    {
+      "section": "best/things-to-do",
+      "slug": "this-weekend-december-4-6-refresh",
+      "status": "superseded",
+      "follow_up_completed_on": "2026-12-27",
+      "superseded_by": "https://www.thepittsburghwire.com/best/things-to-do/this-weekend/",
+      "source_check": {
+        "date": "2026-12-27",
+        "summary": "Historical December 4–6 and later dated guide instructions resolved by the January 1–3 revision at the permanent weekend canonical. Continue that service guide under the live slug."
+      },
+      "url": "https://www.thepittsburghwire.com/best/things-to-do/this-weekend/"
+    }
+  ],
+  "preflight": {
+    "repeatable_search_benchmarks": {
+      "measurement": "Google Chrome Web pws=0; visible external headings, IP area recorded. One query at launch.",
+      "entries": [
+        {
+          "slug": "this-weekend",
+          "section": "best/things-to-do",
+          "query": "Things to do in Pittsburgh this weekend January 1-3 2027",
+          "baseline": {
+            "checked_at": "2026-12-27",
+            "footer_location": "Zelienople, Pennsylvania",
+            "wire_article_on_first_page": false,
+            "wire_web_result_position": null,
+            "leading_relevant_sites": [
+              "Pittsburgh Events",
+              "VisitPITTSBURGH",
+              "Venunite",
+              "Pittsburgh Downtown Partnership",
+              "Eventbrite"
+            ],
+            "observed_results": 9
+          },
+          "next_check": "2026-12-31",
+          "capture": "In Chrome use pws=0, record displayed location and first-page result headings for the same search. Keep all Web observations separate from actual property impressions in GSC."
+        }
+      ]
+    }
+  },
+  "search_submission_receipts": {
+    "date": "2026-12-27",
+    "indexnow": {
+      "http_status": 200,
+      "canonical_urls": [
+        "https://www.thepittsburghwire.com/best/things-to-do/this-weekend/"
+      ],
+      "submitted": "2026-12-27T18:32:00.052167+00:00",
+      "key_checked": true
+    },
+    "brave": {
+      "directly_accepted_urls": [
+        "https://www.thepittsburghwire.com/best/things-to-do/this-weekend/"
+      ],
+      "confirmation": "Success. Thank you for your submission."
+    },
+    "follow_up_batches": [
+      {
+        "date": "2026-12-27",
+        "urls": [
+          "https://www.thepittsburghwire.com/best/things-to-do/this-weekend/"
+        ],
+        "indexnow_http_status": 200,
+        "brave_direct_confirmed": true
+      }
+    ]
+  },
+  "direct_brave_remaining": 0
+}
