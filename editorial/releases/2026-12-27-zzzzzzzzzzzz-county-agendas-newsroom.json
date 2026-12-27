@@ -1,0 +1,498 @@
+{
+  "date": "2026-12-27",
+  "status": "published_verified",
+  "production_commit": "5230ec0a56087cb09f9ee8b5bb9f400234fc41f2",
+  "quality_check": "Five November 28 reports updated December 27. Fixed homestead metadata before direct submissions. Build checked 4921 pages, 224480 local links, 51445 structured addresses and 4353 sitemap URLs with zero errors. Five exact article matches, dated canonical sitemap entries, discovery and Chrome review. Confirmations record submissions only.",
+  "entries": [
+    {
+      "section": "news",
+      "slug": "allegheny-county-property-reassessment-december-2-2026",
+      "url": "https://www.thepittsburghwire.com/news/allegheny-county-property-reassessment-december-2-2026",
+      "status": "update_verified",
+      "production_commit": "5230ec0a56087cb09f9ee8b5bb9f400234fc41f2",
+      "content_review": "Checked cancellation and status of 13892-26 against the court schedule. Distinguished regular appeals, two notice deadlines and 49.3% factor from countywide work. Verified Act 50 and future longstanding-resident program with parcel examples.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/allegheny-county-property-reassessment-december-2-2026",
+        "verified_at": "2026-12-27T21:48:26.776575+00:00",
+        "http": 200,
+        "words": 2649,
+        "body_sha256": "898024ff0bc8684ef1eb71ef83ef2f845800197c727d743dede55b42948f6eb4",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-27"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_paragraph_words_chrome": 2649,
+        "horizontal_overflow_px": 0,
+        "missing_fragments": 0,
+        "news_sitemap_occurrences": 0,
+        "main_sitemap_occurrences": 1,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission."
+      },
+      "follow_up_check_from": "2026-12-31",
+      "follow_up": "Retire expiring 2025 rebate link after December 31. Recheck assessment agenda, any intervening court order, new January hearings and county homestead form before January 4 and March 1.",
+      "follow_up_sources": [
+        "https://allegheny.legistar.com/MeetingDetail.aspx?GUID=63CDFE16-E1D3-42F4-A713-46C5EF283E32&ID=1469181&Options=info%7C&Search=",
+        "https://allegheny.legistar.com/LegislationDetail.aspx?FullText=1&GUID=163871A1-8EF3-44FE-A153-82F7664513E9&ID=7956938",
+        "https://www.alleghenycounty.us/Services/Property-Assessments-and-Real-Estate/Appeals/Board-of-Property-Assessment-Appeals-and-Review-BPAAR",
+        "https://www.alleghenycounty.us/files/assets/county/v/8/government/property-assessments-and-real-estate/documents/bpaar/appeals-tip-sheet.pdf",
+        "https://www.alleghenycounty.us/Services/Property-Assessments-and-Real-Estate/Appeals",
+        "https://realestate.alleghenycounty.us/",
+        "https://www.alleghenycounty.us/Services/Property-Assessments-and-Real-Estate/Property-Record-Search",
+        "https://realestate.alleghenycounty.us/Disclaimer",
+        "https://www.alleghenycounty.us/Services/Property-Assessments-and-Real-Estate/Tax-Abatements-and-Exemptions/HomesteadFarmstead-Exclusion-Act-50",
+        "https://allegheny.legistar.com/LegislationDetail.aspx?FullText=1&GUID=73156E46-99EE-4BD3-A2A6-5673A9617108&ID=7829269",
+        "https://www.alleghenycounty.us/News-Articles/Allegheny-County-Press-Releases/August-2026/8-17-26-Countywide-Reassessment",
+        "https://www.post-gazette.com/news/politics-local/2026/10/16/allegheny-county-property-reassessment-judge/stories/202610160052/",
+        "https://www.alleghenycounty.us/Government/Court-Related/Civil-and-Family-Court-Records",
+        "https://content.govdelivery.com/accounts/PAALLEGHENYCO/bulletins/4255f50",
+        "https://www.alleghenycounty.us/Government/Records/Open-Records/Court-Records",
+        "https://www.alleghenycounty.us/Services/Property-Assessments-and-Real-Estate/Tax-Abatements-and-Exemptions",
+        "https://www.alleghenycounty.us/Government/Row-Offices/County-Council/Council-Meetings",
+        "https://www.alleghenycounty.us/Government/Row-Offices/County-Council/Contact-County-Council"
+      ],
+      "source_check": {
+        "date": "2026-12-27",
+        "summary": "Checked cancellation and status of 13892-26 against the court schedule. Distinguished regular appeals, two notice deadlines and 49.3% factor from countywide work. Verified Act 50 and future longstanding-resident program with parcel examples."
+      },
+      "search_console": {
+        "previous_observation": {
+          "status": "unknown to Google",
+          "next_check": "2026-11-30",
+          "referring_sitemaps_detected": false,
+          "checked_at": "2026-11-29 01:29:58 UTC"
+        },
+        "status": "indexed",
+        "inspection_result": "URL is on Google. Page is indexed.",
+        "checked_at": "2026-12-27",
+        "source": "Google Search Console URL Inspection in Chrome, www URL-prefix property. Exact inspected URL verified before reading page indexing.",
+        "next_check": "2027-01-10"
+      }
+    },
+    {
+      "section": "news",
+      "slug": "new-granada-centre-avenue-county-tax-abatement",
+      "url": "https://www.thepittsburghwire.com/news/new-granada-centre-avenue-county-tax-abatement",
+      "status": "update_verified",
+      "production_commit": "bf57f4cd4b05e6756d1a5a9c9d421b3bc97f8e5e",
+      "content_review": "Matched both lots, December 1 hold and subsequent listing without final disposition. Compared the entry address with the parcel description. Checked Pitt's studio, Jazz, purchasing, writing and tour pages. Separated the proposed five-year period from public access.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/new-granada-centre-avenue-county-tax-abatement",
+        "verified_at": "2026-12-27T21:48:26.786003+00:00",
+        "http": 200,
+        "words": 3039,
+        "body_sha256": "3fe662aea405fe25e7e68dcf48741ed2cf43ac83fd198ef72c3411da128fdb87",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-27"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_paragraph_words_chrome": 3039,
+        "horizontal_overflow_px": 0,
+        "missing_fragments": 0,
+        "news_sitemap_occurrences": 0,
+        "main_sitemap_occurrences": 1,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission."
+      },
+      "follow_up_check_from": "2027-01-04",
+      "follow_up": "Check December 15 minutes, Council action, county executive record and the dated Jazz Wednesdays listing. Confirm supplier visit by January 12.",
+      "follow_up_sources": [
+        "https://alleghenycounty.legistar.com/LegislationDetail.aspx?GUID=9921C4EC-71F7-4749-AAEA-F8016B7760D3&ID=8321278&FullText=1",
+        "https://www.hilldistrict.org/newgranada/",
+        "https://www.cec.pitt.edu/hilldistrict",
+        "https://www.cec.pitt.edu/hilldistrict/programs/cec-tours-and-info-sessions",
+        "https://www.rideprt.org/detours/",
+        "https://www.cec.pitt.edu/hilldistrict/programs/pitt-jazz-wednesdays-hill",
+        "https://www.cec.pitt.edu/hilldistrict/calendar",
+        "https://www.cec.pitt.edu/hilldistrict/programs",
+        "https://www.cec.pitt.edu/hilldistrict/steam-studio",
+        "https://www.cec.pitt.edu/hilldistrict/programs/pitt-purchasing-office-hours",
+        "https://www.cec.pitt.edu/hilldistrict/programs/grant-writing",
+        "https://www.pittwire.pitt.edu/features-articles/2026/08/18/hill-district-cec-ribbon-cutting",
+        "https://www.hilldistrict.org/newgranadasquare/",
+        "https://www.ura.org/news/significant-updates-coming-to-new-granada-in-the-hill-district",
+        "https://alleghenycounty.legistar.com/MeetingDetail.aspx?GUID=D8D225FF-EC7E-4495-B348-C0B9EE113AFA&ID=1469405",
+        "https://alleghenycounty.legistar.com/MeetingDetail.aspx?ID=1476069&GUID=EBE624D7-965B-4602-8405-27F247378290&Options=info%7C&Search=",
+        "https://alleghenycounty.legistar.com/MeetingDetail.aspx?ID=1477379&GUID=55F361D3-D559-4EB2-BCF2-F741CA9D6565&Options=info%7C&Search=",
+        "https://realestate.alleghenycounty.us/",
+        "https://www.alleghenycounty.us/Services/Property-Assessments-and-Real-Estate/Tax-Abatements-and-Exemptions",
+        "https://www.alleghenycounty.us/Government/Row-Offices/County-Council"
+      ],
+      "source_check": {
+        "date": "2026-12-27",
+        "summary": "Matched both lots, December 1 hold and subsequent listing without final disposition. Compared the entry address with the parcel description. Checked Pitt's studio, Jazz, purchasing, writing and tour pages. Separated the proposed five-year period from public access."
+      }
+    },
+    {
+      "section": "news",
+      "slug": "pittsburgh-public-schools-2027-budget-hearing-december-9",
+      "url": "https://www.thepittsburghwire.com/news/pittsburgh-public-schools-2027-budget-hearing-december-9",
+      "status": "update_verified",
+      "production_commit": "bf57f4cd4b05e6756d1a5a9c9d421b3bc97f8e5e",
+      "content_review": "Verified December 23 budget resolution, levy and exclusion in BoardDocs. Compared pages 3 and 4, reconciled $736,080,154 operating with $738,580,154 including prior commitments. Added enrollment timing, household examples and school start times.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/pittsburgh-public-schools-2027-budget-hearing-december-9",
+        "verified_at": "2026-12-27T21:48:26.793797+00:00",
+        "http": 200,
+        "words": 2677,
+        "body_sha256": "35f9f5ebadf94e97589baa9c76a48daac37ff0042c89347f2a083ca80326013f",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-27"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_paragraph_words_chrome": 2697,
+        "horizontal_overflow_px": 0,
+        "missing_fragments": 0,
+        "news_sitemap_occurrences": 0,
+        "main_sitemap_occurrences": 1,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission."
+      },
+      "follow_up_check_from": "2027-01-04",
+      "follow_up": "Recheck district final budget book, minutes, transportation assignments and magnet list before January 8, then pre-K details before February 1.",
+      "follow_up_sources": [
+        "https://go.boarddocs.com/pa/pghboe/Board.nsf/pfiles/E32MW35D2A45/$file/2027%20Budget%20Resolution%20-%2010.457%20Mills%2012-23-26%20Updated%20FINAL.pdf",
+        "https://www.post-gazette.com/education/k-12-schools/pittsburgh-public-schools-budget-walters-6DZKMRKY5ZCPRJYEKD63YR6WQM/",
+        "https://www.wpxi.com/news/local/pittsburgh-public-schools-passes-nearly-736m-budget-2027/ZDYFQQ6G35HFHA4J3GHAT25M64/",
+        "https://www.wesanews.org/education/2026-12-23/pittsburgh-public-schools-board-approves-2027-budget-superintendent-contract",
+        "https://www.pghschools.org/departments/budget-finance/office-of-budget-development",
+        "https://www.pghschools.org/fs/resource-manager/view/9e9d5909-89f6-40ad-a6d6-16b17c4bc75e",
+        "https://resources.finalsite.net/images/v1794842412/pghschoolsorg/z3fn7avxuhzkge5ocscc/_2027PreliminaryBudgetBook111626-Public.pdf",
+        "https://go.boarddocs.com/pa/pghboe/Board.nsf/pfiles/E2EKBN511848/$file/Real%20Property%20Tax%20Levies%20Resolution%202027.pdf",
+        "https://apps.alleghenycounty.us/website/MuniProfile.asp?muni=89",
+        "https://go.boarddocs.com/pa/pghboe/Board.nsf/pfiles/E2VMD95AB440/$file/Homestead%20-%20farmstead%20and%20Gambling%20Funds%20(2027).pdf",
+        "https://apps.alleghenycounty.us/website/MuniProfile.asp?muni=74",
+        "https://www.pghschools.org/about/future-ready-dashboard",
+        "https://resources.finalsite.net/images/v1796929448/pghschoolsorg/wg6frenzphr5onvfqqbe/PittsburghPublicSchoolsCapitalPlan2027-2033SummaryDetailCombined.pdf",
+        "https://www.pghschools.org/about/board-of-directors/board-committees/budget-finance-committee",
+        "https://www.pghschools.org/post-details/~board/district-news-pittsburgh-public-schools-16247/post/news-release-pittsburgh-public-schools-announces-future-ready-facilities-plan-adjustments-following-community-feedback",
+        "https://www.scribd.com/document/1109863883/FRP-WWH-Doc-FINAL-FINAL-12-22-26-pdf",
+        "https://www.pghschools.org/departments/transportation/homepage",
+        "https://www.pghschools.org/about/enrollment/magnet-schools-homepage",
+        "https://www.pghschools.org/about/enrollment/magnet-schools-homepage/magnet-registration",
+        "https://go.boarddocs.com/PA/PGHBOE/BOARD.NSF/PUBLIC",
+        "https://www.pghschools.org/about/board-of-directors/board-minutes"
+      ],
+      "source_check": {
+        "date": "2026-12-27",
+        "summary": "Verified December 23 budget resolution, levy and exclusion in BoardDocs. Compared pages 3 and 4, reconciled $736,080,154 operating with $738,580,154 including prior commitments. Added enrollment timing, household examples and school start times."
+      },
+      "search_console": {
+        "status": "indexed",
+        "checked_at": "2026-11-29 00:17:09 UTC",
+        "last_crawl_as_displayed": "Nov 28, 2026, 10:16:06 AM",
+        "google_canonical": "Inspected URL",
+        "referring_sitemap": "https://www.thepittsburghwire.com/news-sitemap.xml",
+        "note": "Displayed crawl predates the latest preliminary-budget-book and reserve edits. Recheck crawl date before evaluating visibility changes."
+      }
+    },
+    {
+      "section": "news",
+      "slug": "pittsburgh-prt-bus-line-refresh-2027",
+      "url": "https://www.thepittsburghwire.com/news/pittsburgh-prt-bus-line-refresh-2027",
+      "status": "update_verified",
+      "production_commit": "bf57f4cd4b05e6756d1a5a9c9d421b3bc97f8e5e",
+      "content_review": "Compared approval and 2027 implementation language with current schedules, planned intervals and route maps for the 71A, P78 and 28X. Verified Robinson shopping stops, weekend Oakmont service, and committee and board dates.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/pittsburgh-prt-bus-line-refresh-2027",
+        "verified_at": "2026-12-27T21:48:26.800253+00:00",
+        "http": 200,
+        "words": 2556,
+        "body_sha256": "374b448d4baa800c15b385a45856c20bdd3862cc06bfc203ec6c9ae0429d9339",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-27"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_paragraph_words_chrome": 2591,
+        "horizontal_overflow_px": 0,
+        "missing_fragments": 0,
+        "news_sitemap_occurrences": 0,
+        "main_sitemap_occurrences": 1,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission."
+      },
+      "follow_up_check_from": "2027-01-04",
+      "follow_up": "Check final implementation date, August stop lists and holiday timetable. Review January 21 and 29 meeting material when posted.",
+      "follow_up_sources": [
+        "https://engage.rideprt.org/buslineredesign",
+        "https://www.rideprt.org/schedule-finder",
+        "https://engage.rideprt.org/buslineredesign/BLR-finaldraft-findmyroute",
+        "https://www.rideprt.org/about-us/prt-board/meetings/",
+        "https://www.rideprt.org/about-us/prt-board/meetings/board-meeting-documents/",
+        "https://www.rideprt.org/globalassets/documents/board-documents/2026/november-2026/november-2026-planning-and-stakeholder-relations-committee-agenda.pdf#page=9",
+        "https://www.rideprt.org/newsroom/news-releases/prt-board-approves-bus-line-refresh--pittsburgh-regional-transit/",
+        "https://www.rideprt.org/contact-us/",
+        "https://rideprt.org/globalassets/active-schedules/71A.pdf",
+        "https://engage.rideprt.org/buslineredesign/BLR-route-85",
+        "https://engage.rideprt.org/buslineredesign/BLR-route-71X",
+        "https://engage.rideprt.org/buslineredesign/BLR-route-62X",
+        "https://hdp-us-prod-app-rideprt-engage-files.s3.us-west-2.amazonaws.com/1217/8611/7803/FrequencyHoursTable_Weekday.pdf",
+        "https://hdp-us-prod-app-rideprt-engage-files.s3.us-west-2.amazonaws.com/9717/8611/7803/FrequencyHoursTable_Saturday.pdf",
+        "https://hdp-us-prod-app-rideprt-engage-files.s3.us-west-2.amazonaws.com/5217/8611/7803/FrequencyHoursTable_Sunday.pdf",
+        "https://engage.rideprt.org/buslineredesign/BLR-route-9",
+        "https://engage.rideprt.org/buslineredesign/BLR-route-45",
+        "https://www.rideprt.org/globalassets/active-schedules/28x.pdf",
+        "https://engage.rideprt.org/buslineredesign/BLR-route-28X",
+        "https://engage.rideprt.org/buslineredesign/BLR-route-25",
+        "https://www.rideprt.org/globalassets/active-schedules/p78.pdf",
+        "https://engage.rideprt.org/buslineredesign/BLR-route-78",
+        "https://engage.rideprt.org/buslineredesign/BLR-route-P1",
+        "https://engage.rideprt.org/buslineredesign/BLR-route-61X",
+        "https://engage.rideprt.org/buslineredesign/frequently-asked-questions",
+        "https://www.rideprt.org/fares-and-payment",
+        "https://www.rideprt.org/detours/",
+        "https://truetime.rideprt.org/bustime/home.jsp",
+        "https://rideprt.org/contact-us/downtown-service-center/"
+      ],
+      "source_check": {
+        "date": "2026-12-27",
+        "summary": "Compared approval and 2027 implementation language with current schedules, planned intervals and route maps for the 71A, P78 and 28X. Verified Robinson shopping stops, weekend Oakmont service, and committee and board dates."
+      }
+    },
+    {
+      "section": "news",
+      "slug": "jacks-run-bridge-ross-replacement-detour-november-2026",
+      "url": "https://www.thepittsburghwire.com/news/jacks-run-bridge-ross-replacement-detour-november-2026",
+      "status": "update_verified",
+      "production_commit": "bf57f4cd4b05e6756d1a5a9c9d421b3bc97f8e5e",
+      "content_review": "Used county map, bridge schedule and capital documents with utility work list. Separated closure limits, travel on the open section, water work and bridge dates. Checked local access, detour, engineering and construction amounts.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/jacks-run-bridge-ross-replacement-detour-november-2026",
+        "verified_at": "2026-12-27T21:48:26.806089+00:00",
+        "http": 200,
+        "words": 2545,
+        "body_sha256": "3b8db643d13edebd0ac71c4a4f2a1c9b395d847357d78a0214427b9fce5913e5",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-27"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_paragraph_words_chrome": 2545,
+        "horizontal_overflow_px": 0,
+        "missing_fragments": 0,
+        "news_sitemap_occurrences": 0,
+        "main_sitemap_occurrences": 1,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission."
+      },
+      "follow_up_check_from": "2026-12-28",
+      "follow_up": "After 2 p.m. confirm the interstate notice has expired, recheck January 2, and track both May utility work and the county's December 2027 forecast.",
+      "follow_up_sources": [
+        "https://alcogis.maps.arcgis.com/apps/mapviewer/index.html?webmap=e40476ba89004073b13e16397ca91a29",
+        "https://engagement.alleghenycounty.us/jacks-run-bridge-no-3-replacement-project",
+        "https://alcogis.maps.arcgis.com/apps/mapviewer/index.html?webmap=f5c4ea7765b041dba9be1ea52416143a",
+        "https://www.rideprt.org/",
+        "https://westviewwater.org/line-replacement-projects/",
+        "https://westviewwater.org/contact-us/",
+        "https://content.govdelivery.com/accounts/PAALLEGHENYCO/bulletins/3e7e743",
+        "https://www.ross.pa.us/alertcenter.aspx?AID=153",
+        "https://ross.pa.us/CivicSend/ViewMessage/message/298627",
+        "https://www.alleghenycounty.us/News-Articles/Allegheny-County-Press-Releases/August-2026-PR/8-14-26-Upcoming-I-279-HOV-Closures-for-Jacks-Run-Bridge-Project-Announced",
+        "https://www.alleghenycounty.us/News-Articles/Allegheny-County-Press-Releases/October-2026/10-21-26-I-279-Lane-Closures",
+        "https://www.pa.gov/agencies/penndot/news-and-media/newsroom/district-11/2026/i-279--i-579--high-occupancy-vehicle--hov--lane-inspection-activ",
+        "https://www.pa.gov/agencies/penndot/news-and-media/newsroom/district-11/2026/i-279-anti-icing-system-maintenance-work-continues-monday-in-all",
+        "https://www.511pa.com/",
+        "https://www.alleghenycounty.us/files/assets/county/v/2/government/budget-amp-finance/2027/final_capital_grants_sa_trust-agency_2027-comprehensive-fiscal-plan.pdf",
+        "https://www.alleghenycounty.us/Projects-and-Initiatives/Public-Works/Projects-and-Closures",
+        "https://www.ross.pa.us/136/Notifications",
+        "https://www.ross.pa.us/alertcenter.aspx?CID=9"
+      ],
+      "source_check": {
+        "date": "2026-12-27",
+        "summary": "Used county map, bridge schedule and capital documents with utility work list. Separated closure limits, travel on the open section, water work and bridge dates. Checked local access, detour, engineering and construction amounts."
+      },
+      "search_console": {
+        "status": "indexed",
+        "checked_at": "2026-11-28 23:21:13 UTC",
+        "last_crawl_as_displayed": "Nov 28, 2026, 6:17:14 PM",
+        "crawler": "Googlebot smartphone",
+        "fetch": "Successful",
+        "google_canonical": "Inspected URL",
+        "referring_sitemaps_detected": false
+      }
+    }
+  ],
+  "preflight": {
+    "repeatable_search_benchmarks": {
+      "measurement": "Exact queries in Chrome with pws=0, visible Web headings, IP location and URL versus leading sources. Observe rank independently from submissions. Use direct GSC for clicks and impressions.",
+      "entries": [
+        {
+          "section": "news",
+          "slug": "allegheny-county-property-reassessment-december-2-2026",
+          "query": "Allegheny County reassessment 2028 January 2027 appeals",
+          "baseline": {
+            "checked_at": "2026-12-27",
+            "footer_location": "Zelienople, Pennsylvania",
+            "source": "Chrome Google Web pws=0, results not personalized. Position among visible linked web headings. Release-day result may reflect an earlier version.",
+            "wire_article_on_first_page": false,
+            "wire_web_result_position": null,
+            "leading_relevant_sites": [
+              "www.alleghenycounty.us",
+              "www.pghfirm.com",
+              "www.alleghenycounty.us",
+              "kaybarchettirealtor.com"
+            ],
+            "linked_web_headings_checked": 9
+          },
+          "next_check": "2027-01-03",
+          "capture": "Check unchanged query and exact article on Google Web in Chrome, record footer, normal result position, competing outlets and GSC URL metrics separately."
+        },
+        {
+          "section": "news",
+          "slug": "new-granada-centre-avenue-county-tax-abatement",
+          "query": "New Granada Hill District Pitt jazz Wylie Avenue",
+          "baseline": {
+            "checked_at": "2026-12-27",
+            "footer_location": "Zelienople, Pennsylvania",
+            "source": "Chrome Google Web pws=0, results not personalized. Position among visible linked web headings. Release-day result may reflect an earlier version.",
+            "wire_article_on_first_page": false,
+            "wire_web_result_position": null,
+            "leading_relevant_sites": [
+              "pittsburghurbanmedia.com",
+              "www.thepittsburghwire.com",
+              "www.wesa.fm",
+              "www.hilldistrict.org"
+            ],
+            "linked_web_headings_checked": 8
+          },
+          "next_check": "2027-01-03",
+          "capture": "Check unchanged query and exact article on Google Web in Chrome, record footer, normal result position, competing outlets and GSC URL metrics separately."
+        },
+        {
+          "section": "news",
+          "slug": "pittsburgh-public-schools-2027-budget-hearing-december-9",
+          "query": "Pittsburgh Public Schools 2027 operating budget approved December 23",
+          "baseline": {
+            "checked_at": "2026-12-27",
+            "footer_location": "Zelienople, Pennsylvania",
+            "source": "Chrome Google Web pws=0, results not personalized. Position among visible linked web headings. Release-day result may reflect an earlier version.",
+            "wire_article_on_first_page": false,
+            "wire_web_result_position": null,
+            "leading_relevant_sites": [
+              "triblive.com",
+              "www.cbsnews.com",
+              "www.wesa.fm",
+              "www.post-gazette.com"
+            ],
+            "linked_web_headings_checked": 7
+          },
+          "next_check": "2027-01-03",
+          "capture": "Check unchanged query and exact article on Google Web in Chrome, record footer, normal result position, competing outlets and GSC URL metrics separately."
+        },
+        {
+          "section": "news",
+          "slug": "pittsburgh-prt-bus-line-refresh-2027",
+          "query": "Pittsburgh PRT 28X Robinson bus line refresh August 2027",
+          "baseline": {
+            "checked_at": "2026-12-27",
+            "footer_location": "Zelienople, Pennsylvania",
+            "source": "Chrome Google Web pws=0, results not personalized. Position among visible linked web headings. Release-day result may reflect an earlier version.",
+            "wire_article_on_first_page": true,
+            "wire_web_result_position": 2,
+            "leading_relevant_sites": [
+              "engage.rideprt.org",
+              "www.thepittsburghwire.com",
+              "www.rideprt.org",
+              "engage.rideprt.org"
+            ],
+            "linked_web_headings_checked": 9
+          },
+          "next_check": "2027-01-03",
+          "capture": "Check unchanged query and exact article on Google Web in Chrome, record footer, normal result position, competing outlets and GSC URL metrics separately."
+        },
+        {
+          "section": "news",
+          "slug": "jacks-run-bridge-ross-replacement-detour-november-2026",
+          "query": "Jacks Run Bridge Ross detour completion December 2027",
+          "baseline": {
+            "checked_at": "2026-12-27",
+            "footer_location": "Zelienople, Pennsylvania",
+            "source": "Chrome Google Web pws=0, results not personalized. Position among visible linked web headings. Release-day result may reflect an earlier version.",
+            "wire_article_on_first_page": true,
+            "wire_web_result_position": 3,
+            "leading_relevant_sites": [
+              "www.alleghenycounty.us",
+              "www.ross.pa.us",
+              "www.thepittsburghwire.com",
+              "triblive.com"
+            ],
+            "linked_web_headings_checked": 9
+          },
+          "next_check": "2027-01-03",
+          "capture": "Check unchanged query and exact article on Google Web in Chrome, record footer, normal result position, competing outlets and GSC URL metrics separately."
+        }
+      ]
+    }
+  },
+  "search_submission_receipts": {
+    "date": "2026-12-27",
+    "indexnow": {
+      "http_status": 200,
+      "canonical_urls": [
+        "https://www.thepittsburghwire.com/news/allegheny-county-property-reassessment-december-2-2026",
+        "https://www.thepittsburghwire.com/news/new-granada-centre-avenue-county-tax-abatement",
+        "https://www.thepittsburghwire.com/news/pittsburgh-public-schools-2027-budget-hearing-december-9",
+        "https://www.thepittsburghwire.com/news/pittsburgh-prt-bus-line-refresh-2027",
+        "https://www.thepittsburghwire.com/news/jacks-run-bridge-ross-replacement-detour-november-2026"
+      ],
+      "receipts": [
+        {
+          "urls": [
+            "https://www.thepittsburghwire.com/news/allegheny-county-property-reassessment-december-2-2026",
+            "https://www.thepittsburghwire.com/news/new-granada-centre-avenue-county-tax-abatement",
+            "https://www.thepittsburghwire.com/news/pittsburgh-public-schools-2027-budget-hearing-december-9",
+            "https://www.thepittsburghwire.com/news/pittsburgh-prt-bus-line-refresh-2027",
+            "https://www.thepittsburghwire.com/news/jacks-run-bridge-ross-replacement-detour-november-2026"
+          ],
+          "submitted": "2026-12-27T21:48:27.408488+00:00",
+          "key_checked": true,
+          "http": 200,
+          "response": ""
+        }
+      ]
+    },
+    "brave": {
+      "directly_accepted_urls": [
+        "https://www.thepittsburghwire.com/news/allegheny-county-property-reassessment-december-2-2026",
+        "https://www.thepittsburghwire.com/news/new-granada-centre-avenue-county-tax-abatement",
+        "https://www.thepittsburghwire.com/news/pittsburgh-public-schools-2027-budget-hearing-december-9",
+        "https://www.thepittsburghwire.com/news/pittsburgh-prt-bus-line-refresh-2027",
+        "https://www.thepittsburghwire.com/news/jacks-run-bridge-ross-replacement-detour-november-2026"
+      ],
+      "confirmation": "Success. Thank you for your submission."
+    },
+    "follow_up_batches": [
+      {
+        "date": "2026-12-27",
+        "urls": [
+          "https://www.thepittsburghwire.com/news/allegheny-county-property-reassessment-december-2-2026",
+          "https://www.thepittsburghwire.com/news/new-granada-centre-avenue-county-tax-abatement",
+          "https://www.thepittsburghwire.com/news/pittsburgh-public-schools-2027-budget-hearing-december-9",
+          "https://www.thepittsburghwire.com/news/pittsburgh-prt-bus-line-refresh-2027",
+          "https://www.thepittsburghwire.com/news/jacks-run-bridge-ross-replacement-detour-november-2026"
+        ],
+        "indexnow_http_status": 200,
+        "brave_direct_confirmed": true
+      }
+    ]
+  },
+  "direct_brave_remaining": 0,
+  "related_commits": [
+    "bf57f4cd4b05e6756d1a5a9c9d421b3bc97f8e5e",
+    "5230ec0a56087cb09f9ee8b5bb9f400234fc41f2"
+  ]
+}
