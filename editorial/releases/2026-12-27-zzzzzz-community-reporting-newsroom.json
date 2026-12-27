@@ -1,0 +1,912 @@
+{
+  "date": "2026-12-27",
+  "status": "published_verified",
+  "production_commit": "9194f9954861068f814d048d10aeab13d45f95c8",
+  "quality_check": "Four first releases and four reporting updates. Last build 4917 pages and 224285 local links with no errors. Live body comparison, main sitemap dates, article archive, news sitemap freshness, Chrome layout and exact URL checks passed. Six record reviews retained prior publication dates and receipts. Search Console property quota prevented three new URL checks. A previous timed-out result was not attributed to a different URL.",
+  "entries": [
+    {
+      "section": "news",
+      "slug": "frick-environmental-center-accessibility-upgrades-pittsburgh",
+      "url": "https://www.thepittsburghwire.com/news/frick-environmental-center-accessibility-upgrades-pittsburgh",
+      "status": "update_verified",
+      "production_commit": "9194f9954861068f814d048d10aeab13d45f95c8",
+      "content_review": "Observed a required comment field and Open status in Chrome. The Conservancy says Trackchairs are closed until spring while the separate Sensory Nature Trail is open. Described two routes to the Barn and fixed two missing park destinations. No survey sent.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/frick-environmental-center-accessibility-upgrades-pittsburgh",
+        "verified_at": "2026-12-27T19:27:28.108296+00:00",
+        "http": 200,
+        "words": 2309,
+        "body_sha256": "6ff923e194abddc35ea1b05fac3ab9f444fbbbb8c3573ab9bb98c636bd8d44b1",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-27"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_paragraph_words_chrome": 2309,
+        "horizontal_overflow_px": 0,
+        "missing_fragments": 0,
+        "news_sitemap_occurrences": 0,
+        "main_sitemap_occurrences": 1,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission."
+      },
+      "follow_up_check_from": "2027-01-11",
+      "follow_up": "Check Engage PGH for survey closing date, design changes or funding. Recheck 2027 event notice and Trackchair reservations in March.",
+      "follow_up_sources": [
+        "https://engage.pittsburghpa.gov/frick-ada",
+        "https://engage.pittsburghpa.gov/fec-sensory-classroom",
+        "https://pittsburghparks.org/odssnt/",
+        "https://www.rideprt.org/",
+        "https://pittsburghparks.org/trackchair-program/"
+      ],
+      "source_check": {
+        "date": "2026-12-27",
+        "summary": "Observed a required comment field and Open status in Chrome. The Conservancy says Trackchairs are closed until spring while the separate Sensory Nature Trail is open. Described two routes to the Barn and fixed two missing park destinations. No survey sent."
+      },
+      "search_console": {
+        "previous_observation": {
+          "status": "inspection pending",
+          "next_check": "2026-12-01",
+          "public_query": "Frick Environmental Center accessibility upgrades Pittsburgh"
+        },
+        "status": "indexed",
+        "inspection_result": "URL is on Google. Page is indexed.",
+        "checked_at": "2026-12-27",
+        "source": "Google Search Console URL Inspection in Chrome, www URL-prefix property. Exact inspected URL verified before reading page indexing.",
+        "next_check": "2027-01-10"
+      }
+    },
+    {
+      "section": "news",
+      "slug": "pittsburgh-housing-opportunity-fund-2027-december-meeting",
+      "url": "https://www.thepittsburghwire.com/news/pittsburgh-housing-opportunity-fund-2027-december-meeting",
+      "status": "update_verified",
+      "production_commit": "9194f9954861068f814d048d10aeab13d45f95c8",
+      "content_review": "Reviewed URA agenda, archive, provider intake and committee record. Replaced obsolete registration and developer deadline prompts. Verified December 2 and 9 holds in Council history and kept three building subsidies separate from current rental help.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/pittsburgh-housing-opportunity-fund-2027-december-meeting",
+        "verified_at": "2026-12-27T19:27:28.117238+00:00",
+        "http": 200,
+        "words": 2053,
+        "body_sha256": "906ca703f0ceb051d89047798d1719a9647793d4099d4d878ed51f80719f45b6",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-27"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_paragraph_words_chrome": 2053,
+        "horizontal_overflow_px": 0,
+        "missing_fragments": 0,
+        "news_sitemap_occurrences": 0,
+        "main_sitemap_occurrences": 1,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission."
+      },
+      "follow_up_check_from": "2027-01-05",
+      "follow_up": "Check for December advisory record, updated program intake, final budget detail by line, amendments to 2026-1114 and next URA minutes on January 21.",
+      "follow_up_sources": [
+        "https://www.ura.org/media/W1siZiIsIjIwMjYvMTEvMTAvODBiZndmbnp2bV9OT1ZFTUJFUl8yMDI2X1VSQV9SRUdVTEFSX0JPQVJEX01FRVRJTkdfQUdFTkRBX0ZJTkFMLnBkZiJdXQ/NOVEMBER%202026%20URA%20REGULAR%20BOARD%20MEETING%20AGENDA%20-%20FINAL.pdf",
+        "https://www.youtube.com/watch?v=ug9X6iMQ754&t=3220s",
+        "https://www.pittsburghpa.gov/files/assets/city/v/1/omb/documents/operating-budgets/2027-mayors-operating-budget.pdf",
+        "https://www.ura.org/media/W1siZiIsIjIwMjYvMTEvMjcveGd4ZjVvc3V3XzEyXzFfMjAyNl9IT0ZfQUJfQWdlbmRhXy5wZGYiXV0/12-1-2026%20HOF%20AB%20Agenda%20.pdf",
+        "https://www.ura.org/pages/hof-meeting-agendas-and-minutes",
+        "https://catapultpittsburgh.org/programs/",
+        "https://www.ura.org/pages/housing-legal-assistance",
+        "https://www.ura.org/pages/rental-gap-program",
+        "https://www.ura.org/pages/board-meeting-notices-agendas-and-minutes",
+        "https://www.ura.org/media/W1siZiIsIjIwMjYvMTIvMDkvM2Z0bHc1dDgyel9ERUNFTUJFUl8yMDI2X1VSQV9SRUdVTEFSX0JPQVJEX01FRVRJTkdfQUdFTkRBX0ZJTkFMX3YyLnBkZiJdXQ/DECEMBER%202026%2B%20URA%20REGULAR%20BOARD%20MEETING%20AGENDA%20-FINAL-v2.pdf#page=24",
+        "https://www.prohousingpgh.org/commissions/urban-redevelopment-authority-board-meeting-summary-december-10-2026",
+        "https://www.hacp.gov/Find-Housing/Apply-for-Housing",
+        "https://www.pittsburghpa.gov/City-Government/The-City-Council/Clerks-Office/Council-Meeting-Schedule",
+        "https://pittsburgh.legistar.com/LegislationDetail.aspx?GUID=992F34F8-B1A9-42AD-9EE5-27AE9335C019&ID=8313267",
+        "https://actionhousing.org/our-services/allegheny-housing-stabilization-collaborative/",
+        "https://www.ura.org/pages/housing-stabilization-program",
+        "https://www.ura.org/pages/homeowner-assistance-program",
+        "https://actionhousing.org/our-services/home-allegheny-repair-programs/"
+      ],
+      "source_check": {
+        "date": "2026-12-27",
+        "summary": "Reviewed URA agenda, archive, provider intake and committee record. Replaced obsolete registration and developer deadline prompts. Verified December 2 and 9 holds in Council history and kept three building subsidies separate from current rental help."
+      },
+      "search_console": {
+        "status": "indexed",
+        "checked_at": "2026-11-28 23:27:58 UTC"
+      }
+    },
+    {
+      "section": "news",
+      "slug": "pittsburgh-library-digital-reading-audiobooks",
+      "url": "https://www.thepittsburghwire.com/news/pittsburgh-library-digital-reading-audiobooks",
+      "status": "update_verified",
+      "production_commit": "9194f9954861068f814d048d10aeab13d45f95c8",
+      "content_review": "Rechecked the card, PIN, local directory move and holiday timing. Explained what a daily cap message means and how to finish a loan after checkout stops. Added link to distinct regional reporting on the change.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/pittsburgh-library-digital-reading-audiobooks",
+        "verified_at": "2026-12-27T19:27:28.124318+00:00",
+        "http": 200,
+        "words": 2208,
+        "body_sha256": "fcd9dde7eab714bccdb6dd4a171639b2a8fa5d67ced101f8bb57a6ff56a9ed90",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-27"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_paragraph_words_chrome": 2249,
+        "horizontal_overflow_px": 0,
+        "missing_fragments": 0,
+        "news_sitemap_occurrences": 0,
+        "main_sitemap_occurrences": 1,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission."
+      },
+      "follow_up_check_from": "2027-01-04",
+      "follow_up": "Verify local sign-in links and help documentation. Recheck deadline and borrowing behavior January 31 and after February 1.",
+      "follow_up_sources": [
+        "https://elibrarycals.org/digital-media/",
+        "https://www.carnegielibrary.org/about/holiday-closure-schedule/",
+        "https://www.westernalleghenylibrary.org/books-more/eresources.html",
+        "https://elibrary.einetwork.net/",
+        "https://elibrarycals.org/",
+        "https://carnegiecarnegie.org/library/library-services/",
+        "https://tinybookspgh.com/",
+        "https://www.riverstonebookstore.com/audiobook-memberships",
+        "https://www.einetwork.net/library-services/",
+        "https://help.libbyapp.com/en-us/6289.htm",
+        "https://help.libbyapp.com/en-us/6198.htm",
+        "https://help.libbyapp.com/en-us/6017.htm",
+        "https://help.libbyapp.com/en-us/6143.htm",
+        "https://help.libbyapp.com/en-us/6013.htm",
+        "https://help.libbyapp.com/en-us/6005.htm",
+        "https://help.libbyapp.com/en-us/categories/listening-to-audiobooks.htm",
+        "https://help.libbyapp.com/en-us/6243.htm",
+        "https://carnegielibrary.org/hoopla-access-ending-january-2027/",
+        "https://elibrarycals.org/tip/hoopla-access-ending-january-2027/"
+      ],
+      "source_check": {
+        "date": "2026-12-27",
+        "summary": "Rechecked the card, PIN, local directory move and holiday timing. Explained what a daily cap message means and how to finish a loan after checkout stops. Added link to distinct regional reporting on the change."
+      }
+    },
+    {
+      "section": "news",
+      "slug": "pittsburgh-youth-climate-action-fund-december-2026-awards",
+      "url": "https://www.thepittsburghwire.com/news/pittsburgh-youth-climate-action-fund-december-2026-awards",
+      "status": "update_verified",
+      "production_commit": "9194f9954861068f814d048d10aeab13d45f95c8",
+      "content_review": "Matched City December 16 selection list to Engage timing. Replaced redundant decision estimates with individual participation routes in Larimer, Homewood, the Hill District and Oakland. Project completion deadline is April 15.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/pittsburgh-youth-climate-action-fund-december-2026-awards",
+        "verified_at": "2026-12-27T19:27:28.130187+00:00",
+        "http": 200,
+        "words": 2262,
+        "body_sha256": "fd7b6ea830f3926c3adbf2c56488892894a80e83f84dff301521191c874254a1",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-27"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_paragraph_words_chrome": 2262,
+        "horizontal_overflow_px": 0,
+        "missing_fragments": 0,
+        "news_sitemap_occurrences": 0,
+        "main_sitemap_occurrences": 1,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission."
+      },
+      "follow_up_check_from": "2027-01-15",
+      "follow_up": "Check sponsor pages, public events and spring showcase. Recheck March 15 and April 15 for results and participant accounts.",
+      "follow_up_sources": [
+        "https://www.pittsburghpa.gov/News-articles/Homepage/City-of-Pittsburgh-Selects-10-Local-Youth-Led-Climate-Projects-to-Receive-Bloomberg-Philanthropies%E2%80%99-Youth-Climate-Action-Fund-Microgrants",
+        "https://engage.pittsburghpa.gov/pgh-youth-climate-action-fund",
+        "https://www.pittsburghpa.gov/News-articles/Homepage/City-of-Pittsburgh-Opens-Applications-for-Youth-Climate-Action-Fund-Microgrants",
+        "https://pittsburgh.legistar.com/LegislationDetail.aspx?GUID=BC11C3DF-F6E2-4D82-8A9C-500963E4B24E&ID=8031264",
+        "https://content.govdelivery.com/accounts/PAPITT/bulletins/4153b0a",
+        "https://engage.pittsburghpa.gov/download_file/25770/2489"
+      ],
+      "source_check": {
+        "date": "2026-12-27",
+        "summary": "Matched City December 16 selection list to Engage timing. Replaced redundant decision estimates with individual participation routes in Larimer, Homewood, the Hill District and Oakland. Project completion deadline is April 15."
+      },
+      "search_console": {
+        "previous_observation": {
+          "status": "unknown to Google",
+          "next_check": "2026-12-07",
+          "public_query": "Pittsburgh Youth Climate Action Fund December 2026 awards",
+          "measurement": "Check the canonical with Search Console URL Inspection and record exact-URL Web clicks and impressions. Check the saved query in a browser and record competing results and search location.",
+          "checked_at": "2026-11-29T04:22:51.284Z",
+          "referring_sitemaps_detected": false,
+          "request_indexing": "Quota exceeded. Google did not accept the request."
+        },
+        "status": "indexed",
+        "inspection_result": "URL is on Google. Page is indexed.",
+        "checked_at": "2026-12-27",
+        "source": "Google Search Console URL Inspection in Chrome, www URL-prefix property. Exact inspected URL verified before reading page indexing.",
+        "next_check": "2027-01-10"
+      }
+    },
+    {
+      "section": "news",
+      "slug": "421-seventh-avenue-downtown-pittsburgh-affordable-apartments-2027",
+      "url": "https://www.thepittsburghwire.com/news/421-seventh-avenue-downtown-pittsburgh-affordable-apartments-2027",
+      "status": "published_verified",
+      "production_commit": "9194f9954861068f814d048d10aeab13d45f95c8",
+      "content_review": "Compared URA December 10 office conversion packet and Pro-Housing meeting report, state credits, agency list and provider pages. Broke out ten two-bedroom homes, vouchers, missing cross-tab of incomes, March target and August 2028 forecast. Voice vote attributed. No lease-up date claimed.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/421-seventh-avenue-downtown-pittsburgh-affordable-apartments-2027",
+        "verified_at": "2026-12-27T19:27:28.135919+00:00",
+        "http": 200,
+        "words": 2307,
+        "body_sha256": "32a3b0522db70f0d8c01691783c8b91877f57900ec7c12f1b2d0eb7f9a701c97",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-27"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_paragraph_words_chrome": 2307,
+        "horizontal_overflow_px": 0,
+        "missing_fragments": 0,
+        "news_sitemap_occurrences": 1,
+        "main_sitemap_occurrences": 1,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission."
+      },
+      "follow_up_check_from": "2027-01-21",
+      "follow_up": "Check URA December minutes and closing, PHFA commitments, March 2027 permit or financing status and the HACP waiting list. Confirm opening before directing applicants.",
+      "follow_up_sources": [
+        "https://www.hacp.gov/Find-Housing/Apply-for-Housing",
+        "https://www.ura.org/pages/hof-meeting-agendas-and-minutes",
+        "https://www.ura.org/pages/board-meeting-notices-agendas-and-minutes",
+        "https://www.ura.org/media/W1siZiIsIjIwMjYvMTIvMDkvM2Z0bHc1dDgyel9ERUNFTUJFUl8yMDI2X1VSQV9SRUdVTEFSX0JPQVJEX01FRVRJTkdfQUdFTkRBX0ZJTkFMX3YyLnBkZiJdXQ/DECEMBER%202026%2B%20URA%20REGULAR%20BOARD%20MEETING%20AGENDA%20-FINAL-v2.pdf#page=24",
+        "https://www.prohousingpgh.org/commissions/urban-redevelopment-authority-board-meeting-summary-december-10-2026",
+        "https://www.ura.org/pages/pittsburgh-downtown-conversion-program",
+        "https://www.hacp.gov/files/assets/hacp/v/1/comms/documents/moving-to-work-reports/2026-hcv-administrative-plan-effective-may-1-2026.pdf#page=90",
+        "https://www.phfa.org/forms/multifamily_news/news/2025/2025-lihtc-awards.pdf#page=1",
+        "https://www.ura.org/pages/rental-gap-program",
+        "https://www.pittsburghpa.gov/Business-Development/Permits-Licenses-and-Inspections/OneStopPGH-Permit-Center/What-is-the-Status-of-My-Permit",
+        "https://www.pa.gov/agencies/dhs/resources/for-residents/housing-resources",
+        "https://www.hacp.gov/Find-Housing/One-Stop-Shop"
+      ],
+      "source_check": {
+        "date": "2026-12-27",
+        "summary": "Compared URA December 10 office conversion packet and Pro-Housing meeting report, state credits, agency list and provider pages. Broke out ten two-bedroom homes, vouchers, missing cross-tab of incomes, March target and August 2028 forecast. Voice vote attributed. No lease-up date claimed."
+      },
+      "search_console": {
+        "source": "Google Search Console in Chrome for the www property",
+        "status": "unknown to Google",
+        "inspection_result": "URL is not on Google. Page is not indexed: URL is unknown to Google.",
+        "next_check": "2026-12-28",
+        "next_request_check": "2026-12-28",
+        "request_result": "No repeat requests after the property limit.",
+        "checked_at": "2026-12-27"
+      }
+    },
+    {
+      "section": "news",
+      "slug": "carnegie-mellon-sams-free-summer-research-pittsburgh-2027",
+      "url": "https://www.thepittsburghwire.com/news/carnegie-mellon-sams-free-summer-research-pittsburgh-2027",
+      "status": "published_verified",
+      "production_commit": "9194f9954861068f814d048d10aeab13d45f95c8",
+      "content_review": "Cross-checked CMU program, student housing, first-party portal and CMU examples with school reopening day. Covered two teacher letters including current math, separate fee if adding paid programs, travel, work samples, 2027 decision and presentation dates.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/carnegie-mellon-sams-free-summer-research-pittsburgh-2027",
+        "verified_at": "2026-12-27T19:27:28.141138+00:00",
+        "http": 200,
+        "words": 2567,
+        "body_sha256": "7a0be7ba19d80e8cefb9a36f50b61dc0fa3488ffb7b8484b484f9b172e2d49bf",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-27"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_paragraph_words_chrome": 2567,
+        "horizontal_overflow_px": 0,
+        "missing_fragments": 0,
+        "news_sitemap_occurrences": 1,
+        "main_sitemap_occurrences": 1,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission."
+      },
+      "follow_up_check_from": "2027-01-04",
+      "follow_up": "Check live admissions portal, virtual sessions, fee schedule, school assistance and Jumpstart dates. Recheck January 25, February 1, April 1 and June.",
+      "follow_up_sources": [
+        "https://www.cmu.edu/pre-college/academic-programs/sams.html",
+        "https://apply-precollege.studentaffairs.cmu.edu/apply/",
+        "https://cee.engineering.cmu.edu/news/2023/10/04-sams-program-2023.html",
+        "https://www.cmu.edu/pre-college/cost-financial-aid/index.html",
+        "https://www.cmu.edu/pre-college/admission/",
+        "https://www.nacacnet.org/wp-content/uploads/2024-feewaiver-fillable.pdf",
+        "https://www.cmu.edu/pre-college/admitted-students/arriving-on-campus.html",
+        "https://www.cmu.edu/pre-college/student-experience/index.html",
+        "https://www.cmu.edu/pre-college/admission/virtual-events.html",
+        "https://www.cmu.edu/pre-college/admitted-students/departing-from-campus.html"
+      ],
+      "source_check": {
+        "date": "2026-12-27",
+        "summary": "Cross-checked CMU program, student housing, first-party portal and CMU examples with school reopening day. Covered two teacher letters including current math, separate fee if adding paid programs, travel, work samples, 2027 decision and presentation dates."
+      },
+      "search_console": {
+        "source": "Google Search Console in Chrome for the www property",
+        "status": "inspection pending",
+        "inspection_result": "Property inspection quota exceeded. Inspection result for the previous address was excluded.",
+        "next_check": "2026-12-28",
+        "next_request_check": "2026-12-28",
+        "request_result": "No repeat requests after the property limit."
+      }
+    },
+    {
+      "section": "news",
+      "slug": "pittsburgh-library-biblio-plus-comics-plus-hoopla-january-2027",
+      "url": "https://www.thepittsburghwire.com/news/pittsburgh-library-biblio-plus-comics-plus-hoopla-january-2027",
+      "status": "published_verified",
+      "production_commit": "9194f9954861068f814d048d10aeab13d45f95c8",
+      "content_review": "Verified city and county notices and the digital collection in Chrome. Calculated gap between January invoice and monthly cap, verified last loan cutoff versus expiration, recorded limits of current title information and linked service instructions.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/pittsburgh-library-biblio-plus-comics-plus-hoopla-january-2027",
+        "verified_at": "2026-12-27T19:27:28.145648+00:00",
+        "http": 200,
+        "words": 2288,
+        "body_sha256": "4b60d1fa353ccd678acc74f30b5a98c63236805acb1d34a00aa51b2e8802c2c3",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-27"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_paragraph_words_chrome": 2288,
+        "horizontal_overflow_px": 0,
+        "missing_fragments": 0,
+        "news_sitemap_occurrences": 1,
+        "main_sitemap_occurrences": 1,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission."
+      },
+      "follow_up_check_from": "2027-01-04",
+      "follow_up": "Check county eLibrary for live local Biblio+ and Comics Plus links, loan help and service dates. Recheck January 15, 31 before the 5 p.m. cutoff and February 1.",
+      "follow_up_sources": [
+        "https://carnegielibrary.org/hoopla-access-ending-january-2027/",
+        "https://elibrarycals.org/tip/hoopla-access-ending-january-2027/",
+        "https://www.biblioplus.com/",
+        "https://elibrarycals.org/digital-media/",
+        "https://acla.overdrive.com/",
+        "https://acl.bibliocommons.com/",
+        "https://www.carnegielibrary.org/about/holiday-closure-schedule/",
+        "https://elibrarycals.org/need-help/online-resources-support/"
+      ],
+      "source_check": {
+        "date": "2026-12-27",
+        "summary": "Verified city and county notices and the digital collection in Chrome. Calculated gap between January invoice and monthly cap, verified last loan cutoff versus expiration, recorded limits of current title information and linked service instructions."
+      },
+      "search_console": {
+        "source": "Google Search Console in Chrome for the www property",
+        "status": "inspection pending",
+        "inspection_result": "Deferred after property inspection quota.",
+        "next_check": "2026-12-28",
+        "next_request_check": "2026-12-28",
+        "request_result": "No repeat requests after the property limit."
+      }
+    },
+    {
+      "section": "news",
+      "slug": "story-club-pittsburgh-free-story-slam-city-of-asylum-january-2027",
+      "url": "https://www.thepittsburghwire.com/news/story-club-pittsburgh-free-story-slam-city-of-asylum-january-2027",
+      "status": "published_verified",
+      "production_commit": "9194f9954861068f814d048d10aeab13d45f95c8",
+      "content_review": "Compared presenter, venue and two dated public ticket forms. Both routes showed $0, virtual ticket used Vimeo. Distinguished ticketing from stage signup and indicated conflicting public duration estimates. Verified contact and future themes.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/story-club-pittsburgh-free-story-slam-city-of-asylum-january-2027",
+        "verified_at": "2026-12-27T19:27:28.149980+00:00",
+        "http": 200,
+        "words": 2308,
+        "body_sha256": "1ebc5abe0441bb995a37a05810923dee6f2b0d79508108588ac5bfdc4e3fad38",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-27"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_paragraph_words_chrome": 2308,
+        "horizontal_overflow_px": 0,
+        "missing_fragments": 0,
+        "news_sitemap_occurrences": 1,
+        "main_sitemap_occurrences": 1,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission."
+      },
+      "follow_up_check_from": "2026-12-30",
+      "follow_up": "Check free virtual and seated offers, volunteer draw, accessibility, confirmed end time and January 7 and 10 events. Recheck January 5–6 and February 1.",
+      "follow_up_sources": [
+        "https://cityofasylum.org/program/story-club-pgh-presents-story-slam-bad-habits/",
+        "https://www.storyclubpgh.com/about",
+        "https://www.storyclubpgh.com/",
+        "https://cityofasylum.org/about-us/directions/",
+        "https://cityofasylum.org/transportation/",
+        "https://cityofasylum.org/visit-us/",
+        "https://cityofasylum.org/help-us-launch-alphabet-citys-next-decade/",
+        "https://cityofasylum.org/program/thursday-night-jazz-legendary-drummer-roger-humphries-rh-factor/",
+        "https://cityofasylum.org/program/pgh-writes-free-association-reading-series-with-adrea-cha-laura-jackson-richard-st-john-and-damon-young/"
+      ],
+      "source_check": {
+        "date": "2026-12-27",
+        "summary": "Compared presenter, venue and two dated public ticket forms. Both routes showed $0, virtual ticket used Vimeo. Distinguished ticketing from stage signup and indicated conflicting public duration estimates. Verified contact and future themes."
+      },
+      "search_console": {
+        "source": "Google Search Console in Chrome for the www property",
+        "status": "inspection pending",
+        "inspection_result": "Deferred after property inspection quota.",
+        "next_check": "2026-12-28",
+        "next_request_check": "2026-12-28",
+        "request_result": "No repeat requests after the property limit."
+      }
+    },
+    {
+      "slug": "handmade-arcade-holiday-market-pittsburgh-december-2026",
+      "status": "published_verified",
+      "release_commit": "314792f36516b23ea67532fb8143a75c25c58b62",
+      "follow_up_check_from": "2027-09-01",
+      "follow_up": "Check for 2027 market announcements, actual new maker deadlines and organizer registration.",
+      "follow_up_sources": [
+        "https://www.handmadearcade.org/holiday-market",
+        "https://www.handmadearcade.org/calendar/2026-holiday-market",
+        "https://www.handmadearcade.org/hands-on-handmade-arcade"
+      ],
+      "live_verification": "Public article, news archive, RSS and both sitemaps verified.",
+      "indexing_preflight": {
+        "canonical_url": "https://www.thepittsburghwire.com/news/handmade-arcade-holiday-market-pittsburgh-december-2026"
+      },
+      "search_console": {
+        "previous_observation": {
+          "status": "inspection pending",
+          "next_check": "2026-12-02",
+          "public_query": "Handmade Arcade holiday market Pittsburgh December 2026"
+        },
+        "status": "indexed",
+        "inspection_result": "URL is on Google. Page is indexed.",
+        "checked_at": "2026-12-27",
+        "source": "Google Search Console URL Inspection in Chrome, www URL-prefix property. Exact inspected URL verified before reading page indexing.",
+        "next_check": "2027-01-10"
+      },
+      "service_guide": {
+        "url": "https://www.thepittsburghwire.com/best/things-to-do/this-weekend/",
+        "refreshed_on": "2026-12-27",
+        "refresh_after": "2027-09-01",
+        "refresh_instruction": "Check for 2027 market announcements, actual new maker deadlines and organizer registration."
+      },
+      "url": "https://www.thepittsburghwire.com/news/handmade-arcade-holiday-market-pittsburgh-december-2026",
+      "source_check": {
+        "date": "2026-12-27",
+        "summary": "Checked the Handmade Arcade event page and the published archive notice. December 4–6 window ended. The weekend guide points to January 1–3 outings."
+      },
+      "follow_up_completed_on": "2026-12-27"
+    },
+    {
+      "slug": "fourth-river-free-music-design-workshops-pittsburgh-december-2026",
+      "status": "revision_staged",
+      "follow_up_check_from": "2027-02-01",
+      "follow_up": "Check for a fresh learning series from the artists. Use newly posted dates only.",
+      "source_check": {
+        "date": "2026-12-27",
+        "summary": "December 12 panel date remains on the presenter listing. Archive notice already leads the story. The gallery article now credits Fourth River for exhibition context and omits the December 4 itinerary item."
+      },
+      "follow_up_sources": [
+        "https://ra.co/events/2573067"
+      ],
+      "release_commit": "d177df63b5adb86280b291aad63f516ecc908564",
+      "indexing_preflight": {
+        "canonical_url": "https://www.thepittsburghwire.com/news/fourth-river-free-music-design-workshops-pittsburgh-december-2026"
+      },
+      "service_guide": {
+        "url": "https://www.thepittsburghwire.com/news/free-art-galleries-pittsburgh-cultural-district-winter-2026-2027",
+        "refreshed_on": "2026-12-27",
+        "refresh_after": "2027-02-01",
+        "refresh_instruction": "Check for a fresh learning series from the artists. Use newly posted dates only."
+      },
+      "live_verification": "December 10 revision awaits production verification.",
+      "follow_up_completed_on": "2026-12-27"
+    },
+    {
+      "slug": "tree-pittsburgh-squirrel-hill-pruning-workshop-december-12-2026",
+      "status": "revision_staged",
+      "commit": "618a5c44546d822bf53ba86e4a400f10978275c1",
+      "change": "Added the organizer’s direct signup form and advised readers to confirm the meeting point and availability.",
+      "live_verification": "Staged December 10 revision requires production verification.",
+      "follow_up_check_from": "2027-02-01",
+      "follow_up": "Check Tree Pittsburgh for new citizen pruner dates and volunteer signups.",
+      "follow_up_sources": [
+        "https://www.treepittsburgh.org/events/pruning-workshop-in-squirrel-hill/",
+        "https://www.mobilize.us/treepittsburgh/event/1081448/"
+      ],
+      "meeting_point_update": {
+        "date": "2026-11-29",
+        "commit": "1358f7b247793c255a6802f8012d0ced1d02bb07",
+        "source": "https://www.mobilize.us/treepittsburgh/event/1081448/",
+        "summary": "Tree Pittsburgh’s registration page lists Murray Avenue and Forbes Avenue as the meeting point. Added to the story. Keep the availability and day-of logistics follow-up open."
+      },
+      "staged_source_review": {
+        "date": "2026-12-10",
+        "summary": "Organizer confirms December 12 9 a.m.–noon, ages and equipment. Registration link resolves, remaining spaces unverified. Reframed December 5 training as past.",
+        "visible_article_words": 2061,
+        "built_article_sha256": "a7322977d555fbd38ac1b09a000375d0cae2d010e5433261e286f226e588da27"
+      },
+      "source_check": {
+        "date": "2026-12-27",
+        "summary": "Tree Pittsburgh identifies December 12 for this past workshop and the article already marks the window ended. No schedule or attendance claim added."
+      },
+      "follow_up_completed_on": "2026-12-27"
+    },
+    {
+      "slug": "lawrenceville-cookie-tour-pittsburgh-december-2026",
+      "status": "revision_staged",
+      "commit": "8e83ab45f0bb5126b4297d012eebd1a01e30cd05",
+      "live_verification": "Article, news archive, RSS, main sitemap and news sitemap checked live.",
+      "follow_up_check_from": "2027-10-01",
+      "follow_up": "Check for new Lawrenceville stops and 2027 map.",
+      "follow_up_sources": [
+        "https://lawrencevilletogether.org/lawrenceville-cookie-tour/",
+        "https://alleghenycemetery.com/event/tree-lighting-lawrenceville-cookie-walk/"
+      ],
+      "public_search_baseline": {
+        "query": "Lawrenceville Cookie Tour December 12 2026 Pittsburgh",
+        "checked_at": "2026-11-29 08:49:24 UTC",
+        "wire_article_on_first_page": false,
+        "footer_location": "16066, Cranberry Township, PA, from IP",
+        "settings": "Google desktop All results with pws=0; footer indicated no personalization.",
+        "sources": [
+          "Lawrenceville Together",
+          "Allegheny Cemetery",
+          "Allison Pochapin",
+          "Deep Arrival"
+        ]
+      },
+      "neighborhood_guide_link": {
+        "status": "published_verified",
+        "url": "https://www.thepittsburghwire.com/neighborhoods/lawrenceville/",
+        "commit": "8a58fac253691bd3063f3ecf4dc1a6b8850fbbd9"
+      },
+      "indexing_preflight": {
+        "canonical_url": "https://www.thepittsburghwire.com/news/lawrenceville-cookie-tour-pittsburgh-december-2026"
+      },
+      "search_console": {
+        "previous_observation": {
+          "checked_at": "2026-11-29 08:50:13 UTC",
+          "status": "URL unknown to Google; no referring sitemap detected",
+          "request_indexing": "Daily quota exceeded. Google did not accept the request.",
+          "next_check": "2026-11-30",
+          "measurement": "Check URL Inspection again. If still unknown, verify public discovery links and retry the indexing request once quota has reset."
+        },
+        "status": "indexed",
+        "inspection_result": "URL is on Google. Page is indexed.",
+        "checked_at": "2026-12-27",
+        "source": "Google Search Console URL Inspection in Chrome, www URL-prefix property. Exact inspected URL verified before reading page indexing.",
+        "next_check": "2027-01-10"
+      },
+      "reader_discovery": {
+        "checked_on": "2026-11-29",
+        "section_archive": "/news/neighborhoods/",
+        "linked_guide": "/neighborhoods/lawrenceville/"
+      },
+      "public_search_follow_up": {
+        "date": "2026-12-10",
+        "query": "Lawrenceville Cookie Tour December 12 2026 Pittsburgh",
+        "wire_web_result_position": 2,
+        "footer_location": "Zelienople, Pennsylvania, from IP",
+        "method": "Chrome Google Web; pws=0; results not personalized",
+        "prior_observation": "Absent from observed first page at Cranberry Township baseline. Different footer location limits comparison.",
+        "visible_sources": [
+          "Lawrenceville Together (1)",
+          "The Pittsburgh Wire (2)",
+          "MATO (3)"
+        ]
+      },
+      "staged_source_review": {
+        "date": "2026-12-10",
+        "summary": "Organizer calendar, map, shuttle, parking and event times verified.",
+        "visible_article_words": 2027,
+        "built_article_sha256": "7e985a69fb213432d1737f6e1cc334777e16b421782ce63575bb09fc0b4c33de"
+      },
+      "url": "https://www.thepittsburghwire.com/news/lawrenceville-cookie-tour-pittsburgh-december-2026",
+      "source_check": {
+        "date": "2026-12-27",
+        "summary": "Organizer page retains December 12 route, map, shuttle and 5 p.m. tree lighting. Historical note already in place. No outcome count visible in organizer listing."
+      },
+      "follow_up_completed_on": "2026-12-27"
+    },
+    {
+      "slug": "play-it-forward-pittsburgh-toy-donations-volunteers-december-2026",
+      "status": "revision_staged",
+      "release_commit": "2531762054d46ab79c7163a5a0fd45c4dcf6e5e9",
+      "deployment": "https://vercel.com/drconnorrobertsons-projects/pittsburghwire/CWnTspC2NLAZuEQZNs2DGqSY7W16",
+      "follow_up_check_from": "2027-09-15",
+      "follow_up": "Check for organizer reporting, new toy drive window, pickup instructions and host venue.",
+      "follow_up_sources": [
+        "https://www.playitforwardpittsburgh.com/drop-off-locations.html",
+        "https://www.playitforwardpittsburgh.com/volunteer.html",
+        "https://www.playitforwardpittsburgh.com/receive-toys.html"
+      ],
+      "live_verification": "Staged December 10 revision requires production verification.",
+      "search_console": {
+        "previous_observation": {
+          "status": "inspection pending",
+          "next_check": "2026-12-03",
+          "public_query": "Play it Forward Pittsburgh toy donation December 2026"
+        },
+        "status": "indexed",
+        "inspection_result": "URL is on Google. Page is indexed.",
+        "checked_at": "2026-12-27",
+        "source": "Google Search Console URL Inspection in Chrome, www URL-prefix property. Exact inspected URL verified before reading page indexing.",
+        "next_check": "2027-01-10"
+      },
+      "resident_resources_link_commit": "ae6528908e8c08b6dc44441b64c8859f3133cdf8",
+      "volunteer_check_in_update": {
+        "date": "2026-11-29",
+        "commit": "c1ccc84a9cdf81d661d1b8f807c653a7c4b3c46b",
+        "source": "https://www.playitforwardpittsburgh.com/volunteer.html",
+        "summary": "Added West Hall entrance on 10th Street, first-floor Hall E sign-in, adult supervision and example volunteer assignments."
+      },
+      "staged_source_review": {
+        "date": "2026-12-10",
+        "summary": "Organizer lists December 12 noon–2 walk-in pickup and full reservations. Three toys per child is an organizer target. Removed the 2025 family limit.",
+        "visible_article_words": 2030,
+        "built_article_sha256": "55cdae1fe2eaa38b5e113ef2e4836f9338e63b432be8949a4e98e6df881bab9b"
+      },
+      "url": "https://www.thepittsburghwire.com/news/play-it-forward-pittsburgh-toy-donations-volunteers-december-2026",
+      "source_check": {
+        "date": "2026-12-27",
+        "summary": "The organizer’s Receive Toys page states its 2026 drive ended. The archive already labels the December 11–12 dates past. No confirmed turnout count added."
+      },
+      "follow_up_completed_on": "2026-12-27"
+    },
+    {
+      "slug": "plan-carnegie-library-visit",
+      "section": "guides",
+      "status": "update_verified",
+      "url": "https://www.thepittsburghwire.com/guides/plan-carnegie-library-visit/",
+      "live_verification": "Verified the Library of Things section, direct county catalog links for curling and bocce, museum experience kit search, and reciprocal link to the RAD Pass guide. Verified the year-end holiday hours section in production, the linked digital reading article, and the visit guide’s canonical URL in the main sitemap.",
+      "follow_up_check_from": "2027-01-04",
+      "follow_up": "Check new CLP holiday schedule and hours, directory, pickup instructions and RAD Pass links after the break.",
+      "follow_up_sources": [
+        "https://acl.bibliocommons.com/v2/record/S209C4118286",
+        "https://acl.bibliocommons.com/v2/record/S209C4118255",
+        "https://radpass.org/faq/",
+        "https://sw.carnegielibrary.org/about/holiday-closure-schedule/"
+      ],
+      "source_check": {
+        "date": "2026-12-27",
+        "summary": "Chrome opened Curling and GoSports Bocce and the RAD Pass FAQ. Both catalog entries displayed availability at check time only. The guide already matches the official December 31 early close and January 1 closure."
+      },
+      "follow_up_completed_on": "2026-12-27"
+    }
+  ],
+  "preflight": {
+    "repeatable_search_benchmarks": {
+      "measurement": "Exact queries in Chrome with pws=0, visible Web headings, IP location and URL versus leading sources. Observe rank independently from submissions. Use direct GSC for clicks and impressions.",
+      "entries": [
+        {
+          "slug": "frick-environmental-center-accessibility-upgrades-pittsburgh",
+          "query": "Frick Environmental Center accessibility survey Trackchair Pittsburgh",
+          "baseline": {
+            "checked_at": "2026-12-27",
+            "footer_location": "Zelienople, Pennsylvania",
+            "source": "Chrome Google Web pws=0, results not personalized. Position among visible linked web headings. Release-day result may reflect an earlier version.",
+            "wire_article_on_first_page": false,
+            "wire_web_result_position": null,
+            "leading_relevant_sites": [
+              "Pittsburgh Parks Conservancy",
+              "Engage PGH",
+              "Pittsburgh Magazine",
+              "Disability Pride PA"
+            ]
+          },
+          "next_check": "2027-01-03",
+          "capture": "Check unchanged query and exact article on Google Web in Chrome, record footer, normal result position, competing outlets and GSC URL metrics separately."
+        },
+        {
+          "slug": "pittsburgh-housing-opportunity-fund-2027-december-meeting",
+          "query": "Pittsburgh Housing Opportunity Fund 2027 housing stabilization",
+          "baseline": {
+            "checked_at": "2026-12-27",
+            "footer_location": "Zelienople, Pennsylvania",
+            "source": "Chrome Google Web pws=0, results not personalized. Position among visible linked web headings. Release-day result may reflect an earlier version.",
+            "wire_article_on_first_page": true,
+            "wire_web_result_position": 1,
+            "leading_relevant_sites": [
+              "URA",
+              "City of Pittsburgh",
+              "PublicSource"
+            ]
+          },
+          "next_check": "2027-01-03",
+          "capture": "Check unchanged query and exact article on Google Web in Chrome, record footer, normal result position, competing outlets and GSC URL metrics separately."
+        },
+        {
+          "slug": "pittsburgh-library-digital-reading-audiobooks",
+          "query": "Pittsburgh library digital reading audiobooks Libby",
+          "baseline": {
+            "checked_at": "2026-12-27",
+            "footer_location": "Zelienople, Pennsylvania",
+            "source": "Chrome Google Web pws=0, results not personalized. Position among visible linked web headings. Release-day result may reflect an earlier version.",
+            "wire_article_on_first_page": false,
+            "wire_web_result_position": null,
+            "leading_relevant_sites": [
+              "Libby",
+              "ACLA OverDrive",
+              "Carnegie Library of Pittsburgh"
+            ]
+          },
+          "next_check": "2027-01-03",
+          "capture": "Check unchanged query and exact article on Google Web in Chrome, record footer, normal result position, competing outlets and GSC URL metrics separately."
+        },
+        {
+          "slug": "pittsburgh-youth-climate-action-fund-december-2026-awards",
+          "query": "Pittsburgh youth climate action fund 2026 awards",
+          "baseline": {
+            "checked_at": "2026-12-27",
+            "footer_location": "Zelienople, Pennsylvania",
+            "source": "Chrome Google Web pws=0, results not personalized. Position among visible linked web headings. Release-day result may reflect an earlier version.",
+            "wire_article_on_first_page": true,
+            "wire_web_result_position": 2,
+            "leading_relevant_sites": [
+              "Engage PGH",
+              "City of Pittsburgh",
+              "GrantedAI"
+            ]
+          },
+          "next_check": "2027-01-03",
+          "capture": "Check unchanged query and exact article on Google Web in Chrome, record footer, normal result position, competing outlets and GSC URL metrics separately."
+        },
+        {
+          "slug": "421-seventh-avenue-downtown-pittsburgh-affordable-apartments-2027",
+          "query": "421 Seventh Avenue Pittsburgh affordable housing",
+          "baseline": {
+            "checked_at": "2026-12-27",
+            "footer_location": "Zelienople, Pennsylvania",
+            "source": "Chrome Google Web pws=0, results not personalized. Position among visible linked web headings. Release-day result may reflect an earlier version.",
+            "wire_article_on_first_page": false,
+            "wire_web_result_position": null,
+            "leading_relevant_sites": [
+              "City of Pittsburgh",
+              "WPXI",
+              "Pittsburgh Business Times",
+              "URA"
+            ],
+            "different_wire_url_observed": "https://www.thepittsburghwire.com/news/pittsburgh-housing-opportunity-fund-2027-december-meeting"
+          },
+          "next_check": "2027-01-03",
+          "capture": "Check unchanged query and exact article on Google Web in Chrome, record footer, normal result position, competing outlets and GSC URL metrics separately."
+        },
+        {
+          "slug": "carnegie-mellon-sams-free-summer-research-pittsburgh-2027",
+          "query": "Carnegie Mellon SAMS 2027 application deadline Pittsburgh",
+          "baseline": {
+            "checked_at": "2026-12-27",
+            "footer_location": "Zelienople, Pennsylvania",
+            "source": "Chrome Google Web pws=0, results not personalized. Position among visible linked web headings. Release-day result may reflect an earlier version.",
+            "wire_article_on_first_page": false,
+            "wire_web_result_position": null,
+            "leading_relevant_sites": [
+              "Carnegie Mellon",
+              "Ivy Central",
+              "EduAvenues"
+            ]
+          },
+          "next_check": "2027-01-03",
+          "capture": "Check unchanged query and exact article on Google Web in Chrome, record footer, normal result position, competing outlets and GSC URL metrics separately."
+        },
+        {
+          "slug": "pittsburgh-library-biblio-plus-comics-plus-hoopla-january-2027",
+          "query": "Carnegie Library of Pittsburgh Hoopla Comics Plus January 31 2027",
+          "baseline": {
+            "checked_at": "2026-12-27",
+            "footer_location": "Zelienople, Pennsylvania",
+            "source": "Chrome Google Web pws=0, results not personalized. Position among visible linked web headings. Release-day result may reflect an earlier version.",
+            "wire_article_on_first_page": false,
+            "wire_web_result_position": null,
+            "leading_relevant_sites": [
+              "Carnegie Library of Pittsburgh",
+              "Penn Hills Library",
+              "90.5 WESA"
+            ]
+          },
+          "next_check": "2027-01-03",
+          "capture": "Check unchanged query and exact article on Google Web in Chrome, record footer, normal result position, competing outlets and GSC URL metrics separately."
+        },
+        {
+          "slug": "story-club-pittsburgh-free-story-slam-city-of-asylum-january-2027",
+          "query": "Story Club Pittsburgh Bad Habits January 5 2027",
+          "baseline": {
+            "checked_at": "2026-12-27",
+            "footer_location": "Zelienople, Pennsylvania",
+            "source": "Chrome Google Web pws=0, results not personalized. Position among visible linked web headings. Release-day result may reflect an earlier version.",
+            "wire_article_on_first_page": false,
+            "wire_web_result_position": null,
+            "leading_relevant_sites": [
+              "City of Asylum",
+              "Oazis",
+              "Story Club Pittsburgh"
+            ]
+          },
+          "next_check": "2027-01-03",
+          "capture": "Check unchanged query and exact article on Google Web in Chrome, record footer, normal result position, competing outlets and GSC URL metrics separately."
+        }
+      ]
+    }
+  },
+  "search_submission_receipts": {
+    "date": "2026-12-27",
+    "indexnow": {
+      "http_status": 200,
+      "canonical_urls": [
+        "https://www.thepittsburghwire.com/news/frick-environmental-center-accessibility-upgrades-pittsburgh",
+        "https://www.thepittsburghwire.com/news/pittsburgh-housing-opportunity-fund-2027-december-meeting",
+        "https://www.thepittsburghwire.com/news/pittsburgh-library-digital-reading-audiobooks",
+        "https://www.thepittsburghwire.com/news/pittsburgh-youth-climate-action-fund-december-2026-awards",
+        "https://www.thepittsburghwire.com/news/421-seventh-avenue-downtown-pittsburgh-affordable-apartments-2027",
+        "https://www.thepittsburghwire.com/news/carnegie-mellon-sams-free-summer-research-pittsburgh-2027",
+        "https://www.thepittsburghwire.com/news/pittsburgh-library-biblio-plus-comics-plus-hoopla-january-2027",
+        "https://www.thepittsburghwire.com/news/story-club-pittsburgh-free-story-slam-city-of-asylum-january-2027"
+      ],
+      "receipts": [
+        {
+          "urls": [
+            "https://www.thepittsburghwire.com/news/frick-environmental-center-accessibility-upgrades-pittsburgh",
+            "https://www.thepittsburghwire.com/news/pittsburgh-housing-opportunity-fund-2027-december-meeting",
+            "https://www.thepittsburghwire.com/news/pittsburgh-library-digital-reading-audiobooks",
+            "https://www.thepittsburghwire.com/news/pittsburgh-youth-climate-action-fund-december-2026-awards",
+            "https://www.thepittsburghwire.com/news/421-seventh-avenue-downtown-pittsburgh-affordable-apartments-2027",
+            "https://www.thepittsburghwire.com/news/carnegie-mellon-sams-free-summer-research-pittsburgh-2027",
+            "https://www.thepittsburghwire.com/news/pittsburgh-library-biblio-plus-comics-plus-hoopla-january-2027",
+            "https://www.thepittsburghwire.com/news/story-club-pittsburgh-free-story-slam-city-of-asylum-january-2027"
+          ],
+          "submitted": "2026-12-27T19:27:28.892086+00:00",
+          "key_checked": true,
+          "http": 200,
+          "response": ""
+        }
+      ]
+    },
+    "brave": {
+      "directly_accepted_urls": [
+        "https://www.thepittsburghwire.com/news/frick-environmental-center-accessibility-upgrades-pittsburgh",
+        "https://www.thepittsburghwire.com/news/pittsburgh-housing-opportunity-fund-2027-december-meeting",
+        "https://www.thepittsburghwire.com/news/pittsburgh-library-digital-reading-audiobooks",
+        "https://www.thepittsburghwire.com/news/pittsburgh-youth-climate-action-fund-december-2026-awards",
+        "https://www.thepittsburghwire.com/news/421-seventh-avenue-downtown-pittsburgh-affordable-apartments-2027",
+        "https://www.thepittsburghwire.com/news/carnegie-mellon-sams-free-summer-research-pittsburgh-2027",
+        "https://www.thepittsburghwire.com/news/pittsburgh-library-biblio-plus-comics-plus-hoopla-january-2027",
+        "https://www.thepittsburghwire.com/news/story-club-pittsburgh-free-story-slam-city-of-asylum-january-2027"
+      ],
+      "confirmation": "Success. Thank you for your submission."
+    },
+    "follow_up_batches": [
+      {
+        "date": "2026-12-27",
+        "urls": [
+          "https://www.thepittsburghwire.com/news/frick-environmental-center-accessibility-upgrades-pittsburgh",
+          "https://www.thepittsburghwire.com/news/pittsburgh-housing-opportunity-fund-2027-december-meeting",
+          "https://www.thepittsburghwire.com/news/pittsburgh-library-digital-reading-audiobooks",
+          "https://www.thepittsburghwire.com/news/pittsburgh-youth-climate-action-fund-december-2026-awards",
+          "https://www.thepittsburghwire.com/news/421-seventh-avenue-downtown-pittsburgh-affordable-apartments-2027",
+          "https://www.thepittsburghwire.com/news/carnegie-mellon-sams-free-summer-research-pittsburgh-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-library-biblio-plus-comics-plus-hoopla-january-2027",
+          "https://www.thepittsburghwire.com/news/story-club-pittsburgh-free-story-slam-city-of-asylum-january-2027"
+        ],
+        "indexnow_http_status": 200,
+        "brave_direct_confirmed": true
+      }
+    ]
+  },
+  "direct_brave_remaining": 0
+}
