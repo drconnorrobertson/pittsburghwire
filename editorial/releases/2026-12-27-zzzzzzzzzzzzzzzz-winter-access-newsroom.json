@@ -1,0 +1,546 @@
+{
+  "date": "2026-12-27",
+  "status": "published_verified",
+  "production_commit": "e5937793126396c50e85a81ac4428bcc40fb3ec6",
+  "quality_check": "Five November reports and North Side neighborhood guide updated December 27. Build verified 4922 pages, 224510 internal links, 51447 structured addresses and 4354 sitemap URLs with zero errors. Article paragraphs before tags and North Side guide paragraphs only. Submission receipts independent of index status.",
+  "entries": [
+    {
+      "section": "neighborhoods",
+      "slug": "north-side",
+      "url": "https://www.thepittsburghwire.com/neighborhoods/north-side/",
+      "status": "update_verified",
+      "production_commit": "e5937793126396c50e85a81ac4428bcc40fb3ec6",
+      "content_review": "Removed the expired charity run and pantry pickup. Compared the Northside Opportunity Center closing and pantry reopening with free meal alternatives, park walks, museum access and January 3 visitor offer.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/neighborhoods/north-side/",
+        "verified_at": "2026-12-27T23:17:18.304488+00:00",
+        "http": 200,
+        "words": 2933,
+        "body_sha256": "6620e73546846e325af9ee319a096d3de844fed6c0fc6ea913f8e6992ae3b484",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-27"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_paragraph_words_chrome": 2933,
+        "horizontal_overflow_px": 0,
+        "missing_fragments": 0,
+        "news_sitemap_occurrences": 0,
+        "main_sitemap_occurrences": 1,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission."
+      },
+      "follow_up_check_from": "2027-01-04",
+      "follow_up": "Retire the January 3 science center offer. Confirm the pantry’s reopening January 5 and clear the holiday box then.",
+      "follow_up_sources": [
+        "https://www.pittsburghpa.gov/Business-Development/City-Planning/Historic-Preservation-Program/Historic-Designations-and-Districts",
+        "https://engage.pittsburghpa.gov/historic-preservation-program/mexican-war-streets-historic-district",
+        "https://www.goodwillswpa.org/life-changing-services/housing-and-community-services/community-services/northsideoc/",
+        "https://www.goodwillswpa.org/about/contact-us/",
+        "https://findfood.pittsburghfoodbank.org/s/",
+        "https://pittsburghfoodbank.org/find-food/get-help/",
+        "https://www.lightoflife.org/our-services/",
+        "https://www.pittsburghpa.gov/Recreation-Events/CitiParks/Our-Parks/Allegheny-Commons-Park",
+        "https://riverlifepgh.org/riverfront-guide/north-shore-riverfront-park-trail/",
+        "https://www.rideprt.org/services/riding-the-t/",
+        "https://downtownpittsburgh.com/getting-around/buses-inclines-rail-and-more/",
+        "https://www.rideprt.org/detours/",
+        "https://www.alleghenycounty.us/Projects-and-Initiatives/Public-Works/Roads",
+        "https://friendsoftheriverfront.org/about-us/frequently-asked-questions/",
+        "https://www.mlb.com/pirates/ballpark/transportation/parking",
+        "https://acrisurestadium.com/stadium/parking-directions/",
+        "https://kaminsciencecenter.org/visit/pricing-and-tickets/",
+        "https://kaminsciencecenter.org/holiday/",
+        "https://kaminsciencecenter.org/visit/hours-and-closures/",
+        "https://www.pittsburghpa.gov/Recreation-Events/Parks-Greenways/Our-Parks/North-Shore-Riverfront-Park",
+        "https://friendsoftheriverfront.org/homepage/three-rivers-heritage-trail/trail-maps/",
+        "https://www.aviary.org/visit/",
+        "https://pittsburghkids.org/visit-2/plan-your-visit/",
+        "https://mattress.org/visit/",
+        "https://www.warhol.org/museum-admission/",
+        "https://www.warhol.org/accessibility/",
+        "https://pittsburghkids.org/visit-2/plan-your-visit/accessibility/",
+        "https://www.mlb.com/pirates/ballpark/guide"
+      ],
+      "source_check": {
+        "date": "2026-12-27",
+        "summary": "Removed the expired charity run and pantry pickup. Compared the Northside Opportunity Center closing and pantry reopening with free meal alternatives, park walks, museum access and January 3 visitor offer."
+      }
+    },
+    {
+      "section": "news",
+      "slug": "allegheny-county-air-permits-blawnox-fox-chapel-december-2026",
+      "url": "https://www.thepittsburghwire.com/news/allegheny-county-air-permits-blawnox-fox-chapel-december-2026",
+      "status": "update_verified",
+      "production_commit": "e5937793126396c50e85a81ac4428bcc40fb3ec6",
+      "content_review": "Compared county notices 281 and 282. Separated the issued Lawrenceville permit from Blawnox filings and the nine January drafts at seven sites. December hearing outcome remains unconfirmed.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/allegheny-county-air-permits-blawnox-fox-chapel-december-2026",
+        "verified_at": "2026-12-27T23:17:18.312081+00:00",
+        "http": 200,
+        "words": 2544,
+        "body_sha256": "d33440394cdbc7d91467d997ee38a8bf11413f0f3f44dab77e13b9b0d811e3d9",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-27"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_paragraph_words_chrome": 2544,
+        "horizontal_overflow_px": 0,
+        "missing_fragments": 0,
+        "news_sitemap_occurrences": 0,
+        "main_sitemap_occurrences": 1,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission."
+      },
+      "follow_up_check_from": "2027-01-07",
+      "follow_up": "Check county notice 283 for final decisions. Check January 11 after noon for hearing status and January 13 and 14 for deadlines and filings.",
+      "follow_up_sources": [
+        "https://www.alleghenycounty.us/files/assets/county/v/1/government/health/documents/air-quality/public-comment-current/0-notice-281-2026-11-14.pdf",
+        "https://www.alleghenycounty.us/files/assets/county/v/1/government/health/documents/air-quality/public-comment-current/0-notice-282-2026-12-12.pdf",
+        "https://www.alleghenycounty.us/Services/Health-Department/Legal/Public-Comment-Notices",
+        "https://www.alleghenycounty.us/Services/Health-Department/Air-Quality/Air-Quality-Permitting",
+        "https://www.alleghenycounty.us/Services/Health-Department/Air-Quality/Regulated-Entities-Portal",
+        "https://www.alleghenycounty.us/Services/Health-Department/Legal",
+        "https://www.alleghenycounty.us/Government/Records/Open-Records",
+        "https://www.alleghenycounty.us/Services/Health-Department/Board-of-Health/Public-Hearing-Participation-Form",
+        "https://us.openforms.com/Form/26051ce2-959b-4bc2-a68e-0d4f1bd7da87",
+        "https://www.alleghenycounty.us/Services/Health-Department/Air-Quality",
+        "https://www.alleghenycounty.us/Services/Health-Department/Air-Quality/Monitored-Data",
+        "https://www.alleghenycounty.us/Services/Health-Department/Air-Quality/Resident-Information"
+      ],
+      "source_check": {
+        "date": "2026-12-27",
+        "summary": "Compared county notices 281 and 282. Separated the issued Lawrenceville permit from Blawnox filings and the nine January drafts at seven sites. December hearing outcome remains unconfirmed."
+      }
+    },
+    {
+      "section": "news",
+      "slug": "eagles-landing-riverfront-park-baldwin-borough-opens",
+      "url": "https://www.thepittsburghwire.com/news/eagles-landing-riverfront-park-baldwin-borough-opens",
+      "status": "update_verified",
+      "production_commit": "e5937793126396c50e85a81ac4428bcc40fb3ec6",
+      "content_review": "Reconciled two state announcements of a single $92,800 Phase 2 award, compared public parking alternatives, and separated active access advice from expired shuttle dates. Winter parking permission at Sandcastle remains unconfirmed.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/eagles-landing-riverfront-park-baldwin-borough-opens",
+        "verified_at": "2026-12-27T23:17:18.318478+00:00",
+        "http": 200,
+        "words": 2496,
+        "body_sha256": "c8d520313f0d18b250c635eda395bdf78c9dc31d5e60a3c4a88a18f2a34b77c6",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-27"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_paragraph_words_chrome": 2496,
+        "horizontal_overflow_px": 0,
+        "missing_fragments": 0,
+        "news_sitemap_occurrences": 0,
+        "main_sitemap_occurrences": 1,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission."
+      },
+      "follow_up_check_from": "2026-12-30",
+      "follow_up": "Check trail alerts, lot signage and winter access ahead of New Year’s Day. Check January 15 for the grant timeline and April 30 for seasonal changes.",
+      "follow_up_sources": [
+        "https://friendsoftheriverfront.org/event/ribbon-cutting-ceremony-eagles-landing-riverfront-park/",
+        "https://friendsoftheriverfront.org/recommended-trail-access-and-parking/",
+        "https://www.pacodeandbulletin.gov/secure/pabulletin/data/vol55/55-26/872c.html",
+        "https://steelvalleytrail.org/",
+        "https://friendsoftheriverfront.org/wp-content/uploads/2023/01/Baldwin-Riverfront-Park-Master-Plan-2022-02-21.pdf#page=4",
+        "https://friendsoftheriverfront.org/about-us/frequently-asked-questions/",
+        "https://gaptrail.org/amenities/gap-access-and-parking-homestead/",
+        "https://gaptrail.org/amenities/gap-access-and-parking-ladle-garage/",
+        "https://gaptrail.org/where-to-go/sites-amenities/trailheads/",
+        "https://gaptrail.org/trail-alert/detour-around-apartment-construction/",
+        "https://gaptrail.org/trail-alert/segment-closure-and-shuttle-between-duquesne-and-homestead/",
+        "https://gaptrail.org/updates/",
+        "https://friendsoftheriverfront.org/friends-of-the-riverfront/three-rivers-heritage-trail/trail-alerts/",
+        "https://steelvalleytrail.org/wp-content/uploads/2020/09/SVT-guided-tour-20-v3.pdf",
+        "https://friendsoftheriverfront.org/trail_dev/eagle-lake/",
+        "https://gaptrail.org/before-you-go/rules-and-safety/",
+        "https://friendsoftheriverfront.org/trail_dev/baldwin-riverfront/",
+        "https://friendsoftheriverfront.org/wp-content/uploads/2023/01/Baldwin-Riverfront-Park-Master-Plan-2022-02-21.pdf#page=13",
+        "https://pasenatornick.com/senator-pisciottano-announces-more-than-800000-in-recreation-conservation-investments/",
+        "https://www.pahouse.net/ACD/InTheNews/NewsRelease/?id=145582",
+        "https://friendsoftheriverfront.org/wp-content/uploads/2023/01/Baldwin-Riverfront-Park-Master-Plan-2022-02-21.pdf#page=21",
+        "https://www.wesanews.org/development-transportation/2026-11-09/new-riverfront-park-pittsburgh",
+        "https://www.pa.gov/agencies/pgc/wildlife/discover-pa-wildlife/bald-eagles",
+        "https://www.pa.gov/agencies/pgc/wildlife/discover-pa-wildlife/bald-eagles/baldeaglenesting",
+        "https://www.aswp.org/bald-eagles/",
+        "https://friendsoftheriverfront.org/wp-content/uploads/2025/07/TRWT-Map-and-Guide_2025.pdf#page=2",
+        "https://www.pa.gov/agencies/fishandboat/newsroom/pennsylvania-annual-cold-weather-life-jacket-requirement-oct2026",
+        "https://friendsoftheriverfront.org/friends-of-the-riverfront/three-rivers-heritage-trail/trail-maps/"
+      ],
+      "source_check": {
+        "date": "2026-12-27",
+        "summary": "Reconciled two state announcements of a single $92,800 Phase 2 award, compared public parking alternatives, and separated active access advice from expired shuttle dates. Winter parking permission at Sandcastle remains unconfirmed."
+      },
+      "search_console": {
+        "previous_observation": {
+          "status": "inspection pending",
+          "next_check": "2026-12-02"
+        },
+        "status": "indexed",
+        "inspection_result": "URL is on Google. Page is indexed.",
+        "checked_at": "2026-12-27",
+        "source": "Google Search Console URL Inspection in Chrome, www URL-prefix property. Exact inspected URL verified before reading page indexing.",
+        "next_check": "2027-01-10"
+      }
+    },
+    {
+      "section": "news",
+      "slug": "california-avenue-bridge-pittsburgh-lane-shift-rehabilitation",
+      "url": "https://www.thepittsburghwire.com/news/california-avenue-bridge-pittsburgh-lane-shift-rehabilitation",
+      "status": "update_verified",
+      "production_commit": "e5937793126396c50e85a81ac4428bcc40fb3ec6",
+      "content_review": "Compared the 2026 spending schedule with the 2027 mayoral file, the December 21 signature and sections 3 and 8 of Resolution 813. Explained the tentative 2028 construction year and later proposed $24 million across two years.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/california-avenue-bridge-pittsburgh-lane-shift-rehabilitation",
+        "verified_at": "2026-12-27T23:17:18.324228+00:00",
+        "http": 200,
+        "words": 2230,
+        "body_sha256": "2b2a1156868a75df7dcbaa006d2f607786543975413e59443ed6af7cce39bcdd",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-27"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_paragraph_words_chrome": 2230,
+        "horizontal_overflow_px": 0,
+        "missing_fragments": 0,
+        "news_sitemap_occurrences": 0,
+        "main_sitemap_occurrences": 1,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission."
+      },
+      "follow_up_check_from": "2027-01-08",
+      "follow_up": "Look for a revised capital table, lane controls and design approval. Revisit when construction bids appear.",
+      "follow_up_sources": [
+        "https://engage.pittsburghpa.gov/california-ave-bridge-rehabilitation-project/california-ave-bridge-update-march-2026",
+        "https://engage.pittsburghpa.gov/california-ave-bridge-rehabilitation-project",
+        "https://www.rideprt.org/",
+        "https://pittsburgh.legistar.com/LegislationDetail.aspx?GUID=3E86D9D1-8DBC-42AF-9B0E-0014C0A63D06&ID=7963085&Options=&Search=",
+        "https://pittsburgh.legistar.com/LegislationDetail.aspx?FullText=1&GUID=02D4C9B4-8EAE-4AC8-B941-3F7D52C05E8C&ID=7760265",
+        "https://pittsburgh.legistar.com/LegislationDetail.aspx?GUID=50385A2F-581E-4DBB-931C-5CCD20DA2B21&ID=7799666",
+        "https://www.pittsburghpa.gov/files/assets/city/v/2/omb/documents/capital-budgets/2026-capital-budget.pdf",
+        "https://www.pittsburghpa.gov/files/assets/city/v/1/omb/documents/capital-budgets/2027-mayors-capital-budget.pdf#page=39",
+        "https://pittsburgh.legistar.com/LegislationDetail.aspx?FullText=1&G=B84377D7-CD7F-434A-A5AB-A7BCD775D91D&GUID=E3F42BF2-8A79-4824-95E9-C0FEBA204934&ID=8313276&Options=&Search=",
+        "https://www.pittsburghpa.gov/City-Government/Finance-Budget/Management-Budget/Budgets-and-Reports/Capital-Budgets",
+        "https://www.spcregion.org/wp-content/uploads/2024/07/FINAL-Appendix-6.pdf",
+        "https://www.pittsburghpa.gov/Resident-Services/311",
+        "https://www.rideprt.org/detours/",
+        "https://www.pittsburghpa.gov/Business-Development/Mobility-and-Infrastructure/Plans/City-Bridges",
+        "https://engage.pittsburghpa.gov/download_file/23580/1316"
+      ],
+      "source_check": {
+        "date": "2026-12-27",
+        "summary": "Compared the 2026 spending schedule with the 2027 mayoral file, the December 21 signature and sections 3 and 8 of Resolution 813. Explained the tentative 2028 construction year and later proposed $24 million across two years."
+      }
+    },
+    {
+      "section": "news",
+      "slug": "larimer-avenue-bridge-replacement-2027-pittsburgh-budget",
+      "url": "https://www.thepittsburghwire.com/news/larimer-avenue-bridge-replacement-2027-pittsburgh-budget",
+      "status": "update_verified",
+      "production_commit": "e5937793126396c50e85a81ac4428bcc40fb3ec6",
+      "content_review": "Reconciled the city design phases with the signed budget resolution and calculated the share of the proposed $27.9 million scheduled beyond 2027. Distinguished the rail span from the arch and the route question from a posted detour.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/larimer-avenue-bridge-replacement-2027-pittsburgh-budget",
+        "verified_at": "2026-12-27T23:17:18.329452+00:00",
+        "http": 200,
+        "words": 2270,
+        "body_sha256": "fee3d318e55008c31a006fdebc8dd77a757378804a90db21f2932dcdb8c00e79",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-27"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_paragraph_words_chrome": 2270,
+        "horizontal_overflow_px": 0,
+        "missing_fragments": 0,
+        "news_sitemap_occurrences": 0,
+        "main_sitemap_occurrences": 1,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission."
+      },
+      "follow_up_check_from": "2027-01-08",
+      "follow_up": "Check for a post-amendment Larimer table, final design plans and any dated access changes at the two spans.",
+      "follow_up_sources": [
+        "https://engage.pittsburghpa.gov/larimer-ave-bridge-project",
+        "https://pittsburgh.legistar.com/LegislationDetail.aspx?FullText=1&G=B84377D7-CD7F-434A-A5AB-A7BCD775D91D&GUID=E3F42BF2-8A79-4824-95E9-C0FEBA204934&ID=8313276&Options=&Search=",
+        "https://www.pittsburghpa.gov/files/assets/city/v/1/omb/documents/capital-budgets/2027-mayors-capital-budget.pdf#page=59",
+        "https://www.pittsburghpa.gov/City-Government/Finance-Budget/Management-Budget/Budgets-and-Reports/Capital-Budgets",
+        "https://www.pittsburghpa.gov/Business-Development/Mobility-and-Infrastructure/Plans/City-Bridges",
+        "https://engage.pittsburghpa.gov/city-bridges",
+        "https://dcms-external.s3.amazonaws.com/DCMS_External_PROD/1722625932250/52208.pdf",
+        "https://engage.pittsburghpa.gov/city-pittsburgh-budget-engagements",
+        "https://pittsburgh.legistar.com/LegislationDetail.aspx?G=B84377D7-CD7F-434A-A5AB-A7BCD775D91D&GUID=B59801F8-FFB4-4BFB-B9B7-15B32C07DC08&ID=6337561&Options=&Search=",
+        "https://pittsburgh.legistar.com/LegislationDetail.aspx?FullText=1&GUID=A1DC610D-AFBB-42E9-A2A3-70B183518F2E&ID=7765445&Options=&Search=",
+        "https://www.spcregion.org/wp-content/uploads/2024/07/FINAL-Appendix-6_ALCO.pdf",
+        "https://engage.pittsburghpa.gov/neighborhood-traffic-calming/larimer-avenue-shetland-street-traffic-calming"
+      ],
+      "source_check": {
+        "date": "2026-12-27",
+        "summary": "Reconciled the city design phases with the signed budget resolution and calculated the share of the proposed $27.9 million scheduled beyond 2027. Distinguished the rail span from the arch and the route question from a posted detour."
+      }
+    },
+    {
+      "section": "news",
+      "slug": "maple-avenue-bridge-perry-south-2027-budget",
+      "url": "https://www.thepittsburghwire.com/news/maple-avenue-bridge-perry-south-2027-budget",
+      "status": "update_verified",
+      "production_commit": "e5937793126396c50e85a81ac4428bcc40fb3ec6",
+      "content_review": "Reviewed the preliminary and current project timelines, February detours, $4 million mayoral submission and Section 8 contracting rule. Preserved the distinction between estimated access times and a field closure.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/maple-avenue-bridge-perry-south-2027-budget",
+        "verified_at": "2026-12-27T23:17:18.334394+00:00",
+        "http": 200,
+        "words": 2257,
+        "body_sha256": "aae1dabf129194f01598eb4c4b9168e8bdc670829b6b8054d26ea12303539fe0",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-27"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_paragraph_words_chrome": 2257,
+        "horizontal_overflow_px": 0,
+        "missing_fragments": 0,
+        "news_sitemap_occurrences": 0,
+        "main_sitemap_occurrences": 1,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission."
+      },
+      "follow_up_check_from": "2027-01-08",
+      "follow_up": "Check for the amended project table, a separate contract resolution and pedestrian and driver notices for North Charles Street.",
+      "follow_up_sources": [
+        "https://engage.pittsburghpa.gov/maple-avenue-bridge-replacement",
+        "https://pittsburgh.legistar.com/LegislationDetail.aspx?FullText=1&G=B84377D7-CD7F-434A-A5AB-A7BCD775D91D&GUID=E3F42BF2-8A79-4824-95E9-C0FEBA204934&ID=8313276&Options=&Search=",
+        "https://engage.pittsburghpa.gov/download_file/25278/1726",
+        "https://www.pittsburghpa.gov/files/assets/city/v/1/omb/documents/capital-budgets/2027-mayors-capital-budget.pdf#page=63",
+        "https://www.pittsburghpa.gov/City-Government/Finance-Budget/Management-Budget/Budgets-and-Reports/Capital-Budgets",
+        "https://pittsburgh.legistar.com/LegislationDetail.aspx?GUID=00D37BCB-A6F4-4377-9E2C-520D40BE7700&ID=7456274",
+        "https://pittsburgh.legistar.com/LegislationDetail.aspx?GUID=8CCFDA02-CD12-40CF-9890-C1A6D9164704&ID=7456292",
+        "https://www.rideprt.org/detours/",
+        "https://www.pittsburghpa.gov/Resident-Services/311",
+        "https://engage.pittsburghpa.gov/swindell-bridge",
+        "https://engage.pittsburghpa.gov/index.php?cID=1923"
+      ],
+      "source_check": {
+        "date": "2026-12-27",
+        "summary": "Reviewed the preliminary and current project timelines, February detours, $4 million mayoral submission and Section 8 contracting rule. Preserved the distinction between estimated access times and a field closure."
+      }
+    }
+  ],
+  "preflight": {
+    "repeatable_search_benchmarks": {
+      "measurement": "Exact queries in Chrome with pws=0, visible Web headings, IP location and URL versus leading sources. Observe rank independently from submissions. Use direct GSC for clicks and impressions.",
+      "entries": [
+        {
+          "section": "neighborhoods",
+          "slug": "north-side",
+          "query": "North Side Pittsburgh food pantry hours",
+          "baseline": {
+            "checked_at": "2026-12-27",
+            "footer_location": "Zelienople, Pennsylvania",
+            "source": "Chrome Google Web pws=0, results not personalized. Position among visible linked web headings. Release-day result may reflect an earlier version.",
+            "wire_article_on_first_page": false,
+            "wire_web_result_position": null,
+            "leading_relevant_sites": [
+              "www.northsidefoodpantryadvisors.org",
+              "www.serve.love",
+              "www.goodwillswpa.org",
+              "www.newera412.com",
+              "www.cec.pitt.edu"
+            ],
+            "linked_web_headings_checked": 9
+          },
+          "next_check": "2027-01-03",
+          "capture": "Check unchanged query and exact article on Google Web in Chrome, record footer, normal result position, competing outlets and GSC URL metrics separately."
+        },
+        {
+          "section": "news",
+          "slug": "allegheny-county-air-permits-blawnox-fox-chapel-december-2026",
+          "query": "Allegheny County January 2027 air permit comments",
+          "baseline": {
+            "checked_at": "2026-12-27",
+            "footer_location": "Zelienople, Pennsylvania",
+            "source": "Chrome Google Web pws=0, results not personalized. Position among visible linked web headings. Release-day result may reflect an earlier version.",
+            "wire_article_on_first_page": false,
+            "wire_web_result_position": null,
+            "leading_relevant_sites": [
+              "www.alleghenycounty.us",
+              "www.federalregister.gov",
+              "www.alleghenycounty.us",
+              "www.alleghenycounty.us",
+              "www.alleghenycounty.us"
+            ],
+            "linked_web_headings_checked": 8
+          },
+          "next_check": "2027-01-03",
+          "capture": "Check unchanged query and exact article on Google Web in Chrome, record footer, normal result position, competing outlets and GSC URL metrics separately."
+        },
+        {
+          "section": "news",
+          "slug": "eagles-landing-riverfront-park-baldwin-borough-opens",
+          "query": "Eagle’s Landing Riverfront Park Baldwin parking",
+          "baseline": {
+            "checked_at": "2026-12-27",
+            "footer_location": "Zelienople, Pennsylvania",
+            "source": "Chrome Google Web pws=0, results not personalized. Position among visible linked web headings. Release-day result may reflect an earlier version.",
+            "wire_article_on_first_page": true,
+            "wire_web_result_position": 3,
+            "leading_relevant_sites": [
+              "friendsoftheriverfront.org",
+              "www.facebook.com",
+              "www.thepittsburghwire.com",
+              "friendsoftheriverfront.org",
+              "www.facebook.com"
+            ],
+            "linked_web_headings_checked": 8
+          },
+          "next_check": "2027-01-03",
+          "capture": "Check unchanged query and exact article on Google Web in Chrome, record footer, normal result position, competing outlets and GSC URL metrics separately."
+        },
+        {
+          "section": "news",
+          "slug": "california-avenue-bridge-pittsburgh-lane-shift-rehabilitation",
+          "query": "California Avenue Bridge Pittsburgh lane shift",
+          "baseline": {
+            "checked_at": "2026-12-27",
+            "footer_location": "Zelienople, Pennsylvania",
+            "source": "Chrome Google Web pws=0, results not personalized. Position among visible linked web headings. Release-day result may reflect an earlier version.",
+            "wire_article_on_first_page": true,
+            "wire_web_result_position": 1,
+            "leading_relevant_sites": [
+              "www.thepittsburghwire.com",
+              "engage.pittsburghpa.gov",
+              "www.cbsnews.com",
+              "engage.pittsburghpa.gov",
+              "www.yahoo.com"
+            ],
+            "linked_web_headings_checked": 9
+          },
+          "next_check": "2027-01-03",
+          "capture": "Check unchanged query and exact article on Google Web in Chrome, record footer, normal result position, competing outlets and GSC URL metrics separately."
+        },
+        {
+          "section": "news",
+          "slug": "larimer-avenue-bridge-replacement-2027-pittsburgh-budget",
+          "query": "Larimer Avenue Bridge replacement Pittsburgh budget",
+          "baseline": {
+            "checked_at": "2026-12-27",
+            "footer_location": "Zelienople, Pennsylvania",
+            "source": "Chrome Google Web pws=0, results not personalized. Position among visible linked web headings. Release-day result may reflect an earlier version.",
+            "wire_article_on_first_page": true,
+            "wire_web_result_position": 1,
+            "leading_relevant_sites": [
+              "www.thepittsburghwire.com",
+              "www.post-gazette.com",
+              "www.pittsburghpa.gov",
+              "www.reddit.com",
+              "triblive.com"
+            ],
+            "linked_web_headings_checked": 9
+          },
+          "next_check": "2027-01-03",
+          "capture": "Check unchanged query and exact article on Google Web in Chrome, record footer, normal result position, competing outlets and GSC URL metrics separately."
+        },
+        {
+          "section": "news",
+          "slug": "maple-avenue-bridge-perry-south-2027-budget",
+          "query": "Maple Avenue Bridge Perry South detour Pittsburgh",
+          "baseline": {
+            "checked_at": "2026-12-27",
+            "footer_location": "Zelienople, Pennsylvania",
+            "source": "Chrome Google Web pws=0, results not personalized. Position among visible linked web headings. Release-day result may reflect an earlier version.",
+            "wire_article_on_first_page": true,
+            "wire_web_result_position": 2,
+            "leading_relevant_sites": [
+              "engage.pittsburghpa.gov",
+              "www.thepittsburghwire.com",
+              "chasedesk.com",
+              "engage.pittsburghpa.gov",
+              "www.alleghenycounty.us"
+            ],
+            "linked_web_headings_checked": 8
+          },
+          "next_check": "2027-01-03",
+          "capture": "Check unchanged query and exact article on Google Web in Chrome, record footer, normal result position, competing outlets and GSC URL metrics separately."
+        }
+      ]
+    }
+  },
+  "search_submission_receipts": {
+    "date": "2026-12-27",
+    "indexnow": {
+      "http_status": 200,
+      "canonical_urls": [
+        "https://www.thepittsburghwire.com/neighborhoods/north-side/",
+        "https://www.thepittsburghwire.com/news/allegheny-county-air-permits-blawnox-fox-chapel-december-2026",
+        "https://www.thepittsburghwire.com/news/eagles-landing-riverfront-park-baldwin-borough-opens",
+        "https://www.thepittsburghwire.com/news/california-avenue-bridge-pittsburgh-lane-shift-rehabilitation",
+        "https://www.thepittsburghwire.com/news/larimer-avenue-bridge-replacement-2027-pittsburgh-budget",
+        "https://www.thepittsburghwire.com/news/maple-avenue-bridge-perry-south-2027-budget"
+      ],
+      "receipts": [
+        {
+          "urls": [
+            "https://www.thepittsburghwire.com/neighborhoods/north-side/",
+            "https://www.thepittsburghwire.com/news/allegheny-county-air-permits-blawnox-fox-chapel-december-2026",
+            "https://www.thepittsburghwire.com/news/eagles-landing-riverfront-park-baldwin-borough-opens",
+            "https://www.thepittsburghwire.com/news/california-avenue-bridge-pittsburgh-lane-shift-rehabilitation",
+            "https://www.thepittsburghwire.com/news/larimer-avenue-bridge-replacement-2027-pittsburgh-budget",
+            "https://www.thepittsburghwire.com/news/maple-avenue-bridge-perry-south-2027-budget"
+          ],
+          "submitted": "2026-12-27T23:17:18.975172+00:00",
+          "key_checked": true,
+          "http": 200,
+          "response": ""
+        }
+      ]
+    },
+    "brave": {
+      "directly_accepted_urls": [
+        "https://www.thepittsburghwire.com/neighborhoods/north-side/",
+        "https://www.thepittsburghwire.com/news/allegheny-county-air-permits-blawnox-fox-chapel-december-2026",
+        "https://www.thepittsburghwire.com/news/eagles-landing-riverfront-park-baldwin-borough-opens",
+        "https://www.thepittsburghwire.com/news/california-avenue-bridge-pittsburgh-lane-shift-rehabilitation",
+        "https://www.thepittsburghwire.com/news/larimer-avenue-bridge-replacement-2027-pittsburgh-budget",
+        "https://www.thepittsburghwire.com/news/maple-avenue-bridge-perry-south-2027-budget"
+      ],
+      "confirmation": "Success. Thank you for your submission."
+    },
+    "follow_up_batches": [
+      {
+        "date": "2026-12-27",
+        "urls": [
+          "https://www.thepittsburghwire.com/neighborhoods/north-side/",
+          "https://www.thepittsburghwire.com/news/allegheny-county-air-permits-blawnox-fox-chapel-december-2026",
+          "https://www.thepittsburghwire.com/news/eagles-landing-riverfront-park-baldwin-borough-opens",
+          "https://www.thepittsburghwire.com/news/california-avenue-bridge-pittsburgh-lane-shift-rehabilitation",
+          "https://www.thepittsburghwire.com/news/larimer-avenue-bridge-replacement-2027-pittsburgh-budget",
+          "https://www.thepittsburghwire.com/news/maple-avenue-bridge-perry-south-2027-budget"
+        ],
+        "indexnow_http_status": 200,
+        "brave_direct_confirmed": true
+      }
+    ]
+  },
+  "direct_brave_remaining": 0,
+  "related_commits": [
+    "e5937793126396c50e85a81ac4428bcc40fb3ec6"
+  ]
+}
