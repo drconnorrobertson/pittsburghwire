@@ -1,0 +1,119 @@
+{
+  "date": "2026-12-27",
+  "status": "published_verified",
+  "production_commit": "a8f0d8c6123f8f405df22a1aec4e7b13c405e695",
+  "quality_check": "Live body digest, regular sitemap, archive link, rendered text, source dates, desktop layout and fragments verified. Build checked 4920 pages and 224432 local links with zero errors. Retained first publication and canonical. This baseline can still reflect the original headline.",
+  "entries": [
+    {
+      "section": "news",
+      "slug": "pittsburgh-i279-i579-lane-restrictions-november-30-december-4-2026",
+      "url": "https://www.thepittsburghwire.com/news/pittsburgh-i279-i579-lane-restrictions-november-30-december-4-2026",
+      "status": "update_verified",
+      "production_commit": "a8f0d8c6123f8f405df22a1aec4e7b13c405e695",
+      "content_review": "Compared PennDOT’s December 23 McKnight shoulder hours with its separate inbound and outbound operating schedule. Explained the 2 to 3 p.m. gap. Retired elapsed inspection detours and dated the county bridge and Verona work separately.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/pittsburgh-i279-i579-lane-restrictions-november-30-december-4-2026",
+        "verified_at": "2026-12-27T20:37:58.881446+00:00",
+        "http": 200,
+        "words": 2349,
+        "body_sha256": "21514283760518a437ebd97bad5ed7608af75b0b0068363c7ff3c8db32f6b1bc",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-27"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_paragraph_words_chrome": 2349,
+        "horizontal_overflow_px": 0,
+        "missing_fragments": 0,
+        "news_sitemap_occurrences": 0,
+        "main_sitemap_occurrences": 1,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission."
+      },
+      "follow_up_check_from": "2026-12-28",
+      "follow_up": "Check District 11 and 511PA for postponements, status and any different gate time. Move shoulder notice into the past when elapsed. Recheck Verona on December 29 and Parkway East notices on December 30.",
+      "follow_up_sources": [
+        "https://www.pa.gov/agencies/penndot/news-and-media/newsroom/district-11/2026/i-279-anti-icing-system-maintenance-work-continues-monday-in-all",
+        "https://www.pa.gov/agencies/penndot/regional-offices/district-11/hov",
+        "https://www.pa.gov/agencies/penndot/news-and-media/newsroom/district-11/2026/i-279--i-579--high-occupancy-vehicle--hov--lane-inspection-activ",
+        "https://engagement.alleghenycounty.us/jacks-run-bridge-no-3-replacement-project",
+        "https://www.pa.gov/agencies/penndot/news-and-media/newsroom/district-11/2026/route-2073-allegheny-river-boulevard-vegetation-maintenance-work",
+        "https://www.pa.gov/agencies/penndot/news-and-media/newsroom/district-11/2026/edgewood-avenue-lane-closures-begin-monday-in-edgewood",
+        "https://www.pa.gov/agencies/penndot/news-and-media/newsroom/district-11/2026/i-376-parkway-east-ramp-restrictions-begin-friday-night-in-alleg",
+        "https://www.pa.gov/agencies/penndot/news-and-media/newsroom/district-11/2026/i-376-parkway-east-ramp-closures-next-week-in-churchill",
+        "https://www.511pa.com/",
+        "https://www.pa.gov/agencies/penndot/news-and-media/media-resources/511pa"
+      ],
+      "source_check": {
+        "date": "2026-12-27",
+        "summary": "Compared PennDOT’s December 23 McKnight shoulder hours with its separate inbound and outbound operating schedule. Explained the 2 to 3 p.m. gap. Retired elapsed inspection detours and dated the county bridge and Verona work separately."
+      }
+    }
+  ],
+  "preflight": {
+    "repeatable_search_benchmarks": {
+      "measurement": "Exact queries in Chrome with pws=0, visible Web headings, IP location and URL versus leading sources. Observe rank independently from submissions. Use direct GSC for clicks and impressions.",
+      "entries": [
+        {
+          "section": "news",
+          "slug": "pittsburgh-i279-i579-lane-restrictions-november-30-december-4-2026",
+          "query": "I-279 McKnight Road December 28 2026 Pittsburgh HOV lane hours",
+          "baseline": {
+            "checked_at": "2026-12-27",
+            "footer_location": "Zelienople, Pennsylvania",
+            "source": "Chrome Google Web pws=0, results not personalized. Position among visible linked web headings. Release-day result may reflect an earlier version.",
+            "wire_article_on_first_page": true,
+            "wire_web_result_position": 3,
+            "leading_relevant_sites": [
+              "pa.gov",
+              "alleghenycounty.us",
+              "thepittsburghwire.com",
+              "Facebook"
+            ]
+          },
+          "next_check": "2027-01-03",
+          "capture": "Check unchanged query and exact article on Google Web in Chrome, record footer, normal result position, competing outlets and GSC URL metrics separately."
+        }
+      ]
+    }
+  },
+  "search_submission_receipts": {
+    "date": "2026-12-27",
+    "indexnow": {
+      "http_status": 200,
+      "canonical_urls": [
+        "https://www.thepittsburghwire.com/news/pittsburgh-i279-i579-lane-restrictions-november-30-december-4-2026"
+      ],
+      "receipts": [
+        {
+          "urls": [
+            "https://www.thepittsburghwire.com/news/pittsburgh-i279-i579-lane-restrictions-november-30-december-4-2026"
+          ],
+          "submitted": "2026-12-27T20:37:59.682636+00:00",
+          "key_checked": true,
+          "http": 200,
+          "response": ""
+        }
+      ]
+    },
+    "brave": {
+      "directly_accepted_urls": [
+        "https://www.thepittsburghwire.com/news/pittsburgh-i279-i579-lane-restrictions-november-30-december-4-2026"
+      ],
+      "confirmation": "Success. Thank you for your submission."
+    },
+    "follow_up_batches": [
+      {
+        "date": "2026-12-27",
+        "urls": [
+          "https://www.thepittsburghwire.com/news/pittsburgh-i279-i579-lane-restrictions-november-30-december-4-2026"
+        ],
+        "indexnow_http_status": 200,
+        "brave_direct_confirmed": true
+      }
+    ]
+  },
+  "direct_brave_remaining": 0
+}
