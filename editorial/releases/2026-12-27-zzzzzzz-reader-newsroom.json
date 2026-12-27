@@ -1,0 +1,1058 @@
+{
+  "date": "2026-12-27",
+  "status": "published_verified",
+  "production_commit": "c60d5da3b8924e56d7e58923758dc380f34a00ec",
+  "quality_check": "Two new stories and ten substantive updates in three deployments. Verified source reviews, Chrome article text and links, production article digests, archive links, canonical URLs and XML dates. South Side Winter Fest was a desk check only. Google quota delayed new URL inspections.",
+  "entries": [
+    {
+      "section": "news",
+      "slug": "allegheny-county-courthouse-holiday-concerts-pittsburgh-2026",
+      "url": "https://www.thepittsburghwire.com/news/allegheny-county-courthouse-holiday-concerts-pittsburgh-2026",
+      "status": "update_verified",
+      "production_commit": "6e69622f2844c0959654abc93d5b1fed66682e83",
+      "content_review": "Matched 33 courthouse program slots to county video entries including shared recordings. Removed the December 2 noon listing and distinguished the school program from winter performances.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/allegheny-county-courthouse-holiday-concerts-pittsburgh-2026",
+        "verified_at": "2026-12-27T20:05:38.815416+00:00",
+        "http": 200,
+        "words": 2243,
+        "body_sha256": "94d9a0a3ceb5f881b450b3b2139f23822e765b35e4a6bc255f8537e5e189ad74",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-27"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_paragraph_words_chrome": 2243,
+        "horizontal_overflow_px": 0,
+        "missing_fragments": 0,
+        "news_sitemap_occurrences": 0,
+        "main_sitemap_occurrences": 1,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission."
+      },
+      "follow_up_check_from": "2027-01-06",
+      "follow_up": "Review county recordings for additions or corrections and confirm January youth music links.",
+      "follow_up_sources": [
+        "https://www.youtube.com/playlist?list=PLORVGjfnpedM",
+        "https://www.alleghenycounty.us/Parks-and-Events/Special-Events/Holiday-Music-Program",
+        "https://www.youtube.com/watch?v=AQzN9UpA_Qo",
+        "https://www.youtube.com/watch?v=zbaviw9lD08",
+        "https://www.youtube.com/watch?v=JORSQdL8dNM",
+        "https://www.youtube.com/watch?v=zHYkiPDf2vU",
+        "https://www.youtube.com/watch?v=wctgYjPQdZs",
+        "https://www.youtube.com/watch?v=VvYk4S9_4Fs",
+        "https://www.youtube.com/watch?v=aIvatZf4JFY",
+        "https://www.youtube.com/watch?v=xQIKXbW4EPY",
+        "https://www.youtube.com/watch?v=QYMqoK4KqWI",
+        "https://www.youtube.com/watch?v=3AlXhtwPf6s",
+        "https://www.youtube.com/watch?v=BIBxB2QPbew",
+        "https://www.youtube.com/watch?v=dBmE1sjYHiQ",
+        "https://www.youtube.com/watch?v=rsqLFijxMj8",
+        "https://www.youtube.com/watch?v=p1ngOx1QkkQ",
+        "https://www.youtube.com/watch?v=t-Ql4qBKaX8",
+        "https://www.youtube.com/watch?v=0eq9RI-egKA",
+        "https://www.youtube.com/watch?v=XdeFvyTvylM",
+        "https://www.youtube.com/watch?v=wUTVkdLHJ8g",
+        "https://www.youtube.com/watch?v=5D7rYbBslog",
+        "https://www.youtube.com/watch?v=yPAil40bi5Q",
+        "https://www.youtube.com/watch?v=NXI8sgjc5eo",
+        "https://www.youtube.com/watch?v=aEaY4E1OJbc",
+        "https://www.youtube.com/watch?v=Rx1bRP4BXzY",
+        "https://www.youtube.com/watch?v=UCn3NtBTNog",
+        "https://www.youtube.com/watch?v=cAEuGOgpqzA",
+        "https://www.youtube.com/watch?v=UzfM96HDSrY",
+        "https://www.youtube.com/watch?v=rOIMrDigrr4",
+        "https://www.youtube.com/watch?v=UTOu2u7Ul7c",
+        "https://www.youtube.com/watch?v=e6fDScVgvVA",
+        "https://www.youtube.com/watch?v=EC0NRacia0Q",
+        "https://www.alleghenycounty.us/Services/Human-Services-DHS/Learn-About-DHS/Special-Initiatives/Holiday-Project"
+      ],
+      "source_check": {
+        "date": "2026-12-27",
+        "summary": "Matched 33 courthouse program slots to county video entries including shared recordings. Removed the December 2 noon listing and distinguished the school program from winter performances."
+      }
+    },
+    {
+      "section": "news",
+      "slug": "christmas-day-at-pitt-free-meal-volunteer-2026",
+      "url": "https://www.thepittsburghwire.com/news/christmas-day-at-pitt-free-meal-volunteer-2026",
+      "status": "update_verified",
+      "production_commit": "6e69622f2844c0959654abc93d5b1fed66682e83",
+      "content_review": "Christmas dinner has ended. Verified Jubilee’s seven-day meal service, the locker outage, December 31 Market Mix hours and volunteer options.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/christmas-day-at-pitt-free-meal-volunteer-2026",
+        "verified_at": "2026-12-27T20:05:38.824077+00:00",
+        "http": 200,
+        "words": 2290,
+        "body_sha256": "3588efe74a2059ab3d992d3e3a4889a2e939862eb1c5a60646b48163b7d19f01",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-27"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_paragraph_words_chrome": 2290,
+        "horizontal_overflow_px": 0,
+        "missing_fragments": 0,
+        "news_sitemap_occurrences": 0,
+        "main_sitemap_occurrences": 1,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission."
+      },
+      "follow_up_check_from": "2026-12-30",
+      "follow_up": "Check Market Mix, New Year closures and the food locker before January 1.",
+      "follow_up_sources": [
+        "https://jubileekitchen.org/get-help/",
+        "https://jubileekitchen.org/",
+        "https://jubileekitchen.org/food-lockers/",
+        "https://www.pa211.org/faqs/",
+        "https://findfood.pittsburghfoodbank.org/s/",
+        "https://pittsburghfoodbank.org/find-food/the-market/",
+        "https://pittsburghfoodbank.org/find-food/get-help/",
+        "https://jubileekitchen.org/volunteer-2/",
+        "https://pittsburghfoodbank.org/get-involved/volunteer/volunteer-engagement-center/",
+        "https://www.community.pitt.edu/news/youre-invited-21st-annual-christmas-day-pitt"
+      ],
+      "source_check": {
+        "date": "2026-12-27",
+        "summary": "Christmas dinner has ended. Verified Jubilee’s seven-day meal service, the locker outage, December 31 Market Mix hours and volunteer options."
+      }
+    },
+    {
+      "section": "news",
+      "slug": "north-park-latodami-christmas-bird-count-december-2026",
+      "url": "https://www.thepittsburghwire.com/news/north-park-latodami-christmas-bird-count-december-2026",
+      "status": "update_verified",
+      "production_commit": "6e69622f2844c0959654abc93d5b1fed66682e83",
+      "content_review": "Separated the completed North Park count from public walks and the Great Backyard Bird Count. Explained family roles and how to record observations.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/north-park-latodami-christmas-bird-count-december-2026",
+        "verified_at": "2026-12-27T20:05:38.831263+00:00",
+        "http": 200,
+        "words": 2389,
+        "body_sha256": "284725b9d9bac2fae6fe190bb2327ded4686e9f244be6560b7c33ce877b50e84",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-27"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_paragraph_words_chrome": 2389,
+        "horizontal_overflow_px": 0,
+        "missing_fragments": 0,
+        "news_sitemap_occurrences": 0,
+        "main_sitemap_occurrences": 1,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission."
+      },
+      "follow_up_check_from": "2027-01-06",
+      "follow_up": "Check county count results, naturalist walks and February 12–15 bird count participation.",
+      "follow_up_sources": [
+        "https://www.aswp.org/the-christmas-bird-count/",
+        "https://www.active.com/allison-park-pa/classes/np-latodami-christmas-bird-count-2026",
+        "https://www.audubon.org/community-science/christmas-bird-count/join-christmas-bird-count",
+        "https://www.alleghenycounty.us/Parks-and-Events/Parks/North-Park/Latodami-Nature-Center",
+        "https://www.alleghenycounty.us/Parks-and-Events/Parks/North-Park/Latodami-Nature-Center/Latodami-Trails",
+        "https://www.alleghenycounty.us/files/assets/county/v/2/parks/north-park/latodami/documents/resources/bird-checklist-of-north-park.pdf",
+        "https://www.allaboutbirds.org/guide/Downy_Woodpecker/id",
+        "https://www.birdcount.org/participate/",
+        "https://www.birdcount.org/merlin-bird-id-app/",
+        "https://www.birdcount.org/ebird-mobile-app/",
+        "https://www.birdcount.org/learn/faqs/",
+        "https://www.birdcount.org/group-counts/",
+        "https://www.aswp.org/about-us/publications-reports/",
+        "https://www.alleghenycounty.us/Parks-and-Events/Parks/North-Park/Latodami-Nature-Center/North-Park-Bluebird-Program"
+      ],
+      "source_check": {
+        "date": "2026-12-27",
+        "summary": "Separated the completed North Park count from public walks and the Great Backyard Bird Count. Explained family roles and how to record observations."
+      },
+      "search_console": {
+        "previous_observation": {
+          "status": "inspection pending",
+          "next_check": "2026-12-03",
+          "public_query": "North Park Latodami Christmas Bird Count December 26 2026",
+          "measurement": "Check exact-URL indexing and Web impressions and clicks directly in Search Console. Record the Wire’s desktop Google placement and other visible results alongside location and personalization settings."
+        },
+        "status": "indexed",
+        "inspection_result": "URL is on Google. Page is indexed.",
+        "checked_at": "2026-12-27",
+        "source": "Google Search Console URL Inspection in Chrome, www URL-prefix property. Exact inspected URL verified before reading page indexing.",
+        "next_check": "2027-01-10"
+      }
+    },
+    {
+      "section": "news",
+      "slug": "pittsburgh-library-of-things-borrow-assistive-items",
+      "url": "https://www.thepittsburghwire.com/news/pittsburgh-library-of-things-borrow-assistive-items",
+      "status": "update_verified",
+      "production_commit": "6e69622f2844c0959654abc93d5b1fed66682e83",
+      "content_review": "Compared 19, 19 and 20 copy records in the library catalog. Distinguished local pickup from state equipment loans and included assistive use examples, return logistics and holiday hours.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/pittsburgh-library-of-things-borrow-assistive-items",
+        "verified_at": "2026-12-27T20:05:38.837493+00:00",
+        "http": 200,
+        "words": 2324,
+        "body_sha256": "ecb2a4af08fd1982e8d4f6f12eb7a4963af96fce49ca5d3f33e841093ad3aa20",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-27"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_paragraph_words_chrome": 2324,
+        "horizontal_overflow_px": 0,
+        "missing_fragments": 0,
+        "news_sitemap_occurrences": 0,
+        "main_sitemap_occurrences": 1,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission."
+      },
+      "follow_up_check_from": "2027-01-02",
+      "follow_up": "Recheck branch availability, holiday reopenings and TechOWL terms.",
+      "follow_up_sources": [
+        "https://acl.bibliocommons.com/v2/list/display/2333599029/2901863087",
+        "https://acl.bibliocommons.com/v2/record/S209C4182914",
+        "https://acl.bibliocommons.com/v2/record/S209C4182913",
+        "https://acl.bibliocommons.com/v2/record/S209C4182912",
+        "https://www.westernalleghenylibrary.org/books-more/library-of-things.html",
+        "https://www.westernalleghenylibrary.org/about-us/faqs.html",
+        "https://techowlpa.org/library/",
+        "https://techowlpa.org/techowl-faq/",
+        "https://www.classcommunity.org/services/tech-owl"
+      ],
+      "source_check": {
+        "date": "2026-12-27",
+        "summary": "Compared 19, 19 and 20 copy records in the library catalog. Distinguished local pickup from state equipment loans and included assistive use examples, return logistics and holiday hours."
+      },
+      "search_console": {
+        "previous_observation": {
+          "status": "inspection pending",
+          "next_check": "2026-12-02"
+        },
+        "status": "indexed",
+        "inspection_result": "URL is on Google. Page is indexed.",
+        "checked_at": "2026-12-27",
+        "source": "Google Search Console URL Inspection in Chrome, www URL-prefix property. Exact inspected URL verified before reading page indexing.",
+        "next_check": "2027-01-10"
+      }
+    },
+    {
+      "section": "news",
+      "slug": "pittsburgh-property-tax-rent-rebate-december-31-2026",
+      "url": "https://www.thepittsburghwire.com/news/pittsburgh-property-tax-rent-rebate-december-31-2026",
+      "status": "update_verified",
+      "production_commit": "6e69622f2844c0959654abc93d5b1fed66682e83",
+      "content_review": "Checked Pennsylvania Revenue’s extended deadline for 2025 claims, PA-1000 rent evidence and USPS counter postmark options. Covered outstanding records and the risk of sending a duplicate.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/pittsburgh-property-tax-rent-rebate-december-31-2026",
+        "verified_at": "2026-12-27T20:05:38.843554+00:00",
+        "http": 200,
+        "words": 2402,
+        "body_sha256": "73beacad4e2d23696254344eeec33e2f2b5ec443e5921816afba42c253c495ea",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-27"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_paragraph_words_chrome": 2402,
+        "horizontal_overflow_px": 0,
+        "missing_fragments": 0,
+        "news_sitemap_occurrences": 0,
+        "main_sitemap_occurrences": 1,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission."
+      },
+      "follow_up_check_from": "2026-12-30",
+      "follow_up": "Confirm state deadline and postmarks. After December 31 replace year-end application prompts with status and next-cycle reporting.",
+      "follow_up_sources": [
+        "https://www.pa.gov/agencies/revenue/ptrr",
+        "https://www.pa.gov/content/dam/copapwp-pagov/en/revenue/documents/formsandpublications/formsforindividuals/ptrr/documents/2025_pa-1000_inst.pdf",
+        "https://mypath.pa.gov/",
+        "https://www.pa.gov/services/revenue/apply-for-property-tax-or-rent-rebate",
+        "https://www.pa.gov/agencies/revenue/contact-us/district-offices",
+        "https://www.pa.gov/agencies/revenue/ptrr/property-tax-rent-rebate-program-forms-and-information",
+        "https://www.pa.gov/content/dam/copapwp-pagov/en/revenue/documents/formsandpublications/formsforindividuals/ptrr/documents/dfo-03.pdf",
+        "https://www.pa.gov/content/dam/copapwp-pagov/en/revenue/documents/formsandpublications/formsforindividuals/ptrr/documents/2025_pa-1000rc.pdf",
+        "https://www.pa.gov/content/dam/copapwp-pagov/en/revenue/documents/getassistance/legislativeaffairs/documents/dor_legislative_guide.pdf",
+        "https://www.pa.gov/agencies/revenue/ptrr/ptrr-tutorials",
+        "https://faq.usps.com/s/article/Requirements-and-Standards-for-Sending-Domestic-Mail",
+        "https://tools.usps.com/locations/",
+        "https://www.pa.gov/agencies/revenue/ptrr/ptrr-support",
+        "https://www.pa.gov/services/revenue/track-status-of-property-tax-or-rent-rebate"
+      ],
+      "source_check": {
+        "date": "2026-12-27",
+        "summary": "Checked Pennsylvania Revenue’s extended deadline for 2025 claims, PA-1000 rent evidence and USPS counter postmark options. Covered outstanding records and the risk of sending a duplicate."
+      },
+      "search_console": {
+        "previous_observation": {
+          "status": "unknown to Google",
+          "next_check": "2026-11-30",
+          "referring_sitemaps_detected": false,
+          "checked_at": "2026-11-29 00:33:47 UTC"
+        },
+        "status": "indexed",
+        "inspection_result": "URL is on Google. Page is indexed.",
+        "checked_at": "2026-12-27",
+        "source": "Google Search Console URL Inspection in Chrome, www URL-prefix property. Exact inspected URL verified before reading page indexing.",
+        "next_check": "2027-01-10"
+      }
+    },
+    {
+      "section": "news",
+      "slug": "pittsburgh-public-schools-future-ready-faison-november-30",
+      "url": "https://www.thepittsburghwire.com/news/pittsburgh-public-schools-future-ready-faison-november-30",
+      "status": "update_verified",
+      "production_commit": "6e69622f2844c0959654abc93d5b1fed66682e83",
+      "content_review": "Separated Faison and Lincoln pathways by grade, explained the 2027–28 lottery preference, enrollment choices and application timing using district materials.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/pittsburgh-public-schools-future-ready-faison-november-30",
+        "verified_at": "2026-12-27T20:05:38.849000+00:00",
+        "http": 200,
+        "words": 2610,
+        "body_sha256": "fd7dc9180753ff43bd07d52113f35eee60c86beecee257315cd526d0b257ec1b",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-27"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_paragraph_words_chrome": 2610,
+        "horizontal_overflow_px": 0,
+        "missing_fragments": 0,
+        "news_sitemap_occurrences": 0,
+        "main_sitemap_occurrences": 1,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission."
+      },
+      "follow_up_check_from": "2027-01-04",
+      "follow_up": "Check January 8 lottery cutoff, fifth-grade transition options and district family support.",
+      "follow_up_sources": [
+        "https://www.pghschools.org/about/enrollment/magnet-schools-homepage/magnet-lottery-weights",
+        "https://www.pghschools.org/about/future-ready-dashboard/faq",
+        "https://www.pghschools.org/schools/6-8/sterrett",
+        "https://www.pghschools.org/schools/6-12/westinghouse",
+        "https://www.pghschools.org/about/future-ready-dashboard",
+        "https://www.pghschools.org/about/enrollment/welcome-wednesdays",
+        "https://app.guidek12.com/pittsburghpa/school_search/proposed/",
+        "https://www.pghschools.org/about/enrollment/magnet-schools-homepage/magnet-programs",
+        "https://www.pghschools.org/about/enrollment/magnet-schools-homepage/magnet-preferences",
+        "https://www.pghschools.org/about/enrollment/magnet-schools-homepage",
+        "https://www.pghschools.org/about/enrollment/magnet-schools-homepage/magnet-registration",
+        "https://www.pghschools.org/schools/k-5/faison",
+        "https://www.pghschools.org/schools/k-5/lincoln",
+        "https://www.pghschools.org/about/enrollment/home",
+        "https://www.pghschools.org/community/community-schools/home",
+        "https://www.pghschools.org/departments/transportation/eligibility-criteria",
+        "https://www.pghschools.org/departments/transportation/faq"
+      ],
+      "source_check": {
+        "date": "2026-12-27",
+        "summary": "Separated Faison and Lincoln pathways by grade, explained the 2027–28 lottery preference, enrollment choices and application timing using district materials."
+      },
+      "search_console": {
+        "status": "indexed",
+        "checked_at": "2026-11-28 23:27:58 UTC"
+      }
+    },
+    {
+      "section": "news",
+      "slug": "squirrel-hill-north-area-mm-parking-permit-expansion",
+      "url": "https://www.thepittsburghwire.com/news/squirrel-hill-north-area-mm-parking-permit-expansion",
+      "status": "update_verified",
+      "production_commit": "6e69622f2844c0959654abc93d5b1fed66682e83",
+      "content_review": "Distinguished the approved Area MM study block from surrounding Squirrel Hill North streets and verified the route for questions about signs and permits.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/squirrel-hill-north-area-mm-parking-permit-expansion",
+        "verified_at": "2026-12-27T20:05:38.854123+00:00",
+        "http": 200,
+        "words": 2431,
+        "body_sha256": "09e78ae48b2458bfe33d1c791a4c7ec9f847989c41e8b4e57e5f01a25a52854b",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-27"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_paragraph_words_chrome": 2431,
+        "horizontal_overflow_px": 0,
+        "missing_fragments": 0,
+        "news_sitemap_occurrences": 0,
+        "main_sitemap_occurrences": 1,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission."
+      },
+      "follow_up_check_from": "2026-12-30",
+      "follow_up": "Look for posted signs, rollout date and permit instructions on the city and parking authority sites.",
+      "follow_up_sources": [
+        "https://pittsburgh.legistar.com/MeetingDetail.aspx?G=B84377D7-CD7F-434A-A5AB-A7BCD775D91D&GID=115&LEGID=12160",
+        "https://pittsburgh.legistar.com/LegislationDetail.aspx?GUID=33181F90-5253-488C-A4AF-3D774D7E38F1&ID=8313269&Options=&Search=",
+        "https://engage.pittsburghpa.gov/residential-parking-permit-zones",
+        "https://www.pittsburghparking.com/Enforcement-and-Metered-Parking/Residential-Parking-Permit-Program",
+        "https://ecode360.com/45464144",
+        "https://www.pittsburghparking.com/Enforcement-and-Metered-Parking/Residential-Parking-Permit-Program?lang_update=639239560436167037",
+        "https://www.pittsburghparking.com/Contact",
+        "https://pittsburgh.blinkay.app/welcome",
+        "https://www.pittsburghparking.com/files/sharedassets/public/v/1/enforcement-and-policies/documents/handout-mail_in-walk_in_request_check_list-updated-2025.pdf",
+        "https://www.pittsburghparking.com/Enforcement-and-Metered-Parking/Residential-Parking-Permit-Program/RPP-Help-FAQ",
+        "https://ecode360.com/45464164",
+        "https://www.pittsburghparking.com/Enforcement-and-Metered-Parking/Enforcement"
+      ],
+      "source_check": {
+        "date": "2026-12-27",
+        "summary": "Distinguished the approved Area MM study block from surrounding Squirrel Hill North streets and verified the route for questions about signs and permits."
+      }
+    },
+    {
+      "section": "news",
+      "slug": "west-north-avenue-hybrid-parking-pittsburgh-december-2026",
+      "url": "https://www.thepittsburghwire.com/news/west-north-avenue-hybrid-parking-pittsburgh-december-2026",
+      "status": "update_verified",
+      "production_commit": "6e69622f2844c0959654abc93d5b1fed66682e83",
+      "content_review": "Verified December 2, 9 and 16 holds. Explained the proposal for West North Avenue, reader scenarios and how to check a posted block today.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/west-north-avenue-hybrid-parking-pittsburgh-december-2026",
+        "verified_at": "2026-12-27T20:05:38.858617+00:00",
+        "http": 200,
+        "words": 2187,
+        "body_sha256": "e9f19096e2e50244e6e88be2e6815d6c8e8946d2af018f21f9b7145f5c7bc032",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-27"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_paragraph_words_chrome": 2224,
+        "horizontal_overflow_px": 0,
+        "missing_fragments": 0,
+        "news_sitemap_occurrences": 0,
+        "main_sitemap_occurrences": 1,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission."
+      },
+      "follow_up_check_from": "2026-12-30",
+      "follow_up": "Check the Council docket and January agenda for file 2026-1208.",
+      "follow_up_sources": [
+        "https://pittsburgh.legistar.com/LegislationDetail.aspx?G=B84377D7-CD7F-434A-A5AB-A7BCD775D91D&GUID=9B929742-CF90-41E1-BCE8-3DC551BA1854&ID=8328067&Options=&Search=",
+        "https://pittsburgh.legistar.com/LegislationDetail.aspx?GUID=ECEC4F8F-F1B1-4839-89DC-D9D9B6D7A0F4&ID=8086577",
+        "https://engage.pittsburghpa.gov/residential-parking-permit-zones",
+        "https://www.pittsburghpa.gov/City-Government/The-City-Council/Clerks-Office/Council-Meeting-Schedule",
+        "https://pittsburgh.legistar.com/LegislationDetail.aspx?FullText=1&GUID=9B929742-CF90-41E1-BCE8-3DC551BA1854&ID=8328067",
+        "https://pittsburgh.legistar.com/LegislationDetail.aspx?GUID=ECEC4F8F-F1B1-4839-89DC-D9D9B6D7A0F4&ID=8086577&FullText=1",
+        "https://www.pittsburghparking.com/Enforcement-and-Metered-Parking/Residential-Parking-Permit-Program",
+        "https://www.pittsburghparking.com/Enforcement-and-Metered-Parking/Residential-Parking-Permit-Program/RPP-Help-FAQ",
+        "https://www.pittsburghparking.com/Enforcement-and-Metered-Parking/Enforcement",
+        "https://cityofasylum.org/about-us/directions/",
+        "https://mattress.org/visit/",
+        "https://www.aviary.org/visit/directions-parking/",
+        "https://www.novaplace.com/explore/park",
+        "https://museumlab.org/visit/tickets-directions-parking/",
+        "https://www.rideprt.org/globalassets/active-schedules/54.pdf",
+        "https://ecode360.com/45464164",
+        "https://www.pittsburghparking.com/files/sharedassets/public/v/2/enforcement-and-policies/documents/faq-pay-by-license-plate-meters.pdf",
+        "https://pittsburgh.legistar.com/MeetingDetail.aspx?G=B84377D7-CD7F-434A-A5AB-A7BCD775D91D&GID=115&LEGID=12165",
+        "https://www.pittsburghparking.com/Contact"
+      ],
+      "source_check": {
+        "date": "2026-12-27",
+        "summary": "Verified December 2, 9 and 16 holds. Explained the proposal for West North Avenue, reader scenarios and how to check a posted block today."
+      }
+    },
+    {
+      "section": "news",
+      "slug": "casa-anchoa-vallozzis-pittsburgh-downtown-restaurant-loans",
+      "url": "https://www.thepittsburghwire.com/news/casa-anchoa-vallozzis-pittsburgh-downtown-restaurant-loans",
+      "status": "published_verified",
+      "production_commit": "6e69622f2844c0959654abc93d5b1fed66682e83",
+      "content_review": "Verified December URA financing for Casa Anchoa and Vallozzi’s. Distinguished a proposed Ninth and Penn opening from expansion at an existing business and gave Downtown visitors alternatives.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/casa-anchoa-vallozzis-pittsburgh-downtown-restaurant-loans",
+        "verified_at": "2026-12-27T20:05:38.862912+00:00",
+        "http": 200,
+        "words": 2404,
+        "body_sha256": "67968fd2bed01b865a0c73947c336624dc5789ec7e6b780d393602216f0315db",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-27"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_paragraph_words_chrome": 2404,
+        "horizontal_overflow_px": 0,
+        "missing_fragments": 0,
+        "news_sitemap_occurrences": 1,
+        "main_sitemap_occurrences": 1,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission."
+      },
+      "follow_up_check_from": "2027-01-04",
+      "follow_up": "Check URA minutes, restaurant announcements, construction and opening reservations separately.",
+      "follow_up_sources": [
+        "https://www.ura.org/news/with-ura-investment-two-pittsburgh-restaurants-choosing-downtown-for-their-next-chapter",
+        "https://www.pittsburghmagazine.com/new-and-coming-soon-fall-winter-2026/",
+        "https://www.balvanerarestaurants.com/location/balvanera-pittsburgh/",
+        "https://vallozzis.com/pittsburgh/reservations",
+        "https://vallozzis.com/contact-vallozzis-pittsburgh",
+        "https://vallozzis.com/menus",
+        "https://vallozzis.com/s/Lunch-FW-26.pdf",
+        "https://vallozzis.com/s/Dinner-Menu-FW.pdf",
+        "https://www.trustarts.org/pct_home/first-night/plan-your-visit",
+        "https://trustarts.org/pct_home/visit/facilities/theater-square",
+        "https://www.ura.org/pages/access-to-capital",
+        "https://www.ura.org/pages/businesses-entrepreneurs",
+        "https://www.alleghenycounty.us/Services/Health-Department/Food-Safety/Restaurants-Retail-Shared-Kitchen-Users-and-Manufacturers/Permanent-Food-Facility-New-Construction-Remodel"
+      ],
+      "source_check": {
+        "date": "2026-12-27",
+        "summary": "Verified December URA financing for Casa Anchoa and Vallozzi’s. Distinguished a proposed Ninth and Penn opening from expansion at an existing business and gave Downtown visitors alternatives."
+      },
+      "search_console": {
+        "source": "Google Search Console in Chrome for the www property",
+        "status": "inspection pending",
+        "inspection_result": "Property quota reached before this release.",
+        "next_check": "2026-12-28",
+        "next_request_check": "2026-12-28",
+        "request_result": "No repeat requests after the property limit."
+      }
+    },
+    {
+      "section": "news",
+      "slug": "pittsburgh-restaurant-week-winter-2027-menus-prices-january",
+      "url": "https://www.thepittsburghwire.com/news/pittsburgh-restaurant-week-winter-2027-menus-prices-january",
+      "status": "published_verified",
+      "production_commit": "6e69622f2844c0959654abc93d5b1fed66682e83",
+      "content_review": "Compared 30 distinct restaurant listings, ten posted menus and five early starts. Explained shared pricing, the Oakland and Upper St. Clair locations, taxes, travel, dietary questions and reservation limits.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/pittsburgh-restaurant-week-winter-2027-menus-prices-january",
+        "verified_at": "2026-12-27T20:05:38.867138+00:00",
+        "http": 200,
+        "words": 2324,
+        "body_sha256": "926e8b19ecd0477c7c2a16dfedd036eba7f3923ec9fe6c8b7175f0529fb1ec4c",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-27"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_paragraph_words_chrome": 2324,
+        "horizontal_overflow_px": 0,
+        "missing_fragments": 0,
+        "news_sitemap_occurrences": 1,
+        "main_sitemap_occurrences": 1,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission."
+      },
+      "follow_up_check_from": "2027-01-02",
+      "follow_up": "Refresh participating restaurants and menus, then check January 7, 11 and 18 for early service, price changes and closing dates.",
+      "follow_up_sources": [
+        "https://pittsburghrestaurantweek.com/restaurants/winter-2027-restaurants/",
+        "https://pittsburghrestaurantweek.com/restaurants/winter-2027-restaurants/large-plain-pizza-pints/",
+        "https://pittsburghrestaurantweek.com/restaurants/winter-2027-restaurants/university-club-pitt/",
+        "https://pittsburghrestaurantweek.com/restaurants/winter-2027-restaurants/the-porch/",
+        "https://pittsburghrestaurantweek.com/restaurants/winter-2027-restaurants/hofbrauhaus/",
+        "https://pittsburghrestaurantweek.com/restaurants/winter-2027-restaurants/grand-concourse-restaurant/",
+        "https://pittsburghrestaurantweek.com/restaurants/winter-2027-restaurants/hyde-park-prime-steakhouse/",
+        "https://pittsburghrestaurantweek.com/restaurants/winter-2027-restaurants/mortons-the-steakhouse/",
+        "https://pittsburghrestaurantweek.com/restaurants/winter-2027-restaurants/benihana/",
+        "https://pittsburghrestaurantweek.com/restaurants/winter-2027-restaurants/revival-on-lincoln/",
+        "https://pittsburghrestaurantweek.com/restaurants/winter-2027-restaurants/senti-restaurant/",
+        "https://www.rideprt.org/services/riding-the-t/"
+      ],
+      "source_check": {
+        "date": "2026-12-27",
+        "summary": "Compared 30 distinct restaurant listings, ten posted menus and five early starts. Explained shared pricing, the Oakland and Upper St. Clair locations, taxes, travel, dietary questions and reservation limits."
+      },
+      "search_console": {
+        "source": "Google Search Console in Chrome for the www property",
+        "status": "inspection pending",
+        "inspection_result": "Property quota reached before this release.",
+        "next_check": "2026-12-28",
+        "next_request_check": "2026-12-28",
+        "request_result": "No repeat requests after the property limit."
+      }
+    },
+    {
+      "section": "news",
+      "slug": "opal-grand-buffet-waterfront-homestead-pittsburgh",
+      "url": "https://www.thepittsburghwire.com/news/opal-grand-buffet-waterfront-homestead-pittsburgh",
+      "status": "update_verified",
+      "production_commit": "568fe2ff35aef8e3e9a3d8dbef3628af849a01fb",
+      "content_review": "Checked the restaurant reservation calendar and the December 31 gap. Compared posted prices with entertainment tickets and linked a January menu comparison for readers planning a dinner.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/opal-grand-buffet-waterfront-homestead-pittsburgh",
+        "verified_at": "2026-12-27T20:10:07.088278+00:00",
+        "http": 200,
+        "words": 2417,
+        "body_sha256": "fe3f8b7a4b3514ea2e46b56cfd0508f7daafdc5d2a34b3e9b4ef4e47d6c34f78",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-27"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_paragraph_words_chrome": 2417,
+        "horizontal_overflow_px": 0,
+        "missing_fragments": 0,
+        "news_sitemap_occurrences": 0,
+        "main_sitemap_occurrences": 1,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission."
+      },
+      "follow_up_check_from": "2026-12-30",
+      "follow_up": "Recheck Opal’s December 31 and January 1 dates and current prices. Revisit January 2.",
+      "follow_up_sources": [
+        "https://opalbuffetusa.com/",
+        "https://www.waterfrontpgh.com/stores/opal-grand-buffet/",
+        "https://www.axios.com/local/pittsburgh/2026/05/27/opal-buffet-former-rock-bottom-homestead",
+        "https://reservation.chowbus.com/restaurant/2c65f8fb-f7fd-4542-964e-2b7a326af452",
+        "https://www.rideprt.org/schedule-finder",
+        "https://www.rideprt.org/detours/",
+        "https://patch.com/pennsylvania/pittsburgh/amp/35354345/the-waterfront-welcomes-new-restaurant-nightclub",
+        "https://www.flite.city/e/niiko-x-swae",
+        "https://www.rideprt.org/globalassets/active-schedules/64.pdf",
+        "https://opalbuffetusa.com/events/"
+      ],
+      "source_check": {
+        "date": "2026-12-27",
+        "summary": "Checked the restaurant reservation calendar and the December 31 gap. Compared posted prices with entertainment tickets and linked a January menu comparison for readers planning a dinner."
+      },
+      "search_console": {
+        "performance_baseline": {
+          "start": "2026-11-09",
+          "end": "2026-12-06",
+          "clicks": 763,
+          "impressions": 49593,
+          "ctr_percent": 1.5,
+          "average_position": 8.2,
+          "next_check": "2027-01-11",
+          "note": "Menu, price and location queries were visible in the page-filtered report. The short price query earned 98 clicks from 1,781 impressions; the menu query earned 54 from 2,302.",
+          "comparison_instruction": "Use the exact page and Web search type after 28 complete days of the revision verified live. Keep branded, price and menu queries separate."
+        }
+      }
+    },
+    {
+      "section": "news",
+      "slug": "garfield-bloomfield-winter-coat-giveaway-december-19-2026",
+      "url": "https://www.thepittsburghwire.com/news/garfield-bloomfield-winter-coat-giveaway-december-19-2026",
+      "status": "update_verified",
+      "production_commit": "c60d5da3b8924e56d7e58923758dc380f34a00ec",
+      "content_review": "Retired December 19 sign-up guidance. Verified three clothing alternatives, their posted hours, 211, donation options and what to ask before traveling.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/garfield-bloomfield-winter-coat-giveaway-december-19-2026",
+        "verified_at": "2026-12-27T20:20:27.947018+00:00",
+        "http": 200,
+        "words": 2231,
+        "body_sha256": "f15a2b8dc2e539905c598e452d4880bf51e74d4c56d8ad7b66168b36ac675520",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-27"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_paragraph_words_chrome": 2231,
+        "horizontal_overflow_px": 0,
+        "missing_fragments": 0,
+        "news_sitemap_occurrences": 0,
+        "main_sitemap_occurrences": 1,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission."
+      },
+      "follow_up_check_from": "2026-12-30",
+      "follow_up": "Verify closet holiday hours, check again January 2 and revisit the next fall drive.",
+      "follow_up_sources": [
+        "https://jeremiahsplace.org/free-pittsburgh-closet/",
+        "https://www.holyfamilypgh.org/free-clothing-closet",
+        "https://www.freestorewilkinsburg.org/",
+        "https://bloomfield-garfield.org/contact/",
+        "https://www.kingsleyassociation.org/",
+        "https://www.pa211.org/",
+        "https://www.ncjwpgh.org/clothing-distribution",
+        "https://bloomfield-garfield.org/community/holiday-cheer-2026/",
+        "https://bloomfield-garfield.org/wp-content/uploads/2026/11/Bulletin-Vol.-51-No.-12-December-2026-WEB.pdf#page=8"
+      ],
+      "source_check": {
+        "date": "2026-12-27",
+        "summary": "Retired December 19 sign-up guidance. Verified three clothing alternatives, their posted hours, 211, donation options and what to ask before traveling."
+      }
+    },
+    {
+      "slug": "south-side-winter-fest-tree-lighting-pittsburgh-december-2026",
+      "status": "published_verified",
+      "commit": "165891570851ff193411d72a82cb8ec6c95d2606",
+      "live_verification": "Article, archive, RSS and both sitemaps checked after deployment.",
+      "follow_up_check_from": "2027-09-01",
+      "follow_up": "Check Carson Street for the next South Side festival and route.",
+      "follow_up_sources": [
+        "https://www.carsonstreetpgh.com/events",
+        "https://www.eventbrite.com/e/south-side-winter-fest-tree-lighting-parade-ish-tickets-2004898086146"
+      ],
+      "reader_discovery": {
+        "checked_on": "2026-11-29",
+        "section_archive": "/news/neighborhoods/",
+        "linked_guide": "/neighborhoods/south-side/"
+      },
+      "indexing_preflight": {
+        "canonical_url": "https://www.thepittsburghwire.com/news/south-side-winter-fest-tree-lighting-pittsburgh-december-2026"
+      },
+      "search_console": {
+        "previous_observation": {
+          "checked_at": "2026-11-29 09:00:19 UTC",
+          "status": "URL unknown to Google; no referring sitemap detected in URL Inspection.",
+          "next_check": "2026-11-30",
+          "measurement": "Recheck the exact canonical in Google Search Console. If still unknown and quota has reset, request indexing once. The public news sitemap already lists the article."
+        },
+        "status": "indexed",
+        "inspection_result": "URL is on Google. Page is indexed.",
+        "checked_at": "2026-12-27",
+        "source": "Google Search Console URL Inspection in Chrome, www URL-prefix property. Exact inspected URL verified before reading page indexing.",
+        "next_check": "2027-01-10"
+      },
+      "url": "https://www.thepittsburghwire.com/news/south-side-winter-fest-tree-lighting-pittsburgh-december-2026",
+      "source_check": {
+        "date": "2026-12-27",
+        "summary": "Carson Street lists December 5. The article already carries a past-event notice."
+      },
+      "follow_up_completed_on": "2026-12-27"
+    }
+  ],
+  "preflight": {
+    "repeatable_search_benchmarks": {
+      "measurement": "Exact queries in Chrome with pws=0, visible Web headings, IP location and URL versus leading sources. Observe rank independently from submissions. Use direct GSC for clicks and impressions.",
+      "entries": [
+        {
+          "slug": "allegheny-county-courthouse-holiday-concerts-pittsburgh-2026",
+          "query": "Allegheny County Courthouse Holiday Music Program 2026 videos",
+          "baseline": {
+            "checked_at": "2026-12-27",
+            "footer_location": "Zelienople, Pennsylvania",
+            "source": "Chrome Google Web pws=0, results not personalized. Position among visible linked web headings. Release-day result may reflect an earlier version.",
+            "wire_article_on_first_page": false,
+            "wire_web_result_position": null,
+            "leading_relevant_sites": [
+              "YouTube"
+            ]
+          },
+          "next_check": "2027-01-03",
+          "capture": "Check unchanged query and exact article on Google Web in Chrome, record footer, normal result position, competing outlets and GSC URL metrics separately."
+        },
+        {
+          "slug": "christmas-day-at-pitt-free-meal-volunteer-2026",
+          "query": "Pittsburgh Christmas Day meal dinner Pitt 2026",
+          "baseline": {
+            "checked_at": "2026-12-27",
+            "footer_location": "Zelienople, Pennsylvania",
+            "source": "Chrome Google Web pws=0, results not personalized. Position among visible linked web headings. Release-day result may reflect an earlier version.",
+            "wire_article_on_first_page": true,
+            "wire_web_result_position": 6,
+            "leading_relevant_sites": [
+              "Pitt calendar",
+              "University of Pittsburgh"
+            ]
+          },
+          "next_check": "2027-01-03",
+          "capture": "Check unchanged query and exact article on Google Web in Chrome, record footer, normal result position, competing outlets and GSC URL metrics separately."
+        },
+        {
+          "slug": "north-park-latodami-christmas-bird-count-december-2026",
+          "query": "North Park Latodami Christmas Bird Count December 2026",
+          "baseline": {
+            "checked_at": "2026-12-27",
+            "footer_location": "Zelienople, Pennsylvania",
+            "source": "Chrome Google Web pws=0, results not personalized. Position among visible linked web headings. Release-day result may reflect an earlier version.",
+            "wire_article_on_first_page": true,
+            "wire_web_result_position": 3,
+            "leading_relevant_sites": [
+              "Active.com",
+              "Active Communities"
+            ]
+          },
+          "next_check": "2027-01-03",
+          "capture": "Check unchanged query and exact article on Google Web in Chrome, record footer, normal result position, competing outlets and GSC URL metrics separately."
+        },
+        {
+          "slug": "pittsburgh-library-of-things-borrow-assistive-items",
+          "query": "Pittsburgh library of things assistive items borrowing",
+          "baseline": {
+            "checked_at": "2026-12-27",
+            "footer_location": "Zelienople, Pennsylvania",
+            "source": "Chrome Google Web pws=0, results not personalized. Position among visible linked web headings. Release-day result may reflect an earlier version.",
+            "wire_article_on_first_page": true,
+            "wire_web_result_position": 1,
+            "leading_relevant_sites": [
+              "CarnegieLibrary.org",
+              "acl.bibliocommons.com"
+            ]
+          },
+          "next_check": "2027-01-03",
+          "capture": "Check unchanged query and exact article on Google Web in Chrome, record footer, normal result position, competing outlets and GSC URL metrics separately."
+        },
+        {
+          "slug": "pittsburgh-property-tax-rent-rebate-december-31-2026",
+          "query": "Pittsburgh property tax rent rebate December 31 2026",
+          "baseline": {
+            "checked_at": "2026-12-27",
+            "footer_location": "Zelienople, Pennsylvania",
+            "source": "Chrome Google Web pws=0, results not personalized. Position among visible linked web headings. Release-day result may reflect an earlier version.",
+            "wire_article_on_first_page": true,
+            "wire_web_result_position": 2,
+            "leading_relevant_sites": [
+              "pa.gov"
+            ]
+          },
+          "next_check": "2027-01-03",
+          "capture": "Check unchanged query and exact article on Google Web in Chrome, record footer, normal result position, competing outlets and GSC URL metrics separately."
+        },
+        {
+          "slug": "pittsburgh-public-schools-future-ready-faison-november-30",
+          "query": "Pittsburgh Public Schools Faison Lincoln 2027 school changes",
+          "baseline": {
+            "checked_at": "2026-12-27",
+            "footer_location": "Zelienople, Pennsylvania",
+            "source": "Chrome Google Web pws=0, results not personalized. Position among visible linked web headings. Release-day result may reflect an earlier version.",
+            "wire_article_on_first_page": true,
+            "wire_web_result_position": 3,
+            "leading_relevant_sites": [
+              "pghschools.org"
+            ]
+          },
+          "next_check": "2027-01-03",
+          "capture": "Check unchanged query and exact article on Google Web in Chrome, record footer, normal result position, competing outlets and GSC URL metrics separately."
+        },
+        {
+          "slug": "squirrel-hill-north-area-mm-parking-permit-expansion",
+          "query": "Pittsburgh Squirrel Hill permit expansion Area MM",
+          "baseline": {
+            "checked_at": "2026-12-27",
+            "footer_location": "Zelienople, Pennsylvania",
+            "source": "Chrome Google Web pws=0, results not personalized. Position among visible linked web headings. Release-day result may reflect an earlier version.",
+            "wire_article_on_first_page": false,
+            "wire_web_result_position": null,
+            "leading_relevant_sites": [
+              "Engage PGH",
+              "City Hall Report",
+              "Legistar"
+            ]
+          },
+          "next_check": "2027-01-03",
+          "capture": "Check unchanged query and exact article on Google Web in Chrome, record footer, normal result position, competing outlets and GSC URL metrics separately."
+        },
+        {
+          "slug": "west-north-avenue-hybrid-parking-pittsburgh-december-2026",
+          "query": "West North Avenue hybrid parking Pittsburgh proposal 2026",
+          "baseline": {
+            "checked_at": "2026-12-27",
+            "footer_location": "Zelienople, Pennsylvania",
+            "source": "Chrome Google Web pws=0, results not personalized. Position among visible linked web headings. Release-day result may reflect an earlier version.",
+            "wire_article_on_first_page": false,
+            "wire_web_result_position": null,
+            "leading_relevant_sites": [
+              "Pittsburgh Magazine",
+              "City Hall Report",
+              "Engage PGH"
+            ]
+          },
+          "next_check": "2027-01-03",
+          "capture": "Check unchanged query and exact article on Google Web in Chrome, record footer, normal result position, competing outlets and GSC URL metrics separately."
+        },
+        {
+          "slug": "casa-anchoa-vallozzis-pittsburgh-downtown-restaurant-loans",
+          "query": "Casa Anchoa Vallozzi’s Pittsburgh URA restaurant loan",
+          "baseline": {
+            "checked_at": "2026-12-27",
+            "footer_location": "Zelienople, Pennsylvania",
+            "source": "Chrome Google Web pws=0, results not personalized. Position among visible linked web headings. Release-day result may reflect an earlier version.",
+            "wire_article_on_first_page": false,
+            "wire_web_result_position": null,
+            "leading_relevant_sites": [
+              "URA",
+              "Pittsburgh Business Times",
+              "WTAE",
+              "Patch"
+            ]
+          },
+          "next_check": "2027-01-03",
+          "capture": "Check unchanged query and exact article on Google Web in Chrome, record footer, normal result position, competing outlets and GSC URL metrics separately."
+        },
+        {
+          "slug": "pittsburgh-restaurant-week-winter-2027-menus-prices-january",
+          "query": "Pittsburgh Restaurant Week winter 2027 menus prices for two",
+          "baseline": {
+            "checked_at": "2026-12-27",
+            "footer_location": "Zelienople, Pennsylvania",
+            "source": "Chrome Google Web pws=0, results not personalized. Position among visible linked web headings. Release-day result may reflect an earlier version.",
+            "wire_article_on_first_page": false,
+            "wire_web_result_position": null,
+            "leading_relevant_sites": [
+              "Pittsburgh Restaurant Week",
+              "VisitPittsburgh"
+            ]
+          },
+          "next_check": "2027-01-03",
+          "capture": "Check unchanged query and exact article on Google Web in Chrome, record footer, normal result position, competing outlets and GSC URL metrics separately."
+        },
+        {
+          "slug": "opal-grand-buffet-waterfront-homestead-pittsburgh",
+          "query": "Opal Grand Buffet price Homestead Pittsburgh",
+          "baseline": {
+            "checked_at": "2026-12-27",
+            "footer_location": "Zelienople, Pennsylvania",
+            "source": "Chrome Google Web pws=0, results not personalized. Position among visible linked web headings. Release-day result may reflect an earlier version.",
+            "wire_article_on_first_page": true,
+            "wire_web_result_position": 4,
+            "leading_relevant_sites": [
+              "Facebook",
+              "opalbuffetusa.com",
+              "Yelp"
+            ]
+          },
+          "next_check": "2027-01-03",
+          "capture": "Check unchanged query and exact article on Google Web in Chrome, record footer, normal result position, competing outlets and GSC URL metrics separately."
+        },
+        {
+          "slug": "garfield-bloomfield-winter-coat-giveaway-december-19-2026",
+          "query": "free coats for children Pittsburgh Garfield December 2026",
+          "baseline": {
+            "checked_at": "2026-12-27",
+            "footer_location": "Zelienople, Pennsylvania",
+            "source": "Chrome Google Web pws=0, results not personalized. Position among visible linked web headings. Release-day result may reflect an earlier version.",
+            "wire_article_on_first_page": true,
+            "wire_web_result_position": 1,
+            "leading_relevant_sites": [
+              "Instagram",
+              "pittsburghartcar.com",
+              "Facebook"
+            ]
+          },
+          "next_check": "2027-01-03",
+          "capture": "Check unchanged query and exact article on Google Web in Chrome, record footer, normal result position, competing outlets and GSC URL metrics separately."
+        }
+      ]
+    }
+  },
+  "search_submission_receipts": {
+    "date": "2026-12-27",
+    "indexnow": {
+      "http_status": 200,
+      "canonical_urls": [
+        "https://www.thepittsburghwire.com/news/allegheny-county-courthouse-holiday-concerts-pittsburgh-2026",
+        "https://www.thepittsburghwire.com/news/christmas-day-at-pitt-free-meal-volunteer-2026",
+        "https://www.thepittsburghwire.com/news/north-park-latodami-christmas-bird-count-december-2026",
+        "https://www.thepittsburghwire.com/news/pittsburgh-library-of-things-borrow-assistive-items",
+        "https://www.thepittsburghwire.com/news/pittsburgh-property-tax-rent-rebate-december-31-2026",
+        "https://www.thepittsburghwire.com/news/pittsburgh-public-schools-future-ready-faison-november-30",
+        "https://www.thepittsburghwire.com/news/squirrel-hill-north-area-mm-parking-permit-expansion",
+        "https://www.thepittsburghwire.com/news/west-north-avenue-hybrid-parking-pittsburgh-december-2026",
+        "https://www.thepittsburghwire.com/news/casa-anchoa-vallozzis-pittsburgh-downtown-restaurant-loans",
+        "https://www.thepittsburghwire.com/news/pittsburgh-restaurant-week-winter-2027-menus-prices-january",
+        "https://www.thepittsburghwire.com/news/opal-grand-buffet-waterfront-homestead-pittsburgh",
+        "https://www.thepittsburghwire.com/news/garfield-bloomfield-winter-coat-giveaway-december-19-2026"
+      ],
+      "receipts": [
+        {
+          "urls": [
+            "https://www.thepittsburghwire.com/news/allegheny-county-courthouse-holiday-concerts-pittsburgh-2026",
+            "https://www.thepittsburghwire.com/news/christmas-day-at-pitt-free-meal-volunteer-2026",
+            "https://www.thepittsburghwire.com/news/north-park-latodami-christmas-bird-count-december-2026",
+            "https://www.thepittsburghwire.com/news/pittsburgh-library-of-things-borrow-assistive-items",
+            "https://www.thepittsburghwire.com/news/pittsburgh-property-tax-rent-rebate-december-31-2026",
+            "https://www.thepittsburghwire.com/news/pittsburgh-public-schools-future-ready-faison-november-30",
+            "https://www.thepittsburghwire.com/news/squirrel-hill-north-area-mm-parking-permit-expansion",
+            "https://www.thepittsburghwire.com/news/west-north-avenue-hybrid-parking-pittsburgh-december-2026",
+            "https://www.thepittsburghwire.com/news/casa-anchoa-vallozzis-pittsburgh-downtown-restaurant-loans",
+            "https://www.thepittsburghwire.com/news/pittsburgh-restaurant-week-winter-2027-menus-prices-january"
+          ],
+          "submitted": "2026-12-27T20:05:39.597366+00:00",
+          "key_checked": true,
+          "http": 200,
+          "response": ""
+        },
+        {
+          "urls": [
+            "https://www.thepittsburghwire.com/news/opal-grand-buffet-waterfront-homestead-pittsburgh"
+          ],
+          "submitted": "2026-12-27T20:10:07.888274+00:00",
+          "key_checked": true,
+          "http": 200,
+          "response": ""
+        },
+        {
+          "urls": [
+            "https://www.thepittsburghwire.com/news/garfield-bloomfield-winter-coat-giveaway-december-19-2026"
+          ],
+          "submitted": "2026-12-27T20:20:28.740281+00:00",
+          "key_checked": true,
+          "http": 200,
+          "response": ""
+        }
+      ]
+    },
+    "brave": {
+      "directly_accepted_urls": [
+        "https://www.thepittsburghwire.com/news/allegheny-county-courthouse-holiday-concerts-pittsburgh-2026",
+        "https://www.thepittsburghwire.com/news/christmas-day-at-pitt-free-meal-volunteer-2026",
+        "https://www.thepittsburghwire.com/news/north-park-latodami-christmas-bird-count-december-2026",
+        "https://www.thepittsburghwire.com/news/pittsburgh-library-of-things-borrow-assistive-items",
+        "https://www.thepittsburghwire.com/news/pittsburgh-property-tax-rent-rebate-december-31-2026",
+        "https://www.thepittsburghwire.com/news/pittsburgh-public-schools-future-ready-faison-november-30",
+        "https://www.thepittsburghwire.com/news/squirrel-hill-north-area-mm-parking-permit-expansion",
+        "https://www.thepittsburghwire.com/news/west-north-avenue-hybrid-parking-pittsburgh-december-2026",
+        "https://www.thepittsburghwire.com/news/casa-anchoa-vallozzis-pittsburgh-downtown-restaurant-loans",
+        "https://www.thepittsburghwire.com/news/pittsburgh-restaurant-week-winter-2027-menus-prices-january",
+        "https://www.thepittsburghwire.com/news/opal-grand-buffet-waterfront-homestead-pittsburgh",
+        "https://www.thepittsburghwire.com/news/garfield-bloomfield-winter-coat-giveaway-december-19-2026"
+      ],
+      "confirmation": "Success. Thank you for your submission."
+    },
+    "follow_up_batches": [
+      {
+        "date": "2026-12-27",
+        "urls": [
+          "https://www.thepittsburghwire.com/news/allegheny-county-courthouse-holiday-concerts-pittsburgh-2026",
+          "https://www.thepittsburghwire.com/news/christmas-day-at-pitt-free-meal-volunteer-2026",
+          "https://www.thepittsburghwire.com/news/north-park-latodami-christmas-bird-count-december-2026",
+          "https://www.thepittsburghwire.com/news/pittsburgh-library-of-things-borrow-assistive-items",
+          "https://www.thepittsburghwire.com/news/pittsburgh-property-tax-rent-rebate-december-31-2026",
+          "https://www.thepittsburghwire.com/news/pittsburgh-public-schools-future-ready-faison-november-30",
+          "https://www.thepittsburghwire.com/news/squirrel-hill-north-area-mm-parking-permit-expansion",
+          "https://www.thepittsburghwire.com/news/west-north-avenue-hybrid-parking-pittsburgh-december-2026",
+          "https://www.thepittsburghwire.com/news/casa-anchoa-vallozzis-pittsburgh-downtown-restaurant-loans",
+          "https://www.thepittsburghwire.com/news/pittsburgh-restaurant-week-winter-2027-menus-prices-january"
+        ],
+        "indexnow_http_status": 200,
+        "brave_direct_confirmed": true
+      },
+      {
+        "date": "2026-12-27",
+        "urls": [
+          "https://www.thepittsburghwire.com/news/opal-grand-buffet-waterfront-homestead-pittsburgh"
+        ],
+        "indexnow_http_status": 200,
+        "brave_direct_confirmed": true
+      },
+      {
+        "date": "2026-12-27",
+        "urls": [
+          "https://www.thepittsburghwire.com/news/garfield-bloomfield-winter-coat-giveaway-december-19-2026"
+        ],
+        "indexnow_http_status": 200,
+        "brave_direct_confirmed": true
+      }
+    ]
+  },
+  "direct_brave_remaining": 0
+}
