@@ -1,0 +1,2465 @@
+{
+  "date": "2026-12-27",
+  "status": "measurement_only",
+  "scope": "Search Console indexing and public desktop Google snapshots. No republication. Retain the previous story deadline and evidence requirements in the active queue. Earlier observation times and previous search statuses are nested within the current inspection.",
+  "entries": [
+    {
+      "slug": "allegheny-county-paid-parental-leave-eligibility-timeline",
+      "status": "published_verified",
+      "live_verification": "Article with employer threshold, archive, RSS, and both sitemaps verified.",
+      "search_console": {
+        "previous_observation": {
+          "status": "unknown to Google",
+          "next_check": "2026-11-30",
+          "referring_sitemaps_detected": false,
+          "checked_at": "2026-11-29 01:29:58 UTC",
+          "public_query": "Allegheny County paid parental leave eligibility effective date",
+          "measurement": "Use direct Search Console for exact-URL Web clicks and impressions. For the desktop Google query, capture the location, personalization setting, Wire placement if visible, and relevant local or official domains. Repeat with the same settings and compare equal reporting windows once data is available."
+        },
+        "status": "indexed",
+        "inspection_result": "URL is on Google. Page is indexed.",
+        "checked_at": "2026-12-27",
+        "source": "Google Search Console URL Inspection in Chrome, www URL-prefix property. Exact inspected URL verified before reading page indexing.",
+        "next_check": "2027-01-10"
+      },
+      "follow_up_check_from": "2027-03-15",
+      "follow_up": "Check for Health Department implementation guidance, a confirmed effective date, employer implementation deadlines, and claim or complaint instructions.",
+      "follow_up_sources": [
+        "https://www.alleghenycounty.us/News-Articles/Allegheny-County-Press-Releases/October-2026/10-22-26-Innamorato-Signs-Paid-Parental-Leave-Bill",
+        "https://www.alleghenycounty.us/files/assets/county/v/1/government/health/documents/paid-sick-leave/article-xxiv-paid-sick-and-parental-leave.pdf"
+      ],
+      "indexing_preflight": {
+        "checked_at": "2026-11-29 01:30:20 UTC",
+        "canonical_url": "https://www.thepittsburghwire.com/news/allegheny-county-paid-parental-leave-eligibility-timeline",
+        "canonical_matches": true,
+        "final_url_matches": true,
+        "robots_allow_indexing": true,
+        "listed_in": [
+          "main sitemap",
+          "news sitemap",
+          "news RSS"
+        ]
+      },
+      "url": "https://www.thepittsburghwire.com/news/allegheny-county-paid-parental-leave-eligibility-timeline"
+    },
+    {
+      "slug": "allegheny-county-property-owner-registration-act-29",
+      "status": "published_verified",
+      "live_verification": "Headline, archive, RSS and both sitemaps verified in production.",
+      "search_console": {
+        "previous_observation": {
+          "status": "unknown to Google",
+          "next_check": "2026-11-30",
+          "referring_sitemaps_detected": false,
+          "checked_at": "2026-11-29 01:29:58 UTC"
+        },
+        "status": "indexed",
+        "inspection_result": "URL is on Google. Page is indexed.",
+        "checked_at": "2026-12-27",
+        "source": "Google Search Console URL Inspection in Chrome, www URL-prefix property. Exact inspected URL verified before reading page indexing.",
+        "next_check": "2027-01-10"
+      },
+      "follow_up_check_from": "2026-12-14",
+      "follow_up": "Check for county updates to the registration form and submission instructions or clarifications for existing owners and entity-owned property.",
+      "follow_up_sources": [
+        "https://www.alleghenycounty.us/Services/Property-Assessments-and-Real-Estate/Property-Assessments",
+        "https://www.legis.state.pa.us/WU01/LI/LI/US/HTM/2026/0/0029..HTM"
+      ],
+      "indexing_preflight": {
+        "checked_at": "2026-11-29 01:30:20 UTC",
+        "canonical_url": "https://www.thepittsburghwire.com/news/allegheny-county-property-owner-registration-act-29",
+        "canonical_matches": true,
+        "final_url_matches": true,
+        "robots_allow_indexing": true,
+        "listed_in": [
+          "main sitemap",
+          "news sitemap",
+          "news RSS"
+        ]
+      },
+      "url": "https://www.thepittsburghwire.com/news/allegheny-county-property-owner-registration-act-29"
+    },
+    {
+      "slug": "allegheny-county-property-reassessment-december-2-2026",
+      "status": "published_verified",
+      "live_verification": "Production headline, archive, RSS and both sitemaps verified.",
+      "search_console": {
+        "previous_observation": {
+          "status": "unknown to Google",
+          "next_check": "2026-11-30",
+          "referring_sitemaps_detected": false,
+          "checked_at": "2026-11-29 01:29:58 UTC"
+        },
+        "status": "indexed",
+        "inspection_result": "URL is on Google. Page is indexed.",
+        "checked_at": "2026-12-27",
+        "source": "Google Search Console URL Inspection in Chrome, www URL-prefix property. Exact inspected URL verified before reading page indexing.",
+        "next_check": "2027-01-10"
+      },
+      "follow_up_check_from": "2026-12-02",
+      "follow_up": "Check whether the assessment committee advances, holds or amends ordinance 13892-26. Verify any change to proposed reassessment year, tax roll or notice schedule in the legislative text before reporting it.",
+      "follow_up_sources": [
+        "https://allegheny.legistar.com/MeetingDetail.aspx?GUID=63CDFE16-E1D3-42F4-A713-46C5EF283E32&ID=1469181",
+        "https://allegheny.legistar.com/LegislationDetail.aspx?FullText=1&GUID=163871A1-8EF3-44FE-A153-82F7664513E9&ID=7956938"
+      ],
+      "indexing_preflight": {
+        "checked_at": "2026-11-29 01:30:20 UTC",
+        "canonical_url": "https://www.thepittsburghwire.com/news/allegheny-county-property-reassessment-december-2-2026",
+        "canonical_matches": true,
+        "final_url_matches": true,
+        "robots_allow_indexing": true,
+        "listed_in": [
+          "main sitemap",
+          "news sitemap",
+          "news RSS"
+        ]
+      },
+      "url": "https://www.thepittsburghwire.com/news/allegheny-county-property-reassessment-december-2-2026"
+    },
+    {
+      "slug": "lawrenceville-cookie-tour-pittsburgh-december-2026",
+      "status": "revision_staged",
+      "commit": "8e83ab45f0bb5126b4297d012eebd1a01e30cd05",
+      "live_verification": "Article, news archive, RSS, main sitemap and news sitemap checked live.",
+      "follow_up_check_from": "2026-12-12",
+      "follow_up": "Check organizer changes before noon and confirm map, shuttle and tree lighting. After the event, mark the 2026 tour elapsed and check for organizer-reported outcomes.",
+      "follow_up_sources": [
+        "https://lawrencevilletogether.org/lawrenceville-cookie-tour/",
+        "https://alleghenycemetery.com/event/tree-lighting-lawrenceville-cookie-walk/"
+      ],
+      "public_search_baseline": {
+        "query": "Lawrenceville Cookie Tour December 12 2026 Pittsburgh",
+        "checked_at": "2026-11-29 08:49:24 UTC",
+        "wire_article_on_first_page": false,
+        "footer_location": "16066, Cranberry Township, PA, from IP",
+        "settings": "Google desktop All results with pws=0; footer indicated no personalization.",
+        "sources": [
+          "Lawrenceville Together",
+          "Allegheny Cemetery",
+          "Allison Pochapin",
+          "Deep Arrival"
+        ]
+      },
+      "neighborhood_guide_link": {
+        "status": "published_verified",
+        "url": "https://www.thepittsburghwire.com/neighborhoods/lawrenceville/",
+        "commit": "8a58fac253691bd3063f3ecf4dc1a6b8850fbbd9"
+      },
+      "indexing_preflight": {
+        "canonical_url": "https://www.thepittsburghwire.com/news/lawrenceville-cookie-tour-pittsburgh-december-2026"
+      },
+      "search_console": {
+        "previous_observation": {
+          "checked_at": "2026-11-29 08:50:13 UTC",
+          "status": "URL unknown to Google; no referring sitemap detected",
+          "request_indexing": "Daily quota exceeded. Google did not accept the request.",
+          "next_check": "2026-11-30",
+          "measurement": "Check URL Inspection again. If still unknown, verify public discovery links and retry the indexing request once quota has reset."
+        },
+        "status": "indexed",
+        "inspection_result": "URL is on Google. Page is indexed.",
+        "checked_at": "2026-12-27",
+        "source": "Google Search Console URL Inspection in Chrome, www URL-prefix property. Exact inspected URL verified before reading page indexing.",
+        "next_check": "2027-01-10"
+      },
+      "reader_discovery": {
+        "checked_on": "2026-11-29",
+        "section_archive": "/news/neighborhoods/",
+        "linked_guide": "/neighborhoods/lawrenceville/"
+      },
+      "public_search_follow_up": {
+        "date": "2026-12-10",
+        "query": "Lawrenceville Cookie Tour December 12 2026 Pittsburgh",
+        "wire_web_result_position": 2,
+        "footer_location": "Zelienople, Pennsylvania, from IP",
+        "method": "Chrome Google Web; pws=0; results not personalized",
+        "prior_observation": "Absent from observed first page at Cranberry Township baseline. Different footer location limits comparison.",
+        "visible_sources": [
+          "Lawrenceville Together (1)",
+          "The Pittsburgh Wire (2)",
+          "MATO (3)"
+        ]
+      },
+      "staged_source_review": {
+        "date": "2026-12-10",
+        "summary": "Organizer calendar, map, shuttle, parking and event times verified.",
+        "visible_article_words": 2027,
+        "built_article_sha256": "7e985a69fb213432d1737f6e1cc334777e16b421782ce63575bb09fc0b4c33de"
+      },
+      "url": "https://www.thepittsburghwire.com/news/lawrenceville-cookie-tour-pittsburgh-december-2026"
+    },
+    {
+      "slug": "pittsburgh-2026-third-quarter-finances-december-7",
+      "status": "published_verified",
+      "live_verification": "Production headline, related budget guide link to this report, archive, RSS and both sitemaps verified.",
+      "follow_up_check_from": "2026-12-02",
+      "follow_up": "Check December 7 Council discussion for any revised full-year estimate and explanation of revenue variances. Compare projected cash-basis results with year-end actuals when available. Check December 2 committee action and any final Council vote on Bill 2026-1184, the $2 million water account transfer. Keep the December 7 briefing follow-up open.",
+      "follow_up_sources": [
+        "https://pittsburgh.legistar.com/MeetingDetail.aspx?G=B84377D7-CD7F-434A-A5AB-A7BCD775D91D&GID=115&LEGID=12153",
+        "https://pittsburgh.legistar.com/LegislationDetail.aspx?GUID=1DD3DC16-86FE-43AC-8A92-67778AEF438F&ID=8327491",
+        "https://pittsburgh.legistar.com/LegislationDetail.aspx?GUID=7FB3FC37-8EE1-4BD0-A440-5D46DA40E6EA&ID=8327440"
+      ],
+      "search_console": {
+        "previous_observation": {
+          "status": "unknown to Google",
+          "next_check": "2026-11-30",
+          "referring_sitemaps_detected": false,
+          "checked_at": "2026-11-29 00:33:24 UTC"
+        },
+        "status": "indexed",
+        "inspection_result": "URL is on Google. Page is indexed.",
+        "checked_at": "2026-12-27",
+        "source": "Google Search Console URL Inspection in Chrome, www URL-prefix property. Exact inspected URL verified before reading page indexing.",
+        "next_check": "2027-01-10"
+      },
+      "indexing_preflight": {
+        "checked_at": "2026-11-29 00:32:56 UTC",
+        "canonical_url": "https://www.thepittsburghwire.com/news/pittsburgh-2026-third-quarter-finances-december-7",
+        "canonical_matches": true,
+        "final_url_matches": true,
+        "robots_allow_indexing": true,
+        "listed_in": [
+          "main sitemap",
+          "news sitemap",
+          "news RSS"
+        ]
+      },
+      "url": "https://www.thepittsburghwire.com/news/pittsburgh-2026-third-quarter-finances-december-7"
+    },
+    {
+      "slug": "pittsburgh-catch-basin-replacement-2027-storm-drains",
+      "status": "published_verified",
+      "follow_up_check_from": "2026-11-30",
+      "follow_up": "Recheck URL Inspection on November 30. If indexed, record first impressions and start a repeatable local search comparison. Review the December 18 Pittsburgh Water board agenda and minutes for catch basin contracts, neighborhood locations and revised work dates. Verify block-level impacts only after the utility posts them. Use the procurement lead 2027-500-100-0 (2026-186) when looking for bid documents and board action. The verified public solicitation lists 200 replacements and closes December 3 at 4 p.m. Eastern. Check for any addendum and then verify board action before naming a contractor. Recheck the publicly displayed bid close on December 3 and look for an award or public block list afterward. The portal lists a backlog map behind supplier login. Treat locations as unconfirmed until verified. Follow the utility’s separate Sheraden sewer rehabilitation project. Its public page lists storm drain replacements, weekday work 7 a.m.–5 p.m., and a spring 2027 target. Verify street-level limits and current notices before writing a Sheraden construction update. Keep its scope separate from the systemwide procurement unless utility records connect them.",
+      "follow_up_sources": [
+        "https://www.pgh2o.com/news-events/news/press-release/2026-10-20-pittsburgh-water-secures-136-million-pennvest-investment",
+        "https://www.pa.gov/agencies/pennvest/pennvest-newsroom/pennvest-invests--190-3-million-in-water-infrastructure-projects",
+        "https://www.pgh2o.com/news-events/events-meetings/2026-12-18-december-2026-board-meeting",
+        "https://www.pgh2o.com/about-us/board-board-meetings/board-minutes-agendas",
+        "https://www.pgh2o.com/news-events/news/newsletter/2026-08-27-how-pittsburgh-water-maintains-and-replaces-catch-basins",
+        "https://www.pgh2o.com/developers-contractors-vendors/bids-opportunities",
+        "https://pgh2o.bonfirehub.com/opportunities/260285",
+        "https://www.pgh2o.com/projects-maintenance/search-all-projects/sewer-rehabilitation-work-sheraden"
+      ],
+      "live_verification": "Production article and news sitemap entry checked.",
+      "search_console": {
+        "previous_observation": {
+          "status": "unknown to Google",
+          "checked_at": "2026-11-28 23:52:23 UTC",
+          "referring_sitemaps_detected": false,
+          "next_check": "2026-11-30",
+          "live_test": {
+            "checked_at": "2026-11-28 23:58:21 UTC",
+            "availability": "URL is available to Google",
+            "indexing_eligibility": "Page can be indexed"
+          }
+        },
+        "status": "indexed",
+        "inspection_result": "URL is on Google. Page is indexed.",
+        "checked_at": "2026-12-27",
+        "source": "Google Search Console URL Inspection in Chrome, www URL-prefix property. Exact inspected URL verified before reading page indexing.",
+        "next_check": "2027-01-10"
+      },
+      "distribution": {
+        "checked_at": "2026-11-28 23:52:43 UTC",
+        "http_status": 200,
+        "meta_robots": "index, follow",
+        "x_robots_tag": null,
+        "robots_txt": "Allows all paths and lists both sitemaps",
+        "verified_on": [
+          "main sitemap",
+          "news sitemap",
+          "news RSS",
+          "news archive",
+          "311 service request guide"
+        ]
+      },
+      "public_search_baseline": {
+        "checked_at": "2026-11-28 23:53:12 UTC",
+        "query": "Pittsburgh catch basin replacement 2027",
+        "surface": "Google desktop web search, pws=0",
+        "footer_location": "16066, Cranberry Township, PA",
+        "wire_article_on_first_page": false,
+        "observed_results": [
+          "DemandStar",
+          "HigherGov",
+          "Pittsburgh Water",
+          "Starbridge"
+        ]
+      },
+      "procurement_preflight": {
+        "checked_at": "2026-11-28 23:53:36 UTC",
+        "verified": "Pittsburgh Water’s August program review reported 736 replacements in 2023 and 232 in 2025. The later PENNVEST announcement verifies financing for about 600 replacements in 2027.",
+        "open": "Verify a construction award, scope and block list from Pittsburgh Water before reporting a contractor or local start dates. Public search surfaced procurement listings, but the award was not confirmed in the utility records reviewed.",
+        "solicitation_lead": {
+          "reference": "2027-500-100-0 (2026-186)",
+          "url": "https://pgh2o.bonfirehub.com/opportunities/260285",
+          "verification": "Verified direct Bonfire page in Chrome",
+          "status": "Open",
+          "close": "2026-12-03T16:00:00-05:00",
+          "scope": 200,
+          "document_check": {
+            "checked_at": "2026-11-28 23:56:20 UTC",
+            "latest_visible_addendum": "Addendum 3, November 24, 2026",
+            "deadline_still_displayed": "December 3, 2026, 4 p.m. Eastern",
+            "map_listed": "2027 Catch Basin Maps - Backlog with FEMA Floodway.pdf",
+            "access": "The portal publicly lists the map, but downloads require a supplier account. The map contents and whether it identifies awarded locations remain unverified."
+          }
+        }
+      },
+      "indexing_preflight": {
+        "checked_at": "2026-11-29 00:32:56 UTC",
+        "canonical_url": "https://www.thepittsburghwire.com/news/pittsburgh-catch-basin-replacement-2027-storm-drains",
+        "canonical_matches": true,
+        "final_url_matches": true,
+        "robots_allow_indexing": true,
+        "listed_in": [
+          "main sitemap",
+          "news sitemap",
+          "news RSS"
+        ]
+      },
+      "url": "https://www.thepittsburghwire.com/news/pittsburgh-catch-basin-replacement-2027-storm-drains"
+    },
+    {
+      "slug": "pittsburgh-eco-agriculture-food-grants-december-2026",
+      "url": "https://www.thepittsburghwire.com/news/pittsburgh-eco-agriculture-food-grants-december-2026",
+      "status": "revision_staged",
+      "release_commit": "c0933b931404dbe714cfa54444f8cdea69af966d",
+      "live_verification": "Staged December 10 revision requires production verification.",
+      "follow_up_check_from": "2026-12-17",
+      "follow_up": "Check for any deadline extension or closure. Around January 18, verify the next application stage.",
+      "follow_up_sources": [
+        "https://www.peali.org/request-for-proposals",
+        "https://www.grantinterface.com/Home/Logon?urlkey=thesampsonfoundation"
+      ],
+      "search_console": {
+        "previous_observation": {
+          "status": "Unknown to Google in indexed report; live test eligible",
+          "last_checked": "2026-11-29",
+          "source": "Direct Chrome Google Search Console URL Inspection",
+          "indexing_request": "Daily quota exceeded",
+          "next_check": "2026-11-30"
+        },
+        "status": "indexed",
+        "inspection_result": "URL is on Google. Page is indexed.",
+        "checked_at": "2026-12-27",
+        "source": "Google Search Console URL Inspection in Chrome, www URL-prefix property. Exact inspected URL verified before reading page indexing.",
+        "next_check": "2027-01-10"
+      },
+      "staged_source_review": {
+        "date": "2026-12-10",
+        "summary": "Sponsor lists December 16 at 11:59 p.m. without a time zone. Replaced expired session instructions with the sponsor FAQ and applicant support.",
+        "visible_article_words": 2013,
+        "built_article_sha256": "972daf9d768193ad0734accc10f955925ac57988e8ec76bfd5d624e41ff57bf4"
+      },
+      "application_deadline": {
+        "deadline": "2026-12-16",
+        "label": "PEALI letter of intent. Sponsor lists 11:59 p.m. without a time zone.",
+        "source": "https://www.peali.org/request-for-proposals"
+      }
+    },
+    {
+      "slug": "pittsburgh-property-tax-rent-rebate-december-31-2026",
+      "status": "published_verified",
+      "live_verification": "Article, city budget guide link, news archive, RSS, and both sitemaps verified in production.",
+      "follow_up_check_from": "2026-12-28",
+      "follow_up": "Check that the state deadline remains December 31 and continue to distinguish claim year 2025 from filing year 2026. After the deadline, update the article with the closed filing status when confirmed.",
+      "follow_up_sources": [
+        "https://www.pa.gov/agencies/revenue/ptrr",
+        "https://www.pa.gov/services/revenue/apply-for-property-tax-or-rent-rebate"
+      ],
+      "search_console": {
+        "previous_observation": {
+          "status": "unknown to Google",
+          "next_check": "2026-11-30",
+          "referring_sitemaps_detected": false,
+          "checked_at": "2026-11-29 00:33:47 UTC"
+        },
+        "status": "indexed",
+        "inspection_result": "URL is on Google. Page is indexed.",
+        "checked_at": "2026-12-27",
+        "source": "Google Search Console URL Inspection in Chrome, www URL-prefix property. Exact inspected URL verified before reading page indexing.",
+        "next_check": "2027-01-10"
+      },
+      "indexing_preflight": {
+        "checked_at": "2026-11-29 00:32:56 UTC",
+        "canonical_url": "https://www.thepittsburghwire.com/news/pittsburgh-property-tax-rent-rebate-december-31-2026",
+        "canonical_matches": true,
+        "final_url_matches": true,
+        "robots_allow_indexing": true,
+        "listed_in": [
+          "main sitemap",
+          "news sitemap",
+          "news RSS"
+        ]
+      },
+      "url": "https://www.thepittsburghwire.com/news/pittsburgh-property-tax-rent-rebate-december-31-2026"
+    },
+    {
+      "slug": "pittsburgh-regional-transit-september-2026-ridership",
+      "status": "published_verified",
+      "live_verification": "Headline, Bus Line Refresh link, main and news sitemap entries, RSS, and news archive verified on production.",
+      "follow_up_check_from": "2026-11-30",
+      "follow_up": "Check Google Search Console URL Inspection and PRT’s next monthly ridership release. Compare route-level ridership and on-time performance before and after the August 2027 refresh when data become available.",
+      "follow_up_sources": [
+        "https://rideprt.org/newsroom/news-releases/september-2026-ridership--pittsburgh-regional-transit/",
+        "https://www.rideprt.org/inside-Pittsburgh-Regional-Transit/transparency/performance-metrics-and-system-data/"
+      ],
+      "search_console": {
+        "previous_observation": {
+          "status": "unknown to Google",
+          "next_check": "2026-11-30",
+          "referring_sitemaps_detected": false,
+          "checked_at": "2026-11-29 00:33:47 UTC"
+        },
+        "status": "indexed",
+        "inspection_result": "URL is on Google. Page is indexed.",
+        "checked_at": "2026-12-27",
+        "source": "Google Search Console URL Inspection in Chrome, www URL-prefix property. Exact inspected URL verified before reading page indexing.",
+        "next_check": "2027-01-10"
+      },
+      "indexing_preflight": {
+        "checked_at": "2026-11-29 00:32:56 UTC",
+        "canonical_url": "https://www.thepittsburghwire.com/news/pittsburgh-regional-transit-september-2026-ridership",
+        "canonical_matches": true,
+        "final_url_matches": true,
+        "robots_allow_indexing": true,
+        "listed_in": [
+          "main sitemap",
+          "news sitemap",
+          "news RSS"
+        ]
+      },
+      "url": "https://www.thepittsburghwire.com/news/pittsburgh-regional-transit-september-2026-ridership"
+    },
+    {
+      "slug": "pittsburgh-water-bill-help-debt-forgiveness",
+      "status": "published_verified",
+      "live_verification": "Canonical route returned HTTP 200 with the expected headline and index, follow. Verified presence in the main sitemap, news sitemap, RSS, news archive and Pittsburgh Resident FAQ.",
+      "follow_up_check_from": "2026-11-30",
+      "follow_up": "Inspect the canonical in Google Search Console. Track Pittsburgh water bill help and Pittsburgh Water debt forgiveness in Google and review first impressions. Confirm current eligibility and the application steps when Pittsburgh Water updates its assistance pages or when new rates take effect.",
+      "follow_up_sources": [
+        "https://www.pgh2o.com/news-events/news/press-release/2026-09-09-pittsburgh-water-launches-new-24-month-debt-forgiveness",
+        "https://www.pgh2o.com/forgiveness",
+        "https://www.pgh2o.com/cap",
+        "https://www.pgh2o.com/residential-commercial-customers/customer-assistance-programs/apply-hardship-grant-program"
+      ],
+      "search_console": {
+        "previous_observation": {
+          "status": "unknown to Google",
+          "referring_sitemaps_detected": false,
+          "indexing_request": "Rejected by Search Console daily quota",
+          "checked_at": "2026-11-29 00:22:33 UTC",
+          "next_check": "2026-11-30",
+          "public_query": "Pittsburgh Water bill help debt forgiveness",
+          "measurement": "Use direct Search Console for exact-URL Web clicks and impressions. For the desktop Google query, capture the location, personalization setting, Wire placement if visible, and relevant local or official domains. Repeat with the same settings and compare equal reporting windows once data is available."
+        },
+        "status": "indexed",
+        "inspection_result": "URL is on Google. Page is indexed.",
+        "checked_at": "2026-12-27",
+        "source": "Google Search Console URL Inspection in Chrome, www URL-prefix property. Exact inspected URL verified before reading page indexing.",
+        "next_check": "2027-01-10"
+      },
+      "indexing_preflight": {
+        "checked_at": "2026-11-29 00:32:56 UTC",
+        "canonical_url": "https://www.thepittsburghwire.com/news/pittsburgh-water-bill-help-debt-forgiveness",
+        "canonical_matches": true,
+        "final_url_matches": true,
+        "robots_allow_indexing": true,
+        "listed_in": [
+          "main sitemap",
+          "news sitemap",
+          "news RSS"
+        ]
+      },
+      "url": "https://www.thepittsburghwire.com/news/pittsburgh-water-bill-help-debt-forgiveness"
+    },
+    {
+      "slug": "south-side-winter-fest-tree-lighting-pittsburgh-december-2026",
+      "status": "published_verified",
+      "commit": "165891570851ff193411d72a82cb8ec6c95d2606",
+      "live_verification": "Article, archive, RSS and both sitemaps checked after deployment.",
+      "follow_up_check_from": "2026-12-03",
+      "follow_up": "Check the organizer for the precise tree-lighting time and any changes to the market or access.",
+      "follow_up_sources": [
+        "https://www.carsonstreetpgh.com/events",
+        "https://www.eventbrite.com/e/south-side-winter-fest-tree-lighting-parade-ish-tickets-2004898086146"
+      ],
+      "reader_discovery": {
+        "checked_on": "2026-11-29",
+        "section_archive": "/news/neighborhoods/",
+        "linked_guide": "/neighborhoods/south-side/"
+      },
+      "indexing_preflight": {
+        "canonical_url": "https://www.thepittsburghwire.com/news/south-side-winter-fest-tree-lighting-pittsburgh-december-2026"
+      },
+      "search_console": {
+        "previous_observation": {
+          "checked_at": "2026-11-29 09:00:19 UTC",
+          "status": "URL unknown to Google; no referring sitemap detected in URL Inspection.",
+          "next_check": "2026-11-30",
+          "measurement": "Recheck the exact canonical in Google Search Console. If still unknown and quota has reset, request indexing once. The public news sitemap already lists the article."
+        },
+        "status": "indexed",
+        "inspection_result": "URL is on Google. Page is indexed.",
+        "checked_at": "2026-12-27",
+        "source": "Google Search Console URL Inspection in Chrome, www URL-prefix property. Exact inspected URL verified before reading page indexing.",
+        "next_check": "2027-01-10"
+      },
+      "url": "https://www.thepittsburghwire.com/news/south-side-winter-fest-tree-lighting-pittsburgh-december-2026"
+    },
+    {
+      "slug": "sweetwater-hart-family-emerging-artist-scholarship-2026",
+      "status": "published_verified",
+      "follow_up_check_from": "2026-12-04",
+      "follow_up": "Verify the form is still accepting applications and check whether Sweetwater clarified the reference count or exact cutoff time. Check for closure or extension after December 6.",
+      "follow_up_sources": [
+        "https://sweetwaterartcenter.org/oliver-family-endowment/",
+        "https://www.pittsburghartscouncil.org/blog/artistic-jobs-and-opportunities-roundup-november-2026",
+        "https://docs.google.com/forms/d/e/1FAIpQLSeGOLkFytxX7ocoWr-7bdhQUPd2cCBPIhIjRBk8GIXO7EVFxA/viewform"
+      ],
+      "source_check": {
+        "date": "2026-11-29",
+        "summary": "Sweetwater’s form opened in signed-in Chrome and confirmed two $500 grants, a Sunday December 6 deadline, portfolio and personal statement requirements, and an in-person interview for finalists. The reference count conflicts within the form. Exact cutoff time is unspecified."
+      },
+      "url": "https://www.thepittsburghwire.com/news/sweetwater-hart-family-emerging-artist-scholarship-2026",
+      "search_console": {
+        "previous_observation": {
+          "status": "unknown to Google",
+          "next_check": "2026-12-04",
+          "public_query": "Sweetwater Hart Family Emerging Artist Scholarship December 6 Sewickley",
+          "checked_at_utc": "2026-11-29 12:34:21 UTC",
+          "referring_sitemaps_detected": false,
+          "source": "Direct Google Search Console URL Inspection",
+          "next_request_check": "2026-11-30",
+          "indexing_request": "Deferred until the next day after the property hit its daily quota."
+        },
+        "status": "indexed",
+        "inspection_result": "URL is on Google. Page is indexed.",
+        "checked_at": "2026-12-27",
+        "source": "Google Search Console URL Inspection in Chrome, www URL-prefix property. Exact inspected URL verified before reading page indexing.",
+        "next_check": "2027-01-10"
+      },
+      "live_verification": "Live article with official application, main and Arts and Culture archives, RSS and both sitemaps verified. Sewickley Borough guide backlink verified in production.",
+      "public_search_baseline": {
+        "query": "Sweetwater Hart Family Emerging Artist Scholarship December 6 Sewickley",
+        "checked_at": "2026-11-29 12:24:09 UTC",
+        "surface": "Google desktop Chrome, pws=0; footer confirms results are not personalized",
+        "footer_location": "16066, Cranberry Township, PA, from IP",
+        "wire_article_on_first_page": false,
+        "leading_relevant_sites": [
+          "Hart Family Emerging Artist Scholarship listing",
+          "Sweetwater Center for the Arts on Facebook",
+          "Sweetwater Center for the Arts endowment page"
+        ],
+        "note": "Sweetwater’s result describes an extension to December 6, consistent with the published guide."
+      }
+    },
+    {
+      "slug": "frick-environmental-center-accessibility-upgrades-pittsburgh",
+      "status": "revision_staged",
+      "follow_up_check_from": "2026-12-17",
+      "follow_up": "Check whether the revised schematic survey can be submitted, whether it has a closing date, and whether the Conservancy publishes Trackchair reservation dates. Verify dated funding or construction information before updating the project timeline.",
+      "follow_up_sources": [
+        "https://engage.pittsburghpa.gov/frick-ada",
+        "https://engage.pittsburghpa.gov/fec-sensory-classroom"
+      ],
+      "live_verification": "December 10 revision requires production verification.",
+      "search_console": {
+        "previous_observation": {
+          "status": "inspection pending",
+          "next_check": "2026-12-01",
+          "public_query": "Frick Environmental Center accessibility upgrades Pittsburgh"
+        },
+        "status": "indexed",
+        "inspection_result": "URL is on Google. Page is indexed.",
+        "checked_at": "2026-12-27",
+        "source": "Google Search Console URL Inspection in Chrome, www URL-prefix property. Exact inspected URL verified before reading page indexing.",
+        "next_check": "2027-01-10"
+      },
+      "visitor_guide_link": {
+        "url": "https://www.thepittsburghwire.com/parks/frick-park/",
+        "status": "live",
+        "description_update": "published_verified",
+        "commit": "af368a18d6e1835b485211a281773e0c69a844eb",
+        "live_verification": "Public article links to the Frick Park guide and describes its listed location, amenities, and current park information links."
+      },
+      "visitor_access_check": {
+        "date": "2026-11-29",
+        "summary": "The city project page names the existing Sensory Nature Trail and Trackchair program. The Conservancy’s previously linked Trackchair program URL returned HTTP 410 through web retrieval, and no current official booking page was verified. Do not present reservations as open until the operator confirms current access.",
+        "follow_up": "Look for a new official Trackchair booking page or a dated opening announcement and verify the campus survey’s availability.",
+        "sources": [
+          "https://engage.pittsburghpa.gov/frick-ada",
+          "https://pittsburghparks.org/trackchair-program/"
+        ]
+      },
+      "public_search_baseline": {
+        "date": "2026-11-29",
+        "query": "Frick Environmental Center accessibility upgrades Pittsburgh",
+        "method": "Chrome, Google Web, personalization disabled, 16066 Cranberry Township PA IP location",
+        "visible_sources": [
+          "Engage PGH",
+          "Pittsburgh Parks Conservancy",
+          "WTAE",
+          "WESA"
+        ],
+        "wire_article_on_first_page": false,
+        "footer_location": "16066, Cranberry Township, PA"
+      },
+      "staged_source_review": {
+        "date": "2026-12-10",
+        "summary": "Schematic is available. Survey form and deadline remain unverified. Replaced unavailable Trackchair booking link with city visitor resources.",
+        "visible_article_words": 2329,
+        "built_article_sha256": "2f0628491880e28b46078e2df2a1b60770c49a7775d0cb5572c1093690319d8c"
+      },
+      "url": "https://www.thepittsburghwire.com/news/frick-environmental-center-accessibility-upgrades-pittsburgh"
+    },
+    {
+      "section": "news",
+      "slug": "arts-culture",
+      "status": "published_verified",
+      "release_commit": "f3acf662bcb16453ec8acad7a9c841c075556a1c",
+      "live_verification": "Public archive, self-referencing canonical, main news navigation, and sitemap verified. All 15 linked stories returned HTTP 200.",
+      "indexing_preflight": {
+        "canonical_url": "https://www.thepittsburghwire.com/news/arts-culture/"
+      },
+      "search_console": {
+        "previous_observation": {
+          "status": "URL unknown to Google",
+          "next_check": "2026-12-02",
+          "public_query": "Pittsburgh arts and culture news",
+          "checked_at": "2026-11-29 06:44:07 UTC",
+          "referring_sitemaps_detected": false,
+          "last_crawl": null
+        },
+        "status": "indexed",
+        "inspection_result": "URL is on Google. Page is indexed.",
+        "checked_at": "2026-12-27",
+        "source": "Google Search Console URL Inspection in Chrome, www URL-prefix property. Exact inspected URL verified before reading page indexing.",
+        "next_check": "2027-01-10"
+      },
+      "reciprocal_links": {
+        "story_pages_checked": 15,
+        "story_pages_linking_back": 15,
+        "placement": "Article footer coverage navigation generated by the production news refresh."
+      },
+      "url": "https://www.thepittsburghwire.com/news/arts-culture/"
+    },
+    {
+      "slug": "eagles-landing-riverfront-park-baldwin-borough-opens",
+      "url": "https://www.thepittsburghwire.com/news/eagles-landing-riverfront-park-baldwin-borough-opens",
+      "status": "published_verified",
+      "release_commit": "664f32273bf6df70bdbe74394b2eb0e589869133",
+      "live_verification": "Canonical article, Parks and Trails hub, archive, RSS and both sitemaps verified.",
+      "follow_up_check_from": "2026-12-15",
+      "follow_up": "Check for any published ongoing parking guidance or confirmed phase two milestone.",
+      "follow_up_sources": [
+        "https://friendsoftheriverfront.org/trail_dev/baldwin-riverfront/",
+        "https://friendsoftheriverfront.org/event/ribbon-cutting-ceremony-eagles-landing-riverfront-park/"
+      ],
+      "search_console": {
+        "previous_observation": {
+          "status": "inspection pending",
+          "next_check": "2026-12-02"
+        },
+        "status": "indexed",
+        "inspection_result": "URL is on Google. Page is indexed.",
+        "checked_at": "2026-12-27",
+        "source": "Google Search Console URL Inspection in Chrome, www URL-prefix property. Exact inspected URL verified before reading page indexing.",
+        "next_check": "2027-01-10"
+      }
+    },
+    {
+      "slug": "east-liberty-transit-district-phase-three-penn-shady",
+      "status": "published_verified",
+      "live_verification": "Article, news archive, Development archive, RSS, and both sitemaps returned HTTP 200 and included the story. Incoming link from the East Liberty neighborhood guide verified in production.",
+      "follow_up_check_from": "2026-12-02",
+      "follow_up": "Check the December 2 Standing Committees meeting for a recommendation, amendment or hold on Bill 2026-1069. Track the date and result of any final Council vote separately and check the November 25 hearing record for finalized minutes.",
+      "follow_up_sources": [
+        "https://pittsburgh.legistar.com/LegislationDetail.aspx?GUID=BC14F747-4977-4D0D-ACCF-1AADBCF765A7&ID=8305969&Options=&Search=",
+        "https://pittsburgh.legistar.com/MeetingDetail.aspx?GUID=82AB606E-831F-4AAA-A0AC-F98BD99F2926&ID=1463439&Options=info%7C&Search=",
+        "https://pittsburgh.legistar.com/MeetingDetail.aspx?G=B84377D7-CD7F-434A-A5AB-A7BCD775D91D&GID=115&LEGID=12165"
+      ],
+      "search_console": {
+        "previous_observation": {
+          "status": "unknown to Google",
+          "next_check": "2026-12-02",
+          "public_query": "East Liberty transit revitalization district phase 3 Pittsburgh",
+          "measurement": "Check canonical indexing and exact-URL Web clicks and impressions directly in Search Console. Record visible competing domains and Wire placement for the same desktop Google query, using a consistent location and personalization setting. Repeat after 28 days for a like-for-like comparison. On this query, note which of the two Wire URLs Google shows, if either. Compare exact-URL clicks and impressions for this article and /news/east-liberty-trid-phase-three-bakery-square-connector-plan over the same dates. Track whether the older URA story appears for Bakery Square searches and this follow-up appears for Council and financing searches before changing either URL.",
+          "checked_at": "2026-11-29T01:49:53.580Z",
+          "referring_sitemaps_detected": false
+        },
+        "status": "indexed",
+        "inspection_result": "URL is on Google. Page is indexed.",
+        "checked_at": "2026-12-27",
+        "source": "Google Search Console URL Inspection in Chrome, www URL-prefix property. Exact inspected URL verified before reading page indexing.",
+        "next_check": "2027-01-10"
+      },
+      "indexing_preflight": {
+        "canonical_url": "https://www.thepittsburghwire.com/news/east-liberty-transit-district-phase-three-penn-shady",
+        "canonical_matches": true,
+        "final_url_matches": true,
+        "listed_in": [
+          "main sitemap",
+          "news sitemap"
+        ]
+      },
+      "url": "https://www.thepittsburghwire.com/news/east-liberty-transit-district-phase-three-penn-shady"
+    },
+    {
+      "slug": "handmade-arcade-holiday-market-pittsburgh-december-2026",
+      "status": "published_verified",
+      "release_commit": "314792f36516b23ea67532fb8143a75c25c58b62",
+      "follow_up_check_from": "2026-12-03",
+      "follow_up": "Check ticket inventory, Sunday sensory-friendly entry and re-entry terms, and the hands-on lineup against the dated 2026 listing.",
+      "follow_up_sources": [
+        "https://www.handmadearcade.org/holiday-market",
+        "https://www.handmadearcade.org/calendar/2026-holiday-market",
+        "https://www.handmadearcade.org/hands-on-handmade-arcade"
+      ],
+      "live_verification": "Public article, news archive, RSS and both sitemaps verified.",
+      "indexing_preflight": {
+        "canonical_url": "https://www.thepittsburghwire.com/news/handmade-arcade-holiday-market-pittsburgh-december-2026"
+      },
+      "search_console": {
+        "previous_observation": {
+          "status": "inspection pending",
+          "next_check": "2026-12-02",
+          "public_query": "Handmade Arcade holiday market Pittsburgh December 2026"
+        },
+        "status": "indexed",
+        "inspection_result": "URL is on Google. Page is indexed.",
+        "checked_at": "2026-12-27",
+        "source": "Google Search Console URL Inspection in Chrome, www URL-prefix property. Exact inspected URL verified before reading page indexing.",
+        "next_check": "2027-01-10"
+      },
+      "service_guide": {
+        "url": "https://www.thepittsburghwire.com/best/things-to-do/this-weekend/",
+        "refresh_after": "2026-12-06",
+        "refresh_instruction": "After the market ends on December 6, remove the dated feature from the weekend guide, preserving the news article and replacing the feature with another verified upcoming outing when available."
+      },
+      "url": "https://www.thepittsburghwire.com/news/handmade-arcade-holiday-market-pittsburgh-december-2026"
+    },
+    {
+      "section": "parks",
+      "slug": "index",
+      "status": "published_verified",
+      "indexing_preflight": {
+        "canonical_url": "https://www.thepittsburghwire.com/parks/"
+      },
+      "search_console": {
+        "previous_observation": {
+          "status": "URL unknown to Google",
+          "checked_at": "2026-11-29 06:46:10 UTC",
+          "next_check": "2026-12-02",
+          "referring_sitemaps_detected": false,
+          "measurement": "Reinspect the Parks Directory and sample a park profile and amenity group following discovery of all 169 URLs in the dedicated sitemap."
+        },
+        "status": "indexed",
+        "inspection_result": "URL is on Google. Page is indexed.",
+        "checked_at": "2026-12-27",
+        "source": "Google Search Console URL Inspection in Chrome, www URL-prefix property. Exact inspected URL verified before reading page indexing.",
+        "next_check": "2027-01-10"
+      },
+      "url": "https://www.thepittsburghwire.com/parks/"
+    },
+    {
+      "slug": "jerry-pinkney-watercolors-frick-pittsburgh-2027",
+      "status": "published_verified",
+      "live_verification": "Article, news archive, main sitemap, news sitemap and RSS were checked on production.",
+      "follow_up_check_from": "2027-01-21",
+      "follow_up": "Check the lecture listing and exhibition opening details before the January talk.",
+      "follow_up_sources": [
+        "https://www.thefrickpittsburgh.org/Event-Soul-Sound-Voice-Watercolors-by-Jerry-Pinkney",
+        "https://www.thefrickpittsburgh.org/Event-The-Man-Behind-the-Page-The-Art-and-Legacy-of-Jerry-Pinkney"
+      ],
+      "search_console": {
+        "previous_observation": {
+          "status": "inspection pending",
+          "next_check": "2026-12-02",
+          "public_query": "Jerry Pinkney exhibition Frick Pittsburgh"
+        },
+        "status": "indexed",
+        "inspection_result": "URL is on Google. Page is indexed.",
+        "checked_at": "2026-12-27",
+        "source": "Google Search Console URL Inspection in Chrome, www URL-prefix property. Exact inspected URL verified before reading page indexing.",
+        "next_check": "2027-01-10"
+      },
+      "url": "https://www.thepittsburghwire.com/news/jerry-pinkney-watercolors-frick-pittsburgh-2027"
+    },
+    {
+      "slug": "north-oakland-hybrid-parking-winthrop-filmore",
+      "status": "published_verified",
+      "live_verification": "Article returned HTTP 200 with matching canonical and appeared in the News and Neighborhoods archives, RSS and both sitemaps. Incoming link from the North Oakland neighborhood guide verified in production.",
+      "follow_up_check_from": "2026-12-01",
+      "follow_up": "Check for Council referral and subsequent action on Bill 2026-1227. If adopted, verify block-specific rollout, hours and rates from the Pittsburgh Parking Authority or on-street signage. If Council advances the measure, compare the final block limits with the original bill before updating the article. Verify visitor permit and meter instructions against the posted rules before changing the linked Resident FAQ.",
+      "follow_up_sources": [
+        "https://pittsburgh.legistar.com/LegislationDetail.aspx?GUID=2BDE2EBB-5EB2-4D96-B430-343BE4797F1E&ID=8331872",
+        "https://pittsburgh.legistar.com/MeetingDetail.aspx?G=B84377D7-CD7F-434A-A5AB-A7BCD775D91D&GID=115&LEGID=12167",
+        "https://engage.pittsburghpa.gov/residential-parking-permit-zones",
+        "https://www.pittsburghparking.com/Enforcement-and-Metered-Parking/Residential-Parking-Permit-Program"
+      ],
+      "search_console": {
+        "previous_observation": {
+          "status": "unknown to Google",
+          "next_check": "2026-12-02",
+          "public_query": "North Oakland hybrid parking Winthrop Filmore Pittsburgh",
+          "measurement": "Check canonical indexing and exact-URL Web clicks and impressions directly in Search Console. Record visible competing domains and Wire placement for the same desktop Google query, using a consistent location and personalization setting. Repeat after 28 days for a like-for-like comparison.",
+          "checked_at": "2026-11-29T01:49:53.584Z",
+          "referring_sitemaps_detected": false
+        },
+        "status": "indexed",
+        "inspection_result": "URL is on Google. Page is indexed.",
+        "checked_at": "2026-12-27",
+        "source": "Google Search Console URL Inspection in Chrome, www URL-prefix property. Exact inspected URL verified before reading page indexing.",
+        "next_check": "2027-01-10"
+      },
+      "indexing_preflight": {
+        "canonical_url": "https://www.thepittsburghwire.com/news/north-oakland-hybrid-parking-winthrop-filmore",
+        "canonical_matches": true,
+        "final_url_matches": true,
+        "listed_in": [
+          "main sitemap",
+          "news sitemap"
+        ]
+      },
+      "url": "https://www.thepittsburghwire.com/news/north-oakland-hybrid-parking-winthrop-filmore"
+    },
+    {
+      "section": "news",
+      "slug": "parks",
+      "status": "published_verified",
+      "indexing_preflight": {
+        "canonical_url": "https://www.thepittsburghwire.com/news/parks/"
+      },
+      "search_console": {
+        "previous_observation": {
+          "status": "unknown to Google",
+          "checked_at": "2026-11-29 05:35:56 UTC",
+          "referring_sitemaps_detected": false,
+          "next_check": "2026-12-02",
+          "measurement": "Inspect the exact archive URL in direct Google Search Console, then record exact-page Web impressions and clicks when available."
+        },
+        "status": "indexed",
+        "inspection_result": "URL is on Google. Page is indexed.",
+        "checked_at": "2026-12-27",
+        "source": "Google Search Console URL Inspection in Chrome, www URL-prefix property. Exact inspected URL verified before reading page indexing.",
+        "next_check": "2027-01-10"
+      },
+      "url": "https://www.thepittsburghwire.com/news/parks/"
+    },
+    {
+      "slug": "pittsburgh-emergency-solutions-grant-shelter-rehousing-2026",
+      "status": "published_verified",
+      "live_verification": "Live canonical article, reciprocal winter shelter guide link, News and Neighborhoods archives, RSS and both sitemaps verified. Reciprocal link with the rental assistance guide verified live.",
+      "follow_up_check_from": "2026-11-30",
+      "follow_up": "Before the December 1 9 a.m. Eastern signup cutoff, verify that the Clerk still lists a 10 a.m. regular meeting and the one-hour advance registration rule. Compare December 1 Council action with the November 23 affirmative Standing Committees recommendation. Record the vote, resolution number and any changes to the seven allocations. If adopted, check agency agreements for when funds become available and confirm any changes to bed capacity, rapid rehousing referrals or intake with the provider and Allegheny Link before updating resident instructions. If deferred, record the next agenda date. Keep the article and linked guides current as details are verified. Separately verify City Council action on Bill 2026-1144 and update the rental assistance guide’s fair housing programming note; recheck CHR’s intake instructions before changing service guidance. Confirm whether the December 9 comment period closes as scheduled for the separate FY 2025 Consolidated Annual Performance and Evaluation Report. On or after December 29 look for the submitted report and public-comment summary, compare with the draft, and report any substantive changes to the prior-year results separately from the December 1 awards.",
+      "follow_up_sources": [
+        "https://pittsburgh.legistar.com/LegislationDetail.aspx?GUID=E0DD0201-D4B4-4FD4-9893-32E5A6642792&ID=8321567",
+        "https://pittsburgh.legistar.com/MeetingDetail.aspx?G=B84377D7-CD7F-434A-A5AB-A7BCD775D91D&GID=115&LEGID=12167",
+        "https://www.alleghenycounty.us/Services/Human-Services-DHS/Contact-DHS/Allegheny-Link",
+        "https://pittsburgh.legistar.com/LegislationDetail.aspx?GUID=6CDA6367-47CA-4124-B5B6-46464F659C74&ID=8321565",
+        "https://www.pittsburghpa.gov/City-Government/Finance-Budget/Management-Budget/Community-Development/Public-Participation",
+        "https://www.pittsburghpa.gov/files/assets/city/v/1/omb/documents/public-participation/fy-2025-caper-draft-for-display-reduced.pdf",
+        "https://www.pittsburghpa.gov/City-Government/The-City-Council/Clerks-Office/Council-Meeting-Schedule"
+      ],
+      "search_console": {
+        "previous_observation": {
+          "status": "unknown to Google",
+          "next_check": "2026-12-02",
+          "public_query": "Pittsburgh Emergency Solutions Grant 2026 shelters rapid rehousing",
+          "measurement": "Check canonical indexing and exact-URL Web clicks and impressions directly in Search Console. Record visible competing domains and Wire placement for the same desktop Google query, using a consistent location and personalization setting. Repeat after 28 days for a like-for-like comparison.",
+          "checked_at": "2026-11-29T01:49:53.584Z",
+          "referring_sitemaps_detected": false
+        },
+        "status": "indexed",
+        "inspection_result": "URL is on Google. Page is indexed.",
+        "checked_at": "2026-12-27",
+        "source": "Google Search Console URL Inspection in Chrome, www URL-prefix property. Exact inspected URL verified before reading page indexing.",
+        "next_check": "2027-01-10"
+      },
+      "indexing_preflight": {
+        "checked_at": "2026-11-29T01:51:24.770Z",
+        "http_status": 200,
+        "canonical_matches": true,
+        "final_url_matches": true,
+        "robots_allow_indexing": true,
+        "listed_in": [
+          "main sitemap",
+          "news sitemap"
+        ],
+        "search_console_live_test": "Browser controls timed out before the URL could be submitted. No request was confirmed.",
+        "canonical_url": "https://www.thepittsburghwire.com/news/pittsburgh-emergency-solutions-grant-shelter-rehousing-2026"
+      },
+      "speaker_signup": {
+        "deadline": "2026-12-01T09:00:00-05:00",
+        "source": "https://www.pittsburghpa.gov/City-Government/The-City-Council/Clerks-Office/Council-Meeting-Schedule"
+      },
+      "public_comment_deadline": {
+        "deadline": "2026-12-09",
+        "source": "https://www.pittsburghpa.gov/City-Government/Finance-Budget/Management-Budget/Community-Development/Public-Participation"
+      },
+      "url": "https://www.thepittsburghwire.com/news/pittsburgh-emergency-solutions-grant-shelter-rehousing-2026"
+    },
+    {
+      "slug": "pittsburgh-historic-district-design-guidelines-december-2026",
+      "status": "published_verified",
+      "public_comment_deadline": {
+        "deadline": "2026-12-01T12:00:00-05:00",
+        "source": "https://www.pittsburghpa.gov/files/assets/city/v/1/dcp/documents/historic-review-commission/december-2026/revised-hrc-agenda-2026-12-02.pdf",
+        "label": "Email testimony deadline. In-person and Zoom testimony follow the meeting instructions."
+      },
+      "follow_up_check_from": "2026-12-01",
+      "follow_up": "Verify the disposition of the three property applications and proposed design guidelines. Check for adopted documents, conditions, effective dates or a rescheduled hearing. Before the December 1 noon Eastern email-testimony deadline, resolve or reconfirm the discrepancy between the revised agenda’s 2 p.m. Eastern December 2 start and the calendar’s 1 p.m. listing. Recheck Zoom access and update the live preview if the city publishes a correction.",
+      "follow_up_sources": [
+        "https://www.pittsburghpa.gov/Business-Development/City-Planning/City-Planning-Meeting-Calendar/HRC-Agendas/HRC-December-2026",
+        "https://www.pittsburghpa.gov/files/assets/city/v/1/dcp/documents/historic-review-commission/december-2026/revised-hrc-agenda-2026-12-02.pdf"
+      ],
+      "live_verification": "Verified canonical article, News and Development archives, RSS, both sitemaps and reciprocal participation FAQ links.",
+      "indexing_preflight": {
+        "canonical_url": "https://www.thepittsburghwire.com/news/pittsburgh-historic-district-design-guidelines-december-2026",
+        "canonical_matches": true,
+        "listed_in": [
+          "main sitemap",
+          "news sitemap",
+          "news RSS"
+        ]
+      },
+      "search_console": {
+        "previous_observation": {
+          "status": "inspection pending",
+          "next_check": "2026-12-02",
+          "public_query": "Pittsburgh historic district design guidelines Manchester Mexican War Streets December 2026",
+          "measurement": "Check the exact URL in Google Search Console and record available Web clicks and impressions. Record which official and local publisher results appear for the desktop query, with location and personalization settings."
+        },
+        "status": "indexed",
+        "inspection_result": "URL is on Google. Page is indexed.",
+        "checked_at": "2026-12-27",
+        "source": "Google Search Console URL Inspection in Chrome, www URL-prefix property. Exact inspected URL verified before reading page indexing.",
+        "next_check": "2027-01-10"
+      },
+      "url": "https://www.thepittsburghwire.com/news/pittsburgh-historic-district-design-guidelines-december-2026"
+    },
+    {
+      "slug": "pittsburgh-library-of-things-borrow-assistive-items",
+      "url": "https://www.thepittsburghwire.com/news/pittsburgh-library-of-things-borrow-assistive-items",
+      "status": "published_verified",
+      "release_commit": "4d7c8947923077581977ffaae4913ea6499ea024",
+      "live_verification": "Guide, hub, archive, main sitemap, news sitemap and RSS verified.",
+      "follow_up_check_from": "2027-01-15",
+      "follow_up": "Recheck that catalog and library rules links are current and confirm any published device or lending changes.",
+      "follow_up_sources": [
+        "https://acl.bibliocommons.com/v2/list/display/2333599029/2901863087",
+        "https://www.westernalleghenylibrary.org/about-us/faqs.html"
+      ],
+      "search_console": {
+        "previous_observation": {
+          "status": "inspection pending",
+          "next_check": "2026-12-02"
+        },
+        "status": "indexed",
+        "inspection_result": "URL is on Google. Page is indexed.",
+        "checked_at": "2026-12-27",
+        "source": "Google Search Console URL Inspection in Chrome, www URL-prefix property. Exact inspected URL verified before reading page indexing.",
+        "next_check": "2027-01-10"
+      }
+    },
+    {
+      "section": "guides",
+      "slug": "pittsburgh-snow-plow-map",
+      "status": "published_verified",
+      "live_verification": "County road map and non-emergency reporting number verified on the live guide.",
+      "search_console": {
+        "previous_observation": {
+          "status": "inspection pending",
+          "next_check": "2026-12-02",
+          "public_query": "Pittsburgh snow plow map who plows my road",
+          "measurement": "Check canonical discovery and record exact-URL Search Console Web clicks and impressions. Record the visible local and official results for the public query, with location and personalization settings. Repeat after 28 days using matching settings and windows."
+        },
+        "status": "indexed",
+        "inspection_result": "URL is on Google. Page is indexed.",
+        "checked_at": "2026-12-27",
+        "source": "Google Search Console URL Inspection in Chrome, www URL-prefix property. Exact inspected URL verified before reading page indexing.",
+        "next_check": "2027-01-10"
+      },
+      "follow_up_check_from": "2026-12-03",
+      "follow_up": "Check whether the December 2 Public Works budget review confirms changes to snow service resources. Verify changes in official winter operations notices before updating current service guidance.",
+      "follow_up_sources": [
+        "https://www.pittsburghpa.gov/Resident-Services/Snow-Removal/Snow-Response-Updates",
+        "https://www.alleghenycounty.us/Projects-and-Initiatives/Public-Works/Roads"
+      ],
+      "indexing_preflight": {
+        "canonical_url": "https://www.thepittsburghwire.com/guides/pittsburgh-snow-plow-map/",
+        "canonical_matches": true,
+        "listed_in": [
+          "main sitemap"
+        ]
+      },
+      "url": "https://www.thepittsburghwire.com/guides/pittsburgh-snow-plow-map/"
+    },
+    {
+      "slug": "pittsburgh-spay-neuter-program-city-resident-application",
+      "url": "https://www.thepittsburghwire.com/news/pittsburgh-spay-neuter-program-city-resident-application",
+      "status": "published_verified",
+      "live_verification": "Canonical guide, resident resources hub, archive, both news discovery sitemaps and RSS verified in production.",
+      "follow_up_check_from": "2026-12-15",
+      "follow_up": "Check for remaining 2026 program availability and an official 2027 announcement.",
+      "follow_up_sources": [
+        "https://www.pittsburghpa.gov/Safety/Animal-Care-Control/SpayNeuter-Program"
+      ],
+      "search_console": {
+        "previous_observation": {
+          "status": "inspection pending",
+          "next_check": "2026-12-02"
+        },
+        "status": "indexed",
+        "inspection_result": "URL is on Google. Page is indexed.",
+        "checked_at": "2026-12-27",
+        "source": "Google Search Console URL Inspection in Chrome, www URL-prefix property. Exact inspected URL verified before reading page indexing.",
+        "next_check": "2027-01-10"
+      }
+    },
+    {
+      "slug": "resident-resources",
+      "status": "published_verified",
+      "release_commit": "f7b4438a68b862c3ea61f9e6edb96fa8c0cdb19f",
+      "live_verification": "Live archive and sitemap verified. All 9 story links are live and link back to the archive. Resident FAQ and archive link in both directions.",
+      "indexing_preflight": {
+        "canonical_url": "https://www.thepittsburghwire.com/news/resident-resources/"
+      },
+      "search_console": {
+        "previous_observation": {
+          "status": "inspection pending",
+          "next_check": "2026-12-02",
+          "measurement": "Inspect the exact archive URL. If indexed, record exact-page Web impressions and clicks once the reporting window includes publication."
+        },
+        "status": "indexed",
+        "inspection_result": "URL is on Google. Page is indexed.",
+        "checked_at": "2026-12-27",
+        "source": "Google Search Console URL Inspection in Chrome, www URL-prefix property. Exact inspected URL verified before reading page indexing.",
+        "next_check": "2027-01-10"
+      },
+      "url": "https://www.thepittsburghwire.com/news/resident-resources/"
+    },
+    {
+      "slug": "sewickley-light-up-night-santa-parade-december-2026",
+      "url": "https://www.thepittsburghwire.com/news/sewickley-light-up-night-santa-parade-december-2026",
+      "status": "published_verified",
+      "live_verification": "Canonical article, archive, main sitemap, news sitemap, RSS and December events cross-link verified.",
+      "follow_up_check_from": "2026-12-04",
+      "follow_up": "Confirm Friday street closures, fireworks and event-specific Route 14 stops. Recheck Saturday parade and Santa visit before travel.",
+      "follow_up_sources": [
+        "https://www.sewickleyborough.org/400/Events-and-Activities",
+        "https://rideprt.org/Detours"
+      ],
+      "search_console": {
+        "previous_observation": {
+          "status": "inspection pending",
+          "next_check": "2026-12-02"
+        },
+        "status": "indexed",
+        "inspection_result": "URL is on Google. Page is indexed.",
+        "checked_at": "2026-12-27",
+        "source": "Google Search Console URL Inspection in Chrome, www URL-prefix property. Exact inspected URL verified before reading page indexing.",
+        "next_check": "2027-01-10"
+      }
+    },
+    {
+      "slug": "squirrel-hill-farmers-market-december-2026",
+      "status": "published_verified",
+      "release_commit": "c901c7957b293a223d58d97695f9677f38abc2af",
+      "sources": [
+        "https://www.pittsburghpa.gov/Recreation-Events/Special-Events/Farmers-Markets/Squirrel-Hill-Farmers-Market",
+        "https://www.justharvest.org/fresh-access-locations-schedule"
+      ],
+      "live_verification": "Canonical article, news archive, farmers market guide and both sitemaps verified.",
+      "follow_up_check_from": "2026-12-05",
+      "follow_up": "Review the CitiParks schedule ahead of the first winter market and update any timing or access changes.",
+      "search_console": {
+        "previous_observation": {
+          "status": "URL unknown to Google",
+          "next_check": "2026-12-02",
+          "public_query": "Squirrel Hill Farmers Market December 2026 hours",
+          "checked_at_utc": "2026-11-29 09:36:20 UTC",
+          "indexing_request": "Daily quota exceeded; request not accepted",
+          "referring_sitemaps_detected": false
+        },
+        "status": "indexed",
+        "inspection_result": "URL is on Google. Page is indexed.",
+        "checked_at": "2026-12-27",
+        "source": "Google Search Console URL Inspection in Chrome, www URL-prefix property. Exact inspected URL verified before reading page indexing.",
+        "next_check": "2027-01-10"
+      },
+      "url": "https://www.thepittsburghwire.com/news/squirrel-hill-farmers-market-december-2026"
+    },
+    {
+      "slug": "tina-williams-brewer-concept-art-gallery-december-2026",
+      "status": "published_verified",
+      "live_verification": "Article, news archive, main sitemap, news sitemap and RSS were checked on production.",
+      "follow_up_check_from": "2026-12-02",
+      "follow_up": "Check the gallery listing for any changes to the artist talk. After the talk, keep the exhibition end date prominent.",
+      "follow_up_sources": [
+        "https://www.conceptgallery.com/event/artist-talk-tina-williams-brewer-a-right-to-dream/",
+        "https://www.conceptgallery.com/exhibition/tina-williams-brewer-a-right-to-dream/"
+      ],
+      "search_console": {
+        "previous_observation": {
+          "status": "inspection pending",
+          "next_check": "2026-12-02",
+          "public_query": "Tina Williams Brewer Concept Art Gallery Pittsburgh"
+        },
+        "status": "indexed",
+        "inspection_result": "URL is on Google. Page is indexed.",
+        "checked_at": "2026-12-27",
+        "source": "Google Search Console URL Inspection in Chrome, www URL-prefix property. Exact inspected URL verified before reading page indexing.",
+        "next_check": "2027-01-10"
+      },
+      "url": "https://www.thepittsburghwire.com/news/tina-williams-brewer-concept-art-gallery-december-2026"
+    },
+    {
+      "slug": "breakthrough-pittsburgh-student-application-deadline-2026",
+      "status": "published_verified",
+      "release_commit": "495b32f32bf0595b8cb83cd951f70040bbb67f74",
+      "follow_up_check_from": "2026-12-15",
+      "follow_up": "Recheck the December 31 application deadline and January 30 interview date against the official form.",
+      "follow_up_sources": [
+        "https://breakthrough.tfaforms.net/306990",
+        "https://breakthroughcollaborative.org/apply-student/"
+      ],
+      "search_console": {
+        "previous_observation": {
+          "status": "inspection pending",
+          "next_check": "2026-12-03",
+          "public_query": "Breakthrough Pittsburgh application 2027 December 31"
+        },
+        "status": "indexed",
+        "inspection_result": "URL is on Google. Page is indexed.",
+        "checked_at": "2026-12-27",
+        "source": "Google Search Console URL Inspection in Chrome, www URL-prefix property. Exact inspected URL verified before reading page indexing.",
+        "next_check": "2027-01-10"
+      },
+      "live_verification": "Public guide links to the official application. News archive, both sitemaps and news RSS contain the slug; all returned HTTP 200. The public Schools and Education News archive links directly to the guide. The guide also links to the national affiliate directory for future application cycles.",
+      "application_deadline": {
+        "deadline": "2026-12-31",
+        "label": "Breakthrough Pittsburgh student application (published date only)",
+        "source": "https://breakthrough.tfaforms.net/306990"
+      },
+      "url": "https://www.thepittsburghwire.com/news/breakthrough-pittsburgh-student-application-deadline-2026"
+    },
+    {
+      "slug": "homewood-entrepreneur-fridays-free-small-business-consulting",
+      "status": "published_verified",
+      "release_commit": "ce5528c59b30982abccd4ad8eba124fa01727df0",
+      "live_verification": "Production guide, Business archive, both sitemaps, and RSS returned HTTP 200 on fresh requests and included the story slug. Homewood North, South, and West link directly to the story, which links to Pitt’s booking calendar and the center’s email.",
+      "follow_up_check_from": "2026-12-14",
+      "follow_up": "Verify appointment availability and any holiday schedule updates on Pitt’s program page.",
+      "follow_up_sources": [
+        "https://www.cec.pitt.edu/homewood/programs/sbdc-entrepreneur-fridays",
+        "https://calendly.com/shealey325/pitt-engagement-center"
+      ],
+      "search_console": {
+        "previous_observation": {
+          "status": "inspection pending",
+          "next_check": "2026-12-03",
+          "public_query": "Homewood Entrepreneur Fridays small business consulting Pittsburgh"
+        },
+        "status": "indexed",
+        "inspection_result": "URL is on Google. Page is indexed.",
+        "checked_at": "2026-12-27",
+        "source": "Google Search Console URL Inspection in Chrome, www URL-prefix property. Exact inspected URL verified before reading page indexing.",
+        "next_check": "2027-01-10"
+      },
+      "url": "https://www.thepittsburghwire.com/news/homewood-entrepreneur-fridays-free-small-business-consulting"
+    },
+    {
+      "slug": "north-park-holiday-laser-show-december-2026",
+      "status": "published_verified",
+      "follow_up_check_from": "2026-11-30",
+      "follow_up": "Check for the official ticket link and availability on November 30. Before December 17 verify any arrival instructions or weather notices.",
+      "follow_up_sources": [
+        "https://www.alleghenycounty.us/Parks-and-Events/Special-Events/Holiday-Laser-Show/Holiday-Laser-Shows"
+      ],
+      "live_verification": "Article, news archive, RSS and both sitemaps verified.",
+      "search_console": {
+        "previous_observation": {
+          "status": "unknown to Google",
+          "next_check": "2026-12-03",
+          "public_query": "North Park holiday laser show December 2026 tickets",
+          "measurement": "Check direct Search Console URL Inspection and exact-URL Web impressions and clicks before the event. In the browser record the first-page results, location and personalization settings.",
+          "checked_at": "2026-11-29T04:23:38.551Z",
+          "referring_sitemaps_detected": false
+        },
+        "status": "indexed",
+        "inspection_result": "URL is on Google. Page is indexed.",
+        "checked_at": "2026-12-27",
+        "source": "Google Search Console URL Inspection in Chrome, www URL-prefix property. Exact inspected URL verified before reading page indexing.",
+        "next_check": "2027-01-10"
+      },
+      "public_search_baseline": {
+        "checked_at": "2026-11-29T04:24:10.965Z",
+        "query": "North Park holiday laser show December 2026 tickets",
+        "surface": "Google desktop web search, pws=0",
+        "footer_location": "16066, Cranberry Township, PA",
+        "wire_article_on_first_page": false,
+        "observed_results": [
+          "Holiday Laser Show",
+          "Holiday Laser Shows - Parks and Events",
+          "Allegheny County Holiday Laser Show",
+          "North Park Holiday Laser Show 2026: Tickets & Visit Guide"
+        ]
+      },
+      "source_check": {
+        "date": "2026-11-29",
+        "summary": "The county’s search listing still gives November 30 as the sale date. Direct source fetch returned HTTP 403 during this check. The live purchase URL, ticket availability and 2026 arrival instructions remain unverified. Keep the November 30 follow-up open."
+      },
+      "url": "https://www.thepittsburghwire.com/news/north-park-holiday-laser-show-december-2026"
+    },
+    {
+      "slug": "north-park-latodami-christmas-bird-count-december-2026",
+      "status": "published_verified",
+      "follow_up_check_from": "2026-11-30",
+      "follow_up": "Check county activity 27964 for confirmed registration opening, availability and start time. Recheck before December 26 and update the article from the county record.",
+      "follow_up_sources": [
+        "https://anc.apm.activecommunities.com/alleghenyparks/activity/search?ActivityOtherCategoryID=5&from_original_cui=true&locale=en-US&onlineSiteId=0",
+        "https://www.active.com/allison-park-pa/classes/np-latodami-christmas-bird-count-2026"
+      ],
+      "live_verification": "Article, archive, RSS and both sitemaps verified.",
+      "search_console": {
+        "previous_observation": {
+          "status": "inspection pending",
+          "next_check": "2026-12-03",
+          "public_query": "North Park Latodami Christmas Bird Count December 26 2026",
+          "measurement": "Check exact-URL indexing and Web impressions and clicks directly in Search Console. Record the Wire’s desktop Google placement and other visible results alongside location and personalization settings."
+        },
+        "status": "indexed",
+        "inspection_result": "URL is on Google. Page is indexed.",
+        "checked_at": "2026-12-27",
+        "source": "Google Search Console URL Inspection in Chrome, www URL-prefix property. Exact inspected URL verified before reading page indexing.",
+        "next_check": "2027-01-10"
+      },
+      "url": "https://www.thepittsburghwire.com/news/north-park-latodami-christmas-bird-count-december-2026"
+    },
+    {
+      "slug": "pittsburgh-pgh2050-comprehensive-plan-public-comment",
+      "status": "revision_staged",
+      "follow_up_check_from": "2026-12-15",
+      "follow_up": "Check the policy briefing, publicly accessible draft, survey closing date, formal comment channel and office hours. Confirm the January 12 briefing separately.",
+      "follow_up_sources": [
+        "https://www.pittsburghpa.gov/Business-Development/City-Planning/City-Planning-Meeting-Calendar/PC-Agendas/Planning-Commission-December-1-2026",
+        "https://www.pittsburghpa.gov/files/assets/city/v/1/dcp/documents/planning-commission/pc-december-1-2026/pgh2050-pc-briefing-presentation-_-section-2-_-2026-12-01.pdf",
+        "https://engage.pittsburghpa.gov/citywide-comprehensive-plan",
+        "https://pgh2050.com/"
+      ],
+      "search_console": {
+        "previous_observation": {
+          "status": "inspection pending",
+          "next_check": "2026-12-03",
+          "public_query": "Pittsburgh PGH2050 comprehensive plan public comment December 2026",
+          "measurement": "Record exact-URL Web clicks and impressions in direct Search Console and the Wire’s placement, if visible, and local competing domains for the saved Google query. Record browser location and personalization settings and repeat in equal windows."
+        },
+        "status": "indexed",
+        "inspection_result": "URL is on Google. Page is indexed.",
+        "checked_at": "2026-12-27",
+        "source": "Google Search Console URL Inspection in Chrome, www URL-prefix property. Exact inspected URL verified before reading page indexing.",
+        "next_check": "2027-01-10"
+      },
+      "live_verification": "Staged December 10 revision requires production verification.",
+      "indexing_preflight": {
+        "canonical_url": "https://www.thepittsburghwire.com/news/pittsburgh-pgh2050-comprehensive-plan-public-comment",
+        "canonical_matches": true,
+        "listed_in": [
+          "main sitemap",
+          "news sitemap",
+          "news RSS"
+        ]
+      },
+      "staged_source_review": {
+        "date": "2026-12-10",
+        "summary": "Official hub lists separate draft survey and general comment form. Survey submissions and deadline unverified. EngagePGH redirected to sign-in. Search metadata reflects the draft feedback guide.",
+        "visible_article_words": 2112,
+        "built_article_sha256": "8d34e425a0cb8a2307d248f04d6efd26c1222e80f4299146226b9360f09a542b"
+      },
+      "url": "https://www.thepittsburghwire.com/news/pittsburgh-pgh2050-comprehensive-plan-public-comment"
+    },
+    {
+      "slug": "pittsburgh-public-schools-magnet-lottery-january-8-2027",
+      "status": "published_verified",
+      "application_deadline": {
+        "deadline": "2027-01-08T17:00:00-05:00",
+        "source": "https://www.pghschools.org/about/enrollment/magnet-schools-homepage/magnet-registration",
+        "label": "2027–28 PPS magnet lottery and first-round CAPA audition consideration."
+      },
+      "follow_up_check_from": "2026-12-03",
+      "follow_up": "On December 3, verify December 5 CAPA audition workshop times and any updated attendance or registration instructions against the district page and flyer. Keep the workshop separate from the January 8 lottery deadline and tentative audition dates. Verify enrollment and Home Access Center instructions against PPS before winter break and recheck January 8 cutoff. In late February verify notification timing and March post-lottery application schedule.",
+      "follow_up_sources": [
+        "https://www.pghschools.org/about/enrollment/magnet-schools-homepage/magnet-registration",
+        "https://www.pghschools.org/about/enrollment/magnet-schools-homepage",
+        "https://www.pghschools.org/about/enrollment/capa-registration",
+        "https://www.pghschools.org/fs/resource-manager/view/657612de-3c4c-4f66-9aaf-1068159a91a7"
+      ],
+      "search_console": {
+        "previous_observation": {
+          "status": "inspection pending",
+          "next_check": "2026-12-03",
+          "public_query": "Pittsburgh public schools magnet lottery deadline January 8 2027",
+          "measurement": "Check exact-URL indexing, Web impressions and clicks directly in Search Console. Record the Wire’s placement, visible local competitors, and browser location and personalization settings for the saved Google query."
+        },
+        "status": "indexed",
+        "inspection_result": "URL is on Google. Page is indexed.",
+        "checked_at": "2026-12-27",
+        "source": "Google Search Console URL Inspection in Chrome, www URL-prefix property. Exact inspected URL verified before reading page indexing.",
+        "next_check": "2027-01-10"
+      },
+      "live_verification": "Canonical article, Neighborhoods archive, RSS and both public sitemaps verified.",
+      "indexing_preflight": {
+        "canonical_url": "https://www.thepittsburghwire.com/news/pittsburgh-public-schools-magnet-lottery-january-8-2027",
+        "canonical_matches": true,
+        "listed_in": [
+          "main sitemap",
+          "news sitemap",
+          "news RSS"
+        ]
+      },
+      "url": "https://www.thepittsburghwire.com/news/pittsburgh-public-schools-magnet-lottery-january-8-2027"
+    },
+    {
+      "slug": "pittsburgh-repair-cafe-construction-junction-december-2026",
+      "status": "revision_staged",
+      "release_commit": "5b891f10e23366f117db966666f54cbd8d113e43",
+      "follow_up_check_from": "2026-12-29",
+      "follow_up": "Check whether the January 2 Repair Café and its entrance are confirmed despite the announced store inventory closure.",
+      "follow_up_sources": [
+        "https://www.repaircafepgh.com/events/2026-dec-repair-cafe-elgdf"
+      ],
+      "search_console": {
+        "previous_observation": {
+          "status": "inspection pending",
+          "next_check": "2026-12-03",
+          "public_query": "Pittsburgh Repair Cafe Construction Junction December 5 2026"
+        },
+        "status": "indexed",
+        "inspection_result": "URL is on Google. Page is indexed.",
+        "checked_at": "2026-12-27",
+        "source": "Google Search Console URL Inspection in Chrome, www URL-prefix property. Exact inspected URL verified before reading page indexing.",
+        "next_check": "2027-01-10"
+      },
+      "live_verification": "December 10 revision awaits production verification.",
+      "url": "https://www.thepittsburghwire.com/news/pittsburgh-repair-cafe-construction-junction-december-2026"
+    },
+    {
+      "slug": "pittsburgh-zara-lonergan-demolition-public-comment-december-2026",
+      "status": "published_verified",
+      "follow_up_check_from": "2026-12-03",
+      "follow_up": "Before December 4, confirm the city has not changed the written-comment deadline or submission instructions. After the comment window, keep this assignment open for the federal funding decision. Verify whether Pittsburgh submitted the federal release request, whether HUD approved it, and whether the city posted a contractor, work date or access instructions for either address.",
+      "follow_up_sources": [
+        "https://www.pittsburghpa.gov/City-Government/Finance-Budget/Management-Budget/Community-Development/Public-Participation",
+        "https://www.pittsburghpa.gov/files/assets/city/v/1/omb/documents/public-participation/public-notice-fall-demos-py26.pdf"
+      ],
+      "live_verification": "Canonical article, news and Neighborhoods archives, both sitemaps and RSS verified.",
+      "search_console": {
+        "previous_observation": {
+          "status": "inspection pending",
+          "next_check": "2026-12-03",
+          "public_query": "138 Zara Street 304 Lonergan Street Pittsburgh demolition",
+          "measurement": "Inspect the canonical in Google Search Console and record first Web impressions and clicks. In a browser record competing results, location and personalization for the same query. Compare again after the public comment deadline."
+        },
+        "status": "indexed",
+        "inspection_result": "URL is on Google. Page is indexed.",
+        "checked_at": "2026-12-27",
+        "source": "Google Search Console URL Inspection in Chrome, www URL-prefix property. Exact inspected URL verified before reading page indexing.",
+        "next_check": "2027-01-10"
+      },
+      "public_comment_deadline": {
+        "deadline": "2026-12-04",
+        "source": "https://www.pittsburghpa.gov/files/assets/city/v/1/omb/documents/public-participation/public-notice-fall-demos-py26.pdf"
+      },
+      "url": "https://www.thepittsburghwire.com/news/pittsburgh-zara-lonergan-demolition-public-comment-december-2026"
+    },
+    {
+      "slug": "play-it-forward-pittsburgh-toy-donations-volunteers-december-2026",
+      "status": "revision_staged",
+      "release_commit": "2531762054d46ab79c7163a5a0fd45c4dcf6e5e9",
+      "deployment": "https://vercel.com/drconnorrobertsons-projects/pittsburghwire/CWnTspC2NLAZuEQZNs2DGqSY7W16",
+      "follow_up_check_from": "2026-12-12",
+      "follow_up": "Before noon, check for any changes to walk-in pickup. After the event, mark 2026 pickup closed and confirm any organizer-reported outcomes before adding them.",
+      "follow_up_sources": [
+        "https://www.playitforwardpittsburgh.com/drop-off-locations.html",
+        "https://www.playitforwardpittsburgh.com/volunteer.html",
+        "https://www.playitforwardpittsburgh.com/receive-toys.html"
+      ],
+      "live_verification": "Staged December 10 revision requires production verification.",
+      "search_console": {
+        "previous_observation": {
+          "status": "inspection pending",
+          "next_check": "2026-12-03",
+          "public_query": "Play it Forward Pittsburgh toy donation December 2026"
+        },
+        "status": "indexed",
+        "inspection_result": "URL is on Google. Page is indexed.",
+        "checked_at": "2026-12-27",
+        "source": "Google Search Console URL Inspection in Chrome, www URL-prefix property. Exact inspected URL verified before reading page indexing.",
+        "next_check": "2027-01-10"
+      },
+      "resident_resources_link_commit": "ae6528908e8c08b6dc44441b64c8859f3133cdf8",
+      "volunteer_check_in_update": {
+        "date": "2026-11-29",
+        "commit": "c1ccc84a9cdf81d661d1b8f807c653a7c4b3c46b",
+        "source": "https://www.playitforwardpittsburgh.com/volunteer.html",
+        "summary": "Added West Hall entrance on 10th Street, first-floor Hall E sign-in, adult supervision and example volunteer assignments."
+      },
+      "staged_source_review": {
+        "date": "2026-12-10",
+        "summary": "Organizer lists December 12 noon–2 walk-in pickup and full reservations. Three toys per child is an organizer target. Removed the 2025 family limit.",
+        "visible_article_words": 2030,
+        "built_article_sha256": "55cdae1fe2eaa38b5e113ef2e4836f9338e63b432be8949a4e98e6df881bab9b"
+      },
+      "url": "https://www.thepittsburghwire.com/news/play-it-forward-pittsburgh-toy-donations-volunteers-december-2026"
+    },
+    {
+      "slug": "poketa-road-closure-penn-hills-detour-december-2026",
+      "status": "published_verified",
+      "follow_up_check_from": "2026-12-01",
+      "follow_up": "Verify December 1 closure and posted detour. Check mid-December for a confirmed reopening or updated repair window before changing the live alert.",
+      "follow_up_sources": [
+        "https://www.pa.gov/agencies/penndot/news-and-media/newsroom/district-11/2026/route-2074-poketa-road-emergency-repair-project-begins-tuesday-i",
+        "https://www.511pa.com/",
+        "https://pennhillspa.gov/bulletin-board/"
+      ],
+      "live_verification": "Article, news archive, RSS and both sitemaps verified.",
+      "search_console": {
+        "previous_observation": {
+          "status": "unknown to Google",
+          "next_check": "2026-12-03",
+          "public_query": "Poketa Road closure Penn Hills December 2026 detour",
+          "measurement": "Use Google Search Console URL Inspection and exact-page Web metrics. In a desktop browser record the Wire’s placement and competing results for the saved query, with location and personalization settings.",
+          "checked_at": "2026-11-29T04:23:38.551Z",
+          "referring_sitemaps_detected": false
+        },
+        "status": "indexed",
+        "inspection_result": "URL is on Google. Page is indexed.",
+        "checked_at": "2026-12-27",
+        "source": "Google Search Console URL Inspection in Chrome, www URL-prefix property. Exact inspected URL verified before reading page indexing.",
+        "next_check": "2027-01-10"
+      },
+      "public_search_baseline": {
+        "checked_at": "2026-11-29T04:24:10.965Z",
+        "query": "Poketa Road closure Penn Hills December 2026 detour",
+        "surface": "Google desktop web search, pws=0",
+        "footer_location": "16066, Cranberry Township, PA",
+        "wire_article_on_first_page": false,
+        "observed_results": [
+          "PennDOT Road Closure Notice – Poketa Road (SR 2074)",
+          "Route 2074 Poketa Road Emergency Repair Project",
+          "Penn Hills Police Department traffic advisory"
+        ]
+      },
+      "preclosure_check": {
+        "checked_at_utc": "2026-11-29 04:33:56 UTC",
+        "scheduled_start": "December 1 at 9 a.m. Eastern, weather permitting",
+        "closure_limits": "Rockcliff Road to Claymont Drive",
+        "west_to_east_detour": [
+          "Verona Road",
+          "Shannon Road",
+          "Hamil Road",
+          "Poketa Road"
+        ],
+        "east_to_west_detour": "Reverse route",
+        "expected_end": "PennDOT says mid-December. Penn Hills estimates approximately December 18. Verify actual reopening through PennDOT or 511PA.",
+        "source": "https://www.pa.gov/agencies/penndot/news-and-media/newsroom/district-11/2026/route-2074-poketa-road-emergency-repair-project-begins-tuesday-i"
+      },
+      "url": "https://www.thepittsburghwire.com/news/poketa-road-closure-penn-hills-detour-december-2026"
+    },
+    {
+      "slug": "millvale-music-festival-2027-applications-deadlines",
+      "status": "published_verified",
+      "url": "https://www.thepittsburghwire.com/news/millvale-music-festival-2027-applications-deadlines",
+      "follow_up_check_from": "2026-12-28",
+      "follow_up": "Check the official category forms and January 1 music deadline. After it passes, verify whether music submissions closed or were extended and update the story. Keep the February 14, March 15 and April 1 deadlines visible if still current.",
+      "follow_up_sources": [
+        "https://www.millvalemusic.org/submissions",
+        "https://www.millvalemusic.org/"
+      ],
+      "live_verification": "Article application link, news and Arts and Culture archives, Millvale Borough guide, RSS and both public sitemaps verified.",
+      "search_console": {
+        "previous_observation": {
+          "status": "unknown to Google",
+          "next_check": "2026-12-04",
+          "public_query": "Millvale Music Festival 2027 applications deadlines",
+          "checked_at_utc": "2026-11-29 12:00:04 UTC",
+          "referring_sitemaps_detected": false,
+          "source": "Direct Google Search Console URL Inspection"
+        },
+        "status": "indexed",
+        "inspection_result": "URL is on Google. Page is indexed.",
+        "checked_at": "2026-12-27",
+        "source": "Google Search Console URL Inspection in Chrome, www URL-prefix property. Exact inspected URL verified before reading page indexing.",
+        "next_check": "2027-01-10"
+      },
+      "public_search_baseline": {
+        "query": "Millvale Music Festival 2027 applications deadlines",
+        "checked_at": "2026-11-29 11:54:31 UTC",
+        "surface": "Google desktop Chrome, pws=0; nonpersonalized",
+        "footer_location": "16066, Cranberry Township, PA, from IP",
+        "wire_article_on_first_page": false,
+        "leading_relevant_sites": [
+          "Millvale Music Festival submissions",
+          "Millvale Music Festival homepage and FAQ",
+          "Festival social posts"
+        ]
+      }
+    },
+    {
+      "slug": "nafasi-on-centre-mlk-civil-rights-art-call-pittsburgh-2026",
+      "application_deadline": {
+        "deadline": "2026-12-11T17:00:00-05:00",
+        "source": "https://forms.monday.com/forms/e546a6639c1747c84106d4542205906e?r=use1",
+        "label": "Nafasi on Centre exhibition art submission"
+      },
+      "search_console": {
+        "previous_observation": {
+          "status": "inspection pending",
+          "next_check": "2026-12-04",
+          "public_query": "Nafasi on Centre Martin Luther King civil rights exhibition Pittsburgh December 11"
+        },
+        "status": "indexed",
+        "inspection_result": "URL is on Google. Page is indexed.",
+        "checked_at": "2026-12-27",
+        "source": "Google Search Console URL Inspection in Chrome, www URL-prefix property. Exact inspected URL verified before reading page indexing.",
+        "next_check": "2027-01-10"
+      },
+      "public_search_baseline": {
+        "query": "Nafasi on Centre Martin Luther King civil rights exhibition Pittsburgh December 11",
+        "checked_at": "2026-11-29 12:15:08 UTC",
+        "surface": "Google desktop Chrome, pws=0; nonpersonalized",
+        "footer_location": "16066, Cranberry Township, PA, from IP",
+        "wire_article_on_first_page": false,
+        "leading_relevant_sites": [
+          "Hill Community Development Corporation social profiles and posts",
+          "Carnegie Museum of Art"
+        ]
+      },
+      "status": "revision_staged",
+      "follow_up_check_from": "2026-12-12",
+      "follow_up": "Check whether the deadline passed or was extended. Before January 14, verify gallery hours, any opening event, admission and accessibility.",
+      "follow_up_sources": [
+        "https://www.nafasioncentre.org/",
+        "https://forms.monday.com/forms/e546a6639c1747c84106d4542205906e?r=use1",
+        "https://www.hilldistrict.org/"
+      ],
+      "indexing_preflight": {
+        "canonical_url": "https://www.thepittsburghwire.com/news/nafasi-on-centre-mlk-civil-rights-art-call-pittsburgh-2026"
+      },
+      "staged_source_review": {
+        "date": "2026-12-10",
+        "summary": "Exhibition dates come from the artist call. Hill CDC announces acquisition and separately lists December 15 programming.",
+        "visible_article_words": 2193,
+        "built_article_sha256": "0e2186566dd5d5171afd0bf4ddc0cbfa6f0b20a9abcd2ecf5295c113bc33ad59"
+      },
+      "url": "https://www.thepittsburghwire.com/news/nafasi-on-centre-mlk-civil-rights-art-call-pittsburgh-2026"
+    },
+    {
+      "slug": "pittsburgh-december-2026-artist-application-deadlines",
+      "url": "https://www.thepittsburghwire.com/news/pittsburgh-december-2026-artist-application-deadlines",
+      "status": "published_verified",
+      "live_verification": "Production article, Arts and Culture archive, RSS and both sitemaps verified. Five direct organizer application links verified in production. Verified the ACRE cohort listing, direct form, and second-step instructions in production.",
+      "follow_up_check_from": "2026-12-04",
+      "follow_up": "Check the Sweetwater application before December 6 and the remaining artist calls before their cutoffs. Label closed or extended calls as organizers confirm them. Recheck the JY Originals Scholarship form for a corrected notification year. The form lists the December 31, 2026 deadline at 11:59 p.m. Eastern. Recheck the ACRE application before December 31, including the organizer’s instructions for the emailed business assessment. During the December 4 check, verify that the Opportunity Fund’s January 15 application is accepting submissions before adding the direct link. The official link reaches a sign-in screen.",
+      "follow_up_sources": [
+        "https://linktr.ee/sweetwatercenterforthearts",
+        "https://www.nafasioncentre.org/",
+        "https://procurement.opengov.com/portal/pittsburghpa/projects/320732",
+        "https://procurement.opengov.com/portal/pittsburghpa/projects/320733",
+        "https://procurement.opengov.com/portal/pittsburghpa/projects/321175",
+        "https://www.janel-young.com/scholarship",
+        "https://docs.google.com/forms/d/e/1FAIpQLSciprhhjZXy1y3a87WIJYzTLLp-5TlAIUBk0za0eNkJHMnwGQ/viewform",
+        "https://www.acrepartners.org/acre-swpa-cohort/",
+        "https://www.surveymonkey.com/r/W2LGD6Q",
+        "https://app.trytemelio.com/form/9d1dec01-c58f-4bbb-ad27-f7cdc50c153e",
+        "https://theopportunityfund.org/application-faqs/"
+      ],
+      "search_console": {
+        "previous_observation": {
+          "status": "indexed",
+          "next_check": "2026-12-04",
+          "public_query": "Pittsburgh artist application deadlines December 2026 public art",
+          "last_checked": "2026-11-29",
+          "last_crawl_display": "November 29, 2026, 9:02:50 AM",
+          "crawler": "Googlebot smartphone",
+          "fetch": "Successful",
+          "google_selected_canonical": "https://www.thepittsburghwire.com/news/pittsburgh-december-2026-artist-application-deadlines",
+          "source": "Direct Google Search Console URL Inspection in Chrome"
+        },
+        "status": "indexed",
+        "inspection_result": "URL is on Google. Page is indexed.",
+        "checked_at": "2026-12-27",
+        "source": "Google Search Console URL Inspection in Chrome, www URL-prefix property. Exact inspected URL verified before reading page indexing.",
+        "next_check": "2027-01-10"
+      },
+      "public_search_baseline": {
+        "query": "Pittsburgh artist application deadlines December 2026 public art",
+        "checked_at": "2026-11-29 13:29:50 UTC",
+        "surface": "Nonpersonalized desktop Chrome Google results",
+        "footer_location": "16066, Cranberry Township, PA, from IP",
+        "wire_article_on_first_page": false,
+        "leading_relevant_sites": [
+          "Pittsburgh creative reuse residency listing",
+          "Lewis Park mural solicitation",
+          "Pittsburgh Glass Corner exhibition proposal"
+        ]
+      },
+      "new_hazlett_update": {
+        "status": "published_verified",
+        "commit": "728a612ed208dfa8e54ab03acd922bc21bbb9d41",
+        "source": "https://www.newhazletttheater.org/apply-for-csa",
+        "deadline": "2026-12-31T23:59:00-05:00"
+      }
+    },
+    {
+      "slug": "three-rivers-arts-festival-artist-market-2027-application",
+      "status": "published_verified",
+      "follow_up_check_from": "2026-12-04",
+      "follow_up": "Check whether the performing arts and special projects forms are still accepting proposals. The call can close at 300 submissions before January 31. After that check, schedule another availability check and retain the January 26 Artist Market and scholarship review. After each cutoff, verify closure or extension.",
+      "follow_up_sources": [
+        "https://traf.trustarts.org/traf_home/artists/artist-market-info",
+        "https://www.zapplication.org/event-info.php?ID=14940",
+        "https://traf.trustarts.org/traf_home/artists/emerging-artist-scholarship-program",
+        "https://traf.trustarts.org/traf_home/artists/performing-arts",
+        "https://pct.formstack.com/forms/traf_performing_arts_2027",
+        "https://traf.trustarts.org/traf_home/artists/special-project-and-collaborations",
+        "https://pct.formstack.com/forms/traf_special_projects_2027"
+      ],
+      "source_check": {
+        "date": "2026-11-29",
+        "summary": "The Pittsburgh Cultural Trust confirms that Artist Market applications are open through January 31, with a $35 per-medium application fee, and links the live 2027 ZAPP listing. Its official Emerging Artist Scholarship page names EA2027 and a 150-mile limit. This vendor application is separate from the gallery exhibition."
+      },
+      "url": "https://www.thepittsburghwire.com/news/three-rivers-arts-festival-artist-market-2027-application",
+      "search_console": {
+        "previous_observation": {
+          "status": "inspection pending",
+          "next_check": "2026-12-04",
+          "public_query": "Three Rivers Arts Festival 2027 Artist Market application January 31"
+        },
+        "status": "indexed",
+        "inspection_result": "URL is on Google. Page is indexed.",
+        "checked_at": "2026-12-27",
+        "source": "Google Search Console URL Inspection in Chrome, www URL-prefix property. Exact inspected URL verified before reading page indexing.",
+        "next_check": "2027-01-10"
+      },
+      "live_verification": "Production article, official ZAPP application link, news and Arts and Culture archives, RSS, and both sitemaps verified.",
+      "public_search_baseline": {
+        "query": "Three Rivers Arts Festival 2027 Artist Market application January 31",
+        "checked_at": "2026-11-29 12:38:07 UTC",
+        "surface": "Google desktop Chrome, pws=0; footer confirms results are not personalized",
+        "footer_location": "16066, Cranberry Township, PA, from IP",
+        "wire_article_on_first_page": false,
+        "leading_relevant_sites": [
+          "Pittsburgh Cultural Trust Artist Market",
+          "ZAPP",
+          "Call for Artists listing"
+        ]
+      }
+    },
+    {
+      "slug": "pittsburgh-youth-climate-action-fund-december-2026-awards",
+      "status": "published_verified",
+      "follow_up_check_from": "2026-12-03",
+      "follow_up": "Check the city’s first-week-of-December award update. Verify whether decisions have been made or published, and confirm project names, award amounts, locations and any public participation information from city records before updating the story.",
+      "follow_up_sources": [
+        "https://engage.pittsburghpa.gov/pgh-youth-climate-action-fund"
+      ],
+      "live_verification": "Article, news archive, RSS and both sitemaps verified.",
+      "search_console": {
+        "previous_observation": {
+          "status": "unknown to Google",
+          "next_check": "2026-12-07",
+          "public_query": "Pittsburgh Youth Climate Action Fund December 2026 awards",
+          "measurement": "Check the canonical with Search Console URL Inspection and record exact-URL Web clicks and impressions. Check the saved query in a browser and record competing results and search location.",
+          "checked_at": "2026-11-29T04:22:51.284Z",
+          "referring_sitemaps_detected": false,
+          "request_indexing": "Quota exceeded. Google did not accept the request."
+        },
+        "status": "indexed",
+        "inspection_result": "URL is on Google. Page is indexed.",
+        "checked_at": "2026-12-27",
+        "source": "Google Search Console URL Inspection in Chrome, www URL-prefix property. Exact inspected URL verified before reading page indexing.",
+        "next_check": "2027-01-10"
+      },
+      "public_search_baseline": {
+        "checked_at": "2026-11-29T04:22:51.284Z",
+        "query": "Pittsburgh Youth Climate Action Fund December 2026 awards",
+        "surface": "Google desktop web search, pws=0",
+        "footer_location": "16066, Cranberry Township, PA",
+        "wire_article_on_first_page": false,
+        "observed_results": [
+          "EngagePgh program page",
+          "Youth Climate Action Fund (2026)",
+          "City Opens Applications for Youth Climate Action Fund"
+        ]
+      },
+      "community_source_check": {
+        "checked_at_utc": "2026-11-29 04:55:37 UTC",
+        "summary": "The November 23 city update still forecasts award decisions by the first week of December and says applicants will hear by email. No award recipients verified."
+      },
+      "url": "https://www.thepittsburghwire.com/news/pittsburgh-youth-climate-action-fund-december-2026-awards"
+    }
+  ],
+  "preflight": {
+    "repeatable_search_benchmarks": {
+      "measurement": "Desktop Chrome pws=0, Zelienople Pennsylvania. First visible Google page. Count unique external result links with visible h3 headings in displayed document order, not map, overview or heading-free links. Ordinal among that sample only. Observed versus first other domain. Different regional footer from November 29 limits direct comparison. Query for the New Hazlett displayed the roundup rather than the assigned story.",
+      "entries": [
+        {
+          "slug": "allegheny-county-property-owner-registration-act-29",
+          "query": "Allegheny County non-owner occupied property registration",
+          "next_check": "2027-01-03",
+          "baseline": {
+            "checked_at": "2026-11-29 00:57:39 UTC",
+            "source": "Google desktop Chrome, pws=0",
+            "footer_location": "16066, Cranberry Township, PA",
+            "first_page_visible": false,
+            "observed_web_result_position": null,
+            "leading_relevant_sites": [
+              "Allegheny County",
+              "Leech Tishman",
+              "Ament Law Group"
+            ]
+          },
+          "recheck": {
+            "checked_at": "2026-12-27",
+            "footer_location": "Zelienople, Pennsylvania",
+            "first_page_visible": true,
+            "observed_web_result_position": 2,
+            "wire_slug_observed": "allegheny-county-property-owner-registration-act-29",
+            "expected_wire_article_visible": true,
+            "leading_other_domain": "alleghenycounty.us"
+          }
+        },
+        {
+          "slug": "allegheny-county-property-reassessment-december-2-2026",
+          "query": "Allegheny County property reassessment December 2 2026",
+          "next_check": "2027-01-03",
+          "baseline": {
+            "checked_at": "2026-11-29 00:49:36 UTC",
+            "source": "Google desktop Chrome, pws=0",
+            "footer_location": "16066, Cranberry Township, PA",
+            "first_page_visible": false,
+            "observed_web_result_position": null,
+            "leading_relevant_sites": [
+              "Allegheny County",
+              "CBS Pittsburgh"
+            ]
+          },
+          "recheck": {
+            "checked_at": "2026-12-27",
+            "footer_location": "Zelienople, Pennsylvania",
+            "first_page_visible": false,
+            "observed_web_result_position": null,
+            "wire_slug_observed": "",
+            "expected_wire_article_visible": false,
+            "leading_other_domain": "alleghenycounty.us"
+          }
+        },
+        {
+          "slug": "pittsburgh-2026-third-quarter-finances-december-7",
+          "query": "Pittsburgh December 7 2026 third quarter financial report",
+          "next_check": "2027-01-03",
+          "baseline": {
+            "checked_at": "2026-11-29 00:37:41 UTC",
+            "source": "Google desktop Chrome, pws=0",
+            "footer_location": "16066, Cranberry Township, PA",
+            "first_page_visible": false,
+            "observed_web_result_position": null,
+            "leading_relevant_sites": [
+              "City of Pittsburgh",
+              "TribLive"
+            ]
+          },
+          "recheck": {
+            "checked_at": "2026-12-27",
+            "footer_location": "Zelienople, Pennsylvania",
+            "first_page_visible": true,
+            "observed_web_result_position": 3,
+            "wire_slug_observed": "pittsburgh-2026-third-quarter-finances-december-7",
+            "expected_wire_article_visible": true,
+            "leading_other_domain": "pittsburghpa.gov"
+          }
+        },
+        {
+          "slug": "pittsburgh-property-tax-rent-rebate-december-31-2026",
+          "query": "Pittsburgh property tax rent rebate December 31 2026",
+          "next_check": "2027-01-03",
+          "baseline": {
+            "checked_at": "2026-11-29 00:37:41 UTC",
+            "source": "Google desktop Chrome, pws=0",
+            "footer_location": "16066, Cranberry Township, PA",
+            "first_page_visible": false,
+            "observed_web_result_position": null,
+            "leading_relevant_sites": [
+              "Pennsylvania Department of Revenue"
+            ]
+          },
+          "recheck": {
+            "checked_at": "2026-12-27",
+            "footer_location": "Zelienople, Pennsylvania",
+            "first_page_visible": true,
+            "observed_web_result_position": 2,
+            "wire_slug_observed": "pittsburgh-property-tax-rent-rebate-december-31-2026",
+            "expected_wire_article_visible": true,
+            "leading_other_domain": "pa.gov"
+          }
+        },
+        {
+          "slug": "pittsburgh-public-schools-future-ready-faison-november-30",
+          "query": "Pittsburgh Faison Future Ready November 30 meeting",
+          "next_check": "2027-01-03",
+          "recheck": {
+            "checked_at": "2026-12-27",
+            "footer_location": "Zelienople, Pennsylvania",
+            "first_page_visible": true,
+            "observed_web_result_position": 1,
+            "wire_slug_observed": "pittsburgh-public-schools-future-ready-faison-november-30",
+            "expected_wire_article_visible": true,
+            "leading_other_domain": "publicsource.org"
+          }
+        },
+        {
+          "slug": "pittsburgh-regional-transit-september-2026-ridership",
+          "query": "Pittsburgh Regional Transit September 2026 ridership",
+          "next_check": "2027-01-03",
+          "baseline": {
+            "checked_at": "2026-11-29 00:37:41 UTC",
+            "source": "Google desktop Chrome, pws=0",
+            "footer_location": "16066, Cranberry Township, PA",
+            "first_page_visible": false,
+            "observed_web_result_position": null,
+            "leading_relevant_sites": [
+              "Pittsburgh Regional Transit",
+              "WPXI",
+              "PublicSource"
+            ]
+          },
+          "recheck": {
+            "checked_at": "2026-12-27",
+            "footer_location": "Zelienople, Pennsylvania",
+            "first_page_visible": true,
+            "observed_web_result_position": 2,
+            "wire_slug_observed": "pittsburgh-regional-transit-september-2026-ridership",
+            "expected_wire_article_visible": true,
+            "leading_other_domain": "rideprt.org"
+          }
+        },
+        {
+          "slug": "pittsburgh-water-bill-help-debt-forgiveness",
+          "query": "Pittsburgh Water debt forgiveness",
+          "next_check": "2027-01-03",
+          "baseline": {
+            "checked_at": "2026-11-29 00:36:58 UTC",
+            "source": "Google desktop Chrome, pws=0",
+            "footer_location": "16066, Cranberry Township, PA",
+            "first_page_visible": false,
+            "observed_web_result_position": null,
+            "leading_relevant_sites": [
+              "Pittsburgh Water",
+              "Millvale Borough",
+              "CBS Pittsburgh",
+              "Dollar Energy Fund",
+              "90.5 WESA"
+            ]
+          },
+          "recheck": {
+            "checked_at": "2026-12-27",
+            "footer_location": "Zelienople, Pennsylvania",
+            "first_page_visible": false,
+            "observed_web_result_position": null,
+            "wire_slug_observed": "",
+            "expected_wire_article_visible": false,
+            "leading_other_domain": "pgh2o.com"
+          }
+        },
+        {
+          "slug": "tree-pittsburgh-squirrel-hill-pruning-workshop-december-12-2026",
+          "query": "Tree Pittsburgh Squirrel Hill pruning workshop December 12 2026",
+          "next_check": "2027-01-03",
+          "recheck": {
+            "checked_at": "2026-12-27",
+            "footer_location": "Zelienople, Pennsylvania",
+            "first_page_visible": false,
+            "observed_web_result_position": null,
+            "wire_slug_observed": "",
+            "expected_wire_article_visible": false,
+            "leading_other_domain": "treepittsburgh.org"
+          }
+        },
+        {
+          "slug": "allegheny-county-courthouse-holiday-concerts-pittsburgh-2026",
+          "query": "Allegheny County Courthouse holiday concerts December 2026",
+          "next_check": "2027-01-03",
+          "recheck": {
+            "checked_at": "2026-12-27",
+            "footer_location": "Zelienople, Pennsylvania",
+            "first_page_visible": true,
+            "observed_web_result_position": 6,
+            "wire_slug_observed": "allegheny-county-courthouse-holiday-concerts-pittsburgh-2026",
+            "expected_wire_article_visible": true,
+            "leading_other_domain": "alleghenycounty.us"
+          }
+        },
+        {
+          "slug": "frick-environmental-center-accessibility-upgrades-pittsburgh",
+          "query": "Frick Environmental Center accessibility upgrades Pittsburgh",
+          "next_check": "2027-01-03",
+          "baseline": {
+            "checked_at": "2026-11-29 11:40:15 UTC",
+            "source": "Google desktop Chrome, pws=0; nonpersonalized",
+            "footer_location": "16066, Cranberry Township, PA, from IP",
+            "first_page_visible": false,
+            "observed_web_result_position": null,
+            "leading_relevant_sites": [
+              "Engage PGH",
+              "Pittsburgh Parks Conservancy",
+              "Pittsburgh Magazine"
+            ]
+          },
+          "recheck": {
+            "checked_at": "2026-12-27",
+            "footer_location": "Zelienople, Pennsylvania",
+            "first_page_visible": true,
+            "observed_web_result_position": 3,
+            "wire_slug_observed": "frick-environmental-center-accessibility-upgrades-pittsburgh",
+            "expected_wire_article_visible": true,
+            "leading_other_domain": "engage.pittsburghpa.gov"
+          }
+        },
+        {
+          "slug": "jack-stack-playground-improvements-pittsburgh",
+          "query": "Jack Stack Playground improvements Pittsburgh accessible playground",
+          "next_check": "2027-01-03",
+          "baseline": {
+            "checked_at": "2026-11-29 11:40:15 UTC",
+            "source": "Google desktop Chrome, pws=0; nonpersonalized",
+            "footer_location": "16066, Cranberry Township, PA, from IP",
+            "first_page_visible": true,
+            "observed_web_result_position": 1,
+            "leading_relevant_sites": [
+              "Engage PGH",
+              "Northside Chronicle",
+              "Northside Baseball"
+            ]
+          },
+          "recheck": {
+            "checked_at": "2026-12-27",
+            "footer_location": "Zelienople, Pennsylvania",
+            "first_page_visible": true,
+            "observed_web_result_position": 2,
+            "wire_slug_observed": "jack-stack-playground-improvements-pittsburgh",
+            "expected_wire_article_visible": true,
+            "leading_other_domain": "engage.pittsburghpa.gov"
+          }
+        },
+        {
+          "slug": "pittsburgh-housing-opportunity-fund-2027-december-meeting",
+          "query": "Pittsburgh Housing Opportunity Fund December 1 2026 meeting",
+          "next_check": "2027-01-03",
+          "recheck": {
+            "checked_at": "2026-12-27",
+            "footer_location": "Zelienople, Pennsylvania",
+            "first_page_visible": false,
+            "observed_web_result_position": null,
+            "wire_slug_observed": "",
+            "expected_wire_article_visible": false,
+            "leading_other_domain": "ura.org"
+          }
+        },
+        {
+          "slug": "pittsburgh-market-square-holiday-market-december-2026",
+          "query": "Pittsburgh Market Square holiday market December 2026",
+          "next_check": "2027-01-03",
+          "recheck": {
+            "checked_at": "2026-12-27",
+            "footer_location": "Zelienople, Pennsylvania",
+            "first_page_visible": true,
+            "observed_web_result_position": 3,
+            "wire_slug_observed": "pittsburgh-market-square-holiday-market-december-2026",
+            "expected_wire_article_visible": true,
+            "leading_other_domain": "visitpittsburgh.com"
+          }
+        },
+        {
+          "slug": "pittsburgh-prt-bus-line-refresh-2027",
+          "query": "Pittsburgh PRT bus line refresh August 2027",
+          "next_check": "2027-01-03",
+          "baseline": {
+            "checked_at": "2026-11-28",
+            "source": "Chrome desktop Google, pws=0",
+            "first_page_visible": false,
+            "leading_relevant_sites": [
+              "PRT",
+              "Engage PRT",
+              "WTAE",
+              "Pittsburgh Morning",
+              "Mass Transit",
+              "Planetizen",
+              "CBS",
+              "Pittsburghers for Public Transit"
+            ],
+            "location_note": "The baseline report identifies Cranberry Township on its Banksville check; no per-query footer was recorded for this transit check."
+          },
+          "recheck": {
+            "checked_at": "2026-12-27",
+            "footer_location": "Zelienople, Pennsylvania",
+            "first_page_visible": true,
+            "observed_web_result_position": 2,
+            "wire_slug_observed": "pittsburgh-prt-bus-line-refresh-2027",
+            "expected_wire_article_visible": true,
+            "leading_other_domain": "engage.rideprt.org"
+          }
+        },
+        {
+          "slug": "rachel-carson-bridge-pittsburgh-100th-anniversary",
+          "query": "Rachel Carson Bridge centennial Pittsburgh",
+          "next_check": "2027-01-03",
+          "search_engine": "Google Web in browser",
+          "capture": "Record the Wire’s organic position or absence in the first 10 organic results, the first three local publishers and official sources, and the observed date and search location. Repeat with the same query and settings.",
+          "recheck": {
+            "checked_at": "2026-12-27",
+            "footer_location": "Zelienople, Pennsylvania",
+            "first_page_visible": true,
+            "observed_web_result_position": 2,
+            "wire_slug_observed": "rachel-carson-bridge-pittsburgh-100th-anniversary",
+            "expected_wire_article_visible": true,
+            "leading_other_domain": "wesanews.org"
+          }
+        },
+        {
+          "slug": "spring-hill-park-improvements-pittsburgh",
+          "query": "Spring Hill Park improvements Pittsburgh spring 2027",
+          "next_check": "2027-01-03",
+          "baseline": {
+            "checked_at": "2026-11-29 11:40:15 UTC",
+            "source": "Google desktop Chrome, pws=0; nonpersonalized",
+            "footer_location": "16066, Cranberry Township, PA, from IP",
+            "first_page_visible": false,
+            "observed_web_result_position": null,
+            "leading_relevant_sites": [
+              "Engage PGH",
+              "Northside Chronicle"
+            ]
+          },
+          "recheck": {
+            "checked_at": "2026-12-27",
+            "footer_location": "Zelienople, Pennsylvania",
+            "first_page_visible": true,
+            "observed_web_result_position": 2,
+            "wire_slug_observed": "spring-hill-park-improvements-pittsburgh",
+            "expected_wire_article_visible": true,
+            "leading_other_domain": "engage.pittsburghpa.gov"
+          }
+        },
+        {
+          "slug": "afters-cafe-squirrel-hill-lawrenceville-pittsburgh",
+          "query": "Afters Cafe Squirrel Hill Lawrenceville Pittsburgh hours",
+          "next_check": "2027-01-03",
+          "capture": "Repeat the exact nonpersonalized desktop Chrome query and note first-page visibility, organic position if shown, leading sources and observed location.",
+          "recheck": {
+            "checked_at": "2026-12-27",
+            "footer_location": "Zelienople, Pennsylvania",
+            "first_page_visible": false,
+            "observed_web_result_position": null,
+            "wire_slug_observed": "",
+            "expected_wire_article_visible": false,
+            "leading_other_domain": "afterscafe.com"
+          }
+        },
+        {
+          "slug": "millvale-music-festival-2027-applications-deadlines",
+          "query": "Millvale Music Festival 2027 applications deadlines",
+          "next_check": "2027-01-03",
+          "recheck": {
+            "checked_at": "2026-12-27",
+            "footer_location": "Zelienople, Pennsylvania",
+            "first_page_visible": true,
+            "observed_web_result_position": 2,
+            "wire_slug_observed": "millvale-music-festival-2027-applications-deadlines",
+            "expected_wire_article_visible": true,
+            "leading_other_domain": "millvalemusic.org"
+          }
+        },
+        {
+          "slug": "nafasi-on-centre-mlk-civil-rights-art-call-pittsburgh-2026",
+          "query": "Nafasi on Centre Martin Luther King civil rights exhibition Pittsburgh December 11",
+          "next_check": "2027-01-03",
+          "recheck": {
+            "checked_at": "2026-12-27",
+            "footer_location": "Zelienople, Pennsylvania",
+            "first_page_visible": true,
+            "observed_web_result_position": 1,
+            "wire_slug_observed": "nafasi-on-centre-mlk-civil-rights-art-call-pittsburgh-2026",
+            "expected_wire_article_visible": true,
+            "leading_other_domain": "planomato.com"
+          }
+        },
+        {
+          "slug": "new-hazlett-theater-community-supported-art-december-2026",
+          "query": "New Hazlett Theater Community Supported Art 2027 2028 application",
+          "next_check": "2027-01-03",
+          "recheck": {
+            "checked_at": "2026-12-27",
+            "footer_location": "Zelienople, Pennsylvania",
+            "first_page_visible": true,
+            "observed_web_result_position": 8,
+            "wire_slug_observed": "pittsburgh-december-2026-artist-application-deadlines",
+            "expected_wire_article_visible": false,
+            "leading_other_domain": "newhazletttheater.org"
+          }
+        },
+        {
+          "slug": "one-day-walk-to-remember-schenley-plaza-pittsburgh-2026",
+          "query": "One Day Walk to Remember Schenley Plaza December 5 Pittsburgh",
+          "next_check": "2027-01-03",
+          "capture": "Repeat the exact query in desktop Chrome with personalization disabled. Record the observed location, first-page visibility, organic position if shown, and leading local results.",
+          "recheck": {
+            "checked_at": "2026-12-27",
+            "footer_location": "Zelienople, Pennsylvania",
+            "first_page_visible": true,
+            "observed_web_result_position": 5,
+            "wire_slug_observed": "one-day-walk-to-remember-schenley-plaza-pittsburgh-2026",
+            "expected_wire_article_visible": true,
+            "leading_other_domain": "givebutter.com"
+          }
+        },
+        {
+          "slug": "pittsburgh-december-2026-artist-application-deadlines",
+          "query": "Pittsburgh artist application deadlines December 2026 public art",
+          "next_check": "2027-01-03",
+          "recheck": {
+            "checked_at": "2026-12-27",
+            "footer_location": "Zelienople, Pennsylvania",
+            "first_page_visible": true,
+            "observed_web_result_position": 1,
+            "wire_slug_observed": "pittsburgh-december-2026-artist-application-deadlines",
+            "expected_wire_article_visible": true,
+            "leading_other_domain": "pittsburghartscouncil.org"
+          }
+        },
+        {
+          "slug": "pittsburgh-winter-break-camps-december-2026",
+          "query": "Pittsburgh winter break camps December 28 2026 kids",
+          "next_check": "2027-01-03",
+          "capture": "Repeat in desktop Chrome with personalization disabled. Capture observed location, first-page visibility, organic position if shown, and leading results.",
+          "recheck": {
+            "checked_at": "2026-12-27",
+            "footer_location": "Zelienople, Pennsylvania",
+            "first_page_visible": true,
+            "observed_web_result_position": 1,
+            "wire_slug_observed": "pittsburgh-winter-break-camps-december-2026",
+            "expected_wire_article_visible": true,
+            "leading_other_domain": "pittsburgh.kidsoutandabout.com"
+          }
+        },
+        {
+          "slug": "sweetwater-hart-family-emerging-artist-scholarship-2026",
+          "query": "Sweetwater Hart Family Emerging Artist Scholarship December 6 Sewickley",
+          "next_check": "2027-01-03",
+          "capture": "Repeat the exact query in desktop Chrome with personalization disabled. Record the observed location, first-page visibility, organic position if shown, and leading local results.",
+          "recheck": {
+            "checked_at": "2026-12-27",
+            "footer_location": "Zelienople, Pennsylvania",
+            "first_page_visible": true,
+            "observed_web_result_position": 1,
+            "wire_slug_observed": "sweetwater-hart-family-emerging-artist-scholarship-2026",
+            "expected_wire_article_visible": true,
+            "leading_other_domain": "gcollective.org"
+          }
+        },
+        {
+          "slug": "three-rivers-arts-festival-artist-market-2027-application",
+          "query": "Three Rivers Arts Festival 2027 Artist Market application January 31",
+          "next_check": "2027-01-03",
+          "capture": "Repeat in desktop Chrome with personalization disabled. Record first-page visibility, position if shown, leading results and observed location.",
+          "recheck": {
+            "checked_at": "2026-12-27",
+            "footer_location": "Zelienople, Pennsylvania",
+            "first_page_visible": true,
+            "observed_web_result_position": 1,
+            "wire_slug_observed": "three-rivers-arts-festival-artist-market-2027-application",
+            "expected_wire_article_visible": true,
+            "leading_other_domain": "traf.trustarts.org"
+          }
+        },
+        {
+          "slug": "allegheny-county-student-i-voted-sticker-contest-2026",
+          "query": "Allegheny County I Voted sticker contest 2026",
+          "next_check": "2027-01-03",
+          "recheck": {
+            "checked_at": "2026-12-27",
+            "footer_location": "Zelienople, Pennsylvania",
+            "first_page_visible": false,
+            "observed_web_result_position": null,
+            "wire_slug_observed": "",
+            "expected_wire_article_visible": false,
+            "leading_other_domain": "alleghenycounty.us"
+          }
+        },
+        {
+          "slug": "campbells-run-road-construction-robinson-collier-closures",
+          "query": "Campbells Run Road construction Robinson Collier",
+          "next_check": "2027-01-03",
+          "recheck": {
+            "checked_at": "2026-12-27",
+            "footer_location": "Zelienople, Pennsylvania",
+            "first_page_visible": true,
+            "observed_web_result_position": 3,
+            "wire_slug_observed": "campbells-run-road-construction-robinson-collier-closures",
+            "expected_wire_article_visible": true,
+            "leading_other_domain": "alleghenycounty.us"
+          }
+        },
+        {
+          "slug": "christmas-day-at-pitt-free-meal-volunteer-2026",
+          "query": "free Christmas Day meal Pittsburgh 2026",
+          "next_check": "2027-01-03",
+          "capture": "Repeat the exact Google desktop query with pws=0 and record first-page Web rank or absence, displayed location, and leading local sources.",
+          "recheck": {
+            "checked_at": "2026-12-27",
+            "footer_location": "Zelienople, Pennsylvania",
+            "first_page_visible": true,
+            "observed_web_result_position": 7,
+            "wire_slug_observed": "christmas-day-at-pitt-free-meal-volunteer-2026",
+            "expected_wire_article_visible": true,
+            "leading_other_domain": "facebook.com"
+          }
+        },
+        {
+          "slug": "jacks-run-bridge-ross-replacement-detour-november-2026",
+          "query": "Jacks Run Bridge replacement Ross Township",
+          "next_check": "2027-01-03",
+          "recheck": {
+            "checked_at": "2026-12-27",
+            "footer_location": "Zelienople, Pennsylvania",
+            "first_page_visible": true,
+            "observed_web_result_position": 2,
+            "wire_slug_observed": "jacks-run-bridge-ross-replacement-detour-november-2026",
+            "expected_wire_article_visible": true,
+            "leading_other_domain": "alleghenycounty.us"
+          }
+        },
+        {
+          "slug": "lev-kitchen-east-liberty-pittsburgh-menu-hours",
+          "query": "Lev Kitchen Pittsburgh East Liberty hours",
+          "next_check": "2027-01-03",
+          "capture": "Repeat the exact search with personalization disabled. Record the displayed location, whether the Wire appears on the first page, and the leading official and local results.",
+          "recheck": {
+            "checked_at": "2026-12-27",
+            "footer_location": "Zelienople, Pennsylvania",
+            "first_page_visible": true,
+            "observed_web_result_position": 2,
+            "wire_slug_observed": "lev-kitchen-east-liberty-pittsburgh-menu-hours",
+            "expected_wire_article_visible": true,
+            "leading_other_domain": "levkitchen.com"
+          }
+        },
+        {
+          "slug": "opal-grand-buffet-waterfront-homestead-pittsburgh",
+          "query": "Opal Grand Buffet Waterfront Homestead dinner hours",
+          "next_check": "2027-01-03",
+          "capture": "Repeat this search with pws=0. Record which Wire page appears, its observed Web position if present, the displayed location, and leading official and local sources.",
+          "recheck": {
+            "checked_at": "2026-12-27",
+            "footer_location": "Zelienople, Pennsylvania",
+            "first_page_visible": true,
+            "observed_web_result_position": 4,
+            "wire_slug_observed": "opal-grand-buffet-waterfront-homestead-pittsburgh",
+            "expected_wire_article_visible": true,
+            "leading_other_domain": "opalbuffetusa.com"
+          }
+        },
+        {
+          "slug": "pittsburgh-catch-basin-replacement-2027-storm-drains",
+          "query": "Pittsburgh catch basin replacement 2027",
+          "next_check": "2027-01-03",
+          "recheck": {
+            "checked_at": "2026-12-27",
+            "footer_location": "Zelienople, Pennsylvania",
+            "first_page_visible": true,
+            "observed_web_result_position": 1,
+            "wire_slug_observed": "pittsburgh-catch-basin-replacement-2027-storm-drains",
+            "expected_wire_article_visible": true,
+            "leading_other_domain": "demandstar.com"
+          }
+        },
+        {
+          "slug": "pittsburgh-market-square-holiday-market-december-2026",
+          "query": "Market Square Holiday Market Pittsburgh Christmas Eve hours 2026",
+          "next_check": "2027-01-03",
+          "capture": "Repeat the exact desktop Google search with pws=0 and record first-page Web position, displayed location, and leading local sources. In Search Console, compare settled Web clicks and impressions for the three holiday URLs once their first publication week is available.",
+          "recheck": {
+            "checked_at": "2026-12-27",
+            "footer_location": "Zelienople, Pennsylvania",
+            "first_page_visible": true,
+            "observed_web_result_position": 2,
+            "wire_slug_observed": "pittsburgh-market-square-holiday-market-december-2026",
+            "expected_wire_article_visible": true,
+            "leading_other_domain": "visitpittsburgh.com"
+          }
+        },
+        {
+          "slug": "pittsburgh-public-schools-2027-budget-hearing-december-9",
+          "query": "Pittsburgh Public Schools 2027 budget hearing December 9",
+          "next_check": "2027-01-03",
+          "recheck": {
+            "checked_at": "2026-12-27",
+            "footer_location": "Zelienople, Pennsylvania",
+            "first_page_visible": true,
+            "observed_web_result_position": 1,
+            "wire_slug_observed": "pittsburgh-public-schools-2027-budget-hearing-december-9",
+            "expected_wire_article_visible": true,
+            "leading_other_domain": "triblive.com"
+          }
+        },
+        {
+          "slug": "pittsburgh-public-schools-winter-break-2026-2027",
+          "query": "Pittsburgh Public Schools winter break 2026 2027",
+          "next_check": "2027-01-03",
+          "capture": "Repeat the exact desktop Google search with pws=0 and record first-page Web position, displayed location, and leading local sources. In Search Console, compare settled Web clicks and impressions for the three holiday URLs once their first publication week is available.",
+          "recheck": {
+            "checked_at": "2026-12-27",
+            "footer_location": "Zelienople, Pennsylvania",
+            "first_page_visible": false,
+            "observed_web_result_position": null,
+            "wire_slug_observed": "",
+            "expected_wire_article_visible": false,
+            "leading_other_domain": "pghschools.org"
+          }
+        },
+        {
+          "section": "guides",
+          "slug": "pittsburgh-rental-assistance",
+          "query": "Pittsburgh rental assistance eviction prevention",
+          "next_check": "2027-01-03",
+          "capture": "Repeat the exact query in desktop Chrome with pws=0. Record the displayed location, the Wire’s visible Web position or first-page absence, and the leading sources.",
+          "recheck": {
+            "checked_at": "2026-12-27",
+            "footer_location": "Zelienople, Pennsylvania",
+            "first_page_visible": false,
+            "observed_web_result_position": null,
+            "wire_slug_observed": "",
+            "expected_wire_article_visible": false,
+            "leading_other_domain": "renthelppghresources.org"
+          }
+        },
+        {
+          "slug": "pittsburgh-snow-angels-sidewalk-help-2026-2027",
+          "query": "Pittsburgh Snow Angels sidewalk help",
+          "next_check": "2027-01-03",
+          "recheck": {
+            "checked_at": "2026-12-27",
+            "footer_location": "Zelienople, Pennsylvania",
+            "first_page_visible": false,
+            "observed_web_result_position": null,
+            "wire_slug_observed": "",
+            "expected_wire_article_visible": false,
+            "leading_other_domain": "pittsburghpa.gov"
+          }
+        },
+        {
+          "slug": "allegheny-county-paid-parental-leave-eligibility-timeline",
+          "query": "Allegheny County paid parental leave eligibility",
+          "next_check": "2027-01-03",
+          "baseline": {
+            "checked_at": "2026-11-29 01:25:04 UTC",
+            "source": "Google desktop Chrome, pws=0",
+            "footer_location": "16066, Cranberry Township, PA",
+            "first_page_visible": false,
+            "observed_web_result_position": null,
+            "leading_relevant_sites": [
+              "Allegheny County",
+              "Legal 500",
+              "Seyfarth Shaw",
+              "Buchanan Ingersoll & Rooney",
+              "Littler"
+            ]
+          },
+          "recheck": {
+            "checked_at": "2026-12-27",
+            "footer_location": "Zelienople, Pennsylvania",
+            "first_page_visible": false,
+            "observed_web_result_position": null,
+            "wire_slug_observed": "",
+            "expected_wire_article_visible": false,
+            "leading_other_domain": "alleghenycounty.us"
+          }
+        },
+        {
+          "slug": "pittsburgh-rental-assistance",
+          "section": "guides",
+          "query": "report unsafe rental conditions Pittsburgh",
+          "next_check": "2027-01-03",
+          "baseline": {
+            "checked_at": "2026-11-29 01:07:01 UTC",
+            "source": "Google desktop Chrome, pws=0",
+            "footer_location": "16066, Cranberry Township, PA",
+            "first_page_visible": false,
+            "observed_web_result_position": null,
+            "leading_relevant_sites": [
+              "Allegheny County",
+              "City of Pittsburgh"
+            ]
+          },
+          "recheck": {
+            "checked_at": "2026-12-27",
+            "footer_location": "Zelienople, Pennsylvania",
+            "first_page_visible": false,
+            "observed_web_result_position": null,
+            "wire_slug_observed": "",
+            "expected_wire_article_visible": false,
+            "leading_other_domain": "alleghenycounty.us"
+          }
+        },
+        {
+          "slug": "lawrenceville-cookie-tour-pittsburgh-december-2026",
+          "query": "Lawrenceville Cookie Tour December 12 2026 Pittsburgh",
+          "next_check": "2027-01-03",
+          "capture": "Repeat desktop Google with pws=0 and record the displayed location, first-page Web rank or absence, and the leading local sources.",
+          "recheck": {
+            "checked_at": "2026-12-27",
+            "footer_location": "Zelienople, Pennsylvania",
+            "first_page_visible": true,
+            "observed_web_result_position": 2,
+            "wire_slug_observed": "lawrenceville-cookie-tour-pittsburgh-december-2026",
+            "expected_wire_article_visible": true,
+            "leading_other_domain": "lawrencevilletogether.org"
+          }
+        },
+        {
+          "slug": "highmark-first-night-pittsburgh-new-years-eve-2027",
+          "query": "First Night Pittsburgh 2027 New Year's Eve",
+          "next_check": "2027-01-03",
+          "capture": "Repeat desktop Google with pws=0 and record the displayed location, first-page Web rank or absence, and leading local sources.",
+          "recheck": {
+            "checked_at": "2026-12-27",
+            "footer_location": "Zelienople, Pennsylvania",
+            "first_page_visible": true,
+            "observed_web_result_position": 5,
+            "wire_slug_observed": "highmark-first-night-pittsburgh-new-years-eve-2027",
+            "expected_wire_article_visible": true,
+            "leading_other_domain": "trustarts.org"
+          }
+        }
+      ]
+    }
+  },
+  "summary": {
+    "checked": 45,
+    "indexed": 45,
+    "previous_unknown": 23,
+    "previous_pending": 21,
+    "previous_indexed": 1,
+    "queries": 41,
+    "appeared": 30,
+    "expected_story_visible": 29,
+    "first": 8,
+    "top_three": 24,
+    "benchmark_with_prior_visibility": 12,
+    "previously_unseen_now_visible": 7
+  }
+}
