@@ -1,0 +1,335 @@
+{
+  "date": "2026-12-27",
+  "status": "measurement_only",
+  "scope": "Follow-up measurements from Chrome, direct Google Search Console property for the canonical www site. Search visibility is reported separately from indexing. No editorial changes, dating or resubmission.",
+  "entries": [
+    {
+      "slug": "pittsburgh-catch-basin-replacement-2027-storm-drains",
+      "status": "published_verified",
+      "follow_up_check_from": "2027-01-05",
+      "follow_up": "Check posted minutes, next capital authorization and 2027-500-100-0 (2026-186) award for substantiated street scope and dates. Keep Sheraden separate unless linked by the utility.",
+      "follow_up_sources": [
+        "https://www.pgh2o.com/news-events/news/press-release/2026-10-20-pittsburgh-water-secures-136-million-pennvest-investment",
+        "https://www.pa.gov/agencies/pennvest/pennvest-newsroom/pennvest-invests--190-3-million-in-water-infrastructure-projects",
+        "https://www.pgh2o.com/news-events/events-meetings/2026-12-18-december-2026-board-meeting",
+        "https://www.pgh2o.com/about-us/board-board-meetings/board-minutes-agendas",
+        "https://www.pgh2o.com/news-events/news/newsletter/2026-08-27-how-pittsburgh-water-maintains-and-replaces-catch-basins",
+        "https://www.pgh2o.com/developers-contractors-vendors/bids-opportunities",
+        "https://pgh2o.bonfirehub.com/opportunities/260285",
+        "https://www.pgh2o.com/projects-maintenance/search-all-projects/sewer-rehabilitation-work-sheraden",
+        "https://www.pgh2o.com/sites/default/files/2026-12/AGENDA_12_18_2026.pdf"
+      ],
+      "live_verification": "Production article and news sitemap entry checked.",
+      "search_console": {
+        "previous_observation": {
+          "status": "unknown to Google",
+          "checked_at": "2026-11-28 23:52:23 UTC",
+          "referring_sitemaps_detected": false,
+          "next_check": "2026-11-30",
+          "live_test": {
+            "checked_at": "2026-11-28 23:58:21 UTC",
+            "availability": "URL is available to Google",
+            "indexing_eligibility": "Page can be indexed"
+          }
+        },
+        "status": "indexed",
+        "inspection_result": "URL is on Google. Page is indexed.",
+        "checked_at": "2026-12-27",
+        "source": "Google Search Console URL Inspection in Chrome, www URL-prefix property. Exact inspected URL verified before reading page indexing.",
+        "next_check": "2027-01-10",
+        "performance_baseline": {
+          "checked_on": "2026-12-27",
+          "source": "Chrome, direct Google Search Console Search results for https://www.thepittsburghwire.com/ Web, 28 days, URL contains slug. Pages tab matched precisely one canonical URL.",
+          "window": "November 29 through December 26, 2026",
+          "start": "2026-11-29",
+          "end": "2026-12-26",
+          "page_filter": "https://www.thepittsburghwire.com/news/pittsburgh-catch-basin-replacement-2027-storm-drains",
+          "clicks": 1,
+          "impressions": 27,
+          "ctr_percent": 3.7,
+          "average_position": 5.0,
+          "next_check": "2027-01-26",
+          "comparison_instruction": "Use the same page and Web filters December 28–January 24 once data settle. Compare clicks and impressions with November 29–December 26. Check individual query data when available.",
+          "note": "Google displays average position over all recorded queries. The first date of an impression has not been established."
+        }
+      },
+      "distribution": {
+        "checked_at": "2026-11-28 23:52:43 UTC",
+        "http_status": 200,
+        "meta_robots": "index, follow",
+        "x_robots_tag": null,
+        "robots_txt": "Allows all paths and lists both sitemaps",
+        "verified_on": [
+          "main sitemap",
+          "news sitemap",
+          "news RSS",
+          "news archive",
+          "311 service request guide"
+        ]
+      },
+      "public_search_baseline": {
+        "checked_at": "2026-11-28 23:53:12 UTC",
+        "query": "Pittsburgh catch basin replacement 2027",
+        "surface": "Google desktop web search, pws=0",
+        "footer_location": "16066, Cranberry Township, PA",
+        "wire_article_on_first_page": false,
+        "observed_results": [
+          "DemandStar",
+          "HigherGov",
+          "Pittsburgh Water",
+          "Starbridge"
+        ]
+      },
+      "procurement_preflight": {
+        "checked_at": "2026-11-28 23:53:36 UTC",
+        "verified": "Pittsburgh Water’s August program review reported 736 replacements in 2023 and 232 in 2025. The later PENNVEST announcement verifies financing for about 600 replacements in 2027.",
+        "open": "Verify a construction award, scope and block list from Pittsburgh Water before reporting a contractor or local start dates. Public search surfaced procurement listings, but the award was not confirmed in the utility records reviewed.",
+        "solicitation_lead": {
+          "reference": "2027-500-100-0 (2026-186)",
+          "url": "https://pgh2o.bonfirehub.com/opportunities/260285",
+          "verification": "Verified direct Bonfire page in Chrome",
+          "status": "Open",
+          "close": "2026-12-03T16:00:00-05:00",
+          "scope": 200,
+          "document_check": {
+            "checked_at": "2026-11-28 23:56:20 UTC",
+            "latest_visible_addendum": "Addendum 3, November 24, 2026",
+            "deadline_still_displayed": "December 3, 2026, 4 p.m. Eastern",
+            "map_listed": "2027 Catch Basin Maps - Backlog with FEMA Floodway.pdf",
+            "access": "The portal publicly lists the map, but downloads require a supplier account. The map contents and whether it identifies awarded locations remain unverified."
+          }
+        }
+      },
+      "indexing_preflight": {
+        "checked_at": "2026-11-29 00:32:56 UTC",
+        "canonical_url": "https://www.thepittsburghwire.com/news/pittsburgh-catch-basin-replacement-2027-storm-drains",
+        "canonical_matches": true,
+        "final_url_matches": true,
+        "robots_allow_indexing": true,
+        "listed_in": [
+          "main sitemap",
+          "news sitemap",
+          "news RSS"
+        ]
+      },
+      "url": "https://www.thepittsburghwire.com/news/pittsburgh-catch-basin-replacement-2027-storm-drains",
+      "follow_up_completed_on": "2026-12-27",
+      "public_search_follow_up": {
+        "query": "Pittsburgh catch basin replacement 2027",
+        "checked_at": "2026-12-27",
+        "source": "Google Web in Chrome with pws=0 and non-personalized results confirmed. Exact URL among linked web headings. IP location varies.",
+        "footer_location": "Zelienople, Pennsylvania",
+        "leading_relevant_sites": [
+          "www.thepittsburghwire.com",
+          "www.demandstar.com",
+          "www.pgh2o.com",
+          "starbridge.ai",
+          "www.construction.com"
+        ],
+        "first_page_visible": true,
+        "observed_web_result_position": 1,
+        "linked_web_headings_checked": 9,
+        "earlier_at": "2026-11-28 23:53:12 UTC",
+        "earlier_location": "16066, Cranberry Township, PA",
+        "earlier_exact_url": "Not seen on first page",
+        "next_check": "2027-01-03"
+      },
+      "reporting_check": {
+        "checked_at": "2026-12-27",
+        "summary": "The posted December 18 agenda lists items 87–97. No explicit systemwide catch basin award, file 2026-186 or Sheraden block locations found. Item 88 concerns lead service lines. The board listing linked the December agenda but no December minutes on this review. A missing listing does not determine procurement status."
+      }
+    },
+    {
+      "slug": "pittsburgh-regional-transit-september-2026-ridership",
+      "status": "published_verified",
+      "live_verification": "Headline, Bus Line Refresh link, main and news sitemap entries, RSS, and news archive verified on production.",
+      "follow_up_check_from": "2027-01-04",
+      "follow_up": "Check for the November ridership release. Evaluate a distinct, reader-focused comparison of weekday and weekend totals and service frequency. Compare route metrics around the August 2027 refresh after comparable monthly data arrive.",
+      "follow_up_sources": [
+        "https://rideprt.org/newsroom/news-releases/september-2026-ridership--pittsburgh-regional-transit/",
+        "https://www.rideprt.org/inside-Pittsburgh-Regional-Transit/transparency/performance-metrics-and-system-data/",
+        "https://rideprt.org/newsroom/news-releases/october-2026-ridership--pittsburgh-regional-transit/"
+      ],
+      "search_console": {
+        "previous_observation": {
+          "status": "unknown to Google",
+          "next_check": "2026-11-30",
+          "referring_sitemaps_detected": false,
+          "checked_at": "2026-11-29 00:33:47 UTC"
+        },
+        "status": "indexed",
+        "inspection_result": "URL is on Google. Page is indexed.",
+        "checked_at": "2026-12-27",
+        "source": "Google Search Console URL Inspection in Chrome, www URL-prefix property. Exact inspected URL verified before reading page indexing.",
+        "next_check": "2027-01-10",
+        "performance_baseline": {
+          "checked_on": "2026-12-27",
+          "source": "Chrome, direct Google Search Console Search results for https://www.thepittsburghwire.com/ Web, 28 days, URL contains slug. Pages tab matched precisely one canonical URL.",
+          "window": "November 29 through December 26, 2026",
+          "start": "2026-11-29",
+          "end": "2026-12-26",
+          "page_filter": "https://www.thepittsburghwire.com/news/pittsburgh-regional-transit-september-2026-ridership",
+          "clicks": 0,
+          "impressions": 48,
+          "ctr_percent": 0.0,
+          "average_position": 6.9,
+          "next_check": "2027-01-26",
+          "comparison_instruction": "Use the same page and Web filters December 28–January 24 once data settle. Compare clicks and impressions with November 29–December 26. Check individual query data when available.",
+          "note": "Google displays average position over all recorded queries. The first date of an impression has not been established."
+        }
+      },
+      "indexing_preflight": {
+        "checked_at": "2026-11-29 00:32:56 UTC",
+        "canonical_url": "https://www.thepittsburghwire.com/news/pittsburgh-regional-transit-september-2026-ridership",
+        "canonical_matches": true,
+        "final_url_matches": true,
+        "robots_allow_indexing": true,
+        "listed_in": [
+          "main sitemap",
+          "news sitemap",
+          "news RSS"
+        ]
+      },
+      "url": "https://www.thepittsburghwire.com/news/pittsburgh-regional-transit-september-2026-ridership",
+      "follow_up_completed_on": "2026-12-27",
+      "public_search_follow_up": {
+        "query": "Pittsburgh Regional Transit September 2026 ridership",
+        "checked_at": "2026-12-27",
+        "source": "Google Web in Chrome with pws=0 and non-personalized results confirmed. Exact URL among linked web headings. IP location varies.",
+        "footer_location": "Zelienople, Pennsylvania",
+        "leading_relevant_sites": [
+          "www.rideprt.org",
+          "www.thepittsburghwire.com",
+          "www.facebook.com",
+          "www.rideprt.org",
+          "www.bizjournals.com"
+        ],
+        "first_page_visible": true,
+        "observed_web_result_position": 2,
+        "linked_web_headings_checked": 9,
+        "earlier_at": "2026-11-29 00:37:41 UTC",
+        "earlier_location": "16066, Cranberry Township, PA",
+        "earlier_exact_url": "Not seen on first page",
+        "next_check": "2027-01-03"
+      },
+      "reporting_check": {
+        "checked_at": "2026-12-27",
+        "summary": "PRT reported 3,895,653 October unlinked passenger trips after 3,841,593 in September. This is 54,060 more monthly boardings. Average weekday trips of 145,229 compared with 148,644 in September represent 3,415 fewer per weekday. Keep calendar mix and route claims distinct. Prior page retains its historical September scope."
+      }
+    },
+    {
+      "section": "parks",
+      "slug": "sitemap",
+      "status": "published_verified",
+      "follow_up": "The park sitemap check is complete. Reopen if the property shows a new exclusion or access issue.",
+      "follow_up_sources": [
+        "https://www.thepittsburghwire.com/parks-sitemap.xml",
+        "https://search.google.com/search-console/sitemaps?resource_id=https%3A%2F%2Fwww.thepittsburghwire.com%2F"
+      ],
+      "follow_up_completed_on": "2026-12-27",
+      "live_verification": "Production XML and robots.txt verified. Direct Search Console showed Success, last read November 29, 2026, and 169 discovered pages.",
+      "search_console": {
+        "status": "Success",
+        "last_read": "2026-12-18",
+        "discovered_pages": 169,
+        "coverage_report": {
+          "property": "https://www.thepittsburghwire.com/",
+          "filter": "/parks-sitemap.xml",
+          "via": "Search Console in Chrome, Sitemaps > See page indexing > View data about indexed pages",
+          "report_date": "2026-12-24",
+          "observed_on": "2026-12-27",
+          "indexed": 169,
+          "not_indexed": 0,
+          "example_rows": 169,
+          "examples": [
+            {
+              "url": "https://www.thepittsburghwire.com/parks/frick-park/",
+              "last_crawl": "2026-12-18"
+            },
+            {
+              "url": "https://www.thepittsburghwire.com/parks/boundary-street-park/",
+              "last_crawl": "2026-12-18"
+            },
+            {
+              "url": "https://www.thepittsburghwire.com/parks/bon-air-park/",
+              "last_crawl": "2026-12-18"
+            },
+            {
+              "url": "https://www.thepittsburghwire.com/parks/riverview-park/",
+              "last_crawl": "2026-11-30"
+            }
+          ]
+        },
+        "previous_sample": {
+          "url": "https://www.thepittsburghwire.com/parks/frick-park/",
+          "checked_on": "2026-11-29",
+          "status": "Discovered - currently not indexed",
+          "referring_sitemap": "https://www.thepittsburghwire.com/parks-sitemap.xml",
+          "crawl_recorded": false
+        },
+        "sample": {
+          "url": "https://www.thepittsburghwire.com/parks/frick-park/",
+          "checked_on": "2026-12-27",
+          "status": "In the Indexed pages examples table",
+          "last_crawled": "2026-12-18",
+          "source": "Coverage report filtered to parks sitemap. URL Inspection not repeated."
+        }
+      },
+      "url": "https://www.thepittsburghwire.com/parks-sitemap.xml"
+    }
+  ],
+  "preflight": {
+    "repeatable_search_benchmarks": {
+      "measurement": "Compare exact linked Wire headings using the same terms in Chrome. Capture location. Check URL clicks and impressions in Search Console separately.",
+      "entries": [
+        {
+          "slug": "pittsburgh-catch-basin-replacement-2027-storm-drains",
+          "query": "Pittsburgh catch basin replacement 2027",
+          "next_check": "2027-01-03",
+          "recheck": {
+            "checked_at": "2026-12-27",
+            "footer_location": "Zelienople, Pennsylvania",
+            "first_page_visible": true,
+            "observed_web_result_position": 1,
+            "wire_slug_observed": "pittsburgh-catch-basin-replacement-2027-storm-drains",
+            "expected_wire_article_visible": true,
+            "leading_other_domain": "demandstar.com"
+          }
+        },
+        {
+          "slug": "pittsburgh-regional-transit-september-2026-ridership",
+          "query": "Pittsburgh Regional Transit September 2026 ridership",
+          "next_check": "2027-01-03",
+          "baseline": {
+            "checked_at": "2026-11-29 00:37:41 UTC",
+            "source": "Google desktop Chrome, pws=0",
+            "footer_location": "16066, Cranberry Township, PA",
+            "first_page_visible": false,
+            "observed_web_result_position": null,
+            "leading_relevant_sites": [
+              "Pittsburgh Regional Transit",
+              "WPXI",
+              "PublicSource"
+            ]
+          },
+          "recheck": {
+            "checked_at": "2026-12-27",
+            "footer_location": "Zelienople, Pennsylvania",
+            "first_page_visible": true,
+            "observed_web_result_position": 2,
+            "wire_slug_observed": "pittsburgh-regional-transit-september-2026-ridership",
+            "expected_wire_article_visible": true,
+            "leading_other_domain": "rideprt.org"
+          }
+        }
+      ]
+    }
+  },
+  "summary": {
+    "tested": 2,
+    "observed_in_top_two": 2,
+    "sitemap_discovered": 169,
+    "sitemap_indexed": 169,
+    "municipal_authority": "Unproven. Two searches are specific to the subjects and locations differ."
+  }
+}
