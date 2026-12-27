@@ -1,0 +1,273 @@
+{
+  "date": "2026-12-27",
+  "production_commit": "ad2d3625c9663946a1ef53026ac4e5c5fe42f456",
+  "status": "production_verified",
+  "quality_check": "4,908 pages, 223,837 local links, 51,419 structured-data URLs and 4,340 sitemap URLs, zero errors. Verified article paragraph counts in Chrome, excluding related stories, tags, navigation, headlines, footers and sidebar.",
+  "indexnow_batch": {
+    "urls": [
+      "https://www.thepittsburghwire.com/news/schenley-ice-rink-mascot-skate-family-prices-pittsburgh-2027",
+      "https://www.thepittsburghwire.com/news/pittsburgh-symphony-library-concerts-2027-hill-district",
+      "https://www.thepittsburghwire.com/news/highmark-first-night-pittsburgh-new-years-eve-2027",
+      "https://www.thepittsburghwire.com/news/pittsburgh-christmas-new-years-holiday-services-2026-2027"
+    ],
+    "submitted": "2026-12-27T14:35:38.122609+00:00",
+    "key_checked": true,
+    "http": 200,
+    "response": ""
+  },
+  "brave_direct_receipts": 4,
+  "direct_outstanding": [],
+  "preflight": {
+    "repeatable_search_benchmarks": {
+      "measurement": "Desktop Chrome, Google with personalization disabled. Record footer geography and first-page results. Compare like searches from the same location and keep separate from Search Console exact-page reporting.",
+      "entries": [
+        {
+          "slug": "schenley-ice-rink-mascot-skate-family-prices-pittsburgh-2027",
+          "section": "news",
+          "query": "Pittsburgh Schenley Mascot Skate January 2027",
+          "next_check": "2027-01-03",
+          "baseline": {
+            "query": "Pittsburgh Schenley Mascot Skate January 2027",
+            "date": "2026-12-27",
+            "footer_location": "Zelienople, Pennsylvania (IP)",
+            "personalization": false,
+            "wire_article_on_first_page": false,
+            "observed_domains_or_publishers": [
+              "City of Pittsburgh Mascot Skate",
+              "Pittsburgh Downtown Partnership",
+              "MATO",
+              "CitiParks",
+              "WTAE"
+            ]
+          }
+        },
+        {
+          "slug": "pittsburgh-symphony-library-concerts-2027-hill-district",
+          "section": "news",
+          "query": "Pittsburgh Symphony library concerts 2027",
+          "next_check": "2027-01-03",
+          "baseline": {
+            "query": "Pittsburgh Symphony library concerts 2027",
+            "date": "2026-12-27",
+            "footer_location": "Zelienople, Pennsylvania (IP)",
+            "personalization": false,
+            "wire_article_on_first_page": false,
+            "observed_domains_or_publishers": [
+              "Pittsburgh Symphony Orchestra calendar and individual branch pages",
+              "tickets.com",
+              "Tickets-Center",
+              "Event Tickets Center"
+            ]
+          }
+        }
+      ]
+    }
+  },
+  "entries": [
+    {
+      "section": "news",
+      "url": "https://www.thepittsburghwire.com/news/schenley-ice-rink-mascot-skate-family-prices-pittsburgh-2027",
+      "slug": "schenley-ice-rink-mascot-skate-family-prices-pittsburgh-2027",
+      "status": "published_verified",
+      "review": "Families deciding which skate and what to budget. Reconciled the Dec 22 city closure with the venue table, parent admission, four price examples, the age overlap and the two capacity figures. Individual theme and ticket links, holiday transit and alternative hike connected.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/schenley-ice-rink-mascot-skate-family-prices-pittsburgh-2027",
+        "verified_at": "2026-12-27T14:35:37.275738+00:00",
+        "http": 200,
+        "words": 2315,
+        "body_sha256": "3af2f60da3029b46fb063b2fb5105d782ee8db94c022fe77e8644befea10e978",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-27"
+        ],
+        "eligible": true,
+        "body_match": true,
+        "news_archive": true,
+        "chrome_visible_paragraph_words": 2315,
+        "brave": "Submitted. Success. Thank you for your submission.",
+        "indexnow_http": 200,
+        "news_sitemap": 1,
+        "homepage": true,
+        "news_rss": true
+      },
+      "follow_up_check_from": "2026-12-30",
+      "follow_up": "Check city/rink January 1 discrepancy. Recheck before the January 9 Mascot Skate, January 23 Country Night, February 6 Disco and February 13 pair skate for admission, availability and weather.",
+      "follow_up_sources": [
+        "https://www.pittsburghpa.gov/Recreation-Events/CitiParks/Schenley-Skating-Rink/Special-Events-Theme-Nights/Mascot-Skate",
+        "https://www.pittsburghpa.gov/Recreation-Events/CitiParks/Schenley-Skating-Rink",
+        "https://citiparksschenleyrink2026-27.fearticket.com/",
+        "https://www.pittsburghpa.gov/Recreation-Events/CitiParks/Schenley-Skating-Rink/Special-Events-Theme-Nights",
+        "https://www.pittsburghpa.gov/News-articles/Homepage/City-Closures-for-Christmas-Day-and-New-Years-Day-Holidays",
+        "https://www.pittsburghpa.gov/Recreation-Events/CitiParks/Schenley-Skating-Rink/Special-Events-Theme-Nights/Country-Night",
+        "https://www.pittsburghpa.gov/Recreation-Events/CitiParks/Schenley-Skating-Rink/Special-Events-Theme-Nights/Disco-Night",
+        "https://www.pittsburghpa.gov/Recreation-Events/CitiParks/Schenley-Skating-Rink/Special-Events-Theme-Nights/Valentines-on-Ice",
+        "https://www.facebook.com/CitiParksPGH"
+      ],
+      "search_console": {
+        "inspection_date": "2026-12-27",
+        "inspection": "URL is unknown to Google at first inspection.",
+        "request_result": "Indexing requested. Added to priority crawl queue.",
+        "next_check": "2026-12-30"
+      },
+      "public_search_baseline": {
+        "query": "Pittsburgh Schenley Mascot Skate January 2027",
+        "date": "2026-12-27",
+        "footer_location": "Zelienople, Pennsylvania (IP)",
+        "personalization": false,
+        "wire_article_on_first_page": false,
+        "observed_domains_or_publishers": [
+          "City of Pittsburgh Mascot Skate",
+          "Pittsburgh Downtown Partnership",
+          "MATO",
+          "CitiParks",
+          "WTAE"
+        ]
+      }
+    },
+    {
+      "section": "news",
+      "url": "https://www.thepittsburghwire.com/news/pittsburgh-symphony-library-concerts-2027-hill-district",
+      "slug": "pittsburgh-symphony-library-concerts-2027-hill-district",
+      "status": "published_verified",
+      "review": "Neighborhood concert access. Checked all seven PSO pages and branch contacts, the six-location description, instruments and dates, and distinguished unknown registration and admission from confirmed listings. Includes branch addresses, questions for musicians, music resources and transit.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/pittsburgh-symphony-library-concerts-2027-hill-district",
+        "verified_at": "2026-12-27T14:35:37.285599+00:00",
+        "http": 200,
+        "words": 2439,
+        "body_sha256": "0ea4aeb6cf11ec7931250729e18540f54f97c6b52d1ec8d37a24d0fe5a7543ec",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-27"
+        ],
+        "eligible": true,
+        "body_match": true,
+        "news_archive": true,
+        "chrome_visible_paragraph_words": 2439,
+        "brave": "Submitted. Success. Thank you for your submission.",
+        "indexnow_http": 200,
+        "news_sitemap": 1,
+        "homepage": true,
+        "news_rss": true
+      },
+      "follow_up_check_from": "2027-01-05",
+      "follow_up": "Check CLP Hill District and orchestra for Jan 12 registration, fees and availability. Recheck the six versus seven discrepancy and May and June programs ahead of each concert.",
+      "follow_up_sources": [
+        "https://pittsburghsymphony.org/production/111300/pso-in-the-libraries-clp-hill-district",
+        "https://aclalibraries.org/clp-hill-district/",
+        "https://pittsburghsymphony.org/production/111301/pso-in-the-libraries-clp-lawrenceville",
+        "https://aclalibraries.org/clp-lawrenceville/",
+        "https://pittsburghsymphony.org/production/111302/pso-in-the-libraries-clp-allegheny",
+        "https://aclalibraries.org/clp-allegheny/",
+        "https://pittsburghsymphony.org/production/111303/pso-in-the-libraries-clp-mt-washington",
+        "https://aclalibraries.org/clp-mt-washington/",
+        "https://pittsburghsymphony.org/production/111315/pso-in-the-libraries-clp-east-liberty",
+        "https://aclalibraries.org/clp-east-liberty/",
+        "https://pittsburghsymphony.org/production/111317/pso-in-the-libraries-clp-hazelwood",
+        "https://aclalibraries.org/clp-hazelwood/",
+        "https://pittsburghsymphony.org/production/111305/pso-in-the-libraries-clp-brookline",
+        "https://aclalibraries.org/clp-brookline/",
+        "https://aclalibraries.org/books-beyond-music-at-the-library/",
+        "https://pittsburghsymphony.org/pso_home/web/community-landing/learning-programs/schooltime-programs/schooltime-meet-the-orchestra"
+      ],
+      "search_console": {
+        "inspection_date": "2026-12-27",
+        "inspection": "URL is unknown to Google at first inspection.",
+        "request_result": "Indexing requested. Added to priority crawl queue.",
+        "next_check": "2026-12-30"
+      },
+      "public_search_baseline": {
+        "query": "Pittsburgh Symphony library concerts 2027",
+        "date": "2026-12-27",
+        "footer_location": "Zelienople, Pennsylvania (IP)",
+        "personalization": false,
+        "wire_article_on_first_page": false,
+        "observed_domains_or_publishers": [
+          "Pittsburgh Symphony Orchestra calendar and individual branch pages",
+          "tickets.com",
+          "Tickets-Center",
+          "Event Tickets Center"
+        ]
+      }
+    },
+    {
+      "section": "news",
+      "url": "https://www.thepittsburghwire.com/news/highmark-first-night-pittsburgh-new-years-eve-2027",
+      "slug": "highmark-first-night-pittsburgh-new-years-eve-2027",
+      "status": "update_verified",
+      "review": "Travel to First Night. Preserved November 29 publication date, checked late-night connections across midnight, station changes, accessible garage and family amenities, and linked to live PRT notices. No unverified promise of extra service.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/highmark-first-night-pittsburgh-new-years-eve-2027",
+        "verified_at": "2026-12-27T14:35:37.292858+00:00",
+        "http": 200,
+        "words": 2431,
+        "body_sha256": "761a5a60d741b21c8a59c617e9d7a4b258b01a223ebbb469444e08fa65d395f8",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-27"
+        ],
+        "eligible": true,
+        "body_match": true,
+        "news_archive": true,
+        "chrome_visible_paragraph_words": 2431,
+        "brave": "Submitted. Success. Thank you for your submission.",
+        "indexnow_http": 200
+      },
+      "follow_up_check_from": "2026-12-30",
+      "follow_up": "Confirm PRT extra First Night trips, station alerts, Downtown stop relocations, Trust closures and public restroom hours. Verify through PRT before promising late trains.",
+      "follow_up_sources": [
+        "https://trustarts.org/event/32874-2026/citizens-new-years-eve-bash",
+        "https://trustarts.org/event/32875-2026/visit-pa-countdown-to-midnight-and-future-of-pittsburgh-grand-finale",
+        "https://trustarts.org/pct_home/first-night/plan-your-visit",
+        "https://trustarts.org/event/32865-2026/silent-buster-keaton-shorts",
+        "https://trustarts.org/event/32877-2026/delana-flowers",
+        "https://www.trustarts.org/calendar?end_date=240&amp;order_by=date&amp;page=5",
+        "https://trustarts.org/production/111016/the-harmon-brothers",
+        "https://trustarts.org/production/111084/bang-bang-the-ultimate-variety-show",
+        "https://trustarts.org/pct_home/events/series/liberty-magic/faq",
+        "https://trustarts.org/pct_home/visit/accessibility",
+        "https://www.pittsburghzoo.org/event/noon-years-eve/",
+        "https://www.pittsburghzoo.org/plan-your-visit/operations/",
+        "https://rideprt.org/detours/",
+        "https://rideprt.org/newsroom/news-releases/holiday-service-information--pittsburgh-regional-transit/",
+        "https://rideprt.org/globalassets/active-schedules/rail/2026-holiday-schedule/red_silver-holiday-eff-10.18.26-thxxmasnyd.pdf",
+        "https://www.parkpgh.org/lots/23",
+        "https://trustarts.org/pct_home/arts-landing/about",
+        "https://www.trustarts.org/pct_home/visit/facilities/cabaret",
+        "https://trustarts.org/calendar?order_by=date&amp;page=5",
+        "https://www.pittsburghzoo.org/experiences/events/"
+      ]
+    },
+    {
+      "section": "news",
+      "url": "https://www.thepittsburghwire.com/news/pittsburgh-christmas-new-years-holiday-services-2026-2027",
+      "slug": "pittsburgh-christmas-new-years-holiday-services-2026-2027",
+      "status": "update_verified",
+      "review": "Holiday plans. Verified December 31 skate, explained conflicting January 1 hours with primary links and rink phone number, added Family Night alternative. Preserved November 29 publication date.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/pittsburgh-christmas-new-years-holiday-services-2026-2027",
+        "verified_at": "2026-12-27T14:35:37.299017+00:00",
+        "http": 200,
+        "words": 2477,
+        "body_sha256": "42aa14bff78511afa30c6c2e7df31da1c5caa2aeab9101a50737fa751794f1b5",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-27"
+        ],
+        "eligible": true,
+        "body_match": true,
+        "news_archive": true,
+        "chrome_visible_paragraph_words": 2477,
+        "brave": "Submitted. Success. Thank you for your submission.",
+        "indexnow_http": 200
+      },
+      "follow_up_check_from": "2026-12-30",
+      "follow_up": "Check city and operator for a Schenley January 1 correction. Look for changes in holiday transit service, libraries or trash collection.",
+      "follow_up_sources": [
+        "https://www.pittsburghpa.gov/Recreation-Events/CitiParks/Schenley-Skating-Rink",
+        "https://www.pittsburghpa.gov/News-articles/Homepage/City-Closures-for-Christmas-Day-and-New-Years-Day-Holidays",
+        "https://rideprt.org/newsroom/news-releases/holiday-service-information--pittsburgh-regional-transit/"
+      ]
+    }
+  ]
+}
