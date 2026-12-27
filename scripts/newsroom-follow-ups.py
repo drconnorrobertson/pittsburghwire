@@ -88,6 +88,51 @@ def due_follow_ups(releases, as_of):
     return due_assignments(releases, as_of)[0]
 
 
+def outstanding_brave_submissions(ledgers, as_of):
+    """Match direct receipts to the latest accepted version, including historical per-page releases."""
+    indexnow_accepted = set()
+    brave_accepted = set()
+    for ledger in sorted(ledgers, key=lambda item: item["date"]):
+        if date.fromisoformat(ledger["date"]) > as_of:
+            continue
+        receipts = ledger.get("search_submission_receipts", {})
+        indexnow = receipts.get("indexnow", {})
+        for batch in (indexnow, indexnow.get("supplemental", {})):
+            if batch.get("http_status") in (200, 202):
+                indexnow_accepted.update(batch.get("canonical_urls", []))
+        brave_accepted.update(receipts.get("brave", {}).get("directly_accepted_urls", []))
+        for batch in sorted(receipts.get("follow_up_batches", []), key=lambda entry: entry["date"]):
+            if date.fromisoformat(batch["date"]) > as_of:
+                continue
+            urls = batch.get("urls", [])
+            if batch.get("indexnow_http_status") in (200, 202):
+                indexnow_accepted.update(urls)
+            if batch.get("brave_direct_confirmed") is True:
+                brave_accepted.update(urls)
+            elif batch.get("brave_direct_confirmed") is False:
+                brave_accepted.difference_update(urls)
+        # Story releases store a result on each page. A later revision
+        # invalidates the earlier receipt, even if it reused the same URL.
+        for row in [*ledger.get("pages", []), *ledger.get("entries", [])]:
+            evidence = row.get("verification")
+            if not isinstance(evidence, dict):
+                evidence = row
+            url = evidence.get("canonical_url") or evidence.get("url")
+            status = evidence.get("indexnow_http_status", evidence.get("indexnow_http", evidence.get("indexnow")))
+            if not url or status not in (200, 202):
+                continue
+            indexnow_accepted.add(url)
+            receipt = (evidence.get("brave_direct_receipt") or evidence.get("brave_receipt")
+                       or evidence.get("brave") or "")
+            outcome = str(receipt).strip().casefold()
+            if ("sitemap" not in outcome and outcome.startswith(("success", "submitted", "direct url"))
+                    and "success" in outcome and not any(x in outcome for x in ("fail", "no success", "not submitted", "pending"))):
+                brave_accepted.add(url)
+            else:
+                brave_accepted.discard(url)
+    return sorted(indexnow_accepted - brave_accepted)
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--as-of", type=date.fromisoformat,
@@ -214,25 +259,7 @@ def main():
             print(instructions)
         print("After recording results, advance next_check or clear it if the check is complete.")
 
-    indexnow_accepted = set()
-    brave_accepted = set()
-    brave_revision_pending = {}
-    for ledger in sorted(ledgers, key=lambda item: item["date"]):
-        if date.fromisoformat(ledger["date"]) > args.as_of:
-            continue
-        receipts = ledger.get("search_submission_receipts", {})
-        indexnow = receipts.get("indexnow", {})
-        for batch in (indexnow, indexnow.get("supplemental", {})):
-            if batch.get("http_status") in (200, 202):
-                indexnow_accepted.update(batch.get("canonical_urls", []))
-        brave_accepted.update(receipts.get("brave", {}).get("directly_accepted_urls", []))
-        for batch in receipts.get("follow_up_batches", []):
-            if date.fromisoformat(batch["date"]) <= args.as_of and "brave_direct_confirmed" in batch:
-                for url in batch["urls"]:
-                    brave_revision_pending[url] = not batch["brave_direct_confirmed"]
-    brave_due = sorted((indexnow_accepted - brave_accepted) | {
-        url for url, pending in brave_revision_pending.items() if pending
-    })
+    brave_due = outstanding_brave_submissions(ledgers, args.as_of)
     print(f"\n{len(brave_due)} IndexNow-accepted URLs lack a direct Brave Search receipt")
     for url in brave_due:
         print(url)

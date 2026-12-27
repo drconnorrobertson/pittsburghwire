@@ -1,0 +1,715 @@
+{
+  "date": "2026-12-27",
+  "production_commit": "838dc27db4d8b14d21ded7400c9cba4ef384b069",
+  "status": "Live verification complete for four revisions. Source-only reviews carry no publishing claim.",
+  "quality_check": "4,908 pages, 223,839 local links and 4,340 sitemap URLs, zero issues. Chrome excluded menu, headers, details archive, tags, sidebar and footers.",
+  "preflight": {
+    "repeatable_search_benchmarks": {
+      "measurement": "Repeat the exact query with pws=0 in Chrome and log the observed location. Compare like geography only. Distinguish first ordinary web match from callouts, ads and cards.",
+      "entries": [
+        {
+          "slug": "pittsburgh-airport-parking",
+          "section": "guides",
+          "query": "pittsburgh airport parking cost",
+          "baseline": {
+            "date": "2026-12-27",
+            "query": "pittsburgh airport parking cost",
+            "measurement": "Chrome desktop Google Web pws=0, IP city confirmed. Personalization footer not captured separately.",
+            "footer_location": "Zelienople, Pennsylvania, from IP",
+            "wire_article_on_first_page": false,
+            "wire_web_result_position": null,
+            "other_publishers": [
+              "PIT",
+              "SpotHero",
+              "Charlie Brown’s Airport Parking",
+              "University of Pittsburgh",
+              "CBS Pittsburgh"
+            ]
+          },
+          "next_check": "2027-01-03"
+        },
+        {
+          "slug": "free-things-to-do-pittsburgh-december-2026",
+          "section": "news",
+          "query": "free things to do in Pittsburgh December 2026",
+          "baseline": {
+            "date": "2026-12-27",
+            "query": "free things to do in Pittsburgh December 2026",
+            "measurement": "Chrome desktop Google results, pws=0, nonpersonalized, snapshot taken before Google refreshed these revisions. Ignore ads, carousels and citations outside regular web listings.",
+            "footer_location": "Zelienople, Pennsylvania, from IP",
+            "wire_article_on_first_page": true,
+            "wire_web_result_position": 1,
+            "other_publishers": [
+              "Pittsburgh Downtown Partnership",
+              "Pittwire",
+              "VisitPittsburgh",
+              "Pittsburgh Parent",
+              "Pittsburgh Magazine"
+            ],
+            "prior_observation": "Not present in the first sample at baseline, Cranberry Township. The different IP geography prevents a like-for-like ranking trend."
+          },
+          "next_check": "2026-12-31"
+        },
+        {
+          "slug": "jack-stack-playground-improvements-pittsburgh",
+          "section": "news",
+          "query": "Jack Stack Playground improvements Pittsburgh",
+          "baseline": {
+            "date": "2026-12-27",
+            "query": "Jack Stack Playground improvements Pittsburgh",
+            "measurement": "Chrome desktop Google results, pws=0, nonpersonalized, snapshot taken before Google refreshed these revisions. Ignore ads, carousels and citations outside regular web listings.",
+            "footer_location": "Zelienople, Pennsylvania, from IP",
+            "wire_article_on_first_page": true,
+            "wire_web_result_position": 2,
+            "other_publishers": [
+              "Engage Pittsburgh",
+              "Northside Baseball",
+              "The Northside Chronicle"
+            ]
+          },
+          "next_check": "2027-01-03"
+        },
+        {
+          "slug": "new-hazlett-theater-community-supported-art-december-2026",
+          "section": "news",
+          "query": "New Hazlett Theater CSA application December 31 2026 Pittsburgh",
+          "baseline": {
+            "date": "2026-12-27",
+            "query": "New Hazlett Theater CSA application December 31 2026 Pittsburgh",
+            "measurement": "Chrome desktop Google results, pws=0, nonpersonalized, snapshot taken before Google refreshed these revisions. Ignore ads, carousels and citations outside regular web listings.",
+            "footer_location": "Zelienople, Pennsylvania, from IP",
+            "wire_article_on_first_page": true,
+            "wire_web_result_position": 2,
+            "other_publishers": [
+              "New Hazlett Theater",
+              "Shiftworks",
+              "Greater Pittsburgh Arts Council"
+            ]
+          },
+          "next_check": "2026-12-30"
+        }
+      ]
+    }
+  },
+  "search_submission_receipts": {
+    "date": "2026-12-27",
+    "indexnow": {
+      "http_status": 200,
+      "canonical_urls": [
+        "https://www.thepittsburghwire.com/guides/pittsburgh-airport-parking/",
+        "https://www.thepittsburghwire.com/news/free-things-to-do-pittsburgh-december-2026",
+        "https://www.thepittsburghwire.com/news/jack-stack-playground-improvements-pittsburgh",
+        "https://www.thepittsburghwire.com/news/new-hazlett-theater-community-supported-art-december-2026"
+      ],
+      "key_checked": true,
+      "submitted_at": "2026-12-27T15:13:08.752193+00:00"
+    },
+    "brave": {
+      "directly_accepted_urls": [
+        "https://www.thepittsburghwire.com/guides/pittsburgh-airport-parking/",
+        "https://www.thepittsburghwire.com/news/free-things-to-do-pittsburgh-december-2026",
+        "https://www.thepittsburghwire.com/news/jack-stack-playground-improvements-pittsburgh",
+        "https://www.thepittsburghwire.com/news/new-hazlett-theater-community-supported-art-december-2026"
+      ],
+      "result": "Submitted. Success. Thank you for your submission.",
+      "method": "Brave Search public individual URL form, confirmed separately for each revision on Dec 27 in Chrome."
+    },
+    "follow_up_batches": [
+      {
+        "date": "2026-12-27",
+        "urls": [
+          "https://www.thepittsburghwire.com/guides/pittsburgh-airport-parking/",
+          "https://www.thepittsburghwire.com/news/free-things-to-do-pittsburgh-december-2026",
+          "https://www.thepittsburghwire.com/news/jack-stack-playground-improvements-pittsburgh",
+          "https://www.thepittsburghwire.com/news/new-hazlett-theater-community-supported-art-december-2026"
+        ],
+        "indexnow_http_status": 200,
+        "brave_direct_confirmed": true
+      }
+    ]
+  },
+  "entries": [
+    {
+      "section": "guides",
+      "slug": "pittsburgh-airport-parking",
+      "status": "updated_verified",
+      "release_commit": "838dc27db4d8b14d21ded7400c9cba4ef384b069",
+      "live_verification": {
+        "url": "https://www.thepittsburghwire.com/guides/pittsburgh-airport-parking/",
+        "verified_at": "2026-12-27T15:13:07.832634+00:00",
+        "http": 200,
+        "words": 3035,
+        "body_sha256": "a593fa078cb918689f4a56b899880feb15c785e577026154aa838c4dfa10bc47",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-27"
+        ],
+        "linked_from_faq_or_news": true,
+        "eligible": true,
+        "body_match": true
+      },
+      "follow_up_check_from": "2027-01-04",
+      "follow_up": "Check the live PIT facility rates and weekend holiday parking notice. Reconcile reservation conditions, free hour, taxes and Door 5. Update the price summary and table together.",
+      "follow_up_sources": [
+        "https://flypittsburgh.com/pittsburgh-international-airport/parking/",
+        "https://flypittsburgh.com/wp-content/uploads/2025/11/Shuttle-Lot-Summary.pdf",
+        "https://www.thepittsburghwire.com/news/pittsburgh-airport-pickup-free-wait-lot-guide",
+        "https://www.thepittsburghwire.com/news/pittsburgh-airport-28x-bus-new-terminal",
+        "https://flypittsburgh.com/pittsburgh-international-airport/contact-us/pit-faqs/"
+      ],
+      "related_articles": [
+        "https://www.thepittsburghwire.com/news/pittsburgh-airport-pickup-free-wait-lot-guide",
+        "https://www.thepittsburghwire.com/news/pittsburgh-airport-28x-bus-new-terminal"
+      ],
+      "url": "https://www.thepittsburghwire.com/guides/pittsburgh-airport-parking/",
+      "content_review": "PIT costs. Checked gate and advance prices, 11.5% combined tax and exact dollar comparisons, revised the Terminal Lot floor and the Door 5 baggage-claim return. On-site lot map, walking, prebook and short visits, accessibility and receipts. Pickup and bus guide links.",
+      "rendered_visible_paragraph_words": 3035,
+      "search_console": {
+        "status": "URL is on Google. Page is indexed.",
+        "checked_on": "2026-12-27",
+        "last_crawl_displayed": "Dec 18, 2026, 12:38:37 PM",
+        "request_result": "Indexing requested. Google confirmed priority crawl queue.",
+        "next_check": "2026-12-30",
+        "measurement": "Check exact canonical in Chrome for a crawl after the revision. Refrain from a duplicate recrawl request while queued. Results for the prior body cannot be attributed to this revision.",
+        "performance_baseline": {
+          "start": "2026-11-28",
+          "end": "2026-12-25",
+          "clicks": 0,
+          "impressions": 1544,
+          "ctr_percent": 0,
+          "average_position": 18.6,
+          "source": "Google Search Console Web in Chrome. Exact canonical only.",
+          "next_check": "2027-01-26",
+          "comparison_instruction": "After Dec 28–Jan 24 settles, compare exact Web page and parking price queries against the previous 28 days.",
+          "queries": [
+            {
+              "query": "pittsburgh airport parking",
+              "clicks": 0,
+              "impressions": 72
+            },
+            {
+              "query": "pittsburgh airport parking cost",
+              "clicks": 0,
+              "impressions": 58
+            },
+            {
+              "query": "pittsburgh airport parking rates",
+              "clicks": 0,
+              "impressions": 48
+            }
+          ]
+        }
+      },
+      "public_search_baseline": {
+        "date": "2026-12-27",
+        "query": "pittsburgh airport parking cost",
+        "measurement": "Chrome desktop Google Web pws=0, IP city confirmed. Personalization footer not captured separately.",
+        "footer_location": "Zelienople, Pennsylvania, from IP",
+        "wire_article_on_first_page": false,
+        "wire_web_result_position": null,
+        "other_publishers": [
+          "PIT",
+          "SpotHero",
+          "Charlie Brown’s Airport Parking",
+          "University of Pittsburgh",
+          "CBS Pittsburgh"
+        ]
+      }
+    },
+    {
+      "slug": "free-things-to-do-pittsburgh-december-2026",
+      "status": "updated_verified",
+      "commit": "4be4d2c4d232390691fa6b61b6cdf16f0b7dc5d9",
+      "live_verification": {
+        "url": "https://www.thepittsburghwire.com/news/free-things-to-do-pittsburgh-december-2026",
+        "verified_at": "2026-12-27T15:13:07.841806+00:00",
+        "http": 200,
+        "words": 2469,
+        "body_sha256": "87e0bdac3455e96bdcfa27024944e509883e7646a2e97514f4c612a0c7d0251a",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-27"
+        ],
+        "linked_from_faq_or_news": true,
+        "eligible": true,
+        "body_match": true
+      },
+      "public_search_baseline": {
+        "date": "2026-12-27",
+        "query": "free things to do in Pittsburgh December 2026",
+        "measurement": "Chrome desktop Google results, pws=0, nonpersonalized, snapshot taken before Google refreshed these revisions. Ignore ads, carousels and citations outside regular web listings.",
+        "footer_location": "Zelienople, Pennsylvania, from IP",
+        "wire_article_on_first_page": true,
+        "wire_web_result_position": 1,
+        "other_publishers": [
+          "Pittsburgh Downtown Partnership",
+          "Pittwire",
+          "VisitPittsburgh",
+          "Pittsburgh Parent",
+          "Pittsburgh Magazine"
+        ],
+        "prior_observation": "Not present in the first sample at baseline, Cranberry Township. The different IP geography prevents a like-for-like ranking trend."
+      },
+      "follow_up_check_from": "2026-12-30",
+      "follow_up": "December 30 verify Donation Day window and free Trust events. On December 31 check final programming. On January 1 preserve the dated resource, lead with an archive and link verified January opportunities.",
+      "follow_up_sources": [
+        "https://trustarts.org/exhibit/32224-2026/public-utility-commission",
+        "https://trustarts.org/exhibit/32743/no-body",
+        "https://trustarts.org/pct_home/visual-arts/visit",
+        "https://trustarts.org/pct_home/arts-landing/about",
+        "https://www.trustarts.org/exhibit/32784/highmark-winter-glow",
+        "https://getinvolved.pittsburghpa.gov/gingerbread-house-competition",
+        "https://www.pittsburghpa.gov/News-articles/Homepage/24th-Annual-Gingerbread-Display-and-Competition-Announces-Official-List-of-Winners-opens-People%E2%80%99s-Choice-Award-Voting",
+        "https://carnegiemnh.org/event/wintertide-teen-lounge/",
+        "https://acfree.librarycalendar.com/event/afterschool-lego-club-8647",
+        "https://acfree.librarycalendar.com/event/stay-play-wednesday-playgroup-ages-0-5-6985",
+        "https://www.pittsburghzoo.org/event/donation-day/",
+        "https://www.pittsburghzoo.org/plan-your-visit/",
+        "https://www.pittsburghzoo.org/event/national-visit-the-zoo-day/",
+        "https://pittsburghfoodbank.org/event/zoo-donation-day-3/",
+        "https://trustarts.org/event/32874-2026/citizens-new-years-eve-bash",
+        "https://trustarts.org/event/32875-2026/visit-pa-countdown-to-midnight-and-future-of-pittsburgh-grand-finale",
+        "https://trustarts.org/pct_home/first-night/plan-your-visit",
+        "https://www.pittsburghpa.gov/Resident-Services/Community-Programming/Snow-Angels"
+      ],
+      "reader_discovery": {
+        "checked_on": "2026-11-29",
+        "section_archive": "/news/neighborhoods/",
+        "linked_guide": "/best/things-to-do/this-weekend/"
+      },
+      "roundup_updates": [
+        {
+          "slug": "gingerbread-display",
+          "commit": "f72f56b6db720cf79f888991779ad7898a54bdaa"
+        },
+        {
+          "slug": "alphabet-city-jazz",
+          "commit": "c889f4948431b728cb44c568fabbd59fff468eba"
+        },
+        {
+          "slug": "bakery-square",
+          "commit": "876d0d6068f4709d54015abd3415ec07818b08a3"
+        },
+        {
+          "slug": "repair-cafe",
+          "commit": "fdaf53ac8696e023c4b343f68b47b2d7336a4de1"
+        },
+        {
+          "slug": "handmade-arcade",
+          "commit": "a4c206761e0882a5adab6206689342cc2c63b950"
+        },
+        {
+          "slug": "fourth-river-and-carnegie-library",
+          "commit": "fc0f53093b921bb1e4db235f62de81acf92fca72"
+        },
+        {
+          "slug": "december-volunteering",
+          "commit": "b5114852c3971b32516f2c4af3d8e74a9002207b",
+          "notes": "Three source-checked programs. See individual story records for availability and logistics rechecks."
+        },
+        {
+          "slug": "downtown-menorah-lighting",
+          "commit": "f90a54986406c8b4f261affcf1bc45b016cb7e1d",
+          "notes": "City and Chabad calendar agree on December 8 at 5 p.m.; earlier Downtown Partnership announcement lists December 4."
+        },
+        {
+          "slug": "squirrel-hill-chanukah-festival",
+          "commit": "f0705e1fb8047dafd6a10766fdf5e17137bbafdb",
+          "notes": "Sources agree on December 7 at 5 p.m.; Jewish Federation puts festival on Beacon off Murray, Visit Pittsburgh gives another intersection and closing time."
+        },
+        {
+          "slug": "brookline-festival-community-service",
+          "commit": "6e8d045bc57aa8427c812125c8bba192d72a86b4",
+          "status": "published_verified",
+          "notes": "Live roundup lists November 30–December 9 volunteer opportunities and the documented service-hours contact."
+        },
+        {
+          "slug": "holiday-lights-charity-run",
+          "commit": "f8cbec390a00aaae91cda2877859bcd2d7285e66",
+          "status": "published_verified",
+          "notes": "Free December 10 registration, start time and route distances verified. North Side neighborhood guide links to the live section."
+        },
+        {
+          "slug": "dormont-holiday-weekend",
+          "commit": "da1fe58ae0bedf19988ccd78f94a2126e7a74598",
+          "status": "published_verified",
+          "notes": "Verified the Dormont section in production. Borough schedule confirms four December 4–6 events; recheck December 3."
+        },
+        {
+          "slug": "pitt-nationality-rooms-open-house",
+          "commit": "2b8426b32cc1fdcad85741fdfcfc93829e3dafe3",
+          "status": "published_verified",
+          "notes": "Verified December 6 open house in the live roundup."
+        },
+        {
+          "slug": "east-mckeesport-composting-class",
+          "commit": "2b8426b32cc1fdcad85741fdfcfc93829e3dafe3",
+          "status": "published_verified",
+          "notes": "Verified December 13 composting workshop in the live roundup. The live section also includes year-round options and the four seasonal 2026 pilot sites, verified in browser.",
+          "composting_resource_commit": "fcbeb0fd282c30c0d53c0febaa0250a757d5bcaf"
+        },
+        {
+          "slug": "abre-tu-negocio",
+          "commit": "87f4faf715bd44790a3411051ff84b2c688e7870",
+          "status": "published_verified",
+          "notes": "Verified the Spanish-language Pitt SBDC workshop details, December 3 at 9 a.m. Eastern signup deadline, and organizer phone link in production."
+        },
+        {
+          "slug": "pitt-sbdc-december-online-workshops",
+          "commit": "1ab72a8d05d383a396d5de042fcaa5cf2890a5ab",
+          "status": "published_verified",
+          "notes": "The registration portal confirmed December 4 First Step and marked December 11 Second Step canceled. Verified the updated public guide."
+        }
+      ],
+      "public_search_follow_up": {
+        "date": "2026-11-29",
+        "query": "free things to do in Pittsburgh December 2026",
+        "surface": "Google desktop Chrome; results not personalized",
+        "location": "16066, Cranberry Township, PA, from IP",
+        "roundup_on_first_page": false,
+        "other_wire_result": "https://www.thepittsburghwire.com/news/free-art-galleries-pittsburgh-cultural-district-winter-2026-2027",
+        "observed_competitors": [
+          "Pittsburgh Parent",
+          "Visit Pittsburgh"
+        ]
+      },
+      "ranger_hikes_update": {
+        "commit": "a473c2e32c7ae504c37965117828a80b733face5",
+        "status": "published_verified",
+        "activities": [
+          27994,
+          28004,
+          28011,
+          28005
+        ],
+        "follow_up": "Check availability and meeting times in the county activity listings before the December 5 hikes."
+      },
+      "millvale_sharpsburg_update": {
+        "status": "published_verified",
+        "commit": "6e28dba6365813c62a9cd42ed69ef95a184b5e7b",
+        "items": [
+          "Millvale guitar classes",
+          "Sharpsburg community mural"
+        ]
+      },
+      "section": "news",
+      "url": "https://www.thepittsburghwire.com/news/free-things-to-do-pittsburgh-december-2026",
+      "release_commit": "838dc27db4d8b14d21ded7400c9cba4ef384b069",
+      "content_review": "Free activities by age, date and cost. Verified remaining Museum and library rules, two posted closing times for gingerbread, donation requirements, street closures, available indoor break and First Night. Moved elapsed activities under a closed archive and excluded them from paragraph counts. Added relevant links to arts, teen and zoo stories.",
+      "rendered_visible_paragraph_words": 2440,
+      "search_console": {
+        "status": "URL is on Google. Page is indexed.",
+        "checked_on": "2026-12-27",
+        "last_crawl_displayed": "Dec 18, 2026, 5:38:48 AM",
+        "request_result": "Indexing requested. Google confirmed priority crawl queue.",
+        "next_check": "2026-12-30",
+        "measurement": "Check exact canonical in Chrome for a crawl after the revision. Refrain from a duplicate recrawl request while queued. Results for the prior body cannot be attributed to this revision.",
+        "performance_baseline": {
+          "start": "2026-11-28",
+          "end": "2026-12-25",
+          "clicks": 14,
+          "impressions": 441,
+          "ctr_percent": 3.2,
+          "average_position": 8.0,
+          "source": "Google Search Console Web in Chrome. Exact canonical only.",
+          "next_check": "2027-01-04",
+          "comparison_instruction": "Measure December 27–31 once settled. Compare daily averages and same calendar stage. Track January as a separate query family.",
+          "note": "Nov 28–29 24-hour reading at launch was 0 clicks and 0 impressions. Windows differ in duration. Direct inspection showed Googlebot smartphone fetched on December 18 and selected the inspected URL."
+        }
+      }
+    },
+    {
+      "slug": "jack-stack-playground-improvements-pittsburgh",
+      "status": "updated_verified",
+      "release_commit": "838dc27db4d8b14d21ded7400c9cba4ef384b069",
+      "follow_up_check_from": "2027-01-11",
+      "follow_up": "Check Engage and public construction sources for a start date and suggested routes while work is in progress. Distinguish final design from completed work.",
+      "follow_up_sources": [
+        "https://engage.pittsburghpa.gov/jack-stack",
+        "https://www.access-board.gov/ada/guides/chapter-10-play-areas/",
+        "https://www.pittsburghpa.gov/Recreation-Events/CitiParks/Our-Parks",
+        "https://pittsburghrbi.leagueapps.com/location/74722",
+        "https://www.pittsburghpa.gov/Recreation-Events/CitiParks/Aquatics/Outdoor-Pools",
+        "https://pittsburgh.recdesk.com/Community/Facility/Detail?facilityId=374",
+        "https://pittsburgh.recdesk.com/Community/Facility/Detail?facilityId=379",
+        "https://www.pittsburghpa.gov/files/assets/city/v/4/parks/documents/updated-amenities-in-facilities-shelters-spreadsheet-10.31.25.pdf",
+        "https://www.pittsburghpa.gov/Recreation-Events/CitiParks/Park-Permits/Reserve-Park-Shelter/Frequently-Asked-Questions",
+        "https://engage.pittsburghpa.gov/marmaduke-playground",
+        "https://www.pittsburghpa.gov/Recreation-Events/CitiParks/Aquatics/Spray-Parks",
+        "https://www.pittsburghpa.gov/Recreation-Events/CitiParks/Our-Parks/About-Parks/Parks-Rules",
+        "https://engage.pittsburghpa.gov/park-playground-improvements",
+        "https://www.pittsburghpa.gov/Resident-Services/311/Contacting-311",
+        "https://www.pittsburghpa.gov/Recreation-Events/CitiParks/Our-Parks/About-Parks/Park-Maintenance",
+        "https://www.pittsburghpa.gov/Resident-Services/311"
+      ],
+      "live_verification": {
+        "url": "https://www.thepittsburghwire.com/news/jack-stack-playground-improvements-pittsburgh",
+        "verified_at": "2026-12-27T15:13:07.847768+00:00",
+        "http": 200,
+        "words": 2490,
+        "body_sha256": "b0acbcf3f884e16ea6dedd04d78c79dc77108f5e37a169e62a2c0164e9e185ec",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-27"
+        ],
+        "linked_from_faq_or_news": true,
+        "eligible": true,
+        "body_match": true
+      },
+      "design_and_navigation_recheck": {
+        "date": "2026-11-29",
+        "source": "https://engage.pittsburghpa.gov/jack-stack",
+        "finding": "Option 1 remains the published community-selected design. Separate drawings show equipment for ages 2–5 and 5–12 and swings. The city has not posted construction or reopening dates on the project page.",
+        "verified_neighborhood_link": "https://www.thepittsburghwire.com/neighborhoods/brighton-heights/"
+      },
+      "section": "news",
+      "url": "https://www.thepittsburghwire.com/news/jack-stack-playground-improvements-pittsburgh",
+      "content_review": "Brighton Heights design, visual evidence and disability access. Checked survey and city park names, permit inventory and shared access, nearby play choices, improvements versus confirmed reopening, park service and neighborhood links.",
+      "rendered_visible_paragraph_words": 2490,
+      "search_console": {
+        "status": "URL is on Google. Page is indexed.",
+        "checked_on": "2026-12-27",
+        "last_crawl_displayed": "Nov 29, 2026, 9:08:20 AM",
+        "request_result": "Indexing requested. Google confirmed priority crawl queue.",
+        "next_check": "2026-12-30",
+        "measurement": "Check exact canonical in Chrome for a crawl after the revision. Refrain from a duplicate recrawl request while queued. Results for the prior body cannot be attributed to this revision."
+      },
+      "public_search_baseline": {
+        "date": "2026-12-27",
+        "query": "Jack Stack Playground improvements Pittsburgh",
+        "measurement": "Chrome desktop Google results, pws=0, nonpersonalized, snapshot taken before Google refreshed these revisions. Ignore ads, carousels and citations outside regular web listings.",
+        "footer_location": "Zelienople, Pennsylvania, from IP",
+        "wire_article_on_first_page": true,
+        "wire_web_result_position": 2,
+        "other_publishers": [
+          "Engage Pittsburgh",
+          "Northside Baseball",
+          "The Northside Chronicle"
+        ],
+        "prior_observation": "Observed URL in the second ordinary web listing behind the source. Google was still displaying the previous headline. Do not credit the update for this result."
+      }
+    },
+    {
+      "slug": "new-hazlett-theater-community-supported-art-december-2026",
+      "status": "updated_verified",
+      "url": "https://www.thepittsburghwire.com/news/new-hazlett-theater-community-supported-art-december-2026",
+      "follow_up_check_from": "2026-12-30",
+      "follow_up": "Recheck the official theater and attached Season 15 form on December 30 and after December 31 at 11:59 p.m. Record the closing status and lead with the next verified theater date once the application closes.",
+      "follow_up_sources": [
+        "https://www.newhazletttheater.org/apply-for-csa",
+        "https://www.newhazletttheater.org/csa-application",
+        "https://form.jotform.com/262955835888177",
+        "https://www.newhazletttheater.org/csa/",
+        "https://www.newhazletttheater.org/events/divas-you-dont-know",
+        "https://www.newhazletttheater.org/events/girls",
+        "https://www.newhazletttheater.org/events/perfect-american-man",
+        "https://www.newhazletttheater.org/events/women-who-lit-the-way"
+      ],
+      "live_verification": {
+        "url": "https://www.thepittsburghwire.com/news/new-hazlett-theater-community-supported-art-december-2026",
+        "verified_at": "2026-12-27T15:13:07.852953+00:00",
+        "http": 200,
+        "words": 2568,
+        "body_sha256": "5551c7413075ea4bd1a364903bbe59c45b33ee1edb1861c1c30cd562bd67b6fa",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-27"
+        ],
+        "linked_from_faq_or_news": true,
+        "eligible": true,
+        "body_match": true
+      },
+      "public_search_baseline": {
+        "date": "2026-12-27",
+        "query": "New Hazlett Theater CSA application December 31 2026 Pittsburgh",
+        "measurement": "Chrome desktop Google results, pws=0, nonpersonalized, snapshot taken before Google refreshed these revisions. Ignore ads, carousels and citations outside regular web listings.",
+        "footer_location": "Zelienople, Pennsylvania, from IP",
+        "wire_article_on_first_page": true,
+        "wire_web_result_position": 2,
+        "other_publishers": [
+          "New Hazlett Theater",
+          "Shiftworks",
+          "Greater Pittsburgh Arts Council"
+        ],
+        "prior_observation": "Observed URL in the second ordinary web listing behind the source. Google was still displaying the previous headline. Do not credit the update for this result."
+      },
+      "section": "news",
+      "release_commit": "838dc27db4d8b14d21ded7400c9cba4ef384b069",
+      "content_review": "New Hazlett performance deadline. Checked the Season 15 guideline and application, eligibility, sample files, proposed timetable, stipend split and examples from the current series. Artistic work samples, inclusive audience planning and program contacts link to official forms and local festival resources.",
+      "rendered_visible_paragraph_words": 2568,
+      "search_console": {
+        "status": "URL is on Google. Page is indexed.",
+        "checked_on": "2026-12-27",
+        "last_crawl_displayed": "Nov 29, 2026, 11:22:40 AM",
+        "request_result": "Indexing requested. Google confirmed priority crawl queue.",
+        "next_check": "2026-12-30",
+        "measurement": "Check exact canonical in Chrome for a crawl after the revision. Refrain from a duplicate recrawl request while queued. Results for the prior body cannot be attributed to this revision."
+      },
+      "application_deadline": {
+        "deadline": "2026-12-31T23:59:00-05:00",
+        "label": "New Hazlett Theater CSA 2027–28 proposals",
+        "source": "https://www.newhazletttheater.org/apply-for-csa"
+      }
+    },
+    {
+      "slug": "baxter-park-homewood-renovation-updated-design",
+      "status": "published_verified",
+      "follow_up": "Check https://engage.pittsburghpa.gov/baxter-park-vision-plan for utility test results, dated construction notices, funding or procurement, and temporary access changes. Keep preliminary utility checks distinct from the start of full renovation.",
+      "follow_up_sources": [
+        "https://engage.pittsburghpa.gov/baxter-park-vision-plan",
+        "https://engage.pittsburghpa.gov/park-playground-improvements"
+      ],
+      "follow_up_check_from": "2027-01-11",
+      "desk_check": {
+        "date": "2026-12-27",
+        "observation": "The city’s 2026 plan retains the reduced pavement, trellis south of water feature, stage and pavilion. It still says the service line could not be located and describes future hydrant and sewer checks. No posted results or start for full work on that page.",
+        "action": "Retain existing reporting. No production change or search re-submission.",
+        "sources": [
+          "https://engage.pittsburghpa.gov/baxter-park-vision-plan",
+          "https://engage.pittsburghpa.gov/park-playground-improvements"
+        ]
+      }
+    },
+    {
+      "slug": "eileen-mccoy-park-renovation-pittsburgh",
+      "status": "published_verified",
+      "pull_requests": [
+        207,
+        208
+      ],
+      "follow_up": "Verify the status of exterior wall work, temporary access changes, and any selected concept or confirmed public feedback deadline.",
+      "follow_up_sources": [
+        "https://engage.pittsburghpa.gov/eileen-mccoy",
+        "https://engage.pittsburghpa.gov/park-playground-improvements"
+      ],
+      "follow_up_check_from": "2027-01-11",
+      "desk_check": {
+        "date": "2026-12-27",
+        "observation": "City DPW still displays two concepts. Weather-dependent fall 2026 exterior retaining-wall work and spring 2027 interior start remain targets. No selected drawing, work-complete notice or reopening on that page.",
+        "action": "Retain existing reporting. No production change or search re-submission.",
+        "sources": [
+          "https://engage.pittsburghpa.gov/eileen-mccoy",
+          "https://engage.pittsburghpa.gov/park-playground-improvements"
+        ]
+      }
+    },
+    {
+      "slug": "fort-pitt-park-garfield-500000-rehabilitation-grant",
+      "status": "published_verified",
+      "follow_up": "Check for a procurement award, construction schedule and park access changes. City Council passed file 2026-1002 on November 2 to authorize grant-funded spending.",
+      "follow_up_check_from": "2027-01-08",
+      "follow_up_sources": [
+        "https://www.pittsburghpa.gov/News-articles/Homepage/City-Awarded-550000-from-Shapiro-Administration-for-Community-Recreation-and-Conversation-Projects?lang_update=639271160288156103",
+        "https://engage.pittsburghpa.gov/fort-pitt-park/fort-pitt-park-implementation"
+      ],
+      "desk_check": {
+        "date": "2026-12-27",
+        "observation": "The October 7 city release confirms $500,000 for Fort Pitt and $50,000 for the trail study. The implementation page describes phases 1, 2 and part of 3 in design with turf, concessions and parking. Neither page confirms a construction award or closure. Council’s separate Legistar record was inaccessible this check.",
+        "action": "Retain existing reporting. No production change or search re-submission.",
+        "sources": [
+          "https://www.pittsburghpa.gov/News-articles/Homepage/City-Awarded-550000-from-Shapiro-Administration-for-Community-Recreation-and-Conversation-Projects?lang_update=639271160288156103",
+          "https://engage.pittsburghpa.gov/fort-pitt-park/fort-pitt-park-implementation"
+        ]
+      }
+    },
+    {
+      "slug": "leslie-park-lawrenceville-pool-playground-renovation",
+      "status": "published_verified",
+      "follow_up": "Check the city project page for a dated construction notice, phase boundaries, temporary access changes for play and spray areas, and the separately managed ball-field work.",
+      "follow_up_sources": [
+        "https://engage.pittsburghpa.gov/leslie-park",
+        "https://engage.pittsburghpa.gov/park-playground-improvements"
+      ],
+      "follow_up_check_from": "2027-01-11",
+      "desk_check": {
+        "date": "2026-12-27",
+        "observation": "The city retains the preferred concept for reuse of the decommissioned pool site, equipment and spray-area work. It describes preserving a pool artifact as an evaluation and excludes the club building. No construction or temporary play-area access notice on the reviewed page.",
+        "action": "Retain existing reporting. No production change or search re-submission.",
+        "sources": [
+          "https://engage.pittsburghpa.gov/leslie-park",
+          "https://engage.pittsburghpa.gov/park-playground-improvements"
+        ]
+      }
+    },
+    {
+      "slug": "pittsburgh-zoo-penguins-on-parade-winter-2026-2027",
+      "status": "published_verified",
+      "follow_up_check_from": "2027-01-02",
+      "follow_up": "Retain conditional times. Recheck before the January 2–3 weekend. Do not claim any specific parade ran without day-of confirmation. On the next material update, replace prospective opening language with the remaining weekend schedule.",
+      "follow_up_sources": [
+        "https://www.pittsburghzoo.org/event/penguins-on-parade/",
+        "https://www.pittsburghzoo.org/event/national-visit-the-zoo-day/"
+      ],
+      "indexing_preflight": {
+        "canonical_url": "https://www.thepittsburghwire.com/news/pittsburgh-zoo-penguins-on-parade-winter-2026-2027"
+      },
+      "staged_source_review": {
+        "date": "2026-12-10",
+        "visible_article_words": 2032,
+        "built_article_sha256": "f79c8553438837089567c8976eca430c7c1f9a7ddb7572c15b07f6f7ed78b795"
+      },
+      "desk_check": {
+        "date": "2026-12-27",
+        "observation": "Zoo lists Saturdays from Dec 12 to Feb 27 and Sundays through Feb 28 at 11:30 a.m. at upper Aquarium entrance, included with admission, subject to conditions. No dated Dec 27 cancellation or assurance of operation appeared in the examined parade listing. National Visit the Zoo Day separately lists an Education Center animal encounter at 11:30 a.m. Current article gives correct weekend details and encourages day-of checks.",
+        "action": "Retain existing reporting. No production change or search re-submission.",
+        "sources": [
+          "https://www.pittsburghzoo.org/event/penguins-on-parade/",
+          "https://www.pittsburghzoo.org/event/national-visit-the-zoo-day/"
+        ]
+      }
+    }
+  ],
+  "google_observation": {
+    "date": "2026-12-27",
+    "source": "Chrome Google Search Console, www property, Web report. Exact page at launch, Web history separately.",
+    "window": "2026-11-28 to 2026-12-25",
+    "baseline_window": "2026-10-30 to 2026-11-26",
+    "news": {
+      "clicks_displayed": "2.22K",
+      "impressions_displayed": "189K",
+      "ctr": "1.2%",
+      "average_position": 8.7,
+      "baseline_clicks": "2.17K",
+      "baseline_impressions": "172K",
+      "baseline_average_position": 8.7
+    },
+    "guides": {
+      "clicks": 30,
+      "impressions_displayed": "6.36K",
+      "average_position": 11.4,
+      "ctr": "0.5%",
+      "baseline_clicks": 5,
+      "baseline_impressions": "1.32K",
+      "baseline_average_position": 8.5
+    },
+    "note": "December 26 absent from the report. The observed date range includes one day before the first release. Site and section metrics cannot be attributed to the December 27 revisions."
+  },
+  "supplemental_public_results": [
+    {
+      "query": "free art galleries downtown Pittsburgh",
+      "first_page": false,
+      "observed_leaders": [
+        "Pittsburgh Cultural Trust",
+        "VisitPittsburgh",
+        "Yelp",
+        "August Wilson African American Cultural Center",
+        "Greater Pittsburgh Arts Council"
+      ]
+    },
+    {
+      "query": "Highmark Winter Glow Arts Landing Pittsburgh",
+      "first_page": false,
+      "observed_leaders": [
+        "Pittsburgh Cultural Trust",
+        "Pittsburgh Downtown Partnership",
+        "Facebook"
+      ]
+    }
+  ],
+  "reconciliation": {
+    "before": "173 URLs in historical direct receipt queue before applying article and service receipts.",
+    "after": "110 URLs lack a matching direct confirmation in the historical release ledgers after the four new service revisions and the documented receipts for earlier releases.",
+    "interpretation": "Missing evidence is a review task. The audit does not prove a rejected request or authorize duplicate submissions. Dec 18 original release had all 91 receipts.",
+    "method": "Use exact canonicals. Read date-scoped receipt rows, page releases, per-entry and nested verification. A later unsuccessful Brave attempt on a revision restores that URL to the queue. Original dated ledgers and as-of dates retained."
+  }
+}
