@@ -1,0 +1,574 @@
+{
+  "date": "2026-12-27",
+  "status": "published_verified",
+  "production_commit": "95117fa626f2557c3473ac1a4b77c1654d027560",
+  "quality_check": "One new article, five updates. Zero errors on 4921 HTML pages, 224480 internal links, 51445 structured URLs and 4353 sitemap addresses. Six public HTTP 200 body matches, crawl directives, rendered text, dates, discovery links and search confirmations. Rechecked two stale responses with a browser reload. Original publication dates retained on five. New URL queued for Search Console when quota renews.",
+  "entries": [
+    {
+      "section": "news",
+      "slug": "1070-banksville-avenue-rezoning-hearing-november-30-2026",
+      "url": "https://www.thepittsburghwire.com/news/1070-banksville-avenue-rezoning-hearing-november-30-2026",
+      "status": "update_verified",
+      "production_commit": "95117fa626f2557c3473ac1a4b77c1654d027560",
+      "content_review": "Verified December 8 roll call, signed map, December 14 effective date and ordinance 45. Read the September Planning slides, parcel history, permit directory and occupancy instructions. Retired speaker signups. Separate use case outcome not established.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/1070-banksville-avenue-rezoning-hearing-november-30-2026",
+        "verified_at": "2026-12-27T20:53:46.932814+00:00",
+        "http": 200,
+        "words": 2300,
+        "body_sha256": "ddffe2bc11f9e9f70fb859948683e20453f122ea0186b234aca58765e0f402f2",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-27"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_paragraph_words_chrome": 2328,
+        "horizontal_overflow_px": 0,
+        "missing_fragments": 0,
+        "news_sitemap_occurrences": 0,
+        "main_sitemap_occurrences": 1,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission.",
+        "refresh_review": "Initial Chrome response showed November copy. Reload showed signed action and original date with December 27 update before direct submission.",
+        "council_record": {
+          "checked": "2026-12-27",
+          "roll_call": "9-0",
+          "passed": "2026-12-08",
+          "effective": "2026-12-14",
+          "ordinance": 45
+        }
+      },
+      "follow_up_check_from": "2027-01-05",
+      "follow_up": "Check the separate conditional-use docket, occupancy and parking records and city map. Revisit only if a decision or site plan changes the answer.",
+      "follow_up_sources": [
+        "https://pittsburgh.legistar.com/LegislationDetail.aspx?GUID=15236DB2-3C94-446F-A3B3-832834B3B09C&ID=8291990",
+        "https://www.pittsburghpa.gov/files/assets/city/v/1/dcp/documents/notices-and-upcoming-meetings/city-council-public-notice-for-cb-2026-1011.pdf",
+        "https://www.pittsburghpa.gov/files/assets/city/v/1/dcp/documents/planning-commission/pc-sept-22-2026/dcp-mpzc-2026-00219_1070-banksville-zoning-change-2026-09-22.pdf",
+        "https://www.pittsburghpa.gov/Business-Development/City-Planning/Development-Review/FAQ",
+        "https://pittsburgh.legistar.com/ViewReport.ashx?Extra=WithText&GID=115&GUID=82BE3F09-E029-4842-BA97-184A27B79A6C&ID=8037740&M=R&N=Master&Title=Legislation+Details+%28With+Text%29",
+        "https://www.pittsburghpa.gov/Business-Development/City-Planning/Commissions-Boards",
+        "https://www.pittsburghpa.gov/Business-Development/Permits-Licenses-and-Inspections/OneStopPGH-Permit-Center/What-is-the-Status-of-My-Permit",
+        "https://www.pittsburghpa.gov/Business-Development/City-Planning/Development-Review/Apply-for-Zoning-Review",
+        "https://www.pittsburghpa.gov/Business-Development/Permits-Licenses-and-Inspections/References-Resources-and-Forms/Online-Occupancy-Search",
+        "https://www.pittsburghpa.gov/Business-Development/City-Planning/Public-Notices",
+        "https://pittsburgh.legistar.com/Calendar.aspx"
+      ],
+      "source_check": {
+        "date": "2026-12-27",
+        "summary": "Verified December 8 roll call, signed map, December 14 effective date and ordinance 45. Read the September Planning slides, parcel history, permit directory and occupancy instructions. Retired speaker signups. Separate use case outcome not established."
+      },
+      "search_console": {
+        "status": "indexed",
+        "checked_at": "2026-11-28 23:30:53 UTC"
+      }
+    },
+    {
+      "section": "news",
+      "slug": "pittsburgh-emergency-solutions-grant-shelter-rehousing-2026",
+      "url": "https://www.thepittsburghwire.com/news/pittsburgh-emergency-solutions-grant-shelter-rehousing-2026",
+      "status": "update_verified",
+      "production_commit": "95117fa626f2557c3473ac1a4b77c1654d027560",
+      "content_review": "Compared all seven lines in signed Resolution 756 with the primary draft FY 2025 CAPER on printed pages 78–79. Checked county intake on weekdays and 211 at other hours. Explained agreements, payments and referral limits with examples.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/pittsburgh-emergency-solutions-grant-shelter-rehousing-2026",
+        "verified_at": "2026-12-27T20:53:46.941622+00:00",
+        "http": 200,
+        "words": 2458,
+        "body_sha256": "4018bfc8a6a636bbd20fd0ba8c6884d912318d77d0777e231d2b6ebc0679f80d",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-27"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_paragraph_words_chrome": 2458,
+        "horizontal_overflow_px": 0,
+        "missing_fragments": 0,
+        "news_sitemap_occurrences": 0,
+        "main_sitemap_occurrences": 1,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission.",
+        "refresh_review": "Initial Chrome response showed November copy. Reload showed signed action and original date with December 27 update before direct submission.",
+        "council_record": {
+          "checked": "2026-12-27",
+          "roll_call": "9-0",
+          "passed": "2026-12-01",
+          "effective": "2026-12-03",
+          "resolution": 756,
+          "authorization": 1160109,
+          "lines": [
+            249000,
+            187000,
+            102000,
+            77000,
+            70000,
+            70000,
+            405109
+          ],
+          "earlier_draft_caper_lines": [
+            252000,
+            190000,
+            105000,
+            80000,
+            140000,
+            410534
+          ]
+        }
+      },
+      "follow_up_check_from": "2027-01-05",
+      "follow_up": "Check executed grants, public contract records, referral instructions and the final 2025 CAPER. Recheck for changes in access separately from appropriations.",
+      "follow_up_sources": [
+        "https://pittsburgh.legistar.com/LegislationDetail.aspx?GUID=E0DD0201-D4B4-4FD4-9893-32E5A6642792&ID=8321567&FullText=1",
+        "https://connect.alleghenycounty.us/housing-shelter/shelters/",
+        "https://www.auberle.org/housing",
+        "https://www.pittsburghpa.gov/City-Government/Finance-Budget/Management-Budget/Community-Development/Emergency-Solutions-Grants-ESG-Program",
+        "https://www.alleghenycounty.us/Services/Human-Services-DHS/Contact-DHS/Allegheny-Link",
+        "https://pittsburgh.legistar.com/LegislationDetail.aspx?GUID=E0DD0201-D4B4-4FD4-9893-32E5A6642792&ID=8321567",
+        "https://openbook.pittsburghpa.gov/SearchContracts.aspx",
+        "https://www.pittsburghpa.gov/City-Government/Legal-Services/Department-of-Law/Right-to-Know",
+        "https://www.pittsburghpa.gov/files/assets/city/v/1/omb/documents/public-participation/fy-2025-caper-draft-for-display-reduced.pdf",
+        "https://connect.alleghenycounty.us/housing-shelter/"
+      ],
+      "source_check": {
+        "date": "2026-12-27",
+        "summary": "Compared all seven lines in signed Resolution 756 with the primary draft FY 2025 CAPER on printed pages 78–79. Checked county intake on weekdays and 211 at other hours. Explained agreements, payments and referral limits with examples."
+      },
+      "search_console": {
+        "previous_observation": {
+          "status": "unknown to Google",
+          "next_check": "2026-12-02",
+          "public_query": "Pittsburgh Emergency Solutions Grant 2026 shelters rapid rehousing",
+          "measurement": "Check canonical indexing and exact-URL Web clicks and impressions directly in Search Console. Record visible competing domains and Wire placement for the same desktop Google query, using a consistent location and personalization setting. Repeat after 28 days for a like-for-like comparison.",
+          "checked_at": "2026-11-29T01:49:53.584Z",
+          "referring_sitemaps_detected": false
+        },
+        "status": "indexed",
+        "inspection_result": "URL is on Google. Page is indexed.",
+        "checked_at": "2026-12-27",
+        "source": "Google Search Console URL Inspection in Chrome, www URL-prefix property. Exact inspected URL verified before reading page indexing.",
+        "next_check": "2027-01-10"
+      }
+    },
+    {
+      "section": "news",
+      "slug": "allegheny-county-winter-shelter-pittsburgh-2026-2027",
+      "url": "https://www.thepittsburghwire.com/news/allegheny-county-winter-shelter-pittsburgh-2026-2027",
+      "status": "update_verified",
+      "production_commit": "95117fa626f2557c3473ac1a4b77c1654d027560",
+      "content_review": "Verified day and overnight options at Second Avenue, the seasonal location, family intake, evening transportation, provider contact details and holiday changes. Explicitly identified timetable uncertainty.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/allegheny-county-winter-shelter-pittsburgh-2026-2027",
+        "verified_at": "2026-12-27T20:53:46.948938+00:00",
+        "http": 200,
+        "words": 2411,
+        "body_sha256": "9625fb39918e64d55b17fd23fb5ece118caa921681ed65ef2b59e55b0b9ddf85",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-27"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_paragraph_words_chrome": 2420,
+        "horizontal_overflow_px": 0,
+        "missing_fragments": 0,
+        "news_sitemap_occurrences": 0,
+        "main_sitemap_occurrences": 1,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission."
+      },
+      "follow_up_check_from": "2026-12-28",
+      "follow_up": "Check the county emergency plan, evening ride details, overflow notices and holiday hours daily. Recheck January 2 for expired schedules.",
+      "follow_up_sources": [
+        "https://www.alleghenycounty.us/Government/Police-and-Emergency-Services/911-Communications",
+        "https://connect.alleghenycounty.us/housing-shelter/shelters/",
+        "https://connect.alleghenycounty.us/get-help-now/",
+        "https://www.pa211.org/help-contacting-pa211/",
+        "https://www.alleghenycounty.us/Services/Human-Services-DHS/Contact-DHS/Allegheny-Link",
+        "https://secondavenuecommons.org/engagement-center/",
+        "https://secondavenuecommons.org/shelter/",
+        "https://www.pittsburghmercy.org/homeless-services/second-avenue-commons/",
+        "https://www.alleghenycounty.us/News-Articles/Allegheny-County-Press-Releases/November-2026/11-2-26-Winter-Shelter-Plan",
+        "https://connect.alleghenycounty.us/housing-shelter/",
+        "https://connect.alleghenycounty.us/wp-content/uploads/2026/01/Allegheny-County-CoC-Drop-In-and-Engagement-Centers.pdf",
+        "https://www.pittsburghpa.gov/",
+        "https://content.govdelivery.com/bulletins/gd/PAPITT-437563e?wgt_ref=PAPITT_WIDGET_4",
+        "https://www.auberle.org/412-youth-zone",
+        "https://department.va.gov/homeless/nationalcallcenter/",
+        "https://wcspittsburgh.org/healing-support/services-for-survivors/hotline-services/",
+        "https://www.rideprt.org/"
+      ],
+      "source_check": {
+        "date": "2026-12-27",
+        "summary": "Verified day and overnight options at Second Avenue, the seasonal location, family intake, evening transportation, provider contact details and holiday changes. Explicitly identified timetable uncertainty."
+      }
+    },
+    {
+      "section": "news",
+      "slug": "wabash-tunnel-closure-proposal-prt-board-october-23-2026",
+      "url": "https://www.thepittsburghwire.com/news/wabash-tunnel-closure-proposal-prt-board-october-23-2026",
+      "status": "update_verified",
+      "production_commit": "95117fa626f2557c3473ac1a4b77c1654d027560",
+      "content_review": "Compared final PRT closure, park and ride listing with parking operator, routes 39, 40, 43 and holiday rail times. Withheld unverified lot price. First Avenue and Station Square examples separate rail and parking.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/wabash-tunnel-closure-proposal-prt-board-october-23-2026",
+        "verified_at": "2026-12-27T20:53:46.955353+00:00",
+        "http": 200,
+        "words": 2597,
+        "body_sha256": "c6f869bae0e8e73b23fc33388da21d020a2598f71b87a99a1d2361452dc879da",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-27"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_paragraph_words_chrome": 2597,
+        "horizontal_overflow_px": 0,
+        "missing_fragments": 0,
+        "news_sitemap_occurrences": 0,
+        "main_sitemap_occurrences": 1,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission."
+      },
+      "follow_up_check_from": "2026-12-30",
+      "follow_up": "Check the West Carson lot address and tariff, any detours and PRT service. Retire January 1 timetables on January 2.",
+      "follow_up_sources": [
+        "https://www.rideprt.org/newsroom/news-releases/wabash-tunnel-to-permanently-close-dec.-1--pittsburgh-regional-transit",
+        "https://www.otmapgh.org/news/traffic/wabash-tunnel-officially-closed-traffic-pittsburgh-regional-transit-citing-condition-sa",
+        "https://www.511pa.com/",
+        "https://www.rideprt.org/Services/park-and-ride",
+        "https://www.ppgpublicparking.com/locations/station-square/227-west-carson-st/",
+        "https://www.ppgpublicparking.com/",
+        "https://www.rideprt.org/globalassets/active-schedules/40.pdf",
+        "https://www.rideprt.org/",
+        "https://www.rideprt.org/Services/accessibility-services/accessible-features/",
+        "https://www.rideprt.org/services/riding-the-t/",
+        "https://rideprt.org/fares-and-passes/fare-information/",
+        "https://www.pittsburghparking.com/Facilities/First-Avenue-Garage-and-Station",
+        "https://rideprt.org/newsroom/news-releases/holiday-service-information--pittsburgh-regional-transit/",
+        "https://www.rideprt.org/globalassets/active-schedules/rail/2026-holiday-schedule/red_silver-holiday-eff-10.18.26-thxxmasnyd.pdf",
+        "https://www.rideprt.org/Detours",
+        "https://www.rideprt.org/newsroom/news-releases/pittsburgh-regional-transit-plans-to-permanently-close-wabash-tunnel--pittsburgh-regional-transit/"
+      ],
+      "source_check": {
+        "date": "2026-12-27",
+        "summary": "Compared final PRT closure, park and ride listing with parking operator, routes 39, 40, 43 and holiday rail times. Withheld unverified lot price. First Avenue and Station Square examples separate rail and parking."
+      }
+    },
+    {
+      "section": "news",
+      "slug": "penn-hills-2027-budget-hearings-property-tax-november-december-2026",
+      "url": "https://www.thepittsburghwire.com/news/penn-hills-2027-budget-hearings-property-tax-november-december-2026",
+      "status": "update_verified",
+      "production_commit": "95117fa626f2557c3473ac1a4b77c1654d027560",
+      "content_review": "Compared council packet with December reporting and adjusted municipal budget. Distinguished a proposed levy from the adopted rate. Showed dwelling counts, refuse discounts, installment dates and funding shifts. Attributed vote pending minutes.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/penn-hills-2027-budget-hearings-property-tax-november-december-2026",
+        "verified_at": "2026-12-27T20:53:46.961189+00:00",
+        "http": 200,
+        "words": 2425,
+        "body_sha256": "8f3ddd6a0fc8da686ed1acc288750f6c69f1fbfaea9e818f4965c05106c5083b",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-27"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_paragraph_words_chrome": 2425,
+        "horizontal_overflow_px": 0,
+        "missing_fragments": 0,
+        "news_sitemap_occurrences": 0,
+        "main_sitemap_occurrences": 1,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission."
+      },
+      "follow_up_check_from": "2026-12-28",
+      "follow_up": "Check year-end amendments after 3 p.m., adopted 2027 ordinances and application dates January 4. Recheck the fee notice ahead of June 1.",
+      "follow_up_sources": [
+        "https://hoodline.com/2026/12/penn-hills-council-approves-350-trash-fee-closing-6-1m-budget-gap/",
+        "https://pennhillspa.gov/wp-content/uploads/2026/12/December-21-2026-Council-Meeting-Agenda-Materials.pdf#page=119",
+        "https://pennhillspa.gov/wp-content/uploads/2022/10/ADJUSTED-PROPOSED-BUDGET-2027.pdf#page=14",
+        "https://pennhillspa.gov/wp-content/uploads/2022/10/ADJUSTED-PROPOSED-BUDGET-2027.pdf#page=19",
+        "https://pennhillspa.gov/wp-content/uploads/2026/12/December-21-2026-Council-Meeting-Agenda-Materials.pdf#page=122",
+        "https://pennhillspa.gov/wp-content/uploads/2026/12/December-21-2026-Council-Meeting-Agenda-Materials.pdf#page=123",
+        "https://pennhillspa.gov/contact-penn-hills/",
+        "https://pennhillspa.gov/wp-content/uploads/2026/02/Municipality-of-Penn-Hills-2026-Budget.pdf#page=1",
+        "https://pennhillspa.gov/taxes/",
+        "https://pennhillspa.gov/wp-content/uploads/2026/12/2027-BUDGET-PRESENTATION-HEARING.pdf#page=18",
+        "https://pennhillspa.gov/wp-content/uploads/2026/12/December-21-2026-Council-Meeting-Agenda-Materials.pdf#page=124",
+        "https://pennhillspa.gov/wp-content/uploads/2022/10/ADJUSTED-PROPOSED-BUDGET-2027.pdf#page=61",
+        "https://pennhillspa.gov/wp-content/uploads/2022/10/ADJUSTED-PROPOSED-BUDGET-2027.pdf#page=60",
+        "https://pennhillspa.gov/trash-collection/",
+        "https://pennhillspa.gov/public-works/",
+        "https://pennhillspa.gov/december-28th-2026-council-meeting/",
+        "https://pennhillspa.gov/wp-content/uploads/2022/10/12-28-26-Council-Meeting-Agenda-Materials.pdf#page=1",
+        "https://pennhillspa.gov/finance/",
+        "https://pennhillspa.gov/agendas-minutes/",
+        "https://pennhillspa.gov/",
+        "https://pennhillspa.gov/right-to-know/"
+      ],
+      "source_check": {
+        "date": "2026-12-27",
+        "summary": "Compared council packet with December reporting and adjusted municipal budget. Distinguished a proposed levy from the adopted rate. Showed dwelling counts, refuse discounts, installment dates and funding shifts. Attributed vote pending minutes."
+      }
+    },
+    {
+      "section": "news",
+      "slug": "national-aviary-duck-days-pittsburgh-january-2027",
+      "url": "https://www.thepittsburghwire.com/news/national-aviary-duck-days-pittsburgh-january-2027",
+      "status": "published_verified",
+      "production_commit": "95117fa626f2557c3473ac1a4b77c1654d027560",
+      "content_review": "Cross-checked the inaugural Duck Days schedule and inflatable Steel City Duck Derby guest with the seasonal calendar. Compared class eligibility and bundled admission using four January dates, calculated Pennsylvania Access, weekday and standard rates, and verified RAD requirements, parking, accessibility and indoor waterfowl observation sources. Hourly program and date-specific pass inventory were unpublished or unconfirmed.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/national-aviary-duck-days-pittsburgh-january-2027",
+        "verified_at": "2026-12-27T20:53:46.966466+00:00",
+        "http": 200,
+        "words": 2654,
+        "body_sha256": "b5df573f143a056785688467326a6352f4a8440af655e468e429ea63231f6d61",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-27"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_paragraph_words_chrome": 2654,
+        "horizontal_overflow_px": 0,
+        "missing_fragments": 0,
+        "news_sitemap_occurrences": 1,
+        "main_sitemap_occurrences": 1,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission."
+      },
+      "follow_up_check_from": "2027-01-04",
+      "follow_up": "Look for the posted schedule, photo hours and admission updates on January 4. Check before the January 14 adult class, move it into the past January 15, refresh the January 20 toddler session and retire its signup on January 21. Verify weekend schedule January 22 and retire January 25.",
+      "follow_up_sources": [
+        "https://www.aviary.org/sitewrench-calendar/events/?swwpc_calendar_id=103017&swwpc_event_date=2027-01-23&swwpc_event_id=6664226",
+        "https://www.aviary.org/sitewrench-calendar/events/?swwpc_calendar_id=103017&swwpc_event_id=6664225",
+        "https://www.aviary.org/sitewrench-calendar/events/?swwpc_calendar_id=103017&swwpc_event_id=6664228",
+        "https://www.aviary.org/national-aviary-events/seasonal-events-at-the-national-aviary/",
+        "https://www.duckrace.com/pittsburgh/rules",
+        "https://www.aviary.org/visit/hours-admissions/",
+        "https://www.aviary.org/visit/guest-policies-faqs/",
+        "https://radpass.org/",
+        "https://www.aviary.org/rad-asset/",
+        "https://www.aviary.org/visit/memberships/membership-faqs/",
+        "https://www.pa.gov/agencies/pgc/wildlife/discover-pa-wildlife/puddle-duck",
+        "https://www.aviary.org/bird_order/pelicans-and-waterfowl/",
+        "https://www.pa.gov/agencies/pgc/wildlife/discover-pa-wildlife/mallard-ducks",
+        "https://www.aviary.org/birds-habitats/habitats/wetlands/",
+        "https://www.pittsburghpa.gov/Recreation-Events/CitiParks/Our-Parks/Allegheny-Commons-Park",
+        "https://www.aviary.org/visit/directions-parking/",
+        "https://rideprt.org/fares-and-passes/fare-information/",
+        "https://www.aviary.org/visit/accessibility/",
+        "https://www.aviary.org/visit/accessibility/sensory-guide/",
+        "https://www.aviary.org/visit/accessibility/sensory-friendly-time/"
+      ],
+      "source_check": {
+        "date": "2026-12-27",
+        "summary": "Cross-checked the inaugural Duck Days schedule and inflatable Steel City Duck Derby guest with the seasonal calendar. Compared class eligibility and bundled admission using four January dates, calculated Pennsylvania Access, weekday and standard rates, and verified RAD requirements, parking, accessibility and indoor waterfowl observation sources. Hourly program and date-specific pass inventory were unpublished or unconfirmed."
+      },
+      "search_console": {
+        "source": "Google Search Console in Chrome for the www property",
+        "status": "inspection pending",
+        "inspection_result": "Property quota reached before this release.",
+        "next_check": "2026-12-28",
+        "next_request_check": "2026-12-28",
+        "request_result": "No repeat requests after the property limit."
+      }
+    }
+  ],
+  "preflight": {
+    "repeatable_search_benchmarks": {
+      "measurement": "Exact queries in Chrome with pws=0, visible Web headings, IP location and URL versus leading sources. Observe rank independently from submissions. Use direct GSC for clicks and impressions.",
+      "entries": [
+        {
+          "section": "news",
+          "slug": "1070-banksville-avenue-rezoning-hearing-november-30-2026",
+          "query": "1070 Banksville Avenue rezoning November 30 2026",
+          "baseline": {
+            "checked_at": "2026-12-27",
+            "footer_location": "Zelienople, Pennsylvania",
+            "source": "Chrome Google Web pws=0, results not personalized. Position among visible linked web headings. Release-day result may reflect an earlier version.",
+            "wire_article_on_first_page": true,
+            "wire_web_result_position": 2,
+            "leading_relevant_sites": [
+              "pittsburghpa.gov",
+              "thepittsburghwire.com",
+              "zonewire.co",
+              "mytownview.com"
+            ],
+            "previous_observation": {
+              "date": "2026-12-26",
+              "same_query": true,
+              "outcome": "First page behind the city. December 27 again behind the city. Earlier version can remain in snippets."
+            }
+          },
+          "next_check": "2027-01-03",
+          "capture": "Check unchanged query and exact article on Google Web in Chrome, record footer, normal result position, competing outlets and GSC URL metrics separately."
+        },
+        {
+          "section": "news",
+          "slug": "pittsburgh-emergency-solutions-grant-shelter-rehousing-2026",
+          "query": "Pittsburgh emergency solutions grant 2026 rehousing $1.16 million",
+          "baseline": {
+            "checked_at": "2026-12-27",
+            "footer_location": "Zelienople, Pennsylvania",
+            "source": "Chrome Google Web pws=0, results not personalized. Position among visible linked web headings. Release-day result may reflect an earlier version.",
+            "wire_article_on_first_page": true,
+            "wire_web_result_position": 1,
+            "leading_relevant_sites": [
+              "thepittsburghwire.com",
+              "cityhallradar.com",
+              "pittsburghpa.gov",
+              "grantedai.com"
+            ]
+          },
+          "next_check": "2027-01-03",
+          "capture": "Check unchanged query and exact article on Google Web in Chrome, record footer, normal result position, competing outlets and GSC URL metrics separately."
+        },
+        {
+          "section": "news",
+          "slug": "allegheny-county-winter-shelter-pittsburgh-2026-2027",
+          "query": "Allegheny County winter shelter hours Pittsburgh 2026 2027",
+          "baseline": {
+            "checked_at": "2026-12-27",
+            "footer_location": "Zelienople, Pennsylvania",
+            "source": "Chrome Google Web pws=0, results not personalized. Position among visible linked web headings. Release-day result may reflect an earlier version.",
+            "wire_article_on_first_page": true,
+            "wire_web_result_position": 3,
+            "leading_relevant_sites": [
+              "alleghenycounty.us",
+              "content.govdelivery.com",
+              "thepittsburghwire.com",
+              "eces.net"
+            ]
+          },
+          "next_check": "2027-01-03",
+          "capture": "Check unchanged query and exact article on Google Web in Chrome, record footer, normal result position, competing outlets and GSC URL metrics separately."
+        },
+        {
+          "section": "news",
+          "slug": "wabash-tunnel-closure-proposal-prt-board-october-23-2026",
+          "query": "Wabash Tunnel Pittsburgh park and ride after closure December 2026",
+          "baseline": {
+            "checked_at": "2026-12-27",
+            "footer_location": "Zelienople, Pennsylvania",
+            "source": "Chrome Google Web pws=0, results not personalized. Position among visible linked web headings. Release-day result may reflect an earlier version.",
+            "wire_article_on_first_page": true,
+            "wire_web_result_position": 6,
+            "leading_relevant_sites": [
+              "rideprt.org",
+              "wesa.fm",
+              "pennlive.com",
+              "Instagram"
+            ]
+          },
+          "next_check": "2027-01-03",
+          "capture": "Check unchanged query and exact article on Google Web in Chrome, record footer, normal result position, competing outlets and GSC URL metrics separately."
+        },
+        {
+          "section": "news",
+          "slug": "penn-hills-2027-budget-hearings-property-tax-november-december-2026",
+          "query": "Penn Hills 2027 trash fee Pittsburgh $350 payment dates",
+          "baseline": {
+            "checked_at": "2026-12-27",
+            "footer_location": "Zelienople, Pennsylvania",
+            "source": "Chrome Google Web pws=0, results not personalized. Position among visible linked web headings. Release-day result may reflect an earlier version.",
+            "wire_article_on_first_page": false,
+            "wire_web_result_position": null,
+            "leading_relevant_sites": [
+              "triblive.com",
+              "hoodline.com",
+              "Facebook",
+              "citizenportal.ai"
+            ]
+          },
+          "next_check": "2027-01-03",
+          "capture": "Check unchanged query and exact article on Google Web in Chrome, record footer, normal result position, competing outlets and GSC URL metrics separately."
+        },
+        {
+          "section": "news",
+          "slug": "national-aviary-duck-days-pittsburgh-january-2027",
+          "query": "National Aviary Pittsburgh Duck Days January 2027 prices",
+          "baseline": {
+            "checked_at": "2026-12-27",
+            "footer_location": "Zelienople, Pennsylvania",
+            "source": "Chrome Google Web pws=0, results not personalized. Position among visible linked web headings. Release-day result may reflect an earlier version.",
+            "wire_article_on_first_page": false,
+            "wire_web_result_position": null,
+            "leading_relevant_sites": [
+              "evntally.com",
+              "aviary.org",
+              "allevents.in"
+            ]
+          },
+          "next_check": "2027-01-03",
+          "capture": "Check unchanged query and exact article on Google Web in Chrome, record footer, normal result position, competing outlets and GSC URL metrics separately."
+        }
+      ]
+    }
+  },
+  "search_submission_receipts": {
+    "date": "2026-12-27",
+    "indexnow": {
+      "http_status": 200,
+      "canonical_urls": [
+        "https://www.thepittsburghwire.com/news/1070-banksville-avenue-rezoning-hearing-november-30-2026",
+        "https://www.thepittsburghwire.com/news/pittsburgh-emergency-solutions-grant-shelter-rehousing-2026",
+        "https://www.thepittsburghwire.com/news/allegheny-county-winter-shelter-pittsburgh-2026-2027",
+        "https://www.thepittsburghwire.com/news/wabash-tunnel-closure-proposal-prt-board-october-23-2026",
+        "https://www.thepittsburghwire.com/news/penn-hills-2027-budget-hearings-property-tax-november-december-2026",
+        "https://www.thepittsburghwire.com/news/national-aviary-duck-days-pittsburgh-january-2027"
+      ],
+      "receipts": [
+        {
+          "urls": [
+            "https://www.thepittsburghwire.com/news/1070-banksville-avenue-rezoning-hearing-november-30-2026",
+            "https://www.thepittsburghwire.com/news/pittsburgh-emergency-solutions-grant-shelter-rehousing-2026",
+            "https://www.thepittsburghwire.com/news/allegheny-county-winter-shelter-pittsburgh-2026-2027",
+            "https://www.thepittsburghwire.com/news/wabash-tunnel-closure-proposal-prt-board-october-23-2026",
+            "https://www.thepittsburghwire.com/news/penn-hills-2027-budget-hearings-property-tax-november-december-2026",
+            "https://www.thepittsburghwire.com/news/national-aviary-duck-days-pittsburgh-january-2027"
+          ],
+          "submitted": "2026-12-27T20:53:47.726335+00:00",
+          "key_checked": true,
+          "http": 200,
+          "response": ""
+        }
+      ]
+    },
+    "brave": {
+      "directly_accepted_urls": [
+        "https://www.thepittsburghwire.com/news/1070-banksville-avenue-rezoning-hearing-november-30-2026",
+        "https://www.thepittsburghwire.com/news/pittsburgh-emergency-solutions-grant-shelter-rehousing-2026",
+        "https://www.thepittsburghwire.com/news/allegheny-county-winter-shelter-pittsburgh-2026-2027",
+        "https://www.thepittsburghwire.com/news/wabash-tunnel-closure-proposal-prt-board-october-23-2026",
+        "https://www.thepittsburghwire.com/news/penn-hills-2027-budget-hearings-property-tax-november-december-2026",
+        "https://www.thepittsburghwire.com/news/national-aviary-duck-days-pittsburgh-january-2027"
+      ],
+      "confirmation": "Success. Thank you for your submission."
+    },
+    "follow_up_batches": [
+      {
+        "date": "2026-12-27",
+        "urls": [
+          "https://www.thepittsburghwire.com/news/1070-banksville-avenue-rezoning-hearing-november-30-2026",
+          "https://www.thepittsburghwire.com/news/pittsburgh-emergency-solutions-grant-shelter-rehousing-2026",
+          "https://www.thepittsburghwire.com/news/allegheny-county-winter-shelter-pittsburgh-2026-2027",
+          "https://www.thepittsburghwire.com/news/wabash-tunnel-closure-proposal-prt-board-october-23-2026",
+          "https://www.thepittsburghwire.com/news/penn-hills-2027-budget-hearings-property-tax-november-december-2026",
+          "https://www.thepittsburghwire.com/news/national-aviary-duck-days-pittsburgh-january-2027"
+        ],
+        "indexnow_http_status": 200,
+        "brave_direct_confirmed": true
+      }
+    ]
+  },
+  "direct_brave_remaining": 0
+}
