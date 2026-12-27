@@ -1,0 +1,833 @@
+{
+  "date": "2026-12-27",
+  "status": "published_verified",
+  "production_commit": "9323bc6ae595c6e5d08b823d196a1081c39a12e7",
+  "production_commits": [
+    "6611d640cd1d9159889be1466088e83449bbff03",
+    "cb69502777b5785886b85ab9a17a84106a6a3c91",
+    "9323bc6ae595c6e5d08b823d196a1081c39a12e7"
+  ],
+  "quality_check": "4913 HTML pages, 224087 local links, 51429 structured data addresses, 4345 sitemap URLs. Zero build errors. Rendered revisions checked for visible paragraphs, layout, dates, page discovery and canonical URL. Rechecked skating and Market Square after removal of obsolete coverage notices. Original publication dates retained. Submission receipts document transport only.",
+  "entries": [
+    {
+      "section": "news",
+      "slug": "allegheny-library-community-support-december-2026",
+      "url": "https://www.thepittsburghwire.com/news/allegheny-library-community-support-december-2026",
+      "status": "update_verified",
+      "production_commit": "9323bc6ae595c6e5d08b823d196a1081c39a12e7",
+      "content_review": "Checked branch numbers and expired specialist schedule against ACLA. New Year’s closure and 5 p.m. early closing verified separately for city branches. Added four neighborhood contacts and immediate county referral routes.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/allegheny-library-community-support-december-2026",
+        "verified_at": "2026-12-27T19:03:56.970704+00:00",
+        "http": 200,
+        "words": 2141,
+        "body_sha256": "86aae37de2f3108b9b4d8ef3c17c415dbeed004e78fc1f98ce5fb43bd289f434",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-27"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_paragraph_words_chrome": 2141,
+        "horizontal_overflow_px": 0,
+        "missing_fragments": 0,
+        "news_sitemap_occurrences": 0,
+        "main_sitemap_occurrences": 1,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission.",
+        "canonical_url": "https://www.thepittsburghwire.com/news/allegheny-library-community-support-december-2026",
+        "indexnow_http_status": 200
+      },
+      "follow_up_check_from": "2026-12-30",
+      "follow_up": "Check the new year rotation, holiday support and phone or video availability with ACLA.",
+      "follow_up_sources": [
+        "https://aclalibraries.org/what-we-do/community-support-services/",
+        "https://aclalibraries.org/discover-your-library/find-a-library/",
+        "https://www.carnegielibrary.org/about/holiday-closure-schedule/",
+        "https://coopersiegelcommunitylibrary.org/location/sharpsburg/",
+        "https://www.alleghenycounty.us/Services/Human-Services-DHS/Find-Help",
+        "https://www.alleghenycounty.us/Services/Human-Services-DHS/Contact-DHS/Allegheny-Link",
+        "https://connect.alleghenycounty.us/",
+        "https://www.rideprt.org/Detours"
+      ],
+      "follow_up_completed_on": "2026-12-27",
+      "source_check": {
+        "date": "2026-12-27",
+        "summary": "Checked branch numbers and expired specialist schedule against ACLA. New Year’s closure and 5 p.m. early closing verified separately for city branches. Added four neighborhood contacts and immediate county referral routes."
+      },
+      "search_console": {
+        "status": "indexed",
+        "checked_at": "2026-12-27",
+        "source": "Google Search Console URL Inspection on www in Chrome",
+        "inspection_result": "URL is on Google. Page is indexed.",
+        "next_check": "2027-01-10",
+        "scope": "URL-level result. Crawl of the latest revision unconfirmed."
+      }
+    },
+    {
+      "section": "news",
+      "slug": "breakthrough-pittsburgh-student-application-deadline-2026",
+      "url": "https://www.thepittsburghwire.com/news/breakthrough-pittsburgh-student-application-deadline-2026",
+      "status": "update_verified",
+      "production_commit": "9323bc6ae595c6e5d08b823d196a1081c39a12e7",
+      "content_review": "Read the current Breakthrough application, school break and two-hour save notice. Added holiday submission sequence for students, adult contact fields, optional photo and one-minute confirmation.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/breakthrough-pittsburgh-student-application-deadline-2026",
+        "verified_at": "2026-12-27T19:03:56.979168+00:00",
+        "http": 200,
+        "words": 2250,
+        "body_sha256": "abff239722e72c1ea9a054a7a3752518128ea26d1011c2b369d033e7d5c98da7",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-27"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_paragraph_words_chrome": 2250,
+        "horizontal_overflow_px": 0,
+        "missing_fragments": 0,
+        "news_sitemap_occurrences": 0,
+        "main_sitemap_occurrences": 1,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission.",
+        "canonical_url": "https://www.thepittsburghwire.com/news/breakthrough-pittsburgh-student-application-deadline-2026",
+        "indexnow_http_status": 200
+      },
+      "follow_up_check_from": "2026-12-30",
+      "follow_up": "Check for cutoff time, save option and any teacher extension. Revisit January 1, January 30 and February 5.",
+      "follow_up_sources": [
+        "https://breakthrough.tfaforms.net/306990",
+        "https://www.breakthroughpittsburgh.org/about-us/",
+        "https://www.breakthroughpittsburgh.org/our-community/"
+      ],
+      "follow_up_completed_on": "2026-12-27",
+      "source_check": {
+        "date": "2026-12-27",
+        "summary": "Read the current Breakthrough application, school break and two-hour save notice. Added holiday submission sequence for students, adult contact fields, optional photo and one-minute confirmation."
+      },
+      "search_console": {
+        "previous_observation": {
+          "status": "inspection pending",
+          "next_check": "2026-12-03",
+          "public_query": "Breakthrough Pittsburgh application 2027 December 31"
+        },
+        "status": "indexed",
+        "inspection_result": "URL is on Google. Page is indexed.",
+        "checked_at": "2026-12-27",
+        "source": "Google Search Console URL Inspection in Chrome, www URL-prefix property. Exact inspected URL verified before reading page indexing.",
+        "next_check": "2027-01-10"
+      }
+    },
+    {
+      "section": "news",
+      "slug": "carnegie-station-prt-public-meeting-december-1-2026",
+      "url": "https://www.thepittsburghwire.com/news/carnegie-station-prt-public-meeting-december-1-2026",
+      "status": "update_verified",
+      "production_commit": "9323bc6ae595c6e5d08b823d196a1081c39a12e7",
+      "content_review": "PRT project page lists the December slides and recording and still displays a question field. Replaced registration advice and separated current service from future access changes.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/carnegie-station-prt-public-meeting-december-1-2026",
+        "verified_at": "2026-12-27T19:03:56.985662+00:00",
+        "http": 200,
+        "words": 2184,
+        "body_sha256": "8d6ce8c849b2a9e0443e6a15f5047fe8fa52c247858961ff700f9c4ac110670e",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-27"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_paragraph_words_chrome": 2184,
+        "horizontal_overflow_px": 0,
+        "missing_fragments": 0,
+        "news_sitemap_occurrences": 0,
+        "main_sitemap_occurrences": 1,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission.",
+        "canonical_url": "https://www.thepittsburghwire.com/news/carnegie-station-prt-public-meeting-december-1-2026",
+        "indexnow_http_status": 200
+      },
+      "follow_up_check_from": "2027-01-15",
+      "follow_up": "Look for revised drawings, signed stop notices and any further design or parking information.",
+      "follow_up_sources": [
+        "https://engage.rideprt.org/download_file/2242/2374",
+        "https://engage.rideprt.org/carnegie",
+        "https://www.youtube.com/watch?v=tMyOl1iyKPs",
+        "https://rideprt.org/newsroom/news-releases/carnegie-station-improvements-public-meeting/",
+        "https://www.rideprt.org/Services/park-and-ride",
+        "https://www.rideprt.org/globalassets/active-schedules/g2.pdf",
+        "https://www.rideprt.org/detours/",
+        "https://archive.rideprt.org/inside-Pittsburgh-Regional-Transit/Accessible-Services-and-Features/access-paratransit/",
+        "https://www.spcregion.org/wp-content/uploads/2023/05/SW-Regional-RTMC-ROP-2023-Update-FINAL-Approved.pdf"
+      ],
+      "follow_up_completed_on": "2026-12-27",
+      "source_check": {
+        "date": "2026-12-27",
+        "summary": "PRT project page lists the December slides and recording and still displays a question field. Replaced registration advice and separated current service from future access changes."
+      },
+      "search_console": {
+        "status": "indexed",
+        "checked_at": "2026-12-27",
+        "source": "Google Search Console URL Inspection on www in Chrome",
+        "inspection_result": "URL is on Google. Page is indexed.",
+        "next_check": "2027-01-10",
+        "scope": "URL-level result. Crawl of the latest revision unconfirmed."
+      }
+    },
+    {
+      "section": "news",
+      "slug": "homewood-entrepreneur-fridays-free-small-business-consulting",
+      "url": "https://www.thepittsburghwire.com/news/homewood-entrepreneur-fridays-free-small-business-consulting",
+      "status": "update_verified",
+      "production_commit": "9323bc6ae595c6e5d08b823d196a1081c39a12e7",
+      "content_review": "Pitt’s appointment link showed an invalid URL notice in Chrome. Verified the center line, email and separate SBDC counseling route. Explained which provider to ask for and avoided assumptions about January slots.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/homewood-entrepreneur-fridays-free-small-business-consulting",
+        "verified_at": "2026-12-27T19:03:56.991351+00:00",
+        "http": 200,
+        "words": 2099,
+        "body_sha256": "cb4bf06c87a038557447fe9ce3c460a923689860656183d175b0192f8e173017",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-27"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_paragraph_words_chrome": 2099,
+        "horizontal_overflow_px": 0,
+        "missing_fragments": 0,
+        "news_sitemap_occurrences": 0,
+        "main_sitemap_occurrences": 1,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission.",
+        "canonical_url": "https://www.thepittsburghwire.com/news/homewood-entrepreneur-fridays-free-small-business-consulting",
+        "indexnow_http_status": 200
+      },
+      "follow_up_check_from": "2026-12-30",
+      "follow_up": "Retest scheduling through the Pitt Homewood program. Check 2027 appointments and center contact.",
+      "follow_up_sources": [
+        "https://www.cec.pitt.edu/homewood/programs/sbdc-entrepreneur-fridays",
+        "https://calendar.pitt.edu/event/copy-of-entrepreneur-fridays-at-the-cec-in-homewood",
+        "https://rideprt.org/Services/view-all-schedules/",
+        "https://www.entrepreneur.pitt.edu/centers/small-business-development-center-sbdc/faqs/",
+        "https://www.entrepreneur.pitt.edu/centers/small-business-development-center-sbdc/what-we-do/"
+      ],
+      "follow_up_completed_on": "2026-12-27",
+      "source_check": {
+        "date": "2026-12-27",
+        "summary": "Pitt’s appointment link showed an invalid URL notice in Chrome. Verified the center line, email and separate SBDC counseling route. Explained which provider to ask for and avoided assumptions about January slots."
+      },
+      "search_console": {
+        "previous_observation": {
+          "status": "inspection pending",
+          "next_check": "2026-12-03",
+          "public_query": "Homewood Entrepreneur Fridays small business consulting Pittsburgh"
+        },
+        "status": "indexed",
+        "inspection_result": "URL is on Google. Page is indexed.",
+        "checked_at": "2026-12-27",
+        "source": "Google Search Console URL Inspection in Chrome, www URL-prefix property. Exact inspected URL verified before reading page indexing.",
+        "next_check": "2027-01-10"
+      }
+    },
+    {
+      "section": "news",
+      "slug": "north-park-holiday-laser-show-december-2026",
+      "url": "https://www.thepittsburghwire.com/news/north-park-holiday-laser-show-december-2026",
+      "status": "update_verified",
+      "production_commit": "9323bc6ae595c6e5d08b823d196a1081c39a12e7",
+      "content_review": "The county concluded the laser program. Added winter alternatives at the park and Cultural District, checked the date boundaries and separated current destinations from the expired ticket calendar.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/north-park-holiday-laser-show-december-2026",
+        "verified_at": "2026-12-27T19:03:56.996793+00:00",
+        "http": 200,
+        "words": 2670,
+        "body_sha256": "8732af036c84bfd3cd1a84789babd33ff07ad685f63fcfd7bbe847fedd9c11f0",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-27"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_paragraph_words_chrome": 2670,
+        "horizontal_overflow_px": 0,
+        "missing_fragments": 0,
+        "news_sitemap_occurrences": 0,
+        "main_sitemap_occurrences": 1,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission.",
+        "canonical_url": "https://www.thepittsburghwire.com/news/north-park-holiday-laser-show-december-2026",
+        "indexnow_http_status": 200
+      },
+      "follow_up_check_from": "2026-12-31",
+      "follow_up": "Verify New Year programming and January 10 closing times. Check county laser dates next November.",
+      "follow_up_sources": [
+        "https://www.alleghenycounty.us/Parks-and-Events/Special-Events/Holiday-Laser-Show",
+        "https://www.alleghenycounty.us/Parks-and-Events/Special-Events",
+        "https://trustarts.org/exhibit/32784-2026/highmark-winter-glow",
+        "https://trustarts.org/pct_home/arts-landing/about",
+        "https://www.alleghenycounty.us/Parks-and-Events/Parks/North-Park",
+        "https://www.alleghenycounty.us/Parks-and-Events/Parks/Accessibility-in-the-Parks/Accessible-Trails",
+        "https://www.alleghenycounty.us/Projects-and-Initiatives/Sustainability/Sustainability-Practices-and-Reports/Energy-and-Water-Use",
+        "https://www.alleghenycounty.us/Parks-and-Events/Parks/About-County-Parks/Contact-the-Parks-Department",
+        "https://acparksfoundation.org/trails/north-park-lake-trail/",
+        "https://www.alleghenycounty.us/Parks-and-Events/Parks/North-Park/Latodami-Nature-Center",
+        "https://www.alleghenycounty.us/Parks-and-Events/Parks/North-Park/Latodami-Nature-Center/Latodami-Trails",
+        "https://wpmrm.org/?page_id=22"
+      ],
+      "follow_up_completed_on": "2026-12-27",
+      "source_check": {
+        "date": "2026-12-27",
+        "summary": "The county concluded the laser program. Added winter alternatives at the park and Cultural District, checked the date boundaries and separated current destinations from the expired ticket calendar."
+      },
+      "search_console": {
+        "previous_observation": {
+          "status": "unknown to Google",
+          "next_check": "2026-12-03",
+          "public_query": "North Park holiday laser show December 2026 tickets",
+          "measurement": "Check direct Search Console URL Inspection and exact-URL Web impressions and clicks before the event. In the browser record the first-page results, location and personalization settings.",
+          "checked_at": "2026-11-29T04:23:38.551Z",
+          "referring_sitemaps_detected": false
+        },
+        "status": "indexed",
+        "inspection_result": "URL is on Google. Page is indexed.",
+        "checked_at": "2026-12-27",
+        "source": "Google Search Console URL Inspection in Chrome, www URL-prefix property. Exact inspected URL verified before reading page indexing.",
+        "next_check": "2027-01-10"
+      }
+    },
+    {
+      "section": "news",
+      "slug": "north-south-park-holiday-skating-december-2026",
+      "url": "https://www.thepittsburghwire.com/news/north-south-park-holiday-skating-december-2026",
+      "status": "update_verified",
+      "production_commit": "9323bc6ae595c6e5d08b823d196a1081c39a12e7",
+      "content_review": "Compared both rink calendars and registration pages, explained winter sessions and family costs, flagged conflicting January 3 booking text and retired the stale single-event banner after observing the generated output.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/north-south-park-holiday-skating-december-2026",
+        "verified_at": "2026-12-27T19:03:57.001536+00:00",
+        "http": 200,
+        "words": 2303,
+        "body_sha256": "4b521a5ac86dbca9fdc64bd8d0fcc7af1b7f78e41687ddb836db7014979729a5",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-27"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_paragraph_words_chrome": 2303,
+        "horizontal_overflow_px": 0,
+        "missing_fragments": 0,
+        "news_sitemap_occurrences": 0,
+        "main_sitemap_occurrences": 1,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission.",
+        "canonical_url": "https://www.thepittsburghwire.com/news/north-south-park-holiday-skating-december-2026",
+        "indexnow_http_status": 200
+      },
+      "follow_up_check_from": "2026-12-30",
+      "follow_up": "Recheck North and South Park prices, weather, January 3 activity year discrepancy and January 4 schedule.",
+      "follow_up_sources": [
+        "https://www.alleghenycounty.us/Parks-and-Events/Activities/Ice-Skating-and-Hockey/North-Park-Skating-Calendar",
+        "https://www.alleghenycounty.us/Parks-and-Events/Activities/Ice-Skating-and-Hockey/South-Park-Skating-Calendar",
+        "https://anc.apm.activecommunities.com/alleghenyparks/activity/search?activity_keyword=public+skate&amp;activity_select_param=2&amp;center_ids=2&amp;onlineSiteId=0&amp;viewMode=list",
+        "https://anc.apm.activecommunities.com/alleghenyparks/activity/search?activity_keyword=public+skate&amp;activity_select_param=2&amp;center_ids=3&amp;onlineSiteId=0&amp;viewMode=list",
+        "https://anc.apm.activecommunities.com/alleghenyparks/activity/search/detail/23335?onlineSiteId=0&amp;from_original_cui=true",
+        "https://www.alleghenycounty.us/News-Articles/Allegheny-County-Press-Releases/December-2026/12-1-26-Ice-Rinks",
+        "https://www.alleghenycounty.us/Parks-and-Events/Activities/Ice-Skating-and-Hockey",
+        "https://www.facebook.com/AlleghenyCountyParks/",
+        "https://www.alleghenycounty.us/Parks-and-Events/Special-Events/Skate-into-the-Holidays"
+      ],
+      "follow_up_completed_on": "2026-12-27",
+      "source_check": {
+        "date": "2026-12-27",
+        "summary": "Compared both rink calendars and registration pages, explained winter sessions and family costs, flagged conflicting January 3 booking text and retired the stale single-event banner after observing the generated output."
+      },
+      "search_console": {
+        "status": "indexed",
+        "next_check": "2027-01-10",
+        "public_query": "North Park South Park Skate into the Holidays December 2026",
+        "measurement": "Check direct Search Console URL Inspection and exact-URL Web impressions and clicks before the event. In the browser record the first-page results, location and personalization settings.",
+        "checked_at": "2026-12-27",
+        "source": "Google Search Console URL Inspection on www in Chrome",
+        "inspection_result": "URL is on Google. Page is indexed.",
+        "scope": "URL-level result. Crawl of the latest revision unconfirmed."
+      }
+    },
+    {
+      "section": "news",
+      "slug": "pittsburgh-food-bank-distributions-december-12-2026",
+      "url": "https://www.thepittsburghwire.com/news/pittsburgh-food-bank-distributions-december-12-2026",
+      "status": "update_verified",
+      "production_commit": "9323bc6ae595c6e5d08b823d196a1081c39a12e7",
+      "content_review": "Confirmed shopping hours and prepacked groceries at The Market, Saturday timing and January exceptions in Chrome. Replaced the December 26 holiday lead and clarified the difference between the five listed January neighborhood pickups and regular pantry service.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/pittsburgh-food-bank-distributions-december-12-2026",
+        "verified_at": "2026-12-27T19:03:57.006177+00:00",
+        "http": 200,
+        "words": 2473,
+        "body_sha256": "4e83527fed3048dd4d8bac3f59f869c321c0956e6616a399c4cdb8566f0665ba",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-27"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_paragraph_words_chrome": 2473,
+        "horizontal_overflow_px": 0,
+        "missing_fragments": 0,
+        "news_sitemap_occurrences": 0,
+        "main_sitemap_occurrences": 1,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission.",
+        "canonical_url": "https://www.thepittsburghwire.com/news/pittsburgh-food-bank-distributions-december-12-2026",
+        "indexnow_http_status": 200
+      },
+      "follow_up_check_from": "2026-12-30",
+      "follow_up": "Check December 31 service and January 1–2 closures. Reconfirm January 7–9, reservation status and later holiday changes.",
+      "follow_up_sources": [
+        "https://pittsburghfoodbank.org/what-we-do/individuals-families/distributions/",
+        "https://findfood.pittsburghfoodbank.org/s/",
+        "https://pittsburghfoodbank.org/reservations/",
+        "https://pittsburghfoodbank.org/find-food/get-help/",
+        "https://pittsburghfoodbank.org/wp-content/uploads/2025/12/2026-Distro-Calendar-1-6.pdf",
+        "https://pittsburghfoodbank.org/find-food/faqs/",
+        "https://pittsburghfoodbank.org/get-involved/volunteer/distributions/",
+        "https://pittsburghfoodbank.org/find-food/the-market/",
+        "https://www.rideprt.org/"
+      ],
+      "follow_up_completed_on": "2026-12-27",
+      "source_check": {
+        "date": "2026-12-27",
+        "summary": "Confirmed shopping hours and prepacked groceries at The Market, Saturday timing and January exceptions in Chrome. Replaced the December 26 holiday lead and clarified the difference between the five listed January neighborhood pickups and regular pantry service."
+      },
+      "search_console": {
+        "status": "indexed",
+        "checked_at": "2026-12-27",
+        "source": "Google Search Console URL Inspection on www in Chrome",
+        "inspection_result": "URL is on Google. Page is indexed.",
+        "next_check": "2027-01-10",
+        "scope": "URL-level result. Crawl of the latest revision unconfirmed."
+      }
+    },
+    {
+      "section": "news",
+      "slug": "pittsburgh-public-schools-magnet-lottery-january-8-2027",
+      "url": "https://www.thepittsburghwire.com/news/pittsburgh-public-schools-magnet-lottery-january-8-2027",
+      "status": "update_verified",
+      "production_commit": "9323bc6ae595c6e5d08b823d196a1081c39a12e7",
+      "content_review": "Checked district lottery, CAPA materials and separate Montessori calendar. Verified the January 8 deadline, direct family assistance routes and recommendation steps.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/pittsburgh-public-schools-magnet-lottery-january-8-2027",
+        "verified_at": "2026-12-27T19:03:57.010669+00:00",
+        "http": 200,
+        "words": 2483,
+        "body_sha256": "225442d7e8f986065c2b306680f2217d3ec2172d07ad88a5d998de57e6702c43",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-27"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_paragraph_words_chrome": 2483,
+        "horizontal_overflow_px": 0,
+        "missing_fragments": 0,
+        "news_sitemap_occurrences": 0,
+        "main_sitemap_occurrences": 1,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission.",
+        "canonical_url": "https://www.thepittsburghwire.com/news/pittsburgh-public-schools-magnet-lottery-january-8-2027",
+        "indexnow_http_status": 200
+      },
+      "follow_up_check_from": "2026-12-31",
+      "follow_up": "Recheck school choices, CAPA materials, January 8 cutoff and February 1 Montessori dates.",
+      "follow_up_sources": [
+        "https://www.pghschools.org/about/enrollment/magnet-schools-homepage",
+        "https://hac40.pps.k12.pa.us/HomeAccess4_1/Account/LogOn?ReturnUrl=%2fhomeaccess4_1Login",
+        "https://www.pghschools.org/about/enrollment/home",
+        "https://www.pghschools.org/about/enrollment/magnet-schools-homepage/magnet-registration",
+        "https://www.pghschools.org/about/enrollment/magnet-schools-homepage/magnet-programs",
+        "https://www.pghschools.org/about/enrollment/magnet-schools-homepage/magnet-faq",
+        "https://www.pghschools.org/about/enrollment/magnet-schools-homepage/magnet-preferences",
+        "https://www.pghschools.org/about/enrollment/magnet-schools-homepage/magnet-lottery-weights",
+        "https://www.pghschools.org/about/enrollment/magnet-schools-homepage/magnet-eligibility-criteria",
+        "https://www.pghschools.org/about/enrollment/capa-registration",
+        "https://www.pghschools.org/fs/resource-manager/view/a312ace8-4ccf-4865-8532-837817cd8924",
+        "https://www.pghschools.org/fs/resource-manager/view/cd87d282-af0d-4704-aef7-98c2f5cba245",
+        "https://www.pghschools.org/fs/resource-manager/view/2cd8f5d6-f3a6-41f6-9e1a-e4fa8838b923",
+        "https://www.pghschools.org/about/enrollment/welcome-wednesdays",
+        "https://www.pghschools.org/transportation"
+      ],
+      "follow_up_completed_on": "2026-12-27",
+      "source_check": {
+        "date": "2026-12-27",
+        "summary": "Checked district lottery, CAPA materials and separate Montessori calendar. Verified the January 8 deadline, direct family assistance routes and recommendation steps."
+      },
+      "search_console": {
+        "previous_observation": {
+          "status": "inspection pending",
+          "next_check": "2026-12-03",
+          "public_query": "Pittsburgh public schools magnet lottery deadline January 8 2027",
+          "measurement": "Check exact-URL indexing, Web impressions and clicks directly in Search Console. Record the Wire’s placement, visible local competitors, and browser location and personalization settings for the saved Google query."
+        },
+        "status": "indexed",
+        "inspection_result": "URL is on Google. Page is indexed.",
+        "checked_at": "2026-12-27",
+        "source": "Google Search Console URL Inspection in Chrome, www URL-prefix property. Exact inspected URL verified before reading page indexing.",
+        "next_check": "2027-01-10"
+      }
+    },
+    {
+      "section": "news",
+      "slug": "pittsburgh-public-schools-winter-break-2026-2027",
+      "url": "https://www.thepittsburghwire.com/news/pittsburgh-public-schools-winter-break-2026-2027",
+      "status": "update_verified",
+      "production_commit": "9323bc6ae595c6e5d08b823d196a1081c39a12e7",
+      "content_review": "Matched city camps for December 28–31 with district dates. Added a telephone route, return-to-school plan and check for a specific camp opening.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/pittsburgh-public-schools-winter-break-2026-2027",
+        "verified_at": "2026-12-27T19:03:57.014946+00:00",
+        "http": 200,
+        "words": 2572,
+        "body_sha256": "aaa762693e86dada621c64ce6d97139e7d6ef24627851b04d6899a644a72ac25",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-27"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_paragraph_words_chrome": 2572,
+        "horizontal_overflow_px": 0,
+        "missing_fragments": 0,
+        "news_sitemap_occurrences": 0,
+        "main_sitemap_occurrences": 1,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission.",
+        "canonical_url": "https://www.thepittsburghwire.com/news/pittsburgh-public-schools-winter-break-2026-2027",
+        "indexnow_http_status": 200
+      },
+      "follow_up_check_from": "2026-12-28",
+      "follow_up": "Verify camp availability and holiday contact hours, then check PPS January 4 return.",
+      "follow_up_sources": [
+        "https://www.pghschools.org/calendar",
+        "https://resources.finalsite.net/images/v1784221690/pghschoolsorg/rgkcjoroklzdfk98ojeq/PPS-2026-27-Calendar-11x17.pdf",
+        "https://www.pittsburghpa.gov/News-articles/Homepage/Mayor-Corey-O%E2%80%99Connor-Announces-CitiParks-Winter-Camps-to-Support-Pittsburgh-Families-During-Holiday-Break",
+        "https://content.govdelivery.com/bulletins/gd/PAPITT-42a89c5",
+        "https://www.pittsburghpa.gov/Recreation-Events/Park-Facilities/Recreation-Centers",
+        "https://www.pittsburghpa.gov/Recreation-Events/CitiParks/Recreation-Centers/Magee-Recreation-Center",
+        "https://www.pittsburghpa.gov/Recreation-Events/CitiParks/Recreation-Centers/Ammon-Recreation-Center",
+        "https://www.pittsburghpa.gov/Recreation-Events/CitiParks/Recreation-Centers/Jefferson-Recreation-Center",
+        "https://www.pittsburghpa.gov/Recreation-Events/CitiParks/Recreation-Centers/West-Penn-Recreation-Center",
+        "https://carnegiemnh.org/event/wintertide-teen-lounge/",
+        "https://www.alleghenycounty.us/Government/Elections/I-Voted-Sticker-Contest",
+        "https://carnegielibrary.libcal.com/hours/",
+        "https://acla.overdrive.com/",
+        "https://pittsburghfoodbank.org/find-food/get-help/",
+        "https://rideprt.org/newsroom/news-releases/holiday-service-information--pittsburgh-regional-transit/",
+        "https://kaminsciencecenter.org/holiday/",
+        "https://www.pghschools.org/",
+        "https://www.pghschools.org/about/delays-and-closures",
+        "https://www.pghschools.org/departments/transportation/faq"
+      ],
+      "follow_up_completed_on": "2026-12-27",
+      "source_check": {
+        "date": "2026-12-27",
+        "summary": "Matched city camps for December 28–31 with district dates. Added a telephone route, return-to-school plan and check for a specific camp opening."
+      },
+      "search_console": {
+        "status": "indexed",
+        "checked_at": "2026-12-27",
+        "source": "Google Search Console URL Inspection on www in Chrome",
+        "inspection_result": "URL is on Google. Page is indexed.",
+        "next_check": "2027-01-10",
+        "scope": "URL-level result. Crawl of the latest revision unconfirmed."
+      }
+    },
+    {
+      "section": "news",
+      "slug": "pittsburgh-spay-neuter-program-city-resident-application",
+      "url": "https://www.thepittsburghwire.com/news/pittsburgh-spay-neuter-program-city-resident-application",
+      "status": "update_verified",
+      "production_commit": "9323bc6ae595c6e5d08b823d196a1081c39a12e7",
+      "content_review": "Verified the resident application entry, found a separate trapper form error and documented the correct city contact. Distinguished annual license, program approval and clinic scheduling.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/pittsburgh-spay-neuter-program-city-resident-application",
+        "verified_at": "2026-12-27T19:03:57.018875+00:00",
+        "http": 200,
+        "words": 2584,
+        "body_sha256": "231554e8ec899f3d54918c320a0be8ec9c7ac23a8046f37eb927247d03dcaff5",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-27"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_paragraph_words_chrome": 2584,
+        "horizontal_overflow_px": 0,
+        "missing_fragments": 0,
+        "news_sitemap_occurrences": 0,
+        "main_sitemap_occurrences": 1,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission.",
+        "canonical_url": "https://www.thepittsburghwire.com/news/pittsburgh-spay-neuter-program-city-resident-application",
+        "indexnow_http_status": 200
+      },
+      "follow_up_check_from": "2026-12-30",
+      "follow_up": "Check trapper application, 2027 city intake and license rollover. Recheck January 4.",
+      "follow_up_sources": [
+        "https://www.pittsburghpa.gov/Safety/Animal-Care-Control/SpayNeuter-Program",
+        "https://www.pittsburghpa.gov/Safety/Animal-Care-Control/Dog-Licenses",
+        "https://www.pittsburghpa.gov/files/assets/city/v/2/public-safety/documents/city-of-pittsburgh-dog_license_application.pdf",
+        "https://www.pittsburghpa.gov/Safety/Animal-Care-Control/Animal-Control-FAQs",
+        "https://humaneanimalrescue.org/veterinary-care/spay-and-neuter-services/",
+        "https://humaneanimalrescue.org/veterinary-care/",
+        "https://thinkingoutsidethecage.org/vet-clinic/"
+      ],
+      "follow_up_completed_on": "2026-12-27",
+      "source_check": {
+        "date": "2026-12-27",
+        "summary": "Verified the resident application entry, found a separate trapper form error and documented the correct city contact. Distinguished annual license, program approval and clinic scheduling."
+      },
+      "search_console": {
+        "previous_observation": {
+          "status": "inspection pending",
+          "next_check": "2026-12-02"
+        },
+        "status": "indexed",
+        "inspection_result": "URL is on Google. Page is indexed.",
+        "checked_at": "2026-12-27",
+        "source": "Google Search Console URL Inspection in Chrome, www URL-prefix property. Exact inspected URL verified before reading page indexing.",
+        "next_check": "2027-01-10"
+      }
+    },
+    {
+      "section": "news",
+      "slug": "pittsburgh-water-bill-help-debt-forgiveness",
+      "url": "https://www.thepittsburghwire.com/news/pittsburgh-water-bill-help-debt-forgiveness",
+      "status": "update_verified",
+      "production_commit": "9323bc6ae595c6e5d08b823d196a1081c39a12e7",
+      "content_review": "Verified current winter portal fields, household evidence and utility grant cycle. Reconciled conflicting four-person examples, distinguished aid routes and recorded the fee transition.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/pittsburgh-water-bill-help-debt-forgiveness",
+        "verified_at": "2026-12-27T19:03:57.022659+00:00",
+        "http": 200,
+        "words": 2413,
+        "body_sha256": "a865ae4d19da49cdca0810a2ad608fb45274960687a36e667a20aa4e56612342",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-27"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_paragraph_words_chrome": 2413,
+        "horizontal_overflow_px": 0,
+        "missing_fragments": 0,
+        "news_sitemap_occurrences": 0,
+        "main_sitemap_occurrences": 1,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission.",
+        "canonical_url": "https://www.thepittsburghwire.com/news/pittsburgh-water-bill-help-debt-forgiveness",
+        "indexnow_http_status": 200
+      },
+      "follow_up_check_from": "2026-12-30",
+      "follow_up": "Check utility holiday hours, income chart and program dates on January 4 and February 1.",
+      "follow_up_sources": [
+        "https://www.pgh2o.com/about-us/contact-us",
+        "https://www.pgh2o.com/forgiveness",
+        "https://www.pgh2o.com/news-events/news/press-release/2026-09-09-pittsburgh-water-launches-new-24-month-debt-forgiveness",
+        "https://www.dollarenergy.org/program/pgh2o-hardship-program/",
+        "https://www.pgh2o.com/residential-commercial-customers/customer-assistance-programs/apply-hardship-grant-program",
+        "https://www.pgh2o.com/cap",
+        "https://www.pgh2o.com/residential-commercial-customers/customer-assistance-programs/apply-bill-discount-program-winter",
+        "https://www.pgh2o.com/news-events/news/press-release/2026-02-19-pittsburgh-water-rate-settlement-approved-puc-focused",
+        "https://www.pgh2o.com/news-events/news/press-release/2026-03-24-pittsburgh-water-expands-customer-assistance-programs",
+        "https://www.pgh2o.com/residential-commercial-customers/service-changes/becoming-pittsburgh-water-customer-tenants",
+        "https://www.pgh2o.com/residential-commercial-customers/account-billing-info/customer-rights",
+        "https://www.pgh2o.com/residential-commercial-customers/account-billing-info/leak-credit-request",
+        "https://www.alcosan.org/our-customers/bill-pay-assistance",
+        "https://www.dollarenergy.org/program/alcosan-clean-water-assistance-fund/"
+      ],
+      "follow_up_completed_on": "2026-12-27",
+      "source_check": {
+        "date": "2026-12-27",
+        "summary": "Verified current winter portal fields, household evidence and utility grant cycle. Reconciled conflicting four-person examples, distinguished aid routes and recorded the fee transition."
+      },
+      "search_console": {
+        "previous_observation": {
+          "status": "unknown to Google",
+          "referring_sitemaps_detected": false,
+          "indexing_request": "Rejected by Search Console daily quota",
+          "checked_at": "2026-11-29 00:22:33 UTC",
+          "next_check": "2026-11-30",
+          "public_query": "Pittsburgh Water bill help debt forgiveness",
+          "measurement": "Use direct Search Console for exact-URL Web clicks and impressions. For the desktop Google query, capture the location, personalization setting, Wire placement if visible, and relevant local or official domains. Repeat with the same settings and compare equal reporting windows once data is available."
+        },
+        "status": "indexed",
+        "inspection_result": "URL is on Google. Page is indexed.",
+        "checked_at": "2026-12-27",
+        "source": "Google Search Console URL Inspection in Chrome, www URL-prefix property. Exact inspected URL verified before reading page indexing.",
+        "next_check": "2027-01-10"
+      }
+    },
+    {
+      "section": "news",
+      "slug": "pittsburgh-market-square-holiday-market-december-2026",
+      "url": "https://www.thepittsburghwire.com/news/pittsburgh-market-square-holiday-market-december-2026",
+      "status": "update_verified",
+      "production_commit": "9323bc6ae595c6e5d08b823d196a1081c39a12e7",
+      "content_review": "Confirmed end of Christmas Eve sales, retained final-week hours and vendor tables, checked holiday ice skating times, family prices, free lights and gingerbread dates. Verified removal of the expired event notice.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/pittsburgh-market-square-holiday-market-december-2026",
+        "verified_at": "2026-12-27T19:03:57.026285+00:00",
+        "http": 200,
+        "words": 2209,
+        "body_sha256": "5c3624377df576114c16685962c4480dbd1f2613921cfdf3225e78b22a69ba39",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-27"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_paragraph_words_chrome": 2209,
+        "horizontal_overflow_px": 0,
+        "missing_fragments": 0,
+        "news_sitemap_occurrences": 0,
+        "main_sitemap_occurrences": 1,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission.",
+        "canonical_url": "https://www.thepittsburghwire.com/news/pittsburgh-market-square-holiday-market-december-2026",
+        "indexnow_http_status": 200
+      },
+      "follow_up_check_from": "2026-12-31",
+      "follow_up": "Check displays and rink schedule changes on January 2, 8 and 10. Revisit Downtown Partnership for 2027 dates in October.",
+      "follow_up_sources": [
+        "https://downtownpittsburgh.com/holidays/peoples-gas-holiday-market/",
+        "https://therinkatppgplace.com/",
+        "https://getinvolved.pittsburghpa.gov/gingerbread-house-competition",
+        "https://downtownpittsburgh.com/holidays/holiday-kidsplay/",
+        "https://www.readingreadypittsburgh.org/dpil",
+        "https://downtownpittsburgh.com/holidays/santas-house/",
+        "https://downtownpittsburgh.com/holidays/windows/",
+        "https://www.rideprt.org/services/riding-the-t/",
+        "https://downtownpittsburgh.com/holidays/getting-here/",
+        "https://parkpgh.org/",
+        "https://downtownpittsburgh.com/downtown-celebrates-completion-of-market-square-modernization-project-copy/"
+      ],
+      "follow_up_completed_on": "2026-12-27",
+      "source_check": {
+        "date": "2026-12-27",
+        "summary": "Confirmed end of Christmas Eve sales, retained final-week hours and vendor tables, checked holiday ice skating times, family prices, free lights and gingerbread dates. Verified removal of the expired event notice."
+      },
+      "search_console": {
+        "status": "indexed",
+        "checked_at": "2026-12-27",
+        "source": "Google Search Console URL Inspection on www in Chrome",
+        "inspection_result": "URL is on Google. Page is indexed.",
+        "next_check": "2027-01-10",
+        "scope": "URL-level result. Crawl of the latest revision unconfirmed."
+      }
+    }
+  ],
+  "search_submission_receipts": {
+    "date": "2026-12-27",
+    "indexnow": {
+      "http_status": 200,
+      "canonical_urls": [
+        "https://www.thepittsburghwire.com/news/allegheny-library-community-support-december-2026",
+        "https://www.thepittsburghwire.com/news/breakthrough-pittsburgh-student-application-deadline-2026",
+        "https://www.thepittsburghwire.com/news/carnegie-station-prt-public-meeting-december-1-2026",
+        "https://www.thepittsburghwire.com/news/homewood-entrepreneur-fridays-free-small-business-consulting",
+        "https://www.thepittsburghwire.com/news/north-park-holiday-laser-show-december-2026",
+        "https://www.thepittsburghwire.com/news/north-south-park-holiday-skating-december-2026",
+        "https://www.thepittsburghwire.com/news/pittsburgh-food-bank-distributions-december-12-2026",
+        "https://www.thepittsburghwire.com/news/pittsburgh-public-schools-magnet-lottery-january-8-2027",
+        "https://www.thepittsburghwire.com/news/pittsburgh-public-schools-winter-break-2026-2027",
+        "https://www.thepittsburghwire.com/news/pittsburgh-spay-neuter-program-city-resident-application",
+        "https://www.thepittsburghwire.com/news/pittsburgh-water-bill-help-debt-forgiveness",
+        "https://www.thepittsburghwire.com/news/pittsburgh-market-square-holiday-market-december-2026"
+      ],
+      "receipts": [
+        {
+          "urls": [
+            "https://www.thepittsburghwire.com/news/allegheny-library-community-support-december-2026",
+            "https://www.thepittsburghwire.com/news/breakthrough-pittsburgh-student-application-deadline-2026",
+            "https://www.thepittsburghwire.com/news/carnegie-station-prt-public-meeting-december-1-2026",
+            "https://www.thepittsburghwire.com/news/homewood-entrepreneur-fridays-free-small-business-consulting",
+            "https://www.thepittsburghwire.com/news/north-park-holiday-laser-show-december-2026",
+            "https://www.thepittsburghwire.com/news/north-south-park-holiday-skating-december-2026",
+            "https://www.thepittsburghwire.com/news/pittsburgh-food-bank-distributions-december-12-2026",
+            "https://www.thepittsburghwire.com/news/pittsburgh-public-schools-magnet-lottery-january-8-2027",
+            "https://www.thepittsburghwire.com/news/pittsburgh-public-schools-winter-break-2026-2027",
+            "https://www.thepittsburghwire.com/news/pittsburgh-spay-neuter-program-city-resident-application",
+            "https://www.thepittsburghwire.com/news/pittsburgh-water-bill-help-debt-forgiveness",
+            "https://www.thepittsburghwire.com/news/pittsburgh-market-square-holiday-market-december-2026"
+          ],
+          "submitted": "2026-12-27T19:02:29.552474+00:00",
+          "key_checked": true,
+          "http": 200,
+          "response": ""
+        },
+        {
+          "urls": [
+            "https://www.thepittsburghwire.com/news/pittsburgh-market-square-holiday-market-december-2026"
+          ],
+          "submitted": "2026-12-27T19:03:57.732397+00:00",
+          "key_checked": true,
+          "http": 200,
+          "response": ""
+        }
+      ]
+    },
+    "brave": {
+      "directly_accepted_urls": [
+        "https://www.thepittsburghwire.com/news/allegheny-library-community-support-december-2026",
+        "https://www.thepittsburghwire.com/news/breakthrough-pittsburgh-student-application-deadline-2026",
+        "https://www.thepittsburghwire.com/news/carnegie-station-prt-public-meeting-december-1-2026",
+        "https://www.thepittsburghwire.com/news/homewood-entrepreneur-fridays-free-small-business-consulting",
+        "https://www.thepittsburghwire.com/news/north-park-holiday-laser-show-december-2026",
+        "https://www.thepittsburghwire.com/news/north-south-park-holiday-skating-december-2026",
+        "https://www.thepittsburghwire.com/news/pittsburgh-food-bank-distributions-december-12-2026",
+        "https://www.thepittsburghwire.com/news/pittsburgh-public-schools-magnet-lottery-january-8-2027",
+        "https://www.thepittsburghwire.com/news/pittsburgh-public-schools-winter-break-2026-2027",
+        "https://www.thepittsburghwire.com/news/pittsburgh-spay-neuter-program-city-resident-application",
+        "https://www.thepittsburghwire.com/news/pittsburgh-water-bill-help-debt-forgiveness",
+        "https://www.thepittsburghwire.com/news/pittsburgh-market-square-holiday-market-december-2026"
+      ],
+      "confirmation": "Success. Thank you for your submission."
+    },
+    "follow_up_batches": [
+      {
+        "date": "2026-12-27",
+        "urls": [
+          "https://www.thepittsburghwire.com/news/allegheny-library-community-support-december-2026",
+          "https://www.thepittsburghwire.com/news/breakthrough-pittsburgh-student-application-deadline-2026",
+          "https://www.thepittsburghwire.com/news/carnegie-station-prt-public-meeting-december-1-2026",
+          "https://www.thepittsburghwire.com/news/homewood-entrepreneur-fridays-free-small-business-consulting",
+          "https://www.thepittsburghwire.com/news/north-park-holiday-laser-show-december-2026",
+          "https://www.thepittsburghwire.com/news/north-south-park-holiday-skating-december-2026",
+          "https://www.thepittsburghwire.com/news/pittsburgh-food-bank-distributions-december-12-2026",
+          "https://www.thepittsburghwire.com/news/pittsburgh-public-schools-magnet-lottery-january-8-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-public-schools-winter-break-2026-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-spay-neuter-program-city-resident-application",
+          "https://www.thepittsburghwire.com/news/pittsburgh-water-bill-help-debt-forgiveness",
+          "https://www.thepittsburghwire.com/news/pittsburgh-market-square-holiday-market-december-2026"
+        ],
+        "indexnow_http_status": 200,
+        "brave_direct_confirmed": true
+      }
+    ]
+  },
+  "direct_brave_remaining": 0
+}
