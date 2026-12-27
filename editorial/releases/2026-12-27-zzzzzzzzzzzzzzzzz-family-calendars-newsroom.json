@@ -1,0 +1,649 @@
+{
+  "date": "2026-12-27",
+  "status": "published_verified",
+  "production_commit": "b59a3cf0211eb152df2bc0d31b5ff93847bb25d4",
+  "quality_check": "One new original photography story and five updates including two generated neighborhood guides and the generated curbside schedule. Local release validated 4923 pages, 224558 links, 51449 structured URLs and 4355 sitemap URLs with zero errors. Chrome word count covers reader paragraphs only. Direct acknowledgements verify delivery.",
+  "entries": [
+    {
+      "section": "neighborhoods",
+      "slug": "carrick",
+      "url": "https://www.thepittsburghwire.com/neighborhoods/carrick/",
+      "status": "update_verified",
+      "production_commit": "b59a3cf0211eb152df2bc0d31b5ff93847bb25d4",
+      "content_review": "Retired the December 5 invitation. Compared January 9 and February 6 pantry routes, different volunteer and pickup hours, Phillips center activities and winter transit.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/neighborhoods/carrick/",
+        "verified_at": "2026-12-27T23:37:33.552033+00:00",
+        "http": 200,
+        "words": 3220,
+        "body_sha256": "8670e3003b3d08689fc298ea3a4032aa8c603dff71f4383cb69ac8255e45f256",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-27"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_paragraph_words_chrome": 3220,
+        "horizontal_overflow_px": 0,
+        "missing_fragments": 0,
+        "news_sitemap_occurrences": 0,
+        "main_sitemap_occurrences": 1,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission."
+      },
+      "follow_up_check_from": "2027-01-08",
+      "follow_up": "Confirm pantry weather and volunteer availability. Retire January 9 on January 10, recheck February 5 and 7.",
+      "follow_up_sources": [
+        "https://pittsburghfoodbank.org/what-we-do/individuals-families/distributions/",
+        "https://findfood.pittsburghfoodbank.org/s/",
+        "https://pittsburghfoodbank.org/find-food/get-help/",
+        "https://pittsburghfoodbank.org/wp-content/uploads/2026/12/2027-Distribution-schedule-8-1.pdf#page=2",
+        "https://www.pittsburghpa.gov/Recreation-Events/Special-Events/Farmers-Markets",
+        "https://pittsburghfoodbank.org/wp-content/uploads/2024/11/Distributions-Proxy-Policy-November-2024-Update.pdf",
+        "https://pittsburghfoodbank.org/wp-content/uploads/2025/02/Direct-Distribution-Winter-Weather-Policy.pdf",
+        "https://pittsburghfoodbank.org/get-involved/volunteer/distributions/",
+        "https://www.pittsburghpa.gov/files/assets/city/v/1/dcp/documents/public-art_historic-preservation/5001_carrick_survey_report.pdf",
+        "https://engage.pittsburghpa.gov/brownsville-road-corridor-safety-plan",
+        "https://aclalibraries.org/clp-carrick/",
+        "https://www.pittsburghpa.gov/Recreation-Events/CitiParks/Recreation-Centers/Phillips-Recreation-Center",
+        "https://www.pittsburghpa.gov/Recreation-Events/CitiParks/Our-Parks",
+        "https://www.pittsburghpa.gov/Recreation-Events/CitiParks/Aquatics/Outdoor-Pools",
+        "https://aclalibraries.org/what-we-do/community-support-services/",
+        "https://www.pittsburghpa.gov/News-articles/Homepage/CitiParks%E2%80%AF2026%E2%80%AFFarmers%E2%80%AFMarkets-Starting-in-May",
+        "https://www.rideprt.org/globalassets/active-schedules/51.pdf",
+        "https://www.rideprt.org/Services/view-all-schedules/",
+        "https://www.rideprt.org/detours/",
+        "https://engage.pittsburghpa.gov/brownsville-road-corridor-safety-plan/september-2024-draft-plan-available",
+        "https://www.pittsburghpa.gov/Business-Development/Mobility-and-Infrastructure/Maps",
+        "https://www.pittsburghpa.gov/Resident-Services/311",
+        "https://www.pittsburghpa.gov/Business-Development/City-Planning/Historic-Preservation-Program/Historic-Designations-and-Districts",
+        "https://www.pittsburghpa.gov/Business-Development/City-Planning/Historic-Preservation-Program",
+        "https://www.pghschools.org/schools/9-12/carrick",
+        "https://www.pghschools.org/about/enrollment/home",
+        "https://www.pghschools.org/about/enrollment/welcome-wednesdays",
+        "https://www.pittsburghpa.gov/Resident-Services/Trash-Recycling/Collection-Schedule-and-Newsletter",
+        "https://www.pittsburghpa.gov/Business-Development/City-Planning/Zoning",
+        "https://www.pittsburghpa.gov/Business-Development/Permits-Licenses-and-Inspections/OneStopPGH-Permit-Center/What-is-the-Status-of-My-Permit",
+        "https://www.carrickcommunitycouncil.org/become-a-member",
+        "https://www.carrickcommunitycouncil.org/volunteer",
+        "https://www.pittsburghpa.gov/News-articles/Homepage/Mayor-OConnor-Brings-Back-%E2%80%9CLove-Your-Block%E2%80%9D-Investing-in-17-Community-Led-Neighborhood-Projects"
+      ],
+      "source_check": {
+        "date": "2026-12-27",
+        "summary": "Retired the December 5 invitation. Compared January 9 and February 6 pantry routes, different volunteer and pickup hours, Phillips center activities and winter transit."
+      }
+    },
+    {
+      "section": "neighborhoods",
+      "slug": "oakland",
+      "url": "https://www.thepittsburghwire.com/neighborhoods/oakland/",
+      "status": "update_verified",
+      "production_commit": "b59a3cf0211eb152df2bc0d31b5ff93847bb25d4",
+      "content_review": "Retired the December open houses. Compared museum and Phipps family prices by time, checked event listings, hospital routes, access and volunteer registration. Avoided conflicting January 1 skate listings.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/neighborhoods/oakland/",
+        "verified_at": "2026-12-27T23:37:33.562658+00:00",
+        "http": 200,
+        "words": 3018,
+        "body_sha256": "21137839cda96a3c913b953035fd2f962b7e9118d177418482891aeccbd470a2",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-27"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_paragraph_words_chrome": 3018,
+        "horizontal_overflow_px": 0,
+        "missing_fragments": 0,
+        "news_sitemap_occurrences": 0,
+        "main_sitemap_occurrences": 1,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission."
+      },
+      "follow_up_check_from": "2026-12-29",
+      "follow_up": "After 4 p.m. retire the teen event. Check holiday prices on January 2, training bookings January 4 and rink and Phipps calendar January 9–11.",
+      "follow_up_sources": [
+        "https://carnegiemnh.org/event/wintertide-teen-lounge/",
+        "https://carnegiemnh.org/event/wintertide-2026-2026-12-29/",
+        "https://www.pittsburghpa.gov/Recreation-Events/CitiParks/Schenley-Skating-Rink",
+        "https://www.pittsburghpa.gov/Recreation-Events/CitiParks/Schenley-Skating-Rink/Special-Events-Theme-Nights/Mascot-Skate",
+        "https://www.pittsburghpa.gov/Recreation-Events/CitiParks/Schenley-Skating-Rink/Special-Events-Theme-Nights",
+        "https://www.phipps.conservatory.org/calendar/detail/holiday-magic",
+        "https://www.phipps.conservatory.org/visit-and-explore/visit/hours-and-admission/",
+        "https://pghcsi.org/get-involved/volunteer/",
+        "https://pghcsi.org/free-tax-preparation-vita/",
+        "https://www.pittsburghpa.gov/News-articles/Homepage/City-Closures-for-Christmas-Day-and-New-Years-Day-Holidays",
+        "https://engage.pittsburghpa.gov/oakland/oakland-strategies-neighborhood",
+        "https://www.pittsburghpa.gov/Business-Development/City-Planning/Master-Neighborhood-Plans/The-Oakland-Plan",
+        "https://www.tour.pitt.edu/tour-categories/tour-categories/tour-categories/tour-categories/tour-categories/cathedral-learning",
+        "https://carnegiemuseums.org/our-museums/plan-a-visit/",
+        "https://carnegielibrary.libcal.com/reserve/spaces/main",
+        "https://www.nationalityrooms.pitt.edu/tours",
+        "https://carnegiemnh.org/visitor-information/",
+        "https://carnegiemuseums.org/membership/free-teen-membership/",
+        "https://carnegiemuseums.org/accessibility/",
+        "https://www.phipps.conservatory.org/visit-and-explore/visit/guidelines-and-accessibility/",
+        "https://calendar.pitt.edu/schenley_plaza",
+        "https://www.pittsburghpa.gov/Recreation-Events/CitiParks/Our-Parks",
+        "https://pittsburghparks.org/wp-content/uploads/2020/10/Schenley-Entrances.pdf",
+        "https://www.phipps.conservatory.org/visit-and-explore/visit/directions-and-parking/",
+        "https://www.explore.pitt.edu/portal/visit_portal/parking",
+        "https://www.upmc.com/locations/regions/southwest-pa/pittsburgh/getting-around/oakland-traffic",
+        "https://www.rideprt.org/Detours",
+        "https://prt-brt-newshub.prezly.com/",
+        "https://www.pittsburghpa.gov/Resident-Services/Americans-with-Disabilities-Act-ADA-Disability-Rights/Disability-Resources-Center",
+        "https://www.pittsburghparking.com/Facilities/Forbes-Semple-Garage",
+        "https://www.pittsburghparking.com/Enforcement-and-Metered-Parking/Residential-Parking-Permit-Program",
+        "https://www.pittsburghpa.gov/Resident-Services/Trash-Recycling/Collection-Schedule-and-Newsletter",
+        "https://www.pittsburghpa.gov/Business-Development/Mobility-and-Infrastructure/Right-of-Way-Management/ROW-311-and-Code-Enforcement",
+        "https://engage.pittsburghpa.gov/Oakland"
+      ],
+      "source_check": {
+        "date": "2026-12-27",
+        "summary": "Retired the December open houses. Compared museum and Phipps family prices by time, checked event listings, hospital routes, access and volunteer registration. Avoided conflicting January 1 skate listings."
+      }
+    },
+    {
+      "section": "news",
+      "slug": "squirrel-hill-farmers-market-december-2026",
+      "url": "https://www.thepittsburghwire.com/news/squirrel-hill-farmers-market-december-2026",
+      "status": "update_verified",
+      "production_commit": "b59a3cf0211eb152df2bc0d31b5ff93847bb25d4",
+      "content_review": "Separated the end of the city’s Squirrel Hill season from the December through March first and third Saturday Bloomfield market. Verified the changed Just Harvest Food Bucks match and transit. January 2 follows the posted rule. The organizer site was under maintenance so the article cites the development corporation in the December Bulletin.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/squirrel-hill-farmers-market-december-2026",
+        "verified_at": "2026-12-27T23:37:33.569814+00:00",
+        "http": 200,
+        "words": 2524,
+        "body_sha256": "7ea7e9e74bf6cc1b1b4ccbca37cef3c433d91a73d5eee40168331e639784b4d8",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-27"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_paragraph_words_chrome": 2524,
+        "horizontal_overflow_px": 0,
+        "missing_fragments": 0,
+        "news_sitemap_occurrences": 0,
+        "main_sitemap_occurrences": 1,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission."
+      },
+      "follow_up_check_from": "2026-12-31",
+      "follow_up": "Check the coordinator’s holiday updates, weather and lineup January 2. Retire the first Saturday on January 3. Check for the city’s return after March 20.",
+      "follow_up_sources": [
+        "https://www.pittsburghpa.gov/Recreation-Events/Special-Events/Farmers-Markets/Squirrel-Hill-Farmers-Market",
+        "https://www.justharvest.org/fresh-access-locations-schedule",
+        "https://bloomfield-garfield.org/wp-content/uploads/2026/11/Bulletin-Vol.-51-No.-12-December-2026-WEB.pdf#page=11",
+        "https://www.facebook.com/bloomfieldmarket",
+        "https://www.pghpieguy.com/winter-locations",
+        "https://rideprt.org/globalassets/active-schedules/64.pdf",
+        "https://www.rideprt.org/Services/plan-your-trip/",
+        "https://www.rideprt.org/service-alerts-and-updates/detours/",
+        "https://lifeinpittsburgh.com/volunteerpgh/opportunities/746",
+        "https://www.pittsburghparking.com/Enforcement-and-Metered-Parking/Meter-Policies",
+        "https://www.ahn.org/locations/hospitals/west-penn/patients-visitors/maps-directions-parking",
+        "https://www.justharvest.org/fresh-access",
+        "https://www.justharvest.org/blog/august-news-2026",
+        "https://map.thefoodtrust.org/programs/food-bucks-bloomfield-farmers-market/",
+        "https://thefoodtrust.org/resources/foodbucks/",
+        "https://www.pa.gov/content/dam/copapwp-pagov/en/dhs/documents/docs/publications/Infographic-What%20is%20SNAP.pdf",
+        "https://www.pa.gov/content/dam/copapwp-pagov/en/pda/documents/food/food_assistance/farmers-senior-farmers-market-nutrition-program/documents/fmnp%20farmer%20handouts_2026.pdf",
+        "https://www.justharvest.org/contact",
+        "https://www.jfcspgh.org/services/squirrel-hill-food-pantry/",
+        "https://pittsburghfoodbank.org/find-food/get-help/",
+        "https://www.pittsburghpa.gov/Recreation-Events/Special-Events/Farmers-Markets"
+      ],
+      "source_check": {
+        "date": "2026-12-27",
+        "summary": "Separated the end of the city’s Squirrel Hill season from the December through March first and third Saturday Bloomfield market. Verified the changed Just Harvest Food Bucks match and transit. January 2 follows the posted rule. The organizer site was under maintenance so the article cites the development corporation in the December Bulletin."
+      },
+      "search_console": {
+        "previous_observation": {
+          "status": "URL unknown to Google",
+          "next_check": "2026-12-02",
+          "public_query": "Squirrel Hill Farmers Market December 2026 hours",
+          "checked_at_utc": "2026-11-29 09:36:20 UTC",
+          "indexing_request": "Daily quota exceeded; request not accepted",
+          "referring_sitemaps_detected": false
+        },
+        "status": "indexed",
+        "inspection_result": "URL is on Google. Page is indexed.",
+        "checked_at": "2026-12-27",
+        "source": "Google Search Console URL Inspection in Chrome, www URL-prefix property. Exact inspected URL verified before reading page indexing.",
+        "next_check": "2027-01-10"
+      }
+    },
+    {
+      "section": "news",
+      "slug": "pittsburgh-2027-budget-hearing-december-10",
+      "url": "https://www.thepittsburghwire.com/news/pittsburgh-2027-budget-hearing-december-10",
+      "status": "update_verified",
+      "production_commit": "b59a3cf0211eb152df2bc0d31b5ff93847bb25d4",
+      "content_review": "Compared the December 17 vote and December 21 signatures on 813 and 814 with the mayor’s earlier submission. Reconciled the general fund change, staffing and parks resolutions, 9.67 mills and two payment options against ordinances 61 and 62. Checked tax example for $150,000 taxable value.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/pittsburgh-2027-budget-hearing-december-10",
+        "verified_at": "2026-12-27T23:37:33.576402+00:00",
+        "http": 200,
+        "words": 2587,
+        "body_sha256": "3b957ff6285f51805529e7e989666e86261348b21fe506452b490d9c8167abfe",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-27"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_paragraph_words_chrome": 2587,
+        "horizontal_overflow_px": 0,
+        "missing_fragments": 0,
+        "news_sitemap_occurrences": 0,
+        "main_sitemap_occurrences": 1,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission."
+      },
+      "follow_up_check_from": "2027-01-06",
+      "follow_up": "Check for final department attachments, the finance department’s 2027 bill mailing and installment instructions. Recheck January 25 and February 9.",
+      "follow_up_sources": [
+        "https://pittsburgh.legistar.com/MeetingDetail.aspx?GUID=BB314255-DAD3-4C9A-A6A1-8BF807A62CBF&ID=1473563",
+        "https://pittsburgh.legistar.com/LegislationDetail.aspx?GUID=9C338D7A-8639-4E80-B2F9-A5837AE0A482&ID=8313277",
+        "https://pittsburgh.legistar.com/LegislationDetail.aspx?GUID=E3F42BF2-8A79-4824-95E9-C0FEBA204934&ID=8313276",
+        "https://pittsburgh.legistar.com/MeetingDetail.aspx?GUID=E38899B8-9D4B-48C1-9BB9-129115D03D72&ID=1463445",
+        "https://pittsburgh.granicus.com/player/event/3050",
+        "https://pittsburgh.legistar.com/MeetingDetail.aspx?GUID=AF345AE2-8468-4DA6-AA5F-262C278AE6CC&ID=1473562",
+        "https://pittsburgh.legistar.com/LegislationDetail.aspx?GUID=75131248-FFF2-4FED-BF6B-4745C1171F0C&ID=8313278",
+        "https://pittsburgh.legistar.com/LegislationDetail.aspx?GUID=8D4D190F-A9A7-442F-B624-477F2E65F51E&ID=8313287&FullText=1",
+        "https://pittsburgh.legistar.com/LegislationDetail.aspx?GUID=74CEDD75-505E-413B-B02E-6210A6011A64&ID=8313286&FullText=1",
+        "https://www.pittsburghpa.gov/files/assets/city/v/1/omb/documents/capital-budgets/2027-mayors-capital-budget.pdf#page=39",
+        "https://www.pittsburghpa.gov/City-Government/The-City-Council/Clerks-Office/Council-Meeting-Schedule",
+        "https://pittsburgh.granicus.com/ViewPublisher.php?view_id=2",
+        "https://www.pittsburghpa.gov/files/assets/city/v/1/omb/documents/operating-budgets/2027-mayors-operating-budget.pdf",
+        "https://pittsburgh.legistar.com/LegislationDetail.aspx?GUID=F25088A3-AF03-42DF-B68B-2D220271DB9B&ID=8313280",
+        "https://www.pittsburghpa.gov/files/assets/city/v/1/omb/documents/operating-budgets/2027-mayors-operating-budget.pdf#page=275",
+        "https://www.pittsburghpa.gov/Recreation-Events/CitiParks/Tennis/Mellon-Park-Tennis-Center",
+        "https://pittsburgh.legistar.com/MeetingDetail.aspx?GUID=126DB0B0-A473-47DC-BDC4-9306DC317E6D&ID=1468630",
+        "https://www.pittsburghpa.gov/files/assets/city/v/1/omb/documents/quarterly-financial-reports/2026-q3-document.pdf",
+        "https://www.pittsburghpa.gov/files/assets/city/v/1/omb/documents/quarterly-financial-reports/2026-q3-document.pdf#page=7",
+        "https://www.pittsburghpa.gov/files/assets/city/v/1/omb/documents/quarterly-financial-reports/2026-q3-document.pdf#page=9",
+        "https://www.pittsburghpa.gov/files/assets/city/v/1/omb/documents/operating-budgets/2027-mayors-operating-budget.pdf#page=26",
+        "https://www.pittsburghpa.gov/files/assets/city/v/1/omb/documents/operating-budgets/2027-mayors-operating-budget.pdf#page=33",
+        "https://www.pittsburghpa.gov/files/assets/city/v/1/omb/documents/quarterly-financial-reports/2026-q3-document.pdf#page=13",
+        "https://www.pittsburghpa.gov/files/assets/city/v/1/omb/documents/operating-budgets/2027-mayors-operating-budget.pdf#page=42",
+        "https://www.pittsburghpa.gov/files/assets/city/v/1/omb/documents/operating-budgets/2027-mayors-operating-budget.pdf#page=162",
+        "https://www.pittsburghpa.gov/files/assets/city/v/1/omb/documents/operating-budgets/2027-mayors-operating-budget.pdf#page=160",
+        "https://www.pittsburghpa.gov/files/assets/city/v/1/omb/documents/operating-budgets/2027-mayors-operating-budget.pdf#page=161",
+        "https://pittsburgh.legistar.com/MeetingDetail.aspx?G=B84377D7-CD7F-434A-A5AB-A7BCD775D91D&GID=115&LEGID=12146",
+        "https://pittsburgh.legistar.com/LegislationDetail.aspx?ID=8313277&GUID=9C338D7A-8639-4E80-B2F9-A5837AE0A482",
+        "https://pittsburgh.legistar.com/LegislationDetail.aspx?ID=8313276&GUID=E3F42BF2-8A79-4824-95E9-C0FEBA204934",
+        "https://content.govdelivery.com/accounts/PAPITT/bulletins/4322700"
+      ],
+      "source_check": {
+        "date": "2026-12-27",
+        "summary": "Compared the December 17 vote and December 21 signatures on 813 and 814 with the mayor’s earlier submission. Reconciled the general fund change, staffing and parks resolutions, 9.67 mills and two payment options against ordinances 61 and 62. Checked tax example for $150,000 taxable value."
+      }
+    },
+    {
+      "section": "guides",
+      "slug": "pittsburgh-trash-recycling-schedule",
+      "url": "https://www.thepittsburghwire.com/guides/pittsburgh-trash-recycling-schedule/",
+      "status": "update_verified",
+      "production_commit": "b59a3cf0211eb152df2bc0d31b5ff93847bb25d4",
+      "content_review": "Compared current city notice with the 2026 district rotations and corrected January 18 holiday text. Built weekday by weekday trash table and worked recycling examples. Separated regular, bulky, electronics and tree routes.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/guides/pittsburgh-trash-recycling-schedule/",
+        "verified_at": "2026-12-27T23:37:33.582864+00:00",
+        "http": 200,
+        "words": 3160,
+        "body_sha256": "99918ee761d1db6911ce1b1511d0d896a63b6ac2fcfd3f7eae6703e8343094b3",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-27"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_paragraph_words_chrome": 3160,
+        "horizontal_overflow_px": 0,
+        "missing_fragments": 0,
+        "news_sitemap_occurrences": 0,
+        "main_sitemap_occurrences": 1,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission."
+      },
+      "follow_up_check_from": "2026-12-31",
+      "follow_up": "Check New Year service notices and route exceptions. Retire January 2 changes January 3. Recheck the January 18 week on January 15 and after January 23, then refresh the two-section schedule February 26.",
+      "follow_up_sources": [
+        "https://www.pittsburghpa.gov/Resident-Services/Trash-Recycling/Collection-Schedule-and-Newsletter",
+        "https://pittsburghpa.maps.arcgis.com/apps/instant/lookup/index.html?appid=e4bfa044291a4d3f8e2b38c3de5919d9",
+        "https://www.pittsburghpa.gov/Resident-Services/Trash-Recycling/Curbside-Pick-Up/Curbside-Recycling",
+        "https://www.pittsburghpa.gov/News-articles/Homepage/Reminder-City-of-Pittsburgh-Garbage-and%C2%A0Recycling-Collection-Resumes-Monday",
+        "https://www.pittsburghpa.gov/News-articles/Homepage/City-Closures-for-Christmas-Day-and-New-Years-Day-Holidays",
+        "https://www.pittsburghpa.gov/files/assets/city/v/1/dpw/documents/recycling/cop_recycling-mailer-2026_central-east_lr.pdf",
+        "https://www.pittsburghpa.gov/files/assets/city/v/1/dpw/documents/recycling/cop_recycling-mailer-2026_north-south_lr.pdf",
+        "https://www.pittsburghpa.gov/Resident-Services/Trash-Recycling/Curbside-Pick-Up/Curbside-Refuse",
+        "https://www.pittsburghpa.gov/files/assets/city/v/1/dpw/documents/recycling/waste-recyling-fact-sheet.pdf",
+        "https://www.pittsburghpa.gov/Resident-Services/Trash-Recycling/Drop-Off-Info-Additional-Resources/Recycling-Drop-Off-Locations",
+        "https://www.pittsburghpa.gov/Resident-Services/311/Contacting-311",
+        "https://www.pittsburghpa.gov/Resident-Services/Trash-Recycling/Curbside-Pick-Up/Missed-Pick-Up",
+        "https://www.pittsburghpa.gov/Resident-Services/Trash-Recycling/Curbside-Pick-Up/Bulk-Pick-Up",
+        "https://www.pittsburghpa.gov/Resident-Services/Trash-Recycling/Drop-Off-Info-Additional-Resources/Electronic-Waste-and-Household-Hazardous-Waste-Disposal",
+        "https://www.pittsburghpa.gov/Resident-Services/Trash-Recycling/Drop-Off-Info-Additional-Resources/Waste-Disposal-Resources",
+        "https://www.pittsburghpa.gov/Resident-Services/Trash-Recycling/Curbside-Pick-Up",
+        "https://www.pittsburghpa.gov/News-articles/Homepage/DPW-Environmental-Services-Collecting-Fall-Yard-Debris-Citywide-on-Saturday-November-7-2026",
+        "https://www.pittsburghpa.gov/Resident-Services/Trash-Recycling/Curbside-Pick-Up/Yard-Debris",
+        "https://www.pittsburghpa.gov/News-articles/Homepage/Public-Works-to-Open-11-Christmas-Tree-Recycling-Drop-Off-Locations-on-December-26-2026",
+        "https://www.pittsburghpa.gov/Resident-Services/Trash-Recycling/Drop-Off-Info-Additional-Resources/Christmas-Tree-Recycling",
+        "https://www.alleghenycounty.us/Parks-and-Events/Special-Events/Christmas-Tree-Recycling",
+        "https://www.pittsburghpa.gov/Resident-Services/Trash-Recycling/Curbside-Pick-Up/Blue-Bin-Program",
+        "https://www.thepittsburghwire.com/guides/pittsburgh-311-service-request/",
+        "https://www.thepittsburghwire.com/guides/pittsburgh-resident-faq/"
+      ],
+      "source_check": {
+        "date": "2026-12-27",
+        "summary": "Compared current city notice with the 2026 district rotations and corrected January 18 holiday text. Built weekday by weekday trash table and worked recycling examples. Separated regular, bulky, electronics and tree routes."
+      }
+    },
+    {
+      "section": "news",
+      "slug": "silver-eye-sistermoon-siri-kaur-pittsburgh-january-2027",
+      "url": "https://www.thepittsburghwire.com/news/silver-eye-sistermoon-siri-kaur-pittsburgh-january-2027",
+      "status": "published_verified",
+      "production_commit": "b59a3cf0211eb152df2bc0d31b5ff93847bb25d4",
+      "content_review": "Original exhibition reporting links to the gallery and education guides, artist interview and publisher. Calculated five remaining Saturday options and print sizes. Checked holiday break, which building to visit, studio fees, workshops and posted access conflicts.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/silver-eye-sistermoon-siri-kaur-pittsburgh-january-2027",
+        "verified_at": "2026-12-27T23:37:33.587900+00:00",
+        "http": 200,
+        "words": 2532,
+        "body_sha256": "6c135c00dd9be07bc905908f61c80b36e739ea06942083ec8abba16789de7a81",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-27"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_paragraph_words_chrome": 2532,
+        "horizontal_overflow_px": 0,
+        "missing_fragments": 0,
+        "news_sitemap_occurrences": 1,
+        "main_sitemap_occurrences": 1,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission."
+      },
+      "follow_up_check_from": "2027-01-05",
+      "follow_up": "Confirm January 6 opening at 4808 Penn. Recheck January 13, 18 and February 1 for course deadlines and February 6 to retire the show.",
+      "follow_up_sources": [
+        "https://silvereye.org/events/our-holiday-hours",
+        "https://silvereye.org/exhibitions/sistermoon",
+        "https://silvereye.org/assets/files/Sistermoon_Gallery-Guide.pdf",
+        "https://void.photo/sistermoon",
+        "https://pghrev.com/family-is-a-work-of-art/",
+        "https://www.silvereye.org/exhibitions/sistermoon",
+        "https://silvereye.org/about/plan-your-visit",
+        "https://engage.pittsburghpa.gov/penn-avenue-phase-2",
+        "https://www.rideprt.org/Services/plan-your-trip/",
+        "https://silvereye.org/assets/files/Sistermoon_Education-Guide.pdf",
+        "https://sirikaur.com/MAIN",
+        "https://silvereyephoto.formstack.com/forms/schedule_a_group_visit",
+        "https://silvereye.org/events/camera-as-a-creative-tool",
+        "https://secure.qgiv.com/for/educatio/event/camera-as-a-creative-tool/",
+        "https://silvereye.org/events/chance-encounters-double-exposures-2",
+        "https://secure.qgiv.com/for/educatio/event/double-exposures/",
+        "https://www.silvereye.org/events/film-scanning-basics",
+        "https://secure.qgiv.com/for/educatio/event/film-scanning-basics/",
+        "https://silvereye.org/about/lab-silver-eye",
+        "https://silvereye.org/education/services",
+        "https://silvereye.org/education/members"
+      ],
+      "source_check": {
+        "date": "2026-12-27",
+        "summary": "Original exhibition reporting links to the gallery and education guides, artist interview and publisher. Calculated five remaining Saturday options and print sizes. Checked holiday break, which building to visit, studio fees, workshops and posted access conflicts."
+      }
+    }
+  ],
+  "preflight": {
+    "repeatable_search_benchmarks": {
+      "measurement": "Exact queries in Chrome with pws=0, visible Web headings, IP location and URL versus leading sources. Observe rank independently from submissions. Use direct GSC for clicks and impressions.",
+      "entries": [
+        {
+          "section": "neighborhoods",
+          "slug": "carrick",
+          "query": "Carrick Pittsburgh food distribution January 9",
+          "baseline": {
+            "checked_at": "2026-12-27",
+            "footer_location": "Zelienople, Pennsylvania",
+            "source": "Chrome Google Web pws=0, results not personalized. Position among visible linked web headings. Release-day result may reflect an earlier version.",
+            "wire_article_on_first_page": false,
+            "wire_web_result_position": null,
+            "leading_relevant_sites": [
+              "pittsburghfoodbank.org",
+              "pittsburghmorning.com",
+              "pittsburghfoodbank.org",
+              "www.facebook.com",
+              "lovecarrick.org"
+            ],
+            "linked_web_headings_checked": 9
+          },
+          "next_check": "2027-01-03",
+          "capture": "Check unchanged query and exact article on Google Web in Chrome, record footer, normal result position, competing outlets and GSC URL metrics separately."
+        },
+        {
+          "section": "neighborhoods",
+          "slug": "oakland",
+          "query": "Oakland Pittsburgh winter activities for families",
+          "baseline": {
+            "checked_at": "2026-12-27",
+            "footer_location": "Zelienople, Pennsylvania",
+            "source": "Chrome Google Web pws=0, results not personalized. Position among visible linked web headings. Release-day result may reflect an earlier version.",
+            "wire_article_on_first_page": false,
+            "wire_web_result_position": null,
+            "leading_relevant_sites": [
+              "marybethmillerphotography.com",
+              "www.visitpittsburgh.com",
+              "www.reddit.com",
+              "pittsburgh.kidsoutandabout.com",
+              "www.visitpa.com"
+            ],
+            "linked_web_headings_checked": 9
+          },
+          "next_check": "2027-01-03",
+          "capture": "Check unchanged query and exact article on Google Web in Chrome, record footer, normal result position, competing outlets and GSC URL metrics separately."
+        },
+        {
+          "section": "news",
+          "slug": "squirrel-hill-farmers-market-december-2026",
+          "query": "Squirrel Hill farmers market winter dates Pittsburgh",
+          "baseline": {
+            "checked_at": "2026-12-27",
+            "footer_location": "Zelienople, Pennsylvania",
+            "source": "Chrome Google Web pws=0, results not personalized. Position among visible linked web headings. Release-day result may reflect an earlier version.",
+            "wire_article_on_first_page": true,
+            "wire_web_result_position": 4,
+            "leading_relevant_sites": [
+              "www.pittsburghpa.gov",
+              "www.facebook.com",
+              "allisonpochapin.com",
+              "www.thepittsburghwire.com",
+              "www.pittsburghpa.gov"
+            ],
+            "linked_web_headings_checked": 8
+          },
+          "next_check": "2027-01-03",
+          "capture": "Check unchanged query and exact article on Google Web in Chrome, record footer, normal result position, competing outlets and GSC URL metrics separately."
+        },
+        {
+          "section": "news",
+          "slug": "pittsburgh-2027-budget-hearing-december-10",
+          "query": "Pittsburgh 2027 city budget property tax dates",
+          "baseline": {
+            "checked_at": "2026-12-27",
+            "footer_location": "Zelienople, Pennsylvania",
+            "source": "Chrome Google Web pws=0, results not personalized. Position among visible linked web headings. Release-day result may reflect an earlier version.",
+            "wire_article_on_first_page": false,
+            "wire_web_result_position": null,
+            "leading_relevant_sites": [
+              "www.pittsburghpa.gov",
+              "www.pittsburghpa.gov",
+              "www.thepittsburghwire.com",
+              "cityhallradar.com",
+              "www.facebook.com"
+            ],
+            "linked_web_headings_checked": 9,
+            "different_wire_url_visible_at": 3
+          },
+          "next_check": "2027-01-03",
+          "capture": "Check unchanged query and exact article on Google Web in Chrome, record footer, normal result position, competing outlets and GSC URL metrics separately."
+        },
+        {
+          "section": "guides",
+          "slug": "pittsburgh-trash-recycling-schedule",
+          "query": "Pittsburgh recycling schedule January 2027",
+          "baseline": {
+            "checked_at": "2026-12-27",
+            "footer_location": "Zelienople, Pennsylvania",
+            "source": "Chrome Google Web pws=0, results not personalized. Position among visible linked web headings. Release-day result may reflect an earlier version.",
+            "wire_article_on_first_page": true,
+            "wire_web_result_position": 2,
+            "leading_relevant_sites": [
+              "www.pittsburghpa.gov",
+              "www.thepittsburghwire.com",
+              "www.pittsburghpa.gov",
+              "govtribe.com",
+              "www.pittsburghpa.gov"
+            ],
+            "linked_web_headings_checked": 8
+          },
+          "next_check": "2027-01-03",
+          "capture": "Check unchanged query and exact article on Google Web in Chrome, record footer, normal result position, competing outlets and GSC URL metrics separately."
+        },
+        {
+          "section": "news",
+          "slug": "silver-eye-sistermoon-siri-kaur-pittsburgh-january-2027",
+          "query": "Silver Eye Pittsburgh Sistermoon gallery hours",
+          "baseline": {
+            "checked_at": "2026-12-27",
+            "footer_location": "Zelienople, Pennsylvania",
+            "source": "Chrome Google Web pws=0, results not personalized. Position among visible linked web headings. Release-day result may reflect an earlier version.",
+            "wire_article_on_first_page": false,
+            "wire_web_result_position": null,
+            "leading_relevant_sites": [
+              "silvereye.org",
+              "silvereye.org",
+              "silvereye.org",
+              "silvereye.org",
+              "www.facebook.com"
+            ],
+            "linked_web_headings_checked": 9
+          },
+          "next_check": "2027-01-03",
+          "capture": "Check unchanged query and exact article on Google Web in Chrome, record footer, normal result position, competing outlets and GSC URL metrics separately."
+        }
+      ]
+    }
+  },
+  "search_submission_receipts": {
+    "date": "2026-12-27",
+    "indexnow": {
+      "http_status": 200,
+      "canonical_urls": [
+        "https://www.thepittsburghwire.com/neighborhoods/carrick/",
+        "https://www.thepittsburghwire.com/neighborhoods/oakland/",
+        "https://www.thepittsburghwire.com/news/squirrel-hill-farmers-market-december-2026",
+        "https://www.thepittsburghwire.com/news/pittsburgh-2027-budget-hearing-december-10",
+        "https://www.thepittsburghwire.com/guides/pittsburgh-trash-recycling-schedule/",
+        "https://www.thepittsburghwire.com/news/silver-eye-sistermoon-siri-kaur-pittsburgh-january-2027"
+      ],
+      "receipts": [
+        {
+          "urls": [
+            "https://www.thepittsburghwire.com/neighborhoods/carrick/",
+            "https://www.thepittsburghwire.com/neighborhoods/oakland/",
+            "https://www.thepittsburghwire.com/news/squirrel-hill-farmers-market-december-2026",
+            "https://www.thepittsburghwire.com/news/pittsburgh-2027-budget-hearing-december-10",
+            "https://www.thepittsburghwire.com/guides/pittsburgh-trash-recycling-schedule/",
+            "https://www.thepittsburghwire.com/news/silver-eye-sistermoon-siri-kaur-pittsburgh-january-2027"
+          ],
+          "submitted": "2026-12-27T23:37:34.107191+00:00",
+          "key_checked": true,
+          "http": 200,
+          "response": ""
+        }
+      ]
+    },
+    "brave": {
+      "directly_accepted_urls": [
+        "https://www.thepittsburghwire.com/neighborhoods/carrick/",
+        "https://www.thepittsburghwire.com/neighborhoods/oakland/",
+        "https://www.thepittsburghwire.com/news/squirrel-hill-farmers-market-december-2026",
+        "https://www.thepittsburghwire.com/news/pittsburgh-2027-budget-hearing-december-10",
+        "https://www.thepittsburghwire.com/guides/pittsburgh-trash-recycling-schedule/",
+        "https://www.thepittsburghwire.com/news/silver-eye-sistermoon-siri-kaur-pittsburgh-january-2027"
+      ],
+      "confirmation": "Success. Thank you for your submission."
+    },
+    "follow_up_batches": [
+      {
+        "date": "2026-12-27",
+        "urls": [
+          "https://www.thepittsburghwire.com/neighborhoods/carrick/",
+          "https://www.thepittsburghwire.com/neighborhoods/oakland/",
+          "https://www.thepittsburghwire.com/news/squirrel-hill-farmers-market-december-2026",
+          "https://www.thepittsburghwire.com/news/pittsburgh-2027-budget-hearing-december-10",
+          "https://www.thepittsburghwire.com/guides/pittsburgh-trash-recycling-schedule/",
+          "https://www.thepittsburghwire.com/news/silver-eye-sistermoon-siri-kaur-pittsburgh-january-2027"
+        ],
+        "indexnow_http_status": 200,
+        "brave_direct_confirmed": true
+      }
+    ]
+  },
+  "direct_brave_remaining": 0,
+  "related_commits": [
+    "b59a3cf0211eb152df2bc0d31b5ff93847bb25d4"
+  ],
+  "updated_navigation": {
+    "verification": [
+      {
+        "url": "https://www.thepittsburghwire.com/",
+        "http": 200,
+        "canonical": "https://www.thepittsburghwire.com/",
+        "discovery_target": "https://www.thepittsburghwire.com/news/silver-eye-sistermoon-siri-kaur-pittsburgh-january-2027",
+        "checked": "2026-12-27T23:37:51.350986+00:00"
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/news/",
+        "http": 200,
+        "canonical": "https://www.thepittsburghwire.com/news/",
+        "discovery_target": "https://www.thepittsburghwire.com/news/silver-eye-sistermoon-siri-kaur-pittsburgh-january-2027",
+        "checked": "2026-12-27T23:37:51.352488+00:00"
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/news/neighborhoods/",
+        "http": 200,
+        "canonical": "https://www.thepittsburghwire.com/news/neighborhoods/",
+        "discovery_target": "https://www.thepittsburghwire.com/news/silver-eye-sistermoon-siri-kaur-pittsburgh-january-2027",
+        "checked": "2026-12-27T23:37:51.352990+00:00"
+      }
+    ],
+    "indexnow_http": 200,
+    "brave_direct_confirmed": true,
+    "submitted": "2026-12-27T23:37:52.046149+00:00",
+    "receipt": {
+      "urls": [
+        "https://www.thepittsburghwire.com/",
+        "https://www.thepittsburghwire.com/news/",
+        "https://www.thepittsburghwire.com/news/neighborhoods/"
+      ],
+      "submitted": "2026-12-27T23:37:52.046149+00:00",
+      "key_checked": true,
+      "http": 200,
+      "response": ""
+    },
+    "scope": "Homepage, main archive and neighborhoods category were refreshed with the new exhibition link and submitted separately. All three had prior acknowledgements."
+  }
+}
