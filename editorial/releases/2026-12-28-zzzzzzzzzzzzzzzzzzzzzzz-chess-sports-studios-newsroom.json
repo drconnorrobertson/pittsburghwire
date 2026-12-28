@@ -1,0 +1,672 @@
+{
+  "date": "2026-12-28",
+  "status": "published_verified",
+  "production_commit": "3103b801a25f8a201fc6ea7b2ed1f9e1c645d18f",
+  "quality_check": "Production body, sitemap, canonical and mobile Chrome paragraph checks. Each article exceeded 2000 words after excluding the first three paragraphs.",
+  "entries": [
+    {
+      "section": "news",
+      "slug": "pittsburgh-chess-club-january-open-house-beginner-classes-2027",
+      "url": "https://www.thepittsburghwire.com/news/pittsburgh-chess-club-january-open-house-beginner-classes-2027",
+      "status": "published_verified",
+      "production_commit": "3103b801a25f8a201fc6ea7b2ed1f9e1c645d18f",
+      "content_review": "Checked the chess club move notice and hours against its empty open house feed. Counted dated sessions for adults and children, compared member ages, three monthly costs, library listings and all ten service dates from the PRT timetable. Flagged different registration grade ranges.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/pittsburgh-chess-club-january-open-house-beginner-classes-2027",
+        "verified_at": "2026-12-28T19:07:30.572226+00:00",
+        "http": 200,
+        "words": 2979,
+        "body_sha256": "152e86bc39f48e531f3c18055f9eb1df03ca7167beec5e66852f9a92cb439471",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-28"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_after_three_lead_paragraphs": 2790,
+        "rendered_html_paragraph_count_with_jumps": 2996,
+        "visible_paragraph_words_chrome": 2979,
+        "count_note": "Counted visible main paragraphs. Excluded headings, related links and surrounding layout.",
+        "horizontal_overflow_px": 0,
+        "broken_fragment_targets": 0,
+        "main_sitemap_occurrences": 1,
+        "news_sitemap_occurrences": 1,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission.",
+        "brave_at": "2026-12-28T19:07:33.894Z",
+        "date_modified": "2026-12-28"
+      },
+      "follow_up_check_from": "2027-01-02",
+      "follow_up": "Check the January 4 event against both calendars and verify on Jan 4 before doors. Retire the first date Jan 5. Check Oakdale grades Jan 6, Oakmont Jan 8 and Jan 22, junior classes Jan 9, Monday registration Jan 17, Feb 1 open house and February end dates. Verify posted fees and bus service upon changes.",
+      "follow_up_sources": [
+        "https://pittsburghchessclub.org/club-hours/",
+        "https://pittsburghchessclub.org/open-house/",
+        "https://pittsburghchessclub.org/membership/",
+        "https://pittsburghchessclub.org/",
+        "https://pittsburghchessclub.org/about-us/",
+        "https://pittsburghchessclub.org/club-classes/",
+        "https://pittsburghchessclub.org/knowledge-base/education-faq/",
+        "https://www.rideprt.org/developerresources/",
+        "https://www.rideprt.org/Services/plan-your-trip/",
+        "https://rideprt.org/fares-and-payment",
+        "https://westernallegheny.librarycalendar.com/event/chess-club-queens-gambit-23056",
+        "https://westernallegheny.librarycalendar.com/event/chess-club-queens-gambit-23057",
+        "https://westernallegheny.librarycalendar.com/event/chess-club-queens-gambit-23058",
+        "https://westernallegheny.librarycalendar.com/event/chess-club-queens-gambit-23059",
+        "https://oakmont.librarycalendar.com/event/adult-chess-club-5774",
+        "https://oakmont.librarycalendar.com/event/adult-chess-club-5775",
+        "https://oakmont.librarycalendar.com/event/adult-chess-club-5776"
+      ],
+      "related_links": [
+        "/news/pittsburgh-used-and-rental-board-games",
+        "/news/millvale-free-guitar-classes-etna-ukulele-january-2027"
+      ],
+      "source_check": {
+        "date": "2026-12-28",
+        "summary": "Checked the chess club move notice and hours against its empty open house feed. Counted dated sessions for adults and children, compared member ages, three monthly costs, library listings and all ten service dates from the PRT timetable. Flagged different registration grade ranges."
+      },
+      "original_publication_date": "2026-12-28",
+      "search_console": {
+        "status": "Pending direct inspection",
+        "next_check": "2026-12-31"
+      }
+    },
+    {
+      "section": "news",
+      "slug": "pittsburgh-archery-lessons-range-three-options",
+      "url": "https://www.thepittsburghwire.com/news/pittsburgh-archery-lessons-range-three-options",
+      "status": "updated_verified",
+      "production_commit": "3103b801a25f8a201fc6ea7b2ed1f9e1c645d18f",
+      "content_review": "Compared the youth calendar, session hours, enrollment and fees with city recreation listings. Distinguished projected dates, holiday closures and legacy contacts. Rechecked related business cards.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/pittsburgh-archery-lessons-range-three-options",
+        "verified_at": "2026-12-28T19:07:30.580644+00:00",
+        "http": 200,
+        "words": 2655,
+        "body_sha256": "4d99c55578f9cab4680850f416f5dda6eb0c2b057ed6777616d2670ba54514ce",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-28"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_after_three_lead_paragraphs": 2491,
+        "rendered_html_paragraph_count_with_jumps": 2677,
+        "visible_paragraph_words_chrome": 2655,
+        "count_note": "Counted visible main paragraphs. Excluded headings, related links and surrounding layout.",
+        "horizontal_overflow_px": 0,
+        "broken_fragment_targets": 0,
+        "main_sitemap_occurrences": 1,
+        "news_sitemap_occurrences": 0,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission.",
+        "brave_at": "2026-12-28T19:07:35.399Z",
+        "date_modified": "2026-12-28"
+      },
+      "follow_up_check_from": "2026-12-29",
+      "follow_up": "Dec 29–31 check city hours, Cabot closure and Sunday program availability. Reconfirm first morning timing by Jan 2. Refresh Jan 3–6 and Jan 12 after each event. Resolve the organizer and date-page discrepancy before quoting an arrival time without qualification.",
+      "follow_up_sources": [
+        "https://northsidesportsmen.com/youth-intro-to-archery-winter-2027/",
+        "https://www.signupgenius.com/go/60B0D4AACAA2FA5FB6-68127534-introduction",
+        "https://northsidesportsmen.com/directions/",
+        "https://northsidesportsmen.com/event/youth-introduction-to-archery-8/?instance_id=8558",
+        "https://www.pittsburghpa.gov/Recreation-Events/CitiParks/Recreation-Centers/Brookline-Recreation-Center",
+        "https://www.pittsburghpa.gov/News-articles/Homepage/Mayor-Corey-O%E2%80%99Connor-Announces-CitiParks-Winter-Camps-to-Support-Pittsburgh-Families-During-Holiday-Break",
+        "https://www.pittsburghpa.gov/Recreation-Events/CitiParks/Recreation-Centers",
+        "https://thearchersedge.com/services/",
+        "https://thearchersedge.com/contact/",
+        "https://northsidesportsmen.com/indoor-archery-league-begins-jan-12th-2027/",
+        "https://northsidesportsmen.com/events/indoor-archery-league/",
+        "https://www.llbeanoutdoors.com/activity/private-one-hour-archery-lesson-gibsonia",
+        "https://www.alleghenycounty.us/Parks-and-Events/Activities/Archery",
+        "https://www.alleghenycounty.us/Parks-and-Events/Parks/About-County-Parks/Contact-the-Parks-Department",
+        "https://cabotarchery.com/",
+        "https://www.pittsburghpa.gov/Resident-Services/Americans-with-Disabilities-Act-ADA-Disability-Rights/Make-an-Accommodations-Request"
+      ],
+      "related_links": [
+        "/news/pittsburgh-free-youth-volleyball-west-penn-winter-2027",
+        "/news/pittsburgh-indoor-climbing-two-first-visit-options",
+        "/news/pittsburgh-youth-hockey-beginners-winter-2027"
+      ],
+      "source_check": {
+        "date": "2026-12-28",
+        "summary": "Compared the youth calendar, session hours, enrollment and fees with city recreation listings. Distinguished projected dates, holiday closures and legacy contacts. Rechecked related business cards."
+      },
+      "original_publication_date": "2026-10-13",
+      "previous_version": "Existing editorial page. Persistent URL and actual reporting update date.",
+      "search_console": {
+        "status": "Pending direct inspection",
+        "next_check": "2026-12-31"
+      }
+    },
+    {
+      "section": "news",
+      "slug": "pittsburgh-indoor-climbing-two-first-visit-options",
+      "url": "https://www.thepittsburghwire.com/news/pittsburgh-indoor-climbing-two-first-visit-options",
+      "status": "updated_verified",
+      "production_commit": "3103b801a25f8a201fc6ea7b2ed1f9e1c645d18f",
+      "content_review": "Compared the $35 two-person climbing introduction with two drop-ins, school visits, holiday dates, supervision and access. Highlighted the conflicting youth club signup window and confirmed transit options.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/pittsburgh-indoor-climbing-two-first-visit-options",
+        "verified_at": "2026-12-28T19:07:30.587281+00:00",
+        "http": 200,
+        "words": 3122,
+        "body_sha256": "6e7e21b24fbe71ebb126d698caf8a696b68a7fe4668dcd109809a30b654ea925",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-28"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_after_three_lead_paragraphs": 2952,
+        "rendered_html_paragraph_count_with_jumps": 3150,
+        "visible_paragraph_words_chrome": 3122,
+        "count_note": "Counted visible main paragraphs. Excluded headings, related links and surrounding layout.",
+        "horizontal_overflow_px": 0,
+        "broken_fragment_targets": 0,
+        "main_sitemap_occurrences": 1,
+        "news_sitemap_occurrences": 0,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission.",
+        "brave_at": "2026-12-28T19:07:36.963Z",
+        "date_modified": "2026-12-28"
+      },
+      "follow_up_check_from": "2026-12-31",
+      "follow_up": "Check holiday schedules Dec 31 and Jan 1. Remove elapsed notices Jan 4 and recheck Jan 7–10, 15–19 for special prices. Confirm January youth club status and recheck PRT and first-visit rates.",
+      "follow_up_sources": [
+        "https://www.ascendclimbing.com/locations/point-breeze-pittsburgh",
+        "https://ironcityboulders.com/visit/",
+        "https://www.ascendclimbing.com/your-visit/faqs",
+        "https://ironcityboulders.com/programs/classes/",
+        "https://app.rockgympro.com/b/widget/?a=offering&iframeid=&mode=p&offering_guid=e2ffc74fb75a4308bab3833d1b3e2af7",
+        "https://www.ascendclimbing.com/your-visit/admission",
+        "https://ironcityboulders.com/visit/kids-climb-for-cheap-at-icb/",
+        "https://www.ascendclimbing.com/your-visit/first-visit",
+        "https://ironcityboulders.com/visit/about/gym-policies/",
+        "https://ironcityboulders.com/programs/kids/discover-climbing-club/",
+        "https://ironcityboulders.com/",
+        "https://www.rideprt.org/business-center/developer-resources/",
+        "https://www.rideprt.org/Services/plan-your-trip/"
+      ],
+      "related_links": [
+        "/news/pittsburgh-public-schools-winter-break-2026-2027",
+        "/neighborhoods/point-breeze-north/",
+        "/neighborhoods/upper-lawrenceville/",
+        "/news/north-park-south-park-ice-skating-holiday-hours-prices-2026-2027"
+      ],
+      "source_check": {
+        "date": "2026-12-28",
+        "summary": "Compared the $35 two-person climbing introduction with two drop-ins, school visits, holiday dates, supervision and access. Highlighted the conflicting youth club signup window and confirmed transit options."
+      },
+      "original_publication_date": "2026-10-13",
+      "previous_version": "Existing editorial page. Persistent URL and actual reporting update date.",
+      "search_console": {
+        "status": "Pending direct inspection",
+        "next_check": "2026-12-31"
+      }
+    },
+    {
+      "section": "news",
+      "slug": "pittsburgh-glass-center-first-class-options",
+      "url": "https://www.thepittsburghwire.com/news/pittsburgh-glass-center-first-class-options",
+      "status": "updated_verified",
+      "production_commit": "3103b801a25f8a201fc6ea7b2ed1f9e1c645d18f",
+      "content_review": "Compared five types of beginner workshop with the January catalog. Verified tuition per pair, ages, availability snapshots, weekend pickup and second visits. Removed obsolete practice examples. Checked the structured question list against the visible story.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/pittsburgh-glass-center-first-class-options",
+        "verified_at": "2026-12-28T19:07:30.593663+00:00",
+        "http": 200,
+        "words": 3645,
+        "body_sha256": "22d6dd5570c5b6227db83970678e4db5042e534aea3575138226abd89f736596",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-28"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_after_three_lead_paragraphs": 3478,
+        "rendered_html_paragraph_count_with_jumps": 3672,
+        "visible_paragraph_words_chrome": 3645,
+        "count_note": "Counted visible main paragraphs. Excluded headings, related links and surrounding layout.",
+        "horizontal_overflow_px": 0,
+        "broken_fragment_targets": 0,
+        "main_sitemap_occurrences": 1,
+        "news_sitemap_occurrences": 0,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission.",
+        "brave_at": "2026-12-28T19:07:38.414Z",
+        "date_modified": "2026-12-28"
+      },
+      "follow_up_check_from": "2026-12-29",
+      "follow_up": "Check cancellation timing Dec 29. Check winter hours Jan 2 and openings Jan 4–5. Replace January 5 lead after 6 p.m. Check pickup dates January 8–10, 16, 17 and 31 and the posted age exception before quoting a minimum.",
+      "follow_up_sources": [
+        "https://www.pittsburghglasscenter.org/classes/",
+        "https://www.pittsburghglasscenter.org/class-details/?classId=a8b5bf60d8a811f185ff0affe5650d13",
+        "https://www.pittsburghglasscenter.org/class-details/?classId=aa0c2e7bd8a811f185ff0affe5650d13",
+        "https://www.pittsburghglasscenter.org/about-our-classes/",
+        "https://www.pittsburghglasscenter.org/accessibility/",
+        "https://www.pittsburghglasscenter.org/class-details/?classId=95437ea1d8a811f185ff0affe5650d13",
+        "https://www.pittsburghglasscenter.org/class-details/?classId=a42e11cdd8a811f185ff0affe5650d13",
+        "https://www.pittsburghglasscenter.org/class-details/?classId=9ef6d7c5d8a811f185ff0affe5650d13",
+        "https://www.pittsburghglasscenter.org/class-details/?classId=983def41d8a811f185ff0affe5650d13",
+        "https://www.pittsburghglasscenter.org/class-details/?classId=32f04d43d94911f185ff0affe5650d13",
+        "https://www.pittsburghglasscenter.org/class-policies/",
+        "https://www.pittsburghglasscenter.org/class-details/?classId=a458a519dd4b11f185ff0affe5650d13",
+        "https://www.pittsburghglasscenter.org/class-details/?classId=bda02984d65c11f185ff0affe5650d13",
+        "https://www.pittsburghglasscenter.org/class-details/?classId=c2000547d65c11f185ff0affe5650d13",
+        "https://www.pittsburghglasscenter.org/walk-in-make-it-now/",
+        "https://www.pittsburghglasscenter.org/plan-a-visit/",
+        "https://www.pittsburghglasscenter.org/class-details/?classId=b8b8391b968211f185ff0affe5650d13",
+        "https://www.pittsburghglasscenter.org/frequently-asked-questions/",
+        "https://www.pittsburghglasscenter.org/contact-us/"
+      ],
+      "related_links": [
+        "/guides/plan-contemporary-craft-material-looking-visit/",
+        "/directory/pittsburgh-glass-center/",
+        "/news/pittsburgh-is-craft-initiative-glass-center-2026",
+        "/news/pittsburgh-glass-center-free-community-day-january-18-2027",
+        "/news/pittsburgh-glass-center-scholarships-january-2027",
+        "/directory",
+        "/news/pittsburgh-adult-sewing-lessons-three-learning-options",
+        "/news/pittsburgh-chess-club-january-open-house-beginner-classes-2027",
+        "/news/pittsburgh-indoor-climbing-two-first-visit-options",
+        "/news/",
+        "/news/business/",
+        "/news/real-estate/",
+        "/news/development/",
+        "/news/people/",
+        "/news/neighborhoods/",
+        "/best/",
+        "/neighborhoods",
+        "/weekly",
+        "/author",
+        "/contact",
+        "/about",
+        "/privacy"
+      ],
+      "source_check": {
+        "date": "2026-12-28",
+        "summary": "Compared five types of beginner workshop with the January catalog. Verified tuition per pair, ages, availability snapshots, weekend pickup and second visits. Removed obsolete practice examples. Checked the structured question list against the visible story."
+      },
+      "original_publication_date": "2026-10-13",
+      "previous_version": "Existing editorial page. Persistent URL and actual reporting update date.",
+      "search_console": {
+        "status": "Pending direct inspection",
+        "next_check": "2026-12-31"
+      }
+    },
+    {
+      "section": "news",
+      "slug": "jacks-run-bridge-ross-replacement-detour-november-2026",
+      "url": "https://www.thepittsburghwire.com/news/jacks-run-bridge-ross-replacement-detour-november-2026",
+      "status": "updated_verified",
+      "production_commit": "3103b801a25f8a201fc6ea7b2ed1f9e1c645d18f",
+      "content_review": "After 2 p.m. compared the PennDOT Monday shoulder and reversible lane windows against the current county closure and December 2027 estimated end. The two scheduled I-279 windows passed. Kept the road detour visible and avoided claiming crews finished.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/jacks-run-bridge-ross-replacement-detour-november-2026",
+        "verified_at": "2026-12-28T19:07:30.598939+00:00",
+        "http": 200,
+        "words": 2557,
+        "body_sha256": "d83033c20e2da9f1fc05b2ea7163b7e0441a3378f4b8086307dad9ef5b45945d",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-28"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_after_three_lead_paragraphs": 2370,
+        "rendered_html_paragraph_count_with_jumps": 2557,
+        "visible_paragraph_words_chrome": 2557,
+        "count_note": "Counted visible main paragraphs. Excluded headings, related links and surrounding layout.",
+        "horizontal_overflow_px": 0,
+        "broken_fragment_targets": 0,
+        "main_sitemap_occurrences": 1,
+        "news_sitemap_occurrences": 0,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission.",
+        "brave_at": "2026-12-28T19:07:39.885Z",
+        "date_modified": "2026-12-28"
+      },
+      "follow_up_check_from": "2027-01-02",
+      "follow_up": "Review Ross bridge project and any later I-279 release Jan 2. Check May utility milestones and December 2027 completion estimate in the county record.",
+      "follow_up_sources": [
+        "https://alcogis.maps.arcgis.com/apps/mapviewer/index.html?webmap=e40476ba89004073b13e16397ca91a29",
+        "https://engagement.alleghenycounty.us/jacks-run-bridge-no-3-replacement-project",
+        "https://alcogis.maps.arcgis.com/apps/mapviewer/index.html?webmap=f5c4ea7765b041dba9be1ea52416143a",
+        "https://www.rideprt.org/",
+        "https://westviewwater.org/line-replacement-projects/",
+        "https://westviewwater.org/contact-us/",
+        "https://content.govdelivery.com/accounts/PAALLEGHENYCO/bulletins/3e7e743",
+        "https://www.ross.pa.us/alertcenter.aspx?AID=153",
+        "https://ross.pa.us/CivicSend/ViewMessage/message/298627",
+        "https://www.alleghenycounty.us/News-Articles/Allegheny-County-Press-Releases/August-2026-PR/8-14-26-Upcoming-I-279-HOV-Closures-for-Jacks-Run-Bridge-Project-Announced",
+        "https://www.alleghenycounty.us/News-Articles/Allegheny-County-Press-Releases/October-2026/10-21-26-I-279-Lane-Closures",
+        "https://www.pa.gov/agencies/penndot/news-and-media/newsroom/district-11/2026/i-279--i-579--high-occupancy-vehicle--hov--lane-inspection-activ",
+        "https://www.pa.gov/agencies/penndot/news-and-media/newsroom/district-11/2026/i-279-anti-icing-system-maintenance-work-continues-monday-in-all",
+        "https://www.511pa.com/",
+        "https://www.alleghenycounty.us/files/assets/county/v/2/government/budget-amp-finance/2027/final_capital_grants_sa_trust-agency_2027-comprehensive-fiscal-plan.pdf",
+        "https://www.alleghenycounty.us/Projects-and-Initiatives/Public-Works/Projects-and-Closures",
+        "https://www.ross.pa.us/136/Notifications",
+        "https://www.ross.pa.us/alertcenter.aspx?CID=9"
+      ],
+      "related_links": [
+        "/news/pittsburgh-i279-i579-lane-restrictions-november-30-december-4-2026",
+        "/news/allegheny-county-2027-budget-december-1-council",
+        "/municipalities/ross-township/",
+        "/guides/read-street-closure-notice/"
+      ],
+      "source_check": {
+        "date": "2026-12-28",
+        "summary": "After 2 p.m. compared the PennDOT Monday shoulder and reversible lane windows against the current county closure and December 2027 estimated end. The two scheduled I-279 windows passed. Kept the road detour visible and avoided claiming crews finished.",
+        "checked_at": "2026-12-28T14:01:00-05:00"
+      },
+      "original_publication_date": "2026-11-28",
+      "previous_version": "Existing editorial page. Persistent URL and actual reporting update date.",
+      "search_console": {
+        "status": "Pending direct inspection",
+        "next_check": "2026-12-31"
+      },
+      "follow_up_completed_on": "2026-12-28"
+    }
+  ],
+  "search_submission_receipts": {
+    "date": "2026-12-28",
+    "indexnow": {
+      "http_status": 200,
+      "canonical_urls": [
+        "https://www.thepittsburghwire.com/news/pittsburgh-chess-club-january-open-house-beginner-classes-2027",
+        "https://www.thepittsburghwire.com/news/pittsburgh-archery-lessons-range-three-options",
+        "https://www.thepittsburghwire.com/news/pittsburgh-indoor-climbing-two-first-visit-options",
+        "https://www.thepittsburghwire.com/news/pittsburgh-glass-center-first-class-options",
+        "https://www.thepittsburghwire.com/news/jacks-run-bridge-ross-replacement-detour-november-2026"
+      ],
+      "receipts": [
+        {
+          "urls": [
+            "https://www.thepittsburghwire.com/news/pittsburgh-chess-club-january-open-house-beginner-classes-2027",
+            "https://www.thepittsburghwire.com/news/pittsburgh-archery-lessons-range-three-options",
+            "https://www.thepittsburghwire.com/news/pittsburgh-indoor-climbing-two-first-visit-options",
+            "https://www.thepittsburghwire.com/news/pittsburgh-glass-center-first-class-options",
+            "https://www.thepittsburghwire.com/news/jacks-run-bridge-ross-replacement-detour-november-2026"
+          ],
+          "submitted": "2026-12-28T19:07:31.187907+00:00",
+          "key_checked": true,
+          "http": 200,
+          "response": ""
+        }
+      ]
+    },
+    "brave": {
+      "directly_accepted_urls": [
+        "https://www.thepittsburghwire.com/news/pittsburgh-chess-club-january-open-house-beginner-classes-2027",
+        "https://www.thepittsburghwire.com/news/pittsburgh-archery-lessons-range-three-options",
+        "https://www.thepittsburghwire.com/news/pittsburgh-indoor-climbing-two-first-visit-options",
+        "https://www.thepittsburghwire.com/news/pittsburgh-glass-center-first-class-options",
+        "https://www.thepittsburghwire.com/news/jacks-run-bridge-ross-replacement-detour-november-2026"
+      ],
+      "confirmation": "Success. Thank you for your submission.",
+      "confirmations": [
+        {
+          "url": "https://www.thepittsburghwire.com/news/pittsburgh-chess-club-january-open-house-beginner-classes-2027",
+          "confirmed_at": "2026-12-28T19:07:33.894Z",
+          "confirmation": "Success. Thank you for your submission."
+        },
+        {
+          "url": "https://www.thepittsburghwire.com/news/pittsburgh-archery-lessons-range-three-options",
+          "confirmed_at": "2026-12-28T19:07:35.399Z",
+          "confirmation": "Success. Thank you for your submission."
+        },
+        {
+          "url": "https://www.thepittsburghwire.com/news/pittsburgh-indoor-climbing-two-first-visit-options",
+          "confirmed_at": "2026-12-28T19:07:36.963Z",
+          "confirmation": "Success. Thank you for your submission."
+        },
+        {
+          "url": "https://www.thepittsburghwire.com/news/pittsburgh-glass-center-first-class-options",
+          "confirmed_at": "2026-12-28T19:07:38.414Z",
+          "confirmation": "Success. Thank you for your submission."
+        },
+        {
+          "url": "https://www.thepittsburghwire.com/news/jacks-run-bridge-ross-replacement-detour-november-2026",
+          "confirmed_at": "2026-12-28T19:07:39.885Z",
+          "confirmation": "Success. Thank you for your submission."
+        }
+      ]
+    },
+    "follow_up_batches": [
+      {
+        "date": "2026-12-28",
+        "urls": [
+          "https://www.thepittsburghwire.com/",
+          "https://www.thepittsburghwire.com/news/",
+          "https://www.thepittsburghwire.com/news/business/",
+          "https://www.thepittsburghwire.com/news/schools/"
+        ],
+        "indexnow_http_status": 200,
+        "brave_direct_confirmed": true,
+        "receipts": [
+          {
+            "url": "https://www.thepittsburghwire.com/",
+            "confirmed_at": "2026-12-28T19:07:41.348Z",
+            "confirmation": "Success. Thank you for your submission."
+          },
+          {
+            "url": "https://www.thepittsburghwire.com/news/",
+            "confirmed_at": "2026-12-28T19:07:42.814Z",
+            "confirmation": "Success. Thank you for your submission."
+          },
+          {
+            "url": "https://www.thepittsburghwire.com/news/business/",
+            "confirmed_at": "2026-12-28T19:07:44.282Z",
+            "confirmation": "Success. Thank you for your submission."
+          },
+          {
+            "url": "https://www.thepittsburghwire.com/news/schools/",
+            "confirmed_at": "2026-12-28T19:07:46.379Z",
+            "confirmation": "Success. Thank you for your submission."
+          }
+        ]
+      }
+    ]
+  },
+  "direct_brave_remaining": 0,
+  "updated_navigation": {
+    "verification": [
+      {
+        "url": "https://www.thepittsburghwire.com/",
+        "status": 200,
+        "canonical": "https://www.thepittsburghwire.com/",
+        "verified": "2026-12-28T19:07:30.402604+00:00",
+        "linked": [
+          "https://www.thepittsburghwire.com/news/business/",
+          "https://www.thepittsburghwire.com/news/real-estate/",
+          "https://www.thepittsburghwire.com/news/development/",
+          "https://www.thepittsburghwire.com/news/people/",
+          "https://www.thepittsburghwire.com/news/pittsburgh-zoo-kamin-gift-orangutans-2026",
+          "https://www.thepittsburghwire.com/news/pittsburgh-per-scholas-free-tech-training-january-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-opera-partenope-capa-tickets-january-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-home-child-care-course-trying-together-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-glass-center-scholarships-january-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-foundation-trade-school-scholarship-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-first-time-homebuyer-down-payment-assistance",
+          "https://www.thepittsburghwire.com/news/station-square-pittsburgh-redevelopment-tif-plan-december-2026",
+          "https://www.thepittsburghwire.com/news/mellon-square-smithfield-street-restaurant-grant-pittsburgh",
+          "https://www.thepittsburghwire.com/news/westmoreland-museum-mlk-day-open-house-january-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-foundation-fall-grants-food-access-arts-december-2026",
+          "https://www.thepittsburghwire.com/news/pittsburgh-center-for-creative-reuse-january-donations-2027",
+          "https://www.thepittsburghwire.com/news/phipps-native-plant-conference-pittsburgh-2027",
+          "https://www.thepittsburghwire.com/news/north-park-south-park-ice-skating-holiday-hours-prices-2026-2027",
+          "https://www.thepittsburghwire.com/news/national-aviary-internship-open-house-pittsburgh-january-2027",
+          "https://www.thepittsburghwire.com/news/millvale-free-guitar-classes-etna-ukulele-january-2027",
+          "https://www.thepittsburghwire.com/news/literacy-pittsburgh-tutor-training-beechview-shaler-oakland-2027",
+          "https://www.thepittsburghwire.com/news/grow-pittsburgh-garden-primer-phipps-homegrown-winter-2027",
+          "https://www.thepittsburghwire.com/news/community-kitchen-pittsburgh-hazelwood-cooking-essentials-winter-2027",
+          "https://www.thepittsburghwire.com/news/carnegie-museum-free-science-seminars-pittsburgh-2027",
+          "https://www.thepittsburghwire.com/news/assemble-six-inch-art-show-garfield-pittsburgh-2027",
+          "https://www.thepittsburghwire.com/news/andy-warhol-museum-teen-dj-academy-pittsburgh-2027",
+          "https://www.thepittsburghwire.com/news/three-rivers-arts-festival-juried-visual-art-exhibition-2027",
+          "https://www.thepittsburghwire.com/news/story-club-pittsburgh-free-story-slam-city-of-asylum-january-2027",
+          "https://www.thepittsburghwire.com/news/silver-eye-sistermoon-siri-kaur-pittsburgh-january-2027",
+          "https://www.thepittsburghwire.com/news/sewickley-public-library-winter-reading-2027",
+          "https://www.thepittsburghwire.com/news/schenley-ice-rink-mascot-skate-family-prices-pittsburgh-2027",
+          "https://www.thepittsburghwire.com/news/positive-news-pittsburgh",
+          "https://www.thepittsburghwire.com/news/pittsburgh-youth-hockey-beginners-winter-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-symphony-library-concerts-2027-hill-district",
+          "https://www.thepittsburghwire.com/news/pittsburgh-stacks-library-music-2026-albums",
+          "https://www.thepittsburghwire.com/news/pittsburgh-restaurant-week-winter-2027-menus-prices-january",
+          "https://www.thepittsburghwire.com/news/pittsburgh-prt-sunday-bus-routes-weekend-schedule",
+          "https://www.thepittsburghwire.com/news/pittsburgh-promise-scholarship-2027-2028-guide",
+          "https://www.thepittsburghwire.com/news/pittsburgh-mlk-day-of-service-volunteer-january-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-library-biblio-plus-comics-plus-hoopla-january-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-hillman-academy-high-school-internship-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-good-news-neighborhoods-december-2026",
+          "https://www.thepittsburghwire.com/news/pittsburgh-glass-center-free-community-day-january-18-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-free-winter-bird-walks-january-2027",
+          "https://www.thepittsburghwire.com/news/transit/",
+          "https://www.thepittsburghwire.com/news/neighborhoods/",
+          "https://www.thepittsburghwire.com/news/arts-culture/",
+          "https://www.thepittsburghwire.com/news/parks/",
+          "https://www.thepittsburghwire.com/news/resident-resources/"
+        ],
+        "links_match": true
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/news/",
+        "status": 200,
+        "canonical": "https://www.thepittsburghwire.com/news/",
+        "verified": "2026-12-28T19:07:30.359640+00:00",
+        "linked": [
+          "https://www.thepittsburghwire.com/news/pittsburgh-chess-club-january-open-house-beginner-classes-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-archery-lessons-range-three-options",
+          "https://www.thepittsburghwire.com/news/pittsburgh-indoor-climbing-two-first-visit-options",
+          "https://www.thepittsburghwire.com/news/pittsburgh-glass-center-first-class-options",
+          "https://www.thepittsburghwire.com/news/jacks-run-bridge-ross-replacement-detour-november-2026"
+        ],
+        "links_match": true
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/news/business/",
+        "status": 200,
+        "canonical": "https://www.thepittsburghwire.com/news/business/",
+        "verified": "2026-12-28T19:07:30.385952+00:00",
+        "linked": [
+          "https://www.thepittsburghwire.com/news/pittsburgh-chess-club-january-open-house-beginner-classes-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-archery-lessons-range-three-options",
+          "https://www.thepittsburghwire.com/news/pittsburgh-indoor-climbing-two-first-visit-options",
+          "https://www.thepittsburghwire.com/news/pittsburgh-glass-center-first-class-options"
+        ],
+        "links_match": true
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/news/schools/",
+        "status": 200,
+        "canonical": "https://www.thepittsburghwire.com/news/schools/",
+        "verified": "2026-12-28T19:07:30.382877+00:00",
+        "linked": [
+          "https://www.thepittsburghwire.com/news/pittsburgh-chess-club-january-open-house-beginner-classes-2027"
+        ],
+        "links_match": true
+      }
+    ],
+    "indexnow_http": 200,
+    "brave_direct_confirmed": true,
+    "submitted": "2026-12-28T19:07:31.034374+00:00",
+    "receipt": {
+      "urls": [
+        "https://www.thepittsburghwire.com/",
+        "https://www.thepittsburghwire.com/news/",
+        "https://www.thepittsburghwire.com/news/business/",
+        "https://www.thepittsburghwire.com/news/schools/"
+      ],
+      "submitted": "2026-12-28T19:07:31.034374+00:00",
+      "key_checked": true,
+      "http": 200,
+      "response": ""
+    },
+    "scope": "Directory cards and links verified live."
+  },
+  "preflight": {
+    "repeatable_search_benchmarks": {
+      "measurement": "Google Web in browser with personalization disabled. Record ordered hosts and location, publish findings only for observed linked headings. The Dec 28 attempt stopped before a result could be read. Keep those terms out of the Dec 28 comparison.",
+      "entries": [
+        {
+          "slug": "pittsburgh-chess-club-january-open-house-beginner-classes-2027",
+          "section": "news",
+          "query": "Pittsburgh January 2027 beginner chess club open house",
+          "canonical_url": "https://www.thepittsburghwire.com/news/pittsburgh-chess-club-january-open-house-beginner-classes-2027",
+          "next_check": "2027-01-04",
+          "capture": "Manual Google in Chrome. December 28 search returned no observable headings before the wait expired. Collect a fresh baseline for this query, record location, visible competing links and exact Wire URL. Carry it into January 4."
+        },
+        {
+          "slug": "pittsburgh-archery-lessons-range-three-options",
+          "section": "news",
+          "query": "Pittsburgh archery lessons beginner registration January 2027",
+          "canonical_url": "https://www.thepittsburghwire.com/news/pittsburgh-archery-lessons-range-three-options",
+          "next_check": "2027-01-04",
+          "capture": "Manual Google in Chrome. December 28 search returned no observable headings before the wait expired. Collect a fresh baseline for this query, record location, visible competing links and exact Wire URL. Carry it into January 4."
+        },
+        {
+          "slug": "pittsburgh-indoor-climbing-two-first-visit-options",
+          "section": "news",
+          "query": "Pittsburgh indoor climbing first visit prices",
+          "canonical_url": "https://www.thepittsburghwire.com/news/pittsburgh-indoor-climbing-two-first-visit-options",
+          "next_check": "2027-01-04",
+          "capture": "Manual Google in Chrome. December 28 search returned no observable headings before the wait expired. Collect a fresh baseline for this query, record location, visible competing links and exact Wire URL. Carry it into January 4."
+        },
+        {
+          "slug": "pittsburgh-glass-center-first-class-options",
+          "section": "news",
+          "query": "Pittsburgh Glass Center first class January 2027",
+          "canonical_url": "https://www.thepittsburghwire.com/news/pittsburgh-glass-center-first-class-options",
+          "next_check": "2027-01-04",
+          "capture": "Manual Google in Chrome. December 28 search returned no observable headings before the wait expired. Collect a fresh baseline for this query, record location, visible competing links and exact Wire URL. Carry it into January 4."
+        }
+      ]
+    }
+  },
+  "newsroom_evidence": {
+    "scope": "Three winter guides retain October 13 publication dates. The chess feature is new. Bridge report closes the 2 pm PennDOT source check. Editorial time is local. No additional ranking measurements used in this release.",
+    "location_check": "Pittsburgh Chess Club About Us and home confirm 2204 Murray Avenue. The FAQ describes the former street. Use the club move notice for the entrance location. Live calendar and all three January calendars cross-checked from the direct pages.",
+    "transit_evidence": "PGH PRT schedule feed downloaded Dec 27, trip exceptions rechecked Dec 28. Stops 31, 10951, 10921, 4407 and all ten service dates checked. Source links accompany the story.",
+    "archive_dates_verified": true,
+    "google_pending": "Direct browser inspection after property limits reset. No provider receipts used as indexing evidence.",
+    "comparison_as_of": "2026-12-28",
+    "peer_benchmark": {
+      "method": "Reviewed stored Google Web linked-heading sequences for the December 28 Chrome samples. Count first host per publication and first exact URL of the site. Count publisher only once per query. Visible heading order omits map and top stories carousels. Personalization disabled in the requested URL. Sixteen of the 121 recorded topics preserve the leading five hosts, so compare competitors on top-three visibility.",
+      "topic_queries": 121,
+      "citywide_queries": 6,
+      "topic_wire_present": 16,
+      "topic_top_three": 8,
+      "topic_first": 2,
+      "topic_first_wire_matched_exact_url": 8,
+      "broad_wire_present": 1,
+      "broad_wire_top_three": 0,
+      "matched_queries_dec27_dec28": 3,
+      "paired_result": "Pittsburgh neighborhood news returned the Wire at #4 both days after community.triblive.com, NEXTpittsburgh and CBS. Dec 28 location absent. The other two linked samples were led by WTAE for Pittsburgh news and VisitPITTSBURGH for things to do in Pittsburgh this weekend. The Wire was absent for those terms on both days.",
+      "competitor_round": "2027-01-04",
+      "console_end": "2026-12-26",
+      "news_clicks": [
+        2164,
+        2227
+      ],
+      "news_impressions": [
+        178701,
+        185778
+      ],
+      "whole_site_clicks": [
+        2742,
+        2749
+      ],
+      "non_news_clicks": [
+        578,
+        522
+      ],
+      "control": "Brave and IndexNow receipts are submission evidence only. Compare the same questions and reader location on Jan 4. Verify console changes directly in Google Search Console after new reports are available."
+    }
+  }
+}
