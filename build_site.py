@@ -620,6 +620,7 @@ def build_category_pages(repo, articles, today=None):
     <section aria-labelledby="neighborhood-resources">
       <h2 id="neighborhood-resources">Volunteer in Pittsburgh</h2>
       <ul>
+        <li><a href="/news/positive-news-pittsburgh">Good news from five Pittsburgh neighborhoods and ways to get involved</a></li>
         <li><a href="/news/pittsburgh-snow-angels-sidewalk-help-2026-2027">Help a neighbor clear their sidewalk with Snow Angels</a></li>
         <li><a href="https://www.treepittsburgh.org/ways-to-support/volunteer/">Find tree care and nursery volunteer opportunities</a></li>
         <li><a href="/contact">Send us a tip about a neighborhood project, volunteer opportunity, or community milestone</a></li>
