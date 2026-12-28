@@ -276,6 +276,27 @@ def reference(item, by_slug, city):
 
 # Keep the map and the reporting on the same canonical page.
 VISIT_GUIDES = {
+    'knoxville': (
+        'Knoxville, Pittsburgh guide to the new library play space',
+        'See the treehouse Knoxville families helped plan, learn the birds from its proposed signs and find Brashear’s afterschool and senior programs.',
+        'Play space and winter birds',
+    ),
+    'larimer': (
+        'Larimer guide to Dry Spell tickets and free senior transit cards',
+        'Compare the early price for East End’s January tasting with regular admission, check January 8 district office hours and find a free fare card for riders 65 and up.',
+        'Julius Street and Kingsley hours',
+    ),
+    'lincoln-lemington-belmar': (
+        'Paulson Recreation Center hours in Lincoln-Lemington-Belmar',
+        'Find the right winter hours, compare Monday art and basketball ages, choose a Tuesday reading group and time two Route 74 trips near Paulson Avenue.',
+        'Paulson winter classes and bus times',
+    ),
+    'lincoln-place': (
+        'Lincoln Place hockey at McBride Park and how to borrow gear',
+        'Compare spring signups and tournament teams, find two Lincoln Place play spaces, plan pickup and check which equipment families can borrow.',
+        'McBride Park, youth hockey and gear',
+    ),
+
     'hazelwood': (
         'Hazelwood, Pittsburgh food pantry dates and cooking classes',
         'Find the January 9 pantry, weekday lunch and meal deliveries on East Elizabeth, then compare Flowers Avenue cooking classes, free career training and kitchen rentals.',
