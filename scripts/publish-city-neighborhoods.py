@@ -276,6 +276,47 @@ def reference(item, by_slug, city):
 
 # Keep the map and the reporting on the same canonical page.
 VISIT_GUIDES = {
+    'mt-washington': (
+        'Mount Washington food pantry sets January 26 pickup on Boggs Avenue',
+        'Check the 12 food bank dates for 2027, two earlier Hilltop grocery options and the Route 43 stops for families going to the pantry and back.',
+        'Food bank dates and the 43 bus',
+    ),
+    'mt-oliver': (
+        'Why Mt. Oliver is both a Pittsburgh neighborhood and a borough',
+        'Check a local address, compare January pickup schedules, find two sewer bill credits and see which school deadline applies on both sides of the line.',
+        'One school district and two local governments',
+    ),
+    'new-homestead': (
+        'New Homestead families can sign up for January 8 science in Munhall',
+        'Compare the 53L from Brierly Lane with a ride from Armorhill, check the January 6 signup deadline and find story time, gaming and knitting at 510 East 10th Avenue.',
+        'Science, library hours and the 53L',
+    ),
+    'north-oakland': (
+        'North Oakland’s Soldiers and Sailors offers tables for two at a love letter reading',
+        'One $165 ticket covers two on February 6. Compare arrival and show times, 71B rides, garage rates and family admission over winter break in Pittsburgh.',
+        'Wartime letters and Soldiers and Sailors family visits',
+    ),
+    'north-shore': (
+        'Pittsburgh North Shore map, stadium T stops and January museum prices',
+        'Locate all four statues outside PNC Park, compare January trains from Gateway and see how The Warhol’s new prices affect a family outing.',
+        'A free stadium walk and winter museum visits',
+    ),
+    'northview-heights': (
+        'Northview Heights clinic holiday hours and the 6 bus to Middle Street',
+        'Check the January 2 Saturday rotation, compare Route 6 arrivals before a 9:30 appointment and find family and film programs in Northview Heights.',
+        'Holiday clinic hours, Route 6 and family programs',
+    ),
+    'oakwood': (
+        'Oakwood Park in Pittsburgh, the baseball field and two tennis courts',
+        'Compare January bus trips on the 31, check the 180-foot diamond at Oakwood Park, reserve a tennis court and see when youth teams can apply for Pirates funding.',
+        'Oakwood Park team dates and equipment grants',
+    ),
+    'overbrook': (
+        'Overbrook families can get free books by mail before spring',
+        'Compare the 2027 book lists, find the Fairhaven trailhead, check which 51 stops serve Concord and save two Pittsburgh school application dates.',
+        'Free books, Fairhaven walks and preschool trips',
+    ),
+
     'middle-hill': (
         'Middle Hill families have until December 30 to sign up for winter basketball',
         'Find youth sports costs, compare swim programs by age and check January garden workshops near Centre Avenue in Pittsburgh’s Middle Hill.',
