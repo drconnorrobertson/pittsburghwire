@@ -69,7 +69,7 @@ NEWS_BEATS = {
     "schools": (
         "Schools", "Pittsburgh Schools and Education News",
         "Follow Pittsburgh Public Schools budgets, school changes, enrollment deadlines, and district calendars.",
-        re.compile(r"(?:^|-)(?:pittsburgh-promise-scholarship|pittsburgh-hillman-academy|greater-pittsburgh-regional-first-robotics|carnegie-mellon-sams|public-schools|school-board|school-district|pittsburgh-foundation-scholarships|pittsburgh-foundation-trade-school-scholarship|breakthrough-pittsburgh|i-voted-sticker-contest|courthouse-holiday-concerts)(?:-|$)"),
+        re.compile(r"(?:^|-)(?:pittsburgh-promise-scholarship|pittsburgh-hillman-academy|greater-pittsburgh-regional-first-robotics|carnegie-mellon-sams|public-schools|school-board|school-district|pittsburgh-foundation-scholarships|pittsburgh-foundation-trade-school-scholarship|literacy-pittsburgh-tutor-training-beechview-shaler-oakland|breakthrough-pittsburgh|i-voted-sticker-contest|courthouse-holiday-concerts)(?:-|$)"),
     ),
     "government": (
         "Local Government", "Pittsburgh and Allegheny County Government News",
