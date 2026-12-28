@@ -1,0 +1,568 @@
+{
+  "date": "2026-12-28",
+  "status": "published_verified",
+  "production_commit": "64ae000ad6a16e7a8b8b33d2b0a75e4f01ce979c",
+  "quality_check": "Production body, sitemap, canonical and mobile Chrome paragraph checks. Each article exceeded 2000 words after excluding the first three paragraphs.",
+  "entries": [
+    {
+      "section": "news",
+      "slug": "let-freedom-sing-pittsburgh-mlk-day-kelly-strayhorn-january-2027",
+      "url": "https://www.thepittsburghwire.com/news/let-freedom-sing-pittsburgh-mlk-day-kelly-strayhorn-january-2027",
+      "status": "published_verified",
+      "production_commit": "64ae000ad6a16e7a8b8b33d2b0a75e4f01ce979c",
+      "content_review": "Read both concert dates and singer instructions on the organizer site and cross-checked dates, times and prices against the theater. Opened both Monday show pages and their box office amount lists in Chrome. Flagged the 2026 reference in the 2027 singer notice. Compared the first-come seating rule with contributions, traced the pantry request to the East End Cooperative Ministry wish list and checked transport from Oakland and Downtown in the published schedule.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/let-freedom-sing-pittsburgh-mlk-day-kelly-strayhorn-january-2027",
+        "verified_at": "2026-12-28T20:59:32.256017+00:00",
+        "http": 200,
+        "words": 3111,
+        "body_sha256": "3f45af71578c9f127daba8baa6eca4cb88b078c992f559b1a4f6da4719e0226a",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-28"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_after_three_lead_paragraphs": 2943,
+        "rendered_html_paragraph_count_with_jumps": 3137,
+        "visible_paragraph_words_chrome": 3111,
+        "count_note": "Counted visible main paragraphs. Excluded headings, related links and surrounding layout.",
+        "horizontal_overflow_px": 0,
+        "broken_fragment_targets": 0,
+        "main_sitemap_occurrences": 1,
+        "news_sitemap_occurrences": 1,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission.",
+        "brave_at": "2026-12-28T20:59:37.493Z",
+        "date_modified": "2026-12-28"
+      },
+      "follow_up_check_from": "2027-01-05",
+      "follow_up": "Jan 5 verify the singer signup year, repertoire and Saturday luncheon and ticket conditions. Verify weekend times, KST afternoon capacity language, EECM list and PRT holiday updates Jan 13 and again Jan 15. After Jan 16 retire church directions as upcoming. Jan 18 recheck the live ticket pages at noon and after 3 pm. Move the full story into past tense Jan 19.",
+      "follow_up_sources": [
+        "https://www.letfreedomsing.net/",
+        "https://kelly-strayhorn.org/events/toward-the-mountaintop-mlk/",
+        "https://rodmanstreetchurch.org/contact-us",
+        "https://www.5678hdat.org/academy",
+        "https://www.centeroflife.org/krunkmovement",
+        "https://www.arysepgh.org/story",
+        "https://kellystrayhorntheater.my.salesforce-sites.com/ticket/#/instances/a0Fjy000000wiyLEAQ",
+        "https://kellystrayhorntheater.my.salesforce-sites.com/ticket/#/instances/a0Fjy000000wJwkEAE",
+        "https://www.letfreedomsing.net/featured-artists.html",
+        "https://kelly-strayhorn.org/events/let-freedom-sing-2027/",
+        "https://www.letfreedomsing.net/resources-for-singers.html",
+        "https://www.eecm.org/give",
+        "https://www.eecm.org/communityfoodservices",
+        "https://www.rideprt.org/developerresources/",
+        "https://www.rideprt.org/service-alerts-and-updates/holiday-schedules/",
+        "https://www.rideprt.org/globalassets/active-schedules/71c.pdf",
+        "https://www.rideprt.org/globalassets/active-schedules/88.pdf",
+        "https://www.rideprt.org/service-alerts-and-updates/",
+        "https://kelly-strayhorn.org/contact/"
+      ],
+      "related_links": [
+        "/news/nafasi-on-centre-mlk-civil-rights-art-call-pittsburgh-2026",
+        "/news/pittsburgh-mlk-day-of-service-volunteer-january-2027",
+        "/news/east-liberty-free-cathedral-concerts-pittsburgh-january-2027"
+      ],
+      "source_check": {
+        "date": "2026-12-28",
+        "summary": "Read both concert dates and singer instructions on the organizer site and cross-checked dates, times and prices against the theater. Opened both Monday show pages and their box office amount lists in Chrome. Flagged the 2026 reference in the 2027 singer notice. Compared the first-come seating rule with contributions, traced the pantry request to the East End Cooperative Ministry wish list and checked transport from Oakland and Downtown in the published schedule."
+      },
+      "original_publication_date": "2026-12-28",
+      "search_console": {
+        "status": "Pending direct inspection",
+        "next_check": "2026-12-31"
+      }
+    },
+    {
+      "section": "news",
+      "slug": "pittsburgh-record-stores-three-vinyl-shopping-stops",
+      "url": "https://www.thepittsburghwire.com/news/pittsburgh-record-stores-three-vinyl-shopping-stops",
+      "status": "updated_verified",
+      "production_commit": "64ae000ad6a16e7a8b8b33d2b0a75e4f01ce979c",
+      "content_review": "Checked the existing trio of record shops. Compared Jan 15 national UPC, pressing and price information with shop order and pickup rules. Kept national list prices separate from local stock and current bargain bin assumptions. Verified two January concerts and distinguished use of gift certificates from resale options.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/pittsburgh-record-stores-three-vinyl-shopping-stops",
+        "verified_at": "2026-12-28T20:59:32.262566+00:00",
+        "http": 200,
+        "words": 3129,
+        "body_sha256": "9fc6275bad40055110db9ccf066ea1a7437aaa43d85a739d2927780621ecb937",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-28"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_after_three_lead_paragraphs": 2990,
+        "rendered_html_paragraph_count_with_jumps": 3157,
+        "visible_paragraph_words_chrome": 3129,
+        "count_note": "Counted visible main paragraphs. Excluded headings, related links and surrounding layout.",
+        "horizontal_overflow_px": 0,
+        "broken_fragment_targets": 0,
+        "main_sitemap_occurrences": 1,
+        "news_sitemap_occurrences": 0,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission.",
+        "brave_at": "2026-12-28T20:59:38.981Z",
+        "date_modified": "2026-12-28"
+      },
+      "follow_up_check_from": "2026-12-31",
+      "follow_up": "Recheck first weekend holiday hours, $3 bins and Attic orders. Check Jan 9 and 24 show prices, availability and showtimes before each date and price changes for Jan 15 releases. Refresh listing and convert dates to past tense after each.",
+      "follow_up_sources": [
+        "https://www.musictomyear.com/",
+        "https://recordstoreday.com/NewReleases/2027-01-15",
+        "https://recordstoreday.com/UPC/732388046782",
+        "https://recordstoreday.com/UPC/881061582281",
+        "https://recordstoreday.com/UPC/199316818277",
+        "https://www.atticrecordstoreinc.com/orders",
+        "https://www.atticrecordstoreinc.com/new-releases",
+        "https://www.atticrecordstoreinc.com/contact",
+        "https://www.atticrecordstoreinc.com/",
+        "https://jerrysrecords.com/about/",
+        "https://jerrysrecords.com/blog/",
+        "https://jerrysrecords.com/product/gift-certificate/",
+        "https://jerrysrecords.com/future-zone/",
+        "https://jerrysrecords.com/",
+        "https://www.musictomyear.com/used-vinyl-records/",
+        "https://www.preservingvinyl.com/copy-of-preserving-dormont",
+        "https://www.thegovernmentcenter.com/",
+        "https://www.thegovernmentcenter.com/event/list",
+        "https://www.thegovernmentcenter.com/events/flashpoint-run-noa-jordan-derek-johnson",
+        "https://events.humanitix.com/flashpoint-run-noa-jordan-derek-johnson/tickets",
+        "https://events.humanitix.com/cruz-camp-boys-in-blue-stripes-dogs-on-water/tickets",
+        "https://www.thegovernmentcenter.com/about",
+        "https://www.atticrecordstoreinc.com/new-records",
+        "https://www.thegovernmentcenter.com/sell-your-records",
+        "https://www.atticrecordstoreinc.com/buying"
+      ],
+      "related_links": [
+        "/directory/attic-record-store/",
+        "/news/pittsburgh-record-shops-concert-visit-guide",
+        "/news/pittsburgh-record-collection-selling-guide"
+      ],
+      "source_check": {
+        "date": "2026-12-28",
+        "summary": "Checked the existing trio of record shops. Compared Jan 15 national UPC, pressing and price information with shop order and pickup rules. Kept national list prices separate from local stock and current bargain bin assumptions. Verified two January concerts and distinguished use of gift certificates from resale options."
+      },
+      "original_publication_date": "2026-10-09",
+      "follow_up_completed_on": "2026-12-28",
+      "previous_version": "Existing editorial page. Persistent URL and actual reporting update date.",
+      "search_console": {
+        "status": "Pending direct inspection",
+        "next_check": "2026-12-31"
+      }
+    },
+    {
+      "section": "news",
+      "slug": "pittsburgh-area-pinball-arcade-games-three-venues",
+      "url": "https://www.thepittsburghwire.com/news/pittsburgh-area-pinball-arcade-games-three-venues",
+      "status": "updated_verified",
+      "production_commit": "64ae000ad6a16e7a8b8b33d2b0a75e4f01ce979c",
+      "content_review": "Checked Pinball PA operator January 1 notice, family admission and single pass math. Compared the Bellevue event calendar with admission and open play, and Strip District bowling charges and family hours with the arcade. Dojo pages readable in browser. No January Dojo session or extended holiday hours assumed.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/pittsburgh-area-pinball-arcade-games-three-venues",
+        "verified_at": "2026-12-28T20:59:32.268563+00:00",
+        "http": 200,
+        "words": 3481,
+        "body_sha256": "aecafda2421cc579fc8bc30100a5cc5406b1f8257c552ace9b17478db429ebde",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-28"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_after_three_lead_paragraphs": 3301,
+        "rendered_html_paragraph_count_with_jumps": 3509,
+        "visible_paragraph_words_chrome": 3481,
+        "count_note": "Counted visible main paragraphs. Excluded headings, related links and surrounding layout.",
+        "horizontal_overflow_px": 0,
+        "broken_fragment_targets": 0,
+        "main_sitemap_occurrences": 1,
+        "news_sitemap_occurrences": 0,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission.",
+        "brave_at": "2026-12-28T20:59:40.439Z",
+        "date_modified": "2026-12-28"
+      },
+      "follow_up_check_from": "2026-12-31",
+      "follow_up": "Before Jan 1 verify Pinball PA hours and Dojo club dates, Coop exceptions and activity prices. Retire New Year opening after Jan 1, recheck family access rules Jan 2 and replace any confirmed expired events.",
+      "follow_up_sources": [
+        "https://www.pinballpa.com/contact-us/",
+        "https://www.pinballpa.com/",
+        "https://www.pinballpa.com/admission/",
+        "https://www.pinballpa.com/memberships/",
+        "https://www.pinballpa.com/games/",
+        "https://pittsburghpinballdojo.com/",
+        "https://pittsburghpinballdojo.com/contact/",
+        "https://coopdevillepgh.com/",
+        "https://coopdevillepgh.com/activities/duckpin-bowling/",
+        "https://coopdevillepgh.com/food-menu/",
+        "https://coopdevillepgh.com/activities/arcades/",
+        "https://coopdevillepgh.com/activities/pin-ball/"
+      ],
+      "related_links": [
+        "/municipalities/bellevue-borough/",
+        "/neighborhoods/strip-district/",
+        "/news/pittsburgh-arcade-party-booking-guide",
+        "/news/pittsburgh-used-and-rental-board-games"
+      ],
+      "source_check": {
+        "date": "2026-12-28",
+        "summary": "Checked Pinball PA operator January 1 notice, family admission and single pass math. Compared the Bellevue event calendar with admission and open play, and Strip District bowling charges and family hours with the arcade. Dojo pages readable in browser. No January Dojo session or extended holiday hours assumed."
+      },
+      "original_publication_date": "2026-10-09",
+      "follow_up_completed_on": "2026-12-28",
+      "previous_version": "Existing editorial page. Persistent URL and actual reporting update date.",
+      "search_console": {
+        "status": "Pending direct inspection",
+        "next_check": "2026-12-31"
+      }
+    },
+    {
+      "section": "news",
+      "slug": "pittsburgh-custom-picture-framing-three-options",
+      "url": "https://www.thepittsburghwire.com/news/pittsburgh-custom-picture-framing-three-options",
+      "status": "updated_verified",
+      "production_commit": "64ae000ad6a16e7a8b8b33d2b0a75e4f01ce979c",
+      "content_review": "Compared framing deadlines, consultation, production ranges and deposits at three operators. Confirmed local printing and ready-made maple products separately using public variant prices and browser. Checked each size, the $69.23 print plus frame example, and Mat layout and lead times against January 30. Illustrated planning windows only.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/pittsburgh-custom-picture-framing-three-options",
+        "verified_at": "2026-12-28T20:59:32.274409+00:00",
+        "http": 200,
+        "words": 3828,
+        "body_sha256": "e62027023544c7bdeb8bed14bb03a2112bb8d466db0dd0a831fb4d06943ae925",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-28"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_after_three_lead_paragraphs": 3639,
+        "rendered_html_paragraph_count_with_jumps": 3855,
+        "visible_paragraph_words_chrome": 3828,
+        "count_note": "Counted visible main paragraphs. Excluded headings, related links and surrounding layout.",
+        "horizontal_overflow_px": 0,
+        "broken_fragment_targets": 0,
+        "main_sitemap_occurrences": 1,
+        "news_sitemap_occurrences": 0,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission.",
+        "brave_at": "2026-12-28T20:59:41.913Z",
+        "date_modified": "2026-12-28"
+      },
+      "follow_up_check_from": "2027-01-04",
+      "follow_up": "Jan 4 recheck Frame Gallery restart and site slots, then verify Concept January 5 opening. Review framing deadlines before Jan 9, remove elapsed pickup targets Jan 30 and confirm maple variants before quoting again.",
+      "follow_up_sources": [
+        "https://www.framegallerypgh.com/faqs",
+        "https://www.framegallerypgh.com/contact",
+        "https://app.acuityscheduling.com/schedule/c8423cbc",
+        "https://www.pghprintship.com/fine-art-reproductions",
+        "https://dotandroseco.com/products/custom-framing-pittsburgh",
+        "https://www.pghprintship.com/",
+        "https://www.pghprintship.com/resources-faq-templates",
+        "https://www.pghprintship.com/new-customer-sample",
+        "https://www.conceptgallery.com/services/framing/",
+        "https://www.conceptgallery.com/contact/",
+        "https://www.framegallerypgh.com/about",
+        "https://www.framegallerypgh.com/printing-services",
+        "https://www.framegallerypgh.com/custom-framing",
+        "https://www.wallflowerframespgh.com/contact1",
+        "https://www.wallflowerframespgh.com/custom-picture-framing",
+        "https://www.wallflowerframespgh.com/mat-board",
+        "https://www.wallflowerframespgh.com/matboards-copy",
+        "https://www.wallflowerframespgh.com/canvas-painting",
+        "https://www.archives.gov/preservation/family-archives/displaying",
+        "https://www.loc.gov/preservation/care/mat.html",
+        "https://www.wallflowerframespgh.com/glass-glazing",
+        "https://www.framegallerypgh.com/"
+      ],
+      "related_links": [
+        "/news/tina-williams-brewer-concept-art-gallery-december-2026"
+      ],
+      "source_check": {
+        "date": "2026-12-28",
+        "summary": "Compared framing deadlines, consultation, production ranges and deposits at three operators. Confirmed local printing and ready-made maple products separately using public variant prices and browser. Checked each size, the $69.23 print plus frame example, and Mat layout and lead times against January 30. Illustrated planning windows only."
+      },
+      "original_publication_date": "2026-10-13",
+      "follow_up_completed_on": "2026-12-28",
+      "previous_version": "Existing editorial page. Persistent URL and actual reporting update date.",
+      "search_console": {
+        "status": "Pending direct inspection",
+        "next_check": "2026-12-31"
+      }
+    }
+  ],
+  "search_submission_receipts": {
+    "date": "2026-12-28",
+    "indexnow": {
+      "http_status": 200,
+      "canonical_urls": [
+        "https://www.thepittsburghwire.com/news/let-freedom-sing-pittsburgh-mlk-day-kelly-strayhorn-january-2027",
+        "https://www.thepittsburghwire.com/news/pittsburgh-record-stores-three-vinyl-shopping-stops",
+        "https://www.thepittsburghwire.com/news/pittsburgh-area-pinball-arcade-games-three-venues",
+        "https://www.thepittsburghwire.com/news/pittsburgh-custom-picture-framing-three-options"
+      ],
+      "receipts": [
+        {
+          "urls": [
+            "https://www.thepittsburghwire.com/news/let-freedom-sing-pittsburgh-mlk-day-kelly-strayhorn-january-2027",
+            "https://www.thepittsburghwire.com/news/pittsburgh-record-stores-three-vinyl-shopping-stops",
+            "https://www.thepittsburghwire.com/news/pittsburgh-area-pinball-arcade-games-three-venues",
+            "https://www.thepittsburghwire.com/news/pittsburgh-custom-picture-framing-three-options"
+          ],
+          "submitted": "2026-12-28T20:59:32.797437+00:00",
+          "key_checked": true,
+          "http": 200,
+          "response": ""
+        }
+      ]
+    },
+    "brave": {
+      "directly_accepted_urls": [
+        "https://www.thepittsburghwire.com/news/let-freedom-sing-pittsburgh-mlk-day-kelly-strayhorn-january-2027",
+        "https://www.thepittsburghwire.com/news/pittsburgh-record-stores-three-vinyl-shopping-stops",
+        "https://www.thepittsburghwire.com/news/pittsburgh-area-pinball-arcade-games-three-venues",
+        "https://www.thepittsburghwire.com/news/pittsburgh-custom-picture-framing-three-options"
+      ],
+      "confirmation": "Success. Thank you for your submission.",
+      "confirmations": [
+        {
+          "url": "https://www.thepittsburghwire.com/news/let-freedom-sing-pittsburgh-mlk-day-kelly-strayhorn-january-2027",
+          "confirmed_at": "2026-12-28T20:59:37.493Z",
+          "confirmation": "Success. Thank you for your submission."
+        },
+        {
+          "url": "https://www.thepittsburghwire.com/news/pittsburgh-record-stores-three-vinyl-shopping-stops",
+          "confirmed_at": "2026-12-28T20:59:38.981Z",
+          "confirmation": "Success. Thank you for your submission."
+        },
+        {
+          "url": "https://www.thepittsburghwire.com/news/pittsburgh-area-pinball-arcade-games-three-venues",
+          "confirmed_at": "2026-12-28T20:59:40.439Z",
+          "confirmation": "Success. Thank you for your submission."
+        },
+        {
+          "url": "https://www.thepittsburghwire.com/news/pittsburgh-custom-picture-framing-three-options",
+          "confirmed_at": "2026-12-28T20:59:41.913Z",
+          "confirmation": "Success. Thank you for your submission."
+        }
+      ]
+    },
+    "follow_up_batches": [
+      {
+        "date": "2026-12-28",
+        "urls": [
+          "https://www.thepittsburghwire.com/",
+          "https://www.thepittsburghwire.com/news/",
+          "https://www.thepittsburghwire.com/news/arts-culture/",
+          "https://www.thepittsburghwire.com/news/neighborhoods/",
+          "https://www.thepittsburghwire.com/news/business/"
+        ],
+        "indexnow_http_status": 200,
+        "brave_direct_confirmed": true,
+        "receipts": [
+          {
+            "url": "https://www.thepittsburghwire.com/",
+            "confirmed_at": "2026-12-28T20:59:43.372Z",
+            "confirmation": "Success. Thank you for your submission."
+          },
+          {
+            "url": "https://www.thepittsburghwire.com/news/",
+            "confirmed_at": "2026-12-28T20:59:44.826Z",
+            "confirmation": "Success. Thank you for your submission."
+          },
+          {
+            "url": "https://www.thepittsburghwire.com/news/arts-culture/",
+            "confirmed_at": "2026-12-28T20:59:46.306Z",
+            "confirmation": "Success. Thank you for your submission."
+          },
+          {
+            "url": "https://www.thepittsburghwire.com/news/neighborhoods/",
+            "confirmed_at": "2026-12-28T20:59:47.761Z",
+            "confirmation": "Success. Thank you for your submission."
+          },
+          {
+            "url": "https://www.thepittsburghwire.com/news/business/",
+            "confirmed_at": "2026-12-28T20:59:49.227Z",
+            "confirmation": "Success. Thank you for your submission."
+          }
+        ]
+      }
+    ]
+  },
+  "direct_brave_remaining": 0,
+  "updated_navigation": {
+    "verification": [
+      {
+        "url": "https://www.thepittsburghwire.com/",
+        "status": 200,
+        "canonical": "https://www.thepittsburghwire.com/",
+        "verified": "2026-12-28T20:59:32.081365+00:00",
+        "linked": [
+          "https://www.thepittsburghwire.com/news/business/",
+          "https://www.thepittsburghwire.com/news/real-estate/",
+          "https://www.thepittsburghwire.com/news/development/",
+          "https://www.thepittsburghwire.com/news/people/",
+          "https://www.thepittsburghwire.com/news/union-project-pittsburgh-pottery-sale-application-january-2027",
+          "https://www.thepittsburghwire.com/news/rivers-of-steel-museum-archives-fellowship-pittsburgh-december-2026",
+          "https://www.thepittsburghwire.com/news/pittsburgh-zoo-kamin-gift-orangutans-2026",
+          "https://www.thepittsburghwire.com/news/pittsburgh-per-scholas-free-tech-training-january-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-opera-partenope-capa-tickets-january-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-marathon-free-kickoff-training-run-walk-january-9-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-first-time-homebuyer-down-payment-assistance",
+          "https://www.thepittsburghwire.com/news/station-square-pittsburgh-redevelopment-tif-plan-december-2026",
+          "https://www.thepittsburghwire.com/news/mellon-square-smithfield-street-restaurant-grant-pittsburgh",
+          "https://www.thepittsburghwire.com/news/westmoreland-museum-mlk-day-open-house-january-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-glass-center-scholarships-january-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-foundation-fall-grants-food-access-arts-december-2026",
+          "https://www.thepittsburghwire.com/news/pittsburgh-ellies-pet-pantry-stuff-a-doghouse-january-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-clo-academy-summer-camps-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-chess-club-january-open-house-beginner-classes-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-center-for-creative-reuse-january-donations-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-botanic-garden-january-family-programs-2027",
+          "https://www.thepittsburghwire.com/news/phipps-native-plant-conference-pittsburgh-2027",
+          "https://www.thepittsburghwire.com/news/north-park-south-park-ice-skating-holiday-hours-prices-2026-2027",
+          "https://www.thepittsburghwire.com/news/national-aviary-internship-open-house-pittsburgh-january-2027",
+          "https://www.thepittsburghwire.com/news/millvale-free-guitar-classes-etna-ukulele-january-2027",
+          "https://www.thepittsburghwire.com/news/literacy-pittsburgh-tutor-training-beechview-shaler-oakland-2027",
+          "https://www.thepittsburghwire.com/news/let-freedom-sing-pittsburgh-mlk-day-kelly-strayhorn-january-2027",
+          "https://www.thepittsburghwire.com/news/grow-pittsburgh-garden-primer-phipps-homegrown-winter-2027",
+          "https://www.thepittsburghwire.com/news/community-kitchen-pittsburgh-hazelwood-cooking-essentials-winter-2027",
+          "https://www.thepittsburghwire.com/news/carnegie-museum-free-science-seminars-pittsburgh-2027",
+          "https://www.thepittsburghwire.com/news/assemble-six-inch-art-show-garfield-pittsburgh-2027",
+          "https://www.thepittsburghwire.com/news/andy-warhol-museum-teen-dj-academy-pittsburgh-2027",
+          "https://www.thepittsburghwire.com/news/three-rivers-arts-festival-juried-visual-art-exhibition-2027",
+          "https://www.thepittsburghwire.com/news/story-club-pittsburgh-free-story-slam-city-of-asylum-january-2027",
+          "https://www.thepittsburghwire.com/news/silver-eye-sistermoon-siri-kaur-pittsburgh-january-2027",
+          "https://www.thepittsburghwire.com/news/sewickley-public-library-winter-reading-2027",
+          "https://www.thepittsburghwire.com/news/schenley-ice-rink-mascot-skate-family-prices-pittsburgh-2027",
+          "https://www.thepittsburghwire.com/news/positive-news-pittsburgh",
+          "https://www.thepittsburghwire.com/news/pittsburgh-youth-hockey-beginners-winter-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-symphony-library-concerts-2027-hill-district",
+          "https://www.thepittsburghwire.com/news/pittsburgh-stacks-library-music-2026-albums",
+          "https://www.thepittsburghwire.com/news/pittsburgh-restaurant-week-winter-2027-menus-prices-january",
+          "https://www.thepittsburghwire.com/news/pittsburgh-prt-sunday-bus-routes-weekend-schedule",
+          "https://www.thepittsburghwire.com/news/pittsburgh-promise-scholarship-2027-2028-guide",
+          "https://www.thepittsburghwire.com/news/pittsburgh-mlk-day-of-service-volunteer-january-2027",
+          "https://www.thepittsburghwire.com/news/transit/",
+          "https://www.thepittsburghwire.com/news/neighborhoods/",
+          "https://www.thepittsburghwire.com/news/arts-culture/",
+          "https://www.thepittsburghwire.com/news/parks/",
+          "https://www.thepittsburghwire.com/news/resident-resources/"
+        ],
+        "links_match": true
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/news/",
+        "status": 200,
+        "canonical": "https://www.thepittsburghwire.com/news/",
+        "verified": "2026-12-28T20:59:32.150273+00:00",
+        "linked": [
+          "https://www.thepittsburghwire.com/news/let-freedom-sing-pittsburgh-mlk-day-kelly-strayhorn-january-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-record-stores-three-vinyl-shopping-stops",
+          "https://www.thepittsburghwire.com/news/pittsburgh-area-pinball-arcade-games-three-venues",
+          "https://www.thepittsburghwire.com/news/pittsburgh-custom-picture-framing-three-options"
+        ],
+        "links_match": true
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/news/arts-culture/",
+        "status": 200,
+        "canonical": "https://www.thepittsburghwire.com/news/arts-culture/",
+        "verified": "2026-12-28T20:59:32.016488+00:00",
+        "linked": [
+          "https://www.thepittsburghwire.com/news/let-freedom-sing-pittsburgh-mlk-day-kelly-strayhorn-january-2027"
+        ],
+        "links_match": true
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/news/neighborhoods/",
+        "status": 200,
+        "canonical": "https://www.thepittsburghwire.com/news/neighborhoods/",
+        "verified": "2026-12-28T20:59:32.139604+00:00",
+        "linked": [
+          "https://www.thepittsburghwire.com/news/pittsburgh-area-pinball-arcade-games-three-venues"
+        ],
+        "links_match": true
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/news/business/",
+        "status": 200,
+        "canonical": "https://www.thepittsburghwire.com/news/business/",
+        "verified": "2026-12-28T20:59:32.069048+00:00",
+        "linked": [
+          "https://www.thepittsburghwire.com/news/let-freedom-sing-pittsburgh-mlk-day-kelly-strayhorn-january-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-record-stores-three-vinyl-shopping-stops",
+          "https://www.thepittsburghwire.com/news/pittsburgh-custom-picture-framing-three-options"
+        ],
+        "links_match": true
+      }
+    ],
+    "indexnow_http": 200,
+    "brave_direct_confirmed": true,
+    "submitted": "2026-12-28T20:59:32.818700+00:00",
+    "receipt": {
+      "urls": [
+        "https://www.thepittsburghwire.com/",
+        "https://www.thepittsburghwire.com/news/",
+        "https://www.thepittsburghwire.com/news/arts-culture/",
+        "https://www.thepittsburghwire.com/news/neighborhoods/",
+        "https://www.thepittsburghwire.com/news/business/"
+      ],
+      "submitted": "2026-12-28T20:59:32.818700+00:00",
+      "key_checked": true,
+      "http": 200,
+      "response": ""
+    },
+    "scope": "Directory cards and links verified live."
+  },
+  "preflight": {
+    "repeatable_search_benchmarks": {
+      "measurement": "Chrome Google Web. Record exact story and first Wire host separately. Compare the three highest linked web results by publisher, location and date. Benchmark only when linked results are readable.",
+      "entries": [
+        {
+          "slug": "let-freedom-sing-pittsburgh-mlk-day-kelly-strayhorn-january-2027",
+          "section": "news",
+          "query": "Let Freedom Sing 2027 tickets Rodman Street Kelly Strayhorn Monday free MLK celebration Pittsburgh",
+          "canonical_url": "https://www.thepittsburghwire.com/news/let-freedom-sing-pittsburgh-mlk-day-kelly-strayhorn-january-2027",
+          "next_check": "2027-01-04",
+          "capture": "Collect the first public Google Web heading list in Chrome. Retain the Pittsburgh location and local program or event date. No result position claimed at publication."
+        },
+        {
+          "slug": "pittsburgh-record-stores-three-vinyl-shopping-stops",
+          "section": "news",
+          "query": "Pittsburgh used records January vinyl record stores Attic prices",
+          "canonical_url": "https://www.thepittsburghwire.com/news/pittsburgh-record-stores-three-vinyl-shopping-stops",
+          "next_check": "2027-01-04",
+          "capture": "Collect the first public Google Web heading list in Chrome. Retain the Pittsburgh location and local program or event date. No result position claimed at publication."
+        },
+        {
+          "slug": "pittsburgh-area-pinball-arcade-games-three-venues",
+          "section": "news",
+          "query": "Pittsburgh pinball January 1 arcade family group admission four",
+          "canonical_url": "https://www.thepittsburghwire.com/news/pittsburgh-area-pinball-arcade-games-three-venues",
+          "next_check": "2027-01-04",
+          "capture": "Collect the first public Google Web heading list in Chrome. Retain the Pittsburgh location and local program or event date. No result position claimed at publication."
+        },
+        {
+          "slug": "pittsburgh-custom-picture-framing-three-options",
+          "section": "news",
+          "query": "Pittsburgh photo framing print cost pickup January",
+          "canonical_url": "https://www.thepittsburghwire.com/news/pittsburgh-custom-picture-framing-three-options",
+          "next_check": "2027-01-04",
+          "capture": "Collect the first public Google Web heading list in Chrome. Retain the Pittsburgh location and local program or event date. No result position claimed at publication."
+        }
+      ]
+    }
+  },
+  "newsroom_evidence": {
+    "clock": "December 28, 2026 in Pittsburgh. Chrome showed the public Monday matinee and evening box office separately. Compared all price buttons, times and capacity without selecting any seats.",
+    "checks": "January 18 service 3 and W with no exception in the December 28 copy of the PRT data. Compared GTFS calendar, calendar_dates, trips, stops and stop_times and operator PDFs against the arrival and call times. 71C outbound 7349020, 5114020, 4573020, 12801020 and inbound 11676020. Route 88 outbound 855020, 7729020, 6723020, 2211020 and inbound 7613020. Stop 3133 outbound and 8882 inbound. Recheck King Day holiday service, especially 88 estimates. Rechecked Dec 28 copy of GTFS identical to December 27.",
+    "availability": "Actual public pages and live pricing. No order, uploads, communications or payments. Performer signup instructions carry 2026 heading against Jan 2027 dates. The guide directs participants to confirm. Original Oct 9, Oct 9 and Oct 13 dates retained on the refreshed guides.",
+    "baseline": "Saved Dec 28 search results precede this release. Compare again in Chrome on Jan 4."
+  }
+}
