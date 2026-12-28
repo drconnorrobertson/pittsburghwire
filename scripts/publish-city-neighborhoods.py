@@ -276,6 +276,27 @@ def reference(item, by_slug, city):
 
 # Keep the map and the reporting on the same canonical page.
 VISIT_GUIDES = {
+    'beltzhoover': (
+        'Beltzhoover, Pittsburgh guide to the school apartments and Route 44',
+        'See how the old school became 39 homes. Find a Beltzhoover garden, winter produce, repair help for residents, East Warrington programs and buses Downtown.',
+        'School apartments, Gearing Avenue and the 44',
+    ),
+    'bloomfield': (
+        'Bloomfield, Pittsburgh guide to January Saturdays on Liberty Avenue',
+        'Check winter market dates, a January 2 beginner game and January 16 pantry hours. Compare fares, vendor rules and storefront assistance in Bloomfield.',
+        'Winter market and family game day',
+    ),
+    'bluff': (
+        'Bluff, Pittsburgh guide to a Dukes game and Brahms in one day',
+        'Compare January 24 basketball and recital prices, garage rates and entrances at Duquesne. Find Bluff reading sessions, resident gardens and street meetings.',
+        'Duquesne tickets, campus parking and Uptown gardens',
+    ),
+    'bon-air': (
+        'Bon Air, Pittsburgh guide to Route 54 and the T',
+        'Plan a holiday round trip to Oakland from Bon Air for $2.75, check the rail schedule and find parks, produce pickup and home repair contacts.',
+        'Route 54, holiday rail and Hilltop services',
+    ),
+
     'arlington-heights': (
         'Arlington Heights, Pittsburgh guide to the two-bedroom waitlist',
         'See how to choose Arlington Heights on the Pittsburgh housing form, reach the Cordell Place office and find job training and services for families.',
