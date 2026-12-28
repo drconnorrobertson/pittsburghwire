@@ -1,0 +1,715 @@
+{
+  "date": "2026-12-27",
+  "status": "published_verified",
+  "production_commit": "8c5b55e1277da8b71b04619b055cd868fce9850c",
+  "quality_check": "Production build passed checks on 4938 pages, 225337 internal links and 51480 structured data URLs. Article body fingerprints, publication and update dates, canonical and news and regular sitemap entries were verified after production success. Chrome showed four substantive article bodies of 2369–2502 paragraph words. Verified both interactive controls on production.",
+  "entries": [
+    {
+      "section": "news",
+      "slug": "pittsburgh-promise-scholarship-2027-2028-guide",
+      "url": "https://www.thepittsburghwire.com/news/pittsburgh-promise-scholarship-2027-2028-guide",
+      "status": "published_verified",
+      "production_commit": "8c5b55e1277da8b71b04619b055cd868fce9850c",
+      "content_review": "Reviewed new 2027 Promise Plus offer, college terms, income example, cost gaps, Promise and state deadlines, dual enrollment math and final 2028 cohort. Distinguished college financial aid from state and scholarship requirements. Linked current district and university pages.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/pittsburgh-promise-scholarship-2027-2028-guide",
+        "verified_at": "2026-12-28T04:09:14.351040+00:00",
+        "http": 200,
+        "words": 2369,
+        "body_sha256": "a7735593047955f7973f9c2c2bce10b384d60f8b3bac65c938d5470c241cb6f7",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-27"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_paragraph_words_chrome": 2369,
+        "horizontal_overflow_px": 0,
+        "missing_fragments": 0,
+        "news_sitemap_occurrences": 1,
+        "main_sitemap_occurrences": 1,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission."
+      },
+      "follow_up_check_from": "2027-01-04",
+      "follow_up": "Check CCAC payment dates January 4 and 6. Replace elapsed payment example January 7. Verify PPS and aid events mid January. Check eligibility, school code and PHEAA state form Feb 1, April 15 and April 30. Revisit after May 1.",
+      "follow_up_sources": [
+        "https://duq.edu/admission-and-aid/paying-for-school/pittsburgh-promise-preferred-college-partner.php",
+        "https://pittsburghpromise.org/wp-content/uploads/2026/12/Scholarship-Guide-Pittsburgh-Promise.pdf",
+        "https://www.duq.edu/news-and-stories/releases/pittsburgh-promise-plus-scholarships.php",
+        "https://pittsburghpromise.org/the-scholarship/eligibility/",
+        "https://www.pghschools.org/about/dashboards/current-students-promise-eligibility-rates",
+        "https://pittsburghpromise.org/the-scholarship/about/",
+        "https://pittsburghpromise.org/the-scholarship/about/preferred-partners/",
+        "https://pittsburghpromise.org/the-scholarship/about/opportunities-for-recipients/dual-enrollment/",
+        "https://www.ccac.edu/cost-and-aid/tuition-and-cost.php",
+        "https://www.pghschools.org/calendar",
+        "https://pittsburghpromise.org/the-scholarship/apply/",
+        "https://pittsburghfoundation.org/scholarships",
+        "https://www.pghschools.org/student-supports/college-resources/scholarships",
+        "https://financialaidtoolkit.ed.gov/tk/announcements/fafsa-updates",
+        "https://studentaid.gov/h/apply-for-aid/fafsa",
+        "https://www.pheaa.org/grants/state-grant-program/apply-renew"
+      ],
+      "source_check": {
+        "date": "2026-12-27",
+        "summary": "Reviewed new 2027 Promise Plus offer, college terms, income example, cost gaps, Promise and state deadlines, dual enrollment math and final 2028 cohort. Distinguished college financial aid from state and scholarship requirements. Linked current district and university pages."
+      }
+    },
+    {
+      "section": "news",
+      "slug": "pittsburgh-youth-hockey-beginners-winter-2027",
+      "url": "https://www.thepittsburghwire.com/news/pittsburgh-youth-hockey-beginners-winter-2027",
+      "status": "published_verified",
+      "production_commit": "8c5b55e1277da8b71b04619b055cd868fce9850c",
+      "content_review": "Matched two local free January sessions with live registration details. Compared February options including Warrendale end-time discrepancy. Verified rink and equipment contacts, cost comparison, registration limits and family entry conditions.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/pittsburgh-youth-hockey-beginners-winter-2027",
+        "verified_at": "2026-12-28T04:09:14.358666+00:00",
+        "http": 200,
+        "words": 2441,
+        "body_sha256": "5375b0d0a1635d434635025cb69571c6fecd36f416dee6a58e21234e969bb850",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-27"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_paragraph_words_chrome": 2441,
+        "horizontal_overflow_px": 0,
+        "missing_fragments": 0,
+        "news_sitemap_occurrences": 1,
+        "main_sitemap_occurrences": 1,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission."
+      },
+      "follow_up_check_from": "2026-12-30",
+      "follow_up": "Check registration and rental gear on December 30 and January 2 and 5. After January 5 lead with February 27. Check Feb 1 registration, Feb 16 RMU series and host-specific details February 25–27. Retire dated lead February 28.",
+      "follow_up_sources": [
+        "https://www.nhl.com/penguins/community/try-hockey-for-free",
+        "https://tryhockeyforfree.com/event_detail/5549",
+        "https://www.palmerimagingarena.com/hockey",
+        "https://www.palmerimagingarena.com/",
+        "https://www.rmuislandsports.com/about-us",
+        "https://tryhockeyforfree.com/event_detail/5118",
+        "https://tryhockeyforfree.com/",
+        "https://www.rmuislandsports.com/ltph",
+        "https://www.usahockey.com/",
+        "https://www.nhl.com/penguins/community/learn-to-play",
+        "https://tryhockeyforfree.com/event_detail/4924",
+        "https://tryhockeyforfree.com/event_detail/5137"
+      ],
+      "source_check": {
+        "date": "2026-12-27",
+        "summary": "Matched two local free January sessions with live registration details. Compared February options including Warrendale end-time discrepancy. Verified rink and equipment contacts, cost comparison, registration limits and family entry conditions."
+      }
+    },
+    {
+      "section": "news",
+      "slug": "pittsburgh-hillman-academy-high-school-internship-2027",
+      "url": "https://www.thepittsburghwire.com/news/pittsburgh-hillman-academy-high-school-internship-2027",
+      "status": "published_verified",
+      "production_commit": "8c5b55e1277da8b71b04619b055cd868fce9850c",
+      "content_review": "Read the 2027 application, flyer, age rules, PPS calendar, projects and commuting options together. Tested all age combinations in Chrome and confirmed the three-site, nine-site and under-15 responses. Described funding and remote work as conditional.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/pittsburgh-hillman-academy-high-school-internship-2027",
+        "verified_at": "2026-12-28T04:09:14.365064+00:00",
+        "http": 200,
+        "words": 2406,
+        "body_sha256": "921da22d9cf1d74cac075ad580389c000fbea7c2febf4e8cfa70c13bf83dc1ad",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-27"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_paragraph_words_chrome": 2406,
+        "horizontal_overflow_px": 0,
+        "missing_fragments": 0,
+        "news_sitemap_occurrences": 1,
+        "main_sitemap_occurrences": 1,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission."
+      },
+      "follow_up_check_from": "2027-01-04",
+      "follow_up": "Check research sites and assistance January 4, February 10 and 15. Retire active application button after close. Review May 21 before May 30 approval and June 7 before targeted June 14 start.",
+      "follow_up_sources": [
+        "https://hillmanacademy.smapply.io/prog/2027_hillman_academy/",
+        "https://hillmanacademy.upmc.com/wp-content/uploads/sites/7/2026/09/2027-Hillman-Academy-Flier.pdf",
+        "https://hillmanacademy.upmc.com/apply-now/",
+        "https://hillmanacademy.upmc.com/about-us/our-research-sites/",
+        "https://hillmanacademy.upmc.com/faq/",
+        "https://www.pghschools.org/calendar",
+        "https://hillmanacademy.upmc.com/stipend-awards/",
+        "https://www.rideprt.org/fares-and-passes/fare-information/",
+        "https://truetime.rideprt.org/map?selector=tripplanner",
+        "https://hillmanacademy.smapply.io/"
+      ],
+      "source_check": {
+        "date": "2026-12-27",
+        "summary": "Read the 2027 application, flyer, age rules, PPS calendar, projects and commuting options together. Tested all age combinations in Chrome and confirmed the three-site, nine-site and under-15 responses. Described funding and remote work as conditional."
+      }
+    },
+    {
+      "section": "news",
+      "slug": "greater-pittsburgh-regional-first-robotics-2027",
+      "url": "https://www.thepittsburghwire.com/news/greater-pittsburgh-regional-first-robotics-2027",
+      "status": "published_verified",
+      "production_commit": "8c5b55e1277da8b71b04619b055cd868fce9850c",
+      "content_review": "Matched FIRST IDs on 45 entries for 2027 to 50 for 2026, including nine Pittsburgh listings and eight common Pittsburgh entrants. Checked regional schedule calculations, visitor handbook, kickoff notice, safety and convention center access. Chrome tests covered the city list, number search, reset, no-match and returning-team filters.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/greater-pittsburgh-regional-first-robotics-2027",
+        "verified_at": "2026-12-28T04:09:14.371526+00:00",
+        "http": 200,
+        "words": 2502,
+        "body_sha256": "2e94f35538f1a06d0807b28679b1336e22341aa2aacbcfd88fda243de26c24b7",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-27"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_paragraph_words_chrome": 2502,
+        "horizontal_overflow_px": 0,
+        "missing_fragments": 0,
+        "news_sitemap_occurrences": 1,
+        "main_sitemap_occurrences": 1,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission.",
+        "post_deploy_change": "The first deployment displayed all 45 roster rows with the filters hidden. The production commit listed on each entry includes the restored controls. Fresh IndexNow HTTP 200 and all direct Brave confirmations after the live fix."
+      },
+      "follow_up_check_from": "2027-01-07",
+      "follow_up": "Check season pages and regional PDFs January 7–9. After January 9 replace kickoff preview with official game and materials. Check rosters February 15 and March 10, schedule March 16–20. Replace estimates with observed tournament results March 21.",
+      "follow_up_sources": [
+        "https://frc-events.firstinspires.org/2027/PACA",
+        "https://frc-events.firstinspires.org/2026/PACA",
+        "https://firstwcpa.org/wp-content/uploads/2026/12/2027-GPR-Handbook-for-Teams-and-Volunteers-26-1218.pdf",
+        "https://frc-events.firstinspires.org/2027/team/117",
+        "https://frc-events.firstinspires.org/2027/team/530",
+        "https://frc-events.firstinspires.org/2027/team/2641",
+        "https://frc-events.firstinspires.org/2027/team/3260",
+        "https://frc-events.firstinspires.org/2027/team/3504",
+        "https://frc-events.firstinspires.org/2027/team/7274",
+        "https://frc-events.firstinspires.org/2027/team/8705",
+        "https://frc-events.firstinspires.org/2027/team/9415",
+        "https://frc-events.firstinspires.org/2027/team/10300",
+        "https://frc-events.firstinspires.org/2027/team/63",
+        "https://frc-events.firstinspires.org/2027/team/709",
+        "https://frc-events.firstinspires.org/2027/team/2656",
+        "https://frc-events.firstinspires.org/2027/team/4027",
+        "https://frc-events.firstinspires.org/2027/team/4050",
+        "https://frc-events.firstinspires.org/2027/team/4150",
+        "https://frc-events.firstinspires.org/2027/team/4991",
+        "https://frc-events.firstinspires.org/2027/team/5740",
+        "https://frc-events.firstinspires.org/2027/team/8393",
+        "https://frc-events.firstinspires.org/2027/team/9475",
+        "https://frc-events.firstinspires.org/2027/team/10512",
+        "https://frc-events.firstinspires.org/2027/team/10516",
+        "https://frc-events.firstinspires.org/2027/team/11456",
+        "https://frc-events.firstinspires.org/2027/team/48",
+        "https://frc-events.firstinspires.org/2027/team/333",
+        "https://frc-events.firstinspires.org/2027/team/340",
+        "https://frc-events.firstinspires.org/2027/team/379",
+        "https://frc-events.firstinspires.org/2027/team/806",
+        "https://frc-events.firstinspires.org/2027/team/1155",
+        "https://frc-events.firstinspires.org/2027/team/1279",
+        "https://frc-events.firstinspires.org/2027/team/1507",
+        "https://frc-events.firstinspires.org/2027/team/1601",
+        "https://frc-events.firstinspires.org/2027/team/1860",
+        "https://frc-events.firstinspires.org/2027/team/2265",
+        "https://frc-events.firstinspires.org/2027/team/3484",
+        "https://frc-events.firstinspires.org/2027/team/3539",
+        "https://frc-events.firstinspires.org/2027/team/4122",
+        "https://frc-events.firstinspires.org/2027/team/4145",
+        "https://frc-events.firstinspires.org/2027/team/4269",
+        "https://frc-events.firstinspires.org/2027/team/5667",
+        "https://frc-events.firstinspires.org/2027/team/6014",
+        "https://frc-events.firstinspires.org/2027/team/7515",
+        "https://frc-events.firstinspires.org/2027/team/9636",
+        "https://frc-events.firstinspires.org/2027/team/10262",
+        "https://frc-events.firstinspires.org/2027/team/10582",
+        "https://frc-events.firstinspires.org/2027/team/11702",
+        "https://www.firstinspires.org/programs/frc/game-and-season",
+        "https://firstwcpa.org/2027-first-robotics-competition-western-central-pa-kickoff/",
+        "https://firstwcpa.org/2027-greater-pittsburgh-regional/",
+        "https://firstwcpa.org/wp-content/uploads/2026/12/2027-Greater-Pittsburgh-Regional-Activity-Schedule-27-1218.pdf",
+        "https://www.pittsburghcc.com/directions-parking/",
+        "https://www.pittsburghcc.com/dlcc-accessibility-info/",
+        "https://www.firstinspires.org/programs/frc/",
+        "https://firstwcpa.org/volunteers/"
+      ],
+      "source_check": {
+        "date": "2026-12-27",
+        "summary": "Matched FIRST IDs on 45 entries for 2027 to 50 for 2026, including nine Pittsburgh listings and eight common Pittsburgh entrants. Checked regional schedule calculations, visitor handbook, kickoff notice, safety and convention center access. Chrome tests covered the city list, number search, reset, no-match and returning-team filters."
+      }
+    }
+  ],
+  "preflight": {
+    "repeatable_search_benchmarks": {
+      "measurement": "Exact queries in Chrome with pws=0, visible Web headings, IP location and URL versus leading sources. Observe rank independently from submissions. Use direct GSC for clicks and impressions.",
+      "entries": [
+        {
+          "section": "news",
+          "slug": "pittsburgh-promise-scholarship-2027-2028-guide",
+          "query": "Pittsburgh Promise scholarship 2027 requirements",
+          "baseline": {
+            "checked_at": "2026-12-27",
+            "footer_location": "Zelienople, Pennsylvania",
+            "source": "Chrome Google Web pws=0, results not personalized. Position among visible linked web headings. Measured in Chrome before publishing these four articles.",
+            "wire_article_on_first_page": false,
+            "wire_web_result_position": null,
+            "leading_relevant_sites": [
+              "pittsburghpromise.org",
+              "scholarships.com",
+              "studentscholarships.org"
+            ],
+            "linked_web_headings_checked": 9
+          },
+          "next_check": "2027-01-03",
+          "capture": "Check unchanged query and exact article on Google Web in Chrome, record footer, normal result position, competing outlets and GSC URL metrics separately.",
+          "canonical_url": "https://www.thepittsburghwire.com/news/pittsburgh-promise-scholarship-2027-2028-guide"
+        },
+        {
+          "section": "news",
+          "slug": "pittsburgh-youth-hockey-beginners-winter-2027",
+          "query": "Pittsburgh free youth hockey January 2027",
+          "baseline": {
+            "checked_at": "2026-12-27",
+            "footer_location": "Zelienople, Pennsylvania",
+            "source": "Chrome Google Web pws=0, results not personalized. Position among visible linked web headings. Measured in Chrome before publishing these four articles.",
+            "wire_article_on_first_page": false,
+            "wire_web_result_position": null,
+            "leading_relevant_sites": [
+              "apm.activecommunities.com",
+              "pittsburghmagazine.com",
+              "instagram.com"
+            ],
+            "linked_web_headings_checked": 9
+          },
+          "next_check": "2027-01-03",
+          "capture": "Check unchanged query and exact article on Google Web in Chrome, record footer, normal result position, competing outlets and GSC URL metrics separately.",
+          "canonical_url": "https://www.thepittsburghwire.com/news/pittsburgh-youth-hockey-beginners-winter-2027"
+        },
+        {
+          "section": "news",
+          "slug": "pittsburgh-hillman-academy-high-school-internship-2027",
+          "query": "Pittsburgh Hillman Academy summer 2027 application deadline",
+          "baseline": {
+            "checked_at": "2026-12-27",
+            "footer_location": "Zelienople, Pennsylvania",
+            "source": "Chrome Google Web pws=0, results not personalized. Position among visible linked web headings. Measured in Chrome before publishing these four articles.",
+            "wire_article_on_first_page": false,
+            "wire_web_result_position": null,
+            "leading_relevant_sites": [
+              "hillmanacademy.upmc.com",
+              "hillmanacademy.smapply.io"
+            ],
+            "linked_web_headings_checked": 9
+          },
+          "next_check": "2027-01-03",
+          "capture": "Check unchanged query and exact article on Google Web in Chrome, record footer, normal result position, competing outlets and GSC URL metrics separately.",
+          "canonical_url": "https://www.thepittsburghwire.com/news/pittsburgh-hillman-academy-high-school-internship-2027"
+        },
+        {
+          "section": "news",
+          "slug": "greater-pittsburgh-regional-first-robotics-2027",
+          "query": "Greater Pittsburgh Regional FIRST robotics 2027 schedule",
+          "baseline": {
+            "checked_at": "2026-12-27",
+            "footer_location": "Zelienople, Pennsylvania",
+            "source": "Chrome Google Web pws=0, results not personalized. Position among visible linked web headings. Measured in Chrome before publishing these four articles.",
+            "wire_article_on_first_page": false,
+            "wire_web_result_position": null,
+            "leading_relevant_sites": [
+              "frc-events.firstinspires.org",
+              "firstwcpa.org"
+            ],
+            "linked_web_headings_checked": 10
+          },
+          "next_check": "2027-01-03",
+          "capture": "Check unchanged query and exact article on Google Web in Chrome, record footer, normal result position, competing outlets and GSC URL metrics separately.",
+          "canonical_url": "https://www.thepittsburghwire.com/news/greater-pittsburgh-regional-first-robotics-2027"
+        }
+      ]
+    }
+  },
+  "search_submission_receipts": {
+    "date": "2026-12-27",
+    "indexnow": {
+      "http_status": 200,
+      "canonical_urls": [
+        "https://www.thepittsburghwire.com/news/pittsburgh-promise-scholarship-2027-2028-guide",
+        "https://www.thepittsburghwire.com/news/pittsburgh-youth-hockey-beginners-winter-2027",
+        "https://www.thepittsburghwire.com/news/pittsburgh-hillman-academy-high-school-internship-2027",
+        "https://www.thepittsburghwire.com/news/greater-pittsburgh-regional-first-robotics-2027"
+      ],
+      "receipts": [
+        {
+          "urls": [
+            "https://www.thepittsburghwire.com/news/pittsburgh-promise-scholarship-2027-2028-guide",
+            "https://www.thepittsburghwire.com/news/pittsburgh-youth-hockey-beginners-winter-2027",
+            "https://www.thepittsburghwire.com/news/pittsburgh-hillman-academy-high-school-internship-2027",
+            "https://www.thepittsburghwire.com/news/greater-pittsburgh-regional-first-robotics-2027"
+          ],
+          "submitted": "2026-12-28T04:09:15.087986+00:00",
+          "key_checked": true,
+          "http": 200,
+          "response": ""
+        }
+      ]
+    },
+    "brave": {
+      "directly_accepted_urls": [
+        "https://www.thepittsburghwire.com/news/pittsburgh-promise-scholarship-2027-2028-guide",
+        "https://www.thepittsburghwire.com/news/pittsburgh-youth-hockey-beginners-winter-2027",
+        "https://www.thepittsburghwire.com/news/pittsburgh-hillman-academy-high-school-internship-2027",
+        "https://www.thepittsburghwire.com/news/greater-pittsburgh-regional-first-robotics-2027"
+      ],
+      "confirmation": "Success. Thank you for your submission."
+    },
+    "follow_up_batches": [
+      {
+        "date": "2026-12-27",
+        "urls": [
+          "https://www.thepittsburghwire.com/news/pittsburgh-promise-scholarship-2027-2028-guide",
+          "https://www.thepittsburghwire.com/news/pittsburgh-youth-hockey-beginners-winter-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-hillman-academy-high-school-internship-2027",
+          "https://www.thepittsburghwire.com/news/greater-pittsburgh-regional-first-robotics-2027"
+        ],
+        "indexnow_http_status": 200,
+        "brave_direct_confirmed": true
+      }
+    ]
+  },
+  "direct_brave_remaining": 0,
+  "related_commits": [
+    "057875666dc556d1d91594bf7bc4961e5790b41f",
+    "8c5b55e1277da8b71b04619b055cd868fce9850c"
+  ],
+  "updated_navigation": {
+    "verification": [
+      {
+        "url": "https://www.thepittsburghwire.com/",
+        "status": 200,
+        "canonical": "https://www.thepittsburghwire.com/",
+        "verified": "2026-12-28T04:09:15.422962+00:00",
+        "linked": [
+          "https://www.thepittsburghwire.com/news/business/",
+          "https://www.thepittsburghwire.com/news/real-estate/",
+          "https://www.thepittsburghwire.com/news/development/",
+          "https://www.thepittsburghwire.com/news/people/",
+          "https://www.thepittsburghwire.com/news/three-rivers-arts-festival-juried-visual-art-exhibition-2027",
+          "https://www.thepittsburghwire.com/news/story-club-pittsburgh-free-story-slam-city-of-asylum-january-2027",
+          "https://www.thepittsburghwire.com/news/silver-eye-sistermoon-siri-kaur-pittsburgh-january-2027",
+          "https://www.thepittsburghwire.com/news/sewickley-public-library-winter-reading-2027",
+          "https://www.thepittsburghwire.com/news/schenley-ice-rink-mascot-skate-family-prices-pittsburgh-2027",
+          "https://www.thepittsburghwire.com/news/positive-news-pittsburgh",
+          "https://www.thepittsburghwire.com/news/station-square-pittsburgh-redevelopment-tif-plan-december-2026",
+          "https://www.thepittsburghwire.com/news/mellon-square-smithfield-street-restaurant-grant-pittsburgh",
+          "https://www.thepittsburghwire.com/news/westmoreland-museum-mlk-day-open-house-january-2027",
+          "https://www.thepittsburghwire.com/news/south-side-park-orchard-volunteer-january-2027",
+          "https://www.thepittsburghwire.com/news/max-piekarski-north-hills-basketball-ai",
+          "https://www.thepittsburghwire.com/news/kiski-precision-machining-apprenticeship-guide",
+          "https://www.thepittsburghwire.com/news/pittsburgh-america-250-city-art-poster-deadline-october-14",
+          "https://www.thepittsburghwire.com/news/pittsburgh-prt-sunday-bus-routes-weekend-schedule",
+          "https://www.thepittsburghwire.com/news/pittsburgh-promise-scholarship-2027-2028-guide",
+          "https://www.thepittsburghwire.com/news/pittsburgh-mlk-day-of-service-volunteer-january-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-library-biblio-plus-comics-plus-hoopla-january-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-hillman-academy-high-school-internship-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-good-news-neighborhoods-december-2026",
+          "https://www.thepittsburghwire.com/news/pittsburgh-glass-center-free-community-day-january-18-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-free-winter-bird-walks-january-2027",
+          "https://www.thepittsburghwire.com/news/national-aviary-duck-days-pittsburgh-january-2027",
+          "https://www.thepittsburghwire.com/news/heinz-history-center-third-thursdays-hours-rad-pass-pittsburgh-2027",
+          "https://www.thepittsburghwire.com/news/greater-pittsburgh-regional-first-robotics-2027",
+          "https://www.thepittsburghwire.com/news/gibsonia-holiday-train-show-pittsburgh-locomotion-weekend-january-2027",
+          "https://www.thepittsburghwire.com/news/frick-winterfest-pittsburgh-january-16-2027",
+          "https://www.thepittsburghwire.com/news/free-pittsburgh-teen-museum-events-wintertide-kamin-2027",
+          "https://www.thepittsburghwire.com/news/envisioning-a-just-pittsburgh-home-art-showcase-2027",
+          "https://www.thepittsburghwire.com/news/east-liberty-free-cathedral-concerts-pittsburgh-january-2027",
+          "https://www.thepittsburghwire.com/news/chatham-small-business-pitch-competition-pittsburgh-2027",
+          "https://www.thepittsburghwire.com/news/casa-anchoa-vallozzis-pittsburgh-downtown-restaurant-loans",
+          "https://www.thepittsburghwire.com/news/carnegie-mellon-sams-free-summer-research-pittsburgh-2027",
+          "https://www.thepittsburghwire.com/news/california-kirkbride-community-orchard",
+          "https://www.thepittsburghwire.com/news/allegheny-land-trust-pittsburgh-volunteer-workdays-january-2027",
+          "https://www.thepittsburghwire.com/news/421-seventh-avenue-downtown-pittsburgh-affordable-apartments-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-christmas-tree-recycling-drop-off-scout-pickup-2026-2027",
+          "https://www.thepittsburghwire.com/news/first-day-hikes-near-pittsburgh-january-1-2027",
+          "https://www.thepittsburghwire.com/news/riverview-park-improvements-watsons-cabin-survey",
+          "https://www.thepittsburghwire.com/news/pittsburgh-zoo-penguins-on-parade-winter-2026-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-foundation-scholarships-2027-applications",
+          "https://www.thepittsburghwire.com/news/transit/",
+          "https://www.thepittsburghwire.com/news/neighborhoods/",
+          "https://www.thepittsburghwire.com/news/arts-culture/",
+          "https://www.thepittsburghwire.com/news/parks/",
+          "https://www.thepittsburghwire.com/news/resident-resources/"
+        ],
+        "links_match": true
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/news/",
+        "status": 200,
+        "canonical": "https://www.thepittsburghwire.com/news/",
+        "verified": "2026-12-28T04:09:15.448196+00:00",
+        "linked": [
+          "https://www.thepittsburghwire.com/news/pittsburgh-promise-scholarship-2027-2028-guide",
+          "https://www.thepittsburghwire.com/news/pittsburgh-youth-hockey-beginners-winter-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-hillman-academy-high-school-internship-2027",
+          "https://www.thepittsburghwire.com/news/greater-pittsburgh-regional-first-robotics-2027"
+        ],
+        "links_match": true
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/news/carnegie-mellon-sams-free-summer-research-pittsburgh-2027",
+        "status": 200,
+        "canonical": "https://www.thepittsburghwire.com/news/carnegie-mellon-sams-free-summer-research-pittsburgh-2027",
+        "verified": "2026-12-28T04:09:15.420137+00:00",
+        "linked": [
+          "https://www.thepittsburghwire.com/news/schools/"
+        ],
+        "links_match": true,
+        "body_hash_unchanged": true,
+        "paragraph_words": 2567,
+        "chrome_paragraph_words": 2567,
+        "scope": "Build added a Schools link. The article body matched the preceding deployment. No horizontal overflow in Chrome."
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/news/neighborhoods/",
+        "status": 200,
+        "canonical": "https://www.thepittsburghwire.com/news/neighborhoods/",
+        "verified": "2026-12-28T04:09:15.389581+00:00",
+        "linked": [
+          "https://www.thepittsburghwire.com/news/pittsburgh-promise-scholarship-2027-2028-guide",
+          "https://www.thepittsburghwire.com/news/pittsburgh-youth-hockey-beginners-winter-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-hillman-academy-high-school-internship-2027",
+          "https://www.thepittsburghwire.com/news/greater-pittsburgh-regional-first-robotics-2027"
+        ],
+        "links_match": true
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/news/resident-resources/",
+        "status": 200,
+        "canonical": "https://www.thepittsburghwire.com/news/resident-resources/",
+        "verified": "2026-12-28T04:09:15.370851+00:00",
+        "linked": [
+          "https://www.thepittsburghwire.com/news/pittsburgh-promise-scholarship-2027-2028-guide",
+          "https://www.thepittsburghwire.com/news/pittsburgh-youth-hockey-beginners-winter-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-hillman-academy-high-school-internship-2027"
+        ],
+        "links_match": true
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/news/schools/",
+        "status": 200,
+        "canonical": "https://www.thepittsburghwire.com/news/schools/",
+        "verified": "2026-12-28T04:09:15.498515+00:00",
+        "linked": [
+          "https://www.thepittsburghwire.com/news/pittsburgh-promise-scholarship-2027-2028-guide",
+          "https://www.thepittsburghwire.com/news/pittsburgh-hillman-academy-high-school-internship-2027",
+          "https://www.thepittsburghwire.com/news/greater-pittsburgh-regional-first-robotics-2027"
+        ],
+        "links_match": true
+      }
+    ],
+    "indexnow_http": 200,
+    "brave_direct_confirmed": true,
+    "submitted": "2026-12-28T04:05:55.494577+00:00",
+    "receipt": {
+      "urls": [
+        "https://www.thepittsburghwire.com/",
+        "https://www.thepittsburghwire.com/news/",
+        "https://www.thepittsburghwire.com/news/carnegie-mellon-sams-free-summer-research-pittsburgh-2027",
+        "https://www.thepittsburghwire.com/news/neighborhoods/",
+        "https://www.thepittsburghwire.com/news/resident-resources/",
+        "https://www.thepittsburghwire.com/news/schools/"
+      ],
+      "submitted": "2026-12-28T04:05:55.494577+00:00",
+      "key_checked": true,
+      "http": 200,
+      "response": ""
+    },
+    "scope": "Six materially affected discovery URLs. Checked cards on the front page, news index, schools, neighborhoods and resident resources. The Carnegie Mellon SAMS article gained a Schools link. Its unchanged body separately measured 2567 visible paragraph words."
+  },
+  "original_reporting": {
+    "as_of": "2026-12-27",
+    "method": "Compared FRC Greater Pittsburgh Regional PACA numbers in both years. Grouped by listed city and region. A roster listing is a planned entry. Each of the nine Pittsburgh team numbers was checked on its 2027 FIRST profile and against the 2026 regional list.",
+    "source_sha256_lf_normalized": [
+      "9a9b3e6791e779924268d9fbf08f65c4cd35040e123755c7363700ff07c332de",
+      "9f85a8eb0487042b4e729887203816487867ccc3b8a180fdf9103410f7472188"
+    ],
+    "prior_year": [
+      63,
+      117,
+      340,
+      451,
+      709,
+      1317,
+      1511,
+      1601,
+      1708,
+      1816,
+      2010,
+      2095,
+      2234,
+      2614,
+      2641,
+      2656,
+      3015,
+      3173,
+      3260,
+      3324,
+      3484,
+      3504,
+      3990,
+      4027,
+      4028,
+      4050,
+      4150,
+      4269,
+      4467,
+      4991,
+      5667,
+      5740,
+      6032,
+      7274,
+      7515,
+      8705,
+      9022,
+      9406,
+      9415,
+      9475,
+      9642,
+      9653,
+      10300,
+      10512,
+      10513,
+      10515,
+      10516,
+      10517,
+      10582,
+      11456
+    ],
+    "current_year": [
+      48,
+      63,
+      117,
+      333,
+      340,
+      379,
+      530,
+      709,
+      806,
+      1155,
+      1279,
+      1507,
+      1601,
+      1860,
+      2265,
+      2641,
+      2656,
+      3260,
+      3484,
+      3504,
+      3539,
+      4027,
+      4050,
+      4122,
+      4145,
+      4150,
+      4269,
+      4991,
+      5667,
+      5740,
+      6014,
+      7274,
+      7515,
+      8393,
+      8705,
+      9415,
+      9475,
+      9636,
+      10262,
+      10300,
+      10512,
+      10516,
+      10582,
+      11456,
+      11702
+    ],
+    "city_team_numbers": [
+      117,
+      530,
+      2641,
+      3260,
+      3504,
+      7274,
+      8705,
+      9415,
+      10300
+    ],
+    "repeated_team_ids": 27,
+    "qualifying_minutes_friday": 475,
+    "verification": {
+      "production_filter_resets": 45,
+      "city": 9,
+      "city_and_first_appearance_since_2026": [
+        "530"
+      ],
+      "search_530": 1,
+      "search_9999999": 0
+    },
+    "date_span_note": "Snapshotted December 27 in Pittsburgh. One 2026 roster appeared in the completed competition record and the other in the scheduled regional. Calculations using official team numbers only. Recalculate after new registrations.",
+    "profile_note": "All 45 numbers link to season profiles. We separately opened the nine from Pittsburgh and two teams outside the United States.",
+    "profile_links": [
+      "https://frc-events.firstinspires.org/2027/team/10262",
+      "https://frc-events.firstinspires.org/2027/team/10300",
+      "https://frc-events.firstinspires.org/2027/team/10512",
+      "https://frc-events.firstinspires.org/2027/team/10516",
+      "https://frc-events.firstinspires.org/2027/team/10582",
+      "https://frc-events.firstinspires.org/2027/team/11456",
+      "https://frc-events.firstinspires.org/2027/team/1155",
+      "https://frc-events.firstinspires.org/2027/team/117",
+      "https://frc-events.firstinspires.org/2027/team/11702",
+      "https://frc-events.firstinspires.org/2027/team/1279",
+      "https://frc-events.firstinspires.org/2027/team/1507",
+      "https://frc-events.firstinspires.org/2027/team/1601",
+      "https://frc-events.firstinspires.org/2027/team/1860",
+      "https://frc-events.firstinspires.org/2027/team/2265",
+      "https://frc-events.firstinspires.org/2027/team/2641",
+      "https://frc-events.firstinspires.org/2027/team/2656",
+      "https://frc-events.firstinspires.org/2027/team/3260",
+      "https://frc-events.firstinspires.org/2027/team/333",
+      "https://frc-events.firstinspires.org/2027/team/340",
+      "https://frc-events.firstinspires.org/2027/team/3484",
+      "https://frc-events.firstinspires.org/2027/team/3504",
+      "https://frc-events.firstinspires.org/2027/team/3539",
+      "https://frc-events.firstinspires.org/2027/team/379",
+      "https://frc-events.firstinspires.org/2027/team/4027",
+      "https://frc-events.firstinspires.org/2027/team/4050",
+      "https://frc-events.firstinspires.org/2027/team/4122",
+      "https://frc-events.firstinspires.org/2027/team/4145",
+      "https://frc-events.firstinspires.org/2027/team/4150",
+      "https://frc-events.firstinspires.org/2027/team/4269",
+      "https://frc-events.firstinspires.org/2027/team/48",
+      "https://frc-events.firstinspires.org/2027/team/4991",
+      "https://frc-events.firstinspires.org/2027/team/530",
+      "https://frc-events.firstinspires.org/2027/team/5667",
+      "https://frc-events.firstinspires.org/2027/team/5740",
+      "https://frc-events.firstinspires.org/2027/team/6014",
+      "https://frc-events.firstinspires.org/2027/team/63",
+      "https://frc-events.firstinspires.org/2027/team/709",
+      "https://frc-events.firstinspires.org/2027/team/7274",
+      "https://frc-events.firstinspires.org/2027/team/7515",
+      "https://frc-events.firstinspires.org/2027/team/806",
+      "https://frc-events.firstinspires.org/2027/team/8393",
+      "https://frc-events.firstinspires.org/2027/team/8705",
+      "https://frc-events.firstinspires.org/2027/team/9415",
+      "https://frc-events.firstinspires.org/2027/team/9475",
+      "https://frc-events.firstinspires.org/2027/team/9636"
+    ]
+  }
+}
