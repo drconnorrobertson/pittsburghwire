@@ -1,0 +1,97 @@
+{
+  "date": "2026-12-27",
+  "status": "published_verified",
+  "production_commit": "31bba5cc7e0f5a62a758c7cedbf8c0a113a11c33",
+  "quality_check": "Only the bridge report changed between production builds. All 4939 pages passed. Route pages resolved HTTP 200. The live canonical, paragraph count, revision hash, news and transit discovery and ordinary sitemap were checked. The November 28 publication date is preserved. No inclusion in the recent news feed.",
+  "entries": [
+    {
+      "section": "news",
+      "slug": "panhandle-bridge-rehabilitation-pittsburgh-light-rail-2027",
+      "url": "https://www.thepittsburghwire.com/news/panhandle-bridge-rehabilitation-pittsburgh-light-rail-2027",
+      "status": "updated_verified",
+      "production_commit": "31bba5cc7e0f5a62a758c7cedbf8c0a113a11c33",
+      "content_review": "PRT confirmed steel painting, structural repairs and work on piers. Replaced an obsolete preparation timeline. Verified the distinction between outbound work and spring impacts, the two station directions, telephone help hours, a weekend trip example and three live route links.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/panhandle-bridge-rehabilitation-pittsburgh-light-rail-2027",
+        "verified_at": "2026-12-28T04:57:54.642972+00:00",
+        "http": 200,
+        "words": 2134,
+        "body_sha256": "cbc37bc04b7a5b910143aee863ec00ba9017f6bcfd9b87874f9a2685c03b435d",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-27"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_paragraph_words_chrome": 2134,
+        "original_date": "2026-11-28",
+        "modified": "2026-12-27",
+        "horizontal_overflow": false,
+        "brave": "Success. Thank you for your submission.",
+        "indexnow_http": 200
+      },
+      "follow_up_check_from": "2027-01-05",
+      "follow_up": "Look for PRT 2027 track phase progress, dated service notices, exact boarding locations and accessible shuttle details. Retain March 1 check or update sooner if a notice appears.",
+      "follow_up_sources": [
+        "https://engage.rideprt.org/panhandle-bridge-rehabilitation",
+        "https://www.rideprt.org/detours",
+        "https://archive.rideprt.org/inside-Pittsburgh-Regional-Transit/News/News-Releases/",
+        "https://www.rideprt.org/",
+        "https://www.rideprt.org/siteassets/board/meeting-documents/2026/march/march-2026-minutes.pdf",
+        "https://www.rideprt.org/Detours/",
+        "https://www.rideprt.org/Detours/ByRoute/RED-Red%20Line",
+        "https://www.rideprt.org/Detours/ByRoute/BLUE-Blue%20Line",
+        "https://www.rideprt.org/Detours/ByRoute/SLVR-Silver%20Line",
+        "https://engage.rideprt.org/station-square"
+      ],
+      "search_observation": {
+        "query": "Pittsburgh Panhandle Bridge light rail spring 2027 service changes",
+        "position": 1,
+        "ordered_hosts": [
+          "thepittsburghwire.com",
+          "engage.rideprt.org",
+          "wpxi.com",
+          "facebook.com",
+          "yahoo.com",
+          "rideprt.org",
+          "unionprogress.com",
+          "triblive.com",
+          "facebook.com"
+        ],
+        "date_checked": "2026-12-27",
+        "location": "Same Chrome profile and IP as previous checks. IP location indicated. Municipality not separately captured for this search.",
+        "method": "Chrome Google pws=0 external linked headings",
+        "repeat_from": "2027-01-03"
+      }
+    }
+  ],
+  "search_submission_receipts": {
+    "date": "2026-12-27",
+    "indexnow": {
+      "http_status": 200,
+      "canonical_urls": [
+        "https://www.thepittsburghwire.com/news/panhandle-bridge-rehabilitation-pittsburgh-light-rail-2027"
+      ],
+      "receipts": [
+        {
+          "urls": [
+            "https://www.thepittsburghwire.com/news/panhandle-bridge-rehabilitation-pittsburgh-light-rail-2027"
+          ],
+          "submitted": "2026-12-28T04:57:55.177580+00:00",
+          "key_checked": true,
+          "http": 200,
+          "response": ""
+        }
+      ]
+    },
+    "brave": {
+      "directly_accepted_urls": [
+        "https://www.thepittsburghwire.com/news/panhandle-bridge-rehabilitation-pittsburgh-light-rail-2027"
+      ],
+      "confirmation": "Success. Thank you for your submission."
+    }
+  },
+  "direct_brave_remaining": [],
+  "search_comparison": "Separate transit query. The observed position may reflect an earlier copy. Repeat in January using the same query and record the reported Google search location."
+}
