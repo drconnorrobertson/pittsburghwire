@@ -276,6 +276,77 @@ def reference(item, by_slug, city):
 
 # Keep the map and the reporting on the same canonical page.
 VISIT_GUIDES = {
+    'spring-garden': (
+        'Spring Garden’s Route 7 is in line for weekday buses until 9 p.m. in 2027',
+        'PRT plans hourly buses on Spring Garden Avenue in August. See January times at Tell Street, the last Downtown trip and how to join neighbors on the block.',
+        'Route 7 and neighborhood meetings',
+    ),
+    'spring-hill-city-view': (
+        'Spring Hill Civic League Sets Five 2027 Meetings and an April Cleanup',
+        'Spring Hill neighbors can help with snow this winter, meet March 1 at the school and join an April 10 cleanup at the firehouse. See dues, hours and bus times.',
+        'Civic League and snow volunteers',
+    ),
+    'squirrel-hill-north': (
+        'Squirrel Hill North’s Mozart concert helps the food bank',
+        'Chatham hosts Music for Food on January 30 at 3 p.m. Find the Welker Room, four winter trees, the 74 home and two February concerts in Squirrel Hill North.',
+        'Mozart benefit at Chatham',
+    ),
+    'squirrel-hill-south': (
+        'Squirrel Hill South swim lessons: 7 times siblings can go together',
+        'Compare 19 winter swim classes at the Squirrel Hill JCC beginning January 6–11. Find preschool times, matching sibling lessons, member fees and scholarship help.',
+        'Winter swim lessons at the JCC',
+    ),
+    'st-clair': (
+        'St. Clair’s Hilltop Urban Farm takes tour requests as Pittsburgh gardeners plan for 2027',
+        'Plan a visit to Hilltop Urban Farm, bring a class to its orchard or join Grow Pittsburgh’s January 26 session about volunteering and training.',
+        'Hilltop Urban Farm and gardening',
+    ),
+    'stanton-heights': (
+        'Stanton Heights Neighbor Night Set for January 13 at Sunnyside',
+        'Stanton Heights meets January 13 at 6 p.m. Find the Sunnyside address, 87 bus times and the story behind the neighborhood mosaic on the McCandless steps.',
+        'Neighbor Night at Sunnyside',
+    ),
+    'strip-district': (
+        'Strip District bread classes include brunch on January 3 and 17',
+        'Compare Enrico Biscotti’s $100 classes, January 24 brunch prices, gift exchanges and the 91 bus from Downtown to the 2000 block of Penn Avenue.',
+        'Bread classes and Italian brunch',
+    ),
+    'swisshelm-park': (
+        'Swisshelm Park Solar Plan Moves Toward a 2027 Developer Search',
+        'Pittsburgh’s URA withdrew its first Swisshelm Park solar lease approval. See the new target dates, four schools, Frick Park land and how to follow the January meeting.',
+        'Solar proposal and four schools',
+    ),
+    'terrace-village': (
+        'Pitt has 11 free weekend baseball games in Terrace Village in 2027',
+        'Bucknell visits February 24. Pick from five Sunday matinees and three spring break dates, and check clear bags, parking and bus stops at Pitt’s Cost Field.',
+        'Pitt baseball and family outings',
+    ),
+    'troy-hill': (
+        'Troy Hill’s Penn Brewery sets January 16 tour of historic site',
+        'The 1 p.m. Penn Brewery tour costs $27 with the online fee. Check the age rule, early bus, three historic buildings and four murals above Vinial Street.',
+        'Brewery tour and neighborhood history',
+    ),
+    'upper-hill': (
+        'Upper Hill’s winter bird count starts with a 1937 park photo',
+        'Register for the January 13 online talk, find the old Herron Hill Park entrance on Sugar Top and learn how to join the February 12–15 count from one window.',
+        'Winter birds on Sugar Top',
+    ),
+    'west-oakland': (
+        'Carlow holds a January 6 transfer session. What can still count toward a degree in West Oakland?',
+        'Carlow’s online hour is five days before spring classes start. Compare entry dates, check the credit rules for a CCAC degree and plan a visit on Fifth Avenue.',
+        'Transfer options at Carlow',
+    ),
+    'westwood': (
+        'Westwood Neighbors Can Pick Up Groceries or Help Pack Them in January',
+        'Unity takes calls January 5 for Westwood households and volunteers. Check monthly grocery pickup, a January 19 walk-in at Langley and the route from Noblestown Road.',
+        'January food pickups and volunteering',
+    ),
+    'windgap': (
+        'Windgap riders can try a free January 2 tai chi class in McKees Rocks',
+        'Compare the 27 and 24 from Belhurst, Saturday library time and Thursday job help at 420 Chartiers. See fares and return trips for the ride home.',
+        'Free tai chi and library visits',
+    ),
+
     'south-shore': (
         'South Shore winter cruises start January 16 at Station Square',
         'Compare Gateway Clipper dinners, the February 6 family cruise and two Valentine boats. See costs for couples and kids, T connections and dock access.',
