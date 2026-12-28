@@ -1,0 +1,654 @@
+{
+  "date": "2026-12-28",
+  "status": "published_verified",
+  "production_commit": "53db16fe84ecc707cffb3036665d76ea3dfcc30d",
+  "quality_check": "Production body, sitemap, canonical and mobile Chrome paragraph checks. Each article exceeded 2000 words after excluding the first three paragraphs.",
+  "entries": [
+    {
+      "section": "news",
+      "slug": "millvale-free-guitar-classes-etna-ukulele-january-2027",
+      "url": "https://www.thepittsburghwire.com/news/millvale-free-guitar-classes-etna-ukulele-january-2027",
+      "status": "published_verified",
+      "production_commit": "53db16fe84ecc707cffb3036665d76ea3dfcc30d",
+      "content_review": "Compared five January music calendars with actual appointment listings, reconciled start times and age groups, checked loaners and calculated PRT round trips for all 12 teaching days.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/millvale-free-guitar-classes-etna-ukulele-january-2027",
+        "verified_at": "2026-12-28T18:38:57.326892+00:00",
+        "http": 200,
+        "words": 2706,
+        "body_sha256": "70e02297b3a7861fbd02e79d9d00f2308957339d1b373d9886485519c97b15a5",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-28"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_after_three_lead_paragraphs": 2525,
+        "visible_paragraph_words_chrome": 2706,
+        "count_note": "Counted visible main paragraphs. Excluded headings, related links and surrounding layout.",
+        "horizontal_overflow_px": 0,
+        "broken_fragment_targets": 0,
+        "main_sitemap_occurrences": 1,
+        "news_sitemap_occurrences": 1,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission.",
+        "brave_at": "2026-12-28T18:39:08.956Z",
+        "date_modified": "2026-12-28"
+      },
+      "follow_up_check_from": "2027-01-04",
+      "follow_up": "Recheck January 4 and before each class. Reconcile 11:00 versus 11:30 and ages 9 versus 10, verify adult loaners, Etna rooms, calendar changes and winter service. Rebuild January dates after the 5th, 6th, 9th and following weeks.",
+      "follow_up_sources": [
+        "https://www.etnacommunity.org/current-programs",
+        "https://millvale.librarycalendar.com/event/adult-guitar-you-be-you-music-2020",
+        "https://youbeyouclassespa.as.me/?appointmentType=51307029",
+        "https://millvale.librarycalendar.com/event/tween-guitar-2216",
+        "https://www.youbeyoumusic.org/projects-6",
+        "https://youbeyouclassespa.as.me/?appointmentType=51307093",
+        "https://millvale.librarycalendar.com/event/tween-guitar-2217",
+        "https://millvale.librarycalendar.com/event/grown-and-me-you-be-you-music-2195",
+        "https://millvale.librarycalendar.com/events/week/2027/01/05",
+        "https://youbeyouclassespa.as.me/?appointmentType=97525274",
+        "https://youbeyouclassespa.as.me/?appointmentType=39388408",
+        "https://youbeyouclassespa.as.me/?appointmentType=98064816",
+        "https://www.rideprt.org/developerresources/",
+        "https://www.rideprt.org/Services/plan-your-trip/",
+        "https://rideprt.org/service-alerts-and-updates/detours/",
+        "https://www.rideprt.org/developerresources/GTFS.zip",
+        "https://rideprt.org/fares-and-payment",
+        "https://rideprt.org/fares-and-payment/reduced-fare-programs/children/"
+      ],
+      "related_links": [
+        "/news/pittsburgh-guitar-repair-drop-off-guide",
+        "/news/pittsburgh-music-lessons-three-programs-compare",
+        "/news/etna-center-for-community-opens-october-17-2026"
+      ],
+      "source_check": {
+        "date": "2026-12-28",
+        "summary": "Compared five January music calendars with actual appointment listings, reconciled start times and age groups, checked loaners and calculated PRT round trips for all 12 teaching days."
+      },
+      "original_publication_date": "2026-12-28",
+      "search_console": {
+        "status": "Pending direct inspection",
+        "next_check": "2026-12-31"
+      }
+    },
+    {
+      "section": "news",
+      "slug": "pittsburgh-guitar-repair-drop-off-guide",
+      "url": "https://www.thepittsburghwire.com/news/pittsburgh-guitar-repair-drop-off-guide",
+      "status": "updated_verified",
+      "production_commit": "53db16fe84ecc707cffb3036665d76ea3dfcc30d",
+      "content_review": "Verified local guitar repair prices, string and setup differences, work queues, counter and technician hours, fees for late pickup and warranty documentation.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/pittsburgh-guitar-repair-drop-off-guide",
+        "verified_at": "2026-12-28T18:38:57.335050+00:00",
+        "http": 200,
+        "words": 3161,
+        "body_sha256": "10f185bf5d29d6713c4a919b4b5a9691c187a169c59a7bdc53e1fe1bff9f8d24",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-28"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_after_three_lead_paragraphs": 3046,
+        "visible_paragraph_words_chrome": 3202,
+        "count_note": "Counted visible main paragraphs. Excluded headings, related links and surrounding layout.",
+        "horizontal_overflow_px": 0,
+        "broken_fragment_targets": 0,
+        "main_sitemap_occurrences": 1,
+        "news_sitemap_occurrences": 0,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission.",
+        "brave_at": "2026-12-28T18:39:10.469Z",
+        "date_modified": "2026-12-28"
+      },
+      "follow_up_check_from": "2026-12-30",
+      "follow_up": "Dec 30–31 and Jan 2 confirm holiday access, shop schedules and pickup. Jan 4–5 and 8 recheck repairs, Jan 18 and Feb 1 verify fees.",
+      "follow_up_sources": [
+        "https://www.fender.com/articles/setup/what-is-a-setup-and-why-is-it-so-crucial?tag=electric",
+        "https://empiremusic.com/pages/repairs",
+        "https://pittsburghguitars.com/repair/",
+        "https://pittsburghguitars.com/about/",
+        "https://www.hollowood.com/repairs",
+        "https://www.nstuffmusic.com/t-0-template-guitar-service-pittsburgh.aspx",
+        "https://www.taylorguitars.com/support/maintenance/symptoms-dry-guitar",
+        "https://www.taylorguitars.com/support/maintenance/using-guitar-humidifier",
+        "https://www.nstuffmusic.com/t-electronic-service-pittsburgh.aspx",
+        "https://www.nstuffmusic.com/t-Mobile.StoreHours.aspx",
+        "https://support.fender.com/hc/en-us/articles/42585503967131-I-did-not-receive-a-warranty-card-with-my-new-instrument-could-you-send-me-one"
+      ],
+      "related_links": [
+        "/news/pittsburgh-first-guitar-shopping-guide",
+        "/news/pittsburgh-used-instrument-trade-in-guide"
+      ],
+      "source_check": {
+        "date": "2026-12-28",
+        "summary": "Verified local guitar repair prices, string and setup differences, work queues, counter and technician hours, fees for late pickup and warranty documentation."
+      },
+      "original_publication_date": "2026-11-08",
+      "previous_version": "Existing editorial page. Persistent URL and actual reporting update date.",
+      "search_console": {
+        "status": "Pending direct inspection",
+        "next_check": "2026-12-31"
+      }
+    },
+    {
+      "section": "news",
+      "slug": "pittsburgh-music-lessons-three-programs-compare",
+      "url": "https://www.thepittsburghwire.com/news/pittsburgh-music-lessons-three-programs-compare",
+      "status": "updated_verified",
+      "production_commit": "53db16fe84ecc707cffb3036665d76ea3dfcc30d",
+      "content_review": "Checked three providers for spring enrollment dates, cello class overlap, trial and term prices, instruments, absences and teaching locations. Flagged the inconsistent March date.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/pittsburgh-music-lessons-three-programs-compare",
+        "verified_at": "2026-12-28T18:38:57.342093+00:00",
+        "http": 200,
+        "words": 3888,
+        "body_sha256": "66400e1c15ab4023a49a47f24ea7a3ffda4bdbb38bef337b4e00a84f045e6709",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-28"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_after_three_lead_paragraphs": 3745,
+        "visible_paragraph_words_chrome": 3934,
+        "count_note": "Counted visible main paragraphs. Excluded headings, related links and surrounding layout.",
+        "horizontal_overflow_px": 0,
+        "broken_fragment_targets": 0,
+        "main_sitemap_occurrences": 1,
+        "news_sitemap_occurrences": 0,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission.",
+        "brave_at": "2026-12-28T18:39:11.945Z",
+        "date_modified": "2026-12-28"
+      },
+      "follow_up_check_from": "2027-01-04",
+      "follow_up": "Jan 4 verify winter enrollment, Jan 8–10 and Jan 12 verify classes, Jan 14–16 recheck cello and January 21–22 confirm Duquesne deadline. Review Jan 30 and correct March conflict with a dated official schedule.",
+      "follow_up_sources": [
+        "https://www.duq.edu/academics/colleges-and-schools/music/city-music-center/index.php",
+        "https://www.pghma.com/upcoming-events",
+        "https://www.pghma.com/getting-started",
+        "https://www.duq.edu/academics/colleges-and-schools/music/city-music-center/program-lesson-packages.php",
+        "https://www.pghma.com/private-lesson-packages",
+        "https://www.pghma.com/faqs",
+        "https://docs.google.com/document/d/e/2PACX-1vQNuCZ4Z9zuaH9xFhXBvx8XZvhON_mEDR2t3wWA4hghiHbmnn0h4Tb1zXZH4q5zKLq93iJH6QUdTkTc/pub",
+        "https://www.flausmusic.com/",
+        "https://www.flausmusic.com/faq",
+        "https://www.flausmusic.com/services",
+        "https://www.flausmusic.com/studio-policies",
+        "https://www.pghma.com/about",
+        "https://www.pghma.com/resources-for-parents",
+        "https://docs.google.com/document/d/e/2PACX-1vTJ3qTYK6G_M1E-M2n8McA_aFvno6JuKIE44nd5bqDmXD_9RCAoPFJBxENtXv-Vr0ywqOv-APLdUuSY/pub"
+      ],
+      "related_links": [
+        "/directory/duquesne-university/",
+        "/news/pittsburgh-first-guitar-shopping-guide",
+        "/directory/pittsburgh-music-academy/"
+      ],
+      "source_check": {
+        "date": "2026-12-28",
+        "summary": "Checked three providers for spring enrollment dates, cello class overlap, trial and term prices, instruments, absences and teaching locations. Flagged the inconsistent March date."
+      },
+      "original_publication_date": "2026-10-13",
+      "previous_version": "Existing editorial page. Persistent URL and actual reporting update date.",
+      "search_console": {
+        "status": "Pending direct inspection",
+        "next_check": "2026-12-31"
+      }
+    },
+    {
+      "section": "news",
+      "slug": "pittsburgh-ski-snowboard-service-comparison",
+      "url": "https://www.thepittsburghwire.com/news/pittsburgh-ski-snowboard-service-comparison",
+      "status": "updated_verified",
+      "production_commit": "53db16fe84ecc707cffb3036665d76ea3dfcc30d",
+      "content_review": "Compared four published wax, edge and base service menus and conflicting pass prices. Checked binding intake, junior sizes, local hours and Boyce Park conditions.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/pittsburgh-ski-snowboard-service-comparison",
+        "verified_at": "2026-12-28T18:38:57.348014+00:00",
+        "http": 200,
+        "words": 2961,
+        "body_sha256": "398c42bc4e3ff483c60c4db59ccaa4beea575be8eb7f10cf6fcb724cc16bdd34",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-28"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_after_three_lead_paragraphs": 2821,
+        "visible_paragraph_words_chrome": 3002,
+        "count_note": "Counted visible main paragraphs. Excluded headings, related links and surrounding layout.",
+        "horizontal_overflow_px": 0,
+        "broken_fragment_targets": 0,
+        "main_sitemap_occurrences": 1,
+        "news_sitemap_occurrences": 0,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission.",
+        "brave_at": "2026-12-28T18:39:13.426Z",
+        "date_modified": "2026-12-28"
+      },
+      "follow_up_check_from": "2026-12-29",
+      "follow_up": "Monitor Boyce Park daily through opening. Dec 30–Jan 1 verify closures. On Jan 2 retire holiday examples. Check sizes and duplicate pass offers again that week.",
+      "follow_up_sources": [
+        "https://www.willisskiandboard.com/pages/ski-and-snowboard-tuning",
+        "https://www.foxchapelskiandboard.com/services-and-rentals/service-prices/",
+        "https://flattire.co/pages/ski-snowboard-waxing",
+        "https://www.rei.com/stores/pittsburgh/ski-snowboard-shop",
+        "https://www.rei.com/membership",
+        "https://www.willisskiandboard.com/pages/season-tuning-pass",
+        "https://www.willisskiandboard.com/products/ski-and-snowboard-season-tuning-pass",
+        "https://www.rei.com/stores/pittsburgh",
+        "https://www.willisskiandboard.com/pages/willis-north-hills-412-366-7760",
+        "https://www.willisskiandboard.com/pages/willis-south-hills-412-881-5660",
+        "https://www.willisskiandboard.com/pages/locations-and-hours",
+        "https://www.foxchapelskiandboard.com/service/general-terms-conditions/",
+        "https://flattire.co/",
+        "https://www.alleghenycounty.us/Parks-and-Events/Activities/Skiing-and-Snowboarding",
+        "https://www.alleghenycounty.us/Parks-and-Events/Parks/Boyce-Park/Snow-Conditions"
+      ],
+      "related_links": [
+        "/news/pittsburgh-used-outdoor-gear-consignment",
+        "/neighborhoods/south-side-flats/",
+        "/news/north-park-south-park-ice-skating-holiday-hours-prices-2026-2027"
+      ],
+      "source_check": {
+        "date": "2026-12-28",
+        "summary": "Compared four published wax, edge and base service menus and conflicting pass prices. Checked binding intake, junior sizes, local hours and Boyce Park conditions."
+      },
+      "original_publication_date": "2026-11-08",
+      "previous_version": "Existing editorial page. Persistent URL and actual reporting update date.",
+      "search_console": {
+        "status": "Pending direct inspection",
+        "next_check": "2026-12-31"
+      }
+    },
+    {
+      "section": "news",
+      "slug": "literacy-pittsburgh-tutor-training-beechview-shaler-oakland-2027",
+      "url": "https://www.thepittsburghwire.com/news/literacy-pittsburgh-tutor-training-beechview-shaler-oakland-2027",
+      "status": "updated_verified",
+      "production_commit": "53db16fe84ecc707cffb3036665d76ea3dfcc30d",
+      "content_review": "Corrected the two links to the Pittsburgh Foundation trade scholarship report. Confirmed title, apprenticeship context, application timing, related links and visible tutor report.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/literacy-pittsburgh-tutor-training-beechview-shaler-oakland-2027",
+        "verified_at": "2026-12-28T18:38:57.353077+00:00",
+        "http": 200,
+        "words": 2782,
+        "body_sha256": "0d0b06fae0869c29ac0d13f9ab0c773eef24399496dc1b43f9c471fde918de88",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-28"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_after_three_lead_paragraphs": 2596,
+        "visible_paragraph_words_chrome": 2782,
+        "count_note": "Counted visible main paragraphs. Excluded headings, related links and surrounding layout.",
+        "horizontal_overflow_px": 0,
+        "broken_fragment_targets": 0,
+        "main_sitemap_occurrences": 1,
+        "news_sitemap_occurrences": 1,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission.",
+        "brave_at": "2026-12-28T18:39:14.907Z",
+        "date_modified": "2026-12-28"
+      },
+      "follow_up_check_from": "2027-01-05",
+      "follow_up": "Check training availability and routes before Jan 6, 16 and Feb 2. Clear elapsed sessions and recheck PRT schedule in February.",
+      "follow_up_sources": [
+        "https://www.literacypittsburgh.org/volunteer-training/",
+        "https://www.literacypittsburgh.org/literacy-tutor/",
+        "https://www.literacypittsburgh.org/news/being-tutor-faq/",
+        "https://www.literacypittsburgh.org/school-tutoring-signup/",
+        "https://www.literacypittsburgh.org/sign-up-now/",
+        "https://www.rideprt.org/developerresources/",
+        "https://www.rideprt.org/developerresources/GTFS.zip",
+        "https://rideprt.org/service-alerts-and-updates/detours/",
+        "https://www.rideprt.org/Services/plan-your-trip/",
+        "https://shalerlibrary.org/location/visit/",
+        "https://rideprt.org/fares-and-payment",
+        "https://www.literacypittsburgh.org/contact/"
+      ],
+      "related_links": [
+        "/neighborhoods/beechview/",
+        "/neighborhoods/west-oakland/"
+      ],
+      "source_check": {
+        "date": "2026-12-28",
+        "summary": "Corrected the two links to the Pittsburgh Foundation trade scholarship report. Confirmed title, apprenticeship context, application timing, related links and visible tutor report."
+      },
+      "original_publication_date": "2026-12-28",
+      "previous_version": "Existing editorial page. Persistent URL and actual reporting update date."
+    },
+    {
+      "section": "news",
+      "slug": "andy-warhol-museum-teen-dj-academy-pittsburgh-2027",
+      "url": "https://www.thepittsburghwire.com/news/andy-warhol-museum-teen-dj-academy-pittsburgh-2027",
+      "status": "updated_verified",
+      "production_commit": "53db16fe84ecc707cffb3036665d76ea3dfcc30d",
+      "content_review": "Corrected the two links to Pittsburgh CLO programs. Reviewed related music, age guidance, registration dates, source links and full teen program report.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/andy-warhol-museum-teen-dj-academy-pittsburgh-2027",
+        "verified_at": "2026-12-28T18:38:57.357745+00:00",
+        "http": 200,
+        "words": 2658,
+        "body_sha256": "f746c65ea9a9d7d1ccaf2eb507ece653e40f9681434387a89473531c01e61f3d",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-28"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_after_three_lead_paragraphs": 2475,
+        "visible_paragraph_words_chrome": 2658,
+        "count_note": "Counted visible main paragraphs. Excluded headings, related links and surrounding layout.",
+        "horizontal_overflow_px": 0,
+        "broken_fragment_targets": 0,
+        "main_sitemap_occurrences": 1,
+        "news_sitemap_occurrences": 1,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission.",
+        "brave_at": "2026-12-28T18:39:16.377Z",
+        "date_modified": "2026-12-28"
+      },
+      "follow_up_check_from": "2026-12-30",
+      "follow_up": "Check the new application window and age limits against the dated listing Dec 30 and Jan 2. Retain original training dates and compensation details until verified.",
+      "follow_up_sources": [
+        "https://www.warhol.org/teens/",
+        "https://www.warhol.org/courses",
+        "https://www.tech25.org/youth/warhol-teen-dj-academy/104",
+        "https://www.warhol.org/events/teen-dj-academy/",
+        "https://carnegiemuseums.org/carnegie-magazine/summer-2023/the-art-of-the-dj/",
+        "https://www.rideprt.org/developerresources/GTFS.zip",
+        "https://www.rideprt.org/Services/riding-the-t/",
+        "https://rideprt.org/fares-and-payment",
+        "https://www.rideprt.org/Services/plan-your-trip/",
+        "https://carnegiemuseums.org/membership/free-teen-membership/",
+        "https://my.carnegiemuseums.org/teen",
+        "https://www.warhol.org/visit/",
+        "https://www.warhol.org/accessibility/"
+      ],
+      "related_links": [
+        "/neighborhoods/north-shore/",
+        "/news/free-pittsburgh-teen-museum-events-wintertide-kamin-2027",
+        "/news/pittsburgh-music-lessons-three-programs-compare"
+      ],
+      "source_check": {
+        "date": "2026-12-28",
+        "summary": "Corrected the two links to Pittsburgh CLO programs. Reviewed related music, age guidance, registration dates, source links and full teen program report."
+      },
+      "original_publication_date": "2026-12-28",
+      "previous_version": "Existing editorial page. Persistent URL and actual reporting update date."
+    }
+  ],
+  "search_submission_receipts": {
+    "date": "2026-12-28",
+    "indexnow": {
+      "http_status": 200,
+      "canonical_urls": [
+        "https://www.thepittsburghwire.com/news/millvale-free-guitar-classes-etna-ukulele-january-2027",
+        "https://www.thepittsburghwire.com/news/pittsburgh-guitar-repair-drop-off-guide",
+        "https://www.thepittsburghwire.com/news/pittsburgh-music-lessons-three-programs-compare",
+        "https://www.thepittsburghwire.com/news/pittsburgh-ski-snowboard-service-comparison",
+        "https://www.thepittsburghwire.com/news/literacy-pittsburgh-tutor-training-beechview-shaler-oakland-2027",
+        "https://www.thepittsburghwire.com/news/andy-warhol-museum-teen-dj-academy-pittsburgh-2027"
+      ],
+      "receipts": [
+        {
+          "urls": [
+            "https://www.thepittsburghwire.com/news/millvale-free-guitar-classes-etna-ukulele-january-2027",
+            "https://www.thepittsburghwire.com/news/pittsburgh-guitar-repair-drop-off-guide",
+            "https://www.thepittsburghwire.com/news/pittsburgh-music-lessons-three-programs-compare",
+            "https://www.thepittsburghwire.com/news/pittsburgh-ski-snowboard-service-comparison",
+            "https://www.thepittsburghwire.com/news/literacy-pittsburgh-tutor-training-beechview-shaler-oakland-2027",
+            "https://www.thepittsburghwire.com/news/andy-warhol-museum-teen-dj-academy-pittsburgh-2027"
+          ],
+          "submitted": "2026-12-28T18:38:57.817137+00:00",
+          "key_checked": true,
+          "http": 200,
+          "response": ""
+        }
+      ]
+    },
+    "brave": {
+      "directly_accepted_urls": [
+        "https://www.thepittsburghwire.com/news/millvale-free-guitar-classes-etna-ukulele-january-2027",
+        "https://www.thepittsburghwire.com/news/pittsburgh-guitar-repair-drop-off-guide",
+        "https://www.thepittsburghwire.com/news/pittsburgh-music-lessons-three-programs-compare",
+        "https://www.thepittsburghwire.com/news/pittsburgh-ski-snowboard-service-comparison",
+        "https://www.thepittsburghwire.com/news/literacy-pittsburgh-tutor-training-beechview-shaler-oakland-2027",
+        "https://www.thepittsburghwire.com/news/andy-warhol-museum-teen-dj-academy-pittsburgh-2027"
+      ],
+      "confirmation": "Success. Thank you for your submission.",
+      "confirmations": [
+        {
+          "url": "https://www.thepittsburghwire.com/news/millvale-free-guitar-classes-etna-ukulele-january-2027",
+          "confirmed_at": "2026-12-28T18:39:08.956Z",
+          "confirmation": "Success. Thank you for your submission."
+        },
+        {
+          "url": "https://www.thepittsburghwire.com/news/pittsburgh-guitar-repair-drop-off-guide",
+          "confirmed_at": "2026-12-28T18:39:10.469Z",
+          "confirmation": "Success. Thank you for your submission."
+        },
+        {
+          "url": "https://www.thepittsburghwire.com/news/pittsburgh-music-lessons-three-programs-compare",
+          "confirmed_at": "2026-12-28T18:39:11.945Z",
+          "confirmation": "Success. Thank you for your submission."
+        },
+        {
+          "url": "https://www.thepittsburghwire.com/news/pittsburgh-ski-snowboard-service-comparison",
+          "confirmed_at": "2026-12-28T18:39:13.426Z",
+          "confirmation": "Success. Thank you for your submission."
+        },
+        {
+          "url": "https://www.thepittsburghwire.com/news/literacy-pittsburgh-tutor-training-beechview-shaler-oakland-2027",
+          "confirmed_at": "2026-12-28T18:39:14.907Z",
+          "confirmation": "Success. Thank you for your submission."
+        },
+        {
+          "url": "https://www.thepittsburghwire.com/news/andy-warhol-museum-teen-dj-academy-pittsburgh-2027",
+          "confirmed_at": "2026-12-28T18:39:16.377Z",
+          "confirmation": "Success. Thank you for your submission."
+        }
+      ]
+    },
+    "follow_up_batches": [
+      {
+        "date": "2026-12-28",
+        "urls": [
+          "https://www.thepittsburghwire.com/",
+          "https://www.thepittsburghwire.com/news/",
+          "https://www.thepittsburghwire.com/news/arts-culture/",
+          "https://www.thepittsburghwire.com/news/neighborhoods/",
+          "https://www.thepittsburghwire.com/news/business/",
+          "https://www.thepittsburghwire.com/news/schools/"
+        ],
+        "indexnow_http_status": 200,
+        "brave_direct_confirmed": true,
+        "receipts": [
+          {
+            "url": "https://www.thepittsburghwire.com/",
+            "confirmed_at": "2026-12-28T18:39:17.858Z",
+            "confirmation": "Success. Thank you for your submission."
+          },
+          {
+            "url": "https://www.thepittsburghwire.com/news/",
+            "confirmed_at": "2026-12-28T18:39:19.344Z",
+            "confirmation": "Success. Thank you for your submission."
+          },
+          {
+            "url": "https://www.thepittsburghwire.com/news/arts-culture/",
+            "confirmed_at": "2026-12-28T18:39:20.828Z",
+            "confirmation": "Success. Thank you for your submission."
+          },
+          {
+            "url": "https://www.thepittsburghwire.com/news/neighborhoods/",
+            "confirmed_at": "2026-12-28T18:39:22.310Z",
+            "confirmation": "Success. Thank you for your submission."
+          },
+          {
+            "url": "https://www.thepittsburghwire.com/news/business/",
+            "confirmed_at": "2026-12-28T18:39:23.792Z",
+            "confirmation": "Success. Thank you for your submission."
+          },
+          {
+            "url": "https://www.thepittsburghwire.com/news/schools/",
+            "confirmed_at": "2026-12-28T18:39:25.281Z",
+            "confirmation": "Success. Thank you for your submission."
+          }
+        ]
+      }
+    ]
+  },
+  "direct_brave_remaining": 0,
+  "updated_navigation": {
+    "verification": [
+      {
+        "url": "https://www.thepittsburghwire.com/",
+        "status": 200,
+        "canonical": "https://www.thepittsburghwire.com/",
+        "verified": "2026-12-28T18:38:57.044293+00:00",
+        "linked": [
+          "https://www.thepittsburghwire.com/news/business/",
+          "https://www.thepittsburghwire.com/news/real-estate/",
+          "https://www.thepittsburghwire.com/news/development/",
+          "https://www.thepittsburghwire.com/news/people/",
+          "https://www.thepittsburghwire.com/news/pittsburgh-zoo-kamin-gift-orangutans-2026",
+          "https://www.thepittsburghwire.com/news/pittsburgh-per-scholas-free-tech-training-january-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-opera-partenope-capa-tickets-january-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-home-child-care-course-trying-together-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-glass-center-scholarships-january-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-foundation-trade-school-scholarship-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-first-time-homebuyer-down-payment-assistance",
+          "https://www.thepittsburghwire.com/news/station-square-pittsburgh-redevelopment-tif-plan-december-2026",
+          "https://www.thepittsburghwire.com/news/mellon-square-smithfield-street-restaurant-grant-pittsburgh",
+          "https://www.thepittsburghwire.com/news/westmoreland-museum-mlk-day-open-house-january-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-foundation-fall-grants-food-access-arts-december-2026",
+          "https://www.thepittsburghwire.com/news/phipps-native-plant-conference-pittsburgh-2027",
+          "https://www.thepittsburghwire.com/news/north-park-south-park-ice-skating-holiday-hours-prices-2026-2027",
+          "https://www.thepittsburghwire.com/news/national-aviary-internship-open-house-pittsburgh-january-2027",
+          "https://www.thepittsburghwire.com/news/millvale-free-guitar-classes-etna-ukulele-january-2027",
+          "https://www.thepittsburghwire.com/news/literacy-pittsburgh-tutor-training-beechview-shaler-oakland-2027",
+          "https://www.thepittsburghwire.com/news/grow-pittsburgh-garden-primer-phipps-homegrown-winter-2027",
+          "https://www.thepittsburghwire.com/news/community-kitchen-pittsburgh-hazelwood-cooking-essentials-winter-2027",
+          "https://www.thepittsburghwire.com/news/carnegie-museum-free-science-seminars-pittsburgh-2027",
+          "https://www.thepittsburghwire.com/news/assemble-six-inch-art-show-garfield-pittsburgh-2027",
+          "https://www.thepittsburghwire.com/news/andy-warhol-museum-teen-dj-academy-pittsburgh-2027",
+          "https://www.thepittsburghwire.com/news/three-rivers-arts-festival-juried-visual-art-exhibition-2027",
+          "https://www.thepittsburghwire.com/news/story-club-pittsburgh-free-story-slam-city-of-asylum-january-2027",
+          "https://www.thepittsburghwire.com/news/silver-eye-sistermoon-siri-kaur-pittsburgh-january-2027",
+          "https://www.thepittsburghwire.com/news/sewickley-public-library-winter-reading-2027",
+          "https://www.thepittsburghwire.com/news/schenley-ice-rink-mascot-skate-family-prices-pittsburgh-2027",
+          "https://www.thepittsburghwire.com/news/positive-news-pittsburgh",
+          "https://www.thepittsburghwire.com/news/pittsburgh-youth-hockey-beginners-winter-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-symphony-library-concerts-2027-hill-district",
+          "https://www.thepittsburghwire.com/news/pittsburgh-stacks-library-music-2026-albums",
+          "https://www.thepittsburghwire.com/news/pittsburgh-restaurant-week-winter-2027-menus-prices-january",
+          "https://www.thepittsburghwire.com/news/pittsburgh-prt-sunday-bus-routes-weekend-schedule",
+          "https://www.thepittsburghwire.com/news/pittsburgh-promise-scholarship-2027-2028-guide",
+          "https://www.thepittsburghwire.com/news/pittsburgh-mlk-day-of-service-volunteer-january-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-library-biblio-plus-comics-plus-hoopla-january-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-hillman-academy-high-school-internship-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-good-news-neighborhoods-december-2026",
+          "https://www.thepittsburghwire.com/news/pittsburgh-glass-center-free-community-day-january-18-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-free-winter-bird-walks-january-2027",
+          "https://www.thepittsburghwire.com/news/national-aviary-duck-days-pittsburgh-january-2027",
+          "https://www.thepittsburghwire.com/news/transit/",
+          "https://www.thepittsburghwire.com/news/neighborhoods/",
+          "https://www.thepittsburghwire.com/news/arts-culture/",
+          "https://www.thepittsburghwire.com/news/parks/",
+          "https://www.thepittsburghwire.com/news/resident-resources/"
+        ],
+        "links_match": true
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/news/",
+        "status": 200,
+        "canonical": "https://www.thepittsburghwire.com/news/",
+        "verified": "2026-12-28T18:38:57.113424+00:00",
+        "linked": [
+          "https://www.thepittsburghwire.com/news/millvale-free-guitar-classes-etna-ukulele-january-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-guitar-repair-drop-off-guide",
+          "https://www.thepittsburghwire.com/news/pittsburgh-music-lessons-three-programs-compare",
+          "https://www.thepittsburghwire.com/news/pittsburgh-ski-snowboard-service-comparison",
+          "https://www.thepittsburghwire.com/news/literacy-pittsburgh-tutor-training-beechview-shaler-oakland-2027",
+          "https://www.thepittsburghwire.com/news/andy-warhol-museum-teen-dj-academy-pittsburgh-2027"
+        ],
+        "links_match": true
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/news/arts-culture/",
+        "status": 200,
+        "canonical": "https://www.thepittsburghwire.com/news/arts-culture/",
+        "verified": "2026-12-28T18:38:57.030941+00:00",
+        "linked": [
+          "https://www.thepittsburghwire.com/news/pittsburgh-music-lessons-three-programs-compare",
+          "https://www.thepittsburghwire.com/news/andy-warhol-museum-teen-dj-academy-pittsburgh-2027"
+        ],
+        "links_match": true
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/news/neighborhoods/",
+        "status": 200,
+        "canonical": "https://www.thepittsburghwire.com/news/neighborhoods/",
+        "verified": "2026-12-28T18:38:57.069034+00:00",
+        "linked": [
+          "https://www.thepittsburghwire.com/news/pittsburgh-ski-snowboard-service-comparison"
+        ],
+        "links_match": true
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/news/business/",
+        "status": 200,
+        "canonical": "https://www.thepittsburghwire.com/news/business/",
+        "verified": "2026-12-28T18:38:57.117627+00:00",
+        "linked": [
+          "https://www.thepittsburghwire.com/news/millvale-free-guitar-classes-etna-ukulele-january-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-guitar-repair-drop-off-guide",
+          "https://www.thepittsburghwire.com/news/pittsburgh-music-lessons-three-programs-compare",
+          "https://www.thepittsburghwire.com/news/literacy-pittsburgh-tutor-training-beechview-shaler-oakland-2027",
+          "https://www.thepittsburghwire.com/news/andy-warhol-museum-teen-dj-academy-pittsburgh-2027"
+        ],
+        "links_match": true
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/news/schools/",
+        "status": 200,
+        "canonical": "https://www.thepittsburghwire.com/news/schools/",
+        "verified": "2026-12-28T18:38:57.178457+00:00",
+        "linked": [
+          "https://www.thepittsburghwire.com/news/millvale-free-guitar-classes-etna-ukulele-january-2027",
+          "https://www.thepittsburghwire.com/news/literacy-pittsburgh-tutor-training-beechview-shaler-oakland-2027"
+        ],
+        "links_match": true
+      }
+    ],
+    "indexnow_http": 200,
+    "brave_direct_confirmed": true,
+    "submitted": "2026-12-28T18:38:57.793828+00:00",
+    "receipt": {
+      "urls": [
+        "https://www.thepittsburghwire.com/",
+        "https://www.thepittsburghwire.com/news/",
+        "https://www.thepittsburghwire.com/news/arts-culture/",
+        "https://www.thepittsburghwire.com/news/neighborhoods/",
+        "https://www.thepittsburghwire.com/news/business/",
+        "https://www.thepittsburghwire.com/news/schools/"
+      ],
+      "submitted": "2026-12-28T18:38:57.793828+00:00",
+      "key_checked": true,
+      "http": 200,
+      "response": ""
+    },
+    "scope": "Directory cards and links verified live."
+  }
+}
