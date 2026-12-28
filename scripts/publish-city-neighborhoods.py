@@ -276,6 +276,27 @@ def reference(item, by_slug, city):
 
 # Keep the map and the reporting on the same canonical page.
 VISIT_GUIDES = {
+    'chartiers-city': (
+        'Chartiers City, Pittsburgh guide to Route 27 and Chartiers Park',
+        'Find six city bus stops in Chartiers City and compare $130 and $162 shelters. Check the playground address, spring games and refund dates.',
+        'Route 27 times and Chartiers Park reservations',
+    ),
+    'crafton-heights': (
+        'Crafton Heights, Pittsburgh guide to clubs at 50 Stratmore',
+        'Compare homework programs, choirs and Friday pickup at The Open Door. Find two neighborhood parks, bus fares and January school breaks in Crafton Heights.',
+        'The Open Door and neighborhood play spaces',
+    ),
+    'crawford-roberts': (
+        'Crawford-Roberts, Pittsburgh guide to job help after winter break',
+        'Find the Hill House job desk, compare Pitt appointments and walk-in hours on Wylie, choose a time between shifts and prepare files for university jobs.',
+        'Hill House job referrals and university applications',
+    ),
+    'duquesne-heights': (
+        'Duquesne Heights, Pittsburgh guide to the 40 and Grandview',
+        'We checked 70 stops over four days at the incline. See which way the 40 runs, price a family ride, explore Greenleaf and find the January neighborhood forum.',
+        'Bus times by the incline and a walk from Greenleaf',
+    ),
+
     'brighton-heights': (
         'Brighton Heights, Pittsburgh guide to Davis Avenue and Riverview',
         'Follow the Davis Avenue Bridge to Riverview Park, comment on Watson’s Cabin by January 15 and find gardens, lunch sites and tree recycling at Jack Stack.',
