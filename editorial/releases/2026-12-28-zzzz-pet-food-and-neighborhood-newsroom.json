@@ -1,0 +1,788 @@
+{
+  "date": "2026-12-28",
+  "status": "published_verified",
+  "production_commit": "bc4863e2cc8c49dae30d0cfd4e6c5e18fbf2b146",
+  "quality_check": "4,943 pages, 225,625 local links, 51,490 structured references, 4,375 sitemap addresses and no validation errors. One new story in news sitemap. Compared all five article bodies and directory links on production. Chrome count verified separately. No change to earlier publication dates.",
+  "entries": [
+    {
+      "section": "news",
+      "slug": "pittsburgh-ellies-pet-pantry-stuff-a-doghouse-january-2027",
+      "url": "https://www.thepittsburghwire.com/news/pittsburgh-ellies-pet-pantry-stuff-a-doghouse-january-2027",
+      "status": "published_verified",
+      "production_commit": "bc4863e2cc8c49dae30d0cfd4e6c5e18fbf2b146",
+      "content_review": "News and resident support. Reviewed the organizer’s winter drive, pantry and intake rules. Calculated the last Tuesday and Wednesday separately from the January schedule, noted year-end exceptions, identified the different supply entrances and split pantry appointments from donation hours. Checked cat and dog donation rules, helpline, workplace participation and the older Wednesday account against current enrollment instructions.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/pittsburgh-ellies-pet-pantry-stuff-a-doghouse-january-2027",
+        "verified_at": "2026-12-28T07:57:46.756432+00:00",
+        "http": 200,
+        "words": 2209,
+        "body_sha256": "a156df81b1f66681486e32d81d340d54ff30fd806abc0d2f1392a7fe5673fed5",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-28"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_paragraph_words_chrome": 2277,
+        "count_note": "Counted visible main paragraphs. The HTML measurement conservatively excludes the last paragraph whose end tag the browser supplies.",
+        "horizontal_overflow_px": 0,
+        "broken_fragment_targets": 0,
+        "main_sitemap_occurrences": 1,
+        "news_sitemap_occurrences": 1,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission.",
+        "brave_at": "2026-12-28T07:59:21.555Z",
+        "date_modified": "2026-12-28",
+        "rendered_paragraph_total": 2277
+      },
+      "follow_up_check_from": "2026-12-29",
+      "follow_up": "Before the next distribution, check holiday status, volunteer capacity and posted pantry dates directly with HARP. Retire December language after the December 30 pickup and check for January 2027 funding, the drive cutoff and current holiday exceptions. Use the enrollment page over the earlier history page.",
+      "follow_up_sources": [
+        "https://humaneanimalrescue.org/event/stuff-a-doghouse-26/",
+        "https://humaneanimalrescue.org/about/location-and-contact/",
+        "https://humaneanimalrescue.org/donationwishlists/",
+        "https://humaneanimalrescue.org/programs-and-services/other-programs/ellies-pet-pantry/",
+        "https://humaneanimalrescue.org/feeding-pittsburgh-pets/",
+        "https://humaneanimalrescue.org/dog-day-of-giving/",
+        "https://humaneanimalrescue.org/gifts-of-supplies/",
+        "https://humaneanimalrescue.org/stuffadoghouse/",
+        "https://www.pittsburghpa.gov/Safety/Animal-Care-Control/SpayNeuter-Program",
+        "https://humaneanimalrescue.org/programs-and-services/pet-help/pet-helpline-resources/"
+      ],
+      "related_links": [
+        "/news/pittsburgh-spay-neuter-program-city-resident-application"
+      ],
+      "source_check": {
+        "date": "2026-12-28",
+        "summary": "News and resident support. Reviewed the organizer’s winter drive, pantry and intake rules. Calculated the last Tuesday and Wednesday separately from the January schedule, noted year-end exceptions, identified the different supply entrances and split pantry appointments from donation hours. Checked cat and dog donation rules, helpline, workplace participation and the older Wednesday account against current enrollment instructions."
+      }
+    },
+    {
+      "section": "neighborhoods",
+      "slug": "central-lawrenceville",
+      "url": "https://www.thepittsburghwire.com/neighborhoods/central-lawrenceville/",
+      "status": "updated_verified",
+      "production_commit": "bc4863e2cc8c49dae30d0cfd4e6c5e18fbf2b146",
+      "content_review": "Checked cinema and bowling schedules, group and child pricing, show duration, hearing devices and accessible seats, late-night age limits, registration timing, local history, parking and transit. Distinguished the earlier January 1 feature and avoided describing league spots as available.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/neighborhoods/central-lawrenceville/",
+        "verified_at": "2026-12-28T07:57:46.763188+00:00",
+        "http": 200,
+        "words": 2253,
+        "body_sha256": "d6ebabd9c539c33afaf008b934291c4ead4a7c23c07b8c1c70f074561ba9a916",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-28"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_paragraph_words_chrome": 2253,
+        "count_note": "Local guide only, excluding date, jumps, maps, navigation, shared references and footer.",
+        "horizontal_overflow_px": 0,
+        "broken_fragment_targets": 0,
+        "main_sitemap_occurrences": 1,
+        "news_sitemap_occurrences": 0,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission.",
+        "brave_at": "2026-12-28T08:00:01.709Z",
+        "date_modified": "2026-12-28"
+      },
+      "follow_up_check_from": "2027-01-07",
+      "follow_up": "Recheck the January 8 and 9 prices, late bowl age rules and weather notices. Retire the screenings after January 9 and check winter league nights January 12.",
+      "follow_up_sources": [
+        "https://rowhousecinemas.com/lawrenceville/movies/cult-o-rama-cult-of-carpenter/",
+        "https://rowhousecinemas.com/lawrenceville/events-2/",
+        "https://rowhousecinemas.com/lawrenceville/movies/m3gan/",
+        "https://rowhousecinemas.com/lawrenceville/film-series/public-domain-day/",
+        "https://rowhousecinemas.com/lawrenceville/policies/",
+        "https://rowhousecinemas.com/lawrenceville/row-house-film-club/",
+        "https://rowhousecinemas.com/lawrenceville/accessibility/",
+        "https://www.arsenalbowl.com/specials",
+        "https://www.arsenalbowl.com/about",
+        "https://www.arsenalbowl.com/how-to",
+        "https://pittsburghsportsleague.leaguelab.com/sport/Bowling",
+        "https://www.pump.org/pittsburgh-sports-league/psl-general-information/",
+        "https://pittsburghsportsleague.leaguelab.com/page/Bowling-Rules",
+        "https://rowhousecinemas.com/lawrenceville/our-history/",
+        "https://www.lawrencevillehistoricalsociety.org/ask-a-historian/",
+        "https://rowhousecinemas.com/lawrenceville/parking/",
+        "https://www.rideprt.org/globalassets/active-schedules/91.pdf",
+        "https://www.rideprt.org/Services/plan-your-trip/"
+      ],
+      "related_links": [
+        "/news/afters-cafe-squirrel-hill-lawrenceville-pittsburgh",
+        "/neighborhoods/lawrenceville/",
+        "/news/pittsburgh-area-movie-theaters-art-classic-films",
+        "/news/pittsburgh-bowling-three-centers-hours-booking"
+      ],
+      "source_check": {
+        "date": "2026-12-28",
+        "summary": "Checked cinema and bowling schedules, group and child pricing, show duration, hearing devices and accessible seats, late-night age limits, registration timing, local history, parking and transit. Distinguished the earlier January 1 feature and avoided describing league spots as available."
+      },
+      "previous_version": "Existing neighborhood page. Persistent URL and actual reporting update date."
+    },
+    {
+      "section": "neighborhoods",
+      "slug": "chateau",
+      "url": "https://www.thepittsburghwire.com/neighborhoods/chateau/",
+      "status": "updated_verified",
+      "production_commit": "bc4863e2cc8c49dae30d0cfd4e6c5e18fbf2b146",
+      "content_review": "Checked the January 4 jazz deadline and conflicting first course date, registration and performance details, other creative programs, local institutions, museum visits and current trail detour. Distinguished grant funds and access. Reviewed the Manchester and Chateau boundary.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/neighborhoods/chateau/",
+        "verified_at": "2026-12-28T07:57:46.768660+00:00",
+        "http": 200,
+        "words": 2270,
+        "body_sha256": "c0028f5a328e092dcb6e9e7591b7f876443c300675fb716bca1c1f219afa176f",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-28"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_paragraph_words_chrome": 2270,
+        "count_note": "Local guide only, excluding date, jumps, maps, navigation, shared references and footer.",
+        "horizontal_overflow_px": 0,
+        "broken_fragment_targets": 0,
+        "main_sitemap_occurrences": 1,
+        "news_sitemap_occurrences": 0,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission.",
+        "brave_at": "2026-12-28T08:07:50.729Z",
+        "date_modified": "2026-12-28"
+      },
+      "follow_up_check_from": "2027-01-03",
+      "follow_up": "Recheck the jazz enrollment cutoff and rehearsal date discrepancy, remove deadline after January 4. Review January 21, 30 and March 5, plus the trail closure and museum lift weekly.",
+      "follow_up_sources": [
+        "https://www.mcgyouth.org/winter-2027",
+        "https://www.mcgyouth.org/programs",
+        "https://www.mcgyouth.org/contact-us",
+        "https://www.mcgjazz.org/40th-season",
+        "https://www.mcgjazz.org/40th-season-press-release",
+        "https://www.mcgjazz.org/directions-and-parking",
+        "https://www.mcgjazz.org/policies-and-procedures",
+        "https://www.bicycleheaven.org/pages/buy-tickets",
+        "https://ginchystuff.com/contact/",
+        "https://ginchystuff.com/",
+        "https://www.pittsburghpa.gov/Business-Development/City-Planning/Master-Neighborhood-Plans/Manchester-Chateau-Neighborhood-Plan",
+        "https://www.pittsburghpa.gov/files/assets/city/v/1/dcp/documents/8153_development.pdf#page=13",
+        "https://www.manchesterbidwell.org/our-story",
+        "https://bidwelltraining.edu/book-a-tour/",
+        "https://bidwelltraining.edu/locations/pittsburgh-campus/",
+        "https://bidwelltraining.edu/admissions/",
+        "https://friendsoftheriverfront.org/trail_alert/temporary-closure-in-chateau/",
+        "https://www.pittsburghpa.gov/News-articles/Homepage/City-Awarded-2.3-Million-Grants-for-Bloomfields-Liberty-at-Main-Intersection-Improvements-and-Chateau%E2%80%99s-Riverfront-Trail-Stabilization",
+        "https://friendsoftheriverfront.org/friends-of-the-riverfront/three-rivers-heritage-trail/trail-alerts/",
+        "https://esplanade-pgh.com/faq/",
+        "https://www.rideprt.org/"
+      ],
+      "related_links": [
+        "/guides/plan-bicycle-heaven-design-history-visit/",
+        "/neighborhoods/manchester/",
+        "/guides/plan-three-rivers-heritage-trail-outing/"
+      ],
+      "source_check": {
+        "date": "2026-12-28",
+        "summary": "Checked the January 4 jazz deadline and conflicting first course date, registration and performance details, other creative programs, local institutions, museum visits and current trail detour. Distinguished grant funds and access. Reviewed the Manchester and Chateau boundary."
+      },
+      "previous_version": "Existing neighborhood page. Persistent URL and actual reporting update date."
+    },
+    {
+      "section": "neighborhoods",
+      "slug": "glen-hazel",
+      "url": "https://www.thepittsburghwire.com/neighborhoods/glen-hazel/",
+      "status": "updated_verified",
+      "production_commit": "bc4863e2cc8c49dae30d0cfd4e6c5e18fbf2b146",
+      "content_review": "Compared city lunch reservation instructions, January 4 example and the October 18 timetable. Cross-checked the separate Kane, senior center and housing locations, local housing history, volunteer options and the eighth grade discrepancy in after-school materials.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/neighborhoods/glen-hazel/",
+        "verified_at": "2026-12-28T07:57:46.773655+00:00",
+        "http": 200,
+        "words": 2303,
+        "body_sha256": "6975abd96c84e803b2a89eb2e6eb2cc92202dfef7fb5aa65a6b80ecd68dc5310",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-28"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_paragraph_words_chrome": 2303,
+        "count_note": "Local guide only, excluding date, jumps, maps, navigation, shared references and footer.",
+        "horizontal_overflow_px": 0,
+        "broken_fragment_targets": 0,
+        "main_sitemap_occurrences": 1,
+        "news_sitemap_occurrences": 0,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission.",
+        "brave_at": "2026-12-28T08:08:04.044Z",
+        "date_modified": "2026-12-28"
+      },
+      "follow_up_check_from": "2027-01-04",
+      "follow_up": "Check the senior center calendar and Route 57 for post-holiday changes. Retire January 6 example after January 4. Confirm new garden season and Center of Life age ranges.",
+      "follow_up_sources": [
+        "https://www.pittsburghpa.gov/Recreation-Events/CitiParks/For-Seniors/Senior-Community-Centers/Glen-Hazel-Senior-Healthy-Active-Living-Center",
+        "https://www.pittsburghpa.gov/Recreation-Events/CitiParks/For-Seniors/Senior-Community-Centers",
+        "https://www.pittsburghpa.gov/Recreation-Events/CitiParks/For-Seniors",
+        "https://www.rideprt.org/globalassets/active-schedules/57.pdf",
+        "https://www.rideprt.org/Services/plan-your-trip/",
+        "https://truetime.rideprt.org/bustime/home.jsp",
+        "https://www.rideprt.org/fares-and-payment",
+        "https://ucsur.pitt.edu/sites/default/files/Center%20reports/1977/hazelwood%20and%20glen%20hazel%20heights%20PNA%201977.pdf#page=5",
+        "https://www.hacp.gov/About-Us/HACP-History",
+        "https://www.ghccpgh.org/about/history",
+        "https://www.alleghenycounty.us/Services/Seniors/Kane-Community-Living-Centers/Center-Locations/Glen-Hazel",
+        "https://www.alleghenycounty.us/Services/Seniors/Kane-Community-Living-Centers/Admissions",
+        "https://www.alleghenycounty.us/Services/Seniors/Kane-Community-Living-Centers/Care-and-Services/Social-Services",
+        "https://www.hacp.gov/Find-Housing/Housing-Options/Public-Housing-Communities/Privately-Managed-Communities/Glen-Hazel-High-Rise-Senior-Community",
+        "https://www.alleghenycounty.us/Services/Seniors/Kane-Community-Living-Centers/Volunteer-Opportunities",
+        "https://www.alleghenycounty.us/Services/Seniors/Kane-Community-Living-Centers/Quality-of-Care/Activities-at-Kane",
+        "https://www.growpittsburgh.org/directory/garden/glen-hazel-communiuty-garden",
+        "https://www.centeroflife.org/fusion",
+        "https://www.centeroflife.org/krunkmovement",
+        "https://www.centeroflife.org/",
+        "https://hazelwoodgreen.com/whats-here/",
+        "https://hazelwoodgreen.com/visit-us/",
+        "https://hazelwoodgreen.com/community-and-events/",
+        "https://www.pittsburghpa.gov/Resident-Services/311",
+        "https://www.pittsburghpa.gov/City-Government/The-City-Council/Districts/Barb-Warwick-District-5",
+        "https://www.ghccpgh.org/about"
+      ],
+      "related_links": [
+        "/neighborhoods/hazelwood/",
+        "/neighborhoods/squirrel-hill-south/",
+        "/news/us-steel-community-field-hazelwood-green-pittsburgh-2026"
+      ],
+      "source_check": {
+        "date": "2026-12-28",
+        "summary": "Compared city lunch reservation instructions, January 4 example and the October 18 timetable. Cross-checked the separate Kane, senior center and housing locations, local housing history, volunteer options and the eighth grade discrepancy in after-school materials."
+      },
+      "previous_version": "Existing neighborhood page. Persistent URL and actual reporting update date."
+    },
+    {
+      "section": "neighborhoods",
+      "slug": "perry-north",
+      "url": "https://www.thepittsburghwire.com/neighborhoods/perry-north/",
+      "status": "updated_verified",
+      "production_commit": "bc4863e2cc8c49dae30d0cfd4e6c5e18fbf2b146",
+      "content_review": "Read the city’s December 3 investment notice, July preservation award, park and Pitt schedules. The $3.2 million covers five park jobs. Compared the two-mile walk, April observatory season, school programs, equipment history, picnic shelter deadlines and both conditional January meetings.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/neighborhoods/perry-north/",
+        "verified_at": "2026-12-28T07:57:46.778140+00:00",
+        "http": 200,
+        "words": 2222,
+        "body_sha256": "6e0b9ba94d512ba74551c33e2075b0aa4d196a5b171ebb9dce0938aa93a51ac9",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-28"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_paragraph_words_chrome": 2222,
+        "count_note": "Local guide only, excluding date, jumps, maps, navigation, shared references and footer.",
+        "horizontal_overflow_px": 0,
+        "broken_fragment_targets": 0,
+        "main_sitemap_occurrences": 1,
+        "news_sitemap_occurrences": 0,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission.",
+        "brave_at": "2026-12-28T08:08:12.559Z",
+        "date_modified": "2026-12-28"
+      },
+      "follow_up_check_from": "2027-01-13",
+      "follow_up": "Check January 20 and 25 notices before using the projected dates. Revisit 2027 trail scope, permit dates and free observatory bookings ahead of the April season.",
+      "follow_up_sources": [
+        "https://www.pittsburghpa.gov/City-Government/The-City-Council/Districts/Bobby-Wilson-District-1/3-Neighborhoods",
+        "https://www.pittsburghpa.gov/News-articles/Homepage/Mayor-O%E2%80%99Connor-Announces-Reprogramming-of-Old-RAD-Funding-and-New-2027-Investment",
+        "https://www.forpark.org/trail-map/",
+        "https://www.observatory.pitt.edu/directions",
+        "https://www.forpark.org/home/about/",
+        "https://www.observatory.pitt.edu/events/public-tours",
+        "https://www.observatory.pitt.edu/events",
+        "https://www.observatory.pitt.edu/building-history",
+        "https://www.observatory.pitt.edu/telescopes",
+        "https://www.pittsburghpa.gov/News-articles/Homepage/City-of-Pittsburgh-and-Pittsburgh-Parks-Conservancy-Honored-with-Statewide-Historic-Preservation-Award",
+        "https://www.pittsburghpa.gov/Recreation-Events/CitiParks/Park-Permits/Reserve-Park-Shelter/Frequently-Asked-Questions",
+        "https://www.pittsburghpa.gov/Recreation-Events/CitiParks/Park-Permits/Reserve-Park-Shelter",
+        "https://www.ohipgh.org/about",
+        "https://www.ohipgh.org/events",
+        "https://www.forpark.org/",
+        "https://www.forpark.org/home/get-involved/",
+        "https://www.pittsburghpa.gov/Resident-Services/311"
+      ],
+      "related_links": [
+        "/news/pittsburgh-astronomy-planetarium-observatories-three-places",
+        "/news/riverview-park-improvements-watsons-cabin-survey"
+      ],
+      "source_check": {
+        "date": "2026-12-28",
+        "summary": "Read the city’s December 3 investment notice, July preservation award, park and Pitt schedules. The $3.2 million covers five park jobs. Compared the two-mile walk, April observatory season, school programs, equipment history, picnic shelter deadlines and both conditional January meetings."
+      },
+      "previous_version": "Existing neighborhood page. Persistent URL and actual reporting update date."
+    }
+  ],
+  "preflight": {
+    "repeatable_search_benchmarks": {
+      "entries": [
+        {
+          "section": "news",
+          "slug": "pittsburgh-ellies-pet-pantry-stuff-a-doghouse-january-2027",
+          "query": "Pittsburgh pet food pantry pickup dates Ellie’s January 2027",
+          "canonical_url": "https://www.thepittsburghwire.com/news/pittsburgh-ellies-pet-pantry-stuff-a-doghouse-january-2027",
+          "baseline": {
+            "checked_at": "2026-12-28",
+            "footer_location": "Zelienople, Pennsylvania",
+            "source": "Google web search directly in Chrome with personalization off after release. External linked h3 headings only.",
+            "wire_article_on_first_page": false,
+            "wire_web_result_position": null,
+            "leading_relevant_sites": [
+              "humaneanimalrescue.org",
+              "www.facebook.com",
+              "humaneanimalrescue.org",
+              "pittsburghfoodbank.org",
+              "pittsburghfoodbank.org",
+              "humaneanimalrescue.org",
+              "humaneanimalrescue.org",
+              "issuu.com"
+            ],
+            "linked_web_headings_checked": 8
+          },
+          "next_check": "2027-01-04",
+          "capture": "Repeat the query under matching conditions. Record organizer and competitor sites separately."
+        },
+        {
+          "section": "neighborhoods",
+          "slug": "central-lawrenceville",
+          "query": "Central Lawrenceville Pittsburgh January 2027 Row House Arsenal Bowl prices",
+          "canonical_url": "https://www.thepittsburghwire.com/neighborhoods/central-lawrenceville/",
+          "baseline": {
+            "checked_at": "2026-12-28",
+            "footer_location": "Zelienople, Pennsylvania",
+            "source": "Google web search directly in Chrome with personalization off after release. External linked h3 headings only.",
+            "wire_article_on_first_page": false,
+            "wire_web_result_position": null,
+            "leading_relevant_sites": [
+              "www.arsenalbowl.com",
+              "www.arsenalbowl.com",
+              "ma.to",
+              "ma.to",
+              "ma.to",
+              "www.facebook.com",
+              "bowlpgh.com",
+              "ma.to",
+              "www.vrbo.com"
+            ],
+            "linked_web_headings_checked": 9
+          },
+          "next_check": "2027-01-04",
+          "capture": "Repeat the query under matching conditions. Record organizer and competitor sites separately."
+        },
+        {
+          "section": "neighborhoods",
+          "slug": "chateau",
+          "query": "MCG Youth Pittsburgh Chateau winter jazz enrollment deadline January 2027",
+          "canonical_url": "https://www.thepittsburghwire.com/neighborhoods/chateau/",
+          "baseline": {
+            "checked_at": "2026-12-28",
+            "footer_location": "Zelienople, Pennsylvania",
+            "source": "Google web search directly in Chrome with personalization off after release. External linked h3 headings only.",
+            "wire_article_on_first_page": false,
+            "wire_web_result_position": null,
+            "leading_relevant_sites": [
+              "www.mcgyouth.org",
+              "www.mcgyouth.org",
+              "mcgyouthandarts.corsizio.com",
+              "www.mcgjazz.org",
+              "www.instagram.com",
+              "www.facebook.com",
+              "app.upperhand.io",
+              "www.pa.gov"
+            ],
+            "linked_web_headings_checked": 8
+          },
+          "next_check": "2027-01-04",
+          "capture": "Repeat the query under matching conditions. Record organizer and competitor sites separately."
+        },
+        {
+          "section": "neighborhoods",
+          "slug": "glen-hazel",
+          "query": "Glen Hazel Pittsburgh senior center lunch reservation bus 57 Kane",
+          "canonical_url": "https://www.thepittsburghwire.com/neighborhoods/glen-hazel/",
+          "baseline": {
+            "checked_at": "2026-12-28",
+            "footer_location": "Zelienople, Pennsylvania",
+            "source": "Google web search directly in Chrome with personalization off after release. External linked h3 headings only.",
+            "wire_article_on_first_page": false,
+            "wire_web_result_position": null,
+            "leading_relevant_sites": [
+              "www.rideprt.org",
+              "www.pittsburghpa.gov",
+              "www.alleghenycounty.us",
+              "www.scribd.com",
+              "www.alleghenycounty.us",
+              "epmgsenior.media.clients.ellingtoncms.com",
+              "www.publicsource.org",
+              "www.pacodeandbulletin.gov"
+            ],
+            "linked_web_headings_checked": 8
+          },
+          "next_check": "2027-01-04",
+          "capture": "Repeat the query under matching conditions. Record organizer and competitor sites separately."
+        },
+        {
+          "section": "neighborhoods",
+          "slug": "perry-north",
+          "query": "Perry North Pittsburgh Riverview Park Allegheny Observatory tours 2027",
+          "canonical_url": "https://www.thepittsburghwire.com/neighborhoods/perry-north/",
+          "baseline": {
+            "checked_at": "2026-12-28",
+            "footer_location": "Zelienople, Pennsylvania",
+            "source": "Google web search directly in Chrome with personalization off after release. External linked h3 headings only.",
+            "wire_article_on_first_page": false,
+            "wire_web_result_position": null,
+            "leading_relevant_sites": [
+              "www.observatory.pitt.edu",
+              "www.observatory.pitt.edu",
+              "www.observatory.pitt.edu",
+              "www.tripadvisor.com",
+              "phlf.org",
+              "www.tour.pitt.edu",
+              "www.facebook.com",
+              "www.eventbrite.com",
+              "www.thenorthsidechronicle.com"
+            ],
+            "linked_web_headings_checked": 9
+          },
+          "next_check": "2027-01-04",
+          "capture": "Repeat the query under matching conditions. Record organizer and competitor sites separately."
+        }
+      ],
+      "measurement": "Independent local intent samples after release. These queries establish a baseline rather than an after-period."
+    }
+  },
+  "search_submission_receipts": {
+    "date": "2026-12-28",
+    "indexnow": {
+      "http_status": 200,
+      "canonical_urls": [
+        "https://www.thepittsburghwire.com/news/pittsburgh-ellies-pet-pantry-stuff-a-doghouse-january-2027",
+        "https://www.thepittsburghwire.com/neighborhoods/central-lawrenceville/",
+        "https://www.thepittsburghwire.com/neighborhoods/chateau/",
+        "https://www.thepittsburghwire.com/neighborhoods/glen-hazel/",
+        "https://www.thepittsburghwire.com/neighborhoods/perry-north/"
+      ],
+      "receipts": [
+        {
+          "urls": [
+            "https://www.thepittsburghwire.com/news/pittsburgh-ellies-pet-pantry-stuff-a-doghouse-january-2027",
+            "https://www.thepittsburghwire.com/neighborhoods/central-lawrenceville/",
+            "https://www.thepittsburghwire.com/neighborhoods/chateau/",
+            "https://www.thepittsburghwire.com/neighborhoods/glen-hazel/",
+            "https://www.thepittsburghwire.com/neighborhoods/perry-north/"
+          ],
+          "submitted": "2026-12-28T07:57:47.451164+00:00",
+          "key_checked": true,
+          "http": 200,
+          "response": ""
+        }
+      ]
+    },
+    "brave": {
+      "directly_accepted_urls": [
+        "https://www.thepittsburghwire.com/news/pittsburgh-ellies-pet-pantry-stuff-a-doghouse-january-2027",
+        "https://www.thepittsburghwire.com/neighborhoods/central-lawrenceville/",
+        "https://www.thepittsburghwire.com/neighborhoods/chateau/",
+        "https://www.thepittsburghwire.com/neighborhoods/glen-hazel/",
+        "https://www.thepittsburghwire.com/neighborhoods/perry-north/"
+      ],
+      "confirmation": "Success. Thank you for your submission.",
+      "confirmations": [
+        {
+          "url": "https://www.thepittsburghwire.com/news/pittsburgh-ellies-pet-pantry-stuff-a-doghouse-january-2027",
+          "confirmed_at": "2026-12-28T07:59:21.555Z",
+          "confirmation": "Success. Thank you for your submission."
+        },
+        {
+          "url": "https://www.thepittsburghwire.com/neighborhoods/central-lawrenceville/",
+          "confirmed_at": "2026-12-28T08:00:01.709Z",
+          "confirmation": "Success. Thank you for your submission."
+        },
+        {
+          "url": "https://www.thepittsburghwire.com/neighborhoods/chateau/",
+          "confirmed_at": "2026-12-28T08:07:50.729Z",
+          "confirmation": "Success. Thank you for your submission."
+        },
+        {
+          "url": "https://www.thepittsburghwire.com/neighborhoods/glen-hazel/",
+          "confirmed_at": "2026-12-28T08:08:04.044Z",
+          "confirmation": "Success. Thank you for your submission."
+        },
+        {
+          "url": "https://www.thepittsburghwire.com/neighborhoods/perry-north/",
+          "confirmed_at": "2026-12-28T08:08:12.559Z",
+          "confirmation": "Success. Thank you for your submission."
+        }
+      ]
+    },
+    "follow_up_batches": [
+      {
+        "date": "2026-12-28",
+        "urls": [
+          "https://www.thepittsburghwire.com/",
+          "https://www.thepittsburghwire.com/neighborhoods",
+          "https://www.thepittsburghwire.com/news/",
+          "https://www.thepittsburghwire.com/news/resident-resources/",
+          "https://www.thepittsburghwire.com/news/people/"
+        ],
+        "indexnow_http_status": 200,
+        "brave_direct_confirmed": true,
+        "receipts": [
+          {
+            "url": "https://www.thepittsburghwire.com/",
+            "confirmed_at": "2026-12-28T08:08:26.434Z",
+            "confirmation": "Success. Thank you for your submission."
+          },
+          {
+            "url": "https://www.thepittsburghwire.com/neighborhoods",
+            "confirmed_at": "2026-12-28T08:08:38.774Z",
+            "confirmation": "Success. Thank you for your submission."
+          },
+          {
+            "url": "https://www.thepittsburghwire.com/news/",
+            "confirmed_at": "2026-12-28T08:08:56.419Z",
+            "confirmation": "Success. Thank you for your submission."
+          },
+          {
+            "url": "https://www.thepittsburghwire.com/news/resident-resources/",
+            "confirmed_at": "2026-12-28T08:09:13.030Z",
+            "confirmation": "Success. Thank you for your submission."
+          },
+          {
+            "url": "https://www.thepittsburghwire.com/news/people/",
+            "confirmed_at": "2026-12-28T08:09:27.198Z",
+            "confirmation": "Success. Thank you for your submission."
+          }
+        ]
+      }
+    ]
+  },
+  "direct_brave_remaining": 0,
+  "updated_navigation": {
+    "verification": [
+      {
+        "url": "https://www.thepittsburghwire.com/",
+        "status": 200,
+        "canonical": "https://www.thepittsburghwire.com/",
+        "verified": "2026-12-28T07:57:46.359774+00:00",
+        "linked": [
+          "https://www.thepittsburghwire.com/news/business/",
+          "https://www.thepittsburghwire.com/news/real-estate/",
+          "https://www.thepittsburghwire.com/news/development/",
+          "https://www.thepittsburghwire.com/news/people/",
+          "https://www.thepittsburghwire.com/news/pittsburgh-zoo-kamin-gift-orangutans-2026",
+          "https://www.thepittsburghwire.com/news/pittsburgh-home-child-care-course-trying-together-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-ellies-pet-pantry-stuff-a-doghouse-january-2027",
+          "https://www.thepittsburghwire.com/news/phipps-native-plant-conference-pittsburgh-2027",
+          "https://www.thepittsburghwire.com/news/three-rivers-arts-festival-juried-visual-art-exhibition-2027",
+          "https://www.thepittsburghwire.com/news/story-club-pittsburgh-free-story-slam-city-of-asylum-january-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-first-time-homebuyer-down-payment-assistance",
+          "https://www.thepittsburghwire.com/news/station-square-pittsburgh-redevelopment-tif-plan-december-2026",
+          "https://www.thepittsburghwire.com/news/mellon-square-smithfield-street-restaurant-grant-pittsburgh",
+          "https://www.thepittsburghwire.com/news/westmoreland-museum-mlk-day-open-house-january-2027",
+          "https://www.thepittsburghwire.com/news/max-piekarski-north-hills-basketball-ai",
+          "https://www.thepittsburghwire.com/news/kiski-precision-machining-apprenticeship-guide",
+          "https://www.thepittsburghwire.com/news/pittsburgh-youth-hockey-beginners-winter-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-symphony-library-concerts-2027-hill-district",
+          "https://www.thepittsburghwire.com/news/pittsburgh-stacks-library-music-2026-albums",
+          "https://www.thepittsburghwire.com/news/pittsburgh-restaurant-week-winter-2027-menus-prices-january",
+          "https://www.thepittsburghwire.com/news/pittsburgh-prt-sunday-bus-routes-weekend-schedule",
+          "https://www.thepittsburghwire.com/news/pittsburgh-promise-scholarship-2027-2028-guide",
+          "https://www.thepittsburghwire.com/news/pittsburgh-mlk-day-of-service-volunteer-january-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-library-biblio-plus-comics-plus-hoopla-january-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-hillman-academy-high-school-internship-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-good-news-neighborhoods-december-2026",
+          "https://www.thepittsburghwire.com/news/pittsburgh-glass-center-free-community-day-january-18-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-free-winter-bird-walks-january-2027",
+          "https://www.thepittsburghwire.com/news/national-aviary-duck-days-pittsburgh-january-2027",
+          "https://www.thepittsburghwire.com/news/heinz-history-center-third-thursdays-hours-rad-pass-pittsburgh-2027",
+          "https://www.thepittsburghwire.com/news/greater-pittsburgh-regional-first-robotics-2027",
+          "https://www.thepittsburghwire.com/news/gibsonia-holiday-train-show-pittsburgh-locomotion-weekend-january-2027",
+          "https://www.thepittsburghwire.com/news/frick-winterfest-pittsburgh-january-16-2027",
+          "https://www.thepittsburghwire.com/news/free-pittsburgh-teen-museum-events-wintertide-kamin-2027",
+          "https://www.thepittsburghwire.com/news/envisioning-a-just-pittsburgh-home-art-showcase-2027",
+          "https://www.thepittsburghwire.com/news/east-liberty-free-cathedral-concerts-pittsburgh-january-2027",
+          "https://www.thepittsburghwire.com/news/chatham-small-business-pitch-competition-pittsburgh-2027",
+          "https://www.thepittsburghwire.com/news/casa-anchoa-vallozzis-pittsburgh-downtown-restaurant-loans",
+          "https://www.thepittsburghwire.com/news/carnegie-mellon-sams-free-summer-research-pittsburgh-2027",
+          "https://www.thepittsburghwire.com/news/california-kirkbride-community-orchard",
+          "https://www.thepittsburghwire.com/news/allegheny-land-trust-pittsburgh-volunteer-workdays-january-2027",
+          "https://www.thepittsburghwire.com/news/421-seventh-avenue-downtown-pittsburgh-affordable-apartments-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-christmas-tree-recycling-drop-off-scout-pickup-2026-2027",
+          "https://www.thepittsburghwire.com/news/first-day-hikes-near-pittsburgh-january-1-2027",
+          "https://www.thepittsburghwire.com/news/transit/",
+          "https://www.thepittsburghwire.com/news/neighborhoods/",
+          "https://www.thepittsburghwire.com/news/arts-culture/",
+          "https://www.thepittsburghwire.com/news/parks/",
+          "https://www.thepittsburghwire.com/news/resident-resources/"
+        ],
+        "links_match": true
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/neighborhoods",
+        "status": 200,
+        "canonical": "https://www.thepittsburghwire.com/neighborhoods",
+        "verified": "2026-12-28T07:57:46.464894+00:00",
+        "linked": [
+          "https://www.thepittsburghwire.com/neighborhoods/central-lawrenceville/",
+          "https://www.thepittsburghwire.com/neighborhoods/chateau/",
+          "https://www.thepittsburghwire.com/neighborhoods/glen-hazel/",
+          "https://www.thepittsburghwire.com/neighborhoods/perry-north/"
+        ],
+        "links_match": true
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/news/",
+        "status": 200,
+        "canonical": "https://www.thepittsburghwire.com/news/",
+        "verified": "2026-12-28T07:57:46.463114+00:00",
+        "linked": [
+          "https://www.thepittsburghwire.com/news/pittsburgh-ellies-pet-pantry-stuff-a-doghouse-january-2027"
+        ],
+        "links_match": true
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/news/resident-resources/",
+        "status": 200,
+        "canonical": "https://www.thepittsburghwire.com/news/resident-resources/",
+        "verified": "2026-12-28T07:57:46.433635+00:00",
+        "linked": [
+          "https://www.thepittsburghwire.com/news/pittsburgh-ellies-pet-pantry-stuff-a-doghouse-january-2027"
+        ],
+        "links_match": true
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/news/people/",
+        "status": 200,
+        "canonical": "https://www.thepittsburghwire.com/news/people/",
+        "verified": "2026-12-28T07:57:46.360926+00:00",
+        "linked": [
+          "https://www.thepittsburghwire.com/news/pittsburgh-ellies-pet-pantry-stuff-a-doghouse-january-2027"
+        ],
+        "links_match": true
+      }
+    ],
+    "indexnow_http": 200,
+    "brave_direct_confirmed": true,
+    "submitted": "2026-12-28T07:57:47.296377+00:00",
+    "receipt": {
+      "urls": [
+        "https://www.thepittsburghwire.com/",
+        "https://www.thepittsburghwire.com/neighborhoods",
+        "https://www.thepittsburghwire.com/news/",
+        "https://www.thepittsburghwire.com/news/resident-resources/",
+        "https://www.thepittsburghwire.com/news/people/"
+      ],
+      "submitted": "2026-12-28T07:57:47.296377+00:00",
+      "key_checked": true,
+      "http": 200,
+      "response": ""
+    },
+    "scope": "Homepage, neighborhood directory, news and two news sections."
+  },
+  "google_property_comparison": {
+    "property": "https://www.thepittsburghwire.com/",
+    "method": "Google Search Console, Search results, Web. Chrome 28 days selected with the chart dated November 29 through December 26, then Compare last 28 days to previous period. Search Console rendered the date label incorrectly in comparison view. Prior dates calculated from immediately preceding 28 days. Exact counts read from metric labels. Page filters use URL containing the stated path. Web results can change as Google finishes processing the last dates.",
+    "checked_at": "2026-12-28",
+    "rows": [
+      {
+        "Group": "Whole site",
+        "Current": "2026-11-29 to 2026-12-26",
+        "Previous": "2026-11-01 to 2026-11-28",
+        "Current_clicks": 2749,
+        "Previous_clicks": 2742,
+        "Click_change": 7,
+        "Current_impressions": 499005,
+        "Previous_impressions": 449354,
+        "Impression_change": 49651,
+        "Current_CTR_percent": 0.6,
+        "Previous_CTR_percent": 0.6,
+        "Current_average_position": 10.1,
+        "Previous_average_position": 10.2
+      },
+      {
+        "Group": "/news/",
+        "Current": "2026-11-29 to 2026-12-26",
+        "Previous": "2026-11-01 to 2026-11-28",
+        "Current_clicks": 2227,
+        "Previous_clicks": 2164,
+        "Click_change": 63,
+        "Current_impressions": 185778,
+        "Previous_impressions": 178701,
+        "Impression_change": 7077,
+        "Current_CTR_percent": 1.2,
+        "Previous_CTR_percent": 1.2,
+        "Current_average_position": 8.7,
+        "Previous_average_position": 8.7
+      },
+      {
+        "Group": "/neighborhoods/",
+        "Current": "2026-11-29 to 2026-12-26",
+        "Previous": "2026-11-01 to 2026-11-28",
+        "Current_clicks": 37,
+        "Previous_clicks": 6,
+        "Click_change": 31,
+        "Current_impressions": 5839,
+        "Previous_impressions": 1425,
+        "Impression_change": 4414,
+        "Current_CTR_percent": 0.6,
+        "Previous_CTR_percent": 0.4,
+        "Current_average_position": 10.8,
+        "Previous_average_position": 12.9
+      },
+      {
+        "Group": "/guides/",
+        "Current": "2026-11-29 to 2026-12-26",
+        "Previous": "2026-11-01 to 2026-11-28",
+        "Current_clicks": 30,
+        "Previous_clicks": 3,
+        "Click_change": 27,
+        "Current_impressions": 6394,
+        "Previous_impressions": 1556,
+        "Impression_change": 4838,
+        "Current_CTR_percent": 0.5,
+        "Previous_CTR_percent": 0.2,
+        "Current_average_position": 11.4,
+        "Previous_average_position": 9.1
+      }
+    ],
+    "scope": "Neighborhood directory descendants, including new stories reported earlier. The periods close before the December 27 and December 28 releases. URL substring groups may overlap. Group sums need not equal property totals. The net change outside a single group cannot be attributed to a particular story from these totals.",
+    "follow_up": "Repeat on 2027-01-04 and look for exact URLs on settled dates. Verify losses by page and query. Repeat the frozen December 27 panel January 3."
+  },
+  "inspection": "December 28 property quota exceeded on the new pantry article. Retry after renewal. No ranking or indexing assumption from IndexNow, Brave or sitemap status.",
+  "next_neighborhood_work": [
+    "Point Breeze",
+    "Shadyside",
+    "Summer Hill",
+    "Upper Lawrenceville"
+  ],
+  "distinguish_dates": "Original publication dates retained throughout. New reporting and guide revisions dated December 28. No Google inspection after property quota appeared.",
+  "follow_up_priority": "Read the five December 28 records. Update holiday schedules on December 29 and 30. Keep confirmed pickup appointments distinct from calculated dates. Recheck the 91 URL list directly in Chrome when Google makes inspection available. Use the ten earlier benchmarks along with the five new items for the January 4 repeat.",
+  "archive_audit": {
+    "html_count": 264,
+    "story_and_guide_count": 262,
+    "minimum_substantive_words": 2011,
+    "initial_set": 91,
+    "last_live_checks": "Wire-December-28-portfolio-check.tsv",
+    "all_passed_http_canonical_sitemap_and_release_match": true,
+    "separate_city_neighborhood_audit": {
+      "total": 90,
+      "pending": 77,
+      "sample_pending": 4,
+      "full_guides": 13
+    }
+  }
+}
