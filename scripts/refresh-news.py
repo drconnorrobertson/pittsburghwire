@@ -100,6 +100,15 @@ for page in (ROOT / "neighborhoods").glob("*/index.html"):
             modified_dates[url] = max(modified_dates.get(url, ""), modified.group(1))
 
 
+# Keep guide publication dates in the article and report revisions in the sitemap.
+for page in (ROOT / "guides").glob("*/index.html"):
+    html = page.read_text(encoding="utf-8")
+    canonical = re.search(r'<link rel="canonical" href="([^"]+)"', html)
+    modified = re.search(r'"dateModified"\s*:\s*"(\d{4}-\d{2}-\d{2})"', html)
+    if canonical and modified and canonical.group(1) in listed:
+        url = canonical.group(1)
+        modified_dates[url] = max(modified_dates.get(url, ""), modified.group(1))
+
 def refresh_lastmod(match):
     entry = match.group()
     location = re.search(r"<loc>([^<]+)</loc>", entry)
