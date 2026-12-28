@@ -1,0 +1,649 @@
+{
+  "date": "2026-12-28",
+  "status": "published_verified",
+  "production_commit": "3c11dda4bea92094239a0d300f81d714b6d69187",
+  "quality_check": "Production body, sitemap, canonical and mobile Chrome paragraph checks. Each article exceeded 2000 words after excluding the first three paragraphs.",
+  "entries": [
+    {
+      "section": "news",
+      "slug": "prt-readyfare-connectcard-pittsburgh-december-31-switch-2026",
+      "url": "https://www.thepittsburghwire.com/news/prt-readyfare-connectcard-pittsburgh-december-31-switch-2026",
+      "status": "published_verified",
+      "production_commit": "3c11dda4bea92094239a0d300f81d714b6d69187",
+      "content_review": "Reviewed the two public forms and the eligibility warning in Chrome December 28. Saw the full-fare and kids choices, contact fields, existing annual and organization exclusions, stored value requirements and seven to ten business day processing. Checked PRT holiday hours, $1 card notice, senior showing instructions, youth rules, fares and app. Distinguished the mail deadline from the agency's unspecific 2027 reader retirement date. No transactions or submissions.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/prt-readyfare-connectcard-pittsburgh-december-31-switch-2026",
+        "verified_at": "2026-12-28T21:36:39.112191+00:00",
+        "http": 200,
+        "words": 3661,
+        "body_sha256": "b788be3410d6824ab9cf67763e6fbccf386ef4c79bd273fe1aba606ac223048e",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-28"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_after_three_lead_paragraphs": 3471,
+        "rendered_html_paragraph_count_with_jumps": 3661,
+        "visible_paragraph_words_chrome": 3661,
+        "count_note": "Counted visible main paragraphs. Excluded headings, related links and surrounding layout.",
+        "horizontal_overflow_px": 0,
+        "broken_fragment_targets": 0,
+        "main_sitemap_occurrences": 1,
+        "news_sitemap_occurrences": 1,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission.",
+        "brave_at": "2026-12-28T21:36:46.637Z",
+        "date_modified": "2026-12-28"
+      },
+      "follow_up_check_from": "2026-12-29",
+      "follow_up": "Reopen the ReadyFare request, balance instructions and PRT senior guidance every day Dec 29–31. Verify Dec 31 cutoff with the posted request. Jan 1 update headline, deadline, machine fee, service center, holiday service and late application options immediately. Refresh Jan 2 and 4. Monitor 2027 farebox acceptance date closely. Keep the form only if PRT still authorizes its use.",
+      "follow_up_sources": [
+        "https://www.rideprt.org/fares-and-payment/readyfare-card/ReadyFare-Request-Form/",
+        "https://forms.monday.com/forms/19fdc44c12cc105f7a30692dcc200a4a?r=use1",
+        "https://www.rideprt.org/fares-and-payment/readyfare-card/",
+        "https://www.rideprt.org/contact-us/",
+        "https://www.rideprt.org/fares-and-payment/reduced-fare-programs/seniors/",
+        "https://www.rideprt.org/Services/accessibility-services/access/",
+        "https://www.rideprt.org/fares-and-payment/reduced-fare-programs/children/",
+        "https://www.rideprt.org/contact-us/downtown-service-center/",
+        "https://www.rideprt.org/fares-and-payment/readyfare-card/readyfare-retail-locations/",
+        "https://www.rideprt.org/newsroom/news-releases/holiday-service-information--pittsburgh-regional-transit/",
+        "https://www.rideprt.org/fares-and-payment/readyfare-card/readyfare-faqs/",
+        "https://www.rideprt.org/fares-and-payment/ready2ride/",
+        "https://www.rideprt.org/fares-and-payment/ready2ride/ready2ride-faqs/",
+        "https://www.rideprt.org/fares-and-payment/",
+        "https://www.rideprt.org/fares-and-payment/reduced-fare-programs/"
+      ],
+      "related_links": [
+        "/news/badamos-dormont-sandwich-shop-italian-market",
+        "/news/pittsbirds-university-line-public-art-installation",
+        "/news/pittsburgh-prt-bus-line-refresh-2027"
+      ],
+      "source_check": {
+        "date": "2026-12-28",
+        "summary": "Reviewed the two public forms and the eligibility warning in Chrome December 28. Saw the full-fare and kids choices, contact fields, existing annual and organization exclusions, stored value requirements and seven to ten business day processing. Checked PRT holiday hours, $1 card notice, senior showing instructions, youth rules, fares and app. Distinguished the mail deadline from the agency's unspecific 2027 reader retirement date. No transactions or submissions."
+      },
+      "original_publication_date": "2026-12-28",
+      "search_console": {
+        "status": "Pending direct inspection",
+        "next_check": "2026-12-31"
+      }
+    },
+    {
+      "section": "news",
+      "slug": "pittsburgh-foundation-scholarships-2027-applications",
+      "url": "https://www.thepittsburghwire.com/news/pittsburgh-foundation-scholarships-2027-applications",
+      "status": "updated_verified",
+      "production_commit": "3c11dda4bea92094239a0d300f81d714b6d69187",
+      "content_review": "Read the seven individual Pittsburgh Foundation fund pages, the application timetable, 2026 cycle closure message, CCAC fee references and the Pittsburgh Glass Center winter notices. Disambiguated two January 6 reader intents and linked independently verified glass and technical funding routes. Compared county and degree rules while retaining the Dec 10 date.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/pittsburgh-foundation-scholarships-2027-applications",
+        "verified_at": "2026-12-28T21:36:39.120497+00:00",
+        "http": 200,
+        "words": 3737,
+        "body_sha256": "c3377494b53874def2fa1d51d484b33ce12ed2d074561fb2e897001eae9c95dd",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-28"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_after_three_lead_paragraphs": 3616,
+        "rendered_html_paragraph_count_with_jumps": 3765,
+        "visible_paragraph_words_chrome": 3737,
+        "count_note": "Counted visible main paragraphs. Excluded headings, related links and surrounding layout.",
+        "horizontal_overflow_px": 0,
+        "broken_fragment_targets": 0,
+        "main_sitemap_occurrences": 1,
+        "news_sitemap_occurrences": 0,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission.",
+        "brave_at": "2026-12-28T21:36:48.141Z",
+        "date_modified": "2026-12-28"
+      },
+      "follow_up_check_from": "2027-01-05",
+      "follow_up": "Check the 2027-28 portal Jan 5 and 6. Confirm the adult Glass Center deadline and the youth deadline Jan 11, then update invitations. Review individual funds and application routes Feb 1 and Feb 16–17. Switch to decision and award status Feb 18 and retain original date.",
+      "follow_up_sources": [
+        "https://www.pittsburghglasscenter.org/scholarships/",
+        "https://www.pittsburghglasscenter.org/multi-week-scholarship-application/",
+        "https://www.pittsburghglasscenter.org/si02-youth-teen-scholarship-application/",
+        "https://pittsburghfoundation.org/scholarship/10782",
+        "https://pittsburghfoundation.org/scholarships",
+        "https://www.grantinterface.com/Home/Logon?urlkey=pittsburghscholarships",
+        "https://pittsburghfoundation.org/scholarships-how-to-apply",
+        "https://pittsburghfoundation.org/scholarship/10783",
+        "https://pittsburghfoundation.org/scholarship/4571",
+        "https://pittsburghfoundation.org/scholarship/11092",
+        "https://pittsburghfoundation.org/scholarship/1853",
+        "https://pittsburghfoundation.org/scholarship/11091",
+        "https://pittsburghfoundation.org/scholarship/10877",
+        "https://pittsburghfoundation.org/scholarship-faqs",
+        "https://www.ccac.edu/cost-and-aid/tuition-and-cost.php",
+        "https://studentaid.gov/articles/things-after-fafsa/",
+        "https://studentaid.gov/articles/fafsa-submission-summary/",
+        "https://pittsburghfoundation.org/scholarship-timeline"
+      ],
+      "related_links": [
+        "/news/pittsburgh-glass-center-scholarships-january-2027",
+        "/news/pittsburgh-foundation-trade-school-scholarship-2027",
+        "/news/pittsburgh-promise-scholarship-2027-2028-guide"
+      ],
+      "source_check": {
+        "date": "2026-12-28",
+        "summary": "Read the seven individual Pittsburgh Foundation fund pages, the application timetable, 2026 cycle closure message, CCAC fee references and the Pittsburgh Glass Center winter notices. Disambiguated two January 6 reader intents and linked independently verified glass and technical funding routes. Compared county and degree rules while retaining the Dec 10 date."
+      },
+      "original_publication_date": "2026-12-10",
+      "follow_up_completed_on": "2026-12-28",
+      "previous_version": "Existing editorial page. Persistent URL and actual reporting update date.",
+      "search_console": {
+        "status": "Pending direct inspection",
+        "next_check": "2026-12-31"
+      }
+    },
+    {
+      "section": "news",
+      "slug": "pittsbirds-university-line-public-art-installation",
+      "url": "https://www.thepittsburghwire.com/news/pittsbirds-university-line-public-art-installation",
+      "status": "updated_verified",
+      "production_commit": "3c11dda4bea92094239a0d300f81d714b6d69187",
+      "content_review": "Read the artist's twenty location details in a browser and matched them to the city announcement and PRT Dec 11 and 18 notices. Checked artist attribution, hidden hearts, the photographed heron, distinction between assembled stations and installed artwork and current lane plans. Reran the public Saturday Jan 9 service example in both directions and checked neighborhood links against the release. Did not claim all art installed.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/pittsbirds-university-line-public-art-installation",
+        "verified_at": "2026-12-28T21:36:39.127805+00:00",
+        "http": 200,
+        "words": 4088,
+        "body_sha256": "cab986f89ad8b804e343933743a1a81cda1f4e1e10c36f2b808a7d33451c0bd2",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-28"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_after_three_lead_paragraphs": 3946,
+        "rendered_html_paragraph_count_with_jumps": 4119,
+        "visible_paragraph_words_chrome": 4088,
+        "count_note": "Counted visible main paragraphs. Excluded headings, related links and surrounding layout.",
+        "horizontal_overflow_px": 0,
+        "broken_fragment_targets": 0,
+        "main_sitemap_occurrences": 1,
+        "news_sitemap_occurrences": 0,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission.",
+        "brave_at": "2026-12-28T21:36:49.605Z",
+        "date_modified": "2026-12-28"
+      },
+      "follow_up_check_from": "2027-01-03",
+      "follow_up": "Check PRT advisory Jan 3, 4 and 8. Verify Sat Jan 9 trip times, active service, construction stops and public artist locations. Remove dated planning after the Saturday. Recheck Jan 31, Feb 20 GTFS and the spring 2027 installation announcement.",
+      "follow_up_sources": [
+        "https://pittsbirds.com/",
+        "https://prt-brt-newshub.prezly.com/pittsbirds-take-flight-along-prts-university-line",
+        "https://pittsbirds.com/explore-birds/downtown-heron",
+        "https://prt-brt-newshub.prezly.com/fifth-avenue-market-street-liberty-avenue",
+        "https://pittsbirds.com/explore-birds/all-birds",
+        "https://engage.pittsburghpa.gov/phad-projects/percent-art-university-line",
+        "https://pittsbirds.com/explore-birds/downtown-nuthatch",
+        "https://pittsbirds.com/explore-birds/downtown-duck",
+        "https://pittsbirds.com/explore-birds/downtown-bluebird",
+        "https://pittsbirds.com/explore-birds/downtown-kingfisher",
+        "https://pittsbirds.com/explore-birds/downtown-wren",
+        "https://prt-brt-newshub.prezly.com/prt-will-install-bus-lanes-in-uptown-to-support-the-university-line",
+        "https://prt-brt-newshub.prezly.com/ribbon-cutting-for-prtx-station-openings",
+        "https://prt-brt-newshub.prezly.com/vault-replacements-occurring-in-uptown-sidewalks",
+        "https://prt-brt-newshub.prezly.com/",
+        "https://pittsbirds.com/explore-birds/uptown",
+        "https://pittsbirds.com/explore-birds/uptown-dove",
+        "https://pittsbirds.com/explore-birds/uptown-songbird",
+        "https://pittsbirds.com/explore-birds/uptown-goldfinch",
+        "https://pittsbirds.com/explore-birds/uptown-cardinal",
+        "https://pittsbirds.com/explore-birds/oakland-peregrine-falcon",
+        "https://pittsbirds.com/explore-birds/oakland-crow",
+        "https://pittsbirds.com/explore-birds/oakland-blue-jay",
+        "https://pittsbirds.com/explore-birds/oakland-owl",
+        "https://pittsbirds.com/explore-birds/oakland-woodpecker",
+        "https://pittsbirds.com/explore-birds/oakland-turkey",
+        "https://pittsbirds.com/explore-birds/uptown-chicken",
+        "https://pittsbirds.com/explore-birds/uptown-hummingbird",
+        "https://pittsbirds.com/explore-birds/uptown-eagle",
+        "https://pittsbirds.com/explore-birds/uptown-sankofa-bird",
+        "https://www.rideprt.org/developerresources/",
+        "https://truetime.rideprt.org/home",
+        "https://shiftworkspgh.org/pittsburgh-creative-corps/artist-directory/marsha-rollinger/",
+        "https://shiftworkspgh.org/uncategorized/marsha-rollinger-selected-as-artist-for-university-line-project/",
+        "https://pittsbirds.com/about",
+        "https://shiftworkspgh.org/wp-content/uploads/2026/10/Shiftworks-Annual-Report-2025_FIN.pdf",
+        "https://engage.rideprt.org/brt"
+      ],
+      "related_links": [
+        "/neighborhoods/downtown/",
+        "/neighborhoods/knoxville/",
+        "/neighborhoods/oakland/",
+        "/guides/read-transit-service-alert/",
+        "/news/prt-readyfare-connectcard-pittsburgh-december-31-switch-2026"
+      ],
+      "source_check": {
+        "date": "2026-12-28",
+        "summary": "Read the artist's twenty location details in a browser and matched them to the city announcement and PRT Dec 11 and 18 notices. Checked artist attribution, hidden hearts, the photographed heron, distinction between assembled stations and installed artwork and current lane plans. Reran the public Saturday Jan 9 service example in both directions and checked neighborhood links against the release. Did not claim all art installed."
+      },
+      "original_publication_date": "2026-10-10",
+      "follow_up_completed_on": "2026-12-28",
+      "previous_version": "Existing editorial page. Persistent URL and actual reporting update date.",
+      "search_console": {
+        "status": "Pending direct inspection",
+        "next_check": "2026-12-31"
+      }
+    },
+    {
+      "section": "news",
+      "slug": "pittsburgh-prt-bus-line-refresh-2027",
+      "url": "https://www.thepittsburghwire.com/news/pittsburgh-prt-bus-line-refresh-2027",
+      "status": "updated_verified",
+      "production_commit": "3c11dda4bea92094239a0d300f81d714b6d69187",
+      "content_review": "Checked PRT route lookup and board notices, route 7 plan against active calendar exceptions, Tell Street stop order, the existing street-level Spring Garden guide and current weekday and holiday bus schedules. Distinguished temporary January transit lanes and card changes from the August target. Kept Nov 28 original.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/pittsburgh-prt-bus-line-refresh-2027",
+        "verified_at": "2026-12-28T21:36:39.133912+00:00",
+        "http": 200,
+        "words": 3169,
+        "body_sha256": "6ecbb3e6a0388b06c5ac6766bd4388268553b4ed3470cce55b0225ed5b35a60e",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-28"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_after_three_lead_paragraphs": 2967,
+        "rendered_html_paragraph_count_with_jumps": 3169,
+        "visible_paragraph_words_chrome": 3178,
+        "count_note": "Counted visible main paragraphs. Excluded headings, related links and surrounding layout.",
+        "horizontal_overflow_px": 0,
+        "broken_fragment_targets": 0,
+        "main_sitemap_occurrences": 1,
+        "news_sitemap_occurrences": 0,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission.",
+        "brave_at": "2026-12-28T21:36:51.074Z",
+        "date_modified": "2026-12-28"
+      },
+      "follow_up_check_from": "2026-12-31",
+      "follow_up": "Recheck holiday service, card instructions and January lanes Dec 31, Jan 1 and Jan 4. Check Tell Street service, board packet, and new PRT route materials Jan 5, Jan 21 and Jan 29. Compare the public schedule if PRT announces an effective date. Recheck the GTFS expiration Feb 20.",
+      "follow_up_sources": [
+        "https://engage.rideprt.org/buslineredesign",
+        "https://www.rideprt.org/schedule-finder",
+        "https://engage.rideprt.org/buslineredesign/BLR-finaldraft-findmyroute",
+        "https://www.rideprt.org/about-us/prt-board/meetings/",
+        "https://www.rideprt.org/about-us/prt-board/meetings/board-meeting-documents/",
+        "https://www.rideprt.org/globalassets/documents/board-documents/2026/november-2026/november-2026-planning-and-stakeholder-relations-committee-agenda.pdf#page=9",
+        "https://www.rideprt.org/newsroom/news-releases/prt-board-approves-bus-line-refresh--pittsburgh-regional-transit/",
+        "https://www.rideprt.org/contact-us/",
+        "https://engage.rideprt.org/buslineredesign/BLR-route-7",
+        "https://www.rideprt.org/developerresources/",
+        "https://www.rideprt.org/fares-and-payment/readyfare-card/",
+        "https://www.rideprt.org/newsroom/news-releases/holiday-service-information--pittsburgh-regional-transit/",
+        "https://rideprt.org/globalassets/active-schedules/71A.pdf",
+        "https://engage.rideprt.org/buslineredesign/BLR-route-85",
+        "https://engage.rideprt.org/buslineredesign/BLR-route-71X",
+        "https://engage.rideprt.org/buslineredesign/BLR-route-62X",
+        "https://hdp-us-prod-app-rideprt-engage-files.s3.us-west-2.amazonaws.com/1217/8611/7803/FrequencyHoursTable_Weekday.pdf",
+        "https://hdp-us-prod-app-rideprt-engage-files.s3.us-west-2.amazonaws.com/9717/8611/7803/FrequencyHoursTable_Saturday.pdf",
+        "https://hdp-us-prod-app-rideprt-engage-files.s3.us-west-2.amazonaws.com/5217/8611/7803/FrequencyHoursTable_Sunday.pdf",
+        "https://engage.rideprt.org/buslineredesign/BLR-route-9",
+        "https://engage.rideprt.org/buslineredesign/BLR-route-45",
+        "https://www.rideprt.org/globalassets/active-schedules/28x.pdf",
+        "https://engage.rideprt.org/buslineredesign/BLR-route-28X",
+        "https://engage.rideprt.org/buslineredesign/BLR-route-25",
+        "https://www.rideprt.org/globalassets/active-schedules/p78.pdf",
+        "https://engage.rideprt.org/buslineredesign/BLR-route-78",
+        "https://engage.rideprt.org/buslineredesign/BLR-route-P1",
+        "https://engage.rideprt.org/buslineredesign/BLR-route-61X",
+        "https://engage.rideprt.org/buslineredesign/frequently-asked-questions",
+        "https://www.rideprt.org/fares-and-payment",
+        "https://www.rideprt.org/detours/",
+        "https://truetime.rideprt.org/bustime/home.jsp",
+        "https://rideprt.org/contact-us/downtown-service-center/"
+      ],
+      "related_links": [
+        "/neighborhoods/spring-garden/",
+        "/news/pittsbirds-university-line-public-art-installation",
+        "/news/prt-readyfare-connectcard-pittsburgh-december-31-switch-2026"
+      ],
+      "source_check": {
+        "date": "2026-12-28",
+        "summary": "Checked PRT route lookup and board notices, route 7 plan against active calendar exceptions, Tell Street stop order, the existing street-level Spring Garden guide and current weekday and holiday bus schedules. Distinguished temporary January transit lanes and card changes from the August target. Kept Nov 28 original."
+      },
+      "original_publication_date": "2026-11-28",
+      "follow_up_completed_on": "2026-12-28",
+      "previous_version": "Existing editorial page. Persistent URL and actual reporting update date.",
+      "search_console": {
+        "status": "Pending direct inspection",
+        "next_check": "2026-12-31"
+      }
+    }
+  ],
+  "search_submission_receipts": {
+    "date": "2026-12-28",
+    "indexnow": {
+      "http_status": 200,
+      "canonical_urls": [
+        "https://www.thepittsburghwire.com/news/prt-readyfare-connectcard-pittsburgh-december-31-switch-2026",
+        "https://www.thepittsburghwire.com/news/pittsburgh-foundation-scholarships-2027-applications",
+        "https://www.thepittsburghwire.com/news/pittsbirds-university-line-public-art-installation",
+        "https://www.thepittsburghwire.com/news/pittsburgh-prt-bus-line-refresh-2027"
+      ],
+      "receipts": [
+        {
+          "urls": [
+            "https://www.thepittsburghwire.com/news/prt-readyfare-connectcard-pittsburgh-december-31-switch-2026",
+            "https://www.thepittsburghwire.com/news/pittsburgh-foundation-scholarships-2027-applications",
+            "https://www.thepittsburghwire.com/news/pittsbirds-university-line-public-art-installation",
+            "https://www.thepittsburghwire.com/news/pittsburgh-prt-bus-line-refresh-2027"
+          ],
+          "submitted": "2026-12-28T21:36:39.706196+00:00",
+          "key_checked": true,
+          "http": 200,
+          "response": ""
+        }
+      ]
+    },
+    "brave": {
+      "directly_accepted_urls": [
+        "https://www.thepittsburghwire.com/news/prt-readyfare-connectcard-pittsburgh-december-31-switch-2026",
+        "https://www.thepittsburghwire.com/news/pittsburgh-foundation-scholarships-2027-applications",
+        "https://www.thepittsburghwire.com/news/pittsbirds-university-line-public-art-installation",
+        "https://www.thepittsburghwire.com/news/pittsburgh-prt-bus-line-refresh-2027"
+      ],
+      "confirmation": "Success. Thank you for your submission.",
+      "confirmations": [
+        {
+          "url": "https://www.thepittsburghwire.com/news/prt-readyfare-connectcard-pittsburgh-december-31-switch-2026",
+          "confirmed_at": "2026-12-28T21:36:46.637Z",
+          "confirmation": "Success. Thank you for your submission."
+        },
+        {
+          "url": "https://www.thepittsburghwire.com/news/pittsburgh-foundation-scholarships-2027-applications",
+          "confirmed_at": "2026-12-28T21:36:48.141Z",
+          "confirmation": "Success. Thank you for your submission."
+        },
+        {
+          "url": "https://www.thepittsburghwire.com/news/pittsbirds-university-line-public-art-installation",
+          "confirmed_at": "2026-12-28T21:36:49.605Z",
+          "confirmation": "Success. Thank you for your submission."
+        },
+        {
+          "url": "https://www.thepittsburghwire.com/news/pittsburgh-prt-bus-line-refresh-2027",
+          "confirmed_at": "2026-12-28T21:36:51.074Z",
+          "confirmation": "Success. Thank you for your submission."
+        }
+      ]
+    },
+    "follow_up_batches": [
+      {
+        "date": "2026-12-28",
+        "urls": [
+          "https://www.thepittsburghwire.com/",
+          "https://www.thepittsburghwire.com/news/",
+          "https://www.thepittsburghwire.com/news/arts-culture/",
+          "https://www.thepittsburghwire.com/news/resident-resources/",
+          "https://www.thepittsburghwire.com/news/development/",
+          "https://www.thepittsburghwire.com/news/neighborhoods/",
+          "https://www.thepittsburghwire.com/news/transit/",
+          "https://www.thepittsburghwire.com/news/schools/"
+        ],
+        "indexnow_http_status": 200,
+        "brave_direct_confirmed": true,
+        "receipts": [
+          {
+            "url": "https://www.thepittsburghwire.com/",
+            "confirmed_at": "2026-12-28T21:36:52.554Z",
+            "confirmation": "Success. Thank you for your submission."
+          },
+          {
+            "url": "https://www.thepittsburghwire.com/news/",
+            "confirmed_at": "2026-12-28T21:36:54.023Z",
+            "confirmation": "Success. Thank you for your submission."
+          },
+          {
+            "url": "https://www.thepittsburghwire.com/news/arts-culture/",
+            "confirmed_at": "2026-12-28T21:36:55.487Z",
+            "confirmation": "Success. Thank you for your submission."
+          },
+          {
+            "url": "https://www.thepittsburghwire.com/news/resident-resources/",
+            "confirmed_at": "2026-12-28T21:36:56.939Z",
+            "confirmation": "Success. Thank you for your submission."
+          },
+          {
+            "url": "https://www.thepittsburghwire.com/news/development/",
+            "confirmed_at": "2026-12-28T21:36:58.406Z",
+            "confirmation": "Success. Thank you for your submission."
+          },
+          {
+            "url": "https://www.thepittsburghwire.com/news/neighborhoods/",
+            "confirmed_at": "2026-12-28T21:36:59.856Z",
+            "confirmation": "Success. Thank you for your submission."
+          },
+          {
+            "url": "https://www.thepittsburghwire.com/news/transit/",
+            "confirmed_at": "2026-12-28T21:37:01.321Z",
+            "confirmation": "Success. Thank you for your submission."
+          },
+          {
+            "url": "https://www.thepittsburghwire.com/news/schools/",
+            "confirmed_at": "2026-12-28T21:37:02.787Z",
+            "confirmation": "Success. Thank you for your submission."
+          }
+        ]
+      }
+    ]
+  },
+  "direct_brave_remaining": 0,
+  "updated_navigation": {
+    "verification": [
+      {
+        "url": "https://www.thepittsburghwire.com/",
+        "status": 200,
+        "canonical": "https://www.thepittsburghwire.com/",
+        "verified": "2026-12-28T21:36:38.893896+00:00",
+        "linked": [
+          "https://www.thepittsburghwire.com/news/business/",
+          "https://www.thepittsburghwire.com/news/real-estate/",
+          "https://www.thepittsburghwire.com/news/development/",
+          "https://www.thepittsburghwire.com/news/people/",
+          "https://www.thepittsburghwire.com/news/union-project-pittsburgh-pottery-sale-application-january-2027",
+          "https://www.thepittsburghwire.com/news/rivers-of-steel-museum-archives-fellowship-pittsburgh-december-2026",
+          "https://www.thepittsburghwire.com/news/prt-readyfare-connectcard-pittsburgh-december-31-switch-2026",
+          "https://www.thepittsburghwire.com/news/pittsburgh-zoo-kamin-gift-orangutans-2026",
+          "https://www.thepittsburghwire.com/news/pittsburgh-per-scholas-free-tech-training-january-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-opera-partenope-capa-tickets-january-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-first-time-homebuyer-down-payment-assistance",
+          "https://www.thepittsburghwire.com/news/station-square-pittsburgh-redevelopment-tif-plan-december-2026",
+          "https://www.thepittsburghwire.com/news/mellon-square-smithfield-street-restaurant-grant-pittsburgh",
+          "https://www.thepittsburghwire.com/news/westmoreland-museum-mlk-day-open-house-january-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-glass-center-scholarships-january-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-foundation-fall-grants-food-access-arts-december-2026",
+          "https://www.thepittsburghwire.com/news/pittsburgh-foundation-trade-school-scholarship-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-ellies-pet-pantry-stuff-a-doghouse-january-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-clo-academy-summer-camps-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-chess-club-january-open-house-beginner-classes-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-center-for-creative-reuse-january-donations-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-botanic-garden-january-family-programs-2027",
+          "https://www.thepittsburghwire.com/news/phipps-native-plant-conference-pittsburgh-2027",
+          "https://www.thepittsburghwire.com/news/old-allegheny-county-jail-museum-pittsburgh-visits-january-2027",
+          "https://www.thepittsburghwire.com/news/north-park-south-park-ice-skating-holiday-hours-prices-2026-2027",
+          "https://www.thepittsburghwire.com/news/national-aviary-internship-open-house-pittsburgh-january-2027",
+          "https://www.thepittsburghwire.com/news/millvale-free-guitar-classes-etna-ukulele-january-2027",
+          "https://www.thepittsburghwire.com/news/literacy-pittsburgh-tutor-training-beechview-shaler-oakland-2027",
+          "https://www.thepittsburghwire.com/news/let-freedom-sing-pittsburgh-mlk-day-kelly-strayhorn-january-2027",
+          "https://www.thepittsburghwire.com/news/grow-pittsburgh-garden-primer-phipps-homegrown-winter-2027",
+          "https://www.thepittsburghwire.com/news/community-kitchen-pittsburgh-hazelwood-cooking-essentials-winter-2027",
+          "https://www.thepittsburghwire.com/news/carnegie-museum-free-science-seminars-pittsburgh-2027",
+          "https://www.thepittsburghwire.com/news/assemble-six-inch-art-show-garfield-pittsburgh-2027",
+          "https://www.thepittsburghwire.com/news/andy-warhol-museum-teen-dj-academy-pittsburgh-2027",
+          "https://www.thepittsburghwire.com/news/three-rivers-arts-festival-juried-visual-art-exhibition-2027",
+          "https://www.thepittsburghwire.com/news/story-club-pittsburgh-free-story-slam-city-of-asylum-january-2027",
+          "https://www.thepittsburghwire.com/news/silver-eye-sistermoon-siri-kaur-pittsburgh-january-2027",
+          "https://www.thepittsburghwire.com/news/sewickley-public-library-winter-reading-2027",
+          "https://www.thepittsburghwire.com/news/schenley-ice-rink-mascot-skate-family-prices-pittsburgh-2027",
+          "https://www.thepittsburghwire.com/news/positive-news-pittsburgh",
+          "https://www.thepittsburghwire.com/news/pittsburgh-youth-hockey-beginners-winter-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-symphony-library-concerts-2027-hill-district",
+          "https://www.thepittsburghwire.com/news/pittsburgh-stacks-library-music-2026-albums",
+          "https://www.thepittsburghwire.com/news/pittsburgh-restaurant-week-winter-2027-menus-prices-january",
+          "https://www.thepittsburghwire.com/news/pittsburgh-prt-sunday-bus-routes-weekend-schedule",
+          "https://www.thepittsburghwire.com/news/transit/",
+          "https://www.thepittsburghwire.com/news/neighborhoods/",
+          "https://www.thepittsburghwire.com/news/arts-culture/",
+          "https://www.thepittsburghwire.com/news/parks/",
+          "https://www.thepittsburghwire.com/news/resident-resources/"
+        ],
+        "links_match": true
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/news/",
+        "status": 200,
+        "canonical": "https://www.thepittsburghwire.com/news/",
+        "verified": "2026-12-28T21:36:38.986250+00:00",
+        "linked": [
+          "https://www.thepittsburghwire.com/news/prt-readyfare-connectcard-pittsburgh-december-31-switch-2026",
+          "https://www.thepittsburghwire.com/news/pittsburgh-foundation-scholarships-2027-applications",
+          "https://www.thepittsburghwire.com/news/pittsbirds-university-line-public-art-installation",
+          "https://www.thepittsburghwire.com/news/pittsburgh-prt-bus-line-refresh-2027"
+        ],
+        "links_match": true
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/news/arts-culture/",
+        "status": 200,
+        "canonical": "https://www.thepittsburghwire.com/news/arts-culture/",
+        "verified": "2026-12-28T21:36:38.851660+00:00",
+        "linked": [
+          "https://www.thepittsburghwire.com/news/prt-readyfare-connectcard-pittsburgh-december-31-switch-2026",
+          "https://www.thepittsburghwire.com/news/pittsbirds-university-line-public-art-installation"
+        ],
+        "links_match": true
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/news/resident-resources/",
+        "status": 200,
+        "canonical": "https://www.thepittsburghwire.com/news/resident-resources/",
+        "verified": "2026-12-28T21:36:38.903675+00:00",
+        "linked": [
+          "https://www.thepittsburghwire.com/news/pittsburgh-foundation-scholarships-2027-applications"
+        ],
+        "links_match": true
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/news/development/",
+        "status": 200,
+        "canonical": "https://www.thepittsburghwire.com/news/development/",
+        "verified": "2026-12-28T21:36:38.865098+00:00",
+        "linked": [
+          "https://www.thepittsburghwire.com/news/pittsbirds-university-line-public-art-installation"
+        ],
+        "links_match": true
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/news/neighborhoods/",
+        "status": 200,
+        "canonical": "https://www.thepittsburghwire.com/news/neighborhoods/",
+        "verified": "2026-12-28T21:36:39.101864+00:00",
+        "linked": [
+          "https://www.thepittsburghwire.com/news/prt-readyfare-connectcard-pittsburgh-december-31-switch-2026",
+          "https://www.thepittsburghwire.com/news/pittsburgh-foundation-scholarships-2027-applications",
+          "https://www.thepittsburghwire.com/news/pittsburgh-prt-bus-line-refresh-2027"
+        ],
+        "links_match": true
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/news/transit/",
+        "status": 200,
+        "canonical": "https://www.thepittsburghwire.com/news/transit/",
+        "verified": "2026-12-28T21:36:39.082939+00:00",
+        "linked": [
+          "https://www.thepittsburghwire.com/news/prt-readyfare-connectcard-pittsburgh-december-31-switch-2026",
+          "https://www.thepittsburghwire.com/news/pittsburgh-prt-bus-line-refresh-2027"
+        ],
+        "links_match": true
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/news/schools/",
+        "status": 200,
+        "canonical": "https://www.thepittsburghwire.com/news/schools/",
+        "verified": "2026-12-28T21:36:39.088486+00:00",
+        "linked": [
+          "https://www.thepittsburghwire.com/news/pittsburgh-foundation-scholarships-2027-applications"
+        ],
+        "links_match": true
+      }
+    ],
+    "indexnow_http": 200,
+    "brave_direct_confirmed": true,
+    "submitted": "2026-12-28T21:36:39.703765+00:00",
+    "receipt": {
+      "urls": [
+        "https://www.thepittsburghwire.com/",
+        "https://www.thepittsburghwire.com/news/",
+        "https://www.thepittsburghwire.com/news/arts-culture/",
+        "https://www.thepittsburghwire.com/news/resident-resources/",
+        "https://www.thepittsburghwire.com/news/development/",
+        "https://www.thepittsburghwire.com/news/neighborhoods/",
+        "https://www.thepittsburghwire.com/news/transit/",
+        "https://www.thepittsburghwire.com/news/schools/"
+      ],
+      "submitted": "2026-12-28T21:36:39.703765+00:00",
+      "key_checked": true,
+      "http": 200,
+      "response": ""
+    },
+    "scope": "Directory cards and links verified live."
+  },
+  "preflight": {
+    "repeatable_search_benchmarks": {
+      "measurement": "Chrome Google Web. Record exact story and first Wire host separately. Compare the three highest linked web results by publisher, location and date. Benchmark only when linked results are readable.",
+      "entries": [
+        {
+          "slug": "prt-readyfare-connectcard-pittsburgh-december-31-switch-2026",
+          "section": "news",
+          "query": "Pittsburgh ConnectCard ReadyFare deadline December 31 how to transfer balance",
+          "canonical_url": "https://www.thepittsburghwire.com/news/prt-readyfare-connectcard-pittsburgh-december-31-switch-2026",
+          "next_check": "2027-01-04",
+          "capture": "Collect the first public Google Web heading list in Chrome. Retain the Pittsburgh location and local program or event date. No result position claimed at publication."
+        },
+        {
+          "slug": "pittsburgh-foundation-scholarships-2027-applications",
+          "section": "news",
+          "query": "Pittsburgh Foundation scholarship application 2027 deadline January 6 eligibility",
+          "canonical_url": "https://www.thepittsburghwire.com/news/pittsburgh-foundation-scholarships-2027-applications",
+          "next_check": "2027-01-04",
+          "capture": "Collect the first public Google Web heading list in Chrome. Retain the Pittsburgh location and local program or event date. No result position claimed at publication."
+        },
+        {
+          "slug": "pittsbirds-university-line-public-art-installation",
+          "section": "news",
+          "query": "PittsBirds University Line Pittsburgh map 20 birds station artist January bus lane",
+          "canonical_url": "https://www.thepittsburghwire.com/news/pittsbirds-university-line-public-art-installation",
+          "next_check": "2027-01-04",
+          "capture": "Collect the first public Google Web heading list in Chrome. Retain the Pittsburgh location and local program or event date. No result position claimed at publication."
+        },
+        {
+          "slug": "pittsburgh-prt-bus-line-refresh-2027",
+          "section": "news",
+          "query": "Spring Garden Pittsburgh bus Tell Street evening service 2027",
+          "canonical_url": "https://www.thepittsburghwire.com/news/pittsburgh-prt-bus-line-refresh-2027",
+          "next_check": "2027-01-04",
+          "capture": "Collect the first public Google Web heading list in Chrome. Retain the Pittsburgh location and local program or event date. No result position claimed at publication."
+        }
+      ]
+    }
+  },
+  "newsroom_evidence": {
+    "clock": "December 28 in Pittsburgh. Public PRT form and separate balance form compared in Chrome. No entry of rider data, no submission. Public GSC landing page cohort for earlier guides and publisher results used to prioritize the scholarship, neighborhood and bus updates.",
+    "form": "Direct upgrade page has deadline December 31, January 1 $1 charge and senior showing exception. Separate Monday.com stored value request says 7-10 business days with email or phone for notice. Cross-checked the program exceptions in the registration view, holiday schedule and app vs chip. Feb 17 2027 deadlines confirmed individually.",
+    "travel": "December 28 PRT feed matched shared December 27 bytes. Both January 4 and 5 service IDs 3 and W. Verified six trips each direction Route 7 at Tell (stops 2878 and 2902, timepoint 0). Jan 1, Jan 9 and 10 have no scheduled route 7. Saturday Jan 9 example 61A trips 11673070 and 10549070. No transfer or registration attempted.",
+    "search": "December 28 Chrome comparison: other Wire result at positions 5 for Glass, 7 for trade school, 2 for Knoxville and 2 for Spring Garden. Added direct pathways where appropriate and kept the service and art destinations distinct. Compare the same four questions Jan 4 with actual expected pages separately. No refreshed ranking claimed."
+  }
+}
