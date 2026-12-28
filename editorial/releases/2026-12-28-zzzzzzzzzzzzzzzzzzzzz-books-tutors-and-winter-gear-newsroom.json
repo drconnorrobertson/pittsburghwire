@@ -1,0 +1,501 @@
+{
+  "date": "2026-12-28",
+  "status": "published_verified",
+  "production_commit": "f7f8dfd9b4ddd79b58ed193c52e01acfa142207b",
+  "quality_check": "Production body, sitemap, canonical and mobile Chrome paragraph checks. Each article exceeded 2000 words after excluding the first three paragraphs.",
+  "entries": [
+    {
+      "section": "news",
+      "slug": "literacy-pittsburgh-tutor-training-beechview-shaler-oakland-2027",
+      "url": "https://www.thepittsburghwire.com/news/literacy-pittsburgh-tutor-training-beechview-shaler-oakland-2027",
+      "status": "published_verified",
+      "production_commit": "f7f8dfd9b4ddd79b58ed193c52e01acfa142207b",
+      "content_review": "Compared three dated training calendars with intake for adult learners and volunteers. Checked outbound and return transit for each session and when a volunteer can begin tutoring.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/literacy-pittsburgh-tutor-training-beechview-shaler-oakland-2027",
+        "verified_at": "2026-12-28T18:12:25.249474+00:00",
+        "http": 200,
+        "words": 2782,
+        "body_sha256": "0d0b06fae0869c29ac0d13f9ab0c773eef24399496dc1b43f9c471fde918de88",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-28"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_after_three_lead_paragraphs": 2596,
+        "visible_paragraph_words_chrome": 2782,
+        "count_note": "Counted visible main paragraphs. Excluded headings, related links and surrounding layout.",
+        "horizontal_overflow_px": 0,
+        "broken_fragment_targets": 0,
+        "main_sitemap_occurrences": 1,
+        "news_sitemap_occurrences": 1,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission.",
+        "brave_at": "2026-12-28T18:12:28.989Z",
+        "date_modified": "2026-12-28"
+      },
+      "follow_up_check_from": "2027-01-05",
+      "follow_up": "Reconfirm space, times and transit on Jan 5 and Jan 15 and before Feb 2. Retire each session on the following day. Recheck the service calendar in February.",
+      "follow_up_sources": [
+        "https://www.literacypittsburgh.org/volunteer-training/",
+        "https://www.literacypittsburgh.org/literacy-tutor/",
+        "https://www.literacypittsburgh.org/news/being-tutor-faq/",
+        "https://www.literacypittsburgh.org/school-tutoring-signup/",
+        "https://www.literacypittsburgh.org/sign-up-now/",
+        "https://www.rideprt.org/developerresources/",
+        "https://www.rideprt.org/developerresources/GTFS.zip",
+        "https://rideprt.org/service-alerts-and-updates/detours/",
+        "https://www.rideprt.org/Services/plan-your-trip/",
+        "https://shalerlibrary.org/location/visit/",
+        "https://rideprt.org/fares-and-payment",
+        "https://www.literacypittsburgh.org/contact/"
+      ],
+      "related_links": [
+        "/neighborhoods/beechview/",
+        "/neighborhoods/west-oakland/"
+      ],
+      "source_check": {
+        "date": "2026-12-28",
+        "summary": "Compared three dated training calendars with intake for adult learners and volunteers. Checked outbound and return transit for each session and when a volunteer can begin tutoring."
+      },
+      "original_publication_date": "2026-12-28",
+      "search_console": {
+        "status": "Pending direct inspection",
+        "next_check": "2026-12-31"
+      }
+    },
+    {
+      "section": "news",
+      "slug": "pittsburgh-used-outdoor-gear-consignment",
+      "url": "https://www.thepittsburghwire.com/news/pittsburgh-used-outdoor-gear-consignment",
+      "status": "updated_verified",
+      "production_commit": "f7f8dfd9b4ddd79b58ed193c52e01acfa142207b",
+      "content_review": "Checked local resale offers, examples of payout math, accepted equipment and holiday drop-off restrictions.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/pittsburgh-used-outdoor-gear-consignment",
+        "verified_at": "2026-12-28T18:12:25.259007+00:00",
+        "http": 200,
+        "words": 2907,
+        "body_sha256": "a336bca5db12f9713bf989e67af5c7c2a6a41668f8e2c8d62cb05140192b5d40",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-28"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_after_three_lead_paragraphs": 2760,
+        "visible_paragraph_words_chrome": 2948,
+        "count_note": "Counted visible main paragraphs. Excluded headings, related links and surrounding layout.",
+        "horizontal_overflow_px": 0,
+        "broken_fragment_targets": 0,
+        "main_sitemap_occurrences": 1,
+        "news_sitemap_occurrences": 0,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission.",
+        "brave_at": "2026-12-28T18:12:35.547Z",
+        "date_modified": "2026-12-28"
+      },
+      "follow_up_check_from": "2026-12-29",
+      "follow_up": "Recheck 3ROC and holiday opening hours. Retire December details Jan 2 and recheck consignment terms at the end of January.",
+      "follow_up_sources": [
+        "https://3-rivers-outdoor-co.myshopify.com/pages/used-gear",
+        "https://www.rei.com/used/trade-it-in",
+        "https://www.rei.com/stores/pittsburgh",
+        "https://ventureoutdoors.org/gear-shop/",
+        "https://www.rei.com/blog/news/member-benefit-highlight-trade-in-gear-with-re-supply",
+        "https://www.rei.com/membership",
+        "https://www.rei.com/used/faq",
+        "https://www.cpsc.gov/Recalls",
+        "https://www.ventureoutdoors.org/kayak-pittsburgh/kayak-pittsburgh-north-park/",
+        "https://freeridepgh.org/donate/",
+        "https://3riversoutdoorco.com/pages/contact",
+        "https://www.rei.com/help/articles?a=Can-I-return-worn-or-used-gear---id--n7FE21UiSCyTKbTJrdWR7A"
+      ],
+      "related_links": [
+        "/neighborhoods/regent-square/",
+        "/neighborhoods/south-side-flats/",
+        "/news/pittsburgh-ski-snowboard-service-comparison",
+        "/news/pittsburgh-bike-donations-diy-workspaces"
+      ],
+      "source_check": {
+        "date": "2026-12-28",
+        "summary": "Checked local resale offers, examples of payout math, accepted equipment and holiday drop-off restrictions."
+      },
+      "original_publication_date": "2026-11-08",
+      "previous_version": "Existing editorial page. Persistent URL and actual reporting update date.",
+      "search_console": {
+        "status": "Pending direct inspection",
+        "next_check": "2026-12-31"
+      }
+    },
+    {
+      "section": "news",
+      "slug": "pittsburgh-used-and-rental-board-games",
+      "url": "https://www.thepittsburghwire.com/news/pittsburgh-used-and-rental-board-games",
+      "status": "updated_verified",
+      "production_commit": "f7f8dfd9b4ddd79b58ed193c52e01acfa142207b",
+      "content_review": "Compared rental prices and return rules with secondhand purchases, public game collections and scheduled opportunities to play.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/pittsburgh-used-and-rental-board-games",
+        "verified_at": "2026-12-28T18:12:25.265496+00:00",
+        "http": 200,
+        "words": 3009,
+        "body_sha256": "5d66340f405c3a2bf85a2d1194e565b4c967d8313b6310f7a34abbfb55f46599",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-28"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_after_three_lead_paragraphs": 2858,
+        "visible_paragraph_words_chrome": 3050,
+        "count_note": "Counted visible main paragraphs. Excluded headings, related links and surrounding layout.",
+        "horizontal_overflow_px": 0,
+        "broken_fragment_targets": 0,
+        "main_sitemap_occurrences": 1,
+        "news_sitemap_occurrences": 0,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission.",
+        "brave_at": "2026-12-28T18:12:36.542Z",
+        "date_modified": "2026-12-28"
+      },
+      "follow_up_check_from": "2026-12-31",
+      "follow_up": "Verify holiday hours and rental return times. Check January 2, 3, 5 and 9 events against the hosts before and after each date.",
+      "follow_up_sources": [
+        "https://gamesunl.com/collections/used-games",
+        "https://gamesunl.com/pages/pre-owned-games",
+        "https://store.stonemaiergames.com/products/wingspan",
+        "https://gamemasterspgh.com/run-your-game/",
+        "https://gamemasterspgh.com/",
+        "https://aclalibraries.org/check-out-something-new-with-the-library-of-things/",
+        "https://shalerlibrary.org/library-of-things/",
+        "https://shalerlibrary.org/service/information-about-loans-renewals-and-more/",
+        "https://shalerlibrary.org/location/visit/",
+        "https://northlandlibrary.org/adults-beyond-books/",
+        "https://northlandlibrary.org/location/visit/",
+        "https://northlandlibrary.org/about/borrowing-policies/",
+        "https://gamesunl.com/pages/check-out-our-demo-bar",
+        "https://gamesunl.com/pages/about-us",
+        "https://gamesunl.com/pages/code-of-conduct",
+        "https://gamemasterspgh.com/event/saturday-board-gaming/2027-01-02/",
+        "https://gamemasterspgh.com/event/weekly-board-game-night/2027-01-05/",
+        "https://iellogames.com/jeux/king-of-tokyo/"
+      ],
+      "related_links": [
+        "/guides/read-library-catalog-availability/",
+        "/news/pittsburgh-tabletop-game-stores-three-options"
+      ],
+      "source_check": {
+        "date": "2026-12-28",
+        "summary": "Compared rental prices and return rules with secondhand purchases, public game collections and scheduled opportunities to play."
+      },
+      "original_publication_date": "2026-11-08",
+      "previous_version": "Existing editorial page. Persistent URL and actual reporting update date.",
+      "search_console": {
+        "status": "Pending direct inspection",
+        "next_check": "2026-12-31"
+      }
+    },
+    {
+      "section": "news",
+      "slug": "independent-bookstores-pittsburgh-area-five-stops",
+      "url": "https://www.thepittsburghwire.com/news/independent-bookstores-pittsburgh-area-five-stops",
+      "status": "updated_verified",
+      "production_commit": "f7f8dfd9b4ddd79b58ed193c52e01acfa142207b",
+      "content_review": "Rechecked five bookstore outings, event listings, admission terms and store-specific hours for January.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/independent-bookstores-pittsburgh-area-five-stops",
+        "verified_at": "2026-12-28T18:12:25.271949+00:00",
+        "http": 200,
+        "words": 2510,
+        "body_sha256": "1c26cf28e34466e5a4f71759d109ec35712914e9d41f3b5a18dcf298e481e41e",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-28"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_after_three_lead_paragraphs": 2372,
+        "visible_paragraph_words_chrome": 2556,
+        "count_note": "Counted visible main paragraphs. Excluded headings, related links and surrounding layout.",
+        "horizontal_overflow_px": 0,
+        "broken_fragment_targets": 0,
+        "main_sitemap_occurrences": 1,
+        "news_sitemap_occurrences": 0,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission.",
+        "brave_at": "2026-12-28T18:12:38.013Z",
+        "date_modified": "2026-12-28"
+      },
+      "follow_up_check_from": "2027-01-04",
+      "follow_up": "Recheck January event calendars, individual store hours, registration and pricing. Retire elapsed events as they pass and confirm the last Friday event before Jan 29.",
+      "follow_up_sources": [
+        "https://mainstreetragbookstore.com/product/where-the-rivers-meet-a-main-street-rag-anthology/",
+        "https://mainstreetrag.com/where-the-rivers-meet-anthology/",
+        "https://cityofasylum.org/program/pgh-writes-where-the-rivers-meet-pittsburgh-poems-book-launch-with-20-poets/",
+        "https://cityofasylumbooks.org/contact-us",
+        "https://cityofasylumbooks.org/about-us",
+        "https://cityofasylum.org/program/world-literature-elif-shafaks-in-one-brief-moment-all-eternity-with-anderson-tepper/",
+        "https://whitewhalebookstore.com/events/",
+        "https://whitewhalebookstore.com/",
+        "https://penguinbookshop.com/event/2027-01-11/court-forgotten-melody-midnight-pick",
+        "https://penguinbookshop.com/events/2027/01",
+        "https://penguinbookshop.com/current-store-info",
+        "https://www.riverstonebookstore.com/events/riverstone-around-the-globe-mc-ft-centroeuropa",
+        "https://www.riverstonebookstore.com/",
+        "https://www.riverstonebookstore.com/events/squirrel-hill-book-club-ft-the-world-according-to-garp",
+        "https://www.riverstonebookstore.com/events/riverstone-romantics-book-club-ft-bedside-manner",
+        "https://beyondbedtimebooks.com/",
+        "https://cityofasylum.org/program/pgh-writes-youth-poet-laureate-of-allegheny-county-2026-2027-commencement-reading/",
+        "https://cityofasylum.org/programs/month/2027-01/"
+      ],
+      "related_links": [
+        "/directory/white-whale-bookstore/",
+        "/neighborhoods/bloomfield/",
+        "/directory/penguin-bookshop/",
+        "/municipalities/sewickley-borough/",
+        "/directory/riverstone-books-mccandless/",
+        "/directory/riverstone-books-squirrel-hill/",
+        "/municipalities/dormont-borough/"
+      ],
+      "source_check": {
+        "date": "2026-12-28",
+        "summary": "Rechecked five bookstore outings, event listings, admission terms and store-specific hours for January."
+      },
+      "original_publication_date": "2026-10-09",
+      "previous_version": "Existing editorial page. Persistent URL and actual reporting update date.",
+      "search_console": {
+        "status": "Pending direct inspection",
+        "next_check": "2026-12-31"
+      }
+    }
+  ],
+  "search_submission_receipts": {
+    "date": "2026-12-28",
+    "indexnow": {
+      "http_status": 200,
+      "canonical_urls": [
+        "https://www.thepittsburghwire.com/news/literacy-pittsburgh-tutor-training-beechview-shaler-oakland-2027",
+        "https://www.thepittsburghwire.com/news/pittsburgh-used-outdoor-gear-consignment",
+        "https://www.thepittsburghwire.com/news/pittsburgh-used-and-rental-board-games",
+        "https://www.thepittsburghwire.com/news/independent-bookstores-pittsburgh-area-five-stops"
+      ],
+      "receipts": [
+        {
+          "urls": [
+            "https://www.thepittsburghwire.com/news/literacy-pittsburgh-tutor-training-beechview-shaler-oakland-2027",
+            "https://www.thepittsburghwire.com/news/pittsburgh-used-outdoor-gear-consignment",
+            "https://www.thepittsburghwire.com/news/pittsburgh-used-and-rental-board-games",
+            "https://www.thepittsburghwire.com/news/independent-bookstores-pittsburgh-area-five-stops"
+          ],
+          "submitted": "2026-12-28T18:12:25.894992+00:00",
+          "key_checked": true,
+          "http": 200,
+          "response": ""
+        }
+      ]
+    },
+    "brave": {
+      "directly_accepted_urls": [
+        "https://www.thepittsburghwire.com/news/literacy-pittsburgh-tutor-training-beechview-shaler-oakland-2027",
+        "https://www.thepittsburghwire.com/news/pittsburgh-used-outdoor-gear-consignment",
+        "https://www.thepittsburghwire.com/news/pittsburgh-used-and-rental-board-games",
+        "https://www.thepittsburghwire.com/news/independent-bookstores-pittsburgh-area-five-stops"
+      ],
+      "confirmation": "Success. Thank you for your submission.",
+      "confirmations": [
+        {
+          "url": "https://www.thepittsburghwire.com/news/literacy-pittsburgh-tutor-training-beechview-shaler-oakland-2027",
+          "confirmed_at": "2026-12-28T18:12:28.989Z",
+          "confirmation": "Success. Thank you for your submission."
+        },
+        {
+          "url": "https://www.thepittsburghwire.com/news/pittsburgh-used-outdoor-gear-consignment",
+          "confirmed_at": "2026-12-28T18:12:35.547Z",
+          "confirmation": "Success. Thank you for your submission."
+        },
+        {
+          "url": "https://www.thepittsburghwire.com/news/pittsburgh-used-and-rental-board-games",
+          "confirmed_at": "2026-12-28T18:12:36.542Z",
+          "confirmation": "Success. Thank you for your submission."
+        },
+        {
+          "url": "https://www.thepittsburghwire.com/news/independent-bookstores-pittsburgh-area-five-stops",
+          "confirmed_at": "2026-12-28T18:12:38.013Z",
+          "confirmation": "Success. Thank you for your submission."
+        }
+      ]
+    },
+    "follow_up_batches": [
+      {
+        "date": "2026-12-28",
+        "urls": [
+          "https://www.thepittsburghwire.com/",
+          "https://www.thepittsburghwire.com/news/",
+          "https://www.thepittsburghwire.com/news/neighborhoods/",
+          "https://www.thepittsburghwire.com/news/business/",
+          "https://www.thepittsburghwire.com/news/schools/"
+        ],
+        "indexnow_http_status": 200,
+        "brave_direct_confirmed": true,
+        "receipts": [
+          {
+            "url": "https://www.thepittsburghwire.com/",
+            "confirmed_at": "2026-12-28T18:12:39.514Z",
+            "confirmation": "Success. Thank you for your submission."
+          },
+          {
+            "url": "https://www.thepittsburghwire.com/news/",
+            "confirmed_at": "2026-12-28T18:12:41.020Z",
+            "confirmation": "Success. Thank you for your submission."
+          },
+          {
+            "url": "https://www.thepittsburghwire.com/news/neighborhoods/",
+            "confirmed_at": "2026-12-28T18:12:42.581Z",
+            "confirmation": "Success. Thank you for your submission."
+          },
+          {
+            "url": "https://www.thepittsburghwire.com/news/business/",
+            "confirmed_at": "2026-12-28T18:12:44.046Z",
+            "confirmation": "Success. Thank you for your submission."
+          },
+          {
+            "url": "https://www.thepittsburghwire.com/news/schools/",
+            "confirmed_at": "2026-12-28T18:12:45.510Z",
+            "confirmation": "Success. Thank you for your submission."
+          }
+        ]
+      }
+    ]
+  },
+  "direct_brave_remaining": 0,
+  "updated_navigation": {
+    "verification": [
+      {
+        "url": "https://www.thepittsburghwire.com/",
+        "status": 200,
+        "canonical": "https://www.thepittsburghwire.com/",
+        "verified": "2026-12-28T18:12:25.076731+00:00",
+        "linked": [
+          "https://www.thepittsburghwire.com/news/business/",
+          "https://www.thepittsburghwire.com/news/real-estate/",
+          "https://www.thepittsburghwire.com/news/development/",
+          "https://www.thepittsburghwire.com/news/people/",
+          "https://www.thepittsburghwire.com/news/pittsburgh-zoo-kamin-gift-orangutans-2026",
+          "https://www.thepittsburghwire.com/news/pittsburgh-per-scholas-free-tech-training-january-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-opera-partenope-capa-tickets-january-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-home-child-care-course-trying-together-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-glass-center-scholarships-january-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-foundation-trade-school-scholarship-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-first-time-homebuyer-down-payment-assistance",
+          "https://www.thepittsburghwire.com/news/station-square-pittsburgh-redevelopment-tif-plan-december-2026",
+          "https://www.thepittsburghwire.com/news/mellon-square-smithfield-street-restaurant-grant-pittsburgh",
+          "https://www.thepittsburghwire.com/news/westmoreland-museum-mlk-day-open-house-january-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-foundation-fall-grants-food-access-arts-december-2026",
+          "https://www.thepittsburghwire.com/news/phipps-native-plant-conference-pittsburgh-2027",
+          "https://www.thepittsburghwire.com/news/north-park-south-park-ice-skating-holiday-hours-prices-2026-2027",
+          "https://www.thepittsburghwire.com/news/national-aviary-internship-open-house-pittsburgh-january-2027",
+          "https://www.thepittsburghwire.com/news/literacy-pittsburgh-tutor-training-beechview-shaler-oakland-2027",
+          "https://www.thepittsburghwire.com/news/grow-pittsburgh-garden-primer-phipps-homegrown-winter-2027",
+          "https://www.thepittsburghwire.com/news/community-kitchen-pittsburgh-hazelwood-cooking-essentials-winter-2027",
+          "https://www.thepittsburghwire.com/news/carnegie-museum-free-science-seminars-pittsburgh-2027",
+          "https://www.thepittsburghwire.com/news/assemble-six-inch-art-show-garfield-pittsburgh-2027",
+          "https://www.thepittsburghwire.com/news/andy-warhol-museum-teen-dj-academy-pittsburgh-2027",
+          "https://www.thepittsburghwire.com/news/three-rivers-arts-festival-juried-visual-art-exhibition-2027",
+          "https://www.thepittsburghwire.com/news/story-club-pittsburgh-free-story-slam-city-of-asylum-january-2027",
+          "https://www.thepittsburghwire.com/news/silver-eye-sistermoon-siri-kaur-pittsburgh-january-2027",
+          "https://www.thepittsburghwire.com/news/sewickley-public-library-winter-reading-2027",
+          "https://www.thepittsburghwire.com/news/schenley-ice-rink-mascot-skate-family-prices-pittsburgh-2027",
+          "https://www.thepittsburghwire.com/news/positive-news-pittsburgh",
+          "https://www.thepittsburghwire.com/news/pittsburgh-youth-hockey-beginners-winter-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-symphony-library-concerts-2027-hill-district",
+          "https://www.thepittsburghwire.com/news/pittsburgh-stacks-library-music-2026-albums",
+          "https://www.thepittsburghwire.com/news/pittsburgh-restaurant-week-winter-2027-menus-prices-january",
+          "https://www.thepittsburghwire.com/news/pittsburgh-prt-sunday-bus-routes-weekend-schedule",
+          "https://www.thepittsburghwire.com/news/pittsburgh-promise-scholarship-2027-2028-guide",
+          "https://www.thepittsburghwire.com/news/pittsburgh-mlk-day-of-service-volunteer-january-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-library-biblio-plus-comics-plus-hoopla-january-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-hillman-academy-high-school-internship-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-good-news-neighborhoods-december-2026",
+          "https://www.thepittsburghwire.com/news/pittsburgh-glass-center-free-community-day-january-18-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-free-winter-bird-walks-january-2027",
+          "https://www.thepittsburghwire.com/news/national-aviary-duck-days-pittsburgh-january-2027",
+          "https://www.thepittsburghwire.com/news/max-piekarski-north-hills-basketball-ai",
+          "https://www.thepittsburghwire.com/news/transit/",
+          "https://www.thepittsburghwire.com/news/neighborhoods/",
+          "https://www.thepittsburghwire.com/news/arts-culture/",
+          "https://www.thepittsburghwire.com/news/parks/",
+          "https://www.thepittsburghwire.com/news/resident-resources/"
+        ],
+        "links_match": true
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/news/",
+        "status": 200,
+        "canonical": "https://www.thepittsburghwire.com/news/",
+        "verified": "2026-12-28T18:12:25.046517+00:00",
+        "linked": [
+          "https://www.thepittsburghwire.com/news/literacy-pittsburgh-tutor-training-beechview-shaler-oakland-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-used-outdoor-gear-consignment",
+          "https://www.thepittsburghwire.com/news/pittsburgh-used-and-rental-board-games",
+          "https://www.thepittsburghwire.com/news/independent-bookstores-pittsburgh-area-five-stops"
+        ],
+        "links_match": true
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/news/neighborhoods/",
+        "status": 200,
+        "canonical": "https://www.thepittsburghwire.com/news/neighborhoods/",
+        "verified": "2026-12-28T18:12:24.957050+00:00",
+        "linked": [
+          "https://www.thepittsburghwire.com/news/pittsburgh-used-outdoor-gear-consignment",
+          "https://www.thepittsburghwire.com/news/independent-bookstores-pittsburgh-area-five-stops"
+        ],
+        "links_match": true
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/news/business/",
+        "status": 200,
+        "canonical": "https://www.thepittsburghwire.com/news/business/",
+        "verified": "2026-12-28T18:12:25.016301+00:00",
+        "linked": [
+          "https://www.thepittsburghwire.com/news/literacy-pittsburgh-tutor-training-beechview-shaler-oakland-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-used-and-rental-board-games"
+        ],
+        "links_match": true
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/news/schools/",
+        "status": 200,
+        "canonical": "https://www.thepittsburghwire.com/news/schools/",
+        "verified": "2026-12-28T18:12:25.004029+00:00",
+        "linked": [
+          "https://www.thepittsburghwire.com/news/literacy-pittsburgh-tutor-training-beechview-shaler-oakland-2027"
+        ],
+        "links_match": true
+      }
+    ],
+    "indexnow_http": 200,
+    "brave_direct_confirmed": true,
+    "submitted": "2026-12-28T18:12:25.662816+00:00",
+    "receipt": {
+      "urls": [
+        "https://www.thepittsburghwire.com/",
+        "https://www.thepittsburghwire.com/news/",
+        "https://www.thepittsburghwire.com/news/neighborhoods/",
+        "https://www.thepittsburghwire.com/news/business/",
+        "https://www.thepittsburghwire.com/news/schools/"
+      ],
+      "submitted": "2026-12-28T18:12:25.662816+00:00",
+      "key_checked": true,
+      "http": 200,
+      "response": ""
+    },
+    "scope": "Directory cards and links verified live."
+  }
+}
