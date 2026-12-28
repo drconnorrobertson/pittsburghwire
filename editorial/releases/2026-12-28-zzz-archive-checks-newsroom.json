@@ -1,0 +1,566 @@
+{
+  "date": "2026-12-28",
+  "status": "updated_verified",
+  "production_commit": "33ab6ef5ce5c50d4046ca22134d12428d9ef0508",
+  "quality_check": "The production build cleared 4,942 pages, 225,562 internal links, 51,488 structured references and 4,374 main sitemap entries. Seven stories and three navigation pages changed. Browser paragraph counts exclude the sidebar, table, lists and headings. Retained the original publication dates. Confirmed seven links in News, two in Development and four in Parks.",
+  "entries": [
+    {
+      "section": "news",
+      "slug": "allegheny-county-2027-budget-december-1-council",
+      "url": "https://www.thepittsburghwire.com/news/allegheny-county-2027-budget-december-1-council",
+      "status": "updated_verified",
+      "production_commit": "33ab6ef5ce5c50d4046ca22134d12428d9ef0508",
+      "content_review": "Checked the county and legislative records. Explained budget growth versus amendments, grants, road schedules and revenue categories. Corrected the missing example by working out both shares of the 6.43 mill proposal for a $100,000 taxable assessment.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/allegheny-county-2027-budget-december-1-council",
+        "verified_at": "2026-12-28T07:05:25.044631+00:00",
+        "http": 200,
+        "words": 2055,
+        "body_sha256": "dbc642e01887789421f1557c3827ec0b030a808ff1b6a7b0d5f5baa8f429cb8c",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-28"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_paragraph_words_chrome": 2055,
+        "horizontal_overflow_px": 0,
+        "broken_fragment_targets": 0,
+        "main_sitemap_occurrences": 1,
+        "news_sitemap_occurrences": 0,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission.",
+        "brave_at": "2026-12-28T07:06:15.109Z",
+        "date_modified": "2026-12-28",
+        "date_published": "2026-11-28"
+      },
+      "follow_up_check_from": "2026-12-29",
+      "follow_up": "Check all four fiscal files for signed measures, levy text and department tables. Compare changes against county budget documents before describing final rates.",
+      "follow_up_sources": [
+        "https://apps.alleghenycounty.us/2027OperatingBudget/index.html",
+        "https://alleghenycounty.legistar.com/MeetingDetail.aspx?GUID=D8D225FF-EC7E-4495-B348-C0B9EE113AFA&ID=1469405&Options=info%7C&Search=",
+        "https://allegheny.legistar.com/LegislationDetail.aspx?GUID=E25F9F80-DAAF-4E7D-93E2-0E8ED78A8E4F&ID=8332864",
+        "https://www.alleghenycounty.us/News-Articles/Allegheny-County-Press-Releases/October-2026/10-6-County-Executive-Innamorato-Introduces-Balanced-2027-Budget",
+        "https://www.alleghenycounty.us/Government/Department-Directory/Budget-and-Finance/Comprehensive-Fiscal-Plan",
+        "https://alleghenycounty.legistar.com/LegislationDetail.aspx?GUID=A2DBA6B0-55A7-4576-86E6-D0A5411FD3A0&ID=8312553&Options=&Search=",
+        "https://alleghenycounty.legistar.com/View.ashx?GUID=9852956E-7B2C-4EBB-A8DC-F92F35496161&ID=16121691&M=F",
+        "https://alleghenycounty.legistar.com/View.ashx?GUID=963AAA03-0F49-4A62-9846-ABB5B28A5934&ID=16154900&M=F",
+        "https://alleghenycounty.legistar.com/View.ashx?GUID=6D190257-B7D9-49DF-9A59-E081C4EF7EE9&ID=16154765&M=F",
+        "https://alleghenycounty.legistar.com/View.ashx?GUID=38B2515B-5739-49B2-BEA5-934A40653F31&ID=16121476&M=F",
+        "https://www.alleghenycounty.us/files/assets/county/v/2/government/budget-amp-finance/2027/final_capital_grants_sa_trust-agency_2027-comprehensive-fiscal-plan.pdf",
+        "https://alleghenycounty.legistar.com/View.ashx?M=F&ID=16121482&GUID=34B0D24F-9CFB-406D-B5E7-70B100A64351",
+        "https://alleghenycounty.legistar.com/LegislationDetail.aspx?GUID=1F1E0804-978D-4F26-9638-123A64EE7F48&ID=8312477",
+        "https://alleghenycounty.legistar.com/View.ashx?GUID=8EC7466C-3757-40FA-A156-A76DB13D6F92&ID=16121483&M=F",
+        "https://apps.alleghenycounty.us/website/millmuni.asp",
+        "https://alleghenycounty.legistar.com/LegislationDetail.aspx?GUID=A2DBA6B0-55A7-4576-86E6-D0A5411FD3A0&ID=8312553",
+        "https://alleghenycounty.legistar.com/LegislationDetail.aspx?GUID=AC9BEDD4-9485-462F-A61D-DBB86EBDCED2&ID=8312478",
+        "https://alleghenycounty.legistar.com/LegislationDetail.aspx?GUID=E768EC6E-5B47-424B-8469-A0816654F2AD&ID=8312479",
+        "https://www.alleghenycounty.us/Government/Row-Offices/County-Council/Council-Meetings/Request-to-Comment"
+      ],
+      "related_links": [
+        "/news/allegheny-county-property-reassessment-december-2-2026",
+        "/news/campbells-run-road-construction-robinson-collier-closures",
+        "/news/jacks-run-bridge-ross-replacement-detour-november-2026",
+        "/news/pittsburgh-2027-budget-hearing-december-10",
+        "/news/pittsburgh-public-schools-2027-budget-hearing-december-9"
+      ],
+      "source_check": {
+        "date": "2026-12-28",
+        "summary": "Checked the county and legislative records. Explained budget growth versus amendments, grants, road schedules and revenue categories. Corrected the missing example by working out both shares of the 6.43 mill proposal for a $100,000 taxable assessment."
+      }
+    },
+    {
+      "section": "news",
+      "slug": "allegheny-counts-2027-volunteer-homelessness-count-pittsburgh",
+      "url": "https://www.thepittsburghwire.com/news/allegheny-counts-2027-volunteer-homelessness-count-pittsburgh",
+      "status": "updated_verified",
+      "production_commit": "33ab6ef5ce5c50d4046ca22134d12428d9ef0508",
+      "content_review": "Compared county volunteer recruitment with the county methodology. Checked January 26 start, minimum age, survey role, separate signup, contact, return times and how the county counts sheltered residents.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/allegheny-counts-2027-volunteer-homelessness-count-pittsburgh",
+        "verified_at": "2026-12-28T07:05:25.052419+00:00",
+        "http": 200,
+        "words": 2075,
+        "body_sha256": "e085e292ffadfcd4d97764dee62d27cb7d7429c12598a93bf878a0ddc1dd3bf2",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-28"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_paragraph_words_chrome": 2075,
+        "horizontal_overflow_px": 0,
+        "broken_fragment_targets": 0,
+        "main_sitemap_occurrences": 1,
+        "news_sitemap_occurrences": 0,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission.",
+        "brave_at": "2026-12-28T07:06:26.029Z",
+        "date_modified": "2026-12-28",
+        "date_published": "2026-11-28"
+      },
+      "follow_up_check_from": "2027-01-07",
+      "follow_up": "Check the registration form and county contact, capacity, January 26 hub instructions, January 27 return and weather plans. Refresh after the count.",
+      "follow_up_sources": [
+        "https://www.alleghenycounty.us/News-Articles/Allegheny-County-Press-Releases/November-2026/11-10-26-Allegheny-Counts-2027",
+        "https://www.alleghenycounty.us/Services/Human-Services-DHS/DHS-Offices/Office-of-Analytics-and-Technology/Allegheny-Counts/Allegheny-Counts-Media-Kit",
+        "https://www.alleghenycounty.us/alleghenycounts",
+        "https://analytics.alleghenycounty.us/2026/05/18/point-in-time-count-of-people-experiencing-homelessness/",
+        "https://analytics.alleghenycounty.us/wp-content/uploads/2026/05/26-ACDHS-06-CommunityCountsFinal.pdf",
+        "https://analytics.alleghenycounty.us/2026/05/07/resources-on-unsheltered-homelessness/",
+        "https://connect.alleghenycounty.us/housing-shelter/shelters/"
+      ],
+      "related_links": [
+        "/news/allegheny-county-winter-shelter-pittsburgh-2026-2027"
+      ],
+      "source_check": {
+        "date": "2026-12-28",
+        "summary": "Compared county volunteer recruitment with the county methodology. Checked January 26 start, minimum age, survey role, separate signup, contact, return times and how the county counts sheltered residents."
+      }
+    },
+    {
+      "section": "news",
+      "slug": "baxter-park-homewood-renovation-updated-design",
+      "url": "https://www.thepittsburghwire.com/news/baxter-park-homewood-renovation-updated-design",
+      "status": "updated_verified",
+      "production_commit": "33ab6ef5ce5c50d4046ca22134d12428d9ef0508",
+      "content_review": "Read the Homewood design and council record. Distinguished authority for an agreement from a full project price. Added practical performance and reservation questions. Reviewed shade, utilities and the stage.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/baxter-park-homewood-renovation-updated-design",
+        "verified_at": "2026-12-28T07:05:25.058467+00:00",
+        "http": 200,
+        "words": 2066,
+        "body_sha256": "22dc9bf29ddf8aab0d63dc8e4e9a039288404c0121e9abaf7ebb3dbf914c81d8",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-28"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_paragraph_words_chrome": 2066,
+        "horizontal_overflow_px": 0,
+        "broken_fragment_targets": 0,
+        "main_sitemap_occurrences": 1,
+        "news_sitemap_occurrences": 0,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission.",
+        "brave_at": "2026-12-28T07:06:37.040Z",
+        "date_modified": "2026-12-28",
+        "date_published": "2026-11-28"
+      },
+      "follow_up_check_from": "2027-01-08",
+      "follow_up": "Look for water testing results or a Public Works start notice. Avoid treating the administration ceiling as a complete price.",
+      "follow_up_sources": [
+        "https://pittsburgh.legistar.com/MeetingDetail.aspx?GUID=79F5F235-6318-4E96-BF26-25FFB23EF5EE&ID=1467962&Options=info%7C&Search=",
+        "https://engage.pittsburghpa.gov/baxter-park-vision-plan",
+        "https://engage.pittsburghpa.gov/download_file/10657/1470",
+        "https://www.pittsburghpa.gov/Business-Development/City-Planning/City-Planning-Meetings/PACD-Agendas/PACD-August-26-2026",
+        "https://engage.pittsburghpa.gov/homewood-community-plan/homewoodimplementation",
+        "https://www.pittsburghpa.gov/Resident-Services/311",
+        "https://www.pittsburghpa.gov/Recreation-Events/CitiParks/Our-Parks/About-Parks/Park-Maintenance",
+        "https://engage.pittsburghpa.gov/homewood",
+        "https://www.pittsburghpa.gov/News-articles/Homepage/City-of-Pittsburgh-Celebrates-Grand-Opening-of-Homewood-Pool-and-Previews-Homewood-Park-Transformation"
+      ],
+      "related_links": [
+        "/neighborhoods/homewood-south/"
+      ],
+      "source_check": {
+        "date": "2026-12-28",
+        "summary": "Read the Homewood design and council record. Distinguished authority for an agreement from a full project price. Added practical performance and reservation questions. Reviewed shade, utilities and the stage."
+      }
+    },
+    {
+      "section": "news",
+      "slug": "eileen-mccoy-park-renovation-pittsburgh",
+      "url": "https://www.thepittsburghwire.com/news/eileen-mccoy-park-renovation-pittsburgh",
+      "status": "updated_verified",
+      "production_commit": "33ab6ef5ce5c50d4046ca22134d12428d9ef0508",
+      "content_review": "The city now identifies Concept 2 as its preferred draft. Updated the headline and lead and checked the drawing, street names, spray revisions and weather dependent wall work. Spring 2027 remains a target.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/eileen-mccoy-park-renovation-pittsburgh",
+        "verified_at": "2026-12-28T07:05:25.064266+00:00",
+        "http": 200,
+        "words": 2133,
+        "body_sha256": "bd1ff68b9b35fb8d6d0bac17b7ba2e7d99ef6bb29d9f7556d77bb11eaf01204c",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-28"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_paragraph_words_chrome": 2133,
+        "horizontal_overflow_px": 0,
+        "broken_fragment_targets": 0,
+        "main_sitemap_occurrences": 1,
+        "news_sitemap_occurrences": 0,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission.",
+        "brave_at": "2026-12-28T07:06:46.186Z",
+        "date_modified": "2026-12-28",
+        "date_published": "2026-11-28"
+      },
+      "follow_up_check_from": "2027-01-12",
+      "follow_up": "Check the spray feature revision, wall repairs, final design and entrance access notices.",
+      "follow_up_sources": [
+        "https://engage.pittsburghpa.gov/eileen-mccoy",
+        "https://www.pittsburghpa.gov/Recreation-Events/CitiParks/Our-Parks",
+        "https://engage.pittsburghpa.gov/emerald-view-park",
+        "https://www.pittsburghpa.gov/Recreation-Events/CitiParks/Aquatics/Spray-Parks",
+        "https://www.pittsburghpa.gov/Recreation-Events/CitiParks/Our-Parks/About-Parks/Park-Maintenance",
+        "https://engage.pittsburghpa.gov/park-playground-improvements"
+      ],
+      "related_links": [
+        "/neighborhoods/mt-washington/"
+      ],
+      "source_check": {
+        "date": "2026-12-28",
+        "summary": "The city now identifies Concept 2 as its preferred draft. Updated the headline and lead and checked the drawing, street names, spray revisions and weather dependent wall work. Spring 2027 remains a target."
+      }
+    },
+    {
+      "section": "news",
+      "slug": "fort-pitt-park-garfield-500000-rehabilitation-grant",
+      "url": "https://www.thepittsburghwire.com/news/fort-pitt-park-garfield-500000-rehabilitation-grant",
+      "status": "updated_verified",
+      "production_commit": "33ab6ef5ce5c50d4046ca22134d12428d9ef0508",
+      "content_review": "Verified the state announcement and council file, separate earlier application, site address, access questions and nearby Garfield coverage. Added a neighborhood route for readers.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/fort-pitt-park-garfield-500000-rehabilitation-grant",
+        "verified_at": "2026-12-28T07:05:25.069528+00:00",
+        "http": 200,
+        "words": 2083,
+        "body_sha256": "7c97992cda1349df7073f70e86af82d344c3e9944f0a9e9d39e58271705088e8",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-28"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_paragraph_words_chrome": 2083,
+        "horizontal_overflow_px": 0,
+        "broken_fragment_targets": 0,
+        "main_sitemap_occurrences": 1,
+        "news_sitemap_occurrences": 0,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission.",
+        "brave_at": "2026-12-28T07:06:54.868Z",
+        "date_modified": "2026-12-28",
+        "date_published": "2026-10-09"
+      },
+      "follow_up_check_from": "2027-01-08",
+      "follow_up": "Check the implementation page, job number, bid notices and field access.",
+      "follow_up_sources": [
+        "https://www.pittsburghpa.gov/News-articles/Homepage/City-Awarded-550000-from-Shapiro-Administration-for-Community-Recreation-and-Conversation-Projects?lang_update=639271169352624932",
+        "https://www.pittsburghpa.gov/Recreation-Events/CitiParks/Our-Parks",
+        "https://pittsburgh.legistar.com/LegislationDetail.aspx?FullText=1&GUID=E672B041-E7A0-4E2A-B58F-7AD7FE6C0028&ID=8291833",
+        "https://engage.pittsburghpa.gov/fort-pitt-park/story/101/112",
+        "https://engage.pittsburghpa.gov/fort-pitt-park/fort-pitt-park-implementation",
+        "https://www.pittsburghpa.gov/files/assets/city/v/1/dcp/documents/rco_development-activities-meetings/garfield-2025-06-26-fort-pitt-park.pdf",
+        "https://pittsburgh.legistar.com/LegislationDetail.aspx?G=B84377D7-CD7F-434A-A5AB-A7BCD775D91D&GUID=190AF2BB-DB44-45AD-A9D7-F9E096AF6C6C&ID=7979454&Options=&Search=",
+        "https://www.pa.gov/agencies/dcnr/programs-and-services/grants/community-conservation-partnerships-program-grants",
+        "https://engage.pittsburghpa.gov/fort-pitt-park",
+        "https://pittsburgh.legistar.com/LegislationDetail.aspx?G=B84377D7-CD7F-434A-A5AB-A7BCD775D91D&GUID=9EDB27BE-44F4-472F-95C9-6ED4ACED2D95&ID=7438044&Options=&Search=",
+        "https://www.pittsburghpa.gov/files/assets/city/v/1/dcp/documents/planning-commission/07-29-2025-meeting/dcp-mpzc-2025-00159-cb-2025-1938-pc-hearing-7.29.25.pdf",
+        "https://engage.pittsburghpa.gov/park-playground-improvements",
+        "https://www.pittsburghpa.gov/Recreation-Events/CitiParks/Our-Parks/About-Parks/Park-Maintenance",
+        "https://pittsburgh.legistar.com/LegislationDetail.aspx?GUID=9F0B0982-3822-461E-9E59-C37FF1E3A2DB&ID=7421589&Options=&Search="
+      ],
+      "related_links": [
+        "/neighborhoods/garfield/"
+      ],
+      "source_check": {
+        "date": "2026-12-28",
+        "summary": "Verified the state announcement and council file, separate earlier application, site address, access questions and nearby Garfield coverage. Added a neighborhood route for readers."
+      }
+    },
+    {
+      "section": "news",
+      "slug": "jerry-pinkney-watercolors-frick-pittsburgh-2027",
+      "url": "https://www.thepittsburghwire.com/news/jerry-pinkney-watercolors-frick-pittsburgh-2027",
+      "status": "updated_verified",
+      "production_commit": "33ab6ef5ce5c50d4046ca22134d12428d9ef0508",
+      "content_review": "Reviewed the museum listings, student ID condition, January lecture and exhibition dates and the rotunda meeting point for preschool families. Separated lecture admission and exhibition visits.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/jerry-pinkney-watercolors-frick-pittsburgh-2027",
+        "verified_at": "2026-12-28T07:05:25.074344+00:00",
+        "http": 200,
+        "words": 2042,
+        "body_sha256": "5f85ce95f2962cd8149a0a38ab1e32232b185c6cdb96399bb62c3710bf3c4b54",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-28"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_paragraph_words_chrome": 2042,
+        "horizontal_overflow_px": 0,
+        "broken_fragment_targets": 0,
+        "main_sitemap_occurrences": 1,
+        "news_sitemap_occurrences": 0,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission.",
+        "brave_at": "2026-12-28T07:07:12.705Z",
+        "date_modified": "2026-12-28",
+        "date_published": "2026-11-29"
+      },
+      "follow_up_check_from": "2027-01-08",
+      "follow_up": "Recheck January 24 lecture inventory, February 6 opening, guided tours and the first family morning directly with the Frick. Review after January 24 and May 9.",
+      "follow_up_sources": [
+        "https://www.thefrickpittsburgh.org/Event-Soul-Sound-Voice-Watercolors-by-Jerry-Pinkney",
+        "https://www.thefrickpittsburgh.org/Event-The-Man-Behind-the-Page-The-Art-and-Legacy-of-Jerry-Pinkney",
+        "https://www.thefrickpittsburgh.org/Event-Family-Mornings-in-Soul-Sound-Voice-Watercolors-by-Jerry-Pinkney",
+        "https://www.thefrickpittsburgh.org/Exhibition-Soul-Sound-Voice-Watercolors-by-Jerry-Pinkney",
+        "https://www.thefrickpittsburgh.org/plan-your-visit",
+        "https://carlemuseum.org/art-books/exhibitions/current-exhibition/soul-sound-voice-art-jerry-pinkney",
+        "https://woodmeremuseum.org/exhibitions/soul-sound-and-voice-the-art-of-jerry-pinkney",
+        "https://www.arts.gov/honors/jazz/roy-eldridge",
+        "https://www.ala.org/winner/lion-mouse",
+        "https://www.thefrickpittsburgh.org/Event-Guided-Exhibition-Tours-of-Soul-Sound-and-Voice-Watercolors-by-Jerry-Pinkney",
+        "https://www.thefrickpittsburgh.org/accessibility",
+        "https://www.thefrickpittsburgh.org/knowbeforeyougo",
+        "https://www.ala.org/sites/default/files/rt/content/cskbookawards/CorettaScottKingGuide_2016_02.pdf",
+        "https://www.ala.org/alsc/awardsgrants/bookmedia/NCLBanquetRecordings",
+        "https://legacyweb.philamuseum.org/doc_downloads/education/object_resources/325419.pdf"
+      ],
+      "related_links": [
+        "/guides/plan-frick-pittsburgh-campus-visit/"
+      ],
+      "source_check": {
+        "date": "2026-12-28",
+        "summary": "Reviewed the museum listings, student ID condition, January lecture and exhibition dates and the rotunda meeting point for preschool families. Separated lecture admission and exhibition visits."
+      }
+    },
+    {
+      "section": "news",
+      "slug": "leslie-park-lawrenceville-pool-playground-renovation",
+      "url": "https://www.thepittsburghwire.com/news/leslie-park-lawrenceville-pool-playground-renovation",
+      "status": "updated_verified",
+      "production_commit": "33ab6ef5ce5c50d4046ca22134d12428d9ef0508",
+      "content_review": "Compared the preferred pool concept with the meeting forecast, reviewed Butler Street and 46th Street access and provided a family example for checking routes to the fields.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/leslie-park-lawrenceville-pool-playground-renovation",
+        "verified_at": "2026-12-28T07:05:25.079030+00:00",
+        "http": 200,
+        "words": 2147,
+        "body_sha256": "535bd63e49061b2d026608407ec40c4bc5a57a131381faa0d6f6b74884cc1f9f",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-28"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_paragraph_words_chrome": 2147,
+        "horizontal_overflow_px": 0,
+        "broken_fragment_targets": 0,
+        "main_sitemap_occurrences": 1,
+        "news_sitemap_occurrences": 0,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission.",
+        "brave_at": "2026-12-28T07:07:21.631Z",
+        "date_modified": "2026-12-28",
+        "date_published": "2026-11-28"
+      },
+      "follow_up_check_from": "2027-01-12",
+      "follow_up": "Follow the permits, procurement and access updates. Recheck the construction target in March.",
+      "follow_up_sources": [
+        "https://engage.pittsburghpa.gov/leslie-park",
+        "https://www.pittsburghpa.gov/Recreation-Events/CitiParks/Our-Parks",
+        "https://engage.pittsburghpa.gov/download_file/25287/2169",
+        "https://engage.pittsburghpa.gov/park-playground-improvements",
+        "https://www.pittsburghpa.gov/Recreation-Events/CitiParks/Our-Parks/About-Parks/Park-Maintenance"
+      ],
+      "related_links": [
+        "/neighborhoods/lawrenceville/"
+      ],
+      "source_check": {
+        "date": "2026-12-28",
+        "summary": "Compared the preferred pool concept with the meeting forecast, reviewed Butler Street and 46th Street access and provided a family example for checking routes to the fields."
+      }
+    }
+  ],
+  "search_submission_receipts": {
+    "date": "2026-12-28",
+    "indexnow": {
+      "http_status": 200,
+      "canonical_urls": [
+        "https://www.thepittsburghwire.com/news/allegheny-county-2027-budget-december-1-council",
+        "https://www.thepittsburghwire.com/news/allegheny-counts-2027-volunteer-homelessness-count-pittsburgh",
+        "https://www.thepittsburghwire.com/news/baxter-park-homewood-renovation-updated-design",
+        "https://www.thepittsburghwire.com/news/eileen-mccoy-park-renovation-pittsburgh",
+        "https://www.thepittsburghwire.com/news/fort-pitt-park-garfield-500000-rehabilitation-grant",
+        "https://www.thepittsburghwire.com/news/jerry-pinkney-watercolors-frick-pittsburgh-2027",
+        "https://www.thepittsburghwire.com/news/leslie-park-lawrenceville-pool-playground-renovation"
+      ],
+      "receipts": [
+        {
+          "urls": [
+            "https://www.thepittsburghwire.com/news/allegheny-county-2027-budget-december-1-council",
+            "https://www.thepittsburghwire.com/news/allegheny-counts-2027-volunteer-homelessness-count-pittsburgh",
+            "https://www.thepittsburghwire.com/news/baxter-park-homewood-renovation-updated-design",
+            "https://www.thepittsburghwire.com/news/eileen-mccoy-park-renovation-pittsburgh",
+            "https://www.thepittsburghwire.com/news/fort-pitt-park-garfield-500000-rehabilitation-grant",
+            "https://www.thepittsburghwire.com/news/jerry-pinkney-watercolors-frick-pittsburgh-2027",
+            "https://www.thepittsburghwire.com/news/leslie-park-lawrenceville-pool-playground-renovation"
+          ],
+          "submitted": "2026-12-28T07:05:25.669829+00:00",
+          "key_checked": true,
+          "http": 200,
+          "response": ""
+        }
+      ]
+    },
+    "brave": {
+      "directly_accepted_urls": [
+        "https://www.thepittsburghwire.com/news/allegheny-county-2027-budget-december-1-council",
+        "https://www.thepittsburghwire.com/news/allegheny-counts-2027-volunteer-homelessness-count-pittsburgh",
+        "https://www.thepittsburghwire.com/news/baxter-park-homewood-renovation-updated-design",
+        "https://www.thepittsburghwire.com/news/eileen-mccoy-park-renovation-pittsburgh",
+        "https://www.thepittsburghwire.com/news/fort-pitt-park-garfield-500000-rehabilitation-grant",
+        "https://www.thepittsburghwire.com/news/jerry-pinkney-watercolors-frick-pittsburgh-2027",
+        "https://www.thepittsburghwire.com/news/leslie-park-lawrenceville-pool-playground-renovation"
+      ],
+      "confirmation": "Success. Thank you for your submission.",
+      "confirmations": [
+        {
+          "url": "https://www.thepittsburghwire.com/news/allegheny-county-2027-budget-december-1-council",
+          "confirmed_at": "2026-12-28T07:06:15.109Z",
+          "confirmation": "Success. Thank you for your submission."
+        },
+        {
+          "url": "https://www.thepittsburghwire.com/news/allegheny-counts-2027-volunteer-homelessness-count-pittsburgh",
+          "confirmed_at": "2026-12-28T07:06:26.029Z",
+          "confirmation": "Success. Thank you for your submission."
+        },
+        {
+          "url": "https://www.thepittsburghwire.com/news/baxter-park-homewood-renovation-updated-design",
+          "confirmed_at": "2026-12-28T07:06:37.040Z",
+          "confirmation": "Success. Thank you for your submission."
+        },
+        {
+          "url": "https://www.thepittsburghwire.com/news/eileen-mccoy-park-renovation-pittsburgh",
+          "confirmed_at": "2026-12-28T07:06:46.186Z",
+          "confirmation": "Success. Thank you for your submission."
+        },
+        {
+          "url": "https://www.thepittsburghwire.com/news/fort-pitt-park-garfield-500000-rehabilitation-grant",
+          "confirmed_at": "2026-12-28T07:06:54.868Z",
+          "confirmation": "Success. Thank you for your submission."
+        },
+        {
+          "url": "https://www.thepittsburghwire.com/news/jerry-pinkney-watercolors-frick-pittsburgh-2027",
+          "confirmed_at": "2026-12-28T07:07:12.705Z",
+          "confirmation": "Success. Thank you for your submission."
+        },
+        {
+          "url": "https://www.thepittsburghwire.com/news/leslie-park-lawrenceville-pool-playground-renovation",
+          "confirmed_at": "2026-12-28T07:07:21.631Z",
+          "confirmation": "Success. Thank you for your submission."
+        }
+      ]
+    },
+    "follow_up_batches": [
+      {
+        "date": "2026-12-28",
+        "urls": [
+          "https://www.thepittsburghwire.com/news/",
+          "https://www.thepittsburghwire.com/news/development/",
+          "https://www.thepittsburghwire.com/news/parks/"
+        ],
+        "indexnow_http_status": 200,
+        "brave_direct_confirmed": true,
+        "receipts": [
+          {
+            "url": "https://www.thepittsburghwire.com/news/",
+            "confirmed_at": "2026-12-28T07:07:28.160Z",
+            "confirmation": "Success. Thank you for your submission."
+          },
+          {
+            "url": "https://www.thepittsburghwire.com/news/development/",
+            "confirmed_at": "2026-12-28T07:07:36.643Z",
+            "confirmation": "Success. Thank you for your submission."
+          },
+          {
+            "url": "https://www.thepittsburghwire.com/news/parks/",
+            "confirmed_at": "2026-12-28T07:07:45.546Z",
+            "confirmation": "Success. Thank you for your submission."
+          }
+        ]
+      }
+    ]
+  },
+  "direct_brave_remaining": 0,
+  "updated_navigation": {
+    "verification": [
+      {
+        "url": "https://www.thepittsburghwire.com/news/",
+        "status": 200,
+        "canonical": "https://www.thepittsburghwire.com/news/",
+        "verified": "2026-12-28T07:05:24.778438+00:00",
+        "linked": [
+          "https://www.thepittsburghwire.com/news/allegheny-county-2027-budget-december-1-council",
+          "https://www.thepittsburghwire.com/news/allegheny-counts-2027-volunteer-homelessness-count-pittsburgh",
+          "https://www.thepittsburghwire.com/news/baxter-park-homewood-renovation-updated-design",
+          "https://www.thepittsburghwire.com/news/eileen-mccoy-park-renovation-pittsburgh",
+          "https://www.thepittsburghwire.com/news/fort-pitt-park-garfield-500000-rehabilitation-grant",
+          "https://www.thepittsburghwire.com/news/jerry-pinkney-watercolors-frick-pittsburgh-2027",
+          "https://www.thepittsburghwire.com/news/leslie-park-lawrenceville-pool-playground-renovation"
+        ],
+        "links_match": true
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/news/development/",
+        "status": 200,
+        "canonical": "https://www.thepittsburghwire.com/news/development/",
+        "verified": "2026-12-28T07:05:24.724146+00:00",
+        "linked": [
+          "https://www.thepittsburghwire.com/news/eileen-mccoy-park-renovation-pittsburgh",
+          "https://www.thepittsburghwire.com/news/fort-pitt-park-garfield-500000-rehabilitation-grant"
+        ],
+        "links_match": true
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/news/parks/",
+        "status": 200,
+        "canonical": "https://www.thepittsburghwire.com/news/parks/",
+        "verified": "2026-12-28T07:05:24.701233+00:00",
+        "linked": [
+          "https://www.thepittsburghwire.com/news/baxter-park-homewood-renovation-updated-design",
+          "https://www.thepittsburghwire.com/news/eileen-mccoy-park-renovation-pittsburgh",
+          "https://www.thepittsburghwire.com/news/fort-pitt-park-garfield-500000-rehabilitation-grant",
+          "https://www.thepittsburghwire.com/news/leslie-park-lawrenceville-pool-playground-renovation"
+        ],
+        "links_match": true
+      }
+    ],
+    "indexnow_http": 200,
+    "brave_direct_confirmed": true,
+    "submitted": "2026-12-28T07:05:25.618884+00:00",
+    "receipt": {
+      "urls": [
+        "https://www.thepittsburghwire.com/news/",
+        "https://www.thepittsburghwire.com/news/development/",
+        "https://www.thepittsburghwire.com/news/parks/"
+      ],
+      "submitted": "2026-12-28T07:05:25.618884+00:00",
+      "key_checked": true,
+      "http": 200,
+      "response": ""
+    }
+  },
+  "portfolio": {
+    "web_addresses": 259,
+    "eligible_and_self_canonical": 259,
+    "editorial_pages_over_threshold": 257,
+    "section_directories": 2,
+    "original_91": 91,
+    "indexing_check": "Daily URL Inspection property quota. Check after reset.",
+    "notes": "Technical eligibility and submissions are separate from rankings. Live text was matched to production. Seven updated articles were measured again after the update. The earlier editorial record supplies the other substantive counts. The park XML file is a separate discovery resource."
+  }
+}

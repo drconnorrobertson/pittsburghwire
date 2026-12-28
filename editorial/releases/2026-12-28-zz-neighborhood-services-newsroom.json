@@ -1,0 +1,661 @@
+{
+  "date": "2026-12-28",
+  "status": "updated_verified",
+  "production_commit": "de9623da5a7b6897856e9382d0c362f9a2fce583",
+  "quality_check": "Compared the prior build and the public deployment. 4,942 pages, 225,561 internal links, 51,488 structured data references and 4,374 main sitemap URLs passed. All four guides are in the general sitemap. Public pages matched the reporting HTML and the browser counts excluding bylines, map, captions, navigation and shared sources.",
+  "entries": [
+    {
+      "section": "neighborhoods",
+      "slug": "central-oakland",
+      "url": "https://www.thepittsburghwire.com/neighborhoods/central-oakland/",
+      "status": "updated_verified",
+      "production_commit": "de9623da5a7b6897856e9382d0c362f9a2fce583",
+      "content_review": "Reviewed organizer meeting date, speaker and absent venue. Connected Forbes Avenue lights with the two Oakland districts, permit fees and visitor costs, university resources, water service and holiday trash collection examples.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/neighborhoods/central-oakland/",
+        "verified_at": "2026-12-28T06:38:36.366842+00:00",
+        "http": 200,
+        "words": 2275,
+        "body_sha256": "bea4b010251d552d95145d51775b5abda6e4d895c06ba331572a1d39f26210db",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-28"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_paragraph_words_chrome": 2275,
+        "horizontal_overflow_px": 0,
+        "broken_fragment_targets": 0,
+        "main_sitemap_occurrences": 1,
+        "news_sitemap_occurrences": 0,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission.",
+        "brave_at": "2026-12-28T06:39:16.868Z",
+        "date_modified": "2026-12-28"
+      },
+      "follow_up_check_from": "2027-01-02",
+      "follow_up": "Obtain the OPDC room or virtual link from the January calendar, revisit January 20 after the meeting, retire the lights after February 28.",
+      "follow_up_sources": [
+        "https://www.opdc.org/events/2027/1/20/lets-talk-pittsburgh-comprehensive-plan",
+        "https://www.opdc.org/events",
+        "https://www.opdc.org/contact-us",
+        "https://www.opdc.org/neighborhoods",
+        "https://www.opdc.org/events/2025/9/9/pitt-be-a-good-neighbor-block-party-oakland-square",
+        "https://oaklandpittsburgh.com/pages/winter-lights",
+        "https://www.otmapgh.org/news/community/fifth-forbes-ave-construction-updates-oakland-winter-lights-celebration-illuminates-o",
+        "https://www.otmapgh.org/news/smart-commute/new-bike-infrastructure-coming-oakland-spring-2027-public-use-fifth-ave-bike-lane",
+        "https://www.ocl.pitt.edu/contact-us",
+        "https://www.ocl.pitt.edu/resources/leases/understand-your-lease-you-sign",
+        "https://www.pgh2o.com/residential-commercial-customers/service-changes/becoming-pittsburgh-water-customer-tenants",
+        "https://www.pittsburghparking.com/Enforcement-and-Metered-Parking/Residential-Parking-Permit-Program",
+        "https://www.pittsburghparking.com/Enforcement-and-Metered-Parking/Residential-Parking-Permit-Program/RPP-Help-FAQ",
+        "https://www.pittsburghpa.gov/Resident-Services/Trash-Recycling/Collection-Schedule-and-Newsletter",
+        "https://www.pittsburghpa.gov/Resident-Services/Trash-Recycling/Curbside-Pick-Up",
+        "https://www.opdc.org/waste-recycling-resources",
+        "https://www.opdc.org/adopt-a-block",
+        "https://www.opdc.org/food-resources"
+      ],
+      "related_links": [
+        "/news/north-oakland-hybrid-parking-winthrop-filmore"
+      ],
+      "source_check": {
+        "date": "2026-12-28",
+        "summary": "Reviewed organizer meeting date, speaker and absent venue. Connected Forbes Avenue lights with the two Oakland districts, permit fees and visitor costs, university resources, water service and holiday trash collection examples."
+      },
+      "previous_version": "City boundary reference with local context. Persistent URL. December 28 is the reporting update date."
+    },
+    {
+      "section": "neighborhoods",
+      "slug": "east-hills",
+      "url": "https://www.thepittsburghwire.com/neighborhoods/east-hills/",
+      "status": "updated_verified",
+      "production_commit": "de9623da5a7b6897856e9382d0c362f9a2fce583",
+      "content_review": "Checked the council vote and park address, distinguished proposed construction from open activities, compared published family program hours and walk-in versus vehicle pickups, and linked the school deadline and fare transition.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/neighborhoods/east-hills/",
+        "verified_at": "2026-12-28T06:38:36.375557+00:00",
+        "http": 200,
+        "words": 2309,
+        "body_sha256": "71ec4ea992a1e3211c7e31ccc1857ec76b05048a545fbbab63df64b6c8381ab4",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-28"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_paragraph_words_chrome": 2309,
+        "horizontal_overflow_px": 0,
+        "broken_fragment_targets": 0,
+        "main_sitemap_occurrences": 1,
+        "news_sitemap_occurrences": 0,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission.",
+        "brave_at": "2026-12-28T06:39:27.839Z",
+        "date_modified": "2026-12-28"
+      },
+      "follow_up_check_from": "2026-12-30",
+      "follow_up": "Recheck the card upgrade on December 30, replace deadline language January 1, check lottery January 8 and confirm third Saturday family hours. Check city project milestones before describing completion.",
+      "follow_up_sources": [
+        "https://pittsburgh.legistar.com/MeetingDetail.aspx?GUID=F11E7544-DE99-42F6-946D-A1CA83BC6413&ID=1464617&Options=&Search=",
+        "https://engage.pittsburghpa.gov/east-hills-park",
+        "https://www.pittsburghpa.gov/Recreation-Events/CitiParks/Aquatics/Spray-Parks",
+        "https://engage.pittsburghpa.gov/east-hills-visioning-study",
+        "https://www.pittsburghpa.gov/City-Government/The-City-Council/Districts/Khari-Mosley-District-9",
+        "https://ulpgh.org/program/east-hills/",
+        "https://familycenters.alleghenycounty.us/locations/",
+        "https://tryingtogether.org/events/week/2027-01-04/",
+        "https://tryingtogether.org/community-resources/hub-and-family-center/",
+        "https://apps.dced.pa.gov/munstats-public/FindMunicipality.aspx",
+        "https://www.pghschools.org/about/enrollment/home",
+        "https://www.pghschools.org/about/enrollment/magnet-schools-homepage/magnet-registration",
+        "https://www.pittsburghpa.gov/Recreation-Events/CitiParks/Recreation-Centers/Paulson-Recreation-Center",
+        "https://pittsburghfoodbank.org/what-we-do/individuals-families/distributions/",
+        "https://pittsburghfoodbank.org/wp-content/uploads/2026/12/2027-Distribution-schedule-8-1.pdf#page=4",
+        "https://rideprt.org/fares-and-payment/readyfare-card/",
+        "https://discountedfares.alleghenycounty.us/faqs/"
+      ],
+      "related_links": [
+        "/news/pittsburgh-public-schools-magnet-lottery-january-8-2027"
+      ],
+      "source_check": {
+        "date": "2026-12-28",
+        "summary": "Checked the council vote and park address, distinguished proposed construction from open activities, compared published family program hours and walk-in versus vehicle pickups, and linked the school deadline and fare transition."
+      },
+      "previous_version": "City boundary reference with local context. Persistent URL. December 28 is the reporting update date."
+    },
+    {
+      "section": "neighborhoods",
+      "slug": "east-liberty",
+      "url": "https://www.thepittsburghwire.com/neighborhoods/east-liberty/",
+      "status": "updated_verified",
+      "production_commit": "de9623da5a7b6897856e9382d0c362f9a2fce583",
+      "content_review": "Compared venue, festival and singer schedules. Explained the stale choir enrollment year, room addresses, free and paid admission, donation windows, pantry entrances, farm hours, children’s programs and concert travel.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/neighborhoods/east-liberty/",
+        "verified_at": "2026-12-28T06:38:36.382311+00:00",
+        "http": 200,
+        "words": 2421,
+        "body_sha256": "5e5e3f592e965b3cd1ffbb2a97edd4d7362767d6dd43aacca6081224f8c5f018",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-28"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_paragraph_words_chrome": 2421,
+        "horizontal_overflow_px": 0,
+        "broken_fragment_targets": 0,
+        "main_sitemap_occurrences": 1,
+        "news_sitemap_occurrences": 0,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission.",
+        "brave_at": "2026-12-28T06:39:38.224Z",
+        "date_modified": "2026-12-28"
+      },
+      "follow_up_check_from": "2026-12-29",
+      "follow_up": "After pantry service December 29 change holiday windows to a dated record. Check market hours before January 2, choir registration in early January and ticket availability ahead of January 16. Refresh following January 18.",
+      "follow_up_sources": [
+        "https://www.letfreedomsing.net/",
+        "https://kelly-strayhorn.org/events/let-freedom-sing-2027/",
+        "https://www.letfreedomsing.net/resources-for-singers.html",
+        "https://kelly-strayhorn.org/events/toward-the-mountaintop-mlk/",
+        "https://kelly-strayhorn.org/history/",
+        "https://www.eecm.org/communityfoodservices",
+        "https://www.eecm.org/volunteer",
+        "https://www.eecm.org/",
+        "https://farmersmarketcooperativeofeastliberty.com/",
+        "https://farmersmarketcooperativeofeastliberty.com/vendors/",
+        "https://farmersmarketcooperativeofeastliberty.com/contact/",
+        "https://cathedralofhope.org/events/",
+        "https://kelly-strayhorn.org/contact/",
+        "https://www.pittsburghparking.com/Enforcement-and-Metered-Parking/Meter-Policies",
+        "https://www.rideprt.org/globalassets/active-schedules/71b.pdf"
+      ],
+      "related_links": [
+        "/news/east-liberty-free-cathedral-concerts-pittsburgh-january-2027"
+      ],
+      "source_check": {
+        "date": "2026-12-28",
+        "summary": "Compared venue, festival and singer schedules. Explained the stale choir enrollment year, room addresses, free and paid admission, donation windows, pantry entrances, farm hours, children’s programs and concert travel."
+      },
+      "previous_version": "Existing East Liberty landing page. Original URL retained. December 28 is the reporting update date."
+    },
+    {
+      "section": "neighborhoods",
+      "slug": "fineview",
+      "url": "https://www.thepittsburghwire.com/neighborhoods/fineview/",
+      "status": "updated_verified",
+      "production_commit": "de9623da5a7b6897856e9382d0c362f9a2fce583",
+      "content_review": "Verified the resident working group, local history, shopping carpool, Route 11 stop and neighborhood stairways. Distinguished the overlook from park reservations, projected dates from invitations and naming support from approval.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/neighborhoods/fineview/",
+        "verified_at": "2026-12-28T06:38:36.388309+00:00",
+        "http": 200,
+        "words": 2221,
+        "body_sha256": "ac725f9c941131b8155aae8965d7e4646af37f77fe84e6ffb07c591cc04986f0",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-28"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_paragraph_words_chrome": 2221,
+        "horizontal_overflow_px": 0,
+        "broken_fragment_targets": 0,
+        "main_sitemap_occurrences": 1,
+        "news_sitemap_occurrences": 0,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission.",
+        "brave_at": "2026-12-28T06:39:48.079Z",
+        "date_modified": "2026-12-28"
+      },
+      "follow_up_check_from": "2027-01-03",
+      "follow_up": "Check council Zoom details and agenda for January 4, follow up after the meeting. Confirm projected January 26 and 27 meetings and check city approval for the greenway.",
+      "follow_up_sources": [
+        "https://ourfuturehilltop.org/overlook/2026-12/hilltop-history-groceries-in-fineview",
+        "https://ourfuturehilltop.org/overlook/2026-12/committee-briefs",
+        "https://www.fineviewcommunity.org/",
+        "https://www.fineviewcommunity.org/contact",
+        "https://ourfuturehilltop.org/fineview",
+        "https://ourfuturehilltop.org/",
+        "https://www.rideprt.org/globalassets/active-schedules/11.pdf",
+        "https://www.rideprt.org/detours/",
+        "https://phlf.org/event/fineview-walking-tour/",
+        "https://bikepgh.org/sites/steps-we-take/events/fineview/",
+        "https://pittsburgh.legistar.com/LegislationDetail.aspx?GUID=8F4BACEC-8B57-4C97-A6D5-5588E4C8A7B4&ID=7683850&Options=&Search=",
+        "https://runsignup.com/Race/PA/Pittsburgh/FineviewStepChallenge",
+        "https://www.pittsburghpa.gov/files/assets/city/v/1/parks/documents/13610_parks_listing_guide__final.pdf#page=13",
+        "https://pittsburgh.recdesk.com/Community/Facility/Detail?facilityId=533",
+        "https://www.pittsburghpa.gov/Recreation-Events/CitiParks/Tennis/Pickleball",
+        "https://pittsburgh.recdesk.com/Community/Facility/Detail?facilityId=345",
+        "https://www.pittsburghpa.gov/Recreation-Events/CitiParks/Park-Permits/Reserve-Park-Shelter/Frequently-Asked-Questions",
+        "https://ourfuturehilltop.org/overlook/2026-12/greenway-named",
+        "https://www.pittsburghpa.gov/Business-Development/City-Planning/City-Planning-Programs/Our-Greenways",
+        "https://www.pittsburghpa.gov/Business-Development/City-Planning/City-Planning-Programs/Greenways-Stewardship-Program",
+        "https://www.pittsburghpa.gov/Business-Development/Mobility-and-Infrastructure/Plans/City-Steps",
+        "https://www.pittsburghpa.gov/Resident-Services/311",
+        "https://content.govdelivery.com/accounts/PAPITT/bulletins/41c4add"
+      ],
+      "related_links": [
+        "/guides/prepare-pittsburgh-city-steps-walk/"
+      ],
+      "source_check": {
+        "date": "2026-12-28",
+        "summary": "Verified the resident working group, local history, shopping carpool, Route 11 stop and neighborhood stairways. Distinguished the overlook from park reservations, projected dates from invitations and naming support from approval."
+      },
+      "previous_version": "City boundary reference with local context. Persistent URL. December 28 is the reporting update date."
+    }
+  ],
+  "preflight": {
+    "repeatable_search_benchmarks": {
+      "measurement": "One query per subject. Report position and primary sources separately. Compare against Google Search Console on settled dates.",
+      "entries": [
+        {
+          "section": "neighborhoods",
+          "slug": "central-oakland",
+          "query": "Central Oakland Pittsburgh winter lights Forbes Avenue",
+          "canonical_url": "https://www.thepittsburghwire.com/neighborhoods/central-oakland/",
+          "baseline": {
+            "checked_at": "2026-12-28",
+            "footer_location": "Zelienople, Pennsylvania",
+            "source": "Google web search directly in Chrome with personalization off. Pre-release sample. External linked h3 headings. Visible positions can change before the next crawl.",
+            "wire_article_on_first_page": false,
+            "wire_web_result_position": null,
+            "leading_relevant_sites": [
+              "oaklandpittsburgh.com",
+              "www.utimes.pitt.edu",
+              "www.facebook.com",
+              "www.otma-pgh.org",
+              "ma.to",
+              "oaklandpittsburgh.com",
+              "nextpittsburgh.com"
+            ],
+            "linked_web_headings_checked": 7
+          },
+          "next_check": "2027-01-04",
+          "capture": "Repeat the query in Chrome with the same settings and record the location. Compare the exact canonical alongside primary organizers. Check URL-level clicks and impressions separately in Google Search Console."
+        },
+        {
+          "section": "neighborhoods",
+          "slug": "east-hills",
+          "query": "East Hills Park Pittsburgh Wilner Drive park improvements",
+          "canonical_url": "https://www.thepittsburghwire.com/neighborhoods/east-hills/",
+          "baseline": {
+            "checked_at": "2026-12-28",
+            "footer_location": "Zelienople, Pennsylvania",
+            "source": "Google web search directly in Chrome with personalization off. Pre-release sample. External linked h3 headings. Visible positions can change before the next crawl.",
+            "wire_article_on_first_page": false,
+            "wire_web_result_position": null,
+            "leading_relevant_sites": [
+              "engage.pittsburghpa.gov",
+              "www.pittsburghpa.gov",
+              "mis-steps.com",
+              "www.facebook.com",
+              "www.instagram.com",
+              "engage.pittsburghpa.gov",
+              "www.cbsnews.com",
+              "hdp-us-prod-app-pgh-engage-files.s3.us-west-2.amazonaws.com",
+              "www.youtube.com"
+            ],
+            "linked_web_headings_checked": 9
+          },
+          "next_check": "2027-01-04",
+          "capture": "Repeat the query in Chrome with the same settings and record the location. Compare the exact canonical alongside primary organizers. Check URL-level clicks and impressions separately in Google Search Console."
+        },
+        {
+          "section": "neighborhoods",
+          "slug": "east-liberty",
+          "query": "East Liberty Pittsburgh Let Freedom Sing January 2027 tickets",
+          "canonical_url": "https://www.thepittsburghwire.com/neighborhoods/east-liberty/",
+          "baseline": {
+            "checked_at": "2026-12-28",
+            "footer_location": "Zelienople, Pennsylvania",
+            "source": "Google web search directly in Chrome with personalization off. Pre-release sample. External linked h3 headings. Visible positions can change before the next crawl.",
+            "wire_article_on_first_page": false,
+            "wire_web_result_position": null,
+            "leading_relevant_sites": [
+              "kelly-strayhorn.org",
+              "phatmandeemusic.com",
+              "www.letfreedomsing.net",
+              "kellystrayhorntheater.my.salesforce-sites.com",
+              "allevents.in",
+              "kelly-strayhorn.org",
+              "www.letfreedomsing.net",
+              "allevents.in",
+              "newpittsburghcourier.com"
+            ],
+            "linked_web_headings_checked": 9
+          },
+          "next_check": "2027-01-04",
+          "capture": "Repeat the query in Chrome with the same settings and record the location. Compare the exact canonical alongside primary organizers. Check URL-level clicks and impressions separately in Google Search Console."
+        },
+        {
+          "section": "neighborhoods",
+          "slug": "fineview",
+          "query": "Fineview Pittsburgh overlook steps 11 bus from Downtown",
+          "canonical_url": "https://www.thepittsburghwire.com/neighborhoods/fineview/",
+          "baseline": {
+            "checked_at": "2026-12-28",
+            "footer_location": "Zelienople, Pennsylvania",
+            "source": "Google web search directly in Chrome with personalization off. Pre-release sample. External linked h3 headings. Visible positions can change before the next crawl.",
+            "wire_article_on_first_page": false,
+            "wire_web_result_position": null,
+            "leading_relevant_sites": [
+              "moovitapp.com",
+              "www.rideprt.org",
+              "transitapp.com",
+              "www.transit.land",
+              "www.transsee.ca",
+              "www.rideprt.org",
+              "moovitapp.com",
+              "urbaneel.com",
+              "rideschedules.com"
+            ],
+            "linked_web_headings_checked": 9
+          },
+          "next_check": "2027-01-04",
+          "capture": "Repeat the query in Chrome with the same settings and record the location. Compare the exact canonical alongside primary organizers. Check URL-level clicks and impressions separately in Google Search Console."
+        }
+      ]
+    }
+  },
+  "search_submission_receipts": {
+    "date": "2026-12-28",
+    "indexnow": {
+      "http_status": 200,
+      "canonical_urls": [
+        "https://www.thepittsburghwire.com/neighborhoods/central-oakland/",
+        "https://www.thepittsburghwire.com/neighborhoods/east-hills/",
+        "https://www.thepittsburghwire.com/neighborhoods/east-liberty/",
+        "https://www.thepittsburghwire.com/neighborhoods/fineview/"
+      ],
+      "receipts": [
+        {
+          "urls": [
+            "https://www.thepittsburghwire.com/neighborhoods/central-oakland/",
+            "https://www.thepittsburghwire.com/neighborhoods/east-hills/",
+            "https://www.thepittsburghwire.com/neighborhoods/east-liberty/",
+            "https://www.thepittsburghwire.com/neighborhoods/fineview/"
+          ],
+          "submitted": "2026-12-28T06:38:36.796244+00:00",
+          "key_checked": true,
+          "http": 200,
+          "response": ""
+        }
+      ]
+    },
+    "brave": {
+      "directly_accepted_urls": [
+        "https://www.thepittsburghwire.com/neighborhoods/central-oakland/",
+        "https://www.thepittsburghwire.com/neighborhoods/east-hills/",
+        "https://www.thepittsburghwire.com/neighborhoods/east-liberty/",
+        "https://www.thepittsburghwire.com/neighborhoods/fineview/"
+      ],
+      "confirmation": "Success. Thank you for your submission.",
+      "confirmations": [
+        {
+          "url": "https://www.thepittsburghwire.com/neighborhoods/central-oakland/",
+          "confirmed_at": "2026-12-28T06:39:16.868Z",
+          "confirmation": "Success. Thank you for your submission."
+        },
+        {
+          "url": "https://www.thepittsburghwire.com/neighborhoods/east-hills/",
+          "confirmed_at": "2026-12-28T06:39:27.839Z",
+          "confirmation": "Success. Thank you for your submission."
+        },
+        {
+          "url": "https://www.thepittsburghwire.com/neighborhoods/east-liberty/",
+          "confirmed_at": "2026-12-28T06:39:38.224Z",
+          "confirmation": "Success. Thank you for your submission."
+        },
+        {
+          "url": "https://www.thepittsburghwire.com/neighborhoods/fineview/",
+          "confirmed_at": "2026-12-28T06:39:48.079Z",
+          "confirmation": "Success. Thank you for your submission."
+        }
+      ]
+    },
+    "follow_up_batches": [
+      {
+        "date": "2026-12-28",
+        "urls": [
+          "https://www.thepittsburghwire.com/neighborhoods"
+        ],
+        "indexnow_http_status": 200,
+        "brave_direct_confirmed": true,
+        "receipts": [
+          {
+            "url": "https://www.thepittsburghwire.com/neighborhoods",
+            "confirmed_at": "2026-12-28T06:39:55.702Z",
+            "confirmation": "Success. Thank you for your submission."
+          }
+        ]
+      }
+    ]
+  },
+  "direct_brave_remaining": 0,
+  "updated_navigation": {
+    "verification": [
+      {
+        "url": "https://www.thepittsburghwire.com/neighborhoods",
+        "status": 200,
+        "canonical": "https://www.thepittsburghwire.com/neighborhoods",
+        "verified": "2026-12-28T06:38:36.073195+00:00",
+        "linked": [
+          "https://www.thepittsburghwire.com/neighborhoods/central-oakland/",
+          "https://www.thepittsburghwire.com/neighborhoods/east-hills/",
+          "https://www.thepittsburghwire.com/neighborhoods/east-liberty/",
+          "https://www.thepittsburghwire.com/neighborhoods/fineview/"
+        ],
+        "links_match": true
+      }
+    ],
+    "indexnow_http": 200,
+    "brave_direct_confirmed": true,
+    "submitted": "2026-12-28T06:38:36.664234+00:00",
+    "receipt": {
+      "urls": [
+        "https://www.thepittsburghwire.com/neighborhoods"
+      ],
+      "submitted": "2026-12-28T06:38:36.664234+00:00",
+      "key_checked": true,
+      "http": 200,
+      "response": ""
+    },
+    "scope": "City neighborhood directory."
+  },
+  "google_property_review": {
+    "indexed": 4502,
+    "not_indexed": 1322,
+    "inspection": "Central Oakland inspection quota exceeded in Chrome. Recheck when available.",
+    "baseline": {
+      "date": "2026-12-28",
+      "method": "Verified URL-prefix property in Chrome. Google overview and page indexing report, then checked live examples against the site release.",
+      "indexed": 4502,
+      "not_indexed": 1322,
+      "property_overview_categories": {
+        "noindex": 586,
+        "proper_canonical": 455,
+        "not_found": 14,
+        "redirected": 10,
+        "crawled_currently_not_indexed": 159,
+        "discovered_currently_not_indexed": 98
+      },
+      "ui_last_update": "2026-12-24",
+      "last_successful_sitemap_read": "2026-12-27",
+      "discovered_from_previous_main_sitemap": 4336,
+      "discovered_from_previous_news_sitemap": 18,
+      "sitemap_status": "Success on both",
+      "prior_report": {
+        "date": "2026-11-22",
+        "indexed_display": "4.11K",
+        "discovered_currently_not_indexed": 166,
+        "crawled_currently_not_indexed": 164,
+        "not_found": 31
+      },
+      "quota": "Direct inspection reported quota exceeded shortly after local midnight. The property report is a separate, delayed view. Article eligibility does not establish indexation.",
+      "evidence": "The December 28 releases expanded seven addresses in the Google discovery sample. All 90 city URLs returned 200 and matched their canonical and sitemap entries. Nine neighborhood bodies now meet the threshold.",
+      "missing_report_live_check": [
+        {
+          "Google_reported_URL": "https://www.thepittsburghwire.com/author/patrick-kaminski",
+          "Report": "Not found (404)",
+          "Checked_local": "2026-12-28",
+          "Initial_HTTP": "308",
+          "Destination": "/authors/patrick-kaminski/",
+          "Final_HTTP": "200",
+          "Effective_address": "/authors/patrick-kaminski/",
+          "Hops": 1,
+          "Disposition": "Fixed old singular author path on December 28. Matches the published profile."
+        },
+        {
+          "Google_reported_URL": "https://www.thepittsburghwire.com/news/hazelwood-green-phase-two-mixed-use-monongahela",
+          "Report": "Not found (404)",
+          "Checked_local": "2026-12-28",
+          "Initial_HTTP": "404",
+          "Destination": "",
+          "Final_HTTP": "404",
+          "Effective_address": "/news/hazelwood-green-phase-two-mixed-use-monongahela",
+          "Hops": 0,
+          "Disposition": "No equivalent byline, article or taxonomy established. Check historical content before restoring."
+        },
+        {
+          "Google_reported_URL": "https://www.thepittsburghwire.com/news/mcandless-restaurant-week-five-specials-october-2026",
+          "Report": "Not found (404)",
+          "Checked_local": "2026-12-28",
+          "Initial_HTTP": "308",
+          "Destination": "/news/mccandless-restaurant-week-2026-specials-guide",
+          "Final_HTTP": "200",
+          "Effective_address": "/news/mccandless-restaurant-week-2026-specials-guide",
+          "Hops": 1,
+          "Disposition": "Existing permanent redirect confirmed."
+        },
+        {
+          "Google_reported_URL": "https://www.thepittsburghwire.com/news/downtown-pittsburgh-pdp-vibrancy-small-business",
+          "Report": "Not found (404)",
+          "Checked_local": "2026-12-28",
+          "Initial_HTTP": "308",
+          "Destination": "/news/pittsburgh-downtown-pdp-vibrancy-small-business",
+          "Final_HTTP": "200",
+          "Effective_address": "/news/pittsburgh-downtown-pdp-vibrancy-small-business",
+          "Hops": 1,
+          "Disposition": "Existing permanent redirect confirmed."
+        },
+        {
+          "Google_reported_URL": "https://www.thepittsburghwire.com/author/thomas-gallagher",
+          "Report": "Not found (404)",
+          "Checked_local": "2026-12-28",
+          "Initial_HTTP": "404",
+          "Destination": "",
+          "Final_HTTP": "404",
+          "Effective_address": "/author/thomas-gallagher",
+          "Hops": 0,
+          "Disposition": "No equivalent byline, article or taxonomy established. Check historical content before restoring."
+        },
+        {
+          "Google_reported_URL": "https://www.thepittsburghwire.com/news/category/development/",
+          "Report": "Not found (404)",
+          "Checked_local": "2026-12-28",
+          "Initial_HTTP": "308",
+          "Destination": "/news/development/",
+          "Final_HTTP": "200",
+          "Effective_address": "/news/development/",
+          "Hops": 1,
+          "Disposition": "Existing permanent redirect confirmed."
+        },
+        {
+          "Google_reported_URL": "https://www.thepittsburghwire.com/news/category/neighborhoods/",
+          "Report": "Not found (404)",
+          "Checked_local": "2026-12-28",
+          "Initial_HTTP": "308",
+          "Destination": "/news/neighborhoods/",
+          "Final_HTTP": "200",
+          "Effective_address": "/news/neighborhoods/",
+          "Hops": 1,
+          "Disposition": "Existing permanent redirect confirmed."
+        },
+        {
+          "Google_reported_URL": "https://www.thepittsburghwire.com/news/category/real-estate/",
+          "Report": "Not found (404)",
+          "Checked_local": "2026-12-28",
+          "Initial_HTTP": "308",
+          "Destination": "/news/real-estate/",
+          "Final_HTTP": "200",
+          "Effective_address": "/news/real-estate/",
+          "Hops": 1,
+          "Disposition": "Existing permanent redirect confirmed."
+        },
+        {
+          "Google_reported_URL": "https://www.thepittsburghwire.com/business/",
+          "Report": "Not found (404)",
+          "Checked_local": "2026-12-28",
+          "Initial_HTTP": "308",
+          "Destination": "/news/business/",
+          "Final_HTTP": "200",
+          "Effective_address": "/news/business/",
+          "Hops": 1,
+          "Disposition": "Existing permanent redirect confirmed."
+        },
+        {
+          "Google_reported_URL": "https://www.thepittsburghwire.com/tags/technology/",
+          "Report": "Not found (404)",
+          "Checked_local": "2026-12-28",
+          "Initial_HTTP": "404",
+          "Destination": "",
+          "Final_HTTP": "404",
+          "Effective_address": "/tags/technology/",
+          "Hops": 0,
+          "Disposition": "No equivalent byline, article or taxonomy established. Check historical content before restoring."
+        },
+        {
+          "Google_reported_URL": "https://www.thepittsburghwire.com/tags/startups/",
+          "Report": "Not found (404)",
+          "Checked_local": "2026-12-28",
+          "Initial_HTTP": "404",
+          "Destination": "",
+          "Final_HTTP": "404",
+          "Effective_address": "/tags/startups/",
+          "Hops": 0,
+          "Disposition": "No equivalent byline, article or taxonomy established. Check historical content before restoring."
+        },
+        {
+          "Google_reported_URL": "https://www.thepittsburghwire.com/tags/innovation/",
+          "Report": "Not found (404)",
+          "Checked_local": "2026-12-28",
+          "Initial_HTTP": "404",
+          "Destination": "",
+          "Final_HTTP": "404",
+          "Effective_address": "/tags/innovation/",
+          "Hops": 0,
+          "Disposition": "No equivalent byline, article or taxonomy established. Check historical content before restoring."
+        },
+        {
+          "Google_reported_URL": "https://www.thepittsburghwire.com/news/category/development",
+          "Report": "Not found (404)",
+          "Checked_local": "2026-12-28",
+          "Initial_HTTP": "308",
+          "Destination": "/news/development/",
+          "Final_HTTP": "200",
+          "Effective_address": "/news/development/",
+          "Hops": 1,
+          "Disposition": "Existing permanent redirect confirmed."
+        },
+        {
+          "Google_reported_URL": "https://www.thepittsburghwire.com/business",
+          "Report": "Not found (404)",
+          "Checked_local": "2026-12-28",
+          "Initial_HTTP": "308",
+          "Destination": "/news/business/",
+          "Final_HTTP": "200",
+          "Effective_address": "/news/business/",
+          "Hops": 1,
+          "Disposition": "Existing permanent redirect confirmed."
+        }
+      ]
+    }
+  },
+  "directory_review": "Confirmed all four updated labels in Chrome. The count excludes the directory."
+}
