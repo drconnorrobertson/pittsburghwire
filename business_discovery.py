@@ -73,6 +73,12 @@ def link_news(repo,articles):
         # apartment community at 611 East Waterfront Drive.
         if a['slug'] == 'homestead-waterfront-new-development-pittsburgh':
             slugs = [s for s in slugs if s != 'the-waterfront-apartments']
+        # Two older shop mentions give historical context for readers seeking
+        # current classes. Keep those contacts out of the service provider list.
+        if a['slug'] == 'pittsburgh-archery-lessons-range-three-options':
+            slugs = [s for s in slugs if s != 'cabot-archery']
+        if a['slug'] == 'pittsburgh-indoor-climbing-two-first-visit-options':
+            slugs = [s for s in slugs if s != 'rei-pittsburgh']
         if slugs:
             links=''.join(f'<li><a href="/directory/{s}/">{escape(DATA[s]["name"])}</a> — listed as {escape(DATA[s]["source_category"])} at {escape(display_location(DATA[s]))}. <a href="{escape(DATA[s]["source"],quote=True)}" rel="noopener noreferrer">Directory source</a>.</li>' for s in slugs[:5])
             dates = sorted({DATA[s]['checked'] for s in slugs[:5]})
