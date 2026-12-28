@@ -276,6 +276,27 @@ def reference(item, by_slug, city):
 
 # Keep the map and the reporting on the same canonical page.
 VISIT_GUIDES = {
+    'arlington-heights': (
+        'Arlington Heights, Pittsburgh guide to the two-bedroom waitlist',
+        'See how to choose Arlington Heights on the Pittsburgh housing form, reach the Cordell Place office and find job training and services for families.',
+        'Cordell Place apartments and resident services',
+    ),
+    'banksville': (
+        'Banksville, Pittsburgh guide to Crane Avenue and the 36 bus',
+        'Find Banksville Park winter shelter reservations, compare the city’s two park sites, check the holiday bus and see January school and transit deadlines.',
+        'Banksville Park reservations and Route 36',
+    ),
+    'bedford-dwellings': (
+        'Bedford Dwellings, Pittsburgh guide to free studio hours',
+        'Find recording sessions at 2305 Bedford, Ammon gym times and Route 83 trips. Check housing contacts, college awards and the January date for tax help.',
+        'Bedford Avenue studio and Hill District programs',
+    ),
+    'beechview': (
+        'Beechview, Pittsburgh guide to Broadway Avenue services',
+        'Compare Beechview lunch programs, Casa San José locations, school application dates, activities for children, business workshops and Red Line stops.',
+        'Broadway Avenue community services',
+    ),
+
     'allegheny-center': (
         'Allegheny Center, Pittsburgh guide to free MuseumLab visits',
         'Find free winter workshops on Children’s Way, plan a $5 climb, see the old Carnegie library and compare quiet spaces and admission next door.',
