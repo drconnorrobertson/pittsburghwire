@@ -49,7 +49,7 @@ NEWS_BEATS = {
     "resident-resources": (
         "Resident Resources", "Pittsburgh Resident Resources and Local Help",
         "Find Pittsburgh-area assistance, food distributions, volunteer opportunities, and public programs with practical steps for residents.",
-        re.compile(r"(?:^|-)(?:library-of-things|library-community-support|winter-coat-giveaway|grable-foundation-youth-grants|pittsburgh-foundation-scholarships|free-tax-prep-volunteer-reviewers|spay-neuter-program|snow-angels|winter-shelter|food-bank-distributions|toy-donations-volunteers|one-day-walk-to-remember|repair-cafe|water-bill-help|rental-assistance|property-tax-rent-rebate|allegheny-counts|paid-parental-leave|housing-opportunity-fund|emergency-solutions-grant)(?:-|$)"),
+        re.compile(r"(?:^|-)(?:library-of-things|library-community-support|winter-coat-giveaway|grable-foundation-youth-grants|pittsburgh-foundation-scholarships|pittsburgh-promise-scholarship|pittsburgh-youth-hockey-beginners|pittsburgh-hillman-academy|free-tax-prep-volunteer-reviewers|spay-neuter-program|snow-angels|winter-shelter|food-bank-distributions|toy-donations-volunteers|one-day-walk-to-remember|repair-cafe|water-bill-help|rental-assistance|property-tax-rent-rebate|allegheny-counts|paid-parental-leave|housing-opportunity-fund|emergency-solutions-grant)(?:-|$)"),
     ),
     "arts-culture": (
         "Arts and Culture", "Pittsburgh Arts and Culture News",
@@ -69,7 +69,7 @@ NEWS_BEATS = {
     "schools": (
         "Schools", "Pittsburgh Schools and Education News",
         "Follow Pittsburgh Public Schools budgets, school changes, enrollment deadlines, and district calendars.",
-        re.compile(r"(?:^|-)(?:public-schools|school-board|school-district|pittsburgh-foundation-scholarships|breakthrough-pittsburgh|i-voted-sticker-contest|courthouse-holiday-concerts)(?:-|$)"),
+        re.compile(r"(?:^|-)(?:pittsburgh-promise-scholarship|pittsburgh-hillman-academy|greater-pittsburgh-regional-first-robotics|carnegie-mellon-sams|public-schools|school-board|school-district|pittsburgh-foundation-scholarships|breakthrough-pittsburgh|i-voted-sticker-contest|courthouse-holiday-concerts)(?:-|$)"),
     ),
     "government": (
         "Local Government", "Pittsburgh and Allegheny County Government News",
