@@ -1,0 +1,859 @@
+{
+  "date": "2026-12-28",
+  "status": "published_verified",
+  "production_commit": "c9f5a6c089a1adc2741cd03f64a1f4bc7109c643",
+  "quality_check": "4,952 pages, 226,210 local links and 51,508 structured references. 4,384 sitemap URLs and zero errors. New story added to news XML, feed and the home, news, arts and business sections. Matched the six article bodies and directory cards to deployed build. Measured main visible reporting in Chrome. One new report dated December 28, five existing pages updated without changing publication dates.",
+  "entries": [
+    {
+      "section": "news",
+      "slug": "pittsburgh-center-for-creative-reuse-january-donations-2027",
+      "url": "https://www.thepittsburghwire.com/news/pittsburgh-center-for-creative-reuse-january-donations-2027",
+      "status": "published_verified",
+      "production_commit": "c9f5a6c089a1adc2741cd03f64a1f4bc7109c643",
+      "content_review": "Compared temporary holds with normal donations, pricing, one box versus appointments and Jan 9 residency decision. Checked cost and January 22 six-inch entry requirements.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/pittsburgh-center-for-creative-reuse-january-donations-2027",
+        "verified_at": "2026-12-28T13:40:25.928041+00:00",
+        "http": 200,
+        "words": 2572,
+        "body_sha256": "5ee1339001e4bb42576246af3916db8bbd3d5bb447a5ba30c428e3cba24ab311",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-28"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_paragraph_words_chrome": 2572,
+        "count_note": "Counted visible main paragraphs. Excluded headings, related links and surrounding layout.",
+        "horizontal_overflow_px": 0,
+        "broken_fragment_targets": 0,
+        "main_sitemap_occurrences": 1,
+        "news_sitemap_occurrences": 1,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission.",
+        "brave_at": "2026-12-28T13:41:14.045Z",
+        "date_modified": "2026-12-28"
+      },
+      "follow_up_check_from": "2027-01-02",
+      "follow_up": "Recheck opening, bag prices, holds, mask request and scheduler January 2. Confirm artist January 9, retire Jan 22 show entry, then verify demonstration, February 1 studio start and June 30 ending.",
+      "follow_up_sources": [
+        "https://pccr.org/",
+        "https://pccr.org/material-donations/donation-guide/",
+        "https://pccr.org/material-donations/material-donations-2/",
+        "https://pccr.org/material-donations/elsewhere-2/",
+        "https://pccr.org/shop-with-us/our-shop-2/",
+        "https://pccr.org/shop-with-us/alternative-shopping-experiences/",
+        "https://pccr.org/about-us/impact/",
+        "https://pccr.org/get-involved/volunteer-with-us/",
+        "https://pccr.org/create-learn/programs/",
+        "https://pccr.org/community/artistresidency/"
+      ],
+      "related_links": [
+        "/news/assemble-six-inch-art-show-garfield-pittsburgh-2027"
+      ],
+      "source_check": {
+        "date": "2026-12-28",
+        "summary": "Compared temporary holds with normal donations, pricing, one box versus appointments and Jan 9 residency decision. Checked cost and January 22 six-inch entry requirements."
+      }
+    },
+    {
+      "section": "neighborhoods",
+      "slug": "hazelwood",
+      "url": "https://www.thepittsburghwire.com/neighborhoods/hazelwood/",
+      "status": "updated_verified",
+      "production_commit": "c9f5a6c089a1adc2741cd03f64a1f4bc7109c643",
+      "content_review": "Used January 9 service exception, separate two Elizabeth Street addresses, mobile store payment methods and meal delivery. Compared on-site training, shifts, senior support, kitchen and room costs.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/neighborhoods/hazelwood/",
+        "verified_at": "2026-12-28T13:40:25.935881+00:00",
+        "http": 200,
+        "words": 2873,
+        "body_sha256": "474d2d24a10a8ed2b5668dc4005f907861812be261c50d0d834fff6998573a77",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-28"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_paragraph_words_chrome": 2873,
+        "count_note": "Local guide only, excluding date, jumps, maps, navigation, shared references and footer.",
+        "horizontal_overflow_px": 0,
+        "broken_fragment_targets": 0,
+        "main_sitemap_occurrences": 1,
+        "news_sitemap_occurrences": 0,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission.",
+        "brave_at": "2026-12-28T13:41:24.053Z",
+        "date_modified": "2026-12-28"
+      },
+      "follow_up_check_from": "2027-01-02",
+      "follow_up": "Confirm next Saturday at Spartan with January 9 organizer calendar. Jan 4 delivery and cooking training, Jan 8 pantry, Jan 10 remove past pickup, Jan 12 meeting, Feb and March 6 distributions.",
+      "follow_up_sources": [
+        "https://fishes-and-loaves-hazelwood.org/",
+        "https://spartancenter.org/events-information/",
+        "https://fishes-and-loaves-hazelwood.org/our-programs",
+        "https://www.pittsburghymca.org/hazelwood-y",
+        "https://fishes-and-loaves-hazelwood.org/about-us",
+        "https://pittsburghfoodbank.org/what-we-do/individuals-families/senior-boxes/",
+        "https://www.hazelwoodinitiative.org/events",
+        "https://pittsburghfoodbank.org/find-food/faqs/",
+        "https://fishes-and-loaves-hazelwood.org/volunteer",
+        "https://www.ckpgh.org/upcomingevents",
+        "https://www.ckpgh.org/workforce-development",
+        "https://www.ckpgh.org/contact",
+        "https://www.ckpgh.org/enroll",
+        "https://spartancenter.org/collaborate/rent-our-commercial-kitchen/",
+        "https://spartancenter.org/collaborate/rent-a-space/",
+        "https://www.hazelwoodinitiative.org/",
+        "https://www.hazelwoodinitiative.org/homepage-community-newspaper"
+      ],
+      "related_links": [
+        "/news/community-kitchen-pittsburgh-hazelwood-cooking-essentials-winter-2027"
+      ],
+      "source_check": {
+        "date": "2026-12-28",
+        "summary": "Used January 9 service exception, separate two Elizabeth Street addresses, mobile store payment methods and meal delivery. Compared on-site training, shifts, senior support, kitchen and room costs."
+      },
+      "previous_version": "Existing editorial page. Persistent URL and actual reporting update date."
+    },
+    {
+      "section": "neighborhoods",
+      "slug": "homewood-north",
+      "url": "https://www.thepittsburghwire.com/neighborhoods/homewood-north/",
+      "status": "updated_verified",
+      "production_commit": "c9f5a6c089a1adc2741cd03f64a1f4bc7109c643",
+      "content_review": "Checked five career choices, application year, pathway grades, magnet and elective overlap. Explained conflicting health offerings and the conditional college credits.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/neighborhoods/homewood-north/",
+        "verified_at": "2026-12-28T13:40:25.942705+00:00",
+        "http": 200,
+        "words": 2622,
+        "body_sha256": "87cee457138dadf3a753f79fe689a9a43629da0c7c8bb98911d6a035456c4dc8",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-28"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_paragraph_words_chrome": 2622,
+        "count_note": "Local guide only, excluding date, jumps, maps, navigation, shared references and footer.",
+        "horizontal_overflow_px": 0,
+        "broken_fragment_targets": 0,
+        "main_sitemap_occurrences": 1,
+        "news_sitemap_occurrences": 0,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission.",
+        "brave_at": "2026-12-28T13:41:33.552Z",
+        "date_modified": "2026-12-28"
+      },
+      "follow_up_check_from": "2027-01-04",
+      "follow_up": "Check 2027–28 form and competing health listings Jan 4, before magnet cutoff Jan 8, Jan 15 and 21 CTE term changes.",
+      "follow_up_sources": [
+        "https://www.pghschools.org/academics/career-and-technical-education-cte/apply-to-cte",
+        "https://www.pghschools.org/schools/6-12/westinghouse",
+        "https://www.pittsburghpa.gov/Business-Development/City-Planning/Master-Neighborhood-Plans/Homewood-Community-Plan",
+        "https://www.ourschoolspittsburgh.org/jsiwestinghouse",
+        "https://www.pghschools.org/academics/career-and-technical-education-cte/cte-home",
+        "https://www.pghschools.org/academics/career-and-technical-education-cte/cte-faqs",
+        "https://www.pghschools.org/about/future-ready-dashboard/faq",
+        "https://www.pghschools.org/academics/career-and-technical-education-cte/cte-programs/business-administration-sports-entertainment",
+        "https://www.pghschools.org/academics/career-and-technical-education-cte/cte-programs/carpentry",
+        "https://www.pghschools.org/academics/career-and-technical-education-cte/cte-programs/culinary-arts",
+        "https://www.pghschools.org/academics/career-and-technical-education-cte/cte-programs/cosmetology",
+        "https://www.pghschools.org/academics/career-and-technical-education-cte/cte-programs/emergency-response-technology",
+        "https://www.pghschools.org/academics/career-and-technical-education-cte/cte-programs/health-careers-technology",
+        "https://www.pghschools.org/about/enrollment/magnet-schools-homepage",
+        "https://ccac.edu/admissions/transfer-from-secondary-ctc.php",
+        "https://www.jsi.pitt.edu/program-overview",
+        "https://www.cec.pitt.edu/homewood/programs/justice-scholars-institute",
+        "https://www.pghschools.org/academics/career-and-technical-education-cte/cte-contacts",
+        "https://resources.finalsite.net/images/v1784221690/pghschoolsorg/rgkcjoroklzdfk98ojeq/PPS-2026-27-Calendar-11x17.pdf"
+      ],
+      "related_links": [
+        "/news/pittsburgh-public-schools-winter-break-2026-2027",
+        "/news/pittsburgh-public-schools-future-ready-faison-november-30",
+        "/news/pittsburgh-public-schools-magnet-lottery-january-8-2027"
+      ],
+      "source_check": {
+        "date": "2026-12-28",
+        "summary": "Checked five career choices, application year, pathway grades, magnet and elective overlap. Explained conflicting health offerings and the conditional college credits."
+      },
+      "previous_version": "Existing editorial page. Persistent URL and actual reporting update date."
+    },
+    {
+      "section": "neighborhoods",
+      "slug": "homewood-south",
+      "url": "https://www.thepittsburghwire.com/neighborhoods/homewood-south/",
+      "status": "updated_verified",
+      "production_commit": "c9f5a6c089a1adc2741cd03f64a1f4bc7109c643",
+      "content_review": "Confirmed concert and art hours Feb 9 with PSO and enrollment pages. Distinguished program age limits and nearby music and archives sites.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/neighborhoods/homewood-south/",
+        "verified_at": "2026-12-28T13:40:25.948463+00:00",
+        "http": 200,
+        "words": 2551,
+        "body_sha256": "1582c777a4a91437eeafaf96b4df76f370aa5a78084e613db52fb0bd7f8379a5",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-28"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_paragraph_words_chrome": 2551,
+        "count_note": "Local guide only, excluding date, jumps, maps, navigation, shared references and footer.",
+        "horizontal_overflow_px": 0,
+        "broken_fragment_targets": 0,
+        "main_sitemap_occurrences": 1,
+        "news_sitemap_occurrences": 0,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission.",
+        "brave_at": "2026-12-28T13:41:43.890Z",
+        "date_modified": "2026-12-28"
+      },
+      "follow_up_check_from": "2027-01-04",
+      "follow_up": "Check art class enrollment and hours Jan 4–5, Feb 8–10 concert and March 31 exhibit.",
+      "follow_up_sources": [
+        "https://www.pittsburghpa.gov/files/assets/city/v/1/dcp/documents/8613_homewood_plan_final_draft.pdf",
+        "https://aclalibraries.org/clp-homewood/",
+        "https://geocoding.geo.census.gov/geocoder/",
+        "https://data.wprdc.org/dataset/neighborhoods2",
+        "https://carnegielibrary.libcal.com/hours/",
+        "https://projectart.org/pittsburgh/",
+        "https://afterschoolhq.com/ProjectArtPittsburgh/activity/projectartpittsburgh22",
+        "https://afterschoolhq.com/ProjectArtPittsburgh/activity/projectartpittsburgh23",
+        "https://afterschoolhq.com/ProjectArtPittsburgh/activity/projectartpittsburgh21",
+        "https://pittsburghsymphony.org/production/111313/pso-in-the-libraries-clp-homewood",
+        "https://pittsburghsymphony.org/production/111313/performance/111314/seat_selection",
+        "https://afroamericanmusic.org/about/",
+        "https://afroamericanmusic.org/contact",
+        "https://afroamericanmusic.org/programs/music-lessons",
+        "https://afroamericanmusic.org/programs/jazz-lab",
+        "https://afroamericanmusic.org/programs/boys-choir",
+        "https://afroamericanmusic.org/events",
+        "https://www.cec.pitt.edu/homewood/programs/preserving-family-treasures",
+        "https://www.cec.pitt.edu/homewood/programs/exploring-homewood-through-historic-pittsburgh",
+        "https://www.cec.pitt.edu/homewood/calendar",
+        "https://www.cec.pitt.edu/homewood/about",
+        "https://www.cec.pitt.edu/CECUseRequirements",
+        "https://rideprt.org/Services/view-all-schedules/"
+      ],
+      "related_links": [
+        "/news/pittsburgh-symphony-library-concerts-2027-hill-district",
+        "/news/homewood-entrepreneur-fridays-free-small-business-consulting"
+      ],
+      "source_check": {
+        "date": "2026-12-28",
+        "summary": "Confirmed concert and art hours Feb 9 with PSO and enrollment pages. Distinguished program age limits and nearby music and archives sites."
+      },
+      "previous_version": "Existing editorial page. Persistent URL and actual reporting update date."
+    },
+    {
+      "section": "neighborhoods",
+      "slug": "homewood-west",
+      "url": "https://www.thepittsburghwire.com/neighborhoods/homewood-west/",
+      "status": "updated_verified",
+      "production_commit": "c9f5a6c089a1adc2741cd03f64a1f4bc7109c643",
+      "content_review": "Verified the city boundary, recalculated meal pricing, checked January fellowship rules, nine sessions, service credit and storefront questions.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/neighborhoods/homewood-west/",
+        "verified_at": "2026-12-28T13:40:25.953915+00:00",
+        "http": 200,
+        "words": 2685,
+        "body_sha256": "2b2ac925dab20193c3bb2e6eb73b7ff390c82eef93c89f61b357e92c64357338",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-28"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_paragraph_words_chrome": 2685,
+        "count_note": "Local guide only, excluding date, jumps, maps, navigation, shared references and footer.",
+        "horizontal_overflow_px": 0,
+        "broken_fragment_targets": 0,
+        "main_sitemap_occurrences": 1,
+        "news_sitemap_occurrences": 0,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission.",
+        "brave_at": "2026-12-28T13:41:55.468Z",
+        "date_modified": "2026-12-28"
+      },
+      "follow_up_check_from": "2026-12-31",
+      "follow_up": "Recheck holiday pickup and quotes Dec 31, Jan 4, Jan 15 and 25, Feb 5, Mar 20, Oct 16 2027, Jan 15 and June 2028.",
+      "follow_up_sources": [
+        "https://showcasebbq.net/",
+        "https://services1.arcgis.com/YZCmUqbcsUpOKfj7/ArcGIS/rest/services/PGHWebAddresses/FeatureServer/0",
+        "https://services1.arcgis.com/YZCmUqbcsUpOKfj7/arcgis/rest/services/PGHWebNeighborhoods/FeatureServer/0",
+        "https://www.ura.org/proposals/710-north-homewood-avenue-request-for-proposals",
+        "https://www.pittsburghpa.gov/Business-Development/City-Planning/Master-Neighborhood-Plans/Homewood-Community-Plan",
+        "https://showcasebbq.net/menu.html",
+        "https://www.bridgewaycapital.org/catalyst-x-fellowship/",
+        "https://www.surveymonkey.com/r/catalystx",
+        "https://www.7800susquehanna.org/enterprise-center/",
+        "https://www.7800susquehanna.org/space/",
+        "https://engage.pittsburghpa.gov/homewood-community-plan/homewoodimplementation",
+        "https://www.pittsburghpa.gov/Business-Development/Permits-Licenses-and-Inspections/References-Resources-and-Forms/Online-Occupancy-Search",
+        "https://pittsburghpa.maps.arcgis.com/apps/instant/basic/index.html?appid=1fd0e7b1add245558f236db7ad1290dd",
+        "https://www.pittsburghpa.gov/Business-Development/Small-Business-Resources/OneStopPGH-Tips-for-Small-Businesses",
+        "https://www.pittsburghpa.gov/Business-Development/Permits-Licenses-and-Inspections/OneStopPGH-Permit-Center",
+        "https://www.ura.org/pages/facade-program"
+      ],
+      "related_links": [
+        "/news/homewood-entrepreneur-fridays-free-small-business-consulting",
+        "/news/chatham-small-business-pitch-competition-pittsburgh-2027"
+      ],
+      "source_check": {
+        "date": "2026-12-28",
+        "summary": "Verified the city boundary, recalculated meal pricing, checked January fellowship rules, nine sessions, service credit and storefront questions."
+      },
+      "previous_version": "Existing editorial page. Persistent URL and actual reporting update date."
+    },
+    {
+      "section": "news",
+      "slug": "community-kitchen-pittsburgh-hazelwood-cooking-essentials-winter-2027",
+      "url": "https://www.thepittsburghwire.com/news/community-kitchen-pittsburgh-hazelwood-cooking-essentials-winter-2027",
+      "status": "updated_verified",
+      "production_commit": "c9f5a6c089a1adc2741cd03f64a1f4bc7109c643",
+      "content_review": "Connected culinary training to the two meal service addresses with direct jump to morning packing shifts. Preserved first publication date.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/community-kitchen-pittsburgh-hazelwood-cooking-essentials-winter-2027",
+        "verified_at": "2026-12-28T13:40:25.958945+00:00",
+        "http": 200,
+        "words": 2656,
+        "body_sha256": "41c950d8de44133445b5b4be3e2ad1b72c6bc187a6422e1931691da3a60c5622",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-28"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_paragraph_words_chrome": 2656,
+        "count_note": "Counted visible main paragraphs. Excluded headings, related links and surrounding layout.",
+        "horizontal_overflow_px": 0,
+        "broken_fragment_targets": 0,
+        "main_sitemap_occurrences": 1,
+        "news_sitemap_occurrences": 1,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission.",
+        "brave_at": "2026-12-28T13:42:03.539Z",
+        "date_modified": "2026-12-28"
+      },
+      "follow_up_check_from": "2027-01-04",
+      "follow_up": "Check January availability, classes, pricing Jan 4, 11, 18, 25 and February 1, 8, 13–15 and 22. Verify link to Spartan volunteering.",
+      "follow_up_sources": [
+        "https://www.eventbrite.com/e/ckp-presents-cooking-essentials-tickets-2006524640213",
+        "https://www.ckpgh.org/upcomingevents/knife-sharpening-skills",
+        "https://www.ckpgh.org/upcomingevents/whole-chicken-breakdown-with-take-home",
+        "https://www.ckpgh.org/upcomingevents/valentines-day-steak-cookery-class",
+        "https://www.ckpgh.org/upcomingevents",
+        "https://www.eventbrite.com/e/valentines-day-dinner-tickets-2007163965452",
+        "https://www.ckpgh.org/upcomingevents/sausage-making-with-take-home-items",
+        "https://www.ckpgh.org/contact",
+        "https://www.ckpgh.org/upcomingevents/servsafe-manager-certification-options",
+        "https://www.eventbrite.com/e/servsafe-manager-certification-options-tickets-1993919137816",
+        "https://www.ckpgh.org/contract-food-services-programs",
+        "https://www.ckpgh.org/workforce-development",
+        "https://www.ckpgh.org/enroll",
+        "https://www.ckpgh.org/department-of-labor-apprenticeship-program",
+        "https://www.ccac.edu/academics/registration/transfer-credit-and-prior-learning.php"
+      ],
+      "related_links": [
+        "/news/pittsburgh-cooking-classes-three-options-compare",
+        "/news/pittsburgh-free-ged-classes-enrollment-guide",
+        "/neighborhoods/hazelwood/#hz-shift"
+      ],
+      "source_check": {
+        "date": "2026-12-28",
+        "summary": "Connected culinary training to the two meal service addresses with direct jump to morning packing shifts. Preserved first publication date."
+      },
+      "previous_version": "Existing editorial page. Persistent URL and actual reporting update date."
+    }
+  ],
+  "preflight": {
+    "repeatable_search_benchmarks": {
+      "entries": [
+        {
+          "section": "news",
+          "slug": "pittsburgh-center-for-creative-reuse-january-donations-2027",
+          "query": "Pittsburgh Center for Creative Reuse January 2027 donation boxes holds appointments",
+          "canonical_url": "https://www.thepittsburghwire.com/news/pittsburgh-center-for-creative-reuse-january-donations-2027",
+          "baseline": {
+            "checked_at": "2026-12-28",
+            "footer_location": "Zelienople, Pennsylvania",
+            "source": "Google web search directly in Chrome with personalization off after publication. Linked headings on the results page, including existing Wire pages.",
+            "wire_article_on_first_page": false,
+            "wire_web_result_position": null,
+            "leading_relevant_sites": [
+              "pccr.org",
+              "pccr.org",
+              "pccr.org",
+              "pccr.org",
+              "pccr.org",
+              "www.instagram.com",
+              "www.facebook.com",
+              "pccr.org",
+              "www.facebook.com"
+            ],
+            "linked_web_headings_checked": 9
+          },
+          "next_check": "2027-01-04",
+          "capture": "Repeat the query under matching conditions. Record organizer and competitor sites separately."
+        },
+        {
+          "section": "neighborhoods",
+          "slug": "hazelwood",
+          "query": "Hazelwood Pittsburgh free groceries Saturday January 9 2027 Spartan Center registration",
+          "canonical_url": "https://www.thepittsburghwire.com/neighborhoods/hazelwood/",
+          "baseline": {
+            "checked_at": "2026-12-28",
+            "footer_location": "Zelienople, Pennsylvania",
+            "source": "Google web search directly in Chrome with personalization off after publication. Linked headings on the results page, including existing Wire pages.",
+            "wire_article_on_first_page": false,
+            "wire_web_result_position": null,
+            "leading_relevant_sites": [
+              "fishes-and-loaves-hazelwood.org",
+              "events.travismanion.org",
+              "findfoodpantry.org",
+              "pittsburghfoodbank.org",
+              "spartancenter.org",
+              "www.facebook.com",
+              "www.eventbrite.com",
+              "www.travismanion.org",
+              "www.travismanion.org"
+            ],
+            "linked_web_headings_checked": 9
+          },
+          "next_check": "2027-01-04",
+          "capture": "Repeat the query under matching conditions. Record organizer and competitor sites separately."
+        },
+        {
+          "section": "neighborhoods",
+          "slug": "homewood-north",
+          "query": "Homewood North Pittsburgh Westinghouse CTE choices 2027 health careers application",
+          "canonical_url": "https://www.thepittsburghwire.com/neighborhoods/homewood-north/",
+          "baseline": {
+            "checked_at": "2026-12-28",
+            "footer_location": "Zelienople, Pennsylvania",
+            "source": "Google web search directly in Chrome with personalization off after publication. Linked headings on the results page, including existing Wire pages.",
+            "wire_article_on_first_page": false,
+            "wire_web_result_position": null,
+            "leading_relevant_sites": [
+              "www.pghschools.org",
+              "www.pghschools.org",
+              "www.pghschools.org",
+              "www.westinghousehs.org",
+              "www.indeed.com",
+              "www.facebook.com",
+              "www.pghschools.org",
+              "resources.finalsite.net",
+              "careers.westinghousenuclear.com"
+            ],
+            "linked_web_headings_checked": 9
+          },
+          "next_check": "2027-01-04",
+          "capture": "Repeat the query under matching conditions. Record organizer and competitor sites separately."
+        },
+        {
+          "section": "neighborhoods",
+          "slug": "homewood-south",
+          "query": "Homewood South library Pittsburgh February 9 2027 chamber music teen art class",
+          "canonical_url": "https://www.thepittsburghwire.com/neighborhoods/homewood-south/",
+          "baseline": {
+            "checked_at": "2026-12-28",
+            "footer_location": "Zelienople, Pennsylvania",
+            "source": "Google web search directly in Chrome with personalization off after publication. Linked headings on the results page, including existing Wire pages.",
+            "wire_article_on_first_page": false,
+            "wire_web_result_position": null,
+            "leading_relevant_sites": [
+              "carnegielibrary.org",
+              "culturaldistrict.org",
+              "trustarts.org",
+              "carnegielibrary.org",
+              "pittsburghfoundation.org",
+              "baselocal.com",
+              "www.duq.edu",
+              "www.pittsburghpa.gov",
+              "bloomfield-garfield.org"
+            ],
+            "linked_web_headings_checked": 9
+          },
+          "next_check": "2027-01-04",
+          "capture": "Repeat the query under matching conditions. Record organizer and competitor sites separately."
+        },
+        {
+          "section": "neighborhoods",
+          "slug": "homewood-west",
+          "query": "Homewood West Pittsburgh January 2027 Catalyst X Fellowship deadline storefronts",
+          "canonical_url": "https://www.thepittsburghwire.com/neighborhoods/homewood-west/",
+          "baseline": {
+            "checked_at": "2026-12-28",
+            "footer_location": "Zelienople, Pennsylvania",
+            "source": "Google web search directly in Chrome with personalization off after publication. Linked headings on the results page, including existing Wire pages.",
+            "wire_article_on_first_page": false,
+            "wire_web_result_position": null,
+            "leading_relevant_sites": [
+              "www.linkedin.com",
+              "kinfolklit.com",
+              "www.pittsburghpa.gov",
+              "www.congress.gov",
+              "meetings.informs.org",
+              "www.scribd.com",
+              "site1.midtcweb.com",
+              "www.uab.edu",
+              "issuu.com"
+            ],
+            "linked_web_headings_checked": 9
+          },
+          "next_check": "2027-01-04",
+          "capture": "Repeat the query under matching conditions. Record organizer and competitor sites separately."
+        },
+        {
+          "section": "news",
+          "slug": "community-kitchen-pittsburgh-hazelwood-cooking-essentials-winter-2027",
+          "query": "Community Kitchen Pittsburgh January training Hazelwood volunteer packing shifts",
+          "canonical_url": "https://www.thepittsburghwire.com/news/community-kitchen-pittsburgh-hazelwood-cooking-essentials-winter-2027",
+          "baseline": {
+            "checked_at": "2026-12-28",
+            "footer_location": "Zelienople, Pennsylvania",
+            "source": "Google web search directly in Chrome with personalization off after publication. Linked headings on the results page, including existing Wire pages.",
+            "wire_article_on_first_page": false,
+            "wire_web_result_position": null,
+            "leading_relevant_sites": [
+              "www.ckpgh.org",
+              "www.ckpgh.org",
+              "www.ckpgh.org",
+              "www.facebook.com",
+              "www.ckpgh.org",
+              "fishes-and-loaves-hazelwood.org",
+              "www.facebook.com",
+              "www.instagram.com",
+              "www.ckpgh.org"
+            ],
+            "linked_web_headings_checked": 9
+          },
+          "next_check": "2027-01-04",
+          "capture": "Repeat the query under matching conditions. Record organizer and competitor sites separately."
+        }
+      ]
+    }
+  },
+  "search_submission_receipts": {
+    "date": "2026-12-28",
+    "indexnow": {
+      "http_status": 200,
+      "canonical_urls": [
+        "https://www.thepittsburghwire.com/news/pittsburgh-center-for-creative-reuse-january-donations-2027",
+        "https://www.thepittsburghwire.com/neighborhoods/hazelwood/",
+        "https://www.thepittsburghwire.com/neighborhoods/homewood-north/",
+        "https://www.thepittsburghwire.com/neighborhoods/homewood-south/",
+        "https://www.thepittsburghwire.com/neighborhoods/homewood-west/",
+        "https://www.thepittsburghwire.com/news/community-kitchen-pittsburgh-hazelwood-cooking-essentials-winter-2027"
+      ],
+      "receipts": [
+        {
+          "urls": [
+            "https://www.thepittsburghwire.com/news/pittsburgh-center-for-creative-reuse-january-donations-2027",
+            "https://www.thepittsburghwire.com/neighborhoods/hazelwood/",
+            "https://www.thepittsburghwire.com/neighborhoods/homewood-north/",
+            "https://www.thepittsburghwire.com/neighborhoods/homewood-south/",
+            "https://www.thepittsburghwire.com/neighborhoods/homewood-west/",
+            "https://www.thepittsburghwire.com/news/community-kitchen-pittsburgh-hazelwood-cooking-essentials-winter-2027"
+          ],
+          "submitted": "2026-12-28T13:40:26.412529+00:00",
+          "key_checked": true,
+          "http": 200,
+          "response": ""
+        }
+      ]
+    },
+    "brave": {
+      "directly_accepted_urls": [
+        "https://www.thepittsburghwire.com/news/pittsburgh-center-for-creative-reuse-january-donations-2027",
+        "https://www.thepittsburghwire.com/neighborhoods/hazelwood/",
+        "https://www.thepittsburghwire.com/neighborhoods/homewood-north/",
+        "https://www.thepittsburghwire.com/neighborhoods/homewood-south/",
+        "https://www.thepittsburghwire.com/neighborhoods/homewood-west/",
+        "https://www.thepittsburghwire.com/news/community-kitchen-pittsburgh-hazelwood-cooking-essentials-winter-2027"
+      ],
+      "confirmation": "Success. Thank you for your submission.",
+      "confirmations": [
+        {
+          "url": "https://www.thepittsburghwire.com/news/pittsburgh-center-for-creative-reuse-january-donations-2027",
+          "confirmed_at": "2026-12-28T13:41:14.045Z",
+          "confirmation": "Success. Thank you for your submission."
+        },
+        {
+          "url": "https://www.thepittsburghwire.com/neighborhoods/hazelwood/",
+          "confirmed_at": "2026-12-28T13:41:24.053Z",
+          "confirmation": "Success. Thank you for your submission."
+        },
+        {
+          "url": "https://www.thepittsburghwire.com/neighborhoods/homewood-north/",
+          "confirmed_at": "2026-12-28T13:41:33.552Z",
+          "confirmation": "Success. Thank you for your submission."
+        },
+        {
+          "url": "https://www.thepittsburghwire.com/neighborhoods/homewood-south/",
+          "confirmed_at": "2026-12-28T13:41:43.890Z",
+          "confirmation": "Success. Thank you for your submission."
+        },
+        {
+          "url": "https://www.thepittsburghwire.com/neighborhoods/homewood-west/",
+          "confirmed_at": "2026-12-28T13:41:55.468Z",
+          "confirmation": "Success. Thank you for your submission."
+        },
+        {
+          "url": "https://www.thepittsburghwire.com/news/community-kitchen-pittsburgh-hazelwood-cooking-essentials-winter-2027",
+          "confirmed_at": "2026-12-28T13:42:03.539Z",
+          "confirmation": "Success. Thank you for your submission."
+        }
+      ]
+    },
+    "follow_up_batches": [
+      {
+        "date": "2026-12-28",
+        "urls": [
+          "https://www.thepittsburghwire.com/",
+          "https://www.thepittsburghwire.com/neighborhoods",
+          "https://www.thepittsburghwire.com/news/",
+          "https://www.thepittsburghwire.com/news/arts-culture/",
+          "https://www.thepittsburghwire.com/news/business/"
+        ],
+        "indexnow_http_status": 200,
+        "brave_direct_confirmed": true,
+        "receipts": [
+          {
+            "url": "https://www.thepittsburghwire.com/",
+            "confirmed_at": "2026-12-28T13:42:16.208Z",
+            "confirmation": "Success. Thank you for your submission."
+          },
+          {
+            "url": "https://www.thepittsburghwire.com/neighborhoods",
+            "confirmed_at": "2026-12-28T13:42:23.685Z",
+            "confirmation": "Success. Thank you for your submission."
+          },
+          {
+            "url": "https://www.thepittsburghwire.com/news/",
+            "confirmed_at": "2026-12-28T13:42:34.317Z",
+            "confirmation": "Success. Thank you for your submission."
+          },
+          {
+            "url": "https://www.thepittsburghwire.com/news/arts-culture/",
+            "confirmed_at": "2026-12-28T13:42:44.722Z",
+            "confirmation": "Success. Thank you for your submission."
+          },
+          {
+            "url": "https://www.thepittsburghwire.com/news/business/",
+            "confirmed_at": "2026-12-28T13:42:55.682Z",
+            "confirmation": "Success. Thank you for your submission."
+          }
+        ]
+      }
+    ]
+  },
+  "direct_brave_remaining": 0,
+  "updated_navigation": {
+    "verification": [
+      {
+        "url": "https://www.thepittsburghwire.com/",
+        "status": 200,
+        "canonical": "https://www.thepittsburghwire.com/",
+        "verified": "2026-12-28T13:40:25.560818+00:00",
+        "linked": [
+          "https://www.thepittsburghwire.com/news/business/",
+          "https://www.thepittsburghwire.com/news/real-estate/",
+          "https://www.thepittsburghwire.com/news/development/",
+          "https://www.thepittsburghwire.com/news/people/",
+          "https://www.thepittsburghwire.com/news/pittsburgh-zoo-kamin-gift-orangutans-2026",
+          "https://www.thepittsburghwire.com/news/pittsburgh-per-scholas-free-tech-training-january-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-opera-partenope-capa-tickets-january-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-home-child-care-course-trying-together-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-glass-center-scholarships-january-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-foundation-fall-grants-food-access-arts-december-2026",
+          "https://www.thepittsburghwire.com/news/pittsburgh-first-time-homebuyer-down-payment-assistance",
+          "https://www.thepittsburghwire.com/news/station-square-pittsburgh-redevelopment-tif-plan-december-2026",
+          "https://www.thepittsburghwire.com/news/mellon-square-smithfield-street-restaurant-grant-pittsburgh",
+          "https://www.thepittsburghwire.com/news/westmoreland-museum-mlk-day-open-house-january-2027",
+          "https://www.thepittsburghwire.com/news/community-kitchen-pittsburgh-hazelwood-cooking-essentials-winter-2027",
+          "https://www.thepittsburghwire.com/news/carnegie-museum-free-science-seminars-pittsburgh-2027",
+          "https://www.thepittsburghwire.com/news/assemble-six-inch-art-show-garfield-pittsburgh-2027",
+          "https://www.thepittsburghwire.com/news/three-rivers-arts-festival-juried-visual-art-exhibition-2027",
+          "https://www.thepittsburghwire.com/news/story-club-pittsburgh-free-story-slam-city-of-asylum-january-2027",
+          "https://www.thepittsburghwire.com/news/silver-eye-sistermoon-siri-kaur-pittsburgh-january-2027",
+          "https://www.thepittsburghwire.com/news/sewickley-public-library-winter-reading-2027",
+          "https://www.thepittsburghwire.com/news/schenley-ice-rink-mascot-skate-family-prices-pittsburgh-2027",
+          "https://www.thepittsburghwire.com/news/positive-news-pittsburgh",
+          "https://www.thepittsburghwire.com/news/pittsburgh-youth-hockey-beginners-winter-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-symphony-library-concerts-2027-hill-district",
+          "https://www.thepittsburghwire.com/news/pittsburgh-stacks-library-music-2026-albums",
+          "https://www.thepittsburghwire.com/news/pittsburgh-restaurant-week-winter-2027-menus-prices-january",
+          "https://www.thepittsburghwire.com/news/pittsburgh-prt-sunday-bus-routes-weekend-schedule",
+          "https://www.thepittsburghwire.com/news/pittsburgh-promise-scholarship-2027-2028-guide",
+          "https://www.thepittsburghwire.com/news/pittsburgh-mlk-day-of-service-volunteer-january-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-library-biblio-plus-comics-plus-hoopla-january-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-hillman-academy-high-school-internship-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-good-news-neighborhoods-december-2026",
+          "https://www.thepittsburghwire.com/news/pittsburgh-glass-center-free-community-day-january-18-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-free-winter-bird-walks-january-2027",
+          "https://www.thepittsburghwire.com/news/national-aviary-duck-days-pittsburgh-january-2027",
+          "https://www.thepittsburghwire.com/news/max-piekarski-north-hills-basketball-ai",
+          "https://www.thepittsburghwire.com/news/heinz-history-center-third-thursdays-hours-rad-pass-pittsburgh-2027",
+          "https://www.thepittsburghwire.com/news/greater-pittsburgh-regional-first-robotics-2027",
+          "https://www.thepittsburghwire.com/news/gibsonia-holiday-train-show-pittsburgh-locomotion-weekend-january-2027",
+          "https://www.thepittsburghwire.com/news/frick-winterfest-pittsburgh-january-16-2027",
+          "https://www.thepittsburghwire.com/news/free-pittsburgh-teen-museum-events-wintertide-kamin-2027",
+          "https://www.thepittsburghwire.com/news/envisioning-a-just-pittsburgh-home-art-showcase-2027",
+          "https://www.thepittsburghwire.com/news/transit/",
+          "https://www.thepittsburghwire.com/news/neighborhoods/",
+          "https://www.thepittsburghwire.com/news/arts-culture/",
+          "https://www.thepittsburghwire.com/news/parks/",
+          "https://www.thepittsburghwire.com/news/resident-resources/"
+        ],
+        "links_match": true
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/neighborhoods",
+        "status": 200,
+        "canonical": "https://www.thepittsburghwire.com/neighborhoods",
+        "verified": "2026-12-28T13:40:25.467032+00:00",
+        "linked": [
+          "https://www.thepittsburghwire.com/neighborhoods/hazelwood/",
+          "https://www.thepittsburghwire.com/neighborhoods/homewood-north/",
+          "https://www.thepittsburghwire.com/neighborhoods/homewood-south/",
+          "https://www.thepittsburghwire.com/neighborhoods/homewood-west/"
+        ],
+        "links_match": true
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/news/",
+        "status": 200,
+        "canonical": "https://www.thepittsburghwire.com/news/",
+        "verified": "2026-12-28T13:40:25.511890+00:00",
+        "linked": [
+          "https://www.thepittsburghwire.com/news/pittsburgh-center-for-creative-reuse-january-donations-2027",
+          "https://www.thepittsburghwire.com/news/community-kitchen-pittsburgh-hazelwood-cooking-essentials-winter-2027"
+        ],
+        "links_match": true
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/news/arts-culture/",
+        "status": 200,
+        "canonical": "https://www.thepittsburghwire.com/news/arts-culture/",
+        "verified": "2026-12-28T13:40:25.435793+00:00",
+        "linked": [
+          "https://www.thepittsburghwire.com/news/pittsburgh-center-for-creative-reuse-january-donations-2027"
+        ],
+        "links_match": true
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/news/business/",
+        "status": 200,
+        "canonical": "https://www.thepittsburghwire.com/news/business/",
+        "verified": "2026-12-28T13:40:25.455173+00:00",
+        "linked": [
+          "https://www.thepittsburghwire.com/news/pittsburgh-center-for-creative-reuse-january-donations-2027"
+        ],
+        "links_match": true
+      }
+    ],
+    "indexnow_http": 200,
+    "brave_direct_confirmed": true,
+    "submitted": "2026-12-28T13:40:26.454421+00:00",
+    "receipt": {
+      "urls": [
+        "https://www.thepittsburghwire.com/",
+        "https://www.thepittsburghwire.com/neighborhoods",
+        "https://www.thepittsburghwire.com/news/",
+        "https://www.thepittsburghwire.com/news/arts-culture/",
+        "https://www.thepittsburghwire.com/news/business/"
+      ],
+      "submitted": "2026-12-28T13:40:26.454421+00:00",
+      "key_checked": true,
+      "http": 200,
+      "response": ""
+    },
+    "scope": "Home, neighborhoods, news, arts and business section indexes."
+  },
+  "google_property_comparison": {
+    "property": "https://www.thepittsburghwire.com/",
+    "method": "Google Search Console, Search results, Web. Chrome 28 days selected with the chart dated November 29 through December 26, then Compare last 28 days to previous period. Search Console rendered the date label incorrectly in comparison view. Prior dates calculated from immediately preceding 28 days. Exact counts read from metric labels. Page filters use URL containing the stated path. Web results can change as Google finishes processing the last dates.",
+    "checked_at": "2026-12-28",
+    "rows": [
+      {
+        "Group": "Whole site",
+        "Current": "2026-11-29 to 2026-12-26",
+        "Previous": "2026-11-01 to 2026-11-28",
+        "Current_clicks": 2749,
+        "Previous_clicks": 2742,
+        "Click_change": 7,
+        "Current_impressions": 499005,
+        "Previous_impressions": 449354,
+        "Impression_change": 49651,
+        "Current_CTR_percent": 0.6,
+        "Previous_CTR_percent": 0.6,
+        "Current_average_position": 10.1,
+        "Previous_average_position": 10.2
+      },
+      {
+        "Group": "/news/",
+        "Current": "2026-11-29 to 2026-12-26",
+        "Previous": "2026-11-01 to 2026-11-28",
+        "Current_clicks": 2227,
+        "Previous_clicks": 2164,
+        "Click_change": 63,
+        "Current_impressions": 185778,
+        "Previous_impressions": 178701,
+        "Impression_change": 7077,
+        "Current_CTR_percent": 1.2,
+        "Previous_CTR_percent": 1.2,
+        "Current_average_position": 8.7,
+        "Previous_average_position": 8.7
+      },
+      {
+        "Group": "/neighborhoods/",
+        "Current": "2026-11-29 to 2026-12-26",
+        "Previous": "2026-11-01 to 2026-11-28",
+        "Current_clicks": 37,
+        "Previous_clicks": 6,
+        "Click_change": 31,
+        "Current_impressions": 5839,
+        "Previous_impressions": 1425,
+        "Impression_change": 4414,
+        "Current_CTR_percent": 0.6,
+        "Previous_CTR_percent": 0.4,
+        "Current_average_position": 10.8,
+        "Previous_average_position": 12.9
+      },
+      {
+        "Group": "/guides/",
+        "Current": "2026-11-29 to 2026-12-26",
+        "Previous": "2026-11-01 to 2026-11-28",
+        "Current_clicks": 30,
+        "Previous_clicks": 3,
+        "Click_change": 27,
+        "Current_impressions": 6394,
+        "Previous_impressions": 1556,
+        "Impression_change": 4838,
+        "Current_CTR_percent": 0.5,
+        "Previous_CTR_percent": 0.2,
+        "Current_average_position": 11.4,
+        "Previous_average_position": 9.1
+      }
+    ],
+    "scope": "Neighborhood directory descendants, including new stories reported earlier. The periods close before the December 27 and December 28 releases. URL substring groups may overlap. Group sums need not equal property totals. The net change outside a single group cannot be attributed to a particular story from these totals.",
+    "follow_up": "Repeat on 2027-01-04 and look for exact URLs on settled dates. Verify losses by page and query. Repeat the frozen December 27 panel January 3."
+  },
+  "inspection": "Search Console showed the daily property quota message for 421 Seventh Avenue. Retry at reset. Submission confirmations only prove receipt.",
+  "next_neighborhood_work": [
+    "Knoxville",
+    "Larimer",
+    "Lincoln Place",
+    "Lincoln-Lemington-Belmar"
+  ],
+  "search_console_sitemap_review": "Successful prior fetches on five sitemaps as observed on December 28. No post-release Google fetch yet verified."
+}
