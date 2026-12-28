@@ -1,0 +1,137 @@
+{
+  "date": "2026-12-28",
+  "status": "published_verified",
+  "production_commit": "eed82b7bfce5b474ae9f474240eb1e1d5b535fd5",
+  "quality_check": "Production body, sitemap, canonical and mobile Chrome paragraph checks. Each article exceeded 2000 words after excluding the first three paragraphs.",
+  "entries": [
+    {
+      "section": "news",
+      "slug": "allegheny-county-winter-shelter-pittsburgh-2026-2027",
+      "url": "https://www.thepittsburghwire.com/news/allegheny-county-winter-shelter-pittsburgh-2026-2027",
+      "status": "updated_verified",
+      "production_commit": "eed82b7bfce5b474ae9f474240eb1e1d5b535fd5",
+      "content_review": "Matched Allegheny County winter and after-hours instructions, 365-day engagement center service at Second Avenue Commons, Mercy referral procedure, the city holiday bulletin and Auberle with two 412 Youth Zone pages. Identified Monday listing differences. Verified the visitor floor, accessibility lift, Dec 29, 30 and 31 meal times, washer cutoffs, showers, free supplies and Jan 1 and 18 closures. Separated day services from requests for a bed and directed callers to confirm the Dec 31 schedule. No claim about available beds or final departure times.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/allegheny-county-winter-shelter-pittsburgh-2026-2027",
+        "verified_at": "2026-12-28T20:12:03.578343+00:00",
+        "http": 200,
+        "words": 2807,
+        "body_sha256": "459f844e75765def33098bedc17f11a1ac3ffa9c16e120eea3a0960c8492c36c",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-28"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_after_three_lead_paragraphs": 2644,
+        "rendered_html_paragraph_count_with_jumps": 2807,
+        "visible_paragraph_words_chrome": 2816,
+        "count_note": "Counted visible main paragraphs. Excluded headings, related links and surrounding layout.",
+        "horizontal_overflow_px": 0,
+        "broken_fragment_targets": 0,
+        "main_sitemap_occurrences": 1,
+        "news_sitemap_occurrences": 0,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission.",
+        "brave_at": "2026-12-28T20:12:07.607Z",
+        "date_modified": "2026-12-28"
+      },
+      "follow_up_check_from": "2026-12-29",
+      "follow_up": "Check county overflow, city warming announcements, operator hours, access and holiday program changes daily. Confirm December 29, 30 and 31 meal and last laundry times. New Year’s Eve call-ahead caveat remains. Retire holiday hours Jan 2. Verify Jan 18 closure. Continue checks on the free shuttle until April 15. Verify any Bigelow opening before listing it for intake.",
+      "follow_up_sources": [
+        "https://www.alleghenycounty.us/Government/Police-and-Emergency-Services/911-Communications",
+        "https://connect.alleghenycounty.us/housing-shelter/shelters/",
+        "https://connect.alleghenycounty.us/get-help-now/",
+        "https://www.pa211.org/help-contacting-pa211/",
+        "https://www.alleghenycounty.us/Services/Human-Services-DHS/Contact-DHS/Allegheny-Link",
+        "https://secondavenuecommons.org/engagement-center/",
+        "https://secondavenuecommons.org/shelter/",
+        "https://www.pittsburghmercy.org/homeless-services/second-avenue-commons/",
+        "https://www.alleghenycounty.us/News-Articles/Allegheny-County-Press-Releases/November-2026/11-2-26-Winter-Shelter-Plan",
+        "https://connect.alleghenycounty.us/housing-shelter/",
+        "https://connect.alleghenycounty.us/wp-content/uploads/2026/01/Allegheny-County-CoC-Drop-In-and-Engagement-Centers.pdf",
+        "https://www.pittsburghpa.gov/",
+        "https://content.govdelivery.com/bulletins/gd/PAPITT-437563e?wgt_ref=PAPITT_WIDGET_4",
+        "https://www.auberle.org/412-youth-zone",
+        "https://www.412youthzone.org/hours-and-directions",
+        "https://www.412youthzone.org/drop-in-center",
+        "https://department.va.gov/homeless/nationalcallcenter/",
+        "https://wcspittsburgh.org/healing-support/services-for-survivors/hotline-services/",
+        "https://www.rideprt.org/"
+      ],
+      "related_links": [
+        "/guides/read-transit-service-alert/",
+        "/guides/pittsburgh-rental-assistance/",
+        "/news/garfield-bloomfield-winter-coat-giveaway-december-19-2026"
+      ],
+      "source_check": {
+        "date": "2026-12-28",
+        "summary": "Matched Allegheny County winter and after-hours instructions, 365-day engagement center service at Second Avenue Commons, Mercy referral procedure, the city holiday bulletin and Auberle with two 412 Youth Zone pages. Identified Monday listing differences. Verified the visitor floor, accessibility lift, Dec 29, 30 and 31 meal times, washer cutoffs, showers, free supplies and Jan 1 and 18 closures. Separated day services from requests for a bed and directed callers to confirm the Dec 31 schedule. No claim about available beds or final departure times."
+      },
+      "original_publication_date": "2026-11-28",
+      "follow_up_completed_on": "2026-12-28",
+      "previous_version": "Existing editorial page. Persistent URL and actual reporting update date.",
+      "search_console": {
+        "status": "Pending direct inspection",
+        "next_check": "2026-12-31"
+      }
+    }
+  ],
+  "search_submission_receipts": {
+    "date": "2026-12-28",
+    "indexnow": {
+      "http_status": 200,
+      "canonical_urls": [
+        "https://www.thepittsburghwire.com/news/allegheny-county-winter-shelter-pittsburgh-2026-2027"
+      ],
+      "receipts": [
+        {
+          "urls": [
+            "https://www.thepittsburghwire.com/news/allegheny-county-winter-shelter-pittsburgh-2026-2027"
+          ],
+          "submitted": "2026-12-28T20:12:04.434970+00:00",
+          "key_checked": true,
+          "http": 200,
+          "response": ""
+        }
+      ]
+    },
+    "brave": {
+      "directly_accepted_urls": [
+        "https://www.thepittsburghwire.com/news/allegheny-county-winter-shelter-pittsburgh-2026-2027"
+      ],
+      "confirmation": "Success. Thank you for your submission.",
+      "confirmations": [
+        {
+          "url": "https://www.thepittsburghwire.com/news/allegheny-county-winter-shelter-pittsburgh-2026-2027",
+          "confirmed_at": "2026-12-28T20:12:07.607Z",
+          "confirmation": "Success. Thank you for your submission."
+        }
+      ]
+    },
+    "follow_up_batches": []
+  },
+  "direct_brave_remaining": 0,
+  "preflight": {
+    "repeatable_search_benchmarks": {
+      "measurement": "Chrome Google Web. Record exact story and first Wire host separately. Compare the three highest linked web results by publisher, location and date. Benchmark only when linked results are readable.",
+      "entries": [
+        {
+          "slug": "allegheny-county-winter-shelter-pittsburgh-2026-2027",
+          "section": "news",
+          "query": "Pittsburgh 412 Youth Zone holiday hours free laundry meals downtown winter shelter",
+          "canonical_url": "https://www.thepittsburghwire.com/news/allegheny-county-winter-shelter-pittsburgh-2026-2027",
+          "next_check": "2027-01-04",
+          "capture": "Collect the first public Google Web heading list in Chrome. Retain the Pittsburgh location and local program or event date. No result position claimed at publication."
+        }
+      ]
+    }
+  },
+  "newsroom_evidence": {
+    "clock": "Monday afternoon, December 28, Pittsburgh local time. Confirmed winter and holiday help listings.",
+    "comparison": "Compared 412 Youth Zone directions to the family services directory, last laundry times with hot meals and Wednesday dinner pickup, and city recreation closings with separate Second Avenue schedules. Showed 15 minutes between Wednesday pickup and closing.",
+    "availability": "Published schedules only. Call a provider directly to confirm openings, transportation, New Year’s Eve changes or a bed in real time.",
+    "baseline": "No ranking claim for current update. Repeat in Chrome Jan 4."
+  }
+}
