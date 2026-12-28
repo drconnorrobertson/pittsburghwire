@@ -58,7 +58,8 @@ def add_discovery(path, content):
 def publish():
     outings = json.loads((ROOT / "data/pittsburgh-outings.json").read_text())
     links = []
-    routes = [HUB]
+    free = PARENT + "free/"
+    routes = [HUB, free]
     for outing in outings:
         slug, title, description = (outing[key] for key in ("slug", "title", "description"))
         route = HUB + slug + "/"
@@ -79,13 +80,18 @@ def publish():
                '<ul>' + "".join(links) + '</ul>', PARENT, "Things to Do")
     for route in (PARENT, WEEKEND, "/best/"):
         add_discovery(ROOT / route.strip("/") / "index.html",
-                      f'<section><h2 class="month-head">Plan a Pittsburgh outing</h2><p>{link(HUB, "Find a Pittsburgh itinerary by place or interest")}.</p></section>')
+                      f'<section><h2 class="month-head">Plan a Pittsburgh outing</h2><p>{link(HUB, "Find a Pittsburgh itinerary by place or interest")} · {link(free, "Free things to do in Pittsburgh")}</p></section>')
     sitemap = ROOT / "sitemap.xml"
     xml = sitemap.read_text()
     for route in routes:
         loc = f"<loc>{SITE}{route}</loc>"
         if loc not in xml:
-            xml = xml.replace("</urlset>", f"  <url>{loc}</url>\n</urlset>", 1)
+            stamp = ""
+            if route == free:
+                guide = (ROOT / route.strip("/") / "index.html").read_text()
+                modified = re.search(r'"dateModified":\s*"(\d{4}-\d{2}-\d{2})"', guide)[1]
+                stamp = f"<lastmod>{modified}</lastmod>"
+            xml = xml.replace("</urlset>", f"  <url>{loc}{stamp}</url>\n</urlset>", 1)
     sitemap.write_text(xml)
     return len(outings)
 
