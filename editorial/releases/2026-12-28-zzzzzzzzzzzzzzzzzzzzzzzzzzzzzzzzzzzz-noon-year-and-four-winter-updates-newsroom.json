@@ -1,0 +1,645 @@
+{
+  "date": "2026-12-28",
+  "status": "published_verified",
+  "production_commit": "f4bb1c3cfa5f791253dc57a7d6fee437d023f310",
+  "quality_check": "Production body, sitemap, canonical and mobile Chrome paragraph checks. Each article exceeded 2000 words after excluding the first three paragraphs.",
+  "entries": [
+    {
+      "section": "news",
+      "slug": "noon-years-eve-pittsburgh-kids-free-parties-december-31-2026",
+      "url": "https://www.thepittsburghwire.com/news/noon-years-eve-pittsburgh-kids-free-parties-december-31-2026",
+      "status": "published_verified",
+      "production_commit": "f4bb1c3cfa5f791253dc57a7d6fee437d023f310",
+      "content_review": "Read the dated booking screens in Chrome for Green Tree, Penn Hills and Bakery Square. Compared the two simultaneous child entries, age cutoffs, addresses and drop times, the teen grade requirement and waitlist. Checked the Zoo event, museum calendars, free MuseumLab hours, family price estimates, public parking and Dec 31 closing. Special museum allocation could not be read. No signup.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/noon-years-eve-pittsburgh-kids-free-parties-december-31-2026",
+        "verified_at": "2026-12-28T23:00:11.992450+00:00",
+        "http": 200,
+        "words": 3370,
+        "body_sha256": "adb2e864f48f713cbefadb1cede2ad14c0eb3fb215def5fe44e0e4fea035d234",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-28"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_after_three_lead_paragraphs": 3194,
+        "rendered_html_paragraph_count_with_jumps": 3398,
+        "visible_paragraph_words_chrome": 3370,
+        "count_note": "Counted visible main paragraphs. Excluded headings, related links and surrounding layout.",
+        "horizontal_overflow_px": 0,
+        "broken_fragment_targets": 0,
+        "main_sitemap_occurrences": 1,
+        "news_sitemap_occurrences": 1,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission.",
+        "brave_at": "2026-12-28T23:00:24.227Z",
+        "date_modified": "2026-12-28"
+      },
+      "follow_up_check_from": "2026-12-29",
+      "follow_up": "Reopen both Penn Hills age forms and teen listing, walk-in Green Tree times and the East End waitlist Dec 29–31. Dec 31 morning confirm tickets, cancellations and fees, remove invitations on Jan 1 and record the dated schedule in past tense. Replace early pickup and afternoon invites once finished.",
+      "follow_up_sources": [
+        "https://www.bakery-square.com/events/noon-years-eve-2026?edid=1913",
+        "https://greentreepl.librarycalendar.com/event/noon-years-eve-party-5430",
+        "https://www.greentreelibrary.org/about/location-hours-contact-us.html",
+        "https://pennhills.librarycalendar.com/event/noon-years-eve-storytime-21039",
+        "https://pennhills.librarycalendar.com/event/maker-lab-party-props-21040",
+        "https://pennhillslibrary.org/location/visit/",
+        "https://pennhills.librarycalendar.com/events/upcoming",
+        "https://pennhills.librarycalendar.com/event/noon-years-eve-22021",
+        "https://www.pittsburghzoo.org/event/noon-years-eve/",
+        "https://www.pittsburghzoo.org/plan-your-visit/",
+        "https://www.pittsburghzoo.org/plan-your-visit/zoo-map/",
+        "https://pittsburghkids.org/tickets/",
+        "https://pittsburghkids.org/privatecal/list/",
+        "https://pittsburghkids.org/visit/plan-your-visit/directions-and-parking/",
+        "https://secure.pittsburghkids.org/2739/4612",
+        "https://pittsburghkids.org/visit/plan-your-visit/admission-discounts/"
+      ],
+      "related_links": [
+        "/news/pittsburgh-library-biblio-plus-comics-plus-hoopla-january-2027",
+        "/news/pittsburgh-zoo-penguins-on-parade-winter-2026-2027",
+        "/news/neville-roller-drome-october-skating-lessons-guide",
+        "/news/highmark-first-night-pittsburgh-new-years-eve-2027",
+        "/news/pittsburgh-christmas-new-years-holiday-services-2026-2027",
+        "/news/pittsburgh-public-schools-winter-break-2026-2027"
+      ],
+      "source_check": {
+        "date": "2026-12-28",
+        "summary": "Read the dated booking screens in Chrome for Green Tree, Penn Hills and Bakery Square. Compared the two simultaneous child entries, age cutoffs, addresses and drop times, the teen grade requirement and waitlist. Checked the Zoo event, museum calendars, free MuseumLab hours, family price estimates, public parking and Dec 31 closing. Special museum allocation could not be read. No signup."
+      },
+      "original_publication_date": "2026-12-28",
+      "search_console": {
+        "status": "Pending direct inspection",
+        "next_check": "2026-12-31"
+      }
+    },
+    {
+      "section": "news",
+      "slug": "mecka-fitness-cranberry-planned-opening-membership-terms",
+      "url": "https://www.thepittsburghwire.com/news/mecka-fitness-cranberry-planned-opening-membership-terms",
+      "status": "updated_verified",
+      "production_commit": "f4bb1c3cfa5f791253dc57a7d6fee437d023f310",
+      "content_review": "Compared January studio and presale pages with old fall directory for Cranberry. The township lists the business as coming soon. Public checkout opened in Chrome and showed a final first-month charge and a one-month duration. Compared 3-month rate language, renewal, different suite entries, geographic access, class rules and membership change forms, with alternatives to check. No purchase.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/mecka-fitness-cranberry-planned-opening-membership-terms",
+        "verified_at": "2026-12-28T23:00:12.000438+00:00",
+        "http": 200,
+        "words": 3969,
+        "body_sha256": "6e49c0204c45ea6cfde716e602e9ede9a10cef46d9622f7fad7d09340f271524",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-28"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_after_three_lead_paragraphs": 3795,
+        "rendered_html_paragraph_count_with_jumps": 4000,
+        "visible_paragraph_words_chrome": 3969,
+        "count_note": "Counted visible main paragraphs. Excluded headings, related links and surrounding layout.",
+        "horizontal_overflow_px": 0,
+        "broken_fragment_targets": 0,
+        "main_sitemap_occurrences": 1,
+        "news_sitemap_occurrences": 0,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission.",
+        "brave_at": "2026-12-28T23:00:25.236Z",
+        "date_modified": "2026-12-28"
+      },
+      "follow_up_check_from": "2027-01-02",
+      "follow_up": "Check January 2 for a specific Cranberry opening, route to the entrance and live Cranberry booking calendar. Revisit weekly during January. Recalculate $29 and $129 offer from final rules and clarify which month unlocks all studios. Distinguish terms for earlier buyers and no confirmed door date unless published.",
+      "follow_up_sources": [
+        "https://www.meckafitness.com/cranberry-public-sale",
+        "https://www.meckafitness.com/cranberry-location",
+        "https://www.cranberrybusinesshub.org/1580/Opening-Soon",
+        "https://www.meckafitness.com/locations",
+        "https://www.meckafitness.com/schedule",
+        "https://www.meckafitness.com/policies-and-guidelines",
+        "https://www.wellnessliving.com/rs/catalog-view.html?k_business=415468&id_sale=1&k_id=4121517",
+        "https://www.meckafitness.com/memberships-and-credits",
+        "https://www.meckafitness.com/new-client-special",
+        "https://www.meckafitness.com/mecka-classes",
+        "https://www.meckafitness.com/membership-changes"
+      ],
+      "related_links": [
+        "/news/best-gyms-pittsburgh-editorial-picks",
+        "/news/pittsburgh-marathon-free-kickoff-training-run-walk-january-9-2027",
+        "/news/pittsburgh-running-shoe-fitting-two-store-options",
+        "/news/north-park-south-park-ice-skating-holiday-hours-prices-2026-2027"
+      ],
+      "source_check": {
+        "date": "2026-12-28",
+        "summary": "Compared January studio and presale pages with old fall directory for Cranberry. The township lists the business as coming soon. Public checkout opened in Chrome and showed a final first-month charge and a one-month duration. Compared 3-month rate language, renewal, different suite entries, geographic access, class rules and membership change forms, with alternatives to check. No purchase."
+      },
+      "original_publication_date": "2026-10-13",
+      "follow_up_completed_on": "2026-12-28",
+      "previous_version": "Existing editorial page. Persistent URL and actual reporting update date.",
+      "search_console": {
+        "status": "Pending direct inspection",
+        "next_check": "2026-12-31"
+      }
+    },
+    {
+      "section": "news",
+      "slug": "pittsburgh-running-shoe-fitting-two-store-options",
+      "url": "https://www.thepittsburghwire.com/news/pittsburgh-running-shoe-fitting-two-store-options",
+      "status": "updated_verified",
+      "production_commit": "f4bb1c3cfa5f791253dc57a7d6fee437d023f310",
+      "content_review": "Compared operator’s Dec 28 holiday bulletin against recurring Thursday event listing and found a Dec 31 inventory exception. Cross-checked actual store windows, $98 models, return periods, Jan 3 and Jan 7 meetups, parking and Jan 9 group outing and separate $120 training offer. No local shoe quantities asserted.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/pittsburgh-running-shoe-fitting-two-store-options",
+        "verified_at": "2026-12-28T23:00:12.006749+00:00",
+        "http": 200,
+        "words": 3146,
+        "body_sha256": "ae4ebe175c2e04eeb2acde0e29df08fa0e690b08f5f24bb3a2007c3741437024",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-28"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_after_three_lead_paragraphs": 2991,
+        "rendered_html_paragraph_count_with_jumps": 3175,
+        "visible_paragraph_words_chrome": 3146,
+        "count_note": "Counted visible main paragraphs. Excluded headings, related links and surrounding layout.",
+        "horizontal_overflow_px": 0,
+        "broken_fragment_targets": 0,
+        "main_sitemap_occurrences": 1,
+        "news_sitemap_occurrences": 0,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission.",
+        "brave_at": "2026-12-28T23:00:26.715Z",
+        "date_modified": "2026-12-28"
+      },
+      "follow_up_check_from": "2026-12-30",
+      "follow_up": "Dec 30 and 31 compare inventory notice with Thursday recurring outing, retire closing notices Jan 1 and check Jan 2–3 and 7 routes. Check Jan 9 kickoff, January tuition changes and Jan 18 training price. Recheck Feb 1 start and remove dated invitation after sessions.",
+      "follow_up_sources": [
+        "https://www.fleetfeet.com/s/pittsburgh/news/holiday-hours",
+        "https://www.fleetfeet.com/s/pittsburgh/locations/pittsburgh-BKSQ",
+        "https://www.fleetfeet.com/s/pittsburgh/about/about-us/book-a-fitting",
+        "https://www.probikerun.com/contact/strip-district-pg335.htm",
+        "https://www.fleetfeet.com/help/fit-process-appointments",
+        "https://www.fleetfeet.com/fit-process",
+        "https://www.probikerun.com/articles/our-shoe-fit-process-pg317.htm",
+        "https://www.probikerun.com/product/altra-mens-experience-flow-2-46434.htm",
+        "https://www.probikerun.com/product/altra-womens-experience-flow-2-46435.htm",
+        "https://www.probikerun.com/product/altra-mens-escalante-15827.htm",
+        "https://www.probikerun.com/about/shipping-return-policies-pg211.htm",
+        "https://www.fleetfeet.com/returns",
+        "https://www.fleetfeet.com/s/pittsburgh/calendar",
+        "https://www.fleetfeet.com/s/pittsburgh/runwithus/longruns",
+        "https://www.fleetfeet.com/s/pittsburgh/training",
+        "https://www.fleetfeet.com/s/pittsburgh/weatherpolicy",
+        "https://www.fleetfeet.com/s/pittsburgh/runwithus/pubruns",
+        "https://www.bakery-square.com/parking-directions",
+        "https://www.thepittsburghmarathon.com/pages/kickoff-training-run",
+        "https://www.fleetfeet.com/s/pittsburgh/news/registration-is-open-for-no-boundaries",
+        "https://www.finalsurge.com/coach/fleetfeetpittsburgh/training/programs/justashortrun-noboundaries5ktrainingprogram",
+        "https://www.fleetfeet.com/s/pittsburgh/run-with-us/no-boundaries-beginner-5k-program",
+        "https://runsignup.com/Race/Info/PA/AllisonPark/JASR"
+      ],
+      "related_links": [
+        "/news/pittsburgh-marathon-free-kickoff-training-run-walk-january-9-2027",
+        "/news/strip-district-food-guide-pittsburgh"
+      ],
+      "source_check": {
+        "date": "2026-12-28",
+        "summary": "Compared operator’s Dec 28 holiday bulletin against recurring Thursday event listing and found a Dec 31 inventory exception. Cross-checked actual store windows, $98 models, return periods, Jan 3 and Jan 7 meetups, parking and Jan 9 group outing and separate $120 training offer. No local shoe quantities asserted."
+      },
+      "original_publication_date": "2026-10-13",
+      "follow_up_completed_on": "2026-12-28",
+      "previous_version": "Existing editorial page. Persistent URL and actual reporting update date.",
+      "search_console": {
+        "status": "Pending direct inspection",
+        "next_check": "2026-12-31"
+      }
+    },
+    {
+      "section": "news",
+      "slug": "pittsburgh-bookstore-local-author-submissions",
+      "url": "https://www.thepittsburghwire.com/news/pittsburgh-bookstore-local-author-submissions",
+      "status": "updated_verified",
+      "production_commit": "f4bb1c3cfa5f791253dc57a7d6fee437d023f310",
+      "content_review": "Read Pgh Book Fest dates, public Writers’ Row, workshop and poet PDFs and bookstore policies. Separated payment for workshops from independent book sales and submission terms. Confirmed Jan 4 or 250 submissions. Only program pages were readable, so no form capacity statement or enrollment.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/pittsburgh-bookstore-local-author-submissions",
+        "verified_at": "2026-12-28T23:00:12.012833+00:00",
+        "http": 200,
+        "words": 3699,
+        "body_sha256": "20a9cd57c557ef7fb99d531e8411b0312881c827e0ae9490ca42da2650763548",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-28"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_after_three_lead_paragraphs": 3515,
+        "rendered_html_paragraph_count_with_jumps": 3727,
+        "visible_paragraph_words_chrome": 3699,
+        "count_note": "Counted visible main paragraphs. Excluded headings, related links and surrounding layout.",
+        "horizontal_overflow_px": 0,
+        "broken_fragment_targets": 0,
+        "main_sitemap_occurrences": 1,
+        "news_sitemap_occurrences": 0,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission.",
+        "brave_at": "2026-12-28T23:00:28.214Z",
+        "date_modified": "2026-12-28"
+      },
+      "follow_up_check_from": "2026-12-29",
+      "follow_up": "Dec 29 check submission status and 250 limit, then Jan 2, 4 and 5. Retire call for applications when closed and rotate to the Jan 31 programs and Feb 2 store event. Check stipend amounts, capped entries and status again before the festival.",
+      "follow_up_sources": [
+        "https://pghbookfest.org/programming-applications/",
+        "https://pghbookfest.org/wp-content/uploads/2026/11/Pgh-Book-Fest-2027-Writers-Row-One-Pager.pdf",
+        "https://pghbookfest.org/wp-content/uploads/2026/12/Pgh-Book-Fest-2027-Workshops-One-Pager.pdf",
+        "https://pghbookfest.org/wp-content/uploads/2026/11/Pgh-Book-Fest-2027-Poet-One-Pager.pdf",
+        "https://pghbookfest.org/faqs/",
+        "https://citybookspgh.com/authors/",
+        "https://www.riverstonebookstore.com/authors",
+        "https://www.riverstonebookstore.com/event-guidelines",
+        "https://www.riverstonebookstore.com/events/an-evening-with-victoria-groce",
+        "https://tinybookspgh.com/authors/",
+        "https://tinybookspgh.com/",
+        "https://tinybookspgh.com/wp-content/uploads/2018/10/Authors-Select-Terms-and-Conditions.pdf"
+      ],
+      "related_links": [
+        "/news/pittsburgh-bookstore-author-events-attendance",
+        "/news/pittsburgh-bookstore-special-orders-pickup",
+        "/news/independent-bookstores-pittsburgh-area-five-stops"
+      ],
+      "source_check": {
+        "date": "2026-12-28",
+        "summary": "Read Pgh Book Fest dates, public Writers’ Row, workshop and poet PDFs and bookstore policies. Separated payment for workshops from independent book sales and submission terms. Confirmed Jan 4 or 250 submissions. Only program pages were readable, so no form capacity statement or enrollment."
+      },
+      "original_publication_date": "2026-11-08",
+      "follow_up_completed_on": "2026-12-28",
+      "previous_version": "Existing editorial page. Persistent URL and actual reporting update date.",
+      "search_console": {
+        "status": "Pending direct inspection",
+        "next_check": "2026-12-31"
+      }
+    },
+    {
+      "section": "news",
+      "slug": "best-gyms-pittsburgh-editorial-picks",
+      "url": "https://www.thepittsburghwire.com/news/best-gyms-pittsburgh-editorial-picks",
+      "status": "updated_verified",
+      "production_commit": "f4bb1c3cfa5f791253dc57a7d6fee437d023f310",
+      "content_review": "Compared three Pittsburgh operators’ direct price lists, holiday calendars, access, regular monthly dues, memberships, renewal and parking. Recalculated $20.27 plus $87 and ten-visit pricing through Dec 31. Verified adjusted Point Breeze hours and normal holiday windows through Jan 3.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/best-gyms-pittsburgh-editorial-picks",
+        "verified_at": "2026-12-28T23:00:12.018492+00:00",
+        "http": 200,
+        "words": 3988,
+        "body_sha256": "34b2463debfdfde92f8e620af227f412bb3774f5b2d305a3b77d29a660126046",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-28"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_after_three_lead_paragraphs": 3812,
+        "rendered_html_paragraph_count_with_jumps": 4020,
+        "visible_paragraph_words_chrome": 3988,
+        "count_note": "Counted visible main paragraphs. Excluded headings, related links and surrounding layout.",
+        "horizontal_overflow_px": 0,
+        "broken_fragment_targets": 0,
+        "main_sitemap_occurrences": 1,
+        "news_sitemap_occurrences": 0,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission.",
+        "brave_at": "2026-12-28T23:00:29.698Z",
+        "date_modified": "2026-12-28"
+      },
+      "follow_up_check_from": "2026-12-31",
+      "follow_up": "Reopen holiday pass Dec 31. Jan 1 retire Dec promotions and check $20.27 checkout, first renewal and dues. Recheck regular Jan 4 schedule, Jan 16–18 closures and Feb 1 renewal rates.",
+      "follow_up_sources": [
+        "https://www.ascendclimbing.com/",
+        "https://portal.ascendclimbing.com/point-breeze/44U9vMsIL449Pyfd863H5O/memberships/monthly-renewing-membership",
+        "https://www.ascendclimbing.com/your-visit/admission",
+        "https://portal.ascendclimbing.com/point-breeze/n/punch-passes",
+        "https://www.ascendclimbing.com/locations/point-breeze-pittsburgh",
+        "https://www.ascendclimbing.com/your-visit/first-visit",
+        "https://www.ascendclimbing.com/your-visit/faqs",
+        "https://www.ascendclimbing.com/your-visit/membership-terms-conditions",
+        "https://www.ascendclimbing.com/forms/membership-change-request",
+        "https://unionfitness.com/new-memberships/",
+        "https://unionfitness.com/faqs/",
+        "https://unionfitness.com/schedule/",
+        "https://www.novaplace.com/explore/park",
+        "https://unionfitness.com/contact/",
+        "https://www.fitnessfactorypgh.com/contact",
+        "https://www.fitnessfactorypgh.com/rates",
+        "https://www.fitnessfactorypgh.com/equipment"
+      ],
+      "related_links": [
+        "/news/pittsburgh-indoor-climbing-two-first-visit-options",
+        "/news/best-things-to-do-north-shore-pittsburgh/",
+        "/news/pittsburgh-adult-swim-lessons-three-options",
+        "/news/pittsburgh-free-winter-bird-walks-january-2027",
+        "/news/north-park-south-park-ice-skating-holiday-hours-prices-2026-2027"
+      ],
+      "source_check": {
+        "date": "2026-12-28",
+        "summary": "Compared three Pittsburgh operators’ direct price lists, holiday calendars, access, regular monthly dues, memberships, renewal and parking. Recalculated $20.27 plus $87 and ten-visit pricing through Dec 31. Verified adjusted Point Breeze hours and normal holiday windows through Jan 3."
+      },
+      "original_publication_date": "2026-10-10",
+      "follow_up_completed_on": "2026-12-28",
+      "previous_version": "Existing editorial page. Persistent URL and actual reporting update date.",
+      "search_console": {
+        "status": "Pending direct inspection",
+        "next_check": "2026-12-31"
+      }
+    }
+  ],
+  "search_submission_receipts": {
+    "date": "2026-12-28",
+    "indexnow": {
+      "http_status": 200,
+      "canonical_urls": [
+        "https://www.thepittsburghwire.com/news/noon-years-eve-pittsburgh-kids-free-parties-december-31-2026",
+        "https://www.thepittsburghwire.com/news/mecka-fitness-cranberry-planned-opening-membership-terms",
+        "https://www.thepittsburghwire.com/news/pittsburgh-running-shoe-fitting-two-store-options",
+        "https://www.thepittsburghwire.com/news/pittsburgh-bookstore-local-author-submissions",
+        "https://www.thepittsburghwire.com/news/best-gyms-pittsburgh-editorial-picks"
+      ],
+      "receipts": [
+        {
+          "urls": [
+            "https://www.thepittsburghwire.com/news/noon-years-eve-pittsburgh-kids-free-parties-december-31-2026",
+            "https://www.thepittsburghwire.com/news/mecka-fitness-cranberry-planned-opening-membership-terms",
+            "https://www.thepittsburghwire.com/news/pittsburgh-running-shoe-fitting-two-store-options",
+            "https://www.thepittsburghwire.com/news/pittsburgh-bookstore-local-author-submissions",
+            "https://www.thepittsburghwire.com/news/best-gyms-pittsburgh-editorial-picks"
+          ],
+          "submitted": "2026-12-28T23:00:12.506655+00:00",
+          "key_checked": true,
+          "http": 200,
+          "response": ""
+        }
+      ]
+    },
+    "brave": {
+      "directly_accepted_urls": [
+        "https://www.thepittsburghwire.com/news/noon-years-eve-pittsburgh-kids-free-parties-december-31-2026",
+        "https://www.thepittsburghwire.com/news/mecka-fitness-cranberry-planned-opening-membership-terms",
+        "https://www.thepittsburghwire.com/news/pittsburgh-running-shoe-fitting-two-store-options",
+        "https://www.thepittsburghwire.com/news/pittsburgh-bookstore-local-author-submissions",
+        "https://www.thepittsburghwire.com/news/best-gyms-pittsburgh-editorial-picks"
+      ],
+      "confirmation": "Success. Thank you for your submission.",
+      "confirmations": [
+        {
+          "url": "https://www.thepittsburghwire.com/news/noon-years-eve-pittsburgh-kids-free-parties-december-31-2026",
+          "confirmed_at": "2026-12-28T23:00:24.227Z",
+          "confirmation": "Success. Thank you for your submission."
+        },
+        {
+          "url": "https://www.thepittsburghwire.com/news/mecka-fitness-cranberry-planned-opening-membership-terms",
+          "confirmed_at": "2026-12-28T23:00:25.236Z",
+          "confirmation": "Success. Thank you for your submission."
+        },
+        {
+          "url": "https://www.thepittsburghwire.com/news/pittsburgh-running-shoe-fitting-two-store-options",
+          "confirmed_at": "2026-12-28T23:00:26.715Z",
+          "confirmation": "Success. Thank you for your submission."
+        },
+        {
+          "url": "https://www.thepittsburghwire.com/news/pittsburgh-bookstore-local-author-submissions",
+          "confirmed_at": "2026-12-28T23:00:28.214Z",
+          "confirmation": "Success. Thank you for your submission."
+        },
+        {
+          "url": "https://www.thepittsburghwire.com/news/best-gyms-pittsburgh-editorial-picks",
+          "confirmed_at": "2026-12-28T23:00:29.698Z",
+          "confirmation": "Success. Thank you for your submission."
+        }
+      ]
+    },
+    "follow_up_batches": [
+      {
+        "date": "2026-12-28",
+        "urls": [
+          "https://www.thepittsburghwire.com/",
+          "https://www.thepittsburghwire.com/news/",
+          "https://www.thepittsburghwire.com/news/arts-culture/",
+          "https://www.thepittsburghwire.com/news/neighborhoods/",
+          "https://www.thepittsburghwire.com/news/business/"
+        ],
+        "indexnow_http_status": 200,
+        "brave_direct_confirmed": true,
+        "receipts": [
+          {
+            "url": "https://www.thepittsburghwire.com/",
+            "confirmed_at": "2026-12-28T23:00:31.203Z",
+            "confirmation": "Success. Thank you for your submission."
+          },
+          {
+            "url": "https://www.thepittsburghwire.com/news/",
+            "confirmed_at": "2026-12-28T23:00:32.683Z",
+            "confirmation": "Success. Thank you for your submission."
+          },
+          {
+            "url": "https://www.thepittsburghwire.com/news/arts-culture/",
+            "confirmed_at": "2026-12-28T23:00:34.165Z",
+            "confirmation": "Success. Thank you for your submission."
+          },
+          {
+            "url": "https://www.thepittsburghwire.com/news/neighborhoods/",
+            "confirmed_at": "2026-12-28T23:00:35.751Z",
+            "confirmation": "Success. Thank you for your submission."
+          },
+          {
+            "url": "https://www.thepittsburghwire.com/news/business/",
+            "confirmed_at": "2026-12-28T23:00:37.230Z",
+            "confirmation": "Success. Thank you for your submission."
+          }
+        ]
+      }
+    ]
+  },
+  "direct_brave_remaining": 0,
+  "updated_navigation": {
+    "verification": [
+      {
+        "url": "https://www.thepittsburghwire.com/",
+        "status": 200,
+        "canonical": "https://www.thepittsburghwire.com/",
+        "verified": "2026-12-28T23:00:11.938610+00:00",
+        "linked": [
+          "https://www.thepittsburghwire.com/news/business/",
+          "https://www.thepittsburghwire.com/news/real-estate/",
+          "https://www.thepittsburghwire.com/news/development/",
+          "https://www.thepittsburghwire.com/news/people/",
+          "https://www.thepittsburghwire.com/news/union-project-pittsburgh-pottery-sale-application-january-2027",
+          "https://www.thepittsburghwire.com/news/rivers-of-steel-museum-archives-fellowship-pittsburgh-december-2026",
+          "https://www.thepittsburghwire.com/news/prt-readyfare-connectcard-pittsburgh-december-31-switch-2026",
+          "https://www.thepittsburghwire.com/news/pittsburgh-zoo-teen-docent-volunteer-application-january-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-zoo-kamin-gift-orangutans-2026",
+          "https://www.thepittsburghwire.com/news/pittsburgh-per-scholas-free-tech-training-january-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-first-time-homebuyer-down-payment-assistance",
+          "https://www.thepittsburghwire.com/news/station-square-pittsburgh-redevelopment-tif-plan-december-2026",
+          "https://www.thepittsburghwire.com/news/mellon-square-smithfield-street-restaurant-grant-pittsburgh",
+          "https://www.thepittsburghwire.com/news/westmoreland-museum-mlk-day-open-house-january-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-opera-partenope-capa-tickets-january-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-glass-center-scholarships-january-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-foundation-trade-school-scholarship-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-foundation-fall-grants-food-access-arts-december-2026",
+          "https://www.thepittsburghwire.com/news/pittsburgh-ellies-pet-pantry-stuff-a-doghouse-january-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-clo-academy-summer-camps-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-chess-club-january-open-house-beginner-classes-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-center-for-creative-reuse-january-donations-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-botanic-garden-january-family-programs-2027",
+          "https://www.thepittsburghwire.com/news/phipps-winter-lights-orchids-pittsburgh-january-2027",
+          "https://www.thepittsburghwire.com/news/phipps-native-plant-conference-pittsburgh-2027",
+          "https://www.thepittsburghwire.com/news/old-allegheny-county-jail-museum-pittsburgh-visits-january-2027",
+          "https://www.thepittsburghwire.com/news/north-park-south-park-ice-skating-holiday-hours-prices-2026-2027",
+          "https://www.thepittsburghwire.com/news/noon-years-eve-pittsburgh-kids-free-parties-december-31-2026",
+          "https://www.thepittsburghwire.com/news/national-aviary-internship-open-house-pittsburgh-january-2027",
+          "https://www.thepittsburghwire.com/news/millvale-free-guitar-classes-etna-ukulele-january-2027",
+          "https://www.thepittsburghwire.com/news/literacy-pittsburgh-tutor-training-beechview-shaler-oakland-2027",
+          "https://www.thepittsburghwire.com/news/let-freedom-sing-pittsburgh-mlk-day-kelly-strayhorn-january-2027",
+          "https://www.thepittsburghwire.com/news/grow-pittsburgh-garden-primer-phipps-homegrown-winter-2027",
+          "https://www.thepittsburghwire.com/news/community-kitchen-pittsburgh-hazelwood-cooking-essentials-winter-2027",
+          "https://www.thepittsburghwire.com/news/carnegie-museum-free-science-seminars-pittsburgh-2027",
+          "https://www.thepittsburghwire.com/news/assemble-six-inch-art-show-garfield-pittsburgh-2027",
+          "https://www.thepittsburghwire.com/news/andy-warhol-museum-teen-dj-academy-pittsburgh-2027",
+          "https://www.thepittsburghwire.com/news/three-rivers-arts-festival-juried-visual-art-exhibition-2027",
+          "https://www.thepittsburghwire.com/news/story-club-pittsburgh-free-story-slam-city-of-asylum-january-2027",
+          "https://www.thepittsburghwire.com/news/silver-eye-sistermoon-siri-kaur-pittsburgh-january-2027",
+          "https://www.thepittsburghwire.com/news/sewickley-public-library-winter-reading-2027",
+          "https://www.thepittsburghwire.com/news/schenley-ice-rink-mascot-skate-family-prices-pittsburgh-2027",
+          "https://www.thepittsburghwire.com/news/positive-news-pittsburgh",
+          "https://www.thepittsburghwire.com/news/pittsburgh-youth-hockey-beginners-winter-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-symphony-library-concerts-2027-hill-district",
+          "https://www.thepittsburghwire.com/news/transit/",
+          "https://www.thepittsburghwire.com/news/neighborhoods/",
+          "https://www.thepittsburghwire.com/news/arts-culture/",
+          "https://www.thepittsburghwire.com/news/parks/",
+          "https://www.thepittsburghwire.com/news/resident-resources/"
+        ],
+        "links_match": true
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/news/",
+        "status": 200,
+        "canonical": "https://www.thepittsburghwire.com/news/",
+        "verified": "2026-12-28T23:00:11.806616+00:00",
+        "linked": [
+          "https://www.thepittsburghwire.com/news/noon-years-eve-pittsburgh-kids-free-parties-december-31-2026",
+          "https://www.thepittsburghwire.com/news/mecka-fitness-cranberry-planned-opening-membership-terms",
+          "https://www.thepittsburghwire.com/news/pittsburgh-running-shoe-fitting-two-store-options",
+          "https://www.thepittsburghwire.com/news/pittsburgh-bookstore-local-author-submissions",
+          "https://www.thepittsburghwire.com/news/best-gyms-pittsburgh-editorial-picks"
+        ],
+        "links_match": true
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/news/arts-culture/",
+        "status": 200,
+        "canonical": "https://www.thepittsburghwire.com/news/arts-culture/",
+        "verified": "2026-12-28T23:00:11.799477+00:00",
+        "linked": [
+          "https://www.thepittsburghwire.com/news/noon-years-eve-pittsburgh-kids-free-parties-december-31-2026"
+        ],
+        "links_match": true
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/news/neighborhoods/",
+        "status": 200,
+        "canonical": "https://www.thepittsburghwire.com/news/neighborhoods/",
+        "verified": "2026-12-28T23:00:11.810081+00:00",
+        "linked": [
+          "https://www.thepittsburghwire.com/news/pittsburgh-bookstore-local-author-submissions"
+        ],
+        "links_match": true
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/news/business/",
+        "status": 200,
+        "canonical": "https://www.thepittsburghwire.com/news/business/",
+        "verified": "2026-12-28T23:00:11.876534+00:00",
+        "linked": [
+          "https://www.thepittsburghwire.com/news/noon-years-eve-pittsburgh-kids-free-parties-december-31-2026",
+          "https://www.thepittsburghwire.com/news/mecka-fitness-cranberry-planned-opening-membership-terms",
+          "https://www.thepittsburghwire.com/news/pittsburgh-running-shoe-fitting-two-store-options",
+          "https://www.thepittsburghwire.com/news/best-gyms-pittsburgh-editorial-picks"
+        ],
+        "links_match": true
+      }
+    ],
+    "indexnow_http": 200,
+    "brave_direct_confirmed": true,
+    "submitted": "2026-12-28T23:00:12.535748+00:00",
+    "receipt": {
+      "urls": [
+        "https://www.thepittsburghwire.com/",
+        "https://www.thepittsburghwire.com/news/",
+        "https://www.thepittsburghwire.com/news/arts-culture/",
+        "https://www.thepittsburghwire.com/news/neighborhoods/",
+        "https://www.thepittsburghwire.com/news/business/"
+      ],
+      "submitted": "2026-12-28T23:00:12.535748+00:00",
+      "key_checked": true,
+      "http": 200,
+      "response": ""
+    },
+    "scope": "Directory cards and links verified live."
+  },
+  "preflight": {
+    "repeatable_search_benchmarks": {
+      "measurement": "Chrome Google Web. Record exact story and first Wire host separately. Compare the three highest linked web results by publisher, location and date. Benchmark only when linked results are readable.",
+      "entries": [
+        {
+          "slug": "noon-years-eve-pittsburgh-kids-free-parties-december-31-2026",
+          "section": "news",
+          "query": "Pittsburgh noon years eve parties for kids free Green Tree Penn Hills Dec 31 2026",
+          "canonical_url": "https://www.thepittsburghwire.com/news/noon-years-eve-pittsburgh-kids-free-parties-december-31-2026",
+          "next_check": "2027-01-04",
+          "capture": "Collect the first public Google Web heading list in Chrome. Retain the Pittsburgh location and local program or event date. No result position claimed at publication."
+        },
+        {
+          "slug": "mecka-fitness-cranberry-planned-opening-membership-terms",
+          "section": "news",
+          "query": "Mecka Fitness Cranberry target opening January 2027 presale rates",
+          "canonical_url": "https://www.thepittsburghwire.com/news/mecka-fitness-cranberry-planned-opening-membership-terms",
+          "next_check": "2027-01-04",
+          "capture": "Collect the first public Google Web heading list in Chrome. Retain the Pittsburgh location and local program or event date. No result position claimed at publication."
+        },
+        {
+          "slug": "pittsburgh-running-shoe-fitting-two-store-options",
+          "section": "news",
+          "query": "Pittsburgh running shoe fittings New Years Day Fleet Feet holiday hours",
+          "canonical_url": "https://www.thepittsburghwire.com/news/pittsburgh-running-shoe-fitting-two-store-options",
+          "next_check": "2027-01-04",
+          "capture": "Collect the first public Google Web heading list in Chrome. Retain the Pittsburgh location and local program or event date. No result position claimed at publication."
+        },
+        {
+          "slug": "pittsburgh-bookstore-local-author-submissions",
+          "section": "news",
+          "query": "Pittsburgh Book Fest 2027 local author submissions January 4",
+          "canonical_url": "https://www.thepittsburghwire.com/news/pittsburgh-bookstore-local-author-submissions",
+          "next_check": "2027-01-04",
+          "capture": "Collect the first public Google Web heading list in Chrome. Retain the Pittsburgh location and local program or event date. No result position claimed at publication."
+        },
+        {
+          "slug": "best-gyms-pittsburgh-editorial-picks",
+          "section": "news",
+          "query": "Pittsburgh gyms rates January 2027 ASCEND holiday membership cost",
+          "canonical_url": "https://www.thepittsburghwire.com/news/best-gyms-pittsburgh-editorial-picks",
+          "next_check": "2027-01-04",
+          "capture": "Collect the first public Google Web heading list in Chrome. Retain the Pittsburgh location and local program or event date. No result position claimed at publication."
+        }
+      ]
+    }
+  },
+  "newsroom_evidence": {
+    "clock": "December 28, Pittsburgh. Chrome check of waitlist, paid fitness presale item and public library programs. Public operator information, original prices and schedule work. No booking, membership or festival application placed.",
+    "search": "One click and nine impressions in December 27 Search Console 24h Pages for best gyms. Two independent operator price systems and local schedules checked for seasonal updates. New deadlines and opening dates require further verification. Compare selected pages after publication."
+  }
+}
