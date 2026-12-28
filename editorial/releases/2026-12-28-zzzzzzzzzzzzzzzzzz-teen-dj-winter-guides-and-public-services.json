@@ -1,0 +1,1772 @@
+{
+  "date": "2026-12-28",
+  "status": "published_verified",
+  "production_commit": "d71306e527fb78c32b7fca6977c4830b3a419385",
+  "quality_check": "4,956 pages, 226,468 links, 51,516 structured URLs, 4,388 sitemap entries, zero errors. Counted substantive visible main paragraphs separately from menus, related links and footer. One December 28 story, eight expanded neighborhoods and five updates retaining original dates.",
+  "entries": [
+    {
+      "section": "news",
+      "slug": "andy-warhol-museum-teen-dj-academy-pittsburgh-2027",
+      "url": "https://www.thepittsburghwire.com/news/andy-warhol-museum-teen-dj-academy-pittsburgh-2027",
+      "status": "published_verified",
+      "production_commit": "d71306e527fb78c32b7fca6977c4830b3a419385",
+      "content_review": "Compared both Warhol listings and Tech25 listings with a dated 2026 program. Checked the 2027 age range, stipends, suggested mix, youth alternatives, fare math and Wood Street connections in the December 27 public timetable.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/andy-warhol-museum-teen-dj-academy-pittsburgh-2027",
+        "verified_at": "2026-12-28T15:42:11.942788+00:00",
+        "http": 200,
+        "words": 2658,
+        "body_sha256": "f746c65ea9a9d7d1ccaf2eb507ece653e40f9681434387a89473531c01e61f3d",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-28"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_paragraph_words_chrome": 2658,
+        "count_note": "Counted visible main paragraphs. Excluded headings, related links and surrounding layout.",
+        "horizontal_overflow_px": 0,
+        "broken_fragment_targets": 0,
+        "main_sitemap_occurrences": 1,
+        "news_sitemap_occurrences": 1,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission.",
+        "brave_at": "2026-12-28T15:43:14.340Z",
+        "date_modified": "2026-12-28"
+      },
+      "follow_up_check_from": "2026-12-31",
+      "follow_up": "Watch new academy form Jan 1, 4 and 11, twice weekly until registration, capacity, session dates, transportation and room confirmed. Then check April 23 and June 5 program changes. Repeat winter GTFS after February 20.",
+      "follow_up_sources": [
+        "https://www.warhol.org/teens/",
+        "https://www.warhol.org/courses",
+        "https://www.tech25.org/youth/warhol-teen-dj-academy/104",
+        "https://www.warhol.org/events/teen-dj-academy/",
+        "https://carnegiemuseums.org/carnegie-magazine/summer-2023/the-art-of-the-dj/",
+        "https://www.rideprt.org/developerresources/GTFS.zip",
+        "https://www.rideprt.org/Services/riding-the-t/",
+        "https://rideprt.org/fares-and-payment",
+        "https://www.rideprt.org/Services/plan-your-trip/",
+        "https://carnegiemuseums.org/membership/free-teen-membership/",
+        "https://my.carnegiemuseums.org/teen",
+        "https://www.warhol.org/visit/",
+        "https://www.warhol.org/accessibility/"
+      ],
+      "related_links": [
+        "/neighborhoods/north-shore/",
+        "/news/free-pittsburgh-teen-museum-events-wintertide-kamin-2027",
+        "/news/pittsburgh-music-lessons-three-programs-compare"
+      ],
+      "source_check": {
+        "date": "2026-12-28",
+        "summary": "Compared both Warhol listings and Tech25 notices with a dated 2026 program. Checked the 2027 age range, stipends, suggested mix, youth alternatives, fare math and Wood Street connections in the December 27 public timetable."
+      },
+      "original_publication_date": "2026-12-28"
+    },
+    {
+      "section": "neighborhoods",
+      "slug": "mt-washington",
+      "url": "https://www.thepittsburghwire.com/neighborhoods/mt-washington/",
+      "status": "updated_verified",
+      "production_commit": "d71306e527fb78c32b7fca6977c4830b3a419385",
+      "content_review": "Matched the pantry signup location to its calendar, January 8 and 26 bus stops, contact-page noon wording, alternate groceries and January forum.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/neighborhoods/mt-washington/",
+        "verified_at": "2026-12-28T15:42:11.950660+00:00",
+        "http": 200,
+        "words": 2612,
+        "body_sha256": "a618aef2ac47aade4fb881c65e95a3f6b92ce37766bfc2e9d5d03b7ee1fc4fe5",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-28"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_paragraph_words_chrome": 2612,
+        "count_note": "Local guide only, excluding date, jumps, maps, navigation, shared references and footer.",
+        "horizontal_overflow_px": 0,
+        "broken_fragment_targets": 0,
+        "main_sitemap_occurrences": 1,
+        "news_sitemap_occurrences": 0,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission.",
+        "brave_at": "2026-12-28T15:43:23.751Z",
+        "date_modified": "2026-12-28"
+      },
+      "follow_up_check_from": "2026-12-30",
+      "follow_up": "Check help and produce before Jan 8–9 then Jan 19–21 public forum and Jan 25–26 pickup. Recheck February 20 GTFS and Feb 23 pickup. Confirm December 2027 special day.",
+      "follow_up_sources": [
+        "https://mtwashingtonfoodbank.org/events/",
+        "https://pittsburghfoodbank.org/find-food/get-help/",
+        "https://mwcdc.org/food-bank-project/",
+        "https://mtwashingtonfoodbank.org/about/",
+        "https://mtwashingtonfoodbank.org/contact-us/",
+        "https://mtwashingtonfoodbank.org/",
+        "https://findfood.pittsburghfoodbank.org/s/",
+        "https://www.pa211.org/",
+        "https://pittsburghfoodbank.org/what-we-do/individuals-families/distributions/",
+        "https://www.pghhilltopalliance.org/freshfridays",
+        "https://www.rideprt.org/globalassets/active-schedules/43.pdf",
+        "https://www.rideprt.org/developerresources/",
+        "https://pittsburghfoodbank.org/wp-content/uploads/2026/12/2027-Distribution-schedule-8-1.pdf",
+        "https://www.rideprt.org/Services/plan-your-trip/",
+        "https://mtwashingtonfoodbank.org/get-involved/",
+        "https://mtwashingtonfoodbank.org/donate/",
+        "https://mwcdc.org/community-forums/",
+        "https://www.pittsburghpa.gov/Recreation-Events/CitiParks/For-Seniors/Senior-Community-Centers/Mt.-Washington-Senior-Healthy-Active-Living-Center",
+        "https://www.rideprt.org/globalassets/active-schedules/40.pdf",
+        "https://www.pittsburghpa.gov/Recreation-Events/CitiParks/For-Seniors/Senior-Community-Centers"
+      ],
+      "related_links": [
+        "/neighborhoods/carrick/",
+        "/news/pittsburgh-inclines-guide-monongahela-duquesne",
+        "/neighborhoods/duquesne-heights/"
+      ],
+      "source_check": {
+        "date": "2026-12-28",
+        "summary": "Matched the pantry signup location to its calendar, January 8 and 26 bus stops, contact-page noon wording, alternate groceries and January forum."
+      },
+      "previous_version": "Existing editorial page. Persistent URL and actual reporting update date."
+    },
+    {
+      "section": "neighborhoods",
+      "slug": "mt-oliver",
+      "url": "https://www.thepittsburghwire.com/neighborhoods/mt-oliver/",
+      "status": "updated_verified",
+      "production_commit": "d71306e527fb78c32b7fca6977c4830b3a419385",
+      "content_review": "Compared county profiles and property lookup against city and borough histories. Checked fund stacking, regional rates, PPS eligibility, tree collection and separate January schedules.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/neighborhoods/mt-oliver/",
+        "verified_at": "2026-12-28T15:42:11.957361+00:00",
+        "http": 200,
+        "words": 2855,
+        "body_sha256": "7a5fff3069336403648625fb81f717e6fb31b0dac03ddd9efa88870a0220e749",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-28"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_paragraph_words_chrome": 2855,
+        "count_note": "Local guide only, excluding date, jumps, maps, navigation, shared references and footer.",
+        "horizontal_overflow_px": 0,
+        "broken_fragment_targets": 0,
+        "main_sitemap_occurrences": 1,
+        "news_sitemap_occurrences": 0,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission.",
+        "brave_at": "2026-12-28T15:43:31.903Z",
+        "date_modified": "2026-12-28"
+      },
+      "follow_up_check_from": "2026-12-31",
+      "follow_up": "Confirm quarterly credits, local hauler calendar, magnet date Dec 31, Jan 4–8, Jan 17–20 and March 1 invoices. Roll expired camp and recycling windows.",
+      "follow_up_sources": [
+        "https://www.pittsburghpa.gov/City-Government/The-City-Council/Districts/Bob-Charland-District-3",
+        "https://mtoliver.com/about/",
+        "https://mtoliver.com/directions-to-the-borough/",
+        "https://mtoliver.com/contact/",
+        "https://realestate.alleghenycounty.us/Search",
+        "https://apps.alleghenycounty.us/website/MuniProfile.asp?muni=74",
+        "https://apps.alleghenycounty.us/website/pittsburgh.asp",
+        "https://data.wprdc.org/dataset/neighborhoods2",
+        "https://www.alcosan.org/news-and-events/featured-news/news/2026/10/22/alcosan-announces-new-three-year-rate-structure",
+        "https://mtoliver.com/sewer-trash/",
+        "https://www.dollarenergy.org/program/alcosan-clean-water-assistance-fund/",
+        "https://www.alcosan.org/our-customers/bill-pay-assistance",
+        "https://www.pittsburghpa.gov/Resident-Services/Trash-Recycling/Collection-Schedule-and-Newsletter",
+        "https://www.pittsburghpa.gov/Resident-Services/Trash-Recycling/Curbside-Pick-Up/Missed-Pick-Up",
+        "https://www.alleghenycounty.us/Parks-and-Events/Special-Events/Christmas-Tree-Recycling/Christmas-Tree-Recycling-Program",
+        "https://www.pittsburghpa.gov/News-articles/Homepage/Public-Works-to-Open-11-Christmas-Tree-Recycling-Drop-Off-Locations-on-December-26-2026",
+        "https://www.pghschools.org/about/board-of-directors/home",
+        "https://www.pghschools.org/calendar",
+        "https://www.pittsburghpa.gov/News-articles/Homepage/Mayor-Corey-O%E2%80%99Connor-Announces-CitiParks-Winter-Camps-to-Support-Pittsburgh-Families-During-Holiday-Break",
+        "https://www.pittsburghpa.gov/Recreation-Events/CitiParks/Recreation-Centers/Arlington-Recreation-Center",
+        "https://www.pghschools.org/about/enrollment/magnet-schools-homepage",
+        "https://www.pghschools.org/about/enrollment/home",
+        "https://www.pittsburghpa.gov/Resident-Services/311/Contacting-311",
+        "https://mtoliver.com/mt-oliver-administration/",
+        "https://mtoliver.com/events/council-meeting/",
+        "https://mtoliver.com/calendar/"
+      ],
+      "related_links": [
+        "/neighborhoods/carrick/",
+        "/neighborhoods/st-clair/",
+        "/news/pittsburgh-water-bill-help-debt-forgiveness",
+        "/news/pittsburgh-christmas-tree-recycling-drop-off-scout-pickup-2026-2027",
+        "/neighborhoods/arlington/",
+        "/news/pittsburgh-public-schools-magnet-lottery-january-8-2027"
+      ],
+      "source_check": {
+        "date": "2026-12-28",
+        "summary": "Compared county profiles and property lookup against city and borough histories. Checked fund stacking, regional rates, PPS eligibility, tree collection and separate January schedules."
+      },
+      "previous_version": "Existing editorial page. Persistent URL and actual reporting update date."
+    },
+    {
+      "section": "neighborhoods",
+      "slug": "new-homestead",
+      "url": "https://www.thepittsburghwire.com/neighborhoods/new-homestead/",
+      "status": "updated_verified",
+      "production_commit": "d71306e527fb78c32b7fca6977c4830b3a419385",
+      "content_review": "Matched Brierly and Armorhill access to PRT and city boundary data. Compared age labels, January deadline and return trips against each dated library session.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/neighborhoods/new-homestead/",
+        "verified_at": "2026-12-28T15:42:11.963160+00:00",
+        "http": 200,
+        "words": 2625,
+        "body_sha256": "a3dd8c7b0184d23dd2c60726b5689a0cef3327ddcf709e939bc23c1ade768af6",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-28"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_paragraph_words_chrome": 2625,
+        "count_note": "Local guide only, excluding date, jumps, maps, navigation, shared references and footer.",
+        "horizontal_overflow_px": 0,
+        "broken_fragment_targets": 0,
+        "main_sitemap_occurrences": 1,
+        "news_sitemap_occurrences": 0,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission.",
+        "brave_at": "2026-12-28T15:43:44.704Z",
+        "date_modified": "2026-12-28"
+      },
+      "follow_up_check_from": "2026-12-28",
+      "follow_up": "Check Dec 28 6:45 p.m. story hour, remove expired invitation. Recheck January 3, January 6 at 7:46 p.m., January 8, 12, 19, 26, Feb 4 and February 20 PRT service.",
+      "follow_up_sources": [
+        "https://data.wprdc.org/dataset/pittsburgh-street-centerlines",
+        "https://data.wprdc.org/dataset/neighborhoods2",
+        "https://www.pittsburghpa.gov/City-Government/The-City-Council/Districts/Barb-Warwick-District-5",
+        "https://homestead.librarycalendar.com/events/list",
+        "https://carnegieofhomestead.com/visit/",
+        "https://carnegieofhomestead.com/library/",
+        "https://homestead.librarycalendar.com/event/science-nature-mary-latimer-4427",
+        "https://homestead.librarycalendar.com/event/maker-monday-teens-4403",
+        "https://homestead.librarycalendar.com/event/maker-mondays-youth-families-4404",
+        "https://homestead.librarycalendar.com/event/anime-and-gaming-afternoons-4200",
+        "https://homestead.librarycalendar.com/event/story-time-gym-play-time-4148",
+        "https://homestead.librarycalendar.com/event/pajama-storytime-4090",
+        "https://homestead.librarycalendar.com/event/copy-senior-coffee-chat-4405",
+        "https://homestead.librarycalendar.com/event/knitting-club-4364",
+        "https://homestead.librarycalendar.com/event/knitting-club-evening-edition-4414",
+        "https://homestead.librarycalendar.com/event/french-language-lessons-4252",
+        "https://www.rideprt.org/globalassets/active-schedules/53l.pdf",
+        "https://www.rideprt.org/developerresources/",
+        "https://www.rideprt.org/fares-and-payment",
+        "https://www.rideprt.org/Services/plan-your-trip/"
+      ],
+      "related_links": [
+        "/neighborhoods/hays/",
+        "/neighborhoods/lincoln-place/",
+        "/news/pittsburgh-rad-pass-library-card-tickets-guide"
+      ],
+      "source_check": {
+        "date": "2026-12-28",
+        "summary": "Matched Brierly and Armorhill access to PRT and city boundary data. Compared age labels, January deadline and return trips against each dated library session."
+      },
+      "previous_version": "Existing editorial page. Persistent URL and actual reporting update date."
+    },
+    {
+      "section": "neighborhoods",
+      "slug": "north-oakland",
+      "url": "https://www.thepittsburghwire.com/neighborhoods/north-oakland/",
+      "status": "updated_verified",
+      "production_commit": "d71306e527fb78c32b7fca6977c4830b3a419385",
+      "content_review": "Verified two people per ticket, door vs performance time, travel and parking examples, museum admission, source letter archives and ticket process.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/neighborhoods/north-oakland/",
+        "verified_at": "2026-12-28T15:42:11.968755+00:00",
+        "http": 200,
+        "words": 2594,
+        "body_sha256": "9af5a2c1bf47a62df4eb456354a4fe8657840598d1e46466833e7bca6c1a773c",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-28"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_paragraph_words_chrome": 2594,
+        "count_note": "Local guide only, excluding date, jumps, maps, navigation, shared references and footer.",
+        "horizontal_overflow_px": 0,
+        "broken_fragment_targets": 0,
+        "main_sitemap_occurrences": 1,
+        "news_sitemap_occurrences": 0,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission.",
+        "brave_at": "2026-12-28T15:43:52.579Z",
+        "date_modified": "2026-12-28"
+      },
+      "follow_up_check_from": "2026-12-30",
+      "follow_up": "Review Dec 30–31, January 2 holiday gallery hours. January 13–14 talks, January 18 admission, January 30, February 3 by 4 p.m. and Feb 5–7 availability and winter travel. Archive dates after Feb 6.",
+      "follow_up_sources": [
+        "https://www.soldiersandsailorshall.org/events/ill-be-seeing-you-a-live-love-letters-reading-2/",
+        "https://ssmh.givecloud.co/product/54D9DA4/2027-ill-be-seeing-you-a-live-reading-of-love-letters",
+        "https://www.soldiersandsailorshall.org/visit-explore/visit-our-museum/",
+        "https://www.pc.pitt.edu/visitor-and-daily-parking",
+        "https://www.rideprt.org/developerresources/GTFS.zip",
+        "https://truetime.rideprt.org/",
+        "https://www.soldiersandsailorshall.org/",
+        "https://www.soldiersandsailorshall.org/give-support/join/annual-military-pass/",
+        "https://www.soldiersandsailorshall.org/give-support/join/friends-membership/",
+        "https://www.soldiersandsailorshall.org/learn-educate/guided-tours/",
+        "https://www.soldiersandsailorshall.org/learn-educate/virtual-programs/",
+        "https://www.soldiersandsailorshall.org/event-overview/",
+        "https://www.heinzhistorycenter.org/blog/detre-library-archives-arthur-buchmans-cards-home/",
+        "https://www.soldiersandsailorshall.org/visit-explore/artifact-donations/"
+      ],
+      "related_links": [
+        "/news/north-oakland-hybrid-parking-winthrop-filmore",
+        "/news/pittsburgh-prt-sunday-bus-routes-weekend-schedule",
+        "/guides/plan-soldiers-sailors-artifact-story-visit/"
+      ],
+      "source_check": {
+        "date": "2026-12-28",
+        "summary": "Verified two people per ticket, door vs performance time, travel and parking examples, museum admission, source letter archives and ticket process."
+      },
+      "previous_version": "Existing editorial page. Persistent URL and actual reporting update date."
+    },
+    {
+      "section": "neighborhoods",
+      "slug": "north-shore",
+      "url": "https://www.thepittsburghwire.com/neighborhoods/north-shore/",
+      "status": "updated_verified",
+      "production_commit": "d71306e527fb78c32b7fca6977c4830b3a419385",
+      "content_review": "Followed PNC statues around both streets, matched Gateway journeys with Red Line, Jan 1 discounts and current public fares. Confirmed the separate dated science center tickets.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/neighborhoods/north-shore/",
+        "verified_at": "2026-12-28T15:42:11.973899+00:00",
+        "http": 200,
+        "words": 2788,
+        "body_sha256": "751cece67371097ee6cc4a260f471ef766b720db814cb89c84f24d606fcd7043",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-28"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_paragraph_words_chrome": 2788,
+        "count_note": "Local guide only, excluding date, jumps, maps, navigation, shared references and footer.",
+        "horizontal_overflow_px": 0,
+        "broken_fragment_targets": 0,
+        "main_sitemap_occurrences": 1,
+        "news_sitemap_occurrences": 0,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission.",
+        "brave_at": "2026-12-28T15:44:00.526Z",
+        "date_modified": "2026-12-28"
+      },
+      "follow_up_check_from": "2026-12-29",
+      "follow_up": "Check museum hours December 29–31, holiday tickets and rates January 1–3, January 5, 7–9 for hours and trains. Check schedule after Feb 20.",
+      "follow_up_sources": [
+        "https://www.mlb.com/pirates/ballpark/history",
+        "https://www.mlb.com/pirates/ballpark/transportation",
+        "https://www.rideprt.org/Services/riding-the-t/",
+        "https://www.mlb.com/pirates/ballpark/transportation/light-rail",
+        "https://www.mlb.com/pirates/ballpark/transportation/parking/north-shore-traffic-and-parking",
+        "https://www.rideprt.org/developerresources/",
+        "https://www.rideprt.org/Services/plan-your-trip/",
+        "https://www.warhol.org/museum-admission/",
+        "https://press.warhol.org/press/museum-press-kit/",
+        "https://www.warhol.org/tips-for-visiting/",
+        "https://www.warhol.org/accessibility/",
+        "https://kaminsciencecenter.org/visit/",
+        "https://kaminsciencecenter.org/visit/pricing-and-tickets/",
+        "https://kaminsciencecenter.org/holiday/",
+        "https://my.carnegiemuseums.org/176940/176941"
+      ],
+      "related_links": [
+        "/news/andy-warhol-bridge-centennial-pittsburgh-2026",
+        "/news/kamin-science-center-half-price-holiday-admission-pittsburgh-2026"
+      ],
+      "source_check": {
+        "date": "2026-12-28",
+        "summary": "Followed PNC statues around both streets, matched Gateway journeys with Red Line, Jan 1 discounts and current public fares. Confirmed the separate dated science center tickets."
+      },
+      "previous_version": "Existing editorial page. Persistent URL and actual reporting update date."
+    },
+    {
+      "section": "neighborhoods",
+      "slug": "northview-heights",
+      "url": "https://www.thepittsburghwire.com/neighborhoods/northview-heights/",
+      "status": "updated_verified",
+      "production_commit": "d71306e527fb78c32b7fca6977c4830b3a419385",
+      "content_review": "Matched clinic holiday closure against first Saturday rotation, measured 6 bus trip and arrival margin, compared family center hours and apartment address notices.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/neighborhoods/northview-heights/",
+        "verified_at": "2026-12-28T15:42:11.978742+00:00",
+        "http": 200,
+        "words": 2623,
+        "body_sha256": "47146544c0f6d01b402335c1c3c8966c84c2fe38323ac092dc39b8687527423a",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-28"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_paragraph_words_chrome": 2623,
+        "count_note": "Local guide only, excluding date, jumps, maps, navigation, shared references and footer.",
+        "horizontal_overflow_px": 0,
+        "broken_fragment_targets": 0,
+        "main_sitemap_occurrences": 1,
+        "news_sitemap_occurrences": 0,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission.",
+        "brave_at": "2026-12-28T15:44:09.663Z",
+        "date_modified": "2026-12-28"
+      },
+      "follow_up_check_from": "2026-12-31",
+      "follow_up": "Reconfirm holiday closure and Jan 2 desk. Jan 4–8 bus and family hours. Jan 19, 28, 30, Feb 6, 20 and monthly until move-in dates agree.",
+      "follow_up_sources": [
+        "https://www.nschc.org/locations",
+        "https://www.nschc.org/contact",
+        "https://www.nschc.org/events1/closed-for-new-years",
+        "https://www.nschc.org/after-hours",
+        "https://www.nschc.org/healthcare-services/medical-services",
+        "https://www.nschc.org/patient-information",
+        "https://www.rideprt.org/globalassets/active-schedules/6.pdf",
+        "https://data.wprdc.org/dataset/pittsburgh-street-centerlines",
+        "https://www.rideprt.org/fares-and-payment",
+        "https://www.rideprt.org/developerresources/",
+        "https://www.rideprt.org/Services/plan-your-trip/",
+        "https://ulpgh.org/program/family-support-center-at-northview-heights/",
+        "https://familycenters.alleghenycounty.us/locations/",
+        "https://ulpgh.org/wp-content/uploads/2024/07/Northview-Heights-Family-Support-Center-Trifold-Brochure.pdf",
+        "https://www.hacp.gov/About-Us/News-and-Public-Information/Press-Releases/2026/HACPs-Creative-Arts-Corner-Studios-Encourage-Students-to-Explore-Their-Imaginations",
+        "https://www.hacp.gov/Supportive-Services/Digital-Literacy/Creative-Arts-Corner",
+        "https://www.hacp.gov/Supportive-Services",
+        "https://www.hacp.gov/Find-Housing/Housing-Options/Public-Housing-Communities/HACP-Managed-Communities/Northview-Heights-High-Rise-Senior-Community",
+        "https://www.hacp.gov/About-Us/News-and-Public-Information/Press-Releases/2026/Remember-the-Time-Celebrate-the-History-of-Northview-Heights-With-a-Time-Capsule-Ceremony-and-New-Northview-Midrise-Construction-Update",
+        "https://www.hacp.gov/About-Us/In-Progress-Development-Projects/Northview-Heights-Mid-Rise"
+      ],
+      "related_links": [
+        "/neighborhoods/summer-hill/",
+        "/neighborhoods/bedford-dwellings/"
+      ],
+      "source_check": {
+        "date": "2026-12-28",
+        "summary": "Matched clinic holiday closure against first Saturday rotation, measured 6 bus trip and arrival margin, compared family center hours and apartment address notices."
+      },
+      "previous_version": "Existing editorial page. Persistent URL and actual reporting update date."
+    },
+    {
+      "section": "neighborhoods",
+      "slug": "oakwood",
+      "url": "https://www.thepittsburghwire.com/neighborhoods/oakwood/",
+      "status": "updated_verified",
+      "production_commit": "d71306e527fb78c32b7fca6977c4830b3a419385",
+      "content_review": "Cross-checked 180-foot field, tennis inventory, city permit windows, 31 route wait times and Pirates funding dates. Identified historic spring schedule year.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/neighborhoods/oakwood/",
+        "verified_at": "2026-12-28T15:42:11.983135+00:00",
+        "http": 200,
+        "words": 2596,
+        "body_sha256": "fe62995209b9b25a29be5ff899396eb02201f3b227aed67f3e6d6625899a4a09",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-28"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_paragraph_words_chrome": 2596,
+        "count_note": "Local guide only, excluding date, jumps, maps, navigation, shared references and footer.",
+        "horizontal_overflow_px": 0,
+        "broken_fragment_targets": 0,
+        "main_sitemap_occurrences": 1,
+        "news_sitemap_occurrences": 0,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission.",
+        "brave_at": "2026-12-28T15:44:19.172Z",
+        "date_modified": "2026-12-28"
+      },
+      "follow_up_check_from": "2027-01-04",
+      "follow_up": "Confirm Jan 8 and 9 service. Watch spring field permit release monthly, recheck Feb 20 PRT and March 27, April 3 for youth funding.",
+      "follow_up_sources": [
+        "https://www.pittsburghpa.gov/Recreation-Events/CitiParks/Our-Parks",
+        "https://www.pittsburghpa.gov/files/assets/city/v/1/parks/documents/13610_parks_listing_guide__final.pdf#page=33",
+        "https://www.pittsburghpa.gov/City-Government/The-City-Council/Districts/Kim-Salinetro-District-2",
+        "https://data.wprdc.org/dataset/neighborhoods2",
+        "https://www.rideprt.org/developerresources/",
+        "https://www.rideprt.org/globalassets/active-schedules/31.pdf",
+        "https://www.rideprt.org/Services/plan-your-trip/",
+        "https://www.pittsburghpa.gov/files/assets/city/v/1/parks/documents/23762_dpw_field_information_updated_1.16.24.pdf#page=3",
+        "https://www.pittsburghpa.gov/Recreation-Events/CitiParks/Tennis/Tennis-Permit-Rules",
+        "https://pittsburgh.recdesk.com/Community/Home",
+        "https://www.pittsburghpa.gov/files/assets/city/v/2/parks/documents/outdoor-tennis-pickleball-court-rules.pdf",
+        "https://www.pittsburghpa.gov/files/assets/city/v/1/parks/documents/field-court-permitting-policy-fall-2026_revised-10.20.26.pdf#page=5",
+        "https://www.pittsburghpa.gov/Recreation-Events/CitiParks/Park-Permits/Sports-Field-Permit",
+        "https://www.mlb.com/pirates/community/youth-baseball-softball/fields-for-kids"
+      ],
+      "related_links": [
+        "/neighborhoods/east-carnegie/",
+        "/neighborhoods/crafton-heights/"
+      ],
+      "source_check": {
+        "date": "2026-12-28",
+        "summary": "Cross-checked 180-foot field, tennis inventory, city permit windows, 31 route wait times and Pirates funding dates. Identified historic spring schedule year."
+      },
+      "previous_version": "Existing editorial page. Persistent URL and actual reporting update date."
+    },
+    {
+      "section": "neighborhoods",
+      "slug": "overbrook",
+      "url": "https://www.thepittsburghwire.com/neighborhoods/overbrook/",
+      "status": "updated_verified",
+      "production_commit": "d71306e527fb78c32b7fca6977c4830b3a419385",
+      "content_review": "Checked 2027 books by year, registration lead time, school forms, Fairhaven access, Route 51 and limited trips against the posted timetable.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/neighborhoods/overbrook/",
+        "verified_at": "2026-12-28T15:42:11.987317+00:00",
+        "http": 200,
+        "words": 2789,
+        "body_sha256": "27d628e6422ab912f033ee50debe7a6aec6b5b9b1355e2135d9347ceff0bc6f2",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-28"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_paragraph_words_chrome": 2789,
+        "count_note": "Local guide only, excluding date, jumps, maps, navigation, shared references and footer.",
+        "horizontal_overflow_px": 0,
+        "broken_fragment_targets": 0,
+        "main_sitemap_occurrences": 1,
+        "news_sitemap_occurrences": 0,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission.",
+        "brave_at": "2026-12-28T15:44:28.463Z",
+        "date_modified": "2026-12-28"
+      },
+      "follow_up_check_from": "2027-01-04",
+      "follow_up": "Check Jan 4, 8–9, 16, Feb 1, Feb 20 transit and February 22 through March 8 book arrival estimate.",
+      "follow_up_sources": [
+        "https://www.readingreadypittsburgh.org/dpil",
+        "https://www.readingreadypittsburgh.org/pittsburgh-zip-codes",
+        "https://www.pittsburghpa.gov/News-articles/Homepage/O%E2%80%99Connor-Administration-Reading-Ready-Pittsburgh-and-Partners-Announce-Expansion-of-Dolly-Parton%E2%80%99s-Imagination-Library-and-New-%E2%80%9CImagine-Free-Books-for-All-Children%E2%80%9D-Campaign",
+        "https://imaginationlibrary.com/usa/affiliate/PAPITTSBURGH/",
+        "https://www.readingreadypittsburgh.org/contact",
+        "https://imaginationlibrary.com/usa/book-list/",
+        "https://www.pittsburghpa.gov/Business-Development/City-Planning/City-Planning-Programs/Our-Greenways",
+        "https://www.pittsburghpa.gov/Recreation-Events/CitiParks/Our-Parks",
+        "https://aclalibraries.org/clp-carrick/",
+        "https://aclalibraries.org/clp-brookline/",
+        "https://www.readingreadypittsburgh.org/subpage-b-is-for-books",
+        "https://www.rideprt.org/developerresources/GTFS.zip",
+        "https://truetime.rideprt.org/",
+        "https://www.pghschools.org/about/enrollment/magnet-schools-homepage",
+        "https://www.pghschools.org/academics/early-childhood-programs/early-childhood-home",
+        "https://discover.pps.k12.pa.us/pdf/show/all",
+        "https://www.pghschools.org/schools/k-5/concord",
+        "https://www.pghschools.org/schools/k-8/brookline",
+        "https://www.pghschools.org/about/enrollment/home",
+        "https://www.pghschools.org/about/enrollment/welcome-wednesdays"
+      ],
+      "related_links": [
+        "/news/pittsburgh-public-schools-winter-break-2026-2027",
+        "/news/pittsburgh-greenways-volunteer-stewardship-garden-program",
+        "/neighborhoods/carrick/",
+        "/news/pittsburgh-public-schools-magnet-lottery-january-8-2027"
+      ],
+      "source_check": {
+        "date": "2026-12-28",
+        "summary": "Checked 2027 books by year, registration lead time, school forms, Fairhaven access, Route 51 and limited trips against the posted timetable."
+      },
+      "previous_version": "Existing editorial page. Persistent URL and actual reporting update date."
+    },
+    {
+      "section": "news",
+      "slug": "kamin-science-center-half-price-holiday-admission-pittsburgh-2026",
+      "url": "https://www.thepittsburghwire.com/news/kamin-science-center-half-price-holiday-admission-pittsburgh-2026",
+      "status": "updated_verified",
+      "production_commit": "d71306e527fb78c32b7fca6977c4830b3a419385",
+      "content_review": "At 10:17 a.m. ET in Chrome clicked noon on each of Jan 1, 2 and 3 via the main calendar. All three showed $12.50, $10, $7.50, $0. Compared the event list with museum entry hours. No reservations.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/kamin-science-center-half-price-holiday-admission-pittsburgh-2026",
+        "verified_at": "2026-12-28T15:42:11.991290+00:00",
+        "http": 200,
+        "words": 2646,
+        "body_sha256": "291becca3e668245d5e42a1eb216b9f03ea9fbb87d01f42d05a630f2a07c93a2",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-28"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_paragraph_words_chrome": 2646,
+        "count_note": "Counted visible main paragraphs. Excluded headings, related links and surrounding layout.",
+        "horizontal_overflow_px": 0,
+        "broken_fragment_targets": 0,
+        "main_sitemap_occurrences": 1,
+        "news_sitemap_occurrences": 0,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission.",
+        "brave_at": "2026-12-28T15:44:40.735Z",
+        "date_modified": "2026-12-28"
+      },
+      "follow_up_check_from": "2026-12-29",
+      "follow_up": "Check remaining entry times for Dec 29 through Jan 3. Confirm midday January listings Dec 31 and Jan 1. Retire discount after January 3.",
+      "follow_up_sources": [
+        "https://my.carnegiemuseums.org/",
+        "https://kaminsciencecenter.org/holiday/",
+        "https://my.carnegiemuseums.org/events/kamin-general-admission26?endDate=2027-01-03&kid=1&site=KSC&startDate=2026-11-28&view=list",
+        "https://kaminsciencecenter.org/visit/hours-and-closures/",
+        "https://my.carnegiemuseums.org/176940/178130",
+        "https://my.carnegiemuseums.org/176940/176941",
+        "https://my.carnegiemuseums.org/176940/176942",
+        "https://kaminsciencecenter.org/visit/pricing-and-tickets/",
+        "https://kaminsciencecenter.org/exhibits/requin-submarine/",
+        "https://kaminsciencecenter.org/exhibits/miniature-railroad/",
+        "https://baynelibrary.org/about/history/",
+        "https://kaminsciencecenter.org/exhibits/little-learner-clubhouse/",
+        "https://kaminsciencecenter.org/visit/parking/",
+        "https://kaminsciencecenter.org/visit/",
+        "https://kaminsciencecenter.org/visit/accessibility/"
+      ],
+      "related_links": [
+        "/news/highmark-first-night-pittsburgh-new-years-eve-2027",
+        "/news/free-pittsburgh-teen-museum-events-wintertide-kamin-2027",
+        "/guides/read-transit-service-alert/",
+        "/guides/plan-kamin-science-center-visit/"
+      ],
+      "source_check": {
+        "date": "2026-12-28",
+        "summary": "At 10:17 a.m. ET in Chrome clicked noon on each of Jan 1, 2 and 3 via the main calendar. All three showed $12.50, $10, $7.50, $0. Compared the event list with museum entry hours. No reservations."
+      },
+      "original_publication_date": "2026-11-29",
+      "previous_version": "Existing editorial page. Persistent URL and actual reporting update date."
+    },
+    {
+      "section": "news",
+      "slug": "pittsburgh-i279-i579-lane-restrictions-november-30-december-4-2026",
+      "url": "https://www.thepittsburghwire.com/news/pittsburgh-i279-i579-lane-restrictions-november-30-december-4-2026",
+      "status": "updated_verified",
+      "production_commit": "d71306e527fb78c32b7fca6977c4830b3a419385",
+      "content_review": "Compared ramp and reversible windows with HOV gates. At 10:19 a.m. the 511PA table showed no match. Report preserves uncertainty, separates inbound and outbound and Tuesday Verona.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/pittsburgh-i279-i579-lane-restrictions-november-30-december-4-2026",
+        "verified_at": "2026-12-28T15:42:11.994889+00:00",
+        "http": 200,
+        "words": 2412,
+        "body_sha256": "4586988ed0a6bd000b357187b1933cb916a93e4c63af4d5792d8cfa8e8363b30",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-28"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_paragraph_words_chrome": 2412,
+        "count_note": "Counted visible main paragraphs. Excluded headings, related links and surrounding layout.",
+        "horizontal_overflow_px": 0,
+        "broken_fragment_targets": 0,
+        "main_sitemap_occurrences": 1,
+        "news_sitemap_occurrences": 0,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission.",
+        "brave_at": "2026-12-28T15:44:53.241Z",
+        "date_modified": "2026-12-28"
+      },
+      "follow_up_check_from": "2026-12-28",
+      "follow_up": "Dec 28 after 2 and 3 p.m. verify PennDOT, 511PA, HOV and Verona hours. Check Tue Dec 29 before 9 and after 3.",
+      "follow_up_sources": [
+        "https://www.511pa.com/list/events/traffic",
+        "https://www.pa.gov/agencies/penndot/news-and-media/newsroom/district-11/2026/i-279-anti-icing-system-maintenance-work-continues-monday-in-all",
+        "https://www.pa.gov/agencies/penndot/regional-offices/district-11/hov",
+        "https://www.pa.gov/agencies/penndot/news-and-media/newsroom/district-11/2026/i-279--i-579--high-occupancy-vehicle--hov--lane-inspection-activ",
+        "https://engagement.alleghenycounty.us/jacks-run-bridge-no-3-replacement-project",
+        "https://www.pa.gov/agencies/penndot/news-and-media/newsroom/district-11/2026/route-2073-allegheny-river-boulevard-vegetation-maintenance-work",
+        "https://www.pa.gov/agencies/penndot/news-and-media/newsroom/district-11/2026/edgewood-avenue-lane-closures-begin-monday-in-edgewood",
+        "https://www.pa.gov/agencies/penndot/news-and-media/newsroom/district-11/2026/i-376-parkway-east-ramp-restrictions-begin-friday-night-in-alleg",
+        "https://www.pa.gov/agencies/penndot/news-and-media/newsroom/district-11/2026/i-376-parkway-east-ramp-closures-next-week-in-churchill",
+        "https://www.511pa.com/",
+        "https://www.pa.gov/agencies/penndot/news-and-media/media-resources/511pa"
+      ],
+      "related_links": [
+        "/news/jacks-run-bridge-ross-replacement-detour-november-2026",
+        "/guides/read-street-closure-notice/"
+      ],
+      "source_check": {
+        "date": "2026-12-28",
+        "summary": "Compared ramp and reversible windows with HOV gates. At 10:19 a.m. the 511PA table showed no match. Report preserves uncertainty, separates inbound and outbound and Tuesday Verona."
+      },
+      "original_publication_date": "2026-11-28",
+      "previous_version": "Existing editorial page. Persistent URL and actual reporting update date."
+    },
+    {
+      "section": "news",
+      "slug": "poketa-road-closure-penn-hills-detour-december-2026",
+      "url": "https://www.thepittsburghwire.com/news/poketa-road-closure-penn-hills-detour-december-2026",
+      "status": "updated_verified",
+      "production_commit": "d71306e527fb78c32b7fca6977c4830b3a419385",
+      "content_review": "Checked Penn Hills and PennDOT plus the 511PA traffic list at 10:19 a.m. No matching current notice. Retained explicit uncertainty and local trip and food pickup details.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/poketa-road-closure-penn-hills-detour-december-2026",
+        "verified_at": "2026-12-28T15:42:11.998400+00:00",
+        "http": 200,
+        "words": 2268,
+        "body_sha256": "7f3c174eac5948b8e4dc13d1a407b5853143ac72d11603078feb3269368f2f93",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-28"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_paragraph_words_chrome": 2268,
+        "count_note": "Counted visible main paragraphs. Excluded headings, related links and surrounding layout.",
+        "horizontal_overflow_px": 0,
+        "broken_fragment_targets": 0,
+        "main_sitemap_occurrences": 1,
+        "news_sitemap_occurrences": 0,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission.",
+        "brave_at": "2026-12-28T15:44:59.940Z",
+        "date_modified": "2026-12-28"
+      },
+      "follow_up_check_from": "2026-12-28",
+      "follow_up": "Dec 28 before 11:15, noon, 12:15, 1:15 and 2, check mobile pickup schedule and retire elapsed information. Check Penn Hills and PennDOT daily for a dated route status.",
+      "follow_up_sources": [
+        "https://www.511pa.com/list/events/traffic",
+        "https://www.pa.gov/agencies/penndot/regional-offices/district-11",
+        "https://pennhillspa.gov/penndot-road-closure-notice-poketa-road-sr-2074/",
+        "https://www.pa.gov/agencies/penndot/news-and-media/newsroom/district-11/2026/route-2074-poketa-road-emergency-repair-project-begins-tuesday-i",
+        "https://www.pa.gov/agencies/penndot/news-and-media/newsroom/district-11/2026/reminder--route-2074-poketa-road-emergency-repair-project-begins",
+        "https://pennhillspa.gov/bulletin-board/",
+        "https://www.511pa.com/",
+        "https://www.511pa.com/about/faq",
+        "https://www.511pa.com/about/help",
+        "https://www.phsd.org/departments/transportation",
+        "https://www.phsd.org/departments/transportation/bus-status",
+        "https://lms.phsd.org/about-us/newsroomlms/news-detailslms/~board/superintendent/post/phamily-holiday-food-drive-distribution-set-for-dec-28",
+        "https://www.pa.gov/agencies/penndot/news-and-media/newsroom/district-11/2026/shannon-road--poketa-road-improvement-project-begins-tuesday-in-",
+        "https://www.pa.gov/services/penndot/report-a-roadway-concern",
+        "https://pennhillspa.gov/public-works/"
+      ],
+      "related_links": [
+        "/municipalities/penn-hills-municipality/",
+        "/guides/read-street-closure-notice/"
+      ],
+      "source_check": {
+        "date": "2026-12-28",
+        "summary": "Checked Penn Hills and PennDOT plus the 511PA traffic list at 10:19 a.m. No matching current notice. Retained explicit uncertainty and local trip and food pickup details."
+      },
+      "original_publication_date": "2026-11-28",
+      "previous_version": "Existing editorial page. Persistent URL and actual reporting update date."
+    },
+    {
+      "section": "news",
+      "slug": "pittsburgh-public-schools-winter-break-2026-2027",
+      "url": "https://www.thepittsburghwire.com/news/pittsburgh-public-schools-winter-break-2026-2027",
+      "status": "updated_verified",
+      "production_commit": "d71306e527fb78c32b7fca6977c4830b3a419385",
+      "content_review": "Confirmed scheduled Jan 4 return, reviewed the winter registration and remaining dates, site hours and Thursday closure against district and city sources.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/pittsburgh-public-schools-winter-break-2026-2027",
+        "verified_at": "2026-12-28T15:42:12.001975+00:00",
+        "http": 200,
+        "words": 2679,
+        "body_sha256": "3210032bf217c4c95fd66110ce05f752422f31c1e82580dbeb9be0543f9c5436",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-28"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_paragraph_words_chrome": 2679,
+        "count_note": "Counted visible main paragraphs. Excluded headings, related links and surrounding layout.",
+        "horizontal_overflow_px": 0,
+        "broken_fragment_targets": 0,
+        "main_sitemap_occurrences": 1,
+        "news_sitemap_occurrences": 0,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission.",
+        "brave_at": "2026-12-28T15:45:07.200Z",
+        "date_modified": "2026-12-28"
+      },
+      "follow_up_check_from": "2026-12-29",
+      "follow_up": "Call or check dated camp posts daily to Dec 31. Recheck December 31 close, January 1 lead and January 4 school calendar and January 8 deadline.",
+      "follow_up_sources": [
+        "https://www.pghschools.org/calendar",
+        "https://resources.finalsite.net/images/v1784221690/pghschoolsorg/rgkcjoroklzdfk98ojeq/PPS-2026-27-Calendar-11x17.pdf",
+        "https://www.pittsburghpa.gov/News-articles/Homepage/Mayor-Corey-O%E2%80%99Connor-Announces-CitiParks-Winter-Camps-to-Support-Pittsburgh-Families-During-Holiday-Break",
+        "https://content.govdelivery.com/bulletins/gd/PAPITT-42a89c5",
+        "https://www.pittsburghpa.gov/Recreation-Events/Park-Facilities/Recreation-Centers",
+        "https://www.pittsburghpa.gov/Recreation-Events/CitiParks/Recreation-Centers/Magee-Recreation-Center",
+        "https://www.pittsburghpa.gov/Recreation-Events/CitiParks/Recreation-Centers/Ammon-Recreation-Center",
+        "https://www.pittsburghpa.gov/Recreation-Events/CitiParks/Recreation-Centers/Jefferson-Recreation-Center",
+        "https://www.pittsburghpa.gov/Recreation-Events/CitiParks/Recreation-Centers/West-Penn-Recreation-Center",
+        "https://carnegiemnh.org/event/wintertide-teen-lounge/",
+        "https://www.alleghenycounty.us/Government/Elections/I-Voted-Sticker-Contest",
+        "https://carnegielibrary.libcal.com/hours/",
+        "https://acla.overdrive.com/",
+        "https://pittsburghfoodbank.org/find-food/get-help/",
+        "https://rideprt.org/newsroom/news-releases/holiday-service-information--pittsburgh-regional-transit/",
+        "https://kaminsciencecenter.org/holiday/",
+        "https://www.pghschools.org/",
+        "https://www.pghschools.org/about/delays-and-closures",
+        "https://www.pghschools.org/departments/transportation/faq"
+      ],
+      "related_links": [
+        "/news/pittsburgh-winter-break-camps-december-2026",
+        "/news/free-pittsburgh-teen-museum-events-wintertide-kamin-2027",
+        "/news/allegheny-county-student-i-voted-sticker-contest-2026",
+        "/guides/plan-carnegie-library-visit/",
+        "/news/pittsburgh-library-digital-reading-audiobooks",
+        "/news/highmark-winter-glow-arts-landing-pittsburgh-2026",
+        "/news/pittsburgh-public-schools-magnet-lottery-january-8-2027"
+      ],
+      "source_check": {
+        "date": "2026-12-28",
+        "summary": "Confirmed scheduled Jan 4 return, reviewed the winter registration and remaining dates, site hours and Thursday closure against district and city sources."
+      },
+      "original_publication_date": "2026-11-28",
+      "previous_version": "Existing editorial page. Persistent URL and actual reporting update date."
+    },
+    {
+      "section": "neighborhoods",
+      "slug": "bedford-dwellings",
+      "url": "https://www.thepittsburghwire.com/neighborhoods/bedford-dwellings/",
+      "status": "updated_verified",
+      "production_commit": "d71306e527fb78c32b7fca6977c4830b3a419385",
+      "content_review": "Checked 2305 Bedford studio and 2217 Bedford gym records separately. Confirmed published holiday day vs standard timetable and avoided assumptions about seats.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/neighborhoods/bedford-dwellings/",
+        "verified_at": "2026-12-28T15:42:12.005684+00:00",
+        "http": 200,
+        "words": 3173,
+        "body_sha256": "c82ce82a48a39001cfb499fdefb462763c580f39b2ab385c11ab41be147ea2f8",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-28"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_paragraph_words_chrome": 3173,
+        "count_note": "Local guide only, excluding date, jumps, maps, navigation, shared references and footer.",
+        "horizontal_overflow_px": 0,
+        "broken_fragment_targets": 0,
+        "main_sitemap_occurrences": 1,
+        "news_sitemap_occurrences": 0,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission.",
+        "brave_at": "2026-12-28T15:45:21.354Z",
+        "date_modified": "2026-12-28"
+      },
+      "follow_up_check_from": "2026-12-29",
+      "follow_up": "Confirm holiday hours Dec 29 then Jan 4–6 restart, Jan 12 library, Jan 20 appointment and Jan 21 plans.",
+      "follow_up_sources": [
+        "https://www.hacp.gov/About-Us/News-and-Public-Information/Press-Releases/2026/HACPs-Creative-Arts-Corner-Studios-Encourage-Students-to-Explore-Their-Imaginations",
+        "https://www.hacp.gov/Supportive-Services/Digital-Literacy/Creative-Arts-Corner",
+        "https://pittsburghsymphony.org/production/111300/pso-in-the-libraries-clp-hill-district",
+        "https://www.pittsburghpa.gov/Recreation-Events/CitiParks/Recreation-Centers/Ammon-Recreation-Center",
+        "https://www.pittsburghpa.gov/News-articles/Homepage/Mayor-Corey-O%E2%80%99Connor-Announces-CitiParks-Winter-Camps-to-Support-Pittsburgh-Families-During-Holiday-Break",
+        "https://www.rideprt.org/globalassets/active-schedules/83.pdf",
+        "https://www.rideprt.org/Services/plan-your-trip/",
+        "https://www.hacp.gov/Supportive-Services/Clean-Slate-E3",
+        "https://www.hacp.gov/Supportive-Services/Resident-Employment",
+        "https://www.hacp.gov/Supportive-Services/Resident-Self-Sufficiency/Family-Self-Sufficiency-Program",
+        "https://www.hacp.gov/Supportive-Services",
+        "https://www.hacp.gov/Supportive-Services/Resident-Self-Sufficiency/Resident-Opportunity-and-Self-Sufficiency-Service-Coordinators",
+        "https://www.justharvest.org/freetaxprep",
+        "https://www.irs.gov/individuals/checklist-for-free-tax-return-preparation",
+        "https://www.hacp.gov/About-Us/Contact-Us",
+        "https://www.hacp.gov/Find-Housing/Housing-Options/Public-Housing-Communities/HACP-Managed-Communities/Bedford-Dwellings",
+        "https://www.hacp.gov/About-Us/In-Progress-Development-Projects/Choice-Neighborhoods-Bedford-Dwellings",
+        "https://www.hacp.gov/Find-Housing/Apply-for-Housing/Low-Income-Housing-Application",
+        "https://www.ura.org/media/W1siZiIsIjIwMjYvMTIvMDkvM2Z0bHc1dDgyel9ERUNFTUJFUl8yMDI2X1VSQV9SRUdVTEFSX0JPQVJEX01FRVRJTkdfQUdFTkRBX0ZJTkFMX3YyLnBkZiJdXQ/DECEMBER%202026%2B%20URA%20REGULAR%20BOARD%20MEETING%20AGENDA%20-FINAL-v2.pdf#page=2",
+        "https://www.ura.org/events/ura-annual-board-meeting-2027?day=01-21-2027",
+        "https://www.ura.org/pages/board-meeting-notices-agendas-and-minutes"
+      ],
+      "related_links": [
+        "/news/pittsburgh-public-schools-winter-break-2026-2027",
+        "/news/pittsburgh-symphony-library-concerts-2027-hill-district",
+        "/news/pittsburgh-winter-break-camps-december-2026",
+        "/news/bedford-dwellings-phase-two-hill-district-pittsburgh/",
+        "/guides/lower-hill-redevelopment-records/"
+      ],
+      "source_check": {
+        "date": "2026-12-28",
+        "summary": "Checked 2305 Bedford studio and 2217 Bedford gym records separately. Confirmed published holiday day vs standard timetable and avoided assumptions about seats."
+      },
+      "previous_version": "Existing editorial page. Persistent URL and actual reporting update date."
+    }
+  ],
+  "preflight": {
+    "repeatable_search_benchmarks": {
+      "entries": [
+        {
+          "section": "news",
+          "slug": "andy-warhol-museum-teen-dj-academy-pittsburgh-2027",
+          "query": "Warhol Teen DJ Academy Pittsburgh January 2027 how old stipend sign up",
+          "canonical_url": "https://www.thepittsburghwire.com/news/andy-warhol-museum-teen-dj-academy-pittsburgh-2027",
+          "baseline": {
+            "checked_at": "2026-12-28",
+            "footer_location": "Zelienople, Pennsylvania",
+            "source": "Google web search directly in Chrome with personalization off after publication. Linked headings on the results page, including existing Wire pages.",
+            "wire_article_on_first_page": false,
+            "wire_web_result_position": null,
+            "leading_relevant_sites": [
+              "www.warhol.org",
+              "www.warhol.org",
+              "www.tech25.org",
+              "www.warhol.org",
+              "www.facebook.com",
+              "www.warhol.org",
+              "www.warhol.org",
+              "www.warhol.org",
+              "www.pittsburghartscouncil.org"
+            ],
+            "linked_web_headings_checked": 9
+          },
+          "next_check": "2027-01-04",
+          "capture": "Repeat the query under matching conditions. Record organizer and competitor sites separately."
+        },
+        {
+          "section": "neighborhoods",
+          "slug": "mt-washington",
+          "query": "Mount Washington Pittsburgh food bank January 2027 Boggs Avenue grocery schedule",
+          "canonical_url": "https://www.thepittsburghwire.com/neighborhoods/mt-washington/",
+          "baseline": {
+            "checked_at": "2026-12-28",
+            "footer_location": "Zelienople, Pennsylvania",
+            "source": "Google web search directly in Chrome with personalization off after publication. Linked headings on the results page, including existing Wire pages.",
+            "wire_article_on_first_page": false,
+            "wire_web_result_position": null,
+            "leading_relevant_sites": [
+              "mtwashingtonfoodbank.org",
+              "pittsburghfoodbank.org",
+              "mtwashingtonfoodbank.org",
+              "pittsburghfoodbank.org",
+              "www.facebook.com",
+              "mtwashingtonfoodbank.org",
+              "www.facebook.com",
+              "mtwashingtonfoodbank.org"
+            ],
+            "linked_web_headings_checked": 8
+          },
+          "next_check": "2027-01-04",
+          "capture": "Repeat the query under matching conditions. Record organizer and competitor sites separately."
+        },
+        {
+          "section": "neighborhoods",
+          "slug": "mt-oliver",
+          "query": "why is mt oliver not part of pittsburgh",
+          "canonical_url": "https://www.thepittsburghwire.com/neighborhoods/mt-oliver/",
+          "baseline": {
+            "checked_at": "2026-12-28",
+            "footer_location": "Zelienople, Pennsylvania",
+            "source": "Google web search directly in Chrome with personalization off after publication. Linked headings on the results page, including existing Wire pages.",
+            "wire_article_on_first_page": false,
+            "wire_web_result_position": null,
+            "leading_relevant_sites": [
+              "www.reddit.com",
+              "en.wikipedia.org",
+              "www.wesa.fm",
+              "mtoliver.com",
+              "www.facebook.com",
+              "www.wtae.com",
+              "www.youtube.com",
+              "kids.kiddle.co"
+            ],
+            "linked_web_headings_checked": 8
+          },
+          "next_check": "2027-01-04",
+          "capture": "Repeat the query under matching conditions. Record organizer and competitor sites separately."
+        },
+        {
+          "section": "neighborhoods",
+          "slug": "new-homestead",
+          "query": "New Homestead Pittsburgh library January 8 science Carnegie Library Homestead 53L",
+          "canonical_url": "https://www.thepittsburghwire.com/neighborhoods/new-homestead/",
+          "baseline": {
+            "checked_at": "2026-12-28",
+            "footer_location": "Zelienople, Pennsylvania",
+            "source": "Google web search directly in Chrome with personalization off after publication. Linked headings on the results page, including existing Wire pages.",
+            "wire_article_on_first_page": false,
+            "wire_web_result_position": null,
+            "leading_relevant_sites": [
+              "carnegielibrary.org",
+              "carnegieofhomestead.com",
+              "carnegielibrary.org",
+              "carnegielibrary.org",
+              "www.pittsburghparent.com",
+              "carnegieofhomestead.com",
+              "www.facebook.com",
+              "www.carnegielibraryofhomestead.org",
+              "aclalibraries.org"
+            ],
+            "linked_web_headings_checked": 9
+          },
+          "next_check": "2027-01-04",
+          "capture": "Repeat the query under matching conditions. Record organizer and competitor sites separately."
+        },
+        {
+          "section": "neighborhoods",
+          "slug": "north-oakland",
+          "query": "Soldiers and Sailors love letters 2027 two tickets Pittsburgh parking bus 71B",
+          "canonical_url": "https://www.thepittsburghwire.com/neighborhoods/north-oakland/",
+          "baseline": {
+            "checked_at": "2026-12-28",
+            "footer_location": "Zelienople, Pennsylvania",
+            "source": "Google web search directly in Chrome with personalization off after publication. Linked headings on the results page, including existing Wire pages.",
+            "wire_article_on_first_page": false,
+            "wire_web_result_position": null,
+            "leading_relevant_sites": [
+              "www.civilwardealers.com",
+              "www.facebook.com",
+              "www.soldiersandsailorshall.org",
+              "allevents.in",
+              "www.vividseats.com",
+              "www.bandsintown.com",
+              "www.facebook.com",
+              "westernpa.assp.org",
+              "www.vividseats.com"
+            ],
+            "linked_web_headings_checked": 9
+          },
+          "next_check": "2027-01-04",
+          "capture": "Repeat the query under matching conditions. Record organizer and competitor sites separately."
+        },
+        {
+          "section": "neighborhoods",
+          "slug": "north-shore",
+          "query": "map of north shore pittsburgh",
+          "canonical_url": "https://www.thepittsburghwire.com/neighborhoods/north-shore/",
+          "baseline": {
+            "checked_at": "2026-12-28",
+            "footer_location": "Zelienople, Pennsylvania",
+            "source": "Google web search directly in Chrome with personalization off after publication. Linked headings on the results page, including existing Wire pages.",
+            "wire_article_on_first_page": false,
+            "wire_web_result_position": null,
+            "leading_relevant_sites": [
+              "townsquarepublications.com",
+              "maps.apple.com",
+              "www.mapquest.com",
+              "www.pinterest.com",
+              "maps.google.com",
+              "www.facebook.com",
+              "historicpittsburgh.org",
+              "friendsoftheriverfront.org"
+            ],
+            "linked_web_headings_checked": 8
+          },
+          "next_check": "2027-01-04",
+          "capture": "Repeat the query under matching conditions. Record organizer and competitor sites separately."
+        },
+        {
+          "section": "neighborhoods",
+          "slug": "northview-heights",
+          "query": "Northview Heights Pittsburgh clinic Saturday hours bus 6 Mt Pleasant North Side Christian Health Center",
+          "canonical_url": "https://www.thepittsburghwire.com/neighborhoods/northview-heights/",
+          "baseline": {
+            "checked_at": "2026-12-28",
+            "footer_location": "Zelienople, Pennsylvania",
+            "source": "Google web search directly in Chrome with personalization off after publication. Linked headings on the results page, including existing Wire pages.",
+            "wire_article_on_first_page": false,
+            "wire_web_result_position": null,
+            "leading_relevant_sites": [
+              "www.nschc.org",
+              "www.nschc.org",
+              "transitapp.com",
+              "moovitapp.com",
+              "www.solvhealth.com",
+              "www.bedsider.org",
+              "www.rideprt.org",
+              "www.transit.land",
+              "www.blackhealth.org"
+            ],
+            "linked_web_headings_checked": 9
+          },
+          "next_check": "2027-01-04",
+          "capture": "Repeat the query under matching conditions. Record organizer and competitor sites separately."
+        },
+        {
+          "section": "neighborhoods",
+          "slug": "oakwood",
+          "query": "Oakwood Park Pittsburgh baseball field size tennis courts reserve winter Route 31",
+          "canonical_url": "https://www.thepittsburghwire.com/neighborhoods/oakwood/",
+          "baseline": {
+            "checked_at": "2026-12-28",
+            "footer_location": "Zelienople, Pennsylvania",
+            "source": "Google web search directly in Chrome with personalization off after publication. Linked headings on the results page, including existing Wire pages.",
+            "wire_article_on_first_page": false,
+            "wire_web_result_position": null,
+            "leading_relevant_sites": [
+              "www.pittsburghpa.gov",
+              "oakwood-park-9.wheree.com",
+              "recplanet.com",
+              "www.crpr.org",
+              "media.alexandriava.gov",
+              "cityoffrederick.com",
+              "thenytrust.org",
+              "www.usmodernist.org",
+              "m.yelp.com"
+            ],
+            "linked_web_headings_checked": 9
+          },
+          "next_check": "2027-01-04",
+          "capture": "Repeat the query under matching conditions. Record organizer and competitor sites separately."
+        },
+        {
+          "section": "neighborhoods",
+          "slug": "overbrook",
+          "query": "Overbrook Pittsburgh Imagination Library 2027 book list free books by mail",
+          "canonical_url": "https://www.thepittsburghwire.com/neighborhoods/overbrook/",
+          "baseline": {
+            "checked_at": "2026-12-28",
+            "footer_location": "Zelienople, Pennsylvania",
+            "source": "Google web search directly in Chrome with personalization off after publication. Linked headings on the results page, including existing Wire pages.",
+            "wire_article_on_first_page": false,
+            "wire_web_result_position": null,
+            "leading_relevant_sites": [
+              "imaginationlibrary.com",
+              "www.readingreadypittsburgh.org",
+              "www.facebook.com",
+              "imaginationlibrary.com",
+              "www.usatoday.com",
+              "www.facebook.com",
+              "imaginationlibrary.com",
+              "www.instagram.com",
+              "imaginationlibrary.com"
+            ],
+            "linked_web_headings_checked": 9
+          },
+          "next_check": "2027-01-04",
+          "capture": "Repeat the query under matching conditions. Record organizer and competitor sites separately."
+        },
+        {
+          "section": "news",
+          "slug": "kamin-science-center-half-price-holiday-admission-pittsburgh-2026",
+          "query": "Kamin Science Center half price January 2 2027 tickets Pittsburgh",
+          "canonical_url": "https://www.thepittsburghwire.com/news/kamin-science-center-half-price-holiday-admission-pittsburgh-2026",
+          "baseline": {
+            "checked_at": "2026-12-28",
+            "footer_location": "Zelienople, Pennsylvania",
+            "source": "Google web search directly in Chrome with personalization off after publication. Linked headings on the results page, including existing Wire pages.",
+            "wire_article_on_first_page": true,
+            "wire_web_result_position": 5,
+            "leading_relevant_sites": [
+              "kaminsciencecenter.org",
+              "www.upperstclairnews.com",
+              "kaminsciencecenter.org",
+              "kaminsciencecenter.org",
+              "https://www.thepittsburghwire.com/news/kamin-science-center-half-price-holiday-admission-pittsburgh-2026",
+              "www.facebook.com",
+              "kaminsciencecenter.org",
+              "kaminsciencecenter.org",
+              "nextpittsburgh.com"
+            ],
+            "linked_web_headings_checked": 9
+          },
+          "next_check": "2027-01-04",
+          "capture": "Repeat the query under matching conditions. Record organizer and competitor sites separately."
+        },
+        {
+          "section": "news",
+          "slug": "pittsburgh-i279-i579-lane-restrictions-november-30-december-4-2026",
+          "query": "Pittsburgh I-279 HOV lanes opening time December 28 2026 McKnight Road afternoon",
+          "canonical_url": "https://www.thepittsburghwire.com/news/pittsburgh-i279-i579-lane-restrictions-november-30-december-4-2026",
+          "baseline": {
+            "checked_at": "2026-12-28",
+            "footer_location": "Zelienople, Pennsylvania",
+            "source": "Google web search directly in Chrome with personalization off after publication. Linked headings on the results page, including existing Wire pages.",
+            "wire_article_on_first_page": true,
+            "wire_web_result_position": 3,
+            "leading_relevant_sites": [
+              "www.alleghenycounty.us",
+              "www.rideprt.org",
+              "https://www.thepittsburghwire.com/news/pittsburgh-i279-i579-lane-restrictions-november-30-december-4-2026",
+              "www.facebook.com",
+              "www.pa.gov",
+              "pennwatch.org",
+              "www.facebook.com",
+              "www.alleghenycounty.us",
+              "www.pennlive.com"
+            ],
+            "linked_web_headings_checked": 9
+          },
+          "next_check": "2027-01-04",
+          "capture": "Repeat the query under matching conditions. Record organizer and competitor sites separately."
+        },
+        {
+          "section": "news",
+          "slug": "poketa-road-closure-penn-hills-detour-december-2026",
+          "query": "Poketa Road Penn Hills through traffic update Rockcliff Claymont December 28 reopening",
+          "canonical_url": "https://www.thepittsburghwire.com/news/poketa-road-closure-penn-hills-detour-december-2026",
+          "baseline": {
+            "checked_at": "2026-12-28",
+            "footer_location": "Zelienople, Pennsylvania",
+            "source": "Google web search directly in Chrome with personalization off after publication. Linked headings on the results page, including existing Wire pages.",
+            "wire_article_on_first_page": true,
+            "wire_web_result_position": 1,
+            "leading_relevant_sites": [
+              "https://www.thepittsburghwire.com/news/poketa-road-closure-penn-hills-detour-december-2026",
+              "www.pa.gov",
+              "www.facebook.com",
+              "actapgh.org",
+              "pennhillspa.gov",
+              "triblive.com",
+              "www.facebook.com",
+              "www.facebook.com",
+              "x.com"
+            ],
+            "linked_web_headings_checked": 9
+          },
+          "next_check": "2027-01-04",
+          "capture": "Repeat the query under matching conditions. Record organizer and competitor sites separately."
+        },
+        {
+          "section": "news",
+          "slug": "pittsburgh-public-schools-winter-break-2026-2027",
+          "query": "Pittsburgh schools January 4 reopening winter camps December 31 2026 open centers",
+          "canonical_url": "https://www.thepittsburghwire.com/news/pittsburgh-public-schools-winter-break-2026-2027",
+          "baseline": {
+            "checked_at": "2026-12-28",
+            "footer_location": "Zelienople, Pennsylvania",
+            "source": "Google web search directly in Chrome with personalization off after publication. Linked headings on the results page, including existing Wire pages.",
+            "wire_article_on_first_page": false,
+            "wire_web_result_position": null,
+            "leading_relevant_sites": [
+              "www.wpxi.com",
+              "https://www.thepittsburghwire.com/news/pittsburgh-winter-break-camps-december-2026",
+              "www.yahoo.com",
+              "www.kidsburgh.org",
+              "www.pittsburghpa.gov",
+              "www.facebook.com",
+              "ma.to",
+              "www.pghschools.org",
+              "www.instagram.com"
+            ],
+            "linked_web_headings_checked": 9,
+            "other_wire_linked_position": 2,
+            "other_wire_url": "https://www.thepittsburghwire.com/news/pittsburgh-winter-break-camps-december-2026",
+            "other_wire_positions": [
+              [
+                2,
+                "https://www.thepittsburghwire.com/news/pittsburgh-winter-break-camps-december-2026"
+              ]
+            ]
+          },
+          "next_check": "2027-01-04",
+          "capture": "Repeat the query under matching conditions. Record organizer and competitor sites separately."
+        },
+        {
+          "section": "neighborhoods",
+          "slug": "bedford-dwellings",
+          "query": "Ammon Recreation Center Bedford Avenue Christmas break camp basketball hours Pittsburgh",
+          "canonical_url": "https://www.thepittsburghwire.com/neighborhoods/bedford-dwellings/",
+          "baseline": {
+            "checked_at": "2026-12-28",
+            "footer_location": "Zelienople, Pennsylvania",
+            "source": "Google web search directly in Chrome with personalization off after publication. Linked headings on the results page, including existing Wire pages.",
+            "wire_article_on_first_page": false,
+            "wire_web_result_position": null,
+            "leading_relevant_sites": [
+              "www.pittsburghpa.gov",
+              "www.pittsburghpa.gov",
+              "www.facebook.com",
+              "www.instagram.com",
+              "www.pittsburghpa.gov",
+              "www.facebook.com",
+              "www.pittsburghpa.gov",
+              "ammon-community-recreation-center.wheree.com",
+              "apm.activecommunities.com"
+            ],
+            "linked_web_headings_checked": 9
+          },
+          "next_check": "2027-01-04",
+          "capture": "Repeat the query under matching conditions. Record organizer and competitor sites separately."
+        }
+      ]
+    }
+  },
+  "search_submission_receipts": {
+    "date": "2026-12-28",
+    "indexnow": {
+      "http_status": 200,
+      "canonical_urls": [
+        "https://www.thepittsburghwire.com/news/andy-warhol-museum-teen-dj-academy-pittsburgh-2027",
+        "https://www.thepittsburghwire.com/neighborhoods/mt-washington/",
+        "https://www.thepittsburghwire.com/neighborhoods/mt-oliver/",
+        "https://www.thepittsburghwire.com/neighborhoods/new-homestead/",
+        "https://www.thepittsburghwire.com/neighborhoods/north-oakland/",
+        "https://www.thepittsburghwire.com/neighborhoods/north-shore/",
+        "https://www.thepittsburghwire.com/neighborhoods/northview-heights/",
+        "https://www.thepittsburghwire.com/neighborhoods/oakwood/",
+        "https://www.thepittsburghwire.com/neighborhoods/overbrook/",
+        "https://www.thepittsburghwire.com/news/kamin-science-center-half-price-holiday-admission-pittsburgh-2026",
+        "https://www.thepittsburghwire.com/news/pittsburgh-i279-i579-lane-restrictions-november-30-december-4-2026",
+        "https://www.thepittsburghwire.com/news/poketa-road-closure-penn-hills-detour-december-2026",
+        "https://www.thepittsburghwire.com/news/pittsburgh-public-schools-winter-break-2026-2027",
+        "https://www.thepittsburghwire.com/neighborhoods/bedford-dwellings/"
+      ],
+      "receipts": [
+        {
+          "urls": [
+            "https://www.thepittsburghwire.com/news/andy-warhol-museum-teen-dj-academy-pittsburgh-2027",
+            "https://www.thepittsburghwire.com/neighborhoods/mt-washington/",
+            "https://www.thepittsburghwire.com/neighborhoods/mt-oliver/",
+            "https://www.thepittsburghwire.com/neighborhoods/new-homestead/",
+            "https://www.thepittsburghwire.com/neighborhoods/north-oakland/",
+            "https://www.thepittsburghwire.com/neighborhoods/north-shore/",
+            "https://www.thepittsburghwire.com/neighborhoods/northview-heights/",
+            "https://www.thepittsburghwire.com/neighborhoods/oakwood/",
+            "https://www.thepittsburghwire.com/neighborhoods/overbrook/",
+            "https://www.thepittsburghwire.com/news/kamin-science-center-half-price-holiday-admission-pittsburgh-2026",
+            "https://www.thepittsburghwire.com/news/pittsburgh-i279-i579-lane-restrictions-november-30-december-4-2026",
+            "https://www.thepittsburghwire.com/news/poketa-road-closure-penn-hills-detour-december-2026",
+            "https://www.thepittsburghwire.com/news/pittsburgh-public-schools-winter-break-2026-2027",
+            "https://www.thepittsburghwire.com/neighborhoods/bedford-dwellings/"
+          ],
+          "submitted": "2026-12-28T15:42:12.533503+00:00",
+          "key_checked": true,
+          "http": 200,
+          "response": ""
+        }
+      ]
+    },
+    "brave": {
+      "directly_accepted_urls": [
+        "https://www.thepittsburghwire.com/news/andy-warhol-museum-teen-dj-academy-pittsburgh-2027",
+        "https://www.thepittsburghwire.com/neighborhoods/mt-washington/",
+        "https://www.thepittsburghwire.com/neighborhoods/mt-oliver/",
+        "https://www.thepittsburghwire.com/neighborhoods/new-homestead/",
+        "https://www.thepittsburghwire.com/neighborhoods/north-oakland/",
+        "https://www.thepittsburghwire.com/neighborhoods/north-shore/",
+        "https://www.thepittsburghwire.com/neighborhoods/northview-heights/",
+        "https://www.thepittsburghwire.com/neighborhoods/oakwood/",
+        "https://www.thepittsburghwire.com/neighborhoods/overbrook/",
+        "https://www.thepittsburghwire.com/news/kamin-science-center-half-price-holiday-admission-pittsburgh-2026",
+        "https://www.thepittsburghwire.com/news/pittsburgh-i279-i579-lane-restrictions-november-30-december-4-2026",
+        "https://www.thepittsburghwire.com/news/poketa-road-closure-penn-hills-detour-december-2026",
+        "https://www.thepittsburghwire.com/news/pittsburgh-public-schools-winter-break-2026-2027",
+        "https://www.thepittsburghwire.com/neighborhoods/bedford-dwellings/"
+      ],
+      "confirmation": "Success. Thank you for your submission.",
+      "confirmations": [
+        {
+          "url": "https://www.thepittsburghwire.com/news/andy-warhol-museum-teen-dj-academy-pittsburgh-2027",
+          "confirmed_at": "2026-12-28T15:43:14.340Z",
+          "confirmation": "Success. Thank you for your submission."
+        },
+        {
+          "url": "https://www.thepittsburghwire.com/neighborhoods/mt-washington/",
+          "confirmed_at": "2026-12-28T15:43:23.751Z",
+          "confirmation": "Success. Thank you for your submission."
+        },
+        {
+          "url": "https://www.thepittsburghwire.com/neighborhoods/mt-oliver/",
+          "confirmed_at": "2026-12-28T15:43:31.903Z",
+          "confirmation": "Success. Thank you for your submission."
+        },
+        {
+          "url": "https://www.thepittsburghwire.com/neighborhoods/new-homestead/",
+          "confirmed_at": "2026-12-28T15:43:44.704Z",
+          "confirmation": "Success. Thank you for your submission."
+        },
+        {
+          "url": "https://www.thepittsburghwire.com/neighborhoods/north-oakland/",
+          "confirmed_at": "2026-12-28T15:43:52.579Z",
+          "confirmation": "Success. Thank you for your submission."
+        },
+        {
+          "url": "https://www.thepittsburghwire.com/neighborhoods/north-shore/",
+          "confirmed_at": "2026-12-28T15:44:00.526Z",
+          "confirmation": "Success. Thank you for your submission."
+        },
+        {
+          "url": "https://www.thepittsburghwire.com/neighborhoods/northview-heights/",
+          "confirmed_at": "2026-12-28T15:44:09.663Z",
+          "confirmation": "Success. Thank you for your submission."
+        },
+        {
+          "url": "https://www.thepittsburghwire.com/neighborhoods/oakwood/",
+          "confirmed_at": "2026-12-28T15:44:19.172Z",
+          "confirmation": "Success. Thank you for your submission."
+        },
+        {
+          "url": "https://www.thepittsburghwire.com/neighborhoods/overbrook/",
+          "confirmed_at": "2026-12-28T15:44:28.463Z",
+          "confirmation": "Success. Thank you for your submission."
+        },
+        {
+          "url": "https://www.thepittsburghwire.com/news/kamin-science-center-half-price-holiday-admission-pittsburgh-2026",
+          "confirmed_at": "2026-12-28T15:44:40.735Z",
+          "confirmation": "Success. Thank you for your submission."
+        },
+        {
+          "url": "https://www.thepittsburghwire.com/news/pittsburgh-i279-i579-lane-restrictions-november-30-december-4-2026",
+          "confirmed_at": "2026-12-28T15:44:53.241Z",
+          "confirmation": "Success. Thank you for your submission."
+        },
+        {
+          "url": "https://www.thepittsburghwire.com/news/poketa-road-closure-penn-hills-detour-december-2026",
+          "confirmed_at": "2026-12-28T15:44:59.940Z",
+          "confirmation": "Success. Thank you for your submission."
+        },
+        {
+          "url": "https://www.thepittsburghwire.com/news/pittsburgh-public-schools-winter-break-2026-2027",
+          "confirmed_at": "2026-12-28T15:45:07.200Z",
+          "confirmation": "Success. Thank you for your submission."
+        },
+        {
+          "url": "https://www.thepittsburghwire.com/neighborhoods/bedford-dwellings/",
+          "confirmed_at": "2026-12-28T15:45:21.354Z",
+          "confirmation": "Success. Thank you for your submission."
+        }
+      ]
+    },
+    "follow_up_batches": [
+      {
+        "date": "2026-12-28",
+        "urls": [
+          "https://www.thepittsburghwire.com/",
+          "https://www.thepittsburghwire.com/neighborhoods",
+          "https://www.thepittsburghwire.com/news/",
+          "https://www.thepittsburghwire.com/news/arts-culture/",
+          "https://www.thepittsburghwire.com/news/neighborhoods/",
+          "https://www.thepittsburghwire.com/news/business/",
+          "https://www.thepittsburghwire.com/news/transit/"
+        ],
+        "indexnow_http_status": 200,
+        "brave_direct_confirmed": true,
+        "receipts": [
+          {
+            "url": "https://www.thepittsburghwire.com/",
+            "confirmed_at": "2026-12-28T15:45:30.367Z",
+            "confirmation": "Success. Thank you for your submission."
+          },
+          {
+            "url": "https://www.thepittsburghwire.com/neighborhoods",
+            "confirmed_at": "2026-12-28T15:45:36.625Z",
+            "confirmation": "Success. Thank you for your submission."
+          },
+          {
+            "url": "https://www.thepittsburghwire.com/news/",
+            "confirmed_at": "2026-12-28T15:45:42.719Z",
+            "confirmation": "Success. Thank you for your submission."
+          },
+          {
+            "url": "https://www.thepittsburghwire.com/news/arts-culture/",
+            "confirmed_at": "2026-12-28T15:45:49.432Z",
+            "confirmation": "Success. Thank you for your submission."
+          },
+          {
+            "url": "https://www.thepittsburghwire.com/news/neighborhoods/",
+            "confirmed_at": "2026-12-28T15:45:56.582Z",
+            "confirmation": "Success. Thank you for your submission."
+          },
+          {
+            "url": "https://www.thepittsburghwire.com/news/business/",
+            "confirmed_at": "2026-12-28T15:46:03.757Z",
+            "confirmation": "Success. Thank you for your submission."
+          },
+          {
+            "url": "https://www.thepittsburghwire.com/news/transit/",
+            "confirmed_at": "2026-12-28T15:46:13.532Z",
+            "confirmation": "Success. Thank you for your submission."
+          }
+        ]
+      }
+    ]
+  },
+  "direct_brave_remaining": 0,
+  "updated_navigation": {
+    "verification": [
+      {
+        "url": "https://www.thepittsburghwire.com/",
+        "status": 200,
+        "canonical": "https://www.thepittsburghwire.com/",
+        "verified": "2026-12-28T15:42:11.404079+00:00",
+        "linked": [
+          "https://www.thepittsburghwire.com/news/business/",
+          "https://www.thepittsburghwire.com/news/real-estate/",
+          "https://www.thepittsburghwire.com/news/development/",
+          "https://www.thepittsburghwire.com/news/people/",
+          "https://www.thepittsburghwire.com/news/pittsburgh-zoo-kamin-gift-orangutans-2026",
+          "https://www.thepittsburghwire.com/news/pittsburgh-per-scholas-free-tech-training-january-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-opera-partenope-capa-tickets-january-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-home-child-care-course-trying-together-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-glass-center-scholarships-january-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-foundation-fall-grants-food-access-arts-december-2026",
+          "https://www.thepittsburghwire.com/news/pittsburgh-first-time-homebuyer-down-payment-assistance",
+          "https://www.thepittsburghwire.com/news/station-square-pittsburgh-redevelopment-tif-plan-december-2026",
+          "https://www.thepittsburghwire.com/news/mellon-square-smithfield-street-restaurant-grant-pittsburgh",
+          "https://www.thepittsburghwire.com/news/westmoreland-museum-mlk-day-open-house-january-2027",
+          "https://www.thepittsburghwire.com/news/north-park-south-park-ice-skating-holiday-hours-prices-2026-2027",
+          "https://www.thepittsburghwire.com/news/national-aviary-internship-open-house-pittsburgh-january-2027",
+          "https://www.thepittsburghwire.com/news/grow-pittsburgh-garden-primer-phipps-homegrown-winter-2027",
+          "https://www.thepittsburghwire.com/news/community-kitchen-pittsburgh-hazelwood-cooking-essentials-winter-2027",
+          "https://www.thepittsburghwire.com/news/carnegie-museum-free-science-seminars-pittsburgh-2027",
+          "https://www.thepittsburghwire.com/news/assemble-six-inch-art-show-garfield-pittsburgh-2027",
+          "https://www.thepittsburghwire.com/news/andy-warhol-museum-teen-dj-academy-pittsburgh-2027",
+          "https://www.thepittsburghwire.com/news/three-rivers-arts-festival-juried-visual-art-exhibition-2027",
+          "https://www.thepittsburghwire.com/news/story-club-pittsburgh-free-story-slam-city-of-asylum-january-2027",
+          "https://www.thepittsburghwire.com/news/silver-eye-sistermoon-siri-kaur-pittsburgh-january-2027",
+          "https://www.thepittsburghwire.com/news/sewickley-public-library-winter-reading-2027",
+          "https://www.thepittsburghwire.com/news/schenley-ice-rink-mascot-skate-family-prices-pittsburgh-2027",
+          "https://www.thepittsburghwire.com/news/positive-news-pittsburgh",
+          "https://www.thepittsburghwire.com/news/pittsburgh-youth-hockey-beginners-winter-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-symphony-library-concerts-2027-hill-district",
+          "https://www.thepittsburghwire.com/news/pittsburgh-stacks-library-music-2026-albums",
+          "https://www.thepittsburghwire.com/news/pittsburgh-restaurant-week-winter-2027-menus-prices-january",
+          "https://www.thepittsburghwire.com/news/pittsburgh-prt-sunday-bus-routes-weekend-schedule",
+          "https://www.thepittsburghwire.com/news/pittsburgh-promise-scholarship-2027-2028-guide",
+          "https://www.thepittsburghwire.com/news/pittsburgh-mlk-day-of-service-volunteer-january-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-library-biblio-plus-comics-plus-hoopla-january-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-hillman-academy-high-school-internship-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-good-news-neighborhoods-december-2026",
+          "https://www.thepittsburghwire.com/news/pittsburgh-glass-center-free-community-day-january-18-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-free-winter-bird-walks-january-2027",
+          "https://www.thepittsburghwire.com/news/national-aviary-duck-days-pittsburgh-january-2027",
+          "https://www.thepittsburghwire.com/news/max-piekarski-north-hills-basketball-ai",
+          "https://www.thepittsburghwire.com/news/heinz-history-center-third-thursdays-hours-rad-pass-pittsburgh-2027",
+          "https://www.thepittsburghwire.com/news/greater-pittsburgh-regional-first-robotics-2027",
+          "https://www.thepittsburghwire.com/news/transit/",
+          "https://www.thepittsburghwire.com/news/neighborhoods/",
+          "https://www.thepittsburghwire.com/news/arts-culture/",
+          "https://www.thepittsburghwire.com/news/parks/",
+          "https://www.thepittsburghwire.com/news/resident-resources/"
+        ],
+        "links_match": true
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/neighborhoods",
+        "status": 200,
+        "canonical": "https://www.thepittsburghwire.com/neighborhoods",
+        "verified": "2026-12-28T15:42:11.364073+00:00",
+        "linked": [
+          "https://www.thepittsburghwire.com/neighborhoods/mt-washington/",
+          "https://www.thepittsburghwire.com/neighborhoods/mt-oliver/",
+          "https://www.thepittsburghwire.com/neighborhoods/new-homestead/",
+          "https://www.thepittsburghwire.com/neighborhoods/north-oakland/",
+          "https://www.thepittsburghwire.com/neighborhoods/north-shore/",
+          "https://www.thepittsburghwire.com/neighborhoods/northview-heights/",
+          "https://www.thepittsburghwire.com/neighborhoods/oakwood/",
+          "https://www.thepittsburghwire.com/neighborhoods/overbrook/",
+          "https://www.thepittsburghwire.com/neighborhoods/bedford-dwellings/"
+        ],
+        "links_match": true
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/news/",
+        "status": 200,
+        "canonical": "https://www.thepittsburghwire.com/news/",
+        "verified": "2026-12-28T15:42:11.422982+00:00",
+        "linked": [
+          "https://www.thepittsburghwire.com/news/andy-warhol-museum-teen-dj-academy-pittsburgh-2027",
+          "https://www.thepittsburghwire.com/news/kamin-science-center-half-price-holiday-admission-pittsburgh-2026",
+          "https://www.thepittsburghwire.com/news/pittsburgh-i279-i579-lane-restrictions-november-30-december-4-2026",
+          "https://www.thepittsburghwire.com/news/poketa-road-closure-penn-hills-detour-december-2026",
+          "https://www.thepittsburghwire.com/news/pittsburgh-public-schools-winter-break-2026-2027"
+        ],
+        "links_match": true
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/news/arts-culture/",
+        "status": 200,
+        "canonical": "https://www.thepittsburghwire.com/news/arts-culture/",
+        "verified": "2026-12-28T15:42:11.381344+00:00",
+        "linked": [
+          "https://www.thepittsburghwire.com/news/andy-warhol-museum-teen-dj-academy-pittsburgh-2027",
+          "https://www.thepittsburghwire.com/news/kamin-science-center-half-price-holiday-admission-pittsburgh-2026"
+        ],
+        "links_match": true
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/news/neighborhoods/",
+        "status": 200,
+        "canonical": "https://www.thepittsburghwire.com/news/neighborhoods/",
+        "verified": "2026-12-28T15:42:11.373018+00:00",
+        "linked": [
+          "https://www.thepittsburghwire.com/news/kamin-science-center-half-price-holiday-admission-pittsburgh-2026",
+          "https://www.thepittsburghwire.com/news/pittsburgh-i279-i579-lane-restrictions-november-30-december-4-2026",
+          "https://www.thepittsburghwire.com/news/poketa-road-closure-penn-hills-detour-december-2026",
+          "https://www.thepittsburghwire.com/news/pittsburgh-public-schools-winter-break-2026-2027"
+        ],
+        "links_match": true
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/news/business/",
+        "status": 200,
+        "canonical": "https://www.thepittsburghwire.com/news/business/",
+        "verified": "2026-12-28T15:42:11.617094+00:00",
+        "linked": [
+          "https://www.thepittsburghwire.com/news/andy-warhol-museum-teen-dj-academy-pittsburgh-2027"
+        ],
+        "links_match": true
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/news/transit/",
+        "status": 200,
+        "canonical": "https://www.thepittsburghwire.com/news/transit/",
+        "verified": "2026-12-28T15:42:11.585286+00:00",
+        "linked": [
+          "https://www.thepittsburghwire.com/news/pittsburgh-i279-i579-lane-restrictions-november-30-december-4-2026",
+          "https://www.thepittsburghwire.com/news/poketa-road-closure-penn-hills-detour-december-2026"
+        ],
+        "links_match": true
+      }
+    ],
+    "indexnow_http": 200,
+    "brave_direct_confirmed": true,
+    "submitted": "2026-12-28T15:42:12.286770+00:00",
+    "receipt": {
+      "urls": [
+        "https://www.thepittsburghwire.com/",
+        "https://www.thepittsburghwire.com/neighborhoods",
+        "https://www.thepittsburghwire.com/news/",
+        "https://www.thepittsburghwire.com/news/arts-culture/",
+        "https://www.thepittsburghwire.com/news/neighborhoods/",
+        "https://www.thepittsburghwire.com/news/business/",
+        "https://www.thepittsburghwire.com/news/transit/"
+      ],
+      "submitted": "2026-12-28T15:42:12.286770+00:00",
+      "key_checked": true,
+      "http": 200,
+      "response": ""
+    },
+    "scope": "Home, city neighborhood directory, news, arts and culture, neighborhoods, business and transit."
+  },
+  "google_property_comparison": {
+    "property": "https://www.thepittsburghwire.com/",
+    "method": "Google Search Console, Search results, Web. Chrome 28 days selected with the chart dated November 29 through December 26, then Compare last 28 days to previous period. Search Console rendered the date label incorrectly in comparison view. Prior dates calculated from immediately preceding 28 days. Exact counts read from metric labels. Page filters use URL containing the stated path. Web results can change as Google finishes processing the last dates.",
+    "checked_at": "2026-12-28",
+    "rows": [
+      {
+        "Group": "Whole site",
+        "Current": "2026-11-29 to 2026-12-26",
+        "Previous": "2026-11-01 to 2026-11-28",
+        "Current_clicks": 2749,
+        "Previous_clicks": 2742,
+        "Click_change": 7,
+        "Current_impressions": 499005,
+        "Previous_impressions": 449354,
+        "Impression_change": 49651,
+        "Current_CTR_percent": 0.6,
+        "Previous_CTR_percent": 0.6,
+        "Current_average_position": 10.1,
+        "Previous_average_position": 10.2
+      },
+      {
+        "Group": "/news/",
+        "Current": "2026-11-29 to 2026-12-26",
+        "Previous": "2026-11-01 to 2026-11-28",
+        "Current_clicks": 2227,
+        "Previous_clicks": 2164,
+        "Click_change": 63,
+        "Current_impressions": 185778,
+        "Previous_impressions": 178701,
+        "Impression_change": 7077,
+        "Current_CTR_percent": 1.2,
+        "Previous_CTR_percent": 1.2,
+        "Current_average_position": 8.7,
+        "Previous_average_position": 8.7
+      },
+      {
+        "Group": "/neighborhoods/",
+        "Current": "2026-11-29 to 2026-12-26",
+        "Previous": "2026-11-01 to 2026-11-28",
+        "Current_clicks": 37,
+        "Previous_clicks": 6,
+        "Click_change": 31,
+        "Current_impressions": 5839,
+        "Previous_impressions": 1425,
+        "Impression_change": 4414,
+        "Current_CTR_percent": 0.6,
+        "Previous_CTR_percent": 0.4,
+        "Current_average_position": 10.8,
+        "Previous_average_position": 12.9
+      },
+      {
+        "Group": "/guides/",
+        "Current": "2026-11-29 to 2026-12-26",
+        "Previous": "2026-11-01 to 2026-11-28",
+        "Current_clicks": 30,
+        "Previous_clicks": 3,
+        "Click_change": 27,
+        "Current_impressions": 6394,
+        "Previous_impressions": 1556,
+        "Impression_change": 4838,
+        "Current_CTR_percent": 0.5,
+        "Previous_CTR_percent": 0.2,
+        "Current_average_position": 11.4,
+        "Previous_average_position": 9.1
+      }
+    ],
+    "scope": "Neighborhood directory descendants, including new stories reported earlier. The periods close before the December 27 and December 28 releases. URL substring groups may overlap. Group sums need not equal property totals. The net change outside a single group cannot be attributed to a particular story from these totals.",
+    "follow_up": "Repeat on 2027-01-04 and look for exact URLs on settled dates. Verify losses by page and query. Repeat the frozen December 27 panel January 3."
+  },
+  "inspection": "Search Console showed the daily property quota message for 421 Seventh Avenue. Retry at reset. Submission confirmations only prove receipt.",
+  "next_neighborhood_work": [
+    "Perry South",
+    "Point Breeze North",
+    "Polish Hill",
+    "Ridgemont"
+  ],
+  "editorial_record": "December 28 Chrome. January 1–3 noon pricing was visible in all three calendar listings. The holiday calendar displayed January 3 as the end date and December 31 as the final purchase link. No registration or booking. Service changes reflect scheduled windows.",
+  "follow_up_monitor": "Same-day posts require a new check after the relevant time in Eastern time. School break and science center family planning carry through January 4.",
+  "neighborhood_performance": {
+    "property": "https://www.thepittsburghwire.com/",
+    "source": "Google Search Console, Chrome, Search results, Web, Pages, 28 days Nov 29 through Dec 26, 2026. Page regex for the five neighborhoods below, optional trailing slash, no other filters. Matched paths from the original Google report filter. City address set includes only neighborhood guide URLs. One guide had no row.",
+    "clicks": 5,
+    "impressions": 156,
+    "average_position": 11.8,
+    "cohort": [
+      {
+        "canonical_url": "https://www.thepittsburghwire.com/neighborhoods/mt-washington/",
+        "clicks": null,
+        "impressions": null
+      },
+      {
+        "canonical_url": "https://www.thepittsburghwire.com/neighborhoods/mt-oliver/",
+        "clicks": 4,
+        "impressions": 51
+      },
+      {
+        "canonical_url": "https://www.thepittsburghwire.com/neighborhoods/new-homestead/",
+        "clicks": 1,
+        "impressions": 12
+      },
+      {
+        "canonical_url": "https://www.thepittsburghwire.com/neighborhoods/north-oakland/",
+        "clicks": 0,
+        "impressions": 42
+      },
+      {
+        "canonical_url": "https://www.thepittsburghwire.com/neighborhoods/north-shore/",
+        "clicks": 0,
+        "impressions": 51
+      }
+    ],
+    "missing_row": "Mount Washington was outside the four displayed rows. It remains unclassified.",
+    "decision": "Answered the city versus borough question from the property report and expanded the walking map. Two distinct map queries had two impressions each, and the boundary question had four. Repeat on January 27, covering Dec 28 through Jan 24."
+  },
+  "audit_summary": {
+    "original_urls": 91,
+    "original_live_matches": 91,
+    "original_word_floor": 2011,
+    "distinct_urls": 331,
+    "eligible_main_content": 329,
+    "day_edit_counts": {
+      "New article": 17,
+      "Story updated": 16,
+      "Neighborhood guide expanded": 65
+    },
+    "submission_events": 204,
+    "day_unique_addresses": 111,
+    "local_web_results_checked": 92
+  },
+  "evidence_scope": "Google Search Console is a prior period baseline. Production checks cover HTTP, body match, visible paragraphs, canonical, eligibility and discovery. The direct Brave form and IndexNow batch receipts cover 14 articles and guides plus seven changed indexes on December 28. First position within the comparable linked headings is a single observation, subject to time and location."
+}
