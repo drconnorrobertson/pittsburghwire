@@ -1,0 +1,789 @@
+{
+  "date": "2026-12-28",
+  "status": "published_verified",
+  "production_commit": "6d3dd2631931c3d2de9efac51f371d37880a62b2",
+  "quality_check": "Compared the prior build and the public deployment. 4,942 pages, 225,557 internal links, 51,488 structured data references and 4,374 main sitemap URLs passed. The new article appeared once in the news sitemap. Public pages matched the reporting HTML and the browser counts excluding bylines, map, captions, navigation and shared sources.",
+  "entries": [
+    {
+      "section": "news",
+      "slug": "pittsburgh-zoo-kamin-gift-orangutans-2026",
+      "url": "https://www.thepittsburghwire.com/news/pittsburgh-zoo-kamin-gift-orangutans-2026",
+      "status": "published_verified",
+      "production_commit": "6d3dd2631931c3d2de9efac51f371d37880a62b2",
+      "content_review": "Read the December 22 Zoo release and checked the $22.5 million record, both regions, and the outdoor amphitheater. Compared the 2024 design, earlier separate commitments, animal care center timing, teaching species, field trip and dated school-break plans. Distinguished the earlier giraffe construction estimate from the new animal areas with no opening date. Linked visitor instructions in Highland Park and separate reporting on Donation Day and the penguins.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/pittsburgh-zoo-kamin-gift-orangutans-2026",
+        "verified_at": "2026-12-28T06:07:01.574880+00:00",
+        "http": 200,
+        "words": 2191,
+        "body_sha256": "c9101234038c51e8bfd1dc8cf2bd238acad284fc36421f4516846f33cf7ea468",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-28"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_paragraph_words_chrome": 2191,
+        "horizontal_overflow_px": 0,
+        "broken_fragment_targets": 0,
+        "main_sitemap_occurrences": 1,
+        "news_sitemap_occurrences": 1,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission.",
+        "brave_at": "2026-12-28T06:08:02.403Z",
+        "date_modified": "2026-12-28"
+      },
+      "follow_up_check_from": "2026-12-30",
+      "follow_up": "Verify food bank entry before Wednesday opening, retire the deadline after 3 p.m. Recheck the noon program December 31 and January programming on January 2. Check directly with Zoo updates before listing any habitat opening date.",
+      "follow_up_sources": [
+        "https://www.pittsburghzoo.org/pittsburgh-zoo-and-aquarium-recceives-historic-gift-donation-philippines-indonesia/",
+        "https://www.pittsburghzoo.org/first-phase-of-master-plan-revealed/",
+        "https://www.pittsburghzoo.org/pittsburgh-zoo-aquarium-receives-transformative-10-million-gift-from-anonymous-donors/",
+        "https://www.pittsburghzoo.org/plan-your-visit/operations/",
+        "https://www.pittsburghzoo.org/about/",
+        "https://carnegiemuseums.org/carnegie-magazine/spring-2024/presidents-note-spring-2024/",
+        "https://carnegiemuseums.org/docs/Carnegie_Museum_of_Natural_History-2025_Kamin_Gift_Press_Release-February-12-2025.pdf",
+        "https://www.pittsburghzoo.org/animal/warty-pig-visayan/",
+        "https://www.pittsburghzoo.org/animal/crocodile-philippine/",
+        "https://www.pittsburghzoo.org/pittsburgh-zoo-director-of-conservation-asia-trip-orangutans-red-pandas/",
+        "https://www.pittsburghzoo.org/event/wild-encounter-ambassador-animals/",
+        "https://www.pittsburghzoo.org/experiences/wild-encounters/",
+        "https://www.pittsburghzoo.org/event/fall-story-time/",
+        "https://www.pittsburghzoo.org/event/zoo-tots-ages-2-3/",
+        "https://www.pittsburghzoo.org/event/keeper-conversations/",
+        "https://www.pittsburghzoo.org/learn/schools/field-trips/",
+        "https://www.pittsburghzoo.org/learn/schools/zoomobile-outreach/",
+        "https://www.pittsburghzoo.org/event/donation-day/",
+        "https://www.pittsburghzoo.org/event/noon-years-eve/",
+        "https://www.pittsburghzoo.org/plan-your-visit/",
+        "https://www.pittsburghzoo.org/plan-your-visit/accessibility/"
+      ],
+      "related_links": [
+        "/news/kamin-science-center-half-price-holiday-admission-pittsburgh-2026",
+        "/news/pittsburgh-zoo-donation-day-december-2026",
+        "/neighborhoods/highland-park/",
+        "/news/pittsburgh-zoo-penguins-on-parade-winter-2026-2027"
+      ],
+      "source_check": {
+        "date": "2026-12-28",
+        "summary": "Read the December 22 Zoo release and checked the $22.5 million record, both regions, and the outdoor amphitheater. Compared the 2024 design, earlier separate commitments, animal care center timing, teaching species, field trip and dated school-break plans. Distinguished the earlier giraffe construction estimate from the new animal areas with no opening date. Linked visitor instructions in Highland Park and separate reporting on Donation Day and the penguins."
+      }
+    },
+    {
+      "section": "neighborhoods",
+      "slug": "highland-park",
+      "url": "https://www.thepittsburghwire.com/neighborhoods/highland-park/",
+      "status": "updated_verified",
+      "production_commit": "6d3dd2631931c3d2de9efac51f371d37880a62b2",
+      "content_review": "Expanded an existing boundary page to answer entrance, walking, drop-off, volunteer and family access questions. Compared the 1879 reservoir history, membrane treatment capacity, 2026 pump station service area, neighborhood artwork, two Bryant Street businesses, Baker Street parking and the weather-dependent Aquarium program. Linked the gift report and the January collection schedule. Excluded shared map and jumps from length.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/neighborhoods/highland-park/",
+        "verified_at": "2026-12-28T06:07:01.583031+00:00",
+        "http": 200,
+        "words": 2588,
+        "body_sha256": "3f48cc370414dd86cd9ec41f93b20ee549935003b0576bb55b90f9a6c13c3b64",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-28"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_paragraph_words_chrome": 2588,
+        "horizontal_overflow_px": 0,
+        "broken_fragment_targets": 0,
+        "main_sitemap_occurrences": 1,
+        "news_sitemap_occurrences": 0,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission.",
+        "brave_at": "2026-12-28T06:08:10.223Z",
+        "date_modified": "2026-12-28"
+      },
+      "follow_up_check_from": "2027-01-04",
+      "follow_up": "Check both neighborhood tree collection forms before January 6. Remove signup language after cutoff, remove expired drop-offs January 27 and confirm winter Zoom date against the council notice before January 21.",
+      "follow_up_sources": [
+        "https://www.preservationpgh.org/highland-park",
+        "https://www.rideprt.org/globalassets/active-schedules/71b.pdf",
+        "https://www.pittsburghpa.gov/News-articles/Homepage/Public-Works-to-Open-11-Christmas-Tree-Recycling-Drop-Off-Locations-on-December-26-2026",
+        "https://www.pittsburghpa.gov/Resident-Services/Trash-Recycling/Drop-Off-Info-Additional-Resources/Christmas-Tree-Recycling",
+        "https://www.alleghenycounty.us/Parks-and-Events/Special-Events/Christmas-Tree-Recycling/Christmas-Tree-Recycling-Program",
+        "https://hpccpgh.org/community-assets/",
+        "https://hpccpgh.org/playground/",
+        "https://engage.pittsburghpa.gov/reservoir-drive-improvements",
+        "https://www.highlandpark.pgh.pa.us/history/",
+        "https://www.pgh2o.com/about-us/mission-vision-and-core-values/our-history",
+        "https://www.pgh2o.com/news-events/news/press-release/2026-05-19-highland-reservoir-pump-station-now-operational-marking",
+        "https://foodgloriousfoodpgh.com/",
+        "https://www.periwinklefox.com/",
+        "https://www.pittsburghzoo.org/plan-your-visit/",
+        "https://www.pittsburghzoo.org/pittsburgh-zoo-and-aquarium-recceives-historic-gift-donation-philippines-indonesia/",
+        "https://www.pittsburghzoo.org/plan-your-visit/operations/",
+        "https://www.pittsburghzoo.org/event/penguins-on-parade/",
+        "https://www.pittsburghzoo.org/plan-your-visit/accessibility/",
+        "https://hpccpgh.org/contact/"
+      ],
+      "related_links": [
+        "/news/pittsburgh-christmas-tree-recycling-drop-off-scout-pickup-2026-2027",
+        "/news/pittsburgh-zoo-kamin-gift-orangutans-2026",
+        "/news/pittsburgh-zoo-penguins-on-parade-winter-2026-2027"
+      ],
+      "source_check": {
+        "date": "2026-12-28",
+        "summary": "Expanded an existing boundary page to answer entrance, walking, drop-off, volunteer and family access questions. Compared the 1879 reservoir history, membrane treatment capacity, 2026 pump station service area, neighborhood artwork, two Bryant Street businesses, Baker Street parking and the weather-dependent Aquarium program. Linked the gift report and the January collection schedule. Excluded shared map and jumps from length."
+      },
+      "previous_version": "City boundary reference with local context. Persistent URL. December 28 is the reporting update date."
+    },
+    {
+      "section": "neighborhoods",
+      "slug": "brookline",
+      "url": "https://www.thepittsburghwire.com/neighborhoods/brookline/",
+      "status": "updated_verified",
+      "production_commit": "6d3dd2631931c3d2de9efac51f371d37880a62b2",
+      "content_review": "Connected the library archive to the January 10 six-hour game day at the former branch. Checked the table sign-up process and address, bakery and market hours, the library location, indoor sports and holiday schedule at Brookline Recreation Center, and transit. Removed a bakery listing whose linked site had expired. Article count excludes map, jump links and sources panel.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/neighborhoods/brookline/",
+        "verified_at": "2026-12-28T06:07:01.589258+00:00",
+        "http": 200,
+        "words": 2194,
+        "body_sha256": "bbebe4f76204c258ed863831ca830ec3887f5917c8d550feeb339ccbb158ad62",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-28"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_paragraph_words_chrome": 2194,
+        "horizontal_overflow_px": 0,
+        "broken_fragment_targets": 0,
+        "main_sitemap_occurrences": 1,
+        "news_sitemap_occurrences": 0,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission.",
+        "brave_at": "2026-12-28T06:08:21.052Z",
+        "date_modified": "2026-12-28"
+      },
+      "follow_up_check_from": "2027-01-05",
+      "follow_up": "Check January 10 game schedule, table openings, kitchen hours, holiday hours at recreation center and library. Update after the last session.",
+      "follow_up_sources": [
+        "https://steelcityrpg.com/events/ujtb2eqbll",
+        "https://www.pitaland.com/",
+        "https://steelcityrpg.com/venues/guide",
+        "https://steelcityrpg.com/about",
+        "https://www.brooklineconnection.com/history/Gallery/Library.html",
+        "https://www.brooklineconnection.com/history/Locations/Library03.html",
+        "https://aclalibraries.org/clp-brookline/",
+        "https://pittsburghsymphony.org/production/111305/pso-in-the-libraries-clp-brookline",
+        "https://www.pitaland.com/the-cafe",
+        "https://www.pitaland.com/our-story",
+        "https://www.pittsburghpa.gov/Recreation-Events/CitiParks/Recreation-Centers/Brookline-Recreation-Center",
+        "https://www.pittsburghpa.gov/News-articles/Homepage/Mayor-Corey-O%E2%80%99Connor-Announces-CitiParks-Winter-Camps-to-Support-Pittsburgh-Families-During-Holiday-Break",
+        "https://www.pittsburghpa.gov/News-articles/Homepage/City-Closures-for-Christmas-Day-and-New-Years-Day-Holidays",
+        "https://www.rideprt.org/globalassets/active-schedules/39.pdf",
+        "https://www.rideprt.org/",
+        "https://www.brooklineconnection.com/history/Trolleys/Trolleys.html",
+        "https://www.pittsburghpa.gov/files/assets/city/v/1/dcp/documents/5000_brookline_survey_report.pdf"
+      ],
+      "related_links": [
+        "/news/pittsburgh-symphony-library-concerts-2027-hill-district",
+        "/news/pittsburgh-rad-pass-library-card-tickets-guide"
+      ],
+      "source_check": {
+        "date": "2026-12-28",
+        "summary": "Connected the library archive to the January 10 six-hour game day at the former branch. Checked the table sign-up process and address, bakery and market hours, the library location, indoor sports and holiday schedule at Brookline Recreation Center, and transit. Removed a bakery listing whose linked site had expired. Article count excludes map, jump links and sources panel."
+      },
+      "previous_version": "City boundary reference with local context. Persistent URL. December 28 is the reporting update date."
+    },
+    {
+      "section": "neighborhoods",
+      "slug": "west-end",
+      "url": "https://www.thepittsburghwire.com/neighborhoods/west-end/",
+      "status": "updated_verified",
+      "production_commit": "6d3dd2631931c3d2de9efac51f371d37880a62b2",
+      "content_review": "Compared Pittsburgh Musical Theater’s four-week ASL request period against the February 11 opening and January 19 ticket sale. Calculated the first date for contacting staff. Checked the address and library anniversary, spring class, senior meal timing, two local businesses, and the West End and Elliott park distinction. Mapped the correct detour source. Excluded map and jump links.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/neighborhoods/west-end/",
+        "verified_at": "2026-12-28T06:07:01.595001+00:00",
+        "http": 200,
+        "words": 2268,
+        "body_sha256": "9ad86d1d431afa16343bb8c3d5bd3f0edae3e91ffb55b6aa0669a87b1a211521",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-28"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_paragraph_words_chrome": 2268,
+        "horizontal_overflow_px": 0,
+        "broken_fragment_targets": 0,
+        "main_sitemap_occurrences": 1,
+        "news_sitemap_occurrences": 0,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission.",
+        "brave_at": "2026-12-28T06:08:31.052Z",
+        "date_modified": "2026-12-28"
+      },
+      "follow_up_check_from": "2027-01-12",
+      "follow_up": "Confirm the four week interpretation lead and ticket opening ahead of January 14. Recheck January 19 and February 11. Check library anniversary January 30 and revisit theater programs in March.",
+      "follow_up_sources": [
+        "https://pittsburghmusicals.com/dragon/",
+        "https://pittsburghmusicals.com/education",
+        "https://pittsburghmusicals.com/about/accessibility/",
+        "https://pittsburghmusicals.com/education/adult/mtisenior/",
+        "https://pittsburghmusicals.com/intothewoods/",
+        "https://phlf.org/west-end-library-historic-landmark-plaque-dedication/",
+        "https://aclalibraries.org/clp-west-end/",
+        "https://www.hachettebookgroup.com/series/cressida-cowell/how-to-train-your-dragon/",
+        "https://www.pittsburghpa.gov/Recreation-Events/CitiParks/For-Seniors/Senior-Community-Centers",
+        "https://www.ura.org/news/biz-district-spotlight-south-main-street",
+        "https://www.jamesgallery.net/",
+        "https://www.jamesgallery.net/pages/consultation",
+        "https://www.jacobevans.com/kitchen-bath-showroom-pittsburgh-pa",
+        "https://www.pittsburghpa.gov/files/assets/city/v/1/parks/documents/12054_parks_listing_guide__final.pdf#page=33",
+        "https://www.pittsburghpa.gov/Business-Development/City-Planning/Historic-Preservation-Program/Architecture-Inventory",
+        "https://www.pittsburghpa.gov/Recreation-Events/CitiParks/Our-Parks/West-End-Overlook",
+        "https://pittsburghmusicals.com/directions/",
+        "https://www.rideprt.org/",
+        "https://engage.pittsburghpa.gov/west-end-trolley-trail-project",
+        "https://www.pittsburghpa.gov/files/assets/city/v/1/dcp/documents/12327_west_end_-_elliott_architectural_inventory.pdf#page=48"
+      ],
+      "related_links": [
+        "/guides/plan-carnegie-library-visit/",
+        "/neighborhoods/elliott/",
+        "/neighborhoods/mt-washington/",
+        "/news/west-end-trolley-trail-pittsburgh-utility-delay"
+      ],
+      "source_check": {
+        "date": "2026-12-28",
+        "summary": "Compared Pittsburgh Musical Theater’s four-week ASL request period against the February 11 opening and January 19 ticket sale. Calculated the first date for contacting staff. Checked the address and library anniversary, spring class, senior meal timing, two local businesses, and the West End and Elliott park distinction. Mapped the correct detour source. Excluded map and jump links."
+      },
+      "previous_version": "City boundary reference with local context. Persistent URL. December 28 is the reporting update date."
+    }
+  ],
+  "preflight": {
+    "repeatable_search_benchmarks": {
+      "measurement": "One query per subject. Report position and primary sources separately. Compare against Google Search Console on settled dates.",
+      "entries": [
+        {
+          "section": "news",
+          "slug": "pittsburgh-zoo-kamin-gift-orangutans-2026",
+          "query": "Pittsburgh Zoo orangutans Kamin gift opening date",
+          "canonical_url": "https://www.thepittsburghwire.com/news/pittsburgh-zoo-kamin-gift-orangutans-2026",
+          "baseline": {
+            "checked_at": "2026-12-28",
+            "footer_location": "Zelienople, Pennsylvania",
+            "source": "Google web search directly in Chrome with personalization off. First sample after release. External linked h3 headings. Visible positions can change before the next crawl.",
+            "wire_article_on_first_page": false,
+            "wire_web_result_position": null,
+            "leading_relevant_sites": [
+              "timesofindia.indiatimes.com",
+              "patch.com",
+              "www.yahoo.com",
+              "www.facebook.com",
+              "www.pittsburghzoo.org",
+              "www.crowdlevels.com",
+              "www.pittsburghzoo.org",
+              "www.wtae.com",
+              "www.instagram.com"
+            ],
+            "linked_web_headings_checked": 9
+          },
+          "next_check": "2027-01-04",
+          "capture": "Repeat the query in Chrome with the same settings and record the location. Compare the exact canonical alongside primary organizers. Check URL-level clicks and impressions separately in Google Search Console."
+        },
+        {
+          "section": "neighborhoods",
+          "slug": "highland-park",
+          "query": "Highland Park Pittsburgh reservoir playground Bryant Street guide",
+          "canonical_url": "https://www.thepittsburghwire.com/neighborhoods/highland-park/",
+          "baseline": {
+            "checked_at": "2026-12-28",
+            "footer_location": "Zelienople, Pennsylvania",
+            "source": "Google web search directly in Chrome with personalization off. First sample after release. External linked h3 headings. Visible positions can change before the next crawl.",
+            "wire_article_on_first_page": false,
+            "wire_web_result_position": null,
+            "leading_relevant_sites": [
+              "hpccpgh.org",
+              "pittsburghparks.org",
+              "engage.pittsburghpa.gov",
+              "www.highlandpark.pgh.pa.us",
+              "highland-park-super-playground.wheree.com",
+              "www.facebook.com",
+              "fortrip.ai",
+              "wanderlog.com",
+              "www.facebook.com"
+            ],
+            "linked_web_headings_checked": 9
+          },
+          "next_check": "2027-01-04",
+          "capture": "Repeat the query in Chrome with the same settings and record the location. Compare the exact canonical alongside primary organizers. Check URL-level clicks and impressions separately in Google Search Console."
+        },
+        {
+          "section": "neighborhoods",
+          "slug": "brookline",
+          "query": "Brookline Boulevard Pittsburgh library game day January 10 2027",
+          "canonical_url": "https://www.thepittsburghwire.com/neighborhoods/brookline/",
+          "baseline": {
+            "checked_at": "2026-12-28",
+            "footer_location": "Zelienople, Pennsylvania",
+            "source": "Google web search directly in Chrome with personalization off. First sample after release. External linked h3 headings. Visible positions can change before the next crawl.",
+            "wire_article_on_first_page": false,
+            "wire_web_result_position": null,
+            "leading_relevant_sites": [
+              "venunite.com",
+              "www.facebook.com",
+              "carnegielibrary.org",
+              "steelcityrpg.com",
+              "carnegielibrary.org",
+              "carnegielibrary.org",
+              "carnegielibrary.org",
+              "carnegielibrary.org",
+              "pittsburghsymphony.org"
+            ],
+            "linked_web_headings_checked": 9
+          },
+          "next_check": "2027-01-04",
+          "capture": "Repeat the query in Chrome with the same settings and record the location. Compare the exact canonical alongside primary organizers. Check URL-level clicks and impressions separately in Google Search Console."
+        },
+        {
+          "section": "neighborhoods",
+          "slug": "west-end",
+          "query": "West End Pittsburgh Gargaro Theater tickets February 2027 ASL",
+          "canonical_url": "https://www.thepittsburghwire.com/neighborhoods/west-end/",
+          "baseline": {
+            "checked_at": "2026-12-28",
+            "footer_location": "Zelienople, Pennsylvania",
+            "source": "Google web search directly in Chrome with personalization off. First sample after release. External linked h3 headings. Visible positions can change before the next crawl.",
+            "wire_article_on_first_page": false,
+            "wire_web_result_position": null,
+            "leading_relevant_sites": [
+              "pittsburghmusicals.com",
+              "pittsburghmusicals.com",
+              "pittsburghmusicals.com",
+              "culturaldistrict.org",
+              "onstagepittsburgh.com",
+              "www.vividseats.com",
+              "www.stubhub.com",
+              "pittsburghmusicals.com",
+              "pittsburghmusicals.com"
+            ],
+            "linked_web_headings_checked": 9
+          },
+          "next_check": "2027-01-04",
+          "capture": "Repeat the query in Chrome with the same settings and record the location. Compare the exact canonical alongside primary organizers. Check URL-level clicks and impressions separately in Google Search Console."
+        }
+      ]
+    }
+  },
+  "search_submission_receipts": {
+    "date": "2026-12-28",
+    "indexnow": {
+      "http_status": 200,
+      "canonical_urls": [
+        "https://www.thepittsburghwire.com/news/pittsburgh-zoo-kamin-gift-orangutans-2026",
+        "https://www.thepittsburghwire.com/neighborhoods/highland-park/",
+        "https://www.thepittsburghwire.com/neighborhoods/brookline/",
+        "https://www.thepittsburghwire.com/neighborhoods/west-end/"
+      ],
+      "receipts": [
+        {
+          "urls": [
+            "https://www.thepittsburghwire.com/news/pittsburgh-zoo-kamin-gift-orangutans-2026",
+            "https://www.thepittsburghwire.com/neighborhoods/highland-park/",
+            "https://www.thepittsburghwire.com/neighborhoods/brookline/",
+            "https://www.thepittsburghwire.com/neighborhoods/west-end/"
+          ],
+          "submitted": "2026-12-28T06:07:02.291277+00:00",
+          "key_checked": true,
+          "http": 200,
+          "response": ""
+        }
+      ]
+    },
+    "brave": {
+      "directly_accepted_urls": [
+        "https://www.thepittsburghwire.com/news/pittsburgh-zoo-kamin-gift-orangutans-2026",
+        "https://www.thepittsburghwire.com/neighborhoods/highland-park/",
+        "https://www.thepittsburghwire.com/neighborhoods/brookline/",
+        "https://www.thepittsburghwire.com/neighborhoods/west-end/"
+      ],
+      "confirmation": "Success. Thank you for your submission.",
+      "confirmations": [
+        {
+          "url": "https://www.thepittsburghwire.com/news/pittsburgh-zoo-kamin-gift-orangutans-2026",
+          "confirmed_at": "2026-12-28T06:08:02.403Z",
+          "confirmation": "Success. Thank you for your submission."
+        },
+        {
+          "url": "https://www.thepittsburghwire.com/neighborhoods/highland-park/",
+          "confirmed_at": "2026-12-28T06:08:10.223Z",
+          "confirmation": "Success. Thank you for your submission."
+        },
+        {
+          "url": "https://www.thepittsburghwire.com/neighborhoods/brookline/",
+          "confirmed_at": "2026-12-28T06:08:21.052Z",
+          "confirmation": "Success. Thank you for your submission."
+        },
+        {
+          "url": "https://www.thepittsburghwire.com/neighborhoods/west-end/",
+          "confirmed_at": "2026-12-28T06:08:31.052Z",
+          "confirmation": "Success. Thank you for your submission."
+        },
+        {
+          "url": "https://www.thepittsburghwire.com/",
+          "confirmed_at": "2026-12-28T06:08:43.803Z",
+          "confirmation": "Success. Thank you for your submission."
+        },
+        {
+          "url": "https://www.thepittsburghwire.com/neighborhoods",
+          "confirmed_at": "2026-12-28T06:08:52.006Z",
+          "confirmation": "Success. Thank you for your submission."
+        },
+        {
+          "url": "https://www.thepittsburghwire.com/news/",
+          "confirmed_at": "2026-12-28T06:09:10.172Z",
+          "confirmation": "Success. Thank you for your submission."
+        },
+        {
+          "url": "https://www.thepittsburghwire.com/news/neighborhoods/",
+          "confirmed_at": "2026-12-28T06:09:21.836Z",
+          "confirmation": "Success. Thank you for your submission."
+        }
+      ]
+    },
+    "follow_up_batches": [
+      {
+        "date": "2026-12-28",
+        "urls": [
+          "https://www.thepittsburghwire.com/",
+          "https://www.thepittsburghwire.com/neighborhoods",
+          "https://www.thepittsburghwire.com/news/",
+          "https://www.thepittsburghwire.com/news/neighborhoods/"
+        ],
+        "indexnow_http_status": 200,
+        "brave_direct_confirmed": true
+      }
+    ]
+  },
+  "direct_brave_remaining": 0,
+  "updated_navigation": {
+    "verification": [
+      {
+        "url": "https://www.thepittsburghwire.com/",
+        "status": 200,
+        "canonical": "https://www.thepittsburghwire.com/",
+        "verified": "2026-12-28T06:07:02.580913+00:00",
+        "linked": [
+          "https://www.thepittsburghwire.com/news/business/",
+          "https://www.thepittsburghwire.com/news/real-estate/",
+          "https://www.thepittsburghwire.com/news/development/",
+          "https://www.thepittsburghwire.com/news/people/",
+          "https://www.thepittsburghwire.com/news/pittsburgh-zoo-kamin-gift-orangutans-2026",
+          "https://www.thepittsburghwire.com/news/pittsburgh-home-child-care-course-trying-together-2027",
+          "https://www.thepittsburghwire.com/news/phipps-native-plant-conference-pittsburgh-2027",
+          "https://www.thepittsburghwire.com/news/three-rivers-arts-festival-juried-visual-art-exhibition-2027",
+          "https://www.thepittsburghwire.com/news/story-club-pittsburgh-free-story-slam-city-of-asylum-january-2027",
+          "https://www.thepittsburghwire.com/news/silver-eye-sistermoon-siri-kaur-pittsburgh-january-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-first-time-homebuyer-down-payment-assistance",
+          "https://www.thepittsburghwire.com/news/station-square-pittsburgh-redevelopment-tif-plan-december-2026",
+          "https://www.thepittsburghwire.com/news/mellon-square-smithfield-street-restaurant-grant-pittsburgh",
+          "https://www.thepittsburghwire.com/news/westmoreland-museum-mlk-day-open-house-january-2027",
+          "https://www.thepittsburghwire.com/news/max-piekarski-north-hills-basketball-ai",
+          "https://www.thepittsburghwire.com/news/kiski-precision-machining-apprenticeship-guide",
+          "https://www.thepittsburghwire.com/news/pittsburgh-america-250-city-art-poster-deadline-october-14",
+          "https://www.thepittsburghwire.com/news/pittsburgh-symphony-library-concerts-2027-hill-district",
+          "https://www.thepittsburghwire.com/news/pittsburgh-stacks-library-music-2026-albums",
+          "https://www.thepittsburghwire.com/news/pittsburgh-restaurant-week-winter-2027-menus-prices-january",
+          "https://www.thepittsburghwire.com/news/pittsburgh-prt-sunday-bus-routes-weekend-schedule",
+          "https://www.thepittsburghwire.com/news/pittsburgh-promise-scholarship-2027-2028-guide",
+          "https://www.thepittsburghwire.com/news/pittsburgh-mlk-day-of-service-volunteer-january-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-library-biblio-plus-comics-plus-hoopla-january-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-hillman-academy-high-school-internship-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-good-news-neighborhoods-december-2026",
+          "https://www.thepittsburghwire.com/news/pittsburgh-glass-center-free-community-day-january-18-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-free-winter-bird-walks-january-2027",
+          "https://www.thepittsburghwire.com/news/national-aviary-duck-days-pittsburgh-january-2027",
+          "https://www.thepittsburghwire.com/news/heinz-history-center-third-thursdays-hours-rad-pass-pittsburgh-2027",
+          "https://www.thepittsburghwire.com/news/greater-pittsburgh-regional-first-robotics-2027",
+          "https://www.thepittsburghwire.com/news/gibsonia-holiday-train-show-pittsburgh-locomotion-weekend-january-2027",
+          "https://www.thepittsburghwire.com/news/frick-winterfest-pittsburgh-january-16-2027",
+          "https://www.thepittsburghwire.com/news/free-pittsburgh-teen-museum-events-wintertide-kamin-2027",
+          "https://www.thepittsburghwire.com/news/envisioning-a-just-pittsburgh-home-art-showcase-2027",
+          "https://www.thepittsburghwire.com/news/east-liberty-free-cathedral-concerts-pittsburgh-january-2027",
+          "https://www.thepittsburghwire.com/news/chatham-small-business-pitch-competition-pittsburgh-2027",
+          "https://www.thepittsburghwire.com/news/casa-anchoa-vallozzis-pittsburgh-downtown-restaurant-loans",
+          "https://www.thepittsburghwire.com/news/carnegie-mellon-sams-free-summer-research-pittsburgh-2027",
+          "https://www.thepittsburghwire.com/news/california-kirkbride-community-orchard",
+          "https://www.thepittsburghwire.com/news/allegheny-land-trust-pittsburgh-volunteer-workdays-january-2027",
+          "https://www.thepittsburghwire.com/news/421-seventh-avenue-downtown-pittsburgh-affordable-apartments-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-christmas-tree-recycling-drop-off-scout-pickup-2026-2027",
+          "https://www.thepittsburghwire.com/news/first-day-hikes-near-pittsburgh-january-1-2027",
+          "https://www.thepittsburghwire.com/news/transit/",
+          "https://www.thepittsburghwire.com/news/neighborhoods/",
+          "https://www.thepittsburghwire.com/news/arts-culture/",
+          "https://www.thepittsburghwire.com/news/parks/",
+          "https://www.thepittsburghwire.com/news/resident-resources/"
+        ],
+        "links_match": true
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/neighborhoods",
+        "status": 200,
+        "canonical": "https://www.thepittsburghwire.com/neighborhoods",
+        "verified": "2026-12-28T06:07:02.544051+00:00",
+        "linked": [
+          "https://www.thepittsburghwire.com/neighborhoods/highland-park/",
+          "https://www.thepittsburghwire.com/neighborhoods/brookline/",
+          "https://www.thepittsburghwire.com/neighborhoods/west-end/"
+        ],
+        "links_match": true
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/news/",
+        "status": 200,
+        "canonical": "https://www.thepittsburghwire.com/news/",
+        "verified": "2026-12-28T06:07:02.618040+00:00",
+        "linked": [
+          "https://www.thepittsburghwire.com/news/pittsburgh-zoo-kamin-gift-orangutans-2026"
+        ],
+        "links_match": true
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/news/neighborhoods/",
+        "status": 200,
+        "canonical": "https://www.thepittsburghwire.com/news/neighborhoods/",
+        "verified": "2026-12-28T06:07:02.649524+00:00",
+        "linked": [
+          "https://www.thepittsburghwire.com/news/pittsburgh-zoo-kamin-gift-orangutans-2026"
+        ],
+        "links_match": true
+      }
+    ],
+    "indexnow_http": 200,
+    "brave_direct_confirmed": true,
+    "submitted": "2026-12-28T06:07:03.262839+00:00",
+    "receipt": {
+      "urls": [
+        "https://www.thepittsburghwire.com/",
+        "https://www.thepittsburghwire.com/neighborhoods",
+        "https://www.thepittsburghwire.com/news/",
+        "https://www.thepittsburghwire.com/news/neighborhoods/"
+      ],
+      "submitted": "2026-12-28T06:07:03.262839+00:00",
+      "key_checked": true,
+      "http": 200,
+      "response": ""
+    },
+    "scope": "Home, all news, neighborhood reporting and the city neighborhood directory."
+  },
+  "google_property_review": {
+    "date": "2026-12-28",
+    "method": "Verified URL-prefix property in Chrome. Google overview and page indexing report, then checked live examples against the site release.",
+    "indexed": 4502,
+    "not_indexed": 1322,
+    "property_overview_categories": {
+      "noindex": 586,
+      "proper_canonical": 455,
+      "not_found": 14,
+      "redirected": 10,
+      "crawled_currently_not_indexed": 159,
+      "discovered_currently_not_indexed": 98
+    },
+    "ui_last_update": "2026-12-24",
+    "last_successful_sitemap_read": "2026-12-27",
+    "discovered_from_previous_main_sitemap": 4336,
+    "discovered_from_previous_news_sitemap": 18,
+    "sitemap_status": "Success on both",
+    "prior_report": {
+      "date": "2026-11-22",
+      "indexed_display": "4.11K",
+      "discovered_currently_not_indexed": 166,
+      "crawled_currently_not_indexed": 164,
+      "not_found": 31
+    },
+    "quota": "Direct inspection reported quota exceeded shortly after local midnight. The property report is a separate, delayed view. Article eligibility does not establish indexation.",
+    "evidence": "All three updated map URLs were in the 98-example discovery queue. The current 90 neighborhood paths return HTTP 200, have exact canonical tags, are eligible for indexing and are in the sitemap. Five have at least 2,000 words in local reporting paragraphs under this conservative count.",
+    "missing_report_live_check": [
+      {
+        "Google_reported_URL": "https://www.thepittsburghwire.com/author/patrick-kaminski",
+        "Report": "Not found (404)",
+        "Checked_local": "2026-12-28",
+        "Initial_HTTP": "308",
+        "Destination": "/authors/patrick-kaminski/",
+        "Final_HTTP": "200",
+        "Effective_address": "/authors/patrick-kaminski/",
+        "Hops": 1,
+        "Disposition": "Fixed old singular author path on December 28. Matches the published profile."
+      },
+      {
+        "Google_reported_URL": "https://www.thepittsburghwire.com/news/hazelwood-green-phase-two-mixed-use-monongahela",
+        "Report": "Not found (404)",
+        "Checked_local": "2026-12-28",
+        "Initial_HTTP": "404",
+        "Destination": "",
+        "Final_HTTP": "404",
+        "Effective_address": "/news/hazelwood-green-phase-two-mixed-use-monongahela",
+        "Hops": 0,
+        "Disposition": "No equivalent byline, article or taxonomy established. Check historical content before restoring."
+      },
+      {
+        "Google_reported_URL": "https://www.thepittsburghwire.com/news/mcandless-restaurant-week-five-specials-october-2026",
+        "Report": "Not found (404)",
+        "Checked_local": "2026-12-28",
+        "Initial_HTTP": "308",
+        "Destination": "/news/mccandless-restaurant-week-2026-specials-guide",
+        "Final_HTTP": "200",
+        "Effective_address": "/news/mccandless-restaurant-week-2026-specials-guide",
+        "Hops": 1,
+        "Disposition": "Existing permanent redirect confirmed."
+      },
+      {
+        "Google_reported_URL": "https://www.thepittsburghwire.com/news/downtown-pittsburgh-pdp-vibrancy-small-business",
+        "Report": "Not found (404)",
+        "Checked_local": "2026-12-28",
+        "Initial_HTTP": "308",
+        "Destination": "/news/pittsburgh-downtown-pdp-vibrancy-small-business",
+        "Final_HTTP": "200",
+        "Effective_address": "/news/pittsburgh-downtown-pdp-vibrancy-small-business",
+        "Hops": 1,
+        "Disposition": "Existing permanent redirect confirmed."
+      },
+      {
+        "Google_reported_URL": "https://www.thepittsburghwire.com/author/thomas-gallagher",
+        "Report": "Not found (404)",
+        "Checked_local": "2026-12-28",
+        "Initial_HTTP": "404",
+        "Destination": "",
+        "Final_HTTP": "404",
+        "Effective_address": "/author/thomas-gallagher",
+        "Hops": 0,
+        "Disposition": "No equivalent byline, article or taxonomy established. Check historical content before restoring."
+      },
+      {
+        "Google_reported_URL": "https://www.thepittsburghwire.com/news/category/development/",
+        "Report": "Not found (404)",
+        "Checked_local": "2026-12-28",
+        "Initial_HTTP": "308",
+        "Destination": "/news/development/",
+        "Final_HTTP": "200",
+        "Effective_address": "/news/development/",
+        "Hops": 1,
+        "Disposition": "Existing permanent redirect confirmed."
+      },
+      {
+        "Google_reported_URL": "https://www.thepittsburghwire.com/news/category/neighborhoods/",
+        "Report": "Not found (404)",
+        "Checked_local": "2026-12-28",
+        "Initial_HTTP": "308",
+        "Destination": "/news/neighborhoods/",
+        "Final_HTTP": "200",
+        "Effective_address": "/news/neighborhoods/",
+        "Hops": 1,
+        "Disposition": "Existing permanent redirect confirmed."
+      },
+      {
+        "Google_reported_URL": "https://www.thepittsburghwire.com/news/category/real-estate/",
+        "Report": "Not found (404)",
+        "Checked_local": "2026-12-28",
+        "Initial_HTTP": "308",
+        "Destination": "/news/real-estate/",
+        "Final_HTTP": "200",
+        "Effective_address": "/news/real-estate/",
+        "Hops": 1,
+        "Disposition": "Existing permanent redirect confirmed."
+      },
+      {
+        "Google_reported_URL": "https://www.thepittsburghwire.com/business/",
+        "Report": "Not found (404)",
+        "Checked_local": "2026-12-28",
+        "Initial_HTTP": "308",
+        "Destination": "/news/business/",
+        "Final_HTTP": "200",
+        "Effective_address": "/news/business/",
+        "Hops": 1,
+        "Disposition": "Existing permanent redirect confirmed."
+      },
+      {
+        "Google_reported_URL": "https://www.thepittsburghwire.com/tags/technology/",
+        "Report": "Not found (404)",
+        "Checked_local": "2026-12-28",
+        "Initial_HTTP": "404",
+        "Destination": "",
+        "Final_HTTP": "404",
+        "Effective_address": "/tags/technology/",
+        "Hops": 0,
+        "Disposition": "No equivalent byline, article or taxonomy established. Check historical content before restoring."
+      },
+      {
+        "Google_reported_URL": "https://www.thepittsburghwire.com/tags/startups/",
+        "Report": "Not found (404)",
+        "Checked_local": "2026-12-28",
+        "Initial_HTTP": "404",
+        "Destination": "",
+        "Final_HTTP": "404",
+        "Effective_address": "/tags/startups/",
+        "Hops": 0,
+        "Disposition": "No equivalent byline, article or taxonomy established. Check historical content before restoring."
+      },
+      {
+        "Google_reported_URL": "https://www.thepittsburghwire.com/tags/innovation/",
+        "Report": "Not found (404)",
+        "Checked_local": "2026-12-28",
+        "Initial_HTTP": "404",
+        "Destination": "",
+        "Final_HTTP": "404",
+        "Effective_address": "/tags/innovation/",
+        "Hops": 0,
+        "Disposition": "No equivalent byline, article or taxonomy established. Check historical content before restoring."
+      },
+      {
+        "Google_reported_URL": "https://www.thepittsburghwire.com/news/category/development",
+        "Report": "Not found (404)",
+        "Checked_local": "2026-12-28",
+        "Initial_HTTP": "308",
+        "Destination": "/news/development/",
+        "Final_HTTP": "200",
+        "Effective_address": "/news/development/",
+        "Hops": 1,
+        "Disposition": "Existing permanent redirect confirmed."
+      },
+      {
+        "Google_reported_URL": "https://www.thepittsburghwire.com/business",
+        "Report": "Not found (404)",
+        "Checked_local": "2026-12-28",
+        "Initial_HTTP": "308",
+        "Destination": "/news/business/",
+        "Final_HTTP": "200",
+        "Effective_address": "/news/business/",
+        "Hops": 1,
+        "Disposition": "Existing permanent redirect confirmed."
+      }
+    ],
+    "legacy_paths_check": "Eight already redirected correctly. The old singular author address had the same name as a verified published profile. Added permanent redirects for both slash forms. Rechecked all 14 in production. Nine now reach a valid destination. Five unresolved addresses require an exact match.",
+    "inspection_plan": "Prioritize the three neighborhood pages and six earlier releases as quota permits. Record the Google-selected canonical and crawl date. Repeat the December 27 rankings on January 3 and the new December 28 benchmark on January 4.",
+    "map_review": {
+      "city_neighborhoods": 90,
+      "checked_200_matching_canonical_and_sitemap": 90,
+      "at_least_2000_guide_or_profile_words": 5,
+      "below_threshold": 85,
+      "observed_discovered_unindexed": 15,
+      "upgraded_in_release": 3,
+      "next_candidates": [
+        "central-lawrenceville",
+        "central-oakland",
+        "chateau",
+        "east-hills",
+        "east-liberty",
+        "fineview",
+        "glen-hazel",
+        "perry-north",
+        "point-breeze",
+        "shadyside",
+        "summer-hill",
+        "upper-lawrenceville"
+      ]
+    }
+  }
+}
