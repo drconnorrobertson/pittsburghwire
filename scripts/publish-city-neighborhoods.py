@@ -276,6 +276,27 @@ def reference(item, by_slug, city):
 
 # Keep the map and the reporting on the same canonical page.
 VISIT_GUIDES = {
+    'hazelwood': (
+        'Hazelwood, Pittsburgh food pantry dates and cooking classes',
+        'Find the January 9 pantry, weekday lunch and meal deliveries on East Elizabeth, then compare Flowers Avenue cooking classes, free career training and kitchen rentals.',
+        'Grocery dates and classes on Flowers Avenue',
+    ),
+    'homewood-north': (
+        'Homewood North guide to five career programs at Westinghouse',
+        'Compare Westinghouse classes, entry grades, wait lists and CCAC credits. Learn which application year to confirm and why two health program listings differ.',
+        'Career classes at Westinghouse',
+    ),
+    'homewood-south': (
+        'Homewood South guide to free art classes, concerts and jazz',
+        'Pair free art lessons with the February 9 Pittsburgh Symphony visit at Homewood library, compare music programs and bring old family photographs to an archivist.',
+        'Library arts and jazz lessons',
+    ),
+    'homewood-west': (
+        'Homewood West guide to group orders and the Catalyst X fellowship',
+        'Order for 25 at Showcase BBQ, check a Frankstown storefront and see whether nine Saturdays fit Bridgeway’s Catalyst X Fellowship before the January 15 deadline.',
+        'Group orders and creative business programs',
+    ),
+
     'garfield': (
         'Garfield, Pittsburgh guide to free afterschool classes and jobs',
         'Match grade levels to free Assemble classes on Penn Avenue, get job help at 113 North Pacific, compare diploma options and find a shift at Garfield Community Farm.',
