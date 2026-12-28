@@ -112,6 +112,12 @@ def check():
                         if isinstance(value, str) and html.unescape(value) != value:
                             errors.append(f"Encoded structured-data {field}: {path.relative_to(ROOT)}")
                     content = path.read_text(encoding="utf-8")
+                    for href, label in re.findall(
+                        r'class="(?:more|related)-hed"><a href="(/news/[^"]+)">([^<]+)</a>',
+                        content,
+                    ):
+                        if href.rstrip("/") != "/" + str(path.parent.relative_to(ROOT)) and html.unescape(label) == obj.get("headline"):
+                            errors.append(f"Related story repeats the current headline: {path.relative_to(ROOT)} -> {href}")
                     byline = re.search(r'class="article-byline"[^>]*>\s*By\s*(?:<a[^>]*>)?([^<]+)', content, re.S)
                     if byline:
                         visible = " ".join(html.unescape(byline.group(1)).replace("\xa0", " ").split())
