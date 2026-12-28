@@ -276,6 +276,27 @@ def reference(item, by_slug, city):
 
 # Keep the map and the reporting on the same canonical page.
 VISIT_GUIDES = {
+    'point-breeze': (
+        'Point Breeze, Pittsburgh guide to Clayton and the Frick',
+        'Join the January 7 restoration lecture at the Frick, see how conservators found Clayton’s earlier color, and follow the Point Breeze neighborhood walk.',
+        'Clayton repairs and family walks',
+    ),
+    'shadyside': (
+        'Shadyside, Pittsburgh events and Walnut Street parking',
+        'Find the January 5 Shadyside meeting, Walnut Street garage rates, January 18 service shifts, a young adult supper and a February concert on Westminster Place.',
+        'Walnut Street meetings and music',
+    ),
+    'summer-hill': (
+        'Summer Hill, Pittsburgh guide to Route 6 and the neighborhood trail',
+        'Check New Year’s Eve trips from Penn Station, compare the 6 and 7 at Colby Street, walk the Summer Hill trail and see where the sidewalk proposal stands.',
+        'Colby Street buses and the neighborhood trail',
+    ),
+    'upper-lawrenceville': (
+        'Upper Lawrenceville, Pittsburgh guide to Contemporary Craft',
+        'Find the January 16 talk, free exhibitions and winter workshops at Contemporary Craft. Compare Butler Street entrances, bus stops and visit costs.',
+        'Free exhibitions and artist talks',
+    ),
+
     'central-lawrenceville': (
         'Central Lawrenceville, Pittsburgh guide to movies and bowling',
         'Compare January 8 and 9 movies at Row House Cinema with bowling on 44th Street. Find ticket prices, accessible seating, league dates and the Butler Street map.',
