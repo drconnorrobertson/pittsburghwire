@@ -1,0 +1,976 @@
+{
+  "date": "2026-12-28",
+  "status": "published_verified",
+  "production_commit": "37b8b4b7404e3eb467ed530496be13f58334139a",
+  "quality_check": "4,951 pages, 226,150 local links and 51,506 structured references. 4,383 sitemap URLs and zero errors. New story added to news XML, feed and the home, news and neighborhood sections. Matched the five article bodies and directory cards to deployed build. Measured main visible reporting in Chrome. One new report dated December 28, four existing pages updated without changing publication dates.",
+  "entries": [
+    {
+      "section": "news",
+      "slug": "community-kitchen-pittsburgh-hazelwood-cooking-essentials-winter-2027",
+      "url": "https://www.thepittsburghwire.com/news/community-kitchen-pittsburgh-hazelwood-cooking-essentials-winter-2027",
+      "status": "published_verified",
+      "production_commit": "37b8b4b7404e3eb467ed530496be13f58334139a",
+      "content_review": "Compared four organizer dates, cap, take-home portions and group tickets. Distinguished advertised certification rates, checkout prices, dinner for two and free culinary training.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/community-kitchen-pittsburgh-hazelwood-cooking-essentials-winter-2027",
+        "verified_at": "2026-12-28T13:15:18.530170+00:00",
+        "http": 200,
+        "words": 2622,
+        "body_sha256": "402dab0fcc82f9e8f73e66cc4e6730308c9887678e5b6465824e5656cf227af3",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-28"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_paragraph_words_chrome": 2622,
+        "count_note": "Counted visible main paragraphs. Excluded headings, related links and surrounding layout.",
+        "horizontal_overflow_px": 0,
+        "broken_fragment_targets": 0,
+        "main_sitemap_occurrences": 1,
+        "news_sitemap_occurrences": 1,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission.",
+        "brave_at": "2026-12-28T13:16:06.442Z",
+        "date_modified": "2026-12-28"
+      },
+      "follow_up_check_from": "2027-01-04",
+      "follow_up": "Verify full pass, chef dates and refund terms Jan 4, 11, 18 and 25. Revisit Feb 1, 8, 13-15 and 22 for the dinner, last lessons and repeats.",
+      "follow_up_sources": [
+        "https://www.eventbrite.com/e/ckp-presents-cooking-essentials-tickets-2006524640213",
+        "https://www.ckpgh.org/upcomingevents/knife-sharpening-skills",
+        "https://www.ckpgh.org/upcomingevents/whole-chicken-breakdown-with-take-home",
+        "https://www.ckpgh.org/upcomingevents/valentines-day-steak-cookery-class",
+        "https://www.ckpgh.org/upcomingevents",
+        "https://www.eventbrite.com/e/valentines-day-dinner-tickets-2007163965452",
+        "https://www.ckpgh.org/upcomingevents/sausage-making-with-take-home-items",
+        "https://www.ckpgh.org/contact",
+        "https://www.ckpgh.org/upcomingevents/servsafe-manager-certification-options",
+        "https://www.eventbrite.com/e/servsafe-manager-certification-options-tickets-1993919137816",
+        "https://www.ckpgh.org/contract-food-services-programs",
+        "https://www.ckpgh.org/workforce-development",
+        "https://www.ckpgh.org/enroll",
+        "https://www.ckpgh.org/department-of-labor-apprenticeship-program",
+        "https://www.ccac.edu/academics/registration/transfer-credit-and-prior-learning.php"
+      ],
+      "related_links": [
+        "/news/pittsburgh-cooking-classes-three-options-compare",
+        "/news/pittsburgh-free-ged-classes-enrollment-guide"
+      ],
+      "source_check": {
+        "date": "2026-12-28",
+        "summary": "Compared four organizer dates, cap, take-home portions and group tickets. Distinguished advertised certification rates, checkout prices, dinner for two and free culinary training."
+      }
+    },
+    {
+      "section": "neighborhoods",
+      "slug": "garfield",
+      "url": "https://www.thepittsburghwire.com/neighborhoods/garfield/",
+      "status": "updated_verified",
+      "production_commit": "37b8b4b7404e3eb467ed530496be13f58334139a",
+      "content_review": "Verified day and grade combinations, no guaranteed seats, jobs office hours, diploma eligibility and volunteer estimates. Connected January family program to the benefit story.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/neighborhoods/garfield/",
+        "verified_at": "2026-12-28T13:15:18.536238+00:00",
+        "http": 200,
+        "words": 2412,
+        "body_sha256": "5e9670dd6e9410b3937463851f60a662afde32b80e1a065bfbd38a9f6369f91c",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-28"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_paragraph_words_chrome": 2412,
+        "count_note": "Local guide only, excluding date, jumps, maps, navigation, shared references and footer.",
+        "horizontal_overflow_px": 0,
+        "broken_fragment_targets": 0,
+        "main_sitemap_occurrences": 1,
+        "news_sitemap_occurrences": 0,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission.",
+        "brave_at": "2026-12-28T13:16:14.912Z",
+        "date_modified": "2026-12-28"
+      },
+      "follow_up_check_from": "2027-01-04",
+      "follow_up": "Check registration availability January 4 and holiday changes January 18. Review Jan 22 and Feb 5 show, Mar 18 farm evening schedule, May 20 and Nov 4 seasonal hours.",
+      "follow_up_sources": [
+        "https://assemblepgh.org/program-type/assemble-afterschool/",
+        "https://assemblepgh.jumbula.com/",
+        "https://assemblepgh.org/contact/",
+        "https://www.pittsburghpa.gov/City-Government/Jobs/Human-Resources-and-Civil-Service/Neighborhood-Employment-Centers-NEC%E2%80%99s",
+        "https://bloomfield-garfield.org/employment/",
+        "https://bloomfield-garfield.org/bulletin/finding-your-footing-real-answers-for-todays-job-seekers/",
+        "https://www.garfieldjubilee.org/youthbuild/",
+        "https://www.garfieldfarm.com/garden-with-us",
+        "https://www.garfieldfarm.com/",
+        "https://www.pittsburghpa.gov/City-Government/The-City-Council/Districts/Khari-Mosley-District-9",
+        "https://assemblepgh.org/get-involved/become-a-guest-expert/",
+        "https://assemblepgh.org/6x6/",
+        "https://bloomfield-garfield.org/penn-ave-strategic-plan/unblurred/",
+        "https://bloomfield-garfield.org/uncategorized/get-involved-in-garfield/",
+        "https://bloomfield-garfield.org/staff/",
+        "https://bloomfield-garfield.org/the-bulletin/"
+      ],
+      "related_links": [
+        "/news/assemble-six-inch-art-show-garfield-pittsburgh-2027",
+        "/news/pittsburgh-glass-center-free-community-day-january-18-2027",
+        "/news/fort-pitt-park-garfield-500000-rehabilitation-grant"
+      ],
+      "source_check": {
+        "date": "2026-12-28",
+        "summary": "Verified day and grade combinations, no guaranteed seats, jobs office hours, diploma eligibility and volunteer estimates. Connected January family program to the benefit story."
+      },
+      "previous_version": "Existing editorial page. Persistent URL and actual reporting update date."
+    },
+    {
+      "section": "neighborhoods",
+      "slug": "greenfield",
+      "url": "https://www.thepittsburghwire.com/neighborhoods/greenfield/",
+      "status": "updated_verified",
+      "production_commit": "37b8b4b7404e3eb467ed530496be13f58334139a",
+      "content_review": "Compared two public enrollment forms and cutoffs. Recalculated fees, sibling costs, shift choices, timing and separate winter gym locations.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/neighborhoods/greenfield/",
+        "verified_at": "2026-12-28T13:15:18.541430+00:00",
+        "http": 200,
+        "words": 2612,
+        "body_sha256": "7d7a42d676cbeb288e82275886f3ab79cb6a7158e5ea29e12eb5117eea368781",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-28"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_paragraph_words_chrome": 2612,
+        "count_note": "Local guide only, excluding date, jumps, maps, navigation, shared references and footer.",
+        "horizontal_overflow_px": 0,
+        "broken_fragment_targets": 0,
+        "main_sitemap_occurrences": 1,
+        "news_sitemap_occurrences": 0,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission.",
+        "brave_at": "2026-12-28T13:16:22.359Z",
+        "date_modified": "2026-12-28"
+      },
+      "follow_up_check_from": "2027-01-04",
+      "follow_up": "Confirm January forms, winter sessions and roster openings Jan 4, 5 and Feb 1. Retire age 3–12 offer Feb 14 at 11:50 p.m. Check teen cutoff April 30 and raffle in June.",
+      "follow_up_sources": [
+        "https://www.gfbaseball.org/75years",
+        "https://www.gfbaseball.org/register",
+        "https://www.gfbaseball.org/event-details-registration/spring-2027-registration-ages-3-to-12",
+        "https://www.gfbaseball.org/teams",
+        "https://www.gfbaseball.org/contact-8",
+        "https://www.gfbaseball.org/copy-of-teams",
+        "https://www.gfbaseball.org/t-ball",
+        "https://www.gfbaseball.org/coach-pitch",
+        "https://www.gfbaseball.org/minors",
+        "https://www.gfbaseball.org/little-league",
+        "https://www.gfbaseball.org/competitive-teams",
+        "https://www.gfbaseball.org/pony",
+        "https://www.gfbaseball.org/colt",
+        "https://www.pittsburghpa.gov/Recreation-Events/Special-Events/Cinema-in-the-Park/Bud-Hammer-Field",
+        "https://www.pittsburghpa.gov/Recreation-Events/CitiParks/Our-Parks",
+        "https://www.gfbaseball.org/fields",
+        "https://www.pghschools.org/schools/k-8/greenfield",
+        "https://www.gfbaseball.org/calendar",
+        "https://www.gfbaseball.org/volunteer",
+        "https://www.gfbaseball.org/winter",
+        "https://www.gfbaseball.org/product-page/chris-ribarchak-winter-clinic-for-minor-and-little-league",
+        "https://www.gfbaseball.org/product-page/2026-winter-clinic-10u",
+        "https://www.gfbaseball.org/product-page/2026-winter-clinic-12u",
+        "https://www.pittsburghpa.gov/Recreation-Events/CitiParks/Recreation-Centers/Magee-Recreation-Center",
+        "https://www.gfbaseball.org/event-details-registration/spring-2027-registration-teens-13-18",
+        "https://www.gfbaseball.org/18usoftball"
+      ],
+      "related_links": [
+        "/news/pittsburgh-public-schools-winter-break-2026-2027",
+        "/news/pittsburgh-citisports-winter-futsal-registration-2027",
+        "/news/pittsburgh-free-youth-volleyball-west-penn-winter-2027"
+      ],
+      "source_check": {
+        "date": "2026-12-28",
+        "summary": "Compared two public enrollment forms and cutoffs. Recalculated fees, sibling costs, shift choices, timing and separate winter gym locations."
+      },
+      "previous_version": "Existing editorial page. Persistent URL and actual reporting update date."
+    },
+    {
+      "section": "neighborhoods",
+      "slug": "hays",
+      "url": "https://www.thepittsburghwire.com/neighborhoods/hays/",
+      "status": "updated_verified",
+      "production_commit": "37b8b4b7404e3eb467ed530496be13f58334139a",
+      "content_review": "Matched both camera listings to the nest history. Checked city Sunday exceptions, classroom log and remote observation versus a field count. Specific permits and playback unconfirmed.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/neighborhoods/hays/",
+        "verified_at": "2026-12-28T13:15:18.546330+00:00",
+        "http": 200,
+        "words": 2574,
+        "body_sha256": "1ef31d23f4bc346bb1b4280965c4853b8ea19fd3037e1577b04775c10c23fa3e",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-28"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_paragraph_words_chrome": 2574,
+        "count_note": "Local guide only, excluding date, jumps, maps, navigation, shared references and footer.",
+        "horizontal_overflow_px": 0,
+        "broken_fragment_targets": 0,
+        "main_sitemap_occurrences": 1,
+        "news_sitemap_occurrences": 0,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission.",
+        "brave_at": "2026-12-28T13:16:31.795Z",
+        "date_modified": "2026-12-28"
+      },
+      "follow_up_check_from": "2027-01-02",
+      "follow_up": "Check Hays Woods signs Jan 3, 10, 17 and 24. Replace practice week Jan 4 and 9. Jan 25 review federal work, then Feb 12–15 count and Mar 1 uploads. Confirm nest news with operator.",
+      "follow_up_sources": [
+        "https://pixcams.com/glen-hazel-bald-eagle-nest-dual-view/",
+        "https://www.aswp.org/bald-eagles/",
+        "https://pixcams.com/from-collapse-to-comeback-the-team-behind-pittsburghs-new-bald-eagle-cam/",
+        "https://pixcams.com/hays-bald-eagle-nest/",
+        "https://pixcams.com/a-week-to-remember-eaglets-hatch-across-all-pixcams-nests/",
+        "https://pixcams.com/new-broaddouble-the-cameras-double-the-eagle-excitement-a-big-day-at-the-glen-hazel-nestcast/",
+        "https://www.aswp.org/wp-content/uploads/2025/01/Eagle-Observation-Log-Lesson-Plan.pdf",
+        "https://pixcams.com/hays-bald-eagle-nest-updates/",
+        "https://www.pittsburghpa.gov/News-articles/Public-Safety-NewsPRs/2026/City-of-Pittsburgh-Deer-Management-Program-Restarts-This-Weekend-with-Expansion-in-Additional-Parks",
+        "https://engage.pittsburghpa.gov/deer-management-program",
+        "https://www.pa.gov/agencies/pgc/wildlife/discover-pa-wildlife/bald-eagles/baldeaglenesting",
+        "https://friendsofhayswoods.com/",
+        "https://friendsofhayswoods.com/timeline/",
+        "https://friendsofhayswoods.com/wp-content/uploads/2023/11/final-7706_hays_woods_task_force_report-1.pdf",
+        "https://friendsofhayswoods.com/about-us/",
+        "https://www.pittsburghpa.gov/City-Government/The-City-Council/Districts/Barb-Warwick-District-5",
+        "https://www.pittsburghpa.gov/Recreation-Events/CitiParks/Our-Parks/About-Parks/Park-Maintenance",
+        "https://www.pa.gov/agencies/pgc/about-us/contact-information",
+        "https://support.ebird.org/en/support/solutions/articles/48001049078",
+        "https://www.birdcount.org/participate/",
+        "https://www.birdcount.org/tools/counting-instructions/"
+      ],
+      "related_links": [
+        "/neighborhoods/glen-hazel/",
+        "/news/pittsburgh-free-winter-bird-walks-january-2027",
+        "/news/eagles-landing-riverfront-park-baldwin-borough-opens"
+      ],
+      "source_check": {
+        "date": "2026-12-28",
+        "summary": "Matched both camera listings to the nest history. Checked city Sunday exceptions, classroom log and remote observation versus a field count. Specific permits and playback unconfirmed."
+      },
+      "previous_version": "Existing editorial page. Persistent URL and actual reporting update date."
+    },
+    {
+      "section": "news",
+      "slug": "assemble-six-inch-art-show-garfield-pittsburgh-2027",
+      "url": "https://www.thepittsburghwire.com/news/assemble-six-inch-art-show-garfield-pittsburgh-2027",
+      "status": "updated_verified",
+      "production_commit": "37b8b4b7404e3eb467ed530496be13f58334139a",
+      "content_review": "Verified organizer grade ranges and linked the February show to the newly reported Garfield weekday schedule. Confirmed the named grade target after a Chrome reload.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/assemble-six-inch-art-show-garfield-pittsburgh-2027",
+        "verified_at": "2026-12-28T13:15:18.550738+00:00",
+        "http": 200,
+        "words": 2486,
+        "body_sha256": "91e6b0ad09324f907dc2a5326317093d6ef88ebf9f60afea8e7ade9f10f30692",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-28"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_paragraph_words_chrome": 2486,
+        "count_note": "Counted visible main paragraphs. Excluded headings, related links and surrounding layout.",
+        "horizontal_overflow_px": 0,
+        "broken_fragment_targets": 0,
+        "main_sitemap_occurrences": 1,
+        "news_sitemap_occurrences": 1,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission.",
+        "brave_at": "2026-12-28T13:16:39.885Z",
+        "date_modified": "2026-12-28"
+      },
+      "follow_up_check_from": "2027-01-04",
+      "follow_up": "Revisit Jan 4 schedule, Jan 14 and 20 workshop availability, submission deadline Jan 22, sale Feb 4–5. Retire Feb 6.",
+      "follow_up_sources": [
+        "https://assemblepgh.org/6x6/",
+        "https://www.eventbrite.com/e/6x6-maker-night-tickets-2005921320668",
+        "https://www.eventbrite.com/e/queer-craft-night-6x6-making-tickets-2005920857282",
+        "https://bloomfield-garfield.org/penn-ave-strategic-plan/unblurred/",
+        "https://assemblepgh.org/about_assemble/what_is_assemble_nonprofit_organization_education/",
+        "https://assemblepgh.org/about_assemble/gallery/",
+        "https://assemblepgh.org/program-type/day-camps/",
+        "https://assemblepgh.org/program-type/assemble-afterschool/",
+        "https://assemblepgh.org/program-type/saturday-crafternoons/",
+        "https://assemblepgh.org/assemble-events/",
+        "https://assemblepgh.org/get-involved/become-a-guest-expert/"
+      ],
+      "related_links": [
+        "/neighborhoods/garfield/#gf-grades",
+        "/news/pittsburgh-glass-center-free-community-day-january-18-2027",
+        "/news/three-rivers-arts-festival-juried-visual-art-exhibition-2027"
+      ],
+      "source_check": {
+        "date": "2026-12-28",
+        "summary": "Verified organizer grade ranges and linked the February show to the newly reported Garfield weekday schedule. Confirmed the named grade target after a Chrome reload."
+      },
+      "previous_version": "Existing editorial page. Persistent URL and actual reporting update date."
+    }
+  ],
+  "preflight": {
+    "repeatable_search_benchmarks": {
+      "entries": [
+        {
+          "section": "news",
+          "slug": "community-kitchen-pittsburgh-hazelwood-cooking-essentials-winter-2027",
+          "query": "Community Kitchen Pittsburgh Hazelwood January 2027 cooking classes chicken",
+          "canonical_url": "https://www.thepittsburghwire.com/news/community-kitchen-pittsburgh-hazelwood-cooking-essentials-winter-2027",
+          "baseline": {
+            "checked_at": "2026-12-28",
+            "footer_location": "Zelienople, Pennsylvania",
+            "source": "Google web search directly in Chrome with personalization off after publication. Linked headings on the results page, including existing Wire pages.",
+            "wire_article_on_first_page": false,
+            "wire_web_result_position": null,
+            "leading_relevant_sites": [
+              "www.eventbrite.com",
+              "www.ckpgh.org",
+              "triblive.com",
+              "www.facebook.com",
+              "www.vamoseventos.com",
+              "www.ckpgh.org",
+              "www.planomato.com",
+              "www.facebook.com",
+              "www.instagram.com"
+            ],
+            "linked_web_headings_checked": 9
+          },
+          "next_check": "2027-01-04",
+          "capture": "Repeat the query under matching conditions. Record organizer and competitor sites separately."
+        },
+        {
+          "section": "neighborhoods",
+          "slug": "garfield",
+          "query": "Garfield Pittsburgh free Assemble afterschool spring 2027 grades and registration",
+          "canonical_url": "https://www.thepittsburghwire.com/neighborhoods/garfield/",
+          "baseline": {
+            "checked_at": "2026-12-28",
+            "footer_location": "Zelienople, Pennsylvania",
+            "source": "Google web search directly in Chrome with personalization off after publication. Linked headings on the results page, including existing Wire pages.",
+            "wire_article_on_first_page": false,
+            "wire_web_result_position": null,
+            "leading_relevant_sites": [
+              "assemblepgh.org",
+              "assemblepgh.jumbula.com",
+              "assemblepgh.org",
+              "www.kidsburgh.org",
+              "pittsburgh.kidsoutandabout.com",
+              "assemblepgh.jumbula.com",
+              "pghartsmedia.org",
+              "assemblepgh.org",
+              "www.instagram.com"
+            ],
+            "linked_web_headings_checked": 9
+          },
+          "next_check": "2027-01-04",
+          "capture": "Repeat the query under matching conditions. Record organizer and competitor sites separately."
+        },
+        {
+          "section": "neighborhoods",
+          "slug": "greenfield",
+          "query": "Greenfield Pittsburgh youth baseball 2027 fees and pop stand shifts",
+          "canonical_url": "https://www.thepittsburghwire.com/neighborhoods/greenfield/",
+          "baseline": {
+            "checked_at": "2026-12-28",
+            "footer_location": "Zelienople, Pennsylvania",
+            "source": "Google web search directly in Chrome with personalization off after publication. Linked headings on the results page, including existing Wire pages.",
+            "wire_article_on_first_page": false,
+            "wire_web_result_position": null,
+            "leading_relevant_sites": [
+              "www.gfbaseball.org",
+              "www.gfbaseball.org",
+              "www.gfbaseball.org",
+              "www.gfbaseball.org",
+              "www.gfbaseball.org",
+              "dced.pa.gov",
+              "www.gfbaseball.org",
+              "blogs.fangraphs.com",
+              "www.yelp.com"
+            ],
+            "linked_web_headings_checked": 9
+          },
+          "next_check": "2027-01-04",
+          "capture": "Repeat the query under matching conditions. Record organizer and competitor sites separately."
+        },
+        {
+          "section": "neighborhoods",
+          "slug": "hays",
+          "query": "Hays Pittsburgh eagle cameras two views winter 2027 Hays Woods Sundays",
+          "canonical_url": "https://www.thepittsburghwire.com/neighborhoods/hays/",
+          "baseline": {
+            "checked_at": "2026-12-28",
+            "footer_location": "Zelienople, Pennsylvania",
+            "source": "Google web search directly in Chrome with personalization off after publication. Linked headings on the results page, including existing Wire pages.",
+            "wire_article_on_first_page": false,
+            "wire_web_result_position": null,
+            "leading_relevant_sites": [
+              "www.cbsnews.com",
+              "www.facebook.com",
+              "www.youtube.com",
+              "www.facebook.com",
+              "www.aswp.org",
+              "www.facebook.com",
+              "www.facebook.com",
+              "www.facebook.com",
+              "www.facebook.com"
+            ],
+            "linked_web_headings_checked": 9
+          },
+          "next_check": "2027-01-04",
+          "capture": "Repeat the query under matching conditions. Record organizer and competitor sites separately."
+        },
+        {
+          "section": "news",
+          "slug": "assemble-six-inch-art-show-garfield-pittsburgh-2027",
+          "query": "Pittsburgh Garfield six inch benefit art January 2027 Assemble submission",
+          "canonical_url": "https://www.thepittsburghwire.com/news/assemble-six-inch-art-show-garfield-pittsburgh-2027",
+          "baseline": {
+            "checked_at": "2026-12-28",
+            "footer_location": "Zelienople, Pennsylvania",
+            "source": "Google web search directly in Chrome with personalization off after publication. Linked headings on the results page, including existing Wire pages.",
+            "wire_article_on_first_page": false,
+            "wire_web_result_position": null,
+            "leading_relevant_sites": [
+              "assemblepgh.org",
+              "www.eventbrite.com",
+              "www.instagram.com",
+              "www.evntally.com",
+              "assemblepgh.org",
+              "www.eventbrite.com",
+              "www.instagram.com",
+              "www.facebook.com",
+              "allevents.in"
+            ],
+            "linked_web_headings_checked": 9
+          },
+          "next_check": "2027-01-04",
+          "capture": "Repeat the query under matching conditions. Record organizer and competitor sites separately."
+        }
+      ]
+    }
+  },
+  "search_submission_receipts": {
+    "date": "2026-12-28",
+    "indexnow": {
+      "http_status": 200,
+      "canonical_urls": [
+        "https://www.thepittsburghwire.com/news/community-kitchen-pittsburgh-hazelwood-cooking-essentials-winter-2027",
+        "https://www.thepittsburghwire.com/neighborhoods/garfield/",
+        "https://www.thepittsburghwire.com/neighborhoods/greenfield/",
+        "https://www.thepittsburghwire.com/neighborhoods/hays/",
+        "https://www.thepittsburghwire.com/news/assemble-six-inch-art-show-garfield-pittsburgh-2027"
+      ],
+      "receipts": [
+        {
+          "urls": [
+            "https://www.thepittsburghwire.com/news/community-kitchen-pittsburgh-hazelwood-cooking-essentials-winter-2027",
+            "https://www.thepittsburghwire.com/neighborhoods/garfield/",
+            "https://www.thepittsburghwire.com/neighborhoods/greenfield/",
+            "https://www.thepittsburghwire.com/neighborhoods/hays/",
+            "https://www.thepittsburghwire.com/news/assemble-six-inch-art-show-garfield-pittsburgh-2027"
+          ],
+          "submitted": "2026-12-28T13:15:19.483681+00:00",
+          "key_checked": true,
+          "http": 200,
+          "response": ""
+        }
+      ]
+    },
+    "brave": {
+      "directly_accepted_urls": [
+        "https://www.thepittsburghwire.com/news/community-kitchen-pittsburgh-hazelwood-cooking-essentials-winter-2027",
+        "https://www.thepittsburghwire.com/neighborhoods/garfield/",
+        "https://www.thepittsburghwire.com/neighborhoods/greenfield/",
+        "https://www.thepittsburghwire.com/neighborhoods/hays/",
+        "https://www.thepittsburghwire.com/news/assemble-six-inch-art-show-garfield-pittsburgh-2027"
+      ],
+      "confirmation": "Success. Thank you for your submission.",
+      "confirmations": [
+        {
+          "url": "https://www.thepittsburghwire.com/news/community-kitchen-pittsburgh-hazelwood-cooking-essentials-winter-2027",
+          "confirmed_at": "2026-12-28T13:16:06.442Z",
+          "confirmation": "Success. Thank you for your submission."
+        },
+        {
+          "url": "https://www.thepittsburghwire.com/neighborhoods/garfield/",
+          "confirmed_at": "2026-12-28T13:16:14.912Z",
+          "confirmation": "Success. Thank you for your submission."
+        },
+        {
+          "url": "https://www.thepittsburghwire.com/neighborhoods/greenfield/",
+          "confirmed_at": "2026-12-28T13:16:22.359Z",
+          "confirmation": "Success. Thank you for your submission."
+        },
+        {
+          "url": "https://www.thepittsburghwire.com/neighborhoods/hays/",
+          "confirmed_at": "2026-12-28T13:16:31.795Z",
+          "confirmation": "Success. Thank you for your submission."
+        },
+        {
+          "url": "https://www.thepittsburghwire.com/news/assemble-six-inch-art-show-garfield-pittsburgh-2027",
+          "confirmed_at": "2026-12-28T13:16:39.885Z",
+          "confirmation": "Success. Thank you for your submission."
+        }
+      ]
+    },
+    "follow_up_batches": [
+      {
+        "date": "2026-12-28",
+        "urls": [
+          "https://www.thepittsburghwire.com/",
+          "https://www.thepittsburghwire.com/neighborhoods",
+          "https://www.thepittsburghwire.com/news/",
+          "https://www.thepittsburghwire.com/news/neighborhoods/",
+          "https://www.thepittsburghwire.com/news/arts-culture/",
+          "https://www.thepittsburghwire.com/news/business/",
+          "https://www.thepittsburghwire.com/news/development/",
+          "https://www.thepittsburghwire.com/news/government/",
+          "https://www.thepittsburghwire.com/news/parks/",
+          "https://www.thepittsburghwire.com/news/people/",
+          "https://www.thepittsburghwire.com/news/resident-resources/",
+          "https://www.thepittsburghwire.com/news/schools/",
+          "https://www.thepittsburghwire.com/news/transit/"
+        ],
+        "indexnow_http_status": 200,
+        "brave_direct_confirmed": true,
+        "receipts": [
+          {
+            "url": "https://www.thepittsburghwire.com/",
+            "confirmed_at": "2026-12-28T13:16:50.361Z",
+            "confirmation": "Success. Thank you for your submission."
+          },
+          {
+            "url": "https://www.thepittsburghwire.com/neighborhoods",
+            "confirmed_at": "2026-12-28T13:16:59.579Z",
+            "confirmation": "Success. Thank you for your submission."
+          },
+          {
+            "url": "https://www.thepittsburghwire.com/news/",
+            "confirmed_at": "2026-12-28T13:17:11.429Z",
+            "confirmation": "Success. Thank you for your submission."
+          },
+          {
+            "url": "https://www.thepittsburghwire.com/news/neighborhoods/",
+            "confirmed_at": "2026-12-28T13:17:20.227Z",
+            "confirmation": "Success. Thank you for your submission."
+          },
+          {
+            "url": "https://www.thepittsburghwire.com/news/arts-culture/",
+            "confirmed_at": "2026-12-28T13:17:28.892Z",
+            "confirmation": "Success. Thank you for your submission."
+          },
+          {
+            "url": "https://www.thepittsburghwire.com/news/business/",
+            "confirmed_at": "2026-12-28T13:17:39.209Z",
+            "confirmation": "Success. Thank you for your submission."
+          },
+          {
+            "url": "https://www.thepittsburghwire.com/news/development/",
+            "confirmed_at": "2026-12-28T13:17:48.196Z",
+            "confirmation": "Success. Thank you for your submission."
+          },
+          {
+            "url": "https://www.thepittsburghwire.com/news/government/",
+            "confirmed_at": "2026-12-28T13:17:55.212Z",
+            "confirmation": "Success. Thank you for your submission."
+          },
+          {
+            "url": "https://www.thepittsburghwire.com/news/parks/",
+            "confirmed_at": "2026-12-28T13:18:04.568Z",
+            "confirmation": "Success. Thank you for your submission."
+          },
+          {
+            "url": "https://www.thepittsburghwire.com/news/people/",
+            "confirmed_at": "2026-12-28T13:18:12.164Z",
+            "confirmation": "Success. Thank you for your submission."
+          },
+          {
+            "url": "https://www.thepittsburghwire.com/news/resident-resources/",
+            "confirmed_at": "2026-12-28T13:18:21.944Z",
+            "confirmation": "Success. Thank you for your submission."
+          },
+          {
+            "url": "https://www.thepittsburghwire.com/news/schools/",
+            "confirmed_at": "2026-12-28T13:18:30.582Z",
+            "confirmation": "Success. Thank you for your submission."
+          },
+          {
+            "url": "https://www.thepittsburghwire.com/news/transit/",
+            "confirmed_at": "2026-12-28T13:18:39.832Z",
+            "confirmation": "Success. Thank you for your submission."
+          }
+        ]
+      }
+    ]
+  },
+  "direct_brave_remaining": 0,
+  "updated_navigation": {
+    "verification": [
+      {
+        "url": "https://www.thepittsburghwire.com/",
+        "status": 200,
+        "canonical": "https://www.thepittsburghwire.com/",
+        "verified": "2026-12-28T13:15:18.235158+00:00",
+        "linked": [
+          "https://www.thepittsburghwire.com/news/business/",
+          "https://www.thepittsburghwire.com/news/real-estate/",
+          "https://www.thepittsburghwire.com/news/development/",
+          "https://www.thepittsburghwire.com/news/people/",
+          "https://www.thepittsburghwire.com/news/pittsburgh-zoo-kamin-gift-orangutans-2026",
+          "https://www.thepittsburghwire.com/news/pittsburgh-per-scholas-free-tech-training-january-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-opera-partenope-capa-tickets-january-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-home-child-care-course-trying-together-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-glass-center-scholarships-january-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-foundation-fall-grants-food-access-arts-december-2026",
+          "https://www.thepittsburghwire.com/news/pittsburgh-first-time-homebuyer-down-payment-assistance",
+          "https://www.thepittsburghwire.com/news/station-square-pittsburgh-redevelopment-tif-plan-december-2026",
+          "https://www.thepittsburghwire.com/news/mellon-square-smithfield-street-restaurant-grant-pittsburgh",
+          "https://www.thepittsburghwire.com/news/westmoreland-museum-mlk-day-open-house-january-2027",
+          "https://www.thepittsburghwire.com/news/carnegie-museum-free-science-seminars-pittsburgh-2027",
+          "https://www.thepittsburghwire.com/news/assemble-six-inch-art-show-garfield-pittsburgh-2027",
+          "https://www.thepittsburghwire.com/news/three-rivers-arts-festival-juried-visual-art-exhibition-2027",
+          "https://www.thepittsburghwire.com/news/story-club-pittsburgh-free-story-slam-city-of-asylum-january-2027",
+          "https://www.thepittsburghwire.com/news/silver-eye-sistermoon-siri-kaur-pittsburgh-january-2027",
+          "https://www.thepittsburghwire.com/news/sewickley-public-library-winter-reading-2027",
+          "https://www.thepittsburghwire.com/news/schenley-ice-rink-mascot-skate-family-prices-pittsburgh-2027",
+          "https://www.thepittsburghwire.com/news/positive-news-pittsburgh",
+          "https://www.thepittsburghwire.com/news/pittsburgh-youth-hockey-beginners-winter-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-symphony-library-concerts-2027-hill-district",
+          "https://www.thepittsburghwire.com/news/pittsburgh-stacks-library-music-2026-albums",
+          "https://www.thepittsburghwire.com/news/pittsburgh-restaurant-week-winter-2027-menus-prices-january",
+          "https://www.thepittsburghwire.com/news/pittsburgh-prt-sunday-bus-routes-weekend-schedule",
+          "https://www.thepittsburghwire.com/news/pittsburgh-promise-scholarship-2027-2028-guide",
+          "https://www.thepittsburghwire.com/news/pittsburgh-mlk-day-of-service-volunteer-january-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-library-biblio-plus-comics-plus-hoopla-january-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-hillman-academy-high-school-internship-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-good-news-neighborhoods-december-2026",
+          "https://www.thepittsburghwire.com/news/pittsburgh-glass-center-free-community-day-january-18-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-free-winter-bird-walks-january-2027",
+          "https://www.thepittsburghwire.com/news/national-aviary-duck-days-pittsburgh-january-2027",
+          "https://www.thepittsburghwire.com/news/max-piekarski-north-hills-basketball-ai",
+          "https://www.thepittsburghwire.com/news/heinz-history-center-third-thursdays-hours-rad-pass-pittsburgh-2027",
+          "https://www.thepittsburghwire.com/news/greater-pittsburgh-regional-first-robotics-2027",
+          "https://www.thepittsburghwire.com/news/gibsonia-holiday-train-show-pittsburgh-locomotion-weekend-january-2027",
+          "https://www.thepittsburghwire.com/news/frick-winterfest-pittsburgh-january-16-2027",
+          "https://www.thepittsburghwire.com/news/free-pittsburgh-teen-museum-events-wintertide-kamin-2027",
+          "https://www.thepittsburghwire.com/news/envisioning-a-just-pittsburgh-home-art-showcase-2027",
+          "https://www.thepittsburghwire.com/news/east-liberty-free-cathedral-concerts-pittsburgh-january-2027",
+          "https://www.thepittsburghwire.com/news/transit/",
+          "https://www.thepittsburghwire.com/news/neighborhoods/",
+          "https://www.thepittsburghwire.com/news/arts-culture/",
+          "https://www.thepittsburghwire.com/news/parks/",
+          "https://www.thepittsburghwire.com/news/resident-resources/"
+        ],
+        "links_match": true
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/neighborhoods",
+        "status": 200,
+        "canonical": "https://www.thepittsburghwire.com/neighborhoods",
+        "verified": "2026-12-28T13:15:18.153076+00:00",
+        "linked": [
+          "https://www.thepittsburghwire.com/neighborhoods/garfield/",
+          "https://www.thepittsburghwire.com/neighborhoods/greenfield/",
+          "https://www.thepittsburghwire.com/neighborhoods/hays/"
+        ],
+        "links_match": true
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/news/",
+        "status": 200,
+        "canonical": "https://www.thepittsburghwire.com/news/",
+        "verified": "2026-12-28T13:15:18.226566+00:00",
+        "linked": [
+          "https://www.thepittsburghwire.com/news/community-kitchen-pittsburgh-hazelwood-cooking-essentials-winter-2027",
+          "https://www.thepittsburghwire.com/news/assemble-six-inch-art-show-garfield-pittsburgh-2027"
+        ],
+        "links_match": true
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/news/neighborhoods/",
+        "status": 200,
+        "canonical": "https://www.thepittsburghwire.com/news/neighborhoods/",
+        "verified": "2026-12-28T13:15:18.166318+00:00",
+        "linked": [
+          "https://www.thepittsburghwire.com/news/community-kitchen-pittsburgh-hazelwood-cooking-essentials-winter-2027"
+        ],
+        "links_match": true
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/news/arts-culture/",
+        "status": 200,
+        "canonical": "https://www.thepittsburghwire.com/news/arts-culture/",
+        "verified": "2026-12-28T13:15:18.170797+00:00",
+        "linked": [],
+        "links_match": true,
+        "verified_card_links": 49,
+        "sitemap_only": true
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/news/business/",
+        "status": 200,
+        "canonical": "https://www.thepittsburghwire.com/news/business/",
+        "verified": "2026-12-28T13:15:18.514357+00:00",
+        "linked": [],
+        "links_match": true,
+        "verified_card_links": 336,
+        "sitemap_only": true
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/news/development/",
+        "status": 200,
+        "canonical": "https://www.thepittsburghwire.com/news/development/",
+        "verified": "2026-12-28T13:15:18.451375+00:00",
+        "linked": [],
+        "links_match": true,
+        "verified_card_links": 94,
+        "sitemap_only": true
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/news/government/",
+        "status": 200,
+        "canonical": "https://www.thepittsburghwire.com/news/government/",
+        "verified": "2026-12-28T13:15:18.577820+00:00",
+        "linked": [],
+        "links_match": true,
+        "verified_card_links": 13,
+        "sitemap_only": true
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/news/parks/",
+        "status": 200,
+        "canonical": "https://www.thepittsburghwire.com/news/parks/",
+        "verified": "2026-12-28T13:15:18.474868+00:00",
+        "linked": [],
+        "links_match": true,
+        "verified_card_links": 31,
+        "sitemap_only": true
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/news/people/",
+        "status": 200,
+        "canonical": "https://www.thepittsburghwire.com/news/people/",
+        "verified": "2026-12-28T13:15:18.498057+00:00",
+        "linked": [],
+        "links_match": true,
+        "verified_card_links": 28,
+        "sitemap_only": true
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/news/resident-resources/",
+        "status": 200,
+        "canonical": "https://www.thepittsburghwire.com/news/resident-resources/",
+        "verified": "2026-12-28T13:15:18.590771+00:00",
+        "linked": [],
+        "links_match": true,
+        "verified_card_links": 27,
+        "sitemap_only": true
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/news/schools/",
+        "status": 200,
+        "canonical": "https://www.thepittsburghwire.com/news/schools/",
+        "verified": "2026-12-28T13:15:18.610289+00:00",
+        "linked": [],
+        "links_match": true,
+        "verified_card_links": 12,
+        "sitemap_only": true
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/news/transit/",
+        "status": 200,
+        "canonical": "https://www.thepittsburghwire.com/news/transit/",
+        "verified": "2026-12-28T13:15:18.632473+00:00",
+        "linked": [],
+        "links_match": true,
+        "verified_card_links": 31,
+        "sitemap_only": true
+      }
+    ],
+    "indexnow_http": 200,
+    "brave_direct_confirmed": true,
+    "submitted": "2026-12-28T13:15:19.156879+00:00",
+    "receipt": {
+      "urls": [
+        "https://www.thepittsburghwire.com/",
+        "https://www.thepittsburghwire.com/neighborhoods",
+        "https://www.thepittsburghwire.com/news/",
+        "https://www.thepittsburghwire.com/news/neighborhoods/",
+        "https://www.thepittsburghwire.com/news/arts-culture/",
+        "https://www.thepittsburghwire.com/news/business/",
+        "https://www.thepittsburghwire.com/news/development/",
+        "https://www.thepittsburghwire.com/news/government/",
+        "https://www.thepittsburghwire.com/news/parks/",
+        "https://www.thepittsburghwire.com/news/people/",
+        "https://www.thepittsburghwire.com/news/resident-resources/",
+        "https://www.thepittsburghwire.com/news/schools/",
+        "https://www.thepittsburghwire.com/news/transit/"
+      ],
+      "submitted": "2026-12-28T13:15:19.156879+00:00",
+      "key_checked": true,
+      "http": 200,
+      "response": ""
+    },
+    "scope": "Four changed HTML indexes and nine directly matched news archives with corrected sitemap dates."
+  },
+  "google_property_comparison": {
+    "property": "https://www.thepittsburghwire.com/",
+    "method": "Google Search Console, Search results, Web. Chrome 28 days selected with the chart dated November 29 through December 26, then Compare last 28 days to previous period. Search Console rendered the date label incorrectly in comparison view. Prior dates calculated from immediately preceding 28 days. Exact counts read from metric labels. Page filters use URL containing the stated path. Web results can change as Google finishes processing the last dates.",
+    "checked_at": "2026-12-28",
+    "rows": [
+      {
+        "Group": "Whole site",
+        "Current": "2026-11-29 to 2026-12-26",
+        "Previous": "2026-11-01 to 2026-11-28",
+        "Current_clicks": 2749,
+        "Previous_clicks": 2742,
+        "Click_change": 7,
+        "Current_impressions": 499005,
+        "Previous_impressions": 449354,
+        "Impression_change": 49651,
+        "Current_CTR_percent": 0.6,
+        "Previous_CTR_percent": 0.6,
+        "Current_average_position": 10.1,
+        "Previous_average_position": 10.2
+      },
+      {
+        "Group": "/news/",
+        "Current": "2026-11-29 to 2026-12-26",
+        "Previous": "2026-11-01 to 2026-11-28",
+        "Current_clicks": 2227,
+        "Previous_clicks": 2164,
+        "Click_change": 63,
+        "Current_impressions": 185778,
+        "Previous_impressions": 178701,
+        "Impression_change": 7077,
+        "Current_CTR_percent": 1.2,
+        "Previous_CTR_percent": 1.2,
+        "Current_average_position": 8.7,
+        "Previous_average_position": 8.7
+      },
+      {
+        "Group": "/neighborhoods/",
+        "Current": "2026-11-29 to 2026-12-26",
+        "Previous": "2026-11-01 to 2026-11-28",
+        "Current_clicks": 37,
+        "Previous_clicks": 6,
+        "Click_change": 31,
+        "Current_impressions": 5839,
+        "Previous_impressions": 1425,
+        "Impression_change": 4414,
+        "Current_CTR_percent": 0.6,
+        "Previous_CTR_percent": 0.4,
+        "Current_average_position": 10.8,
+        "Previous_average_position": 12.9
+      },
+      {
+        "Group": "/guides/",
+        "Current": "2026-11-29 to 2026-12-26",
+        "Previous": "2026-11-01 to 2026-11-28",
+        "Current_clicks": 30,
+        "Previous_clicks": 3,
+        "Click_change": 27,
+        "Current_impressions": 6394,
+        "Previous_impressions": 1556,
+        "Impression_change": 4838,
+        "Current_CTR_percent": 0.5,
+        "Previous_CTR_percent": 0.2,
+        "Current_average_position": 11.4,
+        "Previous_average_position": 9.1
+      }
+    ],
+    "scope": "Neighborhood directory descendants, including new stories reported earlier. The periods close before the December 27 and December 28 releases. URL substring groups may overlap. Group sums need not equal property totals. The net change outside a single group cannot be attributed to a particular story from these totals.",
+    "follow_up": "Repeat on 2027-01-04 and look for exact URLs on settled dates. Verify losses by page and query. Repeat the frozen December 27 panel January 3."
+  },
+  "inspection": "Search Console showed the daily property quota message for 421 Seventh Avenue. Retry at reset. Submission confirmations only prove receipt.",
+  "next_neighborhood_work": [
+    "Hazelwood",
+    "Homewood North",
+    "Homewood South",
+    "Homewood West"
+  ],
+  "sitemap_dates": {
+    "https://www.thepittsburghwire.com/": {
+      "old": "2026-11-09",
+      "current": "2026-12-28",
+      "visible_news_links": 39
+    },
+    "https://www.thepittsburghwire.com/neighborhoods": {
+      "old": "2026-12-27",
+      "current": "2026-12-28",
+      "visible_news_links": 3
+    },
+    "https://www.thepittsburghwire.com/news/": {
+      "old": "2026-11-09",
+      "current": "2026-12-28",
+      "visible_news_links": 606
+    },
+    "https://www.thepittsburghwire.com/news/arts-culture/": {
+      "old": null,
+      "current": "2026-12-28",
+      "visible_news_links": 46
+    },
+    "https://www.thepittsburghwire.com/news/business/": {
+      "old": "2026-11-09",
+      "current": "2026-12-28",
+      "visible_news_links": 284
+    },
+    "https://www.thepittsburghwire.com/news/development/": {
+      "old": "2026-11-09",
+      "current": "2026-12-27",
+      "visible_news_links": 73
+    },
+    "https://www.thepittsburghwire.com/news/government/": {
+      "old": null,
+      "current": "2026-11-28",
+      "visible_news_links": 14
+    },
+    "https://www.thepittsburghwire.com/news/neighborhoods/": {
+      "old": "2026-11-09",
+      "current": "2026-12-28",
+      "visible_news_links": 214
+    },
+    "https://www.thepittsburghwire.com/news/parks/": {
+      "old": null,
+      "current": "2026-12-28",
+      "visible_news_links": 29
+    },
+    "https://www.thepittsburghwire.com/news/people/": {
+      "old": "2026-11-09",
+      "current": "2026-12-28",
+      "visible_news_links": 18
+    },
+    "https://www.thepittsburghwire.com/news/resident-resources/": {
+      "old": null,
+      "current": "2026-12-28",
+      "visible_news_links": 29
+    },
+    "https://www.thepittsburghwire.com/news/schools/": {
+      "old": null,
+      "current": "2026-12-27",
+      "visible_news_links": 12
+    },
+    "https://www.thepittsburghwire.com/news/transit/": {
+      "old": null,
+      "current": "2026-12-27",
+      "visible_news_links": 32
+    }
+  },
+  "sitemap_report": {
+    "Google Search Console in Chrome": "All five submissions successful. Main and news last read December 27 with 4336 and 18 discovered. Directory last read December 28 with 3006. No inference about this release."
+  }
+}
