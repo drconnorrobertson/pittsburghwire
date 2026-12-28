@@ -1,0 +1,563 @@
+{
+  "date": "2026-12-28",
+  "status": "published_verified",
+  "production_commit": "43062589711df97020aa5f76cb9e43f0560693f9",
+  "quality_check": "Production body, sitemap, canonical and mobile Chrome paragraph checks. Each article exceeded 2000 words after excluding the first three paragraphs.",
+  "entries": [
+    {
+      "section": "news",
+      "slug": "pittsburgh-governors-school-sciences-carnegie-mellon-january-2027",
+      "url": "https://www.thepittsburghwire.com/news/pittsburgh-governors-school-sciences-carnegie-mellon-january-2027",
+      "status": "published_verified",
+      "production_commit": "43062589711df97020aa5f76cb9e43f0560693f9",
+      "content_review": "Reconciled Carnegie Mellon 2027 instructions, counselor form and applicant portal with Pittsburgh Public Schools dates. Counted 17 school days through the Jan 29 letter target and seven in the new term. Checked prior telescope and sunscreen work, residence costs, deadlines and competing SAMS and Hillman dates.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/pittsburgh-governors-school-sciences-carnegie-mellon-january-2027",
+        "verified_at": "2026-12-28T19:46:41.270551+00:00",
+        "http": 200,
+        "words": 2819,
+        "body_sha256": "3157bda9be485d4d723702515a3c96996e234be625d112963b0fbfb6255e32ac",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-28"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_after_three_lead_paragraphs": 2667,
+        "rendered_html_paragraph_count_with_jumps": 2844,
+        "visible_paragraph_words_chrome": 2819,
+        "count_note": "Counted visible main paragraphs. Excluded headings, related links and surrounding layout.",
+        "horizontal_overflow_px": 0,
+        "broken_fragment_targets": 0,
+        "main_sitemap_occurrences": 1,
+        "news_sitemap_occurrences": 1,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission.",
+        "brave_at": "2026-12-28T19:46:49.112Z",
+        "date_modified": "2026-12-28"
+      },
+      "follow_up_check_from": "2027-01-03",
+      "follow_up": "Recheck Jan 3–4 against PPS return, exam dates and the CMU portal. Verify semester dates Jan 15 and 20. Recheck Jan 22, Jan 29 and Jan 31 before closing, remove application invitation Feb 1. Check April 1 decisions and waitlist instructions. Refresh June 27 and retire summer dates July 31.",
+      "follow_up_sources": [
+        "https://www.cmu.edu/mcs/pgss/3-apply/index.html",
+        "https://resources.finalsite.net/images/v1784221690/pghschoolsorg/rgkcjoroklzdfk98ojeq/PPS-2026-27-Calendar-11x17.pdf",
+        "https://pgss-applications.pa-gov-schools.org/counselors",
+        "https://pgss-applications.pa-gov-schools.org/applicants",
+        "https://pgss-applications.pa-gov-schools.org/users/sign_in",
+        "https://www.cmu.edu/mcs/pgss/index.html",
+        "https://www.cmu.edu/mcs/pgss/2-curriculum/core-courses.html",
+        "https://www.cmu.edu/mcs/pgss/2-curriculum/lab-courses.html",
+        "https://www.cmu.edu/mcs/pgss/2-curriculum/electives.html",
+        "https://www.cmu.edu/mcs/pgss/2-curriculum/team-projects.html",
+        "https://www.cmu.edu/mcs/pgss/2-curriculum/index.html",
+        "https://www.cmu.edu/mcs/pgss/the-journal-of-pgss.html",
+        "https://www.cmu.edu/pre-college/academic-programs/sams.html",
+        "https://hillmanacademy.smapply.io/prog/2027_hillman_academy/"
+      ],
+      "related_links": [
+        "/news/carnegie-mellon-sams-free-summer-research-pittsburgh-2027",
+        "/news/pittsburgh-hillman-academy-high-school-internship-2027"
+      ],
+      "source_check": {
+        "date": "2026-12-28",
+        "summary": "Reconciled Carnegie Mellon 2027 instructions, counselor form and applicant portal with Pittsburgh Public Schools dates. Counted 17 school days through the Jan 29 letter target and seven in the new term. Checked prior telescope and sunscreen work, residence costs, deadlines and competing SAMS and Hillman dates."
+      },
+      "original_publication_date": "2026-12-28",
+      "search_console": {
+        "status": "Pending direct inspection",
+        "next_check": "2026-12-31"
+      }
+    },
+    {
+      "section": "news",
+      "slug": "pittsburgh-bookstore-author-events-attendance",
+      "url": "https://www.thepittsburghwire.com/news/pittsburgh-bookstore-author-events-attendance",
+      "status": "updated_verified",
+      "production_commit": "43062589711df97020aa5f76cb9e43f0560693f9",
+      "content_review": "Compared four free January readings with host listings for separate in-person and streaming links, publisher release, youth poetry program, library access and directions. Flagged unannounced Jan 18 fair start and variable ticket supply.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/pittsburgh-bookstore-author-events-attendance",
+        "verified_at": "2026-12-28T19:46:41.279465+00:00",
+        "http": 200,
+        "words": 2887,
+        "body_sha256": "46914336eb2a7c8fc6d9f51256cded6261c8bfa6bb4ccde19d30f325b725b4dc",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-28"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_after_three_lead_paragraphs": 2743,
+        "rendered_html_paragraph_count_with_jumps": 2914,
+        "visible_paragraph_words_chrome": 2887,
+        "count_note": "Counted visible main paragraphs. Excluded headings, related links and surrounding layout.",
+        "horizontal_overflow_px": 0,
+        "broken_fragment_targets": 0,
+        "main_sitemap_occurrences": 1,
+        "news_sitemap_occurrences": 0,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission.",
+        "brave_at": "2026-12-28T19:46:50.616Z",
+        "date_modified": "2026-12-28"
+      },
+      "follow_up_check_from": "2027-01-04",
+      "follow_up": "Verify Jan 10, 14, 18, 31 ticket links and program changes before each reading. Check Jan 18 youth fair time as soon as posted. Update the February 7 reading after the January series.",
+      "follow_up_sources": [
+        "https://cityofasylum.org/programs/list/",
+        "https://cityofasylum.org/program/pgh-writes-free-association-reading-series-with-adrea-cha-laura-jackson-richard-st-john-and-damon-young/",
+        "https://www.autumnhouse.org/books/deep-wild/",
+        "https://www.penguinrandomhouse.com/books/710192/thats-how-they-get-you-by-damon-young/",
+        "https://cityofasylum.org/program/world-literature-elif-shafaks-in-one-brief-moment-all-eternity-with-anderson-tepper/",
+        "https://www.penguinrandomhouse.com/books/743979/in-one-brief-moment-all-eternity-by-elif-shafak/",
+        "https://cityofasylum.org/program/pgh-writes-youth-poet-laureate-of-allegheny-county-2026-2027-commencement-reading/",
+        "https://cityofasylum.org/ypl/",
+        "https://cityofasylum.org/program/pgh-writes-where-the-rivers-meet-pittsburgh-poems-book-launch-with-20-poets/",
+        "https://mainstreetragbookstore.com/product/where-the-rivers-meet-a-main-street-rag-anthology/",
+        "https://acl.bibliocommons.com/",
+        "https://elibrarycals.org/digital-media/",
+        "https://acla.overdrive.com/",
+        "https://cityofasylum.org/about-us/directions/",
+        "https://www.rideprt.org/Services/plan-your-trip/",
+        "https://cityofasylum.org/visit-us/",
+        "https://cityofasylum.org/program/pgh-writes-free-association-reading-series-with-brittany-borghi-erica-hom-dave-newman-and-christine-stroud/"
+      ],
+      "related_links": [
+        "/news/pittsburgh-library-digital-reading-audiobooks",
+        "/news/independent-bookstores-pittsburgh-area-five-stops"
+      ],
+      "source_check": {
+        "date": "2026-12-28",
+        "summary": "Compared four free January readings with host listings for separate in-person and streaming links, publisher release, youth poetry program, library access and directions. Flagged unannounced Jan 18 fair start and variable ticket supply."
+      },
+      "original_publication_date": "2026-11-08",
+      "previous_version": "Existing editorial page. Persistent URL and actual reporting update date.",
+      "search_console": {
+        "status": "Pending direct inspection",
+        "next_check": "2026-12-31"
+      }
+    },
+    {
+      "section": "news",
+      "slug": "pittsburgh-free-ged-classes-enrollment-guide",
+      "url": "https://www.thepittsburghwire.com/news/pittsburgh-free-ged-classes-enrollment-guide",
+      "status": "updated_verified",
+      "production_commit": "43062589711df97020aa5f76cb9e43f0560693f9",
+      "content_review": "Separated learner requests, waitlists and free tuition from testing, tutoring and exam dates. Compared Homewood waitlist, local college recess, Goodwill times, Literacy Pittsburgh, state aid and provider conditions. Disclosed promotion end date and unresolved January funding.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/pittsburgh-free-ged-classes-enrollment-guide",
+        "verified_at": "2026-12-28T19:46:41.287105+00:00",
+        "http": 200,
+        "words": 3361,
+        "body_sha256": "726b4bea6ab15bbda0ca6bdaae18a39fbf39e824e1a0b9e304cb1bed2507d197",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-28"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_after_three_lead_paragraphs": 3209,
+        "rendered_html_paragraph_count_with_jumps": 3388,
+        "visible_paragraph_words_chrome": 3361,
+        "count_note": "Counted visible main paragraphs. Excluded headings, related links and surrounding layout.",
+        "horizontal_overflow_px": 0,
+        "broken_fragment_targets": 0,
+        "main_sitemap_occurrences": 1,
+        "news_sitemap_occurrences": 0,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission.",
+        "brave_at": "2026-12-28T19:46:52.083Z",
+        "date_modified": "2026-12-28"
+      },
+      "follow_up_check_from": "2026-12-31",
+      "follow_up": "Dec 31 check testing aid, Jan 4 verify CCAC phone window, Homewood waitlist and orientation, Jan 5, 7 and 8 check posted test examples and refresh. Check Jan 18 closure and January class deadlines.",
+      "follow_up_sources": [
+        "https://ccacforms.formstack.com/forms/ged_waitlist",
+        "https://www.literacypittsburgh.org/ged-class-form/",
+        "https://www.literacypittsburgh.org/contact/",
+        "https://www.literacypittsburgh.org/free-literacy-classes/",
+        "https://ccac.edu/admissions/ged-information.php",
+        "https://ccac.edu/academics/academic-calendar.php",
+        "https://ccac.edu/about/contact-us.php",
+        "https://ccac.edu/campus-life/maps-and-directions.php#homewood-brushton-center",
+        "https://www.literacypittsburgh.org/location/east-end/",
+        "https://www.goodwillswpa.org/life-changing-services/education-and-training/ged-classes/",
+        "https://www.goodwillswpa.org/life-changing-services/education-and-training/ged-classes/ged-information-request-form/",
+        "https://gwswpa.wufoo.com/forms/ssp80cq09mj8rn",
+        "https://www.literacypittsburgh.org/faqs/",
+        "https://www.ged.com/study/free-online-ged-test.html?lang=en",
+        "https://www.pa.gov/agencies/education/programs-and-services/instruction/high-school-equivalency-and-commonwealth-secondary-school-diploma-cssd",
+        "https://hiset.org/pennsylvania/",
+        "https://www.ged.com/take-the-ged-test-online.html",
+        "https://www.ged.com/policies/pennsylvania.html",
+        "https://www.literacypittsburgh.org/ged-classes/",
+        "https://www.pa.gov/agencies/education/newsroom/shapiro-administration-makes-ged-tests-and-hiset-exams-available-to-pennsylvanians-for-free-breaking-down-barriers-for-those-who-want-to-advance-their-careers",
+        "https://www.ged.com/pennsylvania-terms-and-conditions.html",
+        "https://www.goodwillswpa.org/life-changing-services/education-and-training/computer-based-testing/ged-testing/",
+        "https://www.ged.com/",
+        "https://www.ged.com/about_test/accommodations/"
+      ],
+      "related_links": [
+        "/news/literacy-pittsburgh-tutor-training-beechview-shaler-oakland-2027",
+        "/neighborhoods/south-side-flats/",
+        "/neighborhoods/lawrenceville/"
+      ],
+      "source_check": {
+        "date": "2026-12-28",
+        "summary": "Separated learner requests, waitlists and free tuition from testing, tutoring and exam dates. Compared Homewood waitlist, local college recess, Goodwill times, Literacy Pittsburgh, state aid and provider conditions. Disclosed promotion end date and unresolved January funding."
+      },
+      "original_publication_date": "2026-10-13",
+      "previous_version": "Existing editorial page. Persistent URL and actual reporting update date.",
+      "search_console": {
+        "status": "Pending direct inspection",
+        "next_check": "2026-12-31"
+      }
+    },
+    {
+      "section": "news",
+      "slug": "pittsburgh-indoor-pickleball-two-play-options",
+      "url": "https://www.thepittsburghwire.com/news/pittsburgh-indoor-pickleball-two-play-options",
+      "status": "updated_verified",
+      "production_commit": "43062589711df97020aa5f76cb9e43f0560693f9",
+      "content_review": "Compared four city gyms and holiday hours with January club programs. Traced conflicting city timetables and two posted Jan 12–13 camp prices. Calculated four-player totals, open play, visitor terms, membership comparisons and reservation windows.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/pittsburgh-indoor-pickleball-two-play-options",
+        "verified_at": "2026-12-28T19:46:41.293982+00:00",
+        "http": 200,
+        "words": 3379,
+        "body_sha256": "9b41df531ec3215130b15f7da7adc169d6666c6f9216b147c1d8fc2c16bf5072",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-28"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_after_three_lead_paragraphs": 3202,
+        "rendered_html_paragraph_count_with_jumps": 3404,
+        "visible_paragraph_words_chrome": 3379,
+        "count_note": "Counted visible main paragraphs. Excluded headings, related links and surrounding layout.",
+        "horizontal_overflow_px": 0,
+        "broken_fragment_targets": 0,
+        "main_sitemap_occurrences": 1,
+        "news_sitemap_occurrences": 0,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission.",
+        "brave_at": "2026-12-28T19:46:53.549Z",
+        "date_modified": "2026-12-28"
+      },
+      "follow_up_check_from": "2026-12-30",
+      "follow_up": "Dec 30–31 confirm holiday building hours, Jan 1 and Jan 4–8 refresh gym schedules and pricing discrepancies. Recheck Jan 12–13 camp fees and retire signup, then revisit reservation and membership calculations.",
+      "follow_up_sources": [
+        "https://www.pittsburghpa.gov/News-articles/Homepage/Mayor-Corey-O%E2%80%99Connor-Announces-CitiParks-Winter-Camps-to-Support-Pittsburgh-Families-During-Holiday-Break",
+        "https://www.pittsburghpa.gov/Recreation-Events/CitiParks/Recreation-Centers/Magee-Recreation-Center",
+        "https://www.pittsburghpa.gov/Recreation-Events/CitiParks/Tennis/Pickleball",
+        "https://www.pittsburghpa.gov/Recreation-Events/CitiParks/Recreation-Centers/Brookline-Recreation-Center",
+        "https://www.pittsburghpa.gov/Recreation-Events/CitiParks/Recreation-Centers/West-Penn-Recreation-Center",
+        "https://www.pittsburghpa.gov/Recreation-Events/CitiParks/Recreation-Centers/Arlington-Recreation-Center",
+        "https://www.pittsburghpa.gov/Recreation-Events/CitiParks/Recreation-Centers",
+        "https://thepickleballwarehouse.com/visit.html",
+        "https://thepickleballwarehouse.com/faq.html",
+        "https://thepickleballwarehouse.com/play.html",
+        "https://thepickleballwarehouse.com/lessons.html",
+        "https://www.leveluppickleballclub.com/play",
+        "https://www.leveluppickleballclub.com/learn",
+        "https://www.leveluppickleballclub.com/",
+        "https://www.leveluppickleball.com/pages/camps?level=beginner",
+        "https://www.leveluppickleball.com/pages/camps",
+        "https://thepickleballwarehouse.com/membership.html",
+        "https://www.leveluppickleballclub.com/membership",
+        "https://www.leveluppickleballclub.com/faq",
+        "https://app.courtreserve.com/online/publicbookings/12674?step=initial&tab=reserve",
+        "https://app.courtreserve.com/Online/Reservations/Index/12272"
+      ],
+      "related_links": [
+        "/news/pittsburgh-christmas-new-years-holiday-services-2026-2027",
+        "/neighborhoods/polish-hill/",
+        "/directory/the-pickleball-warehouse-pittsburgh/"
+      ],
+      "source_check": {
+        "date": "2026-12-28",
+        "summary": "Compared four city gyms and holiday hours with January club programs. Traced conflicting city timetables and two posted Jan 12–13 camp prices. Calculated four-player totals, open play, visitor terms, membership comparisons and reservation windows."
+      },
+      "original_publication_date": "2026-10-13",
+      "previous_version": "Existing editorial page. Persistent URL and actual reporting update date.",
+      "search_console": {
+        "status": "Pending direct inspection",
+        "next_check": "2026-12-31"
+      }
+    }
+  ],
+  "search_submission_receipts": {
+    "date": "2026-12-28",
+    "indexnow": {
+      "http_status": 200,
+      "canonical_urls": [
+        "https://www.thepittsburghwire.com/news/pittsburgh-governors-school-sciences-carnegie-mellon-january-2027",
+        "https://www.thepittsburghwire.com/news/pittsburgh-bookstore-author-events-attendance",
+        "https://www.thepittsburghwire.com/news/pittsburgh-free-ged-classes-enrollment-guide",
+        "https://www.thepittsburghwire.com/news/pittsburgh-indoor-pickleball-two-play-options"
+      ],
+      "receipts": [
+        {
+          "urls": [
+            "https://www.thepittsburghwire.com/news/pittsburgh-governors-school-sciences-carnegie-mellon-january-2027",
+            "https://www.thepittsburghwire.com/news/pittsburgh-bookstore-author-events-attendance",
+            "https://www.thepittsburghwire.com/news/pittsburgh-free-ged-classes-enrollment-guide",
+            "https://www.thepittsburghwire.com/news/pittsburgh-indoor-pickleball-two-play-options"
+          ],
+          "submitted": "2026-12-28T19:46:41.925314+00:00",
+          "key_checked": true,
+          "http": 200,
+          "response": ""
+        }
+      ]
+    },
+    "brave": {
+      "directly_accepted_urls": [
+        "https://www.thepittsburghwire.com/news/pittsburgh-governors-school-sciences-carnegie-mellon-january-2027",
+        "https://www.thepittsburghwire.com/news/pittsburgh-bookstore-author-events-attendance",
+        "https://www.thepittsburghwire.com/news/pittsburgh-free-ged-classes-enrollment-guide",
+        "https://www.thepittsburghwire.com/news/pittsburgh-indoor-pickleball-two-play-options"
+      ],
+      "confirmation": "Success. Thank you for your submission.",
+      "confirmations": [
+        {
+          "url": "https://www.thepittsburghwire.com/news/pittsburgh-governors-school-sciences-carnegie-mellon-january-2027",
+          "confirmed_at": "2026-12-28T19:46:49.112Z",
+          "confirmation": "Success. Thank you for your submission."
+        },
+        {
+          "url": "https://www.thepittsburghwire.com/news/pittsburgh-bookstore-author-events-attendance",
+          "confirmed_at": "2026-12-28T19:46:50.616Z",
+          "confirmation": "Success. Thank you for your submission."
+        },
+        {
+          "url": "https://www.thepittsburghwire.com/news/pittsburgh-free-ged-classes-enrollment-guide",
+          "confirmed_at": "2026-12-28T19:46:52.083Z",
+          "confirmation": "Success. Thank you for your submission."
+        },
+        {
+          "url": "https://www.thepittsburghwire.com/news/pittsburgh-indoor-pickleball-two-play-options",
+          "confirmed_at": "2026-12-28T19:46:53.549Z",
+          "confirmation": "Success. Thank you for your submission."
+        }
+      ]
+    },
+    "follow_up_batches": [
+      {
+        "date": "2026-12-28",
+        "urls": [
+          "https://www.thepittsburghwire.com/",
+          "https://www.thepittsburghwire.com/news/",
+          "https://www.thepittsburghwire.com/news/neighborhoods/",
+          "https://www.thepittsburghwire.com/news/business/",
+          "https://www.thepittsburghwire.com/news/schools/"
+        ],
+        "indexnow_http_status": 200,
+        "brave_direct_confirmed": true,
+        "receipts": [
+          {
+            "url": "https://www.thepittsburghwire.com/",
+            "confirmed_at": "2026-12-28T19:46:55.015Z",
+            "confirmation": "Success. Thank you for your submission."
+          },
+          {
+            "url": "https://www.thepittsburghwire.com/news/",
+            "confirmed_at": "2026-12-28T19:46:56.464Z",
+            "confirmation": "Success. Thank you for your submission."
+          },
+          {
+            "url": "https://www.thepittsburghwire.com/news/neighborhoods/",
+            "confirmed_at": "2026-12-28T19:46:57.933Z",
+            "confirmation": "Success. Thank you for your submission."
+          },
+          {
+            "url": "https://www.thepittsburghwire.com/news/business/",
+            "confirmed_at": "2026-12-28T19:46:59.416Z",
+            "confirmation": "Success. Thank you for your submission."
+          },
+          {
+            "url": "https://www.thepittsburghwire.com/news/schools/",
+            "confirmed_at": "2026-12-28T19:47:00.900Z",
+            "confirmation": "Success. Thank you for your submission."
+          }
+        ]
+      }
+    ]
+  },
+  "direct_brave_remaining": 0,
+  "updated_navigation": {
+    "verification": [
+      {
+        "url": "https://www.thepittsburghwire.com/",
+        "status": 200,
+        "canonical": "https://www.thepittsburghwire.com/",
+        "verified": "2026-12-28T19:46:40.967259+00:00",
+        "linked": [
+          "https://www.thepittsburghwire.com/news/business/",
+          "https://www.thepittsburghwire.com/news/real-estate/",
+          "https://www.thepittsburghwire.com/news/development/",
+          "https://www.thepittsburghwire.com/news/people/",
+          "https://www.thepittsburghwire.com/news/pittsburgh-zoo-kamin-gift-orangutans-2026",
+          "https://www.thepittsburghwire.com/news/pittsburgh-per-scholas-free-tech-training-january-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-opera-partenope-capa-tickets-january-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-marathon-free-kickoff-training-run-walk-january-9-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-home-child-care-course-trying-together-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-governors-school-sciences-carnegie-mellon-january-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-first-time-homebuyer-down-payment-assistance",
+          "https://www.thepittsburghwire.com/news/station-square-pittsburgh-redevelopment-tif-plan-december-2026",
+          "https://www.thepittsburghwire.com/news/mellon-square-smithfield-street-restaurant-grant-pittsburgh",
+          "https://www.thepittsburghwire.com/news/westmoreland-museum-mlk-day-open-house-january-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-glass-center-scholarships-january-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-foundation-fall-grants-food-access-arts-december-2026",
+          "https://www.thepittsburghwire.com/news/pittsburgh-clo-academy-summer-camps-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-chess-club-january-open-house-beginner-classes-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-center-for-creative-reuse-january-donations-2027",
+          "https://www.thepittsburghwire.com/news/phipps-native-plant-conference-pittsburgh-2027",
+          "https://www.thepittsburghwire.com/news/north-park-south-park-ice-skating-holiday-hours-prices-2026-2027",
+          "https://www.thepittsburghwire.com/news/national-aviary-internship-open-house-pittsburgh-january-2027",
+          "https://www.thepittsburghwire.com/news/millvale-free-guitar-classes-etna-ukulele-january-2027",
+          "https://www.thepittsburghwire.com/news/literacy-pittsburgh-tutor-training-beechview-shaler-oakland-2027",
+          "https://www.thepittsburghwire.com/news/grow-pittsburgh-garden-primer-phipps-homegrown-winter-2027",
+          "https://www.thepittsburghwire.com/news/community-kitchen-pittsburgh-hazelwood-cooking-essentials-winter-2027",
+          "https://www.thepittsburghwire.com/news/carnegie-museum-free-science-seminars-pittsburgh-2027",
+          "https://www.thepittsburghwire.com/news/assemble-six-inch-art-show-garfield-pittsburgh-2027",
+          "https://www.thepittsburghwire.com/news/andy-warhol-museum-teen-dj-academy-pittsburgh-2027",
+          "https://www.thepittsburghwire.com/news/three-rivers-arts-festival-juried-visual-art-exhibition-2027",
+          "https://www.thepittsburghwire.com/news/story-club-pittsburgh-free-story-slam-city-of-asylum-january-2027",
+          "https://www.thepittsburghwire.com/news/silver-eye-sistermoon-siri-kaur-pittsburgh-january-2027",
+          "https://www.thepittsburghwire.com/news/sewickley-public-library-winter-reading-2027",
+          "https://www.thepittsburghwire.com/news/schenley-ice-rink-mascot-skate-family-prices-pittsburgh-2027",
+          "https://www.thepittsburghwire.com/news/positive-news-pittsburgh",
+          "https://www.thepittsburghwire.com/news/pittsburgh-youth-hockey-beginners-winter-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-symphony-library-concerts-2027-hill-district",
+          "https://www.thepittsburghwire.com/news/pittsburgh-stacks-library-music-2026-albums",
+          "https://www.thepittsburghwire.com/news/pittsburgh-restaurant-week-winter-2027-menus-prices-january",
+          "https://www.thepittsburghwire.com/news/pittsburgh-prt-sunday-bus-routes-weekend-schedule",
+          "https://www.thepittsburghwire.com/news/pittsburgh-promise-scholarship-2027-2028-guide",
+          "https://www.thepittsburghwire.com/news/pittsburgh-mlk-day-of-service-volunteer-january-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-library-biblio-plus-comics-plus-hoopla-january-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-hillman-academy-high-school-internship-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-good-news-neighborhoods-december-2026",
+          "https://www.thepittsburghwire.com/news/pittsburgh-glass-center-free-community-day-january-18-2027",
+          "https://www.thepittsburghwire.com/news/transit/",
+          "https://www.thepittsburghwire.com/news/neighborhoods/",
+          "https://www.thepittsburghwire.com/news/arts-culture/",
+          "https://www.thepittsburghwire.com/news/parks/",
+          "https://www.thepittsburghwire.com/news/resident-resources/"
+        ],
+        "links_match": true
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/news/",
+        "status": 200,
+        "canonical": "https://www.thepittsburghwire.com/news/",
+        "verified": "2026-12-28T19:46:41.088900+00:00",
+        "linked": [
+          "https://www.thepittsburghwire.com/news/pittsburgh-governors-school-sciences-carnegie-mellon-january-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-bookstore-author-events-attendance",
+          "https://www.thepittsburghwire.com/news/pittsburgh-free-ged-classes-enrollment-guide",
+          "https://www.thepittsburghwire.com/news/pittsburgh-indoor-pickleball-two-play-options"
+        ],
+        "links_match": true
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/news/neighborhoods/",
+        "status": 200,
+        "canonical": "https://www.thepittsburghwire.com/news/neighborhoods/",
+        "verified": "2026-12-28T19:46:40.964824+00:00",
+        "linked": [
+          "https://www.thepittsburghwire.com/news/pittsburgh-bookstore-author-events-attendance",
+          "https://www.thepittsburghwire.com/news/pittsburgh-free-ged-classes-enrollment-guide"
+        ],
+        "links_match": true
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/news/business/",
+        "status": 200,
+        "canonical": "https://www.thepittsburghwire.com/news/business/",
+        "verified": "2026-12-28T19:46:41.080531+00:00",
+        "linked": [
+          "https://www.thepittsburghwire.com/news/pittsburgh-governors-school-sciences-carnegie-mellon-january-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-indoor-pickleball-two-play-options"
+        ],
+        "links_match": true
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/news/schools/",
+        "status": 200,
+        "canonical": "https://www.thepittsburghwire.com/news/schools/",
+        "verified": "2026-12-28T19:46:41.035192+00:00",
+        "linked": [
+          "https://www.thepittsburghwire.com/news/pittsburgh-governors-school-sciences-carnegie-mellon-january-2027"
+        ],
+        "links_match": true
+      }
+    ],
+    "indexnow_http": 200,
+    "brave_direct_confirmed": true,
+    "submitted": "2026-12-28T19:46:41.784457+00:00",
+    "receipt": {
+      "urls": [
+        "https://www.thepittsburghwire.com/",
+        "https://www.thepittsburghwire.com/news/",
+        "https://www.thepittsburghwire.com/news/neighborhoods/",
+        "https://www.thepittsburghwire.com/news/business/",
+        "https://www.thepittsburghwire.com/news/schools/"
+      ],
+      "submitted": "2026-12-28T19:46:41.784457+00:00",
+      "key_checked": true,
+      "http": 200,
+      "response": ""
+    },
+    "scope": "Directory cards and links verified live."
+  },
+  "preflight": {
+    "repeatable_search_benchmarks": {
+      "measurement": "Chrome Google Web. Record exact story and first Wire host separately. Compare the three highest linked web results by publisher, location and date. Benchmark only when linked results are readable.",
+      "entries": [
+        {
+          "slug": "pittsburgh-governors-school-sciences-carnegie-mellon-january-2027",
+          "section": "news",
+          "query": "Pennsylvania Governors School for the Sciences Pittsburgh deadline 2027",
+          "canonical_url": "https://www.thepittsburghwire.com/news/pittsburgh-governors-school-sciences-carnegie-mellon-january-2027",
+          "next_check": "2027-01-04",
+          "capture": "Collect the first public Google Web heading list in Chrome. Retain the Pittsburgh location and local program or event date. No result position claimed at publication."
+        },
+        {
+          "slug": "pittsburgh-bookstore-author-events-attendance",
+          "section": "news",
+          "query": "free author readings Pittsburgh City of Asylum January 2027",
+          "canonical_url": "https://www.thepittsburghwire.com/news/pittsburgh-bookstore-author-events-attendance",
+          "next_check": "2027-01-04",
+          "capture": "Collect the first public Google Web heading list in Chrome. Retain the Pittsburgh location and local program or event date. No result position claimed at publication."
+        },
+        {
+          "slug": "pittsburgh-free-ged-classes-enrollment-guide",
+          "section": "news",
+          "query": "free GED classes Pittsburgh Homewood January 2027",
+          "canonical_url": "https://www.thepittsburghwire.com/news/pittsburgh-free-ged-classes-enrollment-guide",
+          "next_check": "2027-01-04",
+          "capture": "Collect the first public Google Web heading list in Chrome. Retain the Pittsburgh location and local program or event date. No result position claimed at publication."
+        },
+        {
+          "slug": "pittsburgh-indoor-pickleball-two-play-options",
+          "section": "news",
+          "query": "indoor pickleball Pittsburgh beginner court cost",
+          "canonical_url": "https://www.thepittsburghwire.com/news/pittsburgh-indoor-pickleball-two-play-options",
+          "next_check": "2027-01-04",
+          "capture": "Collect the first public Google Web heading list in Chrome. Retain the Pittsburgh location and local program or event date. No result position claimed at publication."
+        }
+      ]
+    }
+  },
+  "newsroom_evidence": {
+    "clock": "December 28 Eastern time. Carnegie Mellon summer program, free literature series, education and recreation coverage.",
+    "comparison": "Counted 5 + 5 + 2 + 5 Pittsburgh school days through Jan 29, including 7 after the semester break. Distinguished Jan 29 target from Jan 31 cutoff. Cross-checked private reference links, previous project examples, all core and team hours and summer overlaps. Checked all three archived publication dates against previous HTML.",
+    "availability": "Event and class capacities can change. Reviewed public timetables, published prices and free in-person and virtual event options. Specific seat counts, camp checkout totals, January test subsidies and test appointments require provider confirmation.",
+    "baseline": "December 28 public query panel and earlier Search Console metrics predate release. Recheck Jan 4."
+  }
+}
