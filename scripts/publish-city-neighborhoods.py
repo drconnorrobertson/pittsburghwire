@@ -270,6 +270,25 @@ def reference(item, by_slug, city):
 <p>{link(INDEX + "#all-city-neighborhoods", "See all 90 Pittsburgh neighborhoods")}</p></section>'''
 
 
+# Keep the map and the reporting on the same canonical page.
+VISIT_GUIDES = {
+    'brookline': (
+        'Brookline, Pittsburgh guide to the Boulevard and library',
+        'Plan a Sunday on Brookline Boulevard with game tables at 730, breakfast at Pitaland, local library history, recreation schedules and a neighborhood map.',
+        'Boulevard and library',
+    ),
+    'highland-park': (
+        'Highland Park, Pittsburgh guide to the reservoir and zoo',
+        'Choose the right Highland Park entrance for a reservoir walk, the Super Playground or the zoo. Find Bryant Street stops, parking and a neighborhood map.',
+        'Reservoir and zoo',
+    ),
+    'west-end': (
+        'West End, Pittsburgh guide to theater, library and parks',
+        'Find Gargaro Theater ticket dates and accessibility contacts, Wabash Street library history, West End Village shops and a map of nearby Pittsburgh neighborhoods.',
+        'Theater and parks',
+    ),
+}
+
 def local_guide(path):
     if not path.is_file():
         return ""
@@ -288,15 +307,25 @@ def publish():
         url = route(item["slug"])
         path = ROOT / url.strip("/") / "index.html"
         content = reference(item, by_slug, data["city"])
-        content += local_guide(guides / (item["slug"] + ".html.inc"))
+        article = local_guide(guides / (item["slug"] + ".html.inc"))
+        content += article
         if item["existing"]:
             inject(path, content)
             continue
         title = item["name"] + ", Pittsburgh"
         description = f"Find {item['name']} on Pittsburgh’s neighborhood map, see bordering areas, and check official boundary and ward sources."
+        page_title = title + " Neighborhood Map"
+        if item["slug"] in VISIT_GUIDES:
+            if not article:
+                raise ValueError(f"Missing neighborhood guide for {item['slug']}")
+            page_title, description, _ = VISIT_GUIDES[item["slug"]]
+            jump = link("#local-visit", "Read the guide")
+            prefix = '<p class="city-reference">' + jump + " · " + link("#boundary-details", "See the map") + "</p>"
+            content = prefix + content.replace('class="city-reference city-local-guide"',
+                                                'id="local-visit" class="city-reference city-local-guide"', 1)
         body = f'''<div class="breadcrumb">{link("/", "Home")}<span>/</span>{link(INDEX, "Neighborhoods")}</div>
 <header class="page-head"><h1 class="page-title">{escape(title)}</h1><p class="page-deck">{escape(description)}</p></header><main>{content}</main>'''
-        page = page_shell(escape(title + " Neighborhood Map | The Pittsburgh Wire"), escape(description),
+        page = page_shell(escape(page_title + " | The Pittsburgh Wire"), escape(description),
                           SITE + url, body)
         path.parent.mkdir(parents=True, exist_ok=True)
         path.write_text(page.replace("</head>", STYLE + "</head>", 1))
@@ -330,6 +359,8 @@ def publish():
         alias += ' ' + entry['name'].replace(' ', '')
         adjacent = ', '.join(by_slug[n]['name'] for n in entry['adjacent'])
         label = entry['name'] + (' (Downtown)' if key == 'downtown' else '')
+        if key in VISIT_GUIDES:
+            label += " · " + VISIT_GUIDES[key][2]
         cards.append(f'<li data-alias="{escape(alias.strip(), quote=True)}" data-next="{escape(adjacent, quote=True)}">{link(route(key), label)}</li>')
     navigation = '<section class="city-reference" id="all-city-neighborhoods"><h2>All 90 Pittsburgh city neighborhoods</h2>'
     navigation += '<p>Choose a name for its boundary map and nearby neighborhoods. Try Downtown for the Central Business District or Uptown for the Bluff.</p>'

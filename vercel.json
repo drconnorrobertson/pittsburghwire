@@ -46,6 +46,16 @@
   ],
   "redirects": [
     {
+      "source": "/author/patrick-kaminski",
+      "destination": "/authors/patrick-kaminski/",
+      "permanent": true
+    },
+    {
+      "source": "/author/patrick-kaminski/",
+      "destination": "/authors/patrick-kaminski/",
+      "permanent": true
+    },
+    {
       "source": "/directory/roaming-bean-strip-district/",
       "destination": "/directory/the-roaming-bean/",
       "permanent": true
