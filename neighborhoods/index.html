@@ -3,23 +3,24 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Pittsburgh Neighborhoods | The Pittsburgh Wire</title>
-  <meta name="description" content="Explore Pittsburgh's neighborhoods. Local news, businesses, and stories from Lawrenceville, Strip District, Oakland, Shadyside, and more." />
+  <title>Pittsburgh Neighborhoods: All 90 Maps and Local Guides | The Pittsburgh Wire</title>
+  <meta name="description" content="Search all 90 Pittsburgh neighborhoods by name. Open city boundary maps, compare nearby areas and find local reporting from Downtown to Regent Square." />
+  <meta name="date-modified" content="2026-12-27" />
   <meta name="robots" content="index, follow" />
   <link rel="canonical" href="https://www.thepittsburghwire.com/neighborhoods" />
-  <meta property="og:title" content="Pittsburgh Neighborhoods | The Pittsburgh Wire" />
-  <meta property="og:description" content="Explore Pittsburgh's neighborhoods. Local news, businesses, and stories from every corner of the Steel City." />
+  <meta property="og:title" content="Pittsburgh Neighborhoods: All 90 Maps and Local Guides | The Pittsburgh Wire" />
+  <meta property="og:description" content="Search all 90 Pittsburgh neighborhoods by name. Open city boundary maps, compare nearby areas and find local reporting from Downtown to Regent Square." />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://www.thepittsburghwire.com/neighborhoods" />
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="Pittsburgh Neighborhoods | The Pittsburgh Wire" />
-  <meta name="twitter:description" content="Explore Pittsburgh's neighborhoods. Local news, businesses, and stories from every corner of the Steel City." />
+  <meta name="twitter:title" content="Pittsburgh Neighborhoods: All 90 Maps and Local Guides | The Pittsburgh Wire" />
+  <meta name="twitter:description" content="Search all 90 Pittsburgh neighborhoods by name. Open city boundary maps, compare nearby areas and find local reporting from Downtown to Regent Square." />
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@type": "CollectionPage",
-    "name": "Pittsburgh Neighborhoods",
-    "description": "Explore Pittsburgh's neighborhoods. Local news, businesses, and stories from every corner of the Steel City.",
+    "name": "Pittsburgh Neighborhoods: All 90 Maps and Local Guides",
+    "description": "Search all 90 Pittsburgh neighborhoods by name. Open city boundary maps, compare nearby areas and find local reporting from Downtown to Regent Square.",
     "url": "https://www.thepittsburghwire.com/neighborhoods",
     "publisher": {
       "@type": "Organization",
@@ -332,6 +333,30 @@
       .hood-grid { grid-template-columns: 1fr; }
       .footer-inner { grid-template-columns: 1fr; gap: 32px; }
     }
+      #all-city-neighborhoods.city-reference{margin:0 0 42px;padding:0;max-width:none}
+    #all-city-neighborhoods h2,.district-report h2,.feature-heading{font:700 clamp(22px,3.4vw,32px)/1.2 'Playfair Display',Georgia,serif;margin:0 0 12px;color:var(--light)}
+    #all-city-neighborhoods .city-neighborhood-list{columns:auto;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr));column-gap:24px;padding:0;list-style:none}
+    #neighborhood-results a{display:flex;align-items:center;justify-content:space-between;gap:6px;border-bottom:1px solid var(--border);text-decoration:none;min-height:44px;padding:8px 4px;font:600 16px/1.3 'Source Serif 4',Georgia,serif}
+    #neighborhood-results a::after{content:"→";color:var(--gold)}
+    #neighborhood-results a:hover,.district-report a:hover{color:var(--gold)}
+    #neighborhood-tools{margin:20px 0 6px;max-width:660px}
+    #neighborhood-tools label{display:block;font:bold 15px/1.4 'Barlow Condensed',sans-serif;letter-spacing:1px;text-transform:uppercase}
+    .lookup-line{display:flex;gap:10px;margin:7px 0}
+    .lookup-line input{border:1px solid var(--smoke);border-radius:3px;background:#fffdf8;color:var(--light);min-width:0;flex:1;font:16px/1.25 'Source Serif 4',Georgia,serif;padding:12px}
+    .lookup-line button{padding:10px 18px;font-size:16px;color:white;border:1px solid var(--rust);background:var(--rust);cursor:pointer;border-radius:3px}
+    #all-city-neighborhoods :focus-visible,.trail-nav a:focus-visible{outline:3px solid #095e70;outline-offset:3px}
+    #hood-count{margin:0 0 10px;color:var(--smoke);font-size:15px}
+    .trail-nav{display:flex;flex-wrap:wrap;gap:9px 20px;padding-bottom:30px}
+    .trail-nav a,.district-report a{color:var(--rust);text-decoration:underline;text-underline-offset:3px}
+    .district-report{max-width:760px;margin:55px auto 0;font-size:18px;line-height:1.72}
+    .district-report p{margin:0 0 1.16em}
+    .district-report h2{margin-top:36px}
+    .content .hood-grid{grid-template-columns:repeat(auto-fit,minmax(min(100%,335px),1fr));margin-top:22px}
+    .hood-card .hood-card-desc{font-size:16px;line-height:1.55;color:var(--off-white)}
+    .hero-headline{overflow-wrap:break-word}
+    @media(max-width:590px){.hero-headline{font-size:clamp(28px,8.6vw,41px)}.hero-stats{display:none}.content{padding:25px 18px}.district-report{font-size:17px}.hood-card-body{padding:20px}.hood-card-name{line-height:1.22}}
+    @media print{#neighborhood-tools{display:none}#neighborhood-results li[hidden]{display:list-item}}
+
   </style>
   <link rel="stylesheet" href="/css/site.css" />
   <link rel="stylesheet" href="/css/mobile.css" />
@@ -374,23 +399,23 @@
     <div class="hero-inner">
       <div>
         <div class="hero-eyebrow">The Pittsburgh Wire</div>
-        <h1 class="hero-headline">Pittsburgh<span>Neighborhoods</span></h1>
-        <p class="hero-sub">Explore the neighborhoods that make Pittsburgh one of the most livable cities in America. Local news, businesses, and stories from every corner of the Steel City.</p>
+        <h1 class="hero-headline">Pittsburgh <span>Neighborhoods</span></h1>
+        <p class="hero-sub">Look up any of the city’s 90 neighborhoods, see which areas meet on the map and find a local story for your next visit.</p>
       </div>
       <div class="hero-stats">
         <div class="stat">
+          <span class="stat-num">90</span>
+          <span class="stat-label">City maps</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
           <span class="stat-num">18</span>
-          <span class="stat-label">Neighborhoods</span>
+          <span class="stat-label">Area guides</span>
         </div>
         <div class="stat-divider"></div>
         <div class="stat">
-          <span class="stat-num">83</span>
-          <span class="stat-label">Articles</span>
-        </div>
-        <div class="stat-divider"></div>
-        <div class="stat">
-          <span class="stat-num">57</span>
-          <span class="stat-label">Businesses</span>
+          <span class="stat-num">196</span>
+          <span class="stat-label">Neighbor pairs</span>
         </div>
       </div>
     </div>
@@ -402,209 +427,188 @@
     <span style="color:var(--light)">Neighborhoods</span>
   </div>
 
-  <div class="content">
+  <main class="content">
+    <div class="trail-nav"><a href="#all-city-neighborhoods">All 90 maps</a><a href="#area-guides">18 area guides</a><a href="#neighborhood-guide">Names and boundaries</a><a href="#office-lookup">Find the right office</a></div>
+    <!-- neighborhood-finder -->
+    <h2 class="feature-heading" id="area-guides">18 local guides, from Bloomfield to the Strip</h2>
+    <p>These guides include business districts, groups of neighborhoods and nearby Homestead Borough. For the city’s complete list, use the map directory above.</p>
     <div class="hood-grid">
 
-      <a href="/neighborhoods/bloomfield" class="hood-card">
-                <div class="hood-card-body">
+      <a href="/neighborhoods/bloomfield/" class="hood-card">
+        <div class="hood-card-body">
           <div class="hood-card-name">Bloomfield</div>
-          <div class="hood-card-desc">Bloomfield, proudly known as Pittsburgh&#x27;s &quot;Little Italy,&quot; has been the heart of the city&#x27;s Italian-American community for over a century....</div>
-          <div class="hood-card-stats">
-            <span>2 articles</span>
-            <span class="hood-stat-sep">&bull;</span>
-            <span>5 businesses</span>
-          </div>
+          <p class="hood-card-desc">Check the latest storefront stories along Liberty Avenue. On the map, six neighbors include Friendship to the east and two sections of Lawrenceville toward the Allegheny.</p>
         </div>
       </a>
-      <a href="/neighborhoods/downtown" class="hood-card">
-                <div class="hood-card-body">
+      <a href="/neighborhoods/downtown/" class="hood-card">
+        <div class="hood-card-body">
           <div class="hood-card-name">Downtown / Golden Triangle</div>
-          <div class="hood-card-desc">Downtown Pittsburgh, known locally as the Golden Triangle, sits at the confluence of the Allegheny, Monongahela, and Ohio rivers at Point...</div>
-          <div class="hood-card-stats">
-            <span>19 articles</span>
-            <span class="hood-stat-sep">&bull;</span>
-            <span>10 businesses</span>
-          </div>
+          <p class="hood-card-desc">Follow the changes on Smithfield Street and find a place to stop around Mellon Square between appointments. Look for Central Business District in the city list.</p>
         </div>
       </a>
-      <a href="/neighborhoods/east-liberty" class="hood-card">
-                <div class="hood-card-body">
+      <a href="/neighborhoods/east-liberty/" class="hood-card">
+        <div class="hood-card-body">
           <div class="hood-card-name">East Liberty</div>
-          <div class="hood-card-desc">East Liberty has emerged as one of Pittsburgh&#x27;s most striking urban comeback stories. Once the city&#x27;s most important commercial district...</div>
-          <div class="hood-card-stats">
-            <span>3 articles</span>
-            <span class="hood-stat-sep">&bull;</span>
-            <span>2 businesses</span>
-          </div>
+          <p class="hood-card-desc">Seven neighborhoods connect to East Liberty. Try this guide before a visit that takes you toward Highland Park, Shadyside or Larimer along the way.</p>
         </div>
       </a>
-      <a href="/neighborhoods/garfield" class="hood-card">
-                <div class="hood-card-body">
+      <a href="/neighborhoods/garfield/" class="hood-card">
+        <div class="hood-card-body">
           <div class="hood-card-name">Garfield</div>
-          <div class="hood-card-desc">Garfield is a neighborhood in transition, where grassroots arts organizations and community development efforts are driving a creative...</div>
-          <div class="hood-card-stats">
-            <span>1 article</span>
-            <span class="hood-stat-sep">&bull;</span>
-            <span>0 businesses</span>
-          </div>
+          <p class="hood-card-desc">Look into the programs at Assemble and plans for the neighborhood park. Compare the map with Friendship and Bloomfield if your trip follows Penn Avenue.</p>
         </div>
       </a>
-      <a href="/neighborhoods/hazelwood-green" class="hood-card">
-                <div class="hood-card-body">
+      <a href="/neighborhoods/hazelwood-green/" class="hood-card">
+        <div class="hood-card-body">
           <div class="hood-card-name">Hazelwood Green</div>
-          <div class="hood-card-desc">Hazelwood Green represents one of the most ambitious urban redevelopment projects in the United States. This 178-acre site along the...</div>
-          <div class="hood-card-stats">
-            <span>5 articles</span>
-            <span class="hood-stat-sep">&bull;</span>
-            <span>0 businesses</span>
-          </div>
+          <p class="hood-card-desc">This former industrial site is part of Hazelwood. Check development plans, then open the Hazelwood map above to place the riverfront in the larger neighborhood.</p>
         </div>
       </a>
       <a href="/neighborhoods/hill-district/" class="hood-card">
-                <div class="hood-card-body">
+        <div class="hood-card-body">
           <div class="hood-card-name">Hill District</div>
-          <div class="hood-card-desc">The Hill District holds a singular place in Pittsburgh&#x27;s history and cultural identity. Once known as &quot;Little Harlem&quot; for its thriving jazz...</div>
-          <div class="hood-card-stats">
-            <span>2 articles</span>
-            <span class="hood-stat-sep">&bull;</span>
-            <span>0 businesses</span>
-          </div>
+          <p class="hood-card-desc">Find programs that support young people and local businesses. See how the Middle Hill fits alongside Bedford Dwellings, Crawford-Roberts, Terrace Village and Upper Hill.</p>
         </div>
       </a>
-      <a href="/neighborhoods/homestead" class="hood-card">
-                <div class="hood-card-body">
+      <a href="/neighborhoods/homestead/" class="hood-card">
+        <div class="hood-card-body">
           <div class="hood-card-name">Homestead</div>
-          <div class="hood-card-desc">Homestead is a borough along the Monongahela River that occupies a pivotal place in American labor and industrial history. The Homestead...</div>
-          <div class="hood-card-stats">
-            <span>2 articles</span>
-            <span class="hood-stat-sep">&bull;</span>
-            <span>0 businesses</span>
-          </div>
+          <p class="hood-card-desc">This borough across the Monongahela has its own municipal services. Read the Homestead area guide or look up New Homestead above for the city neighborhood.</p>
         </div>
       </a>
-      <a href="/neighborhoods/lawrenceville" class="hood-card">
-                <div class="hood-card-body">
+      <a href="/neighborhoods/lawrenceville/" class="hood-card">
+        <div class="hood-card-body">
           <div class="hood-card-name">Lawrenceville</div>
-          <div class="hood-card-desc">Lawrenceville has become one of Pittsburgh&#x27;s most dynamic neighborhoods, stretching along Butler Street from the 16th Street Bridge to...</div>
-          <div class="hood-card-stats">
-            <span>6 articles</span>
-            <span class="hood-stat-sep">&bull;</span>
-            <span>15 businesses</span>
-          </div>
+          <p class="hood-card-desc">Follow Butler Street through three sections of Lawrenceville. Find a place to start a walk and see what residents have proposed for the pool at Leslie Park.</p>
         </div>
       </a>
-      <a href="/neighborhoods/mt-washington" class="hood-card">
-                <div class="hood-card-body">
+      <a href="/neighborhoods/mt-washington/" class="hood-card">
+        <div class="hood-card-body">
           <div class="hood-card-name">Mt. Washington</div>
-          <div class="hood-card-desc">Mt. Washington sits atop the bluffs overlooking Pittsburgh&#x27;s Golden Triangle, offering what USA Today once called the most beautiful view...</div>
-          <div class="hood-card-stats">
-            <span>1 article</span>
-            <span class="hood-stat-sep">&bull;</span>
-            <span>0 businesses</span>
-          </div>
+          <p class="hood-card-desc">Compare Mount Washington with Duquesne Heights. A group heading for a view of Downtown will find it useful to share which end of Grandview Avenue they mean.</p>
         </div>
       </a>
-      <a href="/neighborhoods/north-side" class="hood-card">
-                <div class="hood-card-body">
+      <a href="/neighborhoods/north-side/" class="hood-card">
+        <div class="hood-card-body">
           <div class="hood-card-name">North Side / North Shore</div>
-          <div class="hood-card-desc">Pittsburgh&#x27;s North Side encompasses a collection of historic neighborhoods on the north bank of the Allegheny River, anchored by the North...</div>
-          <div class="hood-card-stats">
-            <span>10 articles</span>
-            <span class="hood-stat-sep">&bull;</span>
-            <span>4 businesses</span>
-          </div>
+          <p class="hood-card-desc">Begin with a guide to the wider North Side. Use the North Shore and Allegheny Center maps to plan a trip from the riverfront to a museum.</p>
         </div>
       </a>
-      <a href="/neighborhoods/oakland" class="hood-card">
-                <div class="hood-card-body">
+      <a href="/neighborhoods/oakland/" class="hood-card">
+        <div class="hood-card-body">
           <div class="hood-card-name">Oakland</div>
-          <div class="hood-card-desc">Oakland is Pittsburgh&#x27;s academic and medical powerhouse, home to the University of Pittsburgh, Carnegie Mellon University, and the...</div>
-          <div class="hood-card-stats">
-            <span>14 articles</span>
-            <span class="hood-stat-sep">&bull;</span>
-            <span>9 businesses</span>
-          </div>
+          <p class="hood-card-desc">Choose a stop on Forbes Avenue, compare the Carnegie museums’ admission options and find a place to read or work at the main library.</p>
         </div>
       </a>
-      <a href="/neighborhoods/point-breeze" class="hood-card">
-                <div class="hood-card-body">
+      <a href="/neighborhoods/point-breeze/" class="hood-card">
+        <div class="hood-card-body">
           <div class="hood-card-name">Point Breeze</div>
-          <div class="hood-card-desc">Point Breeze is one of Pittsburgh&#x27;s most distinguished residential neighborhoods, known for its stately homes, quiet tree-canopied streets,...</div>
-          <div class="hood-card-stats">
-            <span>0 articles</span>
-            <span class="hood-stat-sep">&bull;</span>
-            <span>0 businesses</span>
-          </div>
+          <p class="hood-card-desc">Choose between an art visit at the Frick Pittsburgh and a program at the Environmental Center across the park. The two destinations have different approaches.</p>
         </div>
       </a>
-      <a href="/neighborhoods/polish-hill" class="hood-card">
-                <div class="hood-card-body">
+      <a href="/neighborhoods/polish-hill/" class="hood-card">
+        <div class="hood-card-body">
           <div class="hood-card-name">Polish Hill</div>
-          <div class="hood-card-desc">Polish Hill is a small, tight-knit neighborhood perched on a hilltop between Lawrenceville, the Strip District, and the Bloomfield Bridge....</div>
-          <div class="hood-card-stats">
-            <span>0 articles</span>
-            <span class="hood-stat-sep">&bull;</span>
-            <span>0 businesses</span>
-          </div>
+          <p class="hood-card-desc">Learn about the new steps near Herron Station. Compare transit options if you want to leave room for a stop at West Penn Park on the way.</p>
         </div>
       </a>
-      <a href="/neighborhoods/regent-square" class="hood-card">
-                <div class="hood-card-body">
+      <a href="/neighborhoods/regent-square/" class="hood-card">
+        <div class="hood-card-body">
           <div class="hood-card-name">Regent Square</div>
-          <div class="hood-card-desc">Regent Square is a charming, walkable neighborhood straddling the border of the City of Pittsburgh and several adjacent municipalities....</div>
-          <div class="hood-card-stats">
-            <span>0 articles</span>
-            <span class="hood-stat-sep">&bull;</span>
-            <span>0 businesses</span>
-          </div>
+          <p class="hood-card-desc">Find the tennis courts in Frick Park, check a new gallery date or join a class on Charleston Avenue. Four municipalities share this community.</p>
         </div>
       </a>
-      <a href="/neighborhoods/shadyside" class="hood-card">
-                <div class="hood-card-body">
+      <a href="/neighborhoods/shadyside/" class="hood-card">
+        <div class="hood-card-body">
           <div class="hood-card-name">Shadyside</div>
-          <div class="hood-card-desc">Shadyside is one of Pittsburgh&#x27;s most established and affluent neighborhoods, known for its tree-lined streets, upscale shopping, and...</div>
-          <div class="hood-card-stats">
-            <span>4 articles</span>
-            <span class="hood-stat-sep">&bull;</span>
-            <span>1 business</span>
-          </div>
+          <p class="hood-card-desc">Follow Walnut Street business openings, then compare connections with East Liberty, Squirrel Hill North and North Oakland before planning the rest of a visit.</p>
         </div>
       </a>
-      <a href="/neighborhoods/south-side" class="hood-card">
-                <div class="hood-card-body">
+      <a href="/neighborhoods/south-side/" class="hood-card">
+        <div class="hood-card-body">
           <div class="hood-card-name">South Side</div>
-          <div class="hood-card-desc">Pittsburgh&#x27;s South Side stretches along the southern bank of the Monongahela River, centered on East Carson Street, one of the longest...</div>
-          <div class="hood-card-stats">
-            <span>2 articles</span>
-            <span class="hood-stat-sep">&bull;</span>
-            <span>0 businesses</span>
-          </div>
+          <p class="hood-card-desc">A visitor bound for East Carson Street and a friend coming down from the Slopes can use the two city maps to agree on a corner to meet.</p>
         </div>
       </a>
-      <a href="/neighborhoods/squirrel-hill" class="hood-card">
-                <div class="hood-card-body">
+      <a href="/neighborhoods/squirrel-hill/" class="hood-card">
+        <div class="hood-card-body">
           <div class="hood-card-name">Squirrel Hill</div>
-          <div class="hood-card-desc">Squirrel Hill is one of Pittsburgh&#x27;s most diverse and culturally rich neighborhoods, anchored by two bustling commercial districts along...</div>
-          <div class="hood-card-stats">
-            <span>2 articles</span>
-            <span class="hood-stat-sep">&bull;</span>
-            <span>0 businesses</span>
-          </div>
+          <p class="hood-card-desc">Start at the shops near Forbes and Murray or work back from the entrance to a park. Use the city maps above to compare Squirrel Hill North with Squirrel Hill South.</p>
         </div>
       </a>
-      <a href="/neighborhoods/strip-district" class="hood-card">
-                <div class="hood-card-body">
+      <a href="/neighborhoods/strip-district/" class="hood-card">
+        <div class="hood-card-body">
           <div class="hood-card-name">Strip District</div>
-          <div class="hood-card-desc">The Strip District is Pittsburgh&#x27;s vibrant marketplace neighborhood, running along the Allegheny River from 11th Street to 33rd Street. For...</div>
-          <div class="hood-card-stats">
-            <span>10 articles</span>
-            <span class="hood-stat-sep">&bull;</span>
-            <span>11 businesses</span>
-          </div>
+          <p class="hood-card-desc">Plan a stop for lunch on Penn Avenue and catch up on new shops. Follow the Lower Lawrenceville and Downtown maps if you’re continuing along the river.</p>
         </div>
       </a>
     </div>
-  </div>
+    <article class="district-report" id="neighborhood-guide">
+<h2>How Pittsburgh’s neighborhood names fit together</h2>
+<p>In Pittsburgh you can cross from Lawrenceville to Lawrenceville twice in a single morning. Start in the part closest to the Strip District, continue along Butler Street and look up each section on the city map. Lower Lawrenceville gives way to Central Lawrenceville, then to Upper Lawrenceville. If your family always calls all three places Lawrenceville, the city has three separate answers to the question of where you went.</p>
+<p>That little trip helps explain how Pittsburgh gets to <strong>90 neighborhoods</strong>. The count includes four parts of Oakland, three parts of Homewood and two parts of Squirrel Hill. Downtown appears under Central Business District. Plenty of other names that Pittsburghers use every day describe groups of neighborhoods or parts of the region beyond the city line.</p>
+<p>To build this directory, The Pittsburgh Wire matched the <a href="https://data.wprdc.org/dataset/neighborhoods2">city’s boundary records</a> to the map pages for all 90 areas. We checked each entry against the entries it lists as neighbors. Our map data connects the 90 names in <strong>196 distinct pairs</strong>. One pair links Bloomfield with Garfield. Another links Regent Square with Swisshelm Park. We counted each pair once, even though a reader can follow the link in either direction.</p>
+<p>Here’s a surprise for anyone who pictures Downtown as the part of town that touches everything. Its map here names three neighbors. Squirrel Hill South has nine. Pittsburghers cross rivers on their way to the center of town every day. A bridge can make a destination on the other bank a convenient second stop even when the neighborhoods sit apart on a map.</p>
+<h2>Start with the name a neighbor gave you</h2>
+<p>If someone told you to meet in the Golden Triangle, open the <a href="/neighborhoods/downtown/">Downtown guide</a>. Our maps use Central Business District for the same destination. For a stop along Smithfield Street, read the address all the way to the end. The street has a long run of storefronts. At Mellon Square the city has been working on a way to bring more activity to a cluster of small commercial spaces. Our <a href="/news/mellon-square-smithfield-street-restaurant-grant-pittsburgh">Mellon Square reporting</a> shows which numbers are in the study and where the nearby public restrooms fit into the plans.</p>
+<p>The downtown map names the <a href="/neighborhoods/bluff/">Bluff</a>, <a href="/neighborhoods/crawford-roberts/">Crawford-Roberts</a> and the <a href="/neighborhoods/strip-district/">Strip District</a> as its three immediate neighbors. Someone planning a walking tour might start with the Strip. Its own record connects with Lower Lawrenceville and Polish Hill in addition to Downtown, Bedford Dwellings and Crawford-Roberts. With those names in front of you, it’s easier to tell which neighborhood to look up for the next leg of the tour.</p>
+<p>Uptown is a useful word to try in the search box if you have a meeting along Fifth or Forbes near Downtown. It will bring up the Bluff. To decide which map applies to your particular building, start with the address. A meeting announcement can use a name shared by an institution, a business district and a neighborhood even when each of the three covers a different area.</p>
+<h2>Compare the North Side with the North Shore</h2>
+<p>For the riverfront across from Downtown, try <a href="/neighborhoods/north-shore/">North Shore</a>. For a broader look at the area north of the Allegheny and Ohio rivers, open the <a href="/neighborhoods/north-side/">North Side guide</a>. People planning a trip to a game and a stop at a museum often use the two names interchangeably, especially when deciding where to park a car. Separating them gives visitors a better idea of what’s involved in walking from the first stop to the second.</p>
+<p>On the neighborhood map, <a href="/neighborhoods/allegheny-center/">Allegheny Center</a> sits beside the North Shore, Allegheny West, Central Northside and East Allegheny. A family heading to the Children’s Museum can use Allegheny Center as a starting point for the day. The family member interested in a second stop along the river can open the North Shore map and choose the specific landmark they want to see before heading for the water.</p>
+<p>For a visit farther uphill, try <a href="/neighborhoods/central-northside/">Central Northside</a>. Its list includes Manchester to one side and Fineview to another. Central Northside has seven entries in its neighbor list. One is East Allegheny, a name you’ll also find in a search for Deutschtown. If two relatives remember a family store by different names for the neighborhood, ask for the street and a cross street. Then open the maps together. A person who remembers which direction they walked from the park can sometimes narrow the search to the right side of a major street.</p>
+<p>Northview Heights and Perry North are two other names worth knowing when a sports team or a youth group announces a meeting on the North Side. A rider should check which bus reaches the specific building. An invitation that names a field, a street and the corner where the team enters will help visiting families more than the name of the whole part of town. Our <a href="/guides/read-transit-service-alert/">guide to transit alerts</a> explains how to check a temporary change along the way.</p>
+<h2>What to look for on a first visit to the East End</h2>
+<p>At a gathering in Oakland, one person might be coming to see a painting, another to work on a library project and a third to visit a campus. Our <a href="/neighborhoods/oakland/">Oakland guide</a> brings those trips together along Forbes Avenue. The four official maps divide Oakland into North, Central, West and South. A good way to choose between them is to write the street number beside the building name on your invitation, then check the entrance where the host will meet you.</p>
+<p>Take a closer look at <a href="/neighborhoods/north-oakland/">North Oakland</a> if your plans take you into the adjoining residential streets. It has eight neighbors on the Wire’s maps, including Bloomfield, Shadyside, Polish Hill and Upper Hill. Looking at the map for North Oakland first can help explain why a person heading to the same appointment from the east mentions Shadyside while a friend coming from the west gives directions from the Hill District.</p>
+<p>Someone looking for the <a href="/neighborhoods/hill-district/">Hill District</a> can start with that broad guide or pick out a place in Bedford Dwellings, Crawford-Roberts, Middle Hill, Terrace Village or Upper Hill. The neighborhood reference pages make it possible to follow local stories after the headline changes. A program might be announced for the whole Hill District and then hold a workshop at one building in Middle Hill. For day-to-day use, keep the location of the workshop alongside the name of the program.</p>
+<p>For the Homewood area, the map gives you Homewood North, Homewood South and Homewood West. When a school or community group puts on a program, check where it wants people to gather before settling on directions. A group can run an activity at a partner’s building across the neighborhood. Our local <a href="/news/pittsburgh-youth-climate-action-fund-december-2026-awards">report on ten youth projects</a> has examples in Homewood, Garfield and Larimer, including activities where young neighbors will have a hand in teaching others.</p>
+<p>Frick Park connects a different set of plans. A family can walk into the park from Squirrel Hill or come from the <a href="/neighborhoods/regent-square/">Regent Square</a> side. For the tennis courts, enter 800 South Braddock Avenue. For the Environmental Center, use the Beechwood Boulevard address in the host’s announcement. The difference matters on January 1, when two <a href="/news/first-day-hikes-near-pittsburgh-january-1-2027">free First Day Hikes</a> start on opposite sides. Put the entrance next to the organization’s name before forwarding a meeting time to friends.</p>
+<h2>When a park turns up under several neighborhood names</h2>
+<p>Try a small exercise with the two Squirrel Hill maps. Start at <a href="/neighborhoods/squirrel-hill-north/">Squirrel Hill North</a> and find its five adjacent entries. Follow the link to <a href="/neighborhoods/squirrel-hill-south/">Squirrel Hill South</a>. The second page has nine. Two other names appear on both lists, Central Oakland and Point Breeze. A visitor who remembers one of those as the neighborhood next door has a good clue, though they’ll need another detail to choose between the two halves.</p>
+<p>In our count, Squirrel Hill South is the only entry with nine mapped neighbors. In addition to its northern counterpart, Central Oakland and Point Breeze, it connects to Glen Hazel, Greenfield, Hazelwood, Regent Square, South Oakland and Swisshelm Park. The map highlights the whole area in one color. For a picnic or a practice, name the shelter or field when asking where to go. The paths joining the different ends of a park can turn an afternoon visit into a much longer outing.</p>
+<p>At the other end of the count, one map link leads out of East Carnegie to Oakwood and one leads out of Fairywood to Windgap. The directory counts the neighborhoods represented in the city file. It leaves out adjacent land on the other side of the city line. A person driving from a nearby borough might pass through several communities on the way into town before reaching the first name that appears here.</p>
+<p>These comparisons can come in handy when you search for an activity with a friend who lives in a different part of the East End. For instance, Greenfield’s entries are Hazelwood, South Oakland and Squirrel Hill South. A friend who lives in either of the first two might like to help decide which end of Greenfield to start from. For a trip that depends on a particular bus, check the actual street route and where the return stop is before choosing the park or business.</p>
+<h2 id="office-lookup">How to check a neighborhood before asking for a city service</h2>
+<p>Start with the location that needs attention. Someone who lives in Shadyside and notices a damaged street sign on a walk to East Liberty needs the corner where they saw the sign. A photo taken from a safe place and a note naming the street the sign faces can help a crew work out which side of the corner to visit. In the city, the <a href="https://www.pittsburghpa.gov/Resident-Services/311">311 service center</a> accepts nonemergency requests. Keep the ticket number with the location so you can follow up.</p>
+<p>For a problem near the city boundary, start at the <a href="https://www.alleghenycounty.us/Services/Property-Assessments-and-Real-Estate/Real-Estate-Portal">Allegheny County real estate portal</a> and look at the municipality listed for the street address. A mailing label might name Pittsburgh even when a borough provides the service. In Regent Square, for example, the <a href="https://rsca.online/mission">civic association’s description</a> includes parts of Edgewood, Wilkinsburg and Swissvale as well as Pittsburgh. Ask which office maintains the sidewalk or public space at the location in question.</p>
+<p>A separate tool comes into play when you want to speak with someone who represents you at City Hall. The <a href="https://www.pittsburghpa.gov/City-Government/The-City-Council/Neighborhoods-Wards">city council map</a> lets a reader check wards and council districts. Use your residential address to look for a council office. For a question about changes to a street by a school, include the school address as a second location if you live on the other side of the district line. That gives the staff member both the place you’re writing from and the one you’re writing about.</p>
+<p>For someone moving into the area, two names on the city map can be especially confusing. <a href="/neighborhoods/mt-oliver/">Mt. Oliver</a> appears on the city list, and Mount Oliver Borough has its own government. There is also a city neighborhood called <a href="/neighborhoods/new-homestead/">New Homestead</a> and a separate Homestead Borough. Before copying the holiday schedule from a neighborhood group, match the government on the notice to the address where your household receives the service.</p>
+<h2>How the Wire compared all 90 boundary pages</h2>
+<p>The city makes its <a href="https://data.wprdc.org/dataset/neighborhoods2">neighborhood outlines</a> available through the Western Pennsylvania Regional Data Center. Each map in this directory highlights a single area inside the city outline. We started with the names on those pages and checked each list of adjacent areas in both directions. Our December 27 check found 392 entries in the combined lists. Every connection we checked appeared in both directions. Counting each combination once gave us the 196 pairs used here.</p>
+<p>To see the calculation on a small scale, open <a href="/neighborhoods/east-liberty/">East Liberty</a> and <a href="/neighborhoods/garfield/">Garfield</a>. The Garfield page points to East Liberty. The East Liberty page points back. We counted those two entries as one pair. A link tells a reader which map to check next. It can’t tell you whether a bridge, a flight of stairs or a usable sidewalk connects the two blocks you’re interested in.</p>
+<p>For a closer look at the people and places that make up each area, use the city’s <a href="https://engage.pittsburghpa.gov/neighborhood-snapshots">Neighborhood Snapshots</a>. Start with a question you can ask of two places, such as how many households rent or how many people work nearby. Check the year on the source for each number. The population figures available on some Wire pages come from <a href="https://data.wprdc.org/dataset/ucsur_neighborhoodprofiles_2024">the University of Pittsburgh’s neighborhood profiles</a> and cover 2018 through 2022. The map remains available for places where we couldn’t match an estimate to the same name.</p>
+<p>If you’re bringing a question to a neighborhood meeting, bring the page where you found the figure and the year it covers. A count of people who work in an area and a count of people who live there can both be accurate and give very different impressions of a busy street at lunchtime. A resident asking for more places to sit in the afternoon might want to hear from people coming off a shift as well as neighbors who walk past the same corner in the evening.</p>
+<p>A good way to use the directory for your next outing is to pick one neighborhood you know and follow a single map link to one you’d like to get to know. A library branch, a recreation center or a small gallery gives the trip a destination. Save the street and return stop alongside the date. If an activity you enjoy has a volunteer group, ask when it meets again. Local reporting often begins with a question a neighbor brings home from that first visit.</p>
+</article>
+  </main>
+  <script>
+  (function(){
+    const field=document.getElementById("neighborhood-filter");
+    if(!field)return;
+    const list=document.getElementById("neighborhood-results");
+    const count=document.getElementById("hood-count");
+    const normalize=value=>value.toLowerCase().replace(/[^a-z0-9]/g,"");
+    const records=Array.from(list.children,item=>[item,normalize(item.textContent+" "+item.dataset.alias)]);
+    function update(){
+      const query=normalize(field.value);
+      let found=0;
+      for(const [item,key] of records){
+        item.hidden=query!==""&&!key.includes(query);
+        if(!item.hidden)found++;
+      }
+      count.textContent=found?"Showing "+found+" of "+records.length+" city neighborhoods":"No match. Try part of a name or see the area guides below.";
+    }
+    field.addEventListener("input",update);
+    document.getElementById("clear-search").addEventListener("click",function(){
+      field.value="";
+      update();
+      field.focus();
+    });
+    document.getElementById("neighborhood-tools").hidden=false;
+    update();
+  })();
+  </script>
 
   <footer class="site-footer">
     <div class="site-footer-inner">

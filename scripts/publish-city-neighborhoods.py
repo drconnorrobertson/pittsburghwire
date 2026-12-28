@@ -77,7 +77,7 @@ def inject(path, markup):
     page = path.read_text()
     page = re.sub(r"<!-- city-neighborhood-reference:start -->.*?<!-- city-neighborhood-reference:end -->\n?",
                   "", page, flags=re.S)
-    marker = '<footer class="site-footer">'
+    marker = '<!-- neighborhood-finder -->' if '<!-- neighborhood-finder -->' in page else '<footer class="site-footer">'
     if page.count(marker) != 1:
         raise ValueError(f"Expected a single site footer in {path}")
     if STYLE not in page:
@@ -307,10 +307,36 @@ def publish():
         if guide:
             inject(ROOT / "neighborhoods" / slug / "index.html", guide)
 
+    equivalents = {
+        'downtown': 'Downtown, Golden Triangle', 'bluff': 'Uptown', 'east-allegheny': 'Deutschtown',
+        'central-northside': 'Mexican War Streets', 'mt-washington': 'Mt Washington',
+        'mt-oliver': 'Mount Oliver', 'north-shore': 'North Side', 'fineview': 'North Side',
+        'hazelwood': 'Hazelwood Green', 'west-end': 'West End Village', 'spring-hill-city-view': 'City View',
+        'bedford-dwellings': 'Hill District', 'crawford-roberts': 'Hill District',
+        'middle-hill': 'Hill District', 'terrace-village': 'Hill District', 'upper-hill': 'Hill District',
+    }
+    group = {
+        'allegheny-center', 'allegheny-west', 'brighton-heights', 'california-kirkbride', 'central-northside',
+        'chateau', 'east-allegheny', 'fineview', 'manchester', 'marshall-shadeland', 'north-shore',
+        'northview-heights', 'perry-north', 'perry-south', 'spring-garden', 'spring-hill-city-view',
+        'summer-hill', 'troy-hill',
+    }
+    cards = []
+    for entry in items:
+        key = entry['slug']
+        alias = equivalents.get(key, '')
+        if key in group:
+            alias += ' North Side Northside'
+        alias += ' ' + entry['name'].replace(' ', '')
+        adjacent = ', '.join(by_slug[n]['name'] for n in entry['adjacent'])
+        label = entry['name'] + (' (Downtown)' if key == 'downtown' else '')
+        cards.append(f'<li data-alias="{escape(alias.strip(), quote=True)}" data-next="{escape(adjacent, quote=True)}">{link(route(key), label)}</li>')
     navigation = '<section class="city-reference" id="all-city-neighborhoods"><h2>All 90 Pittsburgh city neighborhoods</h2>'
-    navigation += '<p>Browse the city’s mapped neighborhood boundaries. Each entry links to a map and the official sources for checking addresses.</p>'
-    navigation += '<ul class="city-neighborhood-list">' + "".join(
-        f'<li>{link(route(item["slug"]), item["name"])}</li>' for item in items) + "</ul></section>"
+    navigation += '<p>Choose a name for its boundary map and nearby neighborhoods. Try Downtown for the Central Business District or Uptown for the Bluff.</p>'
+    navigation += '<div id="neighborhood-tools" hidden><label for="neighborhood-filter">Find a neighborhood</label>'
+    navigation += '<div class="lookup-line"><input type="search" id="neighborhood-filter" aria-controls="neighborhood-results" placeholder="Try Oakland, Regent Square or the Hill District"><button id="clear-search" type="button">Clear</button></div>'
+    navigation += '<p id="hood-count" role="status" aria-live="polite" aria-atomic="true">Showing 90 of 90</p></div>'
+    navigation += '<ul class="city-neighborhood-list" id="neighborhood-results">' + "".join(cards) + "</ul></section>"
     directory = ROOT / "neighborhoods/index.html"
     inject(directory, navigation)
     index = directory.read_text()
