@@ -1,0 +1,407 @@
+{
+  "date": "2026-12-27",
+  "status": "published_verified",
+  "production_commit": "7be48a62f68f122bc85c4de897b30493557622f3",
+  "quality_check": "Build cleared 4939 pages, 225391 local links, 51482 structured URLs and 4371 sitemap entries. Checked live bodies and both canonical links. Buyer and fund stories link to one another. The new article appeared once in the news sitemap and the original November publication stayed out. The amended article retained its original date after revision. Phone widths, buyer counts 1–4 and 8 and table coverage checked.",
+  "entries": [
+    {
+      "section": "news",
+      "slug": "pittsburgh-first-time-homebuyer-down-payment-assistance",
+      "url": "https://www.thepittsburghwire.com/news/pittsburgh-first-time-homebuyer-down-payment-assistance",
+      "status": "published_verified",
+      "production_commit": "7be48a62f68f122bc85c4de897b30493557622f3",
+      "content_review": "City, county, state and two counseling options checked separately. Verified the URA eligibility chart against 16 official income cells, examples by household and repayment horizon, business day rule, pre-purchase education costs, lender submission, retired OwnPGH and closed county options. Compared $180k and $172k K-FIT calculations and explained written confirmation at ambiguous thresholds. No guaranteed money.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/pittsburgh-first-time-homebuyer-down-payment-assistance",
+        "verified_at": "2026-12-28T04:39:32.426121+00:00",
+        "http": 200,
+        "words": 4061,
+        "body_sha256": "d8486c097ea9b4d752d2c005550500283099279769cc1f5d5952f06690685635",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-27"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_paragraph_words_chrome": 4061,
+        "horizontal_overflow_px": 0,
+        "missing_fragments": 0,
+        "news_sitemap_occurrences": 1,
+        "main_sitemap_occurrences": 1,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission.",
+        "mobile": {
+          "viewport": 375,
+          "page_width": 375,
+          "income_table_width": 343,
+          "right_edge": 359,
+          "three_person_thresholds": [
+            79500,
+            114310
+          ],
+          "selector_checked": [
+            1,
+            2,
+            3,
+            4,
+            8
+          ]
+        }
+      },
+      "follow_up_check_from": "2026-12-30",
+      "follow_up": "Verify active URA lender forms and actual intake before Dec 30. Check URA program limits and counseling dates January 4. Confirm Allegheny County and OwnPGH status, 838 Eureka and 1246 Woodland availability then or remove pricing. Check new 2027 AMI table before use. Recheck January 15 and February 1 for PHFA and lender changes.",
+      "follow_up_sources": [
+        "https://apps.dced.pa.gov/munstats-public/FindMunicipality.aspx",
+        "https://realestate.alleghenycounty.us/",
+        "https://www.ura.org/pages/down-payment-and-closing-cost-assistance-program",
+        "https://www.ura.org/media/W1siZiIsIjIwMjYvMTAvMDUvMWlyMzc0ZHVpMV9XRl8yMDI2X0FwcGxpY2F0aW9uX2Zvcl9Eb3duX1BheW1lbnRfQ2xvc2luZ19Db3N0c185LjI1LjI2LnBkZiJdXQ/WF%20-%202026%20Application%20for%20Down%20Payment%20Closing%20Costs%209.25.26.pdf",
+        "https://www.ura.org/media/W1siZiIsIjIwMjQvMDQvMTcvNnE4bWdzYjM4c19IT0ZfRG93bnBheW1lbnRfR3VpZGVsaW5lc18xMV8xNC5wZGYiXV0/HOF%20Downpayment%20Guidelines%2011_14.pdf",
+        "https://www.ura.org/media/W1siZiIsIjIwMjYvMDUvMDYvM3hmMjB6N2Zha18yMDI2X0FNSV9DaGFydF9NYWluX3NtYWxsLnBuZyJdXQ/2026%20AMI%20Chart_Main_small.png",
+        "https://www.ura.org/news/ura-announces-closure-of-ownpgh-applications",
+        "https://www.ura.org/pages/OwnPGH",
+        "https://www.ura.org/pages/838-eureka-street",
+        "https://www.ura.org/pages/pittsburgh-housing-development-corporation",
+        "https://www.ura.org/pages/1246-woodland-ave",
+        "https://www.ura.org/media/W1siZiIsIjIwMjMvMDEvMzEvN2Z2eG51cXZ2YV9Pd25QR0hfMDEuMzEuMjNfRmx5ZXJfRW5nbGlzaC5wZGYiXV0/OwnPGH_01.31.23%20Flyer%20-%20English.pdf#page=1",
+        "https://www.ura.org/media/W1siZiIsIjIwMjQvMDEvMTkvM3ZuenZ3eWFwaV9Pd25QR0hfR3VpZGVsaW5lc19KYW51YXJ5XzIwMjQucGRmIl1d/OwnPGH%20Guidelines_January%202024.pdf#page=3",
+        "https://www.phfa.org/programs/assistance/kfit.aspx",
+        "https://www.phfa.org/forms/participating_lenders/pl_allegheny.pdf",
+        "https://www.alleghenycounty.us/Projects-and-Initiatives/Economic-Development/Residents-Housing-Support/First-Home-Allegheny-Program",
+        "https://www.ura.org/news/reflections-on-a-year-of-progress-in-pittsburgh",
+        "https://apps.hud.gov/offices/hsg/sfh/hcc/hcs_print.cfm?filterLng=&filterMultiState=&filterSvc=&searchAffiliation=&searchCity=Pittsburgh&searchLang=&searchName=&searchService=&searchZip=&searchstate=PA&webListAction=Search",
+        "https://www.advantageccs.org/services/pre-purchase-counseling/",
+        "https://www.neighborworkswpa.org/what-we-do/for-homebuyers/homeownership-counseling.html",
+        "https://www.neighborworkswpa.org/get-involved/contact-us/",
+        "https://www.neighborworkswpa.org/what-we-do/for-homebuyers/workshops.html",
+        "https://www.neighborworkswpa.org/what-we-do/faq.html/title/do-you-charge-a-fee-for-your-services-",
+        "https://www.hud.gov/hud-partners/single-family-about-housing-counseling",
+        "https://www.consumerfinance.gov/owning-a-home/explore/get-a-preapproval-letter/",
+        "https://pittsburgh.legistar.com/LegislationDetail.aspx?ID=8342672&GUID=8035B094-E162-49A1-B866-C7E329EA7548&Options=&Search=",
+        "https://www.consumerfinance.gov/owning-a-home/closing-disclosure/"
+      ],
+      "source_check": {
+        "date": "2026-12-27",
+        "summary": "City, county, state and two counseling options checked separately. Verified the URA eligibility chart against 16 official income cells, examples by household and repayment horizon, business day rule, pre-purchase education costs, lender submission, retired OwnPGH and closed county options. Compared $180k and $172k K-FIT calculations and explained written confirmation at ambiguous thresholds. No guaranteed money."
+      }
+    },
+    {
+      "section": "news",
+      "slug": "pittsburgh-housing-opportunity-fund-2027-december-meeting",
+      "url": "https://www.thepittsburghwire.com/news/pittsburgh-housing-opportunity-fund-2027-december-meeting",
+      "status": "update_verified",
+      "production_commit": "7be48a62f68f122bc85c4de897b30493557622f3",
+      "content_review": "Replaced November recommendation in the headline and lead with verified signed December plan. Compared annual Exhibit A with amended Exhibit A and the earlier November summary. Confirmed nine recorded Ayes, December 23 signature, separate reallocation authority and held zoning bill. Recalculated totals, linked intake for residents, and retained the actual November 28 publication date.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/pittsburgh-housing-opportunity-fund-2027-december-meeting",
+        "verified_at": "2026-12-28T04:39:32.434528+00:00",
+        "http": 200,
+        "words": 2763,
+        "body_sha256": "757aa8d565b32161618c1b3b50901272d200200643ea2c74b07768a4b719884b",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-27"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_paragraph_words_chrome": 2763,
+        "horizontal_overflow_px": 0,
+        "missing_fragments": 0,
+        "news_sitemap_occurrences": 0,
+        "main_sitemap_occurrences": 1,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission."
+      },
+      "follow_up_check_from": "2027-01-04",
+      "follow_up": "Verify first 2027 URA/advisory board actions and published schedules January 4 and before the January meeting. Watch for program-level allocation of the amended pool, intake openings, contact changes and final council reports. Check separate file 2026-1114 for movement and 421 Seventh for closings or lease criteria.",
+      "follow_up_sources": [
+        "https://pittsburgh.legistar.com/LegislationDetail.aspx?ID=8342672&GUID=8035B094-E162-49A1-B866-C7E329EA7548&Options=&Search=",
+        "https://pittsburgh.legistar.com/View.ashx?M=F&ID=16192493&GUID=7C48868D-4AD4-482A-BFD2-8E8F42E989FB",
+        "https://www.ura.org/media/W1siZiIsIjIwMjYvMTEvMTAvODBiZndmbnp2bV9OT1ZFTUJFUl8yMDI2X1VSQV9SRUdVTEFSX0JPQVJEX01FRVRJTkdfQUdFTkRBX0ZJTkFMLnBkZiJdXQ/NOVEMBER%202026%20URA%20REGULAR%20BOARD%20MEETING%20AGENDA%20-%20FINAL.pdf",
+        "https://pittsburgh.legistar.com/LegislationDetail.aspx?ID=8342673&GUID=27A0BA7B-6CBF-4C3E-B8AF-35C1B9FB10EE&Options=&Search=",
+        "https://pittsburgh.legistar.com/View.ashx?M=F&ID=16218680&GUID=81B36D0A-9912-4B0F-A0D3-33AA6340010A",
+        "https://pittsburgh.legistar.com/LegislationDetail.aspx?ID=8342675&GUID=E471EDA4-0EC1-432B-81BD-B46494AD905F&Options=&Search=",
+        "https://www.pittsburghpa.gov/News-articles/Homepage/Mayor-O%E2%80%99Connor-Confirms-Plans-for-Making-14.9-Million-Available-for-Critical-Affordable-Housing-Work",
+        "https://www.ura.org/media/W1siZiIsIjIwMjYvMTEvMjcveGd4ZjVvc3V3XzEyXzFfMjAyNl9IT0ZfQUJfQWdlbmRhXy5wZGYiXV0/12-1-2026%20HOF%20AB%20Agenda%20.pdf",
+        "https://www.ura.org/pages/hof-meeting-agendas-and-minutes",
+        "https://catapultpittsburgh.org/programs/",
+        "https://www.ura.org/pages/housing-legal-assistance",
+        "https://www.ura.org/pages/rental-gap-program",
+        "https://www.ura.org/pages/board-meeting-notices-agendas-and-minutes",
+        "https://www.ura.org/media/W1siZiIsIjIwMjYvMTIvMDkvM2Z0bHc1dDgyel9ERUNFTUJFUl8yMDI2X1VSQV9SRUdVTEFSX0JPQVJEX01FRVRJTkdfQUdFTkRBX0ZJTkFMX3YyLnBkZiJdXQ/DECEMBER%202026%2B%20URA%20REGULAR%20BOARD%20MEETING%20AGENDA%20-FINAL-v2.pdf#page=24",
+        "https://www.prohousingpgh.org/commissions/urban-redevelopment-authority-board-meeting-summary-december-10-2026",
+        "https://www.hacp.gov/Find-Housing/Apply-for-Housing",
+        "https://www.pittsburghpa.gov/City-Government/The-City-Council/Clerks-Office/Council-Meeting-Schedule",
+        "https://pittsburgh.legistar.com/LegislationDetail.aspx?GUID=992F34F8-B1A9-42AD-9EE5-27AE9335C019&ID=8313267",
+        "https://actionhousing.org/our-services/allegheny-housing-stabilization-collaborative/",
+        "https://www.ura.org/pages/housing-stabilization-program",
+        "https://www.ura.org/pages/homeowner-assistance-program",
+        "https://actionhousing.org/our-services/home-allegheny-repair-programs/"
+      ],
+      "source_check": {
+        "date": "2026-12-27",
+        "summary": "Replaced November recommendation in the headline and lead with verified signed December plan. Compared annual Exhibit A with amended Exhibit A and the earlier November summary. Confirmed nine recorded Ayes, December 23 signature, separate reallocation authority and held zoning bill. Recalculated totals, linked intake for residents, and retained the actual November 28 publication date."
+      },
+      "search_console": {
+        "status": "indexed",
+        "checked_at": "2026-11-28 23:27:58 UTC"
+      }
+    }
+  ],
+  "preflight": {
+    "repeatable_search_benchmarks": {
+      "measurement": "Exact queries in Chrome with pws=0, visible Web headings, IP location and URL versus leading sources. Observe rank independently from submissions. Use direct GSC for clicks and impressions.",
+      "entries": [
+        {
+          "section": "news",
+          "slug": "pittsburgh-first-time-homebuyer-down-payment-assistance",
+          "query": "Pittsburgh closing cost assistance income limits 2026",
+          "baseline": {
+            "checked_at": "2026-12-27",
+            "footer_location": "Zelienople, Pennsylvania",
+            "source": "Chrome Google Web pws=0, results not personalized. Position among visible linked web headings. Measured in Chrome before the guide and council revision on December 27.",
+            "wire_article_on_first_page": false,
+            "wire_web_result_position": null,
+            "leading_relevant_sites": [
+              "ura.org",
+              "bdloangroup.com",
+              "fhlb-pgh.com",
+              "grantsights.com"
+            ],
+            "linked_web_headings_checked": 9
+          },
+          "next_check": "2027-01-03",
+          "capture": "Check unchanged query and exact article on Google Web in Chrome, record footer, normal result position, competing outlets and GSC URL metrics separately.",
+          "canonical_url": "https://www.thepittsburghwire.com/news/pittsburgh-first-time-homebuyer-down-payment-assistance"
+        },
+        {
+          "section": "news",
+          "slug": "pittsburgh-housing-opportunity-fund-2027-december-meeting",
+          "query": "Pittsburgh Housing Opportunity Fund 2027 allocation",
+          "baseline": {
+            "checked_at": "2026-12-27",
+            "footer_location": "Zelienople, Pennsylvania",
+            "source": "Chrome Google Web pws=0, results not personalized. Position among visible linked web headings. Measured in Chrome before the guide and council revision on December 27.",
+            "wire_article_on_first_page": true,
+            "wire_web_result_position": 8,
+            "leading_relevant_sites": [
+              "pittsburghpa.gov",
+              "publicsource.org",
+              "bizjournals.com",
+              "osserva.io"
+            ],
+            "linked_web_headings_checked": 8
+          },
+          "next_check": "2027-01-03",
+          "capture": "Check unchanged query and exact article on Google Web in Chrome, record footer, normal result position, competing outlets and GSC URL metrics separately.",
+          "canonical_url": "https://www.thepittsburghwire.com/news/pittsburgh-housing-opportunity-fund-2027-december-meeting"
+        }
+      ]
+    }
+  },
+  "search_submission_receipts": {
+    "date": "2026-12-27",
+    "indexnow": {
+      "http_status": 200,
+      "canonical_urls": [
+        "https://www.thepittsburghwire.com/news/pittsburgh-first-time-homebuyer-down-payment-assistance",
+        "https://www.thepittsburghwire.com/news/pittsburgh-housing-opportunity-fund-2027-december-meeting"
+      ],
+      "receipts": [
+        {
+          "urls": [
+            "https://www.thepittsburghwire.com/news/pittsburgh-first-time-homebuyer-down-payment-assistance",
+            "https://www.thepittsburghwire.com/news/pittsburgh-housing-opportunity-fund-2027-december-meeting"
+          ],
+          "submitted": "2026-12-28T04:39:33.159516+00:00",
+          "key_checked": true,
+          "http": 200,
+          "response": ""
+        }
+      ]
+    },
+    "brave": {
+      "directly_accepted_urls": [
+        "https://www.thepittsburghwire.com/news/pittsburgh-first-time-homebuyer-down-payment-assistance",
+        "https://www.thepittsburghwire.com/news/pittsburgh-housing-opportunity-fund-2027-december-meeting"
+      ],
+      "confirmation": "Success. Thank you for your submission."
+    },
+    "follow_up_batches": [
+      {
+        "date": "2026-12-27",
+        "urls": [
+          "https://www.thepittsburghwire.com/news/pittsburgh-first-time-homebuyer-down-payment-assistance",
+          "https://www.thepittsburghwire.com/news/pittsburgh-housing-opportunity-fund-2027-december-meeting"
+        ],
+        "indexnow_http_status": 200,
+        "brave_direct_confirmed": true
+      }
+    ]
+  },
+  "direct_brave_remaining": 0,
+  "related_commits": [
+    "7be48a62f68f122bc85c4de897b30493557622f3"
+  ],
+  "updated_navigation": {
+    "verification": [
+      {
+        "url": "https://www.thepittsburghwire.com/",
+        "status": 200,
+        "canonical": "https://www.thepittsburghwire.com/",
+        "verified": "2026-12-28T04:39:33.500295+00:00",
+        "linked": [
+          "https://www.thepittsburghwire.com/news/business/",
+          "https://www.thepittsburghwire.com/news/real-estate/",
+          "https://www.thepittsburghwire.com/news/development/",
+          "https://www.thepittsburghwire.com/news/people/",
+          "https://www.thepittsburghwire.com/news/three-rivers-arts-festival-juried-visual-art-exhibition-2027",
+          "https://www.thepittsburghwire.com/news/story-club-pittsburgh-free-story-slam-city-of-asylum-january-2027",
+          "https://www.thepittsburghwire.com/news/silver-eye-sistermoon-siri-kaur-pittsburgh-january-2027",
+          "https://www.thepittsburghwire.com/news/sewickley-public-library-winter-reading-2027",
+          "https://www.thepittsburghwire.com/news/schenley-ice-rink-mascot-skate-family-prices-pittsburgh-2027",
+          "https://www.thepittsburghwire.com/news/positive-news-pittsburgh",
+          "https://www.thepittsburghwire.com/news/pittsburgh-first-time-homebuyer-down-payment-assistance",
+          "https://www.thepittsburghwire.com/news/station-square-pittsburgh-redevelopment-tif-plan-december-2026",
+          "https://www.thepittsburghwire.com/news/mellon-square-smithfield-street-restaurant-grant-pittsburgh",
+          "https://www.thepittsburghwire.com/news/westmoreland-museum-mlk-day-open-house-january-2027",
+          "https://www.thepittsburghwire.com/news/max-piekarski-north-hills-basketball-ai",
+          "https://www.thepittsburghwire.com/news/kiski-precision-machining-apprenticeship-guide",
+          "https://www.thepittsburghwire.com/news/pittsburgh-america-250-city-art-poster-deadline-october-14",
+          "https://www.thepittsburghwire.com/news/pittsburgh-prt-sunday-bus-routes-weekend-schedule",
+          "https://www.thepittsburghwire.com/news/pittsburgh-promise-scholarship-2027-2028-guide",
+          "https://www.thepittsburghwire.com/news/pittsburgh-mlk-day-of-service-volunteer-january-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-library-biblio-plus-comics-plus-hoopla-january-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-hillman-academy-high-school-internship-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-good-news-neighborhoods-december-2026",
+          "https://www.thepittsburghwire.com/news/pittsburgh-glass-center-free-community-day-january-18-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-free-winter-bird-walks-january-2027",
+          "https://www.thepittsburghwire.com/news/national-aviary-duck-days-pittsburgh-january-2027",
+          "https://www.thepittsburghwire.com/news/heinz-history-center-third-thursdays-hours-rad-pass-pittsburgh-2027",
+          "https://www.thepittsburghwire.com/news/greater-pittsburgh-regional-first-robotics-2027",
+          "https://www.thepittsburghwire.com/news/gibsonia-holiday-train-show-pittsburgh-locomotion-weekend-january-2027",
+          "https://www.thepittsburghwire.com/news/frick-winterfest-pittsburgh-january-16-2027",
+          "https://www.thepittsburghwire.com/news/free-pittsburgh-teen-museum-events-wintertide-kamin-2027",
+          "https://www.thepittsburghwire.com/news/envisioning-a-just-pittsburgh-home-art-showcase-2027",
+          "https://www.thepittsburghwire.com/news/east-liberty-free-cathedral-concerts-pittsburgh-january-2027",
+          "https://www.thepittsburghwire.com/news/chatham-small-business-pitch-competition-pittsburgh-2027",
+          "https://www.thepittsburghwire.com/news/casa-anchoa-vallozzis-pittsburgh-downtown-restaurant-loans",
+          "https://www.thepittsburghwire.com/news/carnegie-mellon-sams-free-summer-research-pittsburgh-2027",
+          "https://www.thepittsburghwire.com/news/california-kirkbride-community-orchard",
+          "https://www.thepittsburghwire.com/news/allegheny-land-trust-pittsburgh-volunteer-workdays-january-2027",
+          "https://www.thepittsburghwire.com/news/421-seventh-avenue-downtown-pittsburgh-affordable-apartments-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-christmas-tree-recycling-drop-off-scout-pickup-2026-2027",
+          "https://www.thepittsburghwire.com/news/first-day-hikes-near-pittsburgh-january-1-2027",
+          "https://www.thepittsburghwire.com/news/riverview-park-improvements-watsons-cabin-survey",
+          "https://www.thepittsburghwire.com/news/pittsburgh-zoo-penguins-on-parade-winter-2026-2027",
+          "https://www.thepittsburghwire.com/news/transit/",
+          "https://www.thepittsburghwire.com/news/neighborhoods/",
+          "https://www.thepittsburghwire.com/news/arts-culture/",
+          "https://www.thepittsburghwire.com/news/parks/",
+          "https://www.thepittsburghwire.com/news/resident-resources/"
+        ],
+        "links_match": true
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/news/",
+        "status": 200,
+        "canonical": "https://www.thepittsburghwire.com/news/",
+        "verified": "2026-12-28T04:39:33.515416+00:00",
+        "linked": [
+          "https://www.thepittsburghwire.com/news/pittsburgh-first-time-homebuyer-down-payment-assistance",
+          "https://www.thepittsburghwire.com/news/pittsburgh-housing-opportunity-fund-2027-december-meeting"
+        ],
+        "links_match": true
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/news/development/",
+        "status": 200,
+        "canonical": "https://www.thepittsburghwire.com/news/development/",
+        "verified": "2026-12-28T04:39:33.462616+00:00",
+        "linked": [
+          "https://www.thepittsburghwire.com/news/pittsburgh-first-time-homebuyer-down-payment-assistance",
+          "https://www.thepittsburghwire.com/news/pittsburgh-housing-opportunity-fund-2027-december-meeting"
+        ],
+        "links_match": true
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/news/government/",
+        "status": 200,
+        "canonical": "https://www.thepittsburghwire.com/news/government/",
+        "verified": "2026-12-28T04:39:33.463439+00:00",
+        "linked": [
+          "https://www.thepittsburghwire.com/news/pittsburgh-housing-opportunity-fund-2027-december-meeting"
+        ],
+        "links_match": true
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/news/resident-resources/",
+        "status": 200,
+        "canonical": "https://www.thepittsburghwire.com/news/resident-resources/",
+        "verified": "2026-12-28T04:39:33.484236+00:00",
+        "linked": [
+          "https://www.thepittsburghwire.com/news/pittsburgh-first-time-homebuyer-down-payment-assistance",
+          "https://www.thepittsburghwire.com/news/pittsburgh-housing-opportunity-fund-2027-december-meeting"
+        ],
+        "links_match": true
+      }
+    ],
+    "indexnow_http": 200,
+    "brave_direct_confirmed": true,
+    "submitted": "2026-12-28T04:39:34.156000+00:00",
+    "receipt": {
+      "urls": [
+        "https://www.thepittsburghwire.com/",
+        "https://www.thepittsburghwire.com/news/",
+        "https://www.thepittsburghwire.com/news/development/",
+        "https://www.thepittsburghwire.com/news/government/",
+        "https://www.thepittsburghwire.com/news/resident-resources/"
+      ],
+      "submitted": "2026-12-28T04:39:34.156000+00:00",
+      "key_checked": true,
+      "http": 200,
+      "response": ""
+    },
+    "scope": "Home, city news, development, local government and resident help. Compared each changed link to the build and checked the five URL/header pairs in Brave."
+  },
+  "primary_records": {
+    "signed_date": "2026-12-23",
+    "final_vote_annual_plan_2026_12_21": {
+      "ayes": 9,
+      "nays": 0
+    },
+    "records": {
+      "Resolution 826 / 2026-1268": "https://pittsburgh.legistar.com/LegislationDetail.aspx?ID=8342672&GUID=8035B094-E162-49A1-B866-C7E329EA7548&Options=&Search=",
+      "Resolution 827 / 2026-1269 v2": "https://pittsburgh.legistar.com/LegislationDetail.aspx?ID=8342673&GUID=27A0BA7B-6CBF-4C3E-B8AF-35C1B9FB10EE&Options=&Search=",
+      "Resolution 829 / 2026-1271": "https://pittsburgh.legistar.com/LegislationDetail.aspx?ID=8342675&GUID=E471EDA4-0EC1-432B-81BD-B46494AD905F&Options=&Search=",
+      "2027 annual allocation Exhibit A": "https://pittsburgh.legistar.com/View.ashx?M=F&ID=16192493&GUID=7C48868D-4AD4-482A-BFD2-8E8F42E989FB",
+      "Amended interest and repayment Exhibit A": "https://pittsburgh.legistar.com/View.ashx?M=F&ID=16218680&GUID=81B36D0A-9912-4B0F-A0D3-33AA6340010A"
+    },
+    "attachment_sha256": {
+      "2027 annual allocation Exhibit A": "cd72db758aa30c3176a30c43ac2bbbf9f598c82e3f05420ec2a4f3a802659ec9",
+      "Amended interest and repayment Exhibit A": "ea7f99df2b2d2fd7056cab3c99be1d2803550db805ecae271a839e364d943f9c"
+    },
+    "annual_uses_usd": {
+      "rental_gap": 4350000,
+      "stabilization": 1300000,
+      "buyer_assistance": 400000,
+      "repairs": 1250000,
+      "for_sale_development": 400000,
+      "tenant_legal": 1000000,
+      "owner_legal": 300000,
+      "demonstration": 0,
+      "landlord": 0,
+      "administration": 1000000
+    },
+    "interest_and_repayments_usd": {
+      "all_programs": 4395341,
+      "administration": 488371
+    },
+    "city_combined_plan_usd": 14883712,
+    "prior_year_unspent_included_in_annual_usd": 7500000,
+    "november_draft": 14883713,
+    "interpretation": "Signed interest schedule groups the program dollars. No separate $737,283 interest entitlement is assigned to stabilization by the final exhibit. Reader intake requires agency confirmation.",
+    "records_checked": "Public City Council Legistar history, committee and roll-call views, signed dates and both attached plan files. URA posted AMI table, lender application, municipal and PA forms, HUD counselors and listing status checked December 27. Two archived programs labeled closed."
+  }
+}
