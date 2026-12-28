@@ -1,0 +1,901 @@
+{
+  "date": "2026-12-28",
+  "status": "published_verified",
+  "production_commit": "edd758e7bb291ef29a56ca6c4e879dc52ce602df",
+  "quality_check": "4,949 pages, 226,037 local links and 51,502 structured references. 4,381 sitemap URLs and zero errors. New story added to news XML, feed and four news surfaces. Matched the six article bodies and directory cards to deployed build. Measured main visible reporting in Chrome. One new report dated December 28, five existing pages updated without changing publication dates.",
+  "entries": [
+    {
+      "section": "news",
+      "slug": "carnegie-museum-free-science-seminars-pittsburgh-2027",
+      "url": "https://www.thepittsburghwire.com/news/carnegie-museum-free-science-seminars-pittsburgh-2027",
+      "status": "published_verified",
+      "production_commit": "edd758e7bb291ef29a56ca6c4e879dc52ce602df",
+      "content_review": "Compared five museum programs and January ticket options. Explained free streaming, gallery pricing, travel and participation by age.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/carnegie-museum-free-science-seminars-pittsburgh-2027",
+        "verified_at": "2026-12-28T12:47:34.896349+00:00",
+        "http": 200,
+        "words": 2418,
+        "body_sha256": "3c12fabc718f68e8500b2674602c095fbb9cc991d065211626e6486a378223c5",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-28"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_paragraph_words_chrome": 2418,
+        "count_note": "Counted visible main paragraphs. Excluded headings, related links and surrounding layout.",
+        "horizontal_overflow_px": 0,
+        "broken_fragment_targets": 0,
+        "main_sitemap_occurrences": 1,
+        "news_sitemap_occurrences": 1,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission.",
+        "brave_at": "2026-12-28T12:48:27.813Z",
+        "date_modified": "2026-12-28"
+      },
+      "follow_up_check_from": "2027-01-07",
+      "follow_up": "Verify museum, Zoom and four ticket categories before January 14. Review after every talk and May 1 exhibit opening.",
+      "follow_up_sources": [
+        "https://carnegiemnh.org/explore/r-w-moriarty-science-seminar/",
+        "https://carnegiemnh.org/event/the-deep-time-of-renaissance-painting/",
+        "https://my.carnegiemuseums.org/177943/177944?site=MNH",
+        "https://carnegiemuseums.zoom.us/webinar/register/WN_lEPj5XUjQpa-NXGnyjGXjg",
+        "https://carnegiemnh.org/visitor-information/",
+        "https://www.haa.pitt.edu/people/christopher-j-nygren",
+        "https://yalebooks.yale.edu/book/9780300284423/sedimentary-aesthetics/",
+        "https://carnegiemnh.org/research/minerals/",
+        "https://carnegiemnh.org/event/r-w-moriarty-science-seminar-natural-history-in-a-flash-lightning-talks-from-carnegie-museum-scientists/",
+        "https://my.carnegiemuseums.org/177943/177945?site=MNH",
+        "https://profiles.arizona.edu/person/odegaard",
+        "https://carnegiemnh.org/event/fragile-legacies-the-ethics-science-and-art-of-a-conservator/",
+        "https://my.carnegiemuseums.org/177943/177947?site=MNH",
+        "https://carnegiemnh.org/event/following-pots-from-the-dead-sea-plain-to-pittsburgh/",
+        "https://www.pts.edu/Museum-Resources",
+        "https://followthepotsproject.org/faq/",
+        "https://followthepotsproject.org/1978-expedition/",
+        "https://my.carnegiemuseums.org/177943/177946?site=MNH",
+        "https://carnegiemnh.org/explore/egypt-on-the-nile/",
+        "https://carnegiemnh.org/event/egypt-on-the-nile/",
+        "https://my.carnegiemuseums.org/177943/177948?site=MNH",
+        "https://carnegieart.org/wp-content/uploads/2024/05/24_VisitorServices_DigitalMap.pdf#page=1",
+        "https://carnegieart.org/visit/access-and-accommodations/",
+        "https://carnegieart.org/visit/come-visit/"
+      ],
+      "related_links": [
+        "/news/pittsburgh-glass-center-free-community-day-january-18-2027",
+        "/news/heinz-history-center-third-thursdays-hours-rad-pass-pittsburgh-2027"
+      ],
+      "source_check": {
+        "date": "2026-12-28",
+        "summary": "Compared five museum programs and January ticket options. Explained free streaming, gallery pricing, travel and participation by age."
+      }
+    },
+    {
+      "section": "neighborhoods",
+      "slug": "east-allegheny",
+      "url": "https://www.thepittsburghwire.com/neighborhoods/east-allegheny/",
+      "status": "updated_verified",
+      "production_commit": "edd758e7bb291ef29a56ca6c4e879dc52ce602df",
+      "content_review": "Reviewed show dates, multi-show prices, record shopping, the route from East Ohio Street and resident meetings.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/neighborhoods/east-allegheny/",
+        "verified_at": "2026-12-28T12:47:34.903387+00:00",
+        "http": 200,
+        "words": 2566,
+        "body_sha256": "d45d544acfad6e4b54911840d12d9ae512f31940ecf24bb056e370a1529b1fb5",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-28"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_paragraph_words_chrome": 2566,
+        "count_note": "Local guide only, excluding date, jumps, maps, navigation, shared references and footer.",
+        "horizontal_overflow_px": 0,
+        "broken_fragment_targets": 0,
+        "main_sitemap_occurrences": 1,
+        "news_sitemap_occurrences": 0,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission.",
+        "brave_at": "2026-12-28T12:48:55.225Z",
+        "date_modified": "2026-12-28"
+      },
+      "follow_up_check_from": "2027-01-05",
+      "follow_up": "Check January 17 musicians, concert bundle, shop, bus changes and resident meeting.",
+      "follow_up_sources": [
+        "https://www.thegovernmentcenter.com/event/list",
+        "https://www.thegovernmentcenter.com/events/john-davis-the-cicadas-peter-peter-hughes",
+        "https://events.humanitix.com/john-davis-and-the-cicadas-peter-peter-hughes/tickets",
+        "https://www.thegovernmentcenter.com/events/eliza-edens-julianna-warner-vireo",
+        "https://events.humanitix.com/eliza-edens-julianna-warner-vireo/tickets",
+        "https://events.humanitix.com/xrepresentx-dead-against-dissection-of-spirit-while-saints-perish-xvealx/tickets",
+        "https://events.humanitix.com/flashpoint-run-noa-jordan-derek-johnson/tickets",
+        "https://events.humanitix.com/viennetia-big-nuke-x6jade-brothamans-off-waite-car2unes-trick-the-kid-straye-dyw/tickets",
+        "https://events.humanitix.com/cruz-camp-boys-in-blue-stripes-dogs-on-water/tickets",
+        "https://events.humanitix.com/late-law-jaw-such-a-fun-age/tickets",
+        "https://www.thegovernmentcenter.com/",
+        "https://www.thegovernmentcenter.com/about",
+        "https://www.thegovernmentcenter.com/booking",
+        "https://www.rideprt.org/developerresources/GTFS.zip",
+        "https://www.rideprt.org/globalassets/active-schedules/1.pdf",
+        "https://rideprt.org/service-alerts-and-updates/detours/",
+        "https://www.rideprt.org/fares-and-payment",
+        "https://deutschtown.org/historic-landmark-map-walking-tour/",
+        "https://www.pittsburghpa.gov/files/assets/city/v/1/domi/documents/projects/east-ohio-street-streetscape-plan-final.pdf",
+        "https://deutschtown.org/wp-content/uploads/2014/10/DeutschtownWalkingTour.pdf#page=9",
+        "https://www.pittsburghparking.com/Enforcement-and-Metered-Parking/Meter-Policies",
+        "https://engage.pittsburghpa.gov/east-ohio-st-streetscape-improvements",
+        "https://deutschtown.org/eacc/",
+        "https://deutschtown.org/minutes/",
+        "https://deutschtown.org/deutschtown-development-activities-meetings/",
+        "https://www.pittsburghpa.gov/Business-Development/City-Planning/City-Planning-Programs/RCO/DAM"
+      ],
+      "related_links": [
+        "/news/pittsburgh-record-shops-concert-visit-guide",
+        "/news/pittsburgh-prt-sunday-bus-routes-weekend-schedule"
+      ],
+      "source_check": {
+        "date": "2026-12-28",
+        "summary": "Reviewed show dates, multi-show prices, record shopping, the route from East Ohio Street and resident meetings."
+      },
+      "previous_version": "Existing editorial page. Persistent URL and actual reporting update date."
+    },
+    {
+      "section": "neighborhoods",
+      "slug": "east-carnegie",
+      "url": "https://www.thepittsburghwire.com/neighborhoods/east-carnegie/",
+      "status": "updated_verified",
+      "production_commit": "edd758e7bb291ef29a56ca6c4e879dc52ce602df",
+      "content_review": "Separated city location from Carnegie Borough and matched entry grades to tour, placement test and financial aid dates.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/neighborhoods/east-carnegie/",
+        "verified_at": "2026-12-28T12:47:34.909731+00:00",
+        "http": 200,
+        "words": 2635,
+        "body_sha256": "7ce9b85553758281025a458ca5069825d0aa51afa118565431eff65d4982731b",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-28"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_paragraph_words_chrome": 2635,
+        "count_note": "Local guide only, excluding date, jumps, maps, navigation, shared references and footer.",
+        "horizontal_overflow_px": 0,
+        "broken_fragment_targets": 0,
+        "main_sitemap_occurrences": 1,
+        "news_sitemap_occurrences": 0,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission.",
+        "brave_at": "2026-12-28T12:49:11.727Z",
+        "date_modified": "2026-12-28"
+      },
+      "follow_up_check_from": "2027-01-04",
+      "follow_up": "Confirm school tour registration, February 4 itinerary, placement fees, February 13 test and new tuition.",
+      "follow_up_sources": [
+        "https://diopitt.org/news/high-school-administrative-assistant-bishop-canevin-high-school-pittsburgh-east-carnegie-pa",
+        "https://bishopcanevin.org/admissions/visit/",
+        "https://www.pittsburghpa.gov/City-Government/The-City-Council/Districts/Kim-Salinetro-District-2",
+        "https://www.pittsburghpa.gov/Recreation-Events/CitiParks/Our-Parks",
+        "https://www.pittsburghpa.gov/Recreation-Events/CitiParks/Park-Permits/Sports-Field-Permit",
+        "https://www.pittsburghpa.gov/Recreation-Events/CitiParks/Our-Parks/About-Parks/Park-Maintenance",
+        "https://www.pghschools.org/about/enrollment/magnet-schools-homepage",
+        "https://resources.finalsite.net/images/v1784221690/pghschoolsorg/rgkcjoroklzdfk98ojeq/PPS-2026-27-Calendar-11x17.pdf",
+        "https://bishopcanevin.org/winter-open-house/",
+        "https://bishopcanevin.org/admissions/incoming-freshmen-admissions-timeline/",
+        "https://bishopcanevin.org/",
+        "https://bishopcanevin.org/admissions/hs-placement-testing/hs-placement-test-registration/",
+        "https://bishopcanevin.org/crusader-corner/",
+        "https://bishopcanevin.org/admissions/tuition/",
+        "https://bishopcanevin.org/admissions/scholarships/",
+        "https://bishopcanevin.org/mathematics-department/",
+        "https://bishopcanevin.org/academics/st-ignatius-scholars-program/",
+        "https://bishopcanevin.org/student-life/performing-arts-2/",
+        "https://bishopcanevin.org/art/",
+        "https://bishopcanevin.org/admissions/transfer-students/",
+        "https://bishopcanevin.org/back-to-school-resources/",
+        "https://bishopcanevin.org/admissions/transportation/",
+        "https://www.rideprt.org/Services/plan-your-trip/"
+      ],
+      "related_links": [
+        "/news/pittsburgh-public-schools-magnet-lottery-january-8-2027",
+        "/news/pittsburgh-public-schools-winter-break-2026-2027",
+        "/news/pittsburgh-prt-bus-line-refresh-2027"
+      ],
+      "source_check": {
+        "date": "2026-12-28",
+        "summary": "Separated city location from Carnegie Borough and matched entry grades to tour, placement test and financial aid dates."
+      },
+      "previous_version": "Existing editorial page. Persistent URL and actual reporting update date."
+    },
+    {
+      "section": "neighborhoods",
+      "slug": "elliott",
+      "url": "https://www.thepittsburghwire.com/neighborhoods/elliott/",
+      "status": "updated_verified",
+      "production_commit": "edd758e7bb291ef29a56ca6c4e879dc52ce602df",
+      "content_review": "Compared overlook approaches and light by date. Distinguished public art inventory from current winter access and pavilion reservations.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/neighborhoods/elliott/",
+        "verified_at": "2026-12-28T12:47:34.915099+00:00",
+        "http": 200,
+        "words": 2384,
+        "body_sha256": "a9a78c86c717c0e3fbb7493bf13540d17d755614f1495c8d93ccf949c7c46ca9",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-28"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_paragraph_words_chrome": 2384,
+        "count_note": "Local guide only, excluding date, jumps, maps, navigation, shared references and footer.",
+        "horizontal_overflow_px": 0,
+        "broken_fragment_targets": 0,
+        "main_sitemap_occurrences": 1,
+        "news_sitemap_occurrences": 0,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission.",
+        "brave_at": "2026-12-28T12:49:21.628Z",
+        "date_modified": "2026-12-28"
+      },
+      "follow_up_check_from": "2026-12-30",
+      "follow_up": "Check New Year access, light conditions, bird survey end and pavilion reservation season.",
+      "follow_up_sources": [
+        "https://www.pittsburghpa.gov/Recreation-Events/CitiParks/Our-Parks/West-End-Overlook",
+        "https://www.pittsburghpa.gov/City-Government/The-City-Council/Districts/Kim-Salinetro-District-2",
+        "https://uncoveringpa.com/west-end-overlook-pittsburgh",
+        "https://www.pittsburghpa.gov/Resident-Services/Snow-Removal",
+        "https://www.pittsburghpa.gov/Recreation-Events/CitiParks/Our-Parks",
+        "https://www.pittsburghpa.gov/Recreation-Events/CitiParks/Our-Parks/About-Parks/Park-Rangers",
+        "https://www.trustarts.org/pct_home/first-night/about",
+        "https://trustarts.org/event/32875-2026/visit-pa-countdown-to-midnight-and-future-of-pittsburgh-grand-finale",
+        "https://aa.usno.navy.mil/data/api",
+        "https://aa.usno.navy.mil/faq/RST_defs",
+        "https://aa.usno.navy.mil/api/rstt/oneday?date=2027-01-30&coords=40.446,-80.034&tz=-5",
+        "https://www.pa.gov/agencies/dcnr/recreation/where-to-go/state-parks/find-a-park/point-state-park",
+        "https://www.pa.gov/agencies/dcnr/recreation/where-to-go/state-parks/find-a-park/point-state-park/history",
+        "https://www.pittsburghpa.gov/files/assets/city/v/1/dcp/documents/12327_west_end_-_elliott_architectural_inventory.pdf",
+        "https://www.pa.gov/agencies/dcnr/recreation/where-to-go/state-parks/find-a-park/point-state-park/sightseeing",
+        "https://www.pittsburghpa.gov/files/assets/city/v/1/dcp/documents/20117_2023_city_of_pittsburgh_public_art__memorial_inventory.pdf",
+        "https://www.birdcount.org/participate/",
+        "https://aa.usno.navy.mil/api/rstt/oneday?date=2027-02-13&coords=40.446,-80.034&tz=-5",
+        "https://www.aswp.org/pgcbc25/",
+        "https://www.birdcount.org/tools/counting-instructions/",
+        "https://support.ebird.org/en/support/solutions/articles/48000795623",
+        "https://www.birdcount.org/learn/faqs/",
+        "https://www.pittsburghpa.gov/files/assets/city/v/4/parks/documents/updated-amenities-in-facilities-shelters-spreadsheet-10.31.25.pdf",
+        "https://www.pittsburghpa.gov/Recreation-Events/CitiParks/Park-Permits/Reserve-Park-Shelter/Frequently-Asked-Questions",
+        "https://www.pittsburghpa.gov/Recreation-Events/CitiParks/Park-Permits/Reserve-Park-Shelter"
+      ],
+      "related_links": [
+        "/neighborhoods/west-end/"
+      ],
+      "source_check": {
+        "date": "2026-12-28",
+        "summary": "Compared overlook approaches and light by date. Distinguished public art inventory from current winter access and pavilion reservations."
+      },
+      "previous_version": "Existing editorial page. Persistent URL and actual reporting update date."
+    },
+    {
+      "section": "neighborhoods",
+      "slug": "esplen",
+      "url": "https://www.thepittsburghwire.com/neighborhoods/esplen/",
+      "status": "updated_verified",
+      "production_commit": "edd758e7bb291ef29a56ca6c4e879dc52ce602df",
+      "content_review": "Separated proposed curb and stop changes from winter referrals, lot applications and Chartiers Creek participation.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/neighborhoods/esplen/",
+        "verified_at": "2026-12-28T12:47:34.920362+00:00",
+        "http": 200,
+        "words": 2412,
+        "body_sha256": "8fd85298c0da77d391ea3769f580b93f5f17946cbeae74d691e7b681ced947e5",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-28"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_paragraph_words_chrome": 2412,
+        "count_note": "Local guide only, excluding date, jumps, maps, navigation, shared references and footer.",
+        "horizontal_overflow_px": 0,
+        "broken_fragment_targets": 0,
+        "main_sitemap_occurrences": 1,
+        "news_sitemap_occurrences": 0,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission.",
+        "brave_at": "2026-12-28T12:49:34.329Z",
+        "date_modified": "2026-12-28"
+      },
+      "follow_up_check_from": "2026-12-30",
+      "follow_up": "Refresh Linden and Stafford design status, winter help and neighborhood cleanup eligibility.",
+      "follow_up_sources": [
+        "https://www.pittsburghpa.gov/files/assets/city/v/1/domi/documents/engagepgh/west-pittsburgh-mobility-plan-final-may-2026_1.pdf",
+        "https://engage.pittsburghpa.gov/west-pittsburgh-mobility-plan",
+        "https://www.rideprt.org/globalassets/active-schedules/21.pdf",
+        "https://www.rideprt.org/globalassets/active-schedules/20.pdf",
+        "https://www.rideprt.org/globalassets/active-schedules/oct-2026/24.pdf",
+        "https://engage.rideprt.org/busstops/designguidelines",
+        "https://www.pittsburghpa.gov/Business-Development/Mobility-and-Infrastructure/Right-of-Way-Management/ROW-311-and-Code-Enforcement",
+        "https://www.pittsburghpa.gov/Resident-Services/311/Contacting-311",
+        "https://www.pa.gov/agencies/penndot/news-and-media/newsroom/district-11/2026/route-51-west-carson-street-utility-underway-in-pittsburgh-",
+        "https://www.pa.gov/services/penndot/report-a-roadway-concern",
+        "https://www.pittsburghpa.gov/Resident-Services/311",
+        "https://www.pittsburghpa.gov/Resident-Services/Community-Programming/Snow-Angels",
+        "https://www.pittsburghpa.gov/files/assets/city/v/1/dpw/documents/10-removal-snow-ice-1.pdf",
+        "https://www.pittsburghpa.gov/Resident-Services/Snow-Removal/Snow-Ice",
+        "https://www.pittsburghpa.gov/Business-Development/Public-Works/Forestry-Division/Request-Tree-Work",
+        "https://engage.pittsburghpa.gov/sidewalk-repair-program",
+        "https://engage.pittsburghpa.gov/critical-sidewalk-gaps-program",
+        "https://www.pittsburghpa.gov/Resident-Services/Trash-Recycling/Environmental-Enforcement/Volunteer-Applications",
+        "https://www.pittsburghpa.gov/files/assets/city/v/1/dpw/documents/anti-litter/download-volunteer-pdf-clean-up-application.pdf",
+        "https://www.pittsburghpa.gov/Resident-Services/Trash-Recycling/Environmental-Enforcement",
+        "https://www.pittsburghpa.gov/Business-Development/City-Planning/City-Planning-Programs/Help-A-Lot-Program",
+        "https://friendsoftheriverfront.org/event/water-trail-care/",
+        "https://www.alleghenycleanways.org/creek--stream-cleanups.html",
+        "https://friendsoftheriverfront.org/trail-steward/"
+      ],
+      "related_links": [
+        "/news/pittsburgh-steuben-wabash-street-safety-designs",
+        "/news/pittsburgh-snow-angels-sidewalk-help-2026-2027"
+      ],
+      "source_check": {
+        "date": "2026-12-28",
+        "summary": "Separated proposed curb and stop changes from winter referrals, lot applications and Chartiers Creek participation."
+      },
+      "previous_version": "Existing editorial page. Persistent URL and actual reporting update date."
+    },
+    {
+      "section": "neighborhoods",
+      "slug": "friendship",
+      "url": "https://www.thepittsburghwire.com/neighborhoods/friendship/",
+      "status": "updated_verified",
+      "production_commit": "edd758e7bb291ef29a56ca6c4e879dc52ce602df",
+      "content_review": "Checked school application windows, house tour volunteer admission and upcoming agenda dates with calendar caveats.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/neighborhoods/friendship/",
+        "verified_at": "2026-12-28T12:47:34.925404+00:00",
+        "http": 200,
+        "words": 2809,
+        "body_sha256": "44654e53b2ca452ab46f7295b26503a467fc0941b747d65cd82944d672cb894f",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-28"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_paragraph_words_chrome": 2809,
+        "count_note": "Local guide only, excluding date, jumps, maps, navigation, shared references and footer.",
+        "horizontal_overflow_px": 0,
+        "broken_fragment_targets": 0,
+        "main_sitemap_occurrences": 1,
+        "news_sitemap_occurrences": 0,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission.",
+        "brave_at": "2026-12-28T12:49:42.555Z",
+        "date_modified": "2026-12-28"
+      },
+      "follow_up_check_from": "2027-01-04",
+      "follow_up": "Recheck magnet January 8 and PreK dates, neighborhood calendar, March ticket sales and October tour.",
+      "follow_up_sources": [
+        "https://www.friendship-pgh.org/housetour",
+        "https://www.friendship-pgh.org/",
+        "https://www.pghschools.org/about/enrollment/magnet-schools-homepage/magnet-programs",
+        "https://www.pghschools.org/about/enrollment/magnet-schools-homepage",
+        "https://www.pghschools.org/about/enrollment/magnet-schools-homepage/magnet-registration",
+        "https://www.pghschools.org/about/enrollment/home",
+        "https://www.wesanews.org/education/2026-10-01/pps-special-enrollment-linden-montessori-magnet-merger",
+        "https://www.friendship-pgh.org/baumgrovecommittee",
+        "https://www.friendship-pgh.org/who-do-i-contact",
+        "https://www.friendship-pgh.org/asphalt-art",
+        "https://asphaltart.bloomberg.org/projects/pittsburgh-pa-empowering-a-community-to-improve-their-streets/",
+        "https://www.friendship-pgh.org/streetstewards",
+        "https://www.friendship-pgh.org/volunteer",
+        "https://www.pittsburghpa.gov/Resident-Services/311",
+        "https://www.friendship-pgh.org/about-fcg",
+        "https://www.friendship-pgh.org/zoning-and-development-committee",
+        "https://www.friendship-pgh.org/board-meetings",
+        "https://www.friendship-pgh.org/outreach",
+        "https://www.friendship-pgh.org/events",
+        "https://www.friendship-pgh.org/community-meeting-minutes"
+      ],
+      "related_links": [
+        "/neighborhoods/beltzhoover/",
+        "/news/pittsburgh-public-schools-magnet-lottery-january-8-2027"
+      ],
+      "source_check": {
+        "date": "2026-12-28",
+        "summary": "Checked school application windows, house tour volunteer admission and upcoming agenda dates with calendar caveats."
+      },
+      "previous_version": "Existing editorial page. Persistent URL and actual reporting update date."
+    }
+  ],
+  "preflight": {
+    "repeatable_search_benchmarks": {
+      "entries": [
+        {
+          "section": "news",
+          "slug": "carnegie-museum-free-science-seminars-pittsburgh-2027",
+          "query": "Carnegie Museum free science talks January 14 2027 Pittsburgh Zoom tickets",
+          "canonical_url": "https://www.thepittsburghwire.com/news/carnegie-museum-free-science-seminars-pittsburgh-2027",
+          "baseline": {
+            "checked_at": "2026-12-28",
+            "footer_location": "Zelienople, Pennsylvania",
+            "source": "Google web search directly in Chrome with personalization off after publication. Linked headings on the results page, including existing Wire pages.",
+            "wire_article_on_first_page": false,
+            "wire_web_result_position": null,
+            "leading_relevant_sites": [
+              "carnegiemnh.org",
+              "carnegiemnh.org",
+              "www.evntally.com",
+              "carnegiemnh.org",
+              "carnegiemuseums.org",
+              "www.facebook.com",
+              "daysout.com",
+              "www.evntally.com",
+              "my.carnegiemuseums.org"
+            ],
+            "linked_web_headings_checked": 9
+          },
+          "next_check": "2027-01-04",
+          "capture": "Repeat the query under matching conditions. Record organizer and competitor sites separately."
+        },
+        {
+          "section": "neighborhoods",
+          "slug": "east-allegheny",
+          "query": "East Allegheny Pittsburgh neighborhood guide Deutschtown shops walking",
+          "canonical_url": "https://www.thepittsburghwire.com/neighborhoods/east-allegheny/",
+          "baseline": {
+            "checked_at": "2026-12-28",
+            "footer_location": "Zelienople, Pennsylvania",
+            "source": "Google web search directly in Chrome with personalization off after publication. Linked headings on the results page, including existing Wire pages.",
+            "wire_article_on_first_page": false,
+            "wire_web_result_position": null,
+            "leading_relevant_sites": [
+              "deutschtown.org",
+              "www.visitpittsburgh.com",
+              "eastalleghenypittsburghneighborhood.org",
+              "phlf.org",
+              "www.visitpittsburgh.com",
+              "www.homes.com",
+              "deutschtown.org",
+              "www.veryapt.com",
+              "www.trulia.com"
+            ],
+            "linked_web_headings_checked": 9
+          },
+          "next_check": "2027-01-04",
+          "capture": "Repeat the query under matching conditions. Record organizer and competitor sites separately."
+        },
+        {
+          "section": "neighborhoods",
+          "slug": "east-carnegie",
+          "query": "East Carnegie Pittsburgh neighborhood guide parks bus connections",
+          "canonical_url": "https://www.thepittsburghwire.com/neighborhoods/east-carnegie/",
+          "baseline": {
+            "checked_at": "2026-12-28",
+            "footer_location": "Zelienople, Pennsylvania",
+            "source": "Google web search directly in Chrome with personalization off after publication. Linked headings on the results page, including existing Wire pages.",
+            "wire_article_on_first_page": false,
+            "wire_web_result_position": null,
+            "leading_relevant_sites": [
+              "www.rideprt.org",
+              "www.pittsburghpa.gov",
+              "moovitapp.com",
+              "www.rideprt.org",
+              "www.homes.com",
+              "www.mlanet.org",
+              "www.cmu.edu",
+              "shuc.org",
+              "carnegieborough.com"
+            ],
+            "linked_web_headings_checked": 9
+          },
+          "next_check": "2027-01-04",
+          "capture": "Repeat the query under matching conditions. Record organizer and competitor sites separately."
+        },
+        {
+          "section": "neighborhoods",
+          "slug": "elliott",
+          "query": "Elliott Pittsburgh West End Overlook mosaic neighborhood guide",
+          "canonical_url": "https://www.thepittsburghwire.com/neighborhoods/elliott/",
+          "baseline": {
+            "checked_at": "2026-12-28",
+            "footer_location": "Zelienople, Pennsylvania",
+            "source": "Google web search directly in Chrome with personalization off after publication. Linked headings on the results page, including existing Wire pages.",
+            "wire_article_on_first_page": false,
+            "wire_web_result_position": null,
+            "leading_relevant_sites": [
+              "www.facebook.com",
+              "www.pittsburghpa.gov",
+              "mis-steps.com",
+              "uncoveringpa.com",
+              "www.love2chow.com",
+              "www.atlasobscura.com",
+              "www.homes.com",
+              "www.tripadvisor.com",
+              "www.facebook.com",
+              "westhillsgazette.com"
+            ],
+            "linked_web_headings_checked": 10
+          },
+          "next_check": "2027-01-04",
+          "capture": "Repeat the query under matching conditions. Record organizer and competitor sites separately."
+        },
+        {
+          "section": "neighborhoods",
+          "slug": "esplen",
+          "query": "Esplen Pittsburgh neighborhood guide winter resources referrals",
+          "canonical_url": "https://www.thepittsburghwire.com/neighborhoods/esplen/",
+          "baseline": {
+            "checked_at": "2026-12-28",
+            "footer_location": "Zelienople, Pennsylvania",
+            "source": "Google web search directly in Chrome with personalization off after publication. Linked headings on the results page, including existing Wire pages.",
+            "wire_article_on_first_page": false,
+            "wire_web_result_position": null,
+            "leading_relevant_sites": [
+              "connect.alleghenycounty.us",
+              "www.eaas.net",
+              "isacpittsburgh.org",
+              "www.alleghenycounty.us",
+              "www.nschc.org",
+              "www.facebook.com",
+              "www.usatoday.com",
+              "www.pittsburghpa.gov",
+              "www.eaas.net"
+            ],
+            "linked_web_headings_checked": 9
+          },
+          "next_check": "2027-01-04",
+          "capture": "Repeat the query under matching conditions. Record organizer and competitor sites separately."
+        },
+        {
+          "section": "neighborhoods",
+          "slug": "friendship",
+          "query": "Friendship Pittsburgh house tour volunteer tickets 2027",
+          "canonical_url": "https://www.thepittsburghwire.com/neighborhoods/friendship/",
+          "baseline": {
+            "checked_at": "2026-12-28",
+            "footer_location": "Zelienople, Pennsylvania",
+            "source": "Google web search directly in Chrome with personalization off after publication. Linked headings on the results page, including existing Wire pages.",
+            "wire_article_on_first_page": false,
+            "wire_web_result_position": null,
+            "leading_relevant_sites": [
+              "www.friendship-pgh.org",
+              "www.facebook.com",
+              "nextpittsburgh.com",
+              "www.friendship-pgh.org",
+              "www.shadysidehousetour.org",
+              "deutschtown.org",
+              "www.facebook.com",
+              "runsignup.com",
+              "www.bestbuddies.org"
+            ],
+            "linked_web_headings_checked": 9
+          },
+          "next_check": "2027-01-04",
+          "capture": "Repeat the query under matching conditions. Record organizer and competitor sites separately."
+        }
+      ]
+    }
+  },
+  "search_submission_receipts": {
+    "date": "2026-12-28",
+    "indexnow": {
+      "http_status": 200,
+      "canonical_urls": [
+        "https://www.thepittsburghwire.com/news/carnegie-museum-free-science-seminars-pittsburgh-2027",
+        "https://www.thepittsburghwire.com/neighborhoods/east-allegheny/",
+        "https://www.thepittsburghwire.com/neighborhoods/east-carnegie/",
+        "https://www.thepittsburghwire.com/neighborhoods/elliott/",
+        "https://www.thepittsburghwire.com/neighborhoods/esplen/",
+        "https://www.thepittsburghwire.com/neighborhoods/friendship/"
+      ],
+      "receipts": [
+        {
+          "urls": [
+            "https://www.thepittsburghwire.com/news/carnegie-museum-free-science-seminars-pittsburgh-2027",
+            "https://www.thepittsburghwire.com/neighborhoods/east-allegheny/",
+            "https://www.thepittsburghwire.com/neighborhoods/east-carnegie/",
+            "https://www.thepittsburghwire.com/neighborhoods/elliott/",
+            "https://www.thepittsburghwire.com/neighborhoods/esplen/",
+            "https://www.thepittsburghwire.com/neighborhoods/friendship/"
+          ],
+          "submitted": "2026-12-28T12:47:35.523133+00:00",
+          "key_checked": true,
+          "http": 200,
+          "response": ""
+        }
+      ]
+    },
+    "brave": {
+      "directly_accepted_urls": [
+        "https://www.thepittsburghwire.com/news/carnegie-museum-free-science-seminars-pittsburgh-2027",
+        "https://www.thepittsburghwire.com/neighborhoods/east-allegheny/",
+        "https://www.thepittsburghwire.com/neighborhoods/east-carnegie/",
+        "https://www.thepittsburghwire.com/neighborhoods/elliott/",
+        "https://www.thepittsburghwire.com/neighborhoods/esplen/",
+        "https://www.thepittsburghwire.com/neighborhoods/friendship/"
+      ],
+      "confirmation": "Success. Thank you for your submission.",
+      "confirmations": [
+        {
+          "url": "https://www.thepittsburghwire.com/news/carnegie-museum-free-science-seminars-pittsburgh-2027",
+          "confirmed_at": "2026-12-28T12:48:27.813Z",
+          "confirmation": "Success. Thank you for your submission."
+        },
+        {
+          "url": "https://www.thepittsburghwire.com/neighborhoods/east-allegheny/",
+          "confirmed_at": "2026-12-28T12:48:55.225Z",
+          "confirmation": "Success. Thank you for your submission."
+        },
+        {
+          "url": "https://www.thepittsburghwire.com/neighborhoods/east-carnegie/",
+          "confirmed_at": "2026-12-28T12:49:11.727Z",
+          "confirmation": "Success. Thank you for your submission."
+        },
+        {
+          "url": "https://www.thepittsburghwire.com/neighborhoods/elliott/",
+          "confirmed_at": "2026-12-28T12:49:21.628Z",
+          "confirmation": "Success. Thank you for your submission."
+        },
+        {
+          "url": "https://www.thepittsburghwire.com/neighborhoods/esplen/",
+          "confirmed_at": "2026-12-28T12:49:34.329Z",
+          "confirmation": "Success. Thank you for your submission."
+        },
+        {
+          "url": "https://www.thepittsburghwire.com/neighborhoods/friendship/",
+          "confirmed_at": "2026-12-28T12:49:42.555Z",
+          "confirmation": "Success. Thank you for your submission."
+        }
+      ]
+    },
+    "follow_up_batches": [
+      {
+        "date": "2026-12-28",
+        "urls": [
+          "https://www.thepittsburghwire.com/",
+          "https://www.thepittsburghwire.com/neighborhoods",
+          "https://www.thepittsburghwire.com/news/",
+          "https://www.thepittsburghwire.com/news/arts-culture/",
+          "https://www.thepittsburghwire.com/news/business/"
+        ],
+        "indexnow_http_status": 200,
+        "brave_direct_confirmed": true,
+        "receipts": [
+          {
+            "url": "https://www.thepittsburghwire.com/",
+            "confirmed_at": "2026-12-28T12:49:52.579Z",
+            "confirmation": "Success. Thank you for your submission."
+          },
+          {
+            "url": "https://www.thepittsburghwire.com/neighborhoods",
+            "confirmed_at": "2026-12-28T12:50:03.556Z",
+            "confirmation": "Success. Thank you for your submission."
+          },
+          {
+            "url": "https://www.thepittsburghwire.com/news/",
+            "confirmed_at": "2026-12-28T12:50:12.750Z",
+            "confirmation": "Success. Thank you for your submission."
+          },
+          {
+            "url": "https://www.thepittsburghwire.com/news/arts-culture/",
+            "confirmed_at": "2026-12-28T12:50:19.325Z",
+            "confirmation": "Success. Thank you for your submission."
+          },
+          {
+            "url": "https://www.thepittsburghwire.com/news/business/",
+            "confirmed_at": "2026-12-28T12:50:28.834Z",
+            "confirmation": "Success. Thank you for your submission."
+          }
+        ]
+      }
+    ]
+  },
+  "direct_brave_remaining": 0,
+  "updated_navigation": {
+    "verification": [
+      {
+        "url": "https://www.thepittsburghwire.com/",
+        "status": 200,
+        "canonical": "https://www.thepittsburghwire.com/",
+        "verified": "2026-12-28T12:47:34.643316+00:00",
+        "linked": [
+          "https://www.thepittsburghwire.com/news/business/",
+          "https://www.thepittsburghwire.com/news/real-estate/",
+          "https://www.thepittsburghwire.com/news/development/",
+          "https://www.thepittsburghwire.com/news/people/",
+          "https://www.thepittsburghwire.com/news/pittsburgh-zoo-kamin-gift-orangutans-2026",
+          "https://www.thepittsburghwire.com/news/pittsburgh-per-scholas-free-tech-training-january-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-opera-partenope-capa-tickets-january-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-home-child-care-course-trying-together-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-glass-center-scholarships-january-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-foundation-fall-grants-food-access-arts-december-2026",
+          "https://www.thepittsburghwire.com/news/pittsburgh-first-time-homebuyer-down-payment-assistance",
+          "https://www.thepittsburghwire.com/news/station-square-pittsburgh-redevelopment-tif-plan-december-2026",
+          "https://www.thepittsburghwire.com/news/mellon-square-smithfield-street-restaurant-grant-pittsburgh",
+          "https://www.thepittsburghwire.com/news/westmoreland-museum-mlk-day-open-house-january-2027",
+          "https://www.thepittsburghwire.com/news/three-rivers-arts-festival-juried-visual-art-exhibition-2027",
+          "https://www.thepittsburghwire.com/news/story-club-pittsburgh-free-story-slam-city-of-asylum-january-2027",
+          "https://www.thepittsburghwire.com/news/silver-eye-sistermoon-siri-kaur-pittsburgh-january-2027",
+          "https://www.thepittsburghwire.com/news/sewickley-public-library-winter-reading-2027",
+          "https://www.thepittsburghwire.com/news/schenley-ice-rink-mascot-skate-family-prices-pittsburgh-2027",
+          "https://www.thepittsburghwire.com/news/positive-news-pittsburgh",
+          "https://www.thepittsburghwire.com/news/pittsburgh-youth-hockey-beginners-winter-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-symphony-library-concerts-2027-hill-district",
+          "https://www.thepittsburghwire.com/news/pittsburgh-stacks-library-music-2026-albums",
+          "https://www.thepittsburghwire.com/news/pittsburgh-restaurant-week-winter-2027-menus-prices-january",
+          "https://www.thepittsburghwire.com/news/pittsburgh-prt-sunday-bus-routes-weekend-schedule",
+          "https://www.thepittsburghwire.com/news/pittsburgh-promise-scholarship-2027-2028-guide",
+          "https://www.thepittsburghwire.com/news/pittsburgh-mlk-day-of-service-volunteer-january-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-library-biblio-plus-comics-plus-hoopla-january-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-hillman-academy-high-school-internship-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-good-news-neighborhoods-december-2026",
+          "https://www.thepittsburghwire.com/news/pittsburgh-glass-center-free-community-day-january-18-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-free-winter-bird-walks-january-2027",
+          "https://www.thepittsburghwire.com/news/national-aviary-duck-days-pittsburgh-january-2027",
+          "https://www.thepittsburghwire.com/news/max-piekarski-north-hills-basketball-ai",
+          "https://www.thepittsburghwire.com/news/heinz-history-center-third-thursdays-hours-rad-pass-pittsburgh-2027",
+          "https://www.thepittsburghwire.com/news/greater-pittsburgh-regional-first-robotics-2027",
+          "https://www.thepittsburghwire.com/news/gibsonia-holiday-train-show-pittsburgh-locomotion-weekend-january-2027",
+          "https://www.thepittsburghwire.com/news/frick-winterfest-pittsburgh-january-16-2027",
+          "https://www.thepittsburghwire.com/news/free-pittsburgh-teen-museum-events-wintertide-kamin-2027",
+          "https://www.thepittsburghwire.com/news/envisioning-a-just-pittsburgh-home-art-showcase-2027",
+          "https://www.thepittsburghwire.com/news/east-liberty-free-cathedral-concerts-pittsburgh-january-2027",
+          "https://www.thepittsburghwire.com/news/chatham-small-business-pitch-competition-pittsburgh-2027",
+          "https://www.thepittsburghwire.com/news/casa-anchoa-vallozzis-pittsburgh-downtown-restaurant-loans",
+          "https://www.thepittsburghwire.com/news/transit/",
+          "https://www.thepittsburghwire.com/news/neighborhoods/",
+          "https://www.thepittsburghwire.com/news/arts-culture/",
+          "https://www.thepittsburghwire.com/news/parks/",
+          "https://www.thepittsburghwire.com/news/resident-resources/"
+        ],
+        "links_match": true
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/neighborhoods",
+        "status": 200,
+        "canonical": "https://www.thepittsburghwire.com/neighborhoods",
+        "verified": "2026-12-28T12:47:34.595273+00:00",
+        "linked": [
+          "https://www.thepittsburghwire.com/neighborhoods/east-allegheny/",
+          "https://www.thepittsburghwire.com/neighborhoods/east-carnegie/",
+          "https://www.thepittsburghwire.com/neighborhoods/elliott/",
+          "https://www.thepittsburghwire.com/neighborhoods/esplen/",
+          "https://www.thepittsburghwire.com/neighborhoods/friendship/"
+        ],
+        "links_match": true
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/news/",
+        "status": 200,
+        "canonical": "https://www.thepittsburghwire.com/news/",
+        "verified": "2026-12-28T12:47:34.653341+00:00",
+        "linked": [
+          "https://www.thepittsburghwire.com/news/carnegie-museum-free-science-seminars-pittsburgh-2027"
+        ],
+        "links_match": true
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/news/arts-culture/",
+        "status": 200,
+        "canonical": "https://www.thepittsburghwire.com/news/arts-culture/",
+        "verified": "2026-12-28T12:47:34.670915+00:00",
+        "linked": [
+          "https://www.thepittsburghwire.com/news/carnegie-museum-free-science-seminars-pittsburgh-2027"
+        ],
+        "links_match": true
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/news/business/",
+        "status": 200,
+        "canonical": "https://www.thepittsburghwire.com/news/business/",
+        "verified": "2026-12-28T12:47:34.666766+00:00",
+        "linked": [
+          "https://www.thepittsburghwire.com/news/carnegie-museum-free-science-seminars-pittsburgh-2027"
+        ],
+        "links_match": true
+      }
+    ],
+    "indexnow_http": 200,
+    "brave_direct_confirmed": true,
+    "submitted": "2026-12-28T12:47:35.400312+00:00",
+    "receipt": {
+      "urls": [
+        "https://www.thepittsburghwire.com/",
+        "https://www.thepittsburghwire.com/neighborhoods",
+        "https://www.thepittsburghwire.com/news/",
+        "https://www.thepittsburghwire.com/news/arts-culture/",
+        "https://www.thepittsburghwire.com/news/business/"
+      ],
+      "submitted": "2026-12-28T12:47:35.400312+00:00",
+      "key_checked": true,
+      "http": 200,
+      "response": ""
+    },
+    "scope": "Front page, neighborhood index, news section, arts and business sections."
+  },
+  "google_property_comparison": {
+    "property": "https://www.thepittsburghwire.com/",
+    "method": "Google Search Console, Search results, Web. Chrome 28 days selected with the chart dated November 29 through December 26, then Compare last 28 days to previous period. Search Console rendered the date label incorrectly in comparison view. Prior dates calculated from immediately preceding 28 days. Exact counts read from metric labels. Page filters use URL containing the stated path. Web results can change as Google finishes processing the last dates.",
+    "checked_at": "2026-12-28",
+    "rows": [
+      {
+        "Group": "Whole site",
+        "Current": "2026-11-29 to 2026-12-26",
+        "Previous": "2026-11-01 to 2026-11-28",
+        "Current_clicks": 2749,
+        "Previous_clicks": 2742,
+        "Click_change": 7,
+        "Current_impressions": 499005,
+        "Previous_impressions": 449354,
+        "Impression_change": 49651,
+        "Current_CTR_percent": 0.6,
+        "Previous_CTR_percent": 0.6,
+        "Current_average_position": 10.1,
+        "Previous_average_position": 10.2
+      },
+      {
+        "Group": "/news/",
+        "Current": "2026-11-29 to 2026-12-26",
+        "Previous": "2026-11-01 to 2026-11-28",
+        "Current_clicks": 2227,
+        "Previous_clicks": 2164,
+        "Click_change": 63,
+        "Current_impressions": 185778,
+        "Previous_impressions": 178701,
+        "Impression_change": 7077,
+        "Current_CTR_percent": 1.2,
+        "Previous_CTR_percent": 1.2,
+        "Current_average_position": 8.7,
+        "Previous_average_position": 8.7
+      },
+      {
+        "Group": "/neighborhoods/",
+        "Current": "2026-11-29 to 2026-12-26",
+        "Previous": "2026-11-01 to 2026-11-28",
+        "Current_clicks": 37,
+        "Previous_clicks": 6,
+        "Click_change": 31,
+        "Current_impressions": 5839,
+        "Previous_impressions": 1425,
+        "Impression_change": 4414,
+        "Current_CTR_percent": 0.6,
+        "Previous_CTR_percent": 0.4,
+        "Current_average_position": 10.8,
+        "Previous_average_position": 12.9
+      },
+      {
+        "Group": "/guides/",
+        "Current": "2026-11-29 to 2026-12-26",
+        "Previous": "2026-11-01 to 2026-11-28",
+        "Current_clicks": 30,
+        "Previous_clicks": 3,
+        "Click_change": 27,
+        "Current_impressions": 6394,
+        "Previous_impressions": 1556,
+        "Impression_change": 4838,
+        "Current_CTR_percent": 0.5,
+        "Previous_CTR_percent": 0.2,
+        "Current_average_position": 11.4,
+        "Previous_average_position": 9.1
+      }
+    ],
+    "scope": "Neighborhood directory descendants, including new stories reported earlier. The periods close before the December 27 and December 28 releases. URL substring groups may overlap. Group sums need not equal property totals. The net change outside a single group cannot be attributed to a particular story from these totals.",
+    "follow_up": "Repeat on 2027-01-04 and look for exact URLs on settled dates. Verify losses by page and query. Repeat the frozen December 27 panel January 3."
+  },
+  "inspection": "URL Inspection property quota exceeded again in Chrome for the camp page December 28. Retry on reset. Confirmations only prove submission.",
+  "next_neighborhood_work": [
+    "Fairywood",
+    "Garfield",
+    "Greenfield",
+    "Hays"
+  ]
+}
