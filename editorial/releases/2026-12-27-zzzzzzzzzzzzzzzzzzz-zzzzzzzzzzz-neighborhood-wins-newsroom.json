@@ -1,0 +1,235 @@
+{
+  "date": "2026-12-27",
+  "status": "published_verified",
+  "production_commit": "3d3d605a2729c2a686c176c00be6f239f45c159d",
+  "quality_check": "Build passed on 4934 pages, 225116 internal links and 51472 structured references. Production body matched on 2630 paragraph words, Chrome visibility, canonical, eligibility, dates and discovery. Five jump links, 24 external attributions and seven news links.",
+  "entries": [
+    {
+      "section": "news",
+      "slug": "positive-news-pittsburgh",
+      "url": "https://www.thepittsburghwire.com/news/positive-news-pittsburgh",
+      "status": "published_verified",
+      "production_commit": "3d3d605a2729c2a686c176c00be6f239f45c159d",
+      "content_review": "Source-checked five local outcomes. Confirmed North Side hatch, flight, release and conservation count dates. Compared six food distribution starts and separated the school pantry appointment entrance from the walk-in site. Verified mural announcement and award limits, council proclamation date versus adoption, non-additive financing figures, gallery closing and optional projects. All five neighborhood targets working in Chrome.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/positive-news-pittsburgh",
+        "verified_at": "2026-12-28T03:43:00.138792+00:00",
+        "http": 200,
+        "words": 2630,
+        "body_sha256": "d495ce59404f4cdbaaed4ed059ac029a84f6949b2094bdbada67e291039b79a4",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-27"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_paragraph_words_chrome": 2630,
+        "horizontal_overflow_px": 0,
+        "missing_fragments": 0,
+        "news_sitemap_occurrences": 1,
+        "main_sitemap_occurrences": 1,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission."
+      },
+      "follow_up_check_from": "2027-01-05",
+      "follow_up": "Before January 8–9 distributions verify winter addresses, appointment contacts, indoor hours and Homewood’s start dates. Check field notes January 10 and Langley January 15 and 19. Replace past dates on January 20. Verify February 16 dates by February 12, review March 31 before April 11 gallery closing.",
+      "follow_up_sources": [
+        "https://www.aviary.org/conservation/projects/ssp/guam-kingfishers/",
+        "https://www.nature.org/en-us/newsroom/hi-5-more-sihek/",
+        "https://www.aviary.org/news/five-more-guam-sihek-released-to-the-wild-at-palmyra-atoll/",
+        "https://www.aviary.org/visit/directions-parking/",
+        "https://newpittsburghcourier.com/2026/04/10/students-families-already-benefiting-from-langleys-mustang-market/",
+        "https://www.post-gazette.com/life/food/2026/03/03/pittsburgh-langley-school-mustang-market-food-pantry/stories/202602260121/",
+        "https://www.pghschools.org/community/community-schools/home",
+        "https://pittsburghfoodbank.org/what-we-do/individuals-families/distributions/",
+        "https://pittsburghfoodbank.org/find-food/",
+        "https://brooklineteenoutreach.org/2026/12/08/bringing-color-and-community-to-brookline-our-mural-is-complete/",
+        "https://www.pittsburghpa.gov/News-articles/Homepage/Mayor-OConnor-Brings-Back-%E2%80%9CLove-Your-Block%E2%80%9D-Investing-in-17-Community-Led-Neighborhood-Projects",
+        "https://brooklineteenoutreach.org/our-services/community-service/",
+        "https://brooklineteenoutreach.org/2026/08/13/school-year-kickoff-whats-happening-at-bto-this-fall/",
+        "https://brooklineteenoutreach.org/about/faqs/",
+        "https://brooklineteenoutreach.org/get-involved/student-registration/",
+        "https://pittsburgh.legistar.com/LegislationDetail.aspx?FullText=1&GUID=CD7F8087-62AA-4308-AEC8-038BAE222C09&ID=8202473&Options=&Search=",
+        "https://www.pittwire.pitt.edu/accolades-honors/2026/09/17/vernard-alexander-day-city-council-proclamation",
+        "https://www.cec.pitt.edu/news/vernard-alexander-named-director-community-engagement-center-homewood",
+        "https://www.cec.pitt.edu/homewood/about",
+        "https://www.cec.pitt.edu/homewood/programs/business-research-clinic",
+        "https://www.cec.pitt.edu/homewood/programs/sbdc-entrepreneur-fridays",
+        "https://www.vaultartstudio.org/charliewallace",
+        "https://trustarts.org/exhibit/31992-2026/charlie-wallace-the-stars-are-watching",
+        "https://trustarts.org/pct_home/visual-arts/visit"
+      ],
+      "source_check": {
+        "date": "2026-12-27",
+        "summary": "Source-checked five local outcomes. Confirmed North Side hatch, flight, release and conservation count dates. Compared six food distribution starts and separated the school pantry appointment entrance from the walk-in site. Verified mural announcement and award limits, council proclamation date versus adoption, non-additive financing figures, gallery closing and optional projects. All five neighborhood targets working in Chrome."
+      }
+    }
+  ],
+  "preflight": {
+    "repeatable_search_benchmarks": {
+      "measurement": "Exact queries in Chrome with pws=0, visible Web headings, IP location and URL versus leading sources. Observe rank independently from submissions. Use direct GSC for clicks and impressions.",
+      "entries": [
+        {
+          "section": "news",
+          "slug": "positive-news-pittsburgh",
+          "query": "Pittsburgh good news stories 2026",
+          "baseline": {
+            "checked_at": "2026-12-27",
+            "footer_location": "Zelienople, Pennsylvania",
+            "source": "Chrome Google Web pws=0, results not personalized. Position among visible linked web headings. Measured in Chrome before publishing this new feature.",
+            "wire_article_on_first_page": false,
+            "wire_web_result_position": null,
+            "leading_relevant_sites": [
+              "pittsburghmagazine.com",
+              "triblive.com",
+              "bizjournals.com",
+              "pittsburghquarterly.com",
+              "cbsnews.com"
+            ],
+            "linked_web_headings_checked": 7
+          },
+          "next_check": "2027-01-03",
+          "capture": "Check unchanged query and exact article on Google Web in Chrome, record footer, normal result position, competing outlets and GSC URL metrics separately.",
+          "canonical_url": "https://www.thepittsburghwire.com/news/positive-news-pittsburgh"
+        }
+      ]
+    }
+  },
+  "search_submission_receipts": {
+    "date": "2026-12-27",
+    "indexnow": {
+      "http_status": 200,
+      "canonical_urls": [
+        "https://www.thepittsburghwire.com/news/positive-news-pittsburgh"
+      ],
+      "receipts": [
+        {
+          "urls": [
+            "https://www.thepittsburghwire.com/news/positive-news-pittsburgh"
+          ],
+          "submitted": "2026-12-28T03:43:00.732192+00:00",
+          "key_checked": true,
+          "http": 200,
+          "response": ""
+        }
+      ]
+    },
+    "brave": {
+      "directly_accepted_urls": [
+        "https://www.thepittsburghwire.com/news/positive-news-pittsburgh"
+      ],
+      "confirmation": "Success. Thank you for your submission."
+    },
+    "follow_up_batches": [
+      {
+        "date": "2026-12-27",
+        "urls": [
+          "https://www.thepittsburghwire.com/news/positive-news-pittsburgh"
+        ],
+        "indexnow_http_status": 200,
+        "brave_direct_confirmed": true
+      }
+    ]
+  },
+  "direct_brave_remaining": 0,
+  "related_commits": [
+    "3d3d605a2729c2a686c176c00be6f239f45c159d"
+  ],
+  "updated_navigation": {
+    "verification": [
+      {
+        "url": "https://www.thepittsburghwire.com/",
+        "status": 200,
+        "canonical": "https://www.thepittsburghwire.com/",
+        "verified": "2026-12-28T03:43:00.988547+00:00",
+        "linked": [
+          "https://www.thepittsburghwire.com/news/business/",
+          "https://www.thepittsburghwire.com/news/real-estate/",
+          "https://www.thepittsburghwire.com/news/development/",
+          "https://www.thepittsburghwire.com/news/people/",
+          "https://www.thepittsburghwire.com/news/three-rivers-arts-festival-juried-visual-art-exhibition-2027",
+          "https://www.thepittsburghwire.com/news/story-club-pittsburgh-free-story-slam-city-of-asylum-january-2027",
+          "https://www.thepittsburghwire.com/news/silver-eye-sistermoon-siri-kaur-pittsburgh-january-2027",
+          "https://www.thepittsburghwire.com/news/sewickley-public-library-winter-reading-2027",
+          "https://www.thepittsburghwire.com/news/schenley-ice-rink-mascot-skate-family-prices-pittsburgh-2027",
+          "https://www.thepittsburghwire.com/news/positive-news-pittsburgh",
+          "https://www.thepittsburghwire.com/news/station-square-pittsburgh-redevelopment-tif-plan-december-2026",
+          "https://www.thepittsburghwire.com/news/mellon-square-smithfield-street-restaurant-grant-pittsburgh",
+          "https://www.thepittsburghwire.com/news/westmoreland-museum-mlk-day-open-house-january-2027",
+          "https://www.thepittsburghwire.com/news/south-side-park-orchard-volunteer-january-2027",
+          "https://www.thepittsburghwire.com/news/max-piekarski-north-hills-basketball-ai",
+          "https://www.thepittsburghwire.com/news/kiski-precision-machining-apprenticeship-guide",
+          "https://www.thepittsburghwire.com/news/pittsburgh-america-250-city-art-poster-deadline-october-14",
+          "https://www.thepittsburghwire.com/news/pittsburgh-mlk-day-of-service-volunteer-january-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-library-biblio-plus-comics-plus-hoopla-january-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-good-news-neighborhoods-december-2026",
+          "https://www.thepittsburghwire.com/news/pittsburgh-glass-center-free-community-day-january-18-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-free-winter-bird-walks-january-2027",
+          "https://www.thepittsburghwire.com/news/national-aviary-duck-days-pittsburgh-january-2027",
+          "https://www.thepittsburghwire.com/news/heinz-history-center-third-thursdays-hours-rad-pass-pittsburgh-2027",
+          "https://www.thepittsburghwire.com/news/gibsonia-holiday-train-show-pittsburgh-locomotion-weekend-january-2027",
+          "https://www.thepittsburghwire.com/news/frick-winterfest-pittsburgh-january-16-2027",
+          "https://www.thepittsburghwire.com/news/free-pittsburgh-teen-museum-events-wintertide-kamin-2027",
+          "https://www.thepittsburghwire.com/news/envisioning-a-just-pittsburgh-home-art-showcase-2027",
+          "https://www.thepittsburghwire.com/news/east-liberty-free-cathedral-concerts-pittsburgh-january-2027",
+          "https://www.thepittsburghwire.com/news/chatham-small-business-pitch-competition-pittsburgh-2027",
+          "https://www.thepittsburghwire.com/news/casa-anchoa-vallozzis-pittsburgh-downtown-restaurant-loans",
+          "https://www.thepittsburghwire.com/news/carnegie-mellon-sams-free-summer-research-pittsburgh-2027",
+          "https://www.thepittsburghwire.com/news/california-kirkbride-community-orchard",
+          "https://www.thepittsburghwire.com/news/allegheny-land-trust-pittsburgh-volunteer-workdays-january-2027",
+          "https://www.thepittsburghwire.com/news/421-seventh-avenue-downtown-pittsburgh-affordable-apartments-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-christmas-tree-recycling-drop-off-scout-pickup-2026-2027",
+          "https://www.thepittsburghwire.com/news/first-day-hikes-near-pittsburgh-january-1-2027",
+          "https://www.thepittsburghwire.com/news/riverview-park-improvements-watsons-cabin-survey",
+          "https://www.thepittsburghwire.com/news/pittsburgh-zoo-penguins-on-parade-winter-2026-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-foundation-scholarships-2027-applications",
+          "https://www.thepittsburghwire.com/news/manchester-park-renovation-state-grant-2026",
+          "https://www.thepittsburghwire.com/news/grable-foundation-youth-grants-2027",
+          "https://www.thepittsburghwire.com/news/allegheny-library-community-support-december-2026",
+          "https://www.thepittsburghwire.com/news/transit/",
+          "https://www.thepittsburghwire.com/news/neighborhoods/",
+          "https://www.thepittsburghwire.com/news/arts-culture/",
+          "https://www.thepittsburghwire.com/news/parks/",
+          "https://www.thepittsburghwire.com/news/resident-resources/"
+        ],
+        "links_match": true
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/news/",
+        "status": 200,
+        "canonical": "https://www.thepittsburghwire.com/news/",
+        "verified": "2026-12-28T03:43:01.030948+00:00",
+        "linked": [
+          "https://www.thepittsburghwire.com/news/positive-news-pittsburgh"
+        ],
+        "links_match": true
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/news/neighborhoods/",
+        "status": 200,
+        "canonical": "https://www.thepittsburghwire.com/news/neighborhoods/",
+        "verified": "2026-12-28T03:43:01.031601+00:00",
+        "linked": [
+          "https://www.thepittsburghwire.com/news/positive-news-pittsburgh"
+        ],
+        "links_match": true
+      }
+    ],
+    "indexnow_http": 200,
+    "brave_direct_confirmed": true,
+    "submitted": "2026-12-28T03:43:01.511295+00:00",
+    "receipt": {
+      "urls": [
+        "https://www.thepittsburghwire.com/",
+        "https://www.thepittsburghwire.com/news/",
+        "https://www.thepittsburghwire.com/news/neighborhoods/"
+      ],
+      "submitted": "2026-12-28T03:43:01.511295+00:00",
+      "key_checked": true,
+      "http": 200,
+      "response": ""
+    },
+    "scope": "All three discovery surfaces with changed content on the build comparison. Verified the new links in production before both submissions."
+  }
+}
