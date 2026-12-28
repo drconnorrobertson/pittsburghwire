@@ -1,0 +1,367 @@
+{
+  "date": "2026-12-27",
+  "status": "measurement_only",
+  "scope": "Citywide topic-level Web searches kept separate from individual story and neighborhood reporting. GSC Performance property and leading pages. No web changes or submissions.",
+  "entries": [],
+  "preflight": {
+    "repeatable_search_benchmarks": {
+      "measurement": "Chrome Google Web, pws=0 requested. Count the visible linked web headings in order. Check for any Wire URL and the exact target separately. Keep organic heading counts separate from maps and headlines. Report the footer location and customization disclosure.",
+      "entries": [
+        {
+          "section": "citywide",
+          "slug": "news",
+          "canonical_url": "https://www.thepittsburghwire.com/news/",
+          "query": "Pittsburgh news",
+          "baseline": {
+            "checked_at": "2026-12-27",
+            "footer_location": "Zelienople, Pennsylvania",
+            "measurement": "Chrome Google Web, pws=0 requested. Count the visible linked web headings in order. Check for any Wire URL and the exact target separately. Keep organic heading counts separate from maps and headlines. Report the footer location and customization disclosure.",
+            "explicit_non_personalized_label": true,
+            "wire_article_on_first_page": false,
+            "wire_web_result_position": null,
+            "leading_relevant_sites": [
+              "www.wtae.com",
+              "www.wpxi.com",
+              "www.youtube.com",
+              "wpgh53.com",
+              "www.cbsnews.com"
+            ],
+            "linked_web_headings_checked": 6,
+            "other_wire_url_seen": false
+          },
+          "next_check": "2027-01-03",
+          "capture": "Recheck this broad query in Google pws=0, identify the strongest linked Wire URL and exact target. Record changes in device, location, personalization and local publisher results. Separate the citywide sample from article-specific terms and compare against GSC Web reporting."
+        },
+        {
+          "section": "citywide",
+          "slug": "homepage",
+          "canonical_url": "https://www.thepittsburghwire.com/",
+          "query": "positive news Pittsburgh",
+          "baseline": {
+            "checked_at": "2026-12-27",
+            "footer_location": "Zelienople, Pennsylvania",
+            "measurement": "Chrome Google Web, pws=0 requested. Count the visible linked web headings in order. Check for any Wire URL and the exact target separately. Keep organic heading counts separate from maps and headlines. Report the footer location and customization disclosure.",
+            "explicit_non_personalized_label": true,
+            "wire_article_on_first_page": false,
+            "wire_web_result_position": null,
+            "leading_relevant_sites": [
+              "www.cbsnews.com",
+              "www.facebook.com",
+              "www.wpxi.com",
+              "www.cbsnews.com",
+              "positivelypittsburgh.com"
+            ],
+            "linked_web_headings_checked": 8,
+            "other_wire_url_seen": false
+          },
+          "next_check": "2027-01-03",
+          "capture": "Recheck this broad query in Google pws=0, identify the strongest linked Wire URL and exact target. Record changes in device, location, personalization and local publisher results. Separate the citywide sample from article-specific terms and compare against GSC Web reporting."
+        },
+        {
+          "section": "citywide",
+          "slug": "best/things-to-do/this-weekend",
+          "canonical_url": "https://www.thepittsburghwire.com/best/things-to-do/this-weekend/",
+          "query": "things to do in Pittsburgh this weekend",
+          "baseline": {
+            "checked_at": "2026-12-27",
+            "footer_location": "Zelienople, Pennsylvania",
+            "measurement": "Chrome Google Web, pws=0 requested. Count the visible linked web headings in order. Check for any Wire URL and the exact target separately. Keep organic heading counts separate from maps and headlines. Report the footer location and customization disclosure.",
+            "explicit_non_personalized_label": true,
+            "wire_article_on_first_page": false,
+            "wire_web_result_position": null,
+            "leading_relevant_sites": [
+              "www.visitpittsburgh.com",
+              "downtownpittsburgh.com",
+              "nextpittsburgh.com",
+              "pittsburgh.kidsoutandabout.com",
+              "www.facebook.com"
+            ],
+            "linked_web_headings_checked": 9,
+            "other_wire_url_seen": false
+          },
+          "next_check": "2027-01-03",
+          "capture": "Recheck this broad query in Google pws=0, identify the strongest linked Wire URL and exact target. Record changes in device, location, personalization and local publisher results. Separate the citywide sample from article-specific terms and compare against GSC Web reporting."
+        },
+        {
+          "section": "citywide",
+          "slug": "neighborhoods",
+          "canonical_url": "https://www.thepittsburghwire.com/neighborhoods",
+          "query": "Pittsburgh neighborhoods",
+          "baseline": {
+            "checked_at": "2026-12-27",
+            "footer_location": "Zelienople, Pennsylvania",
+            "measurement": "Chrome Google Web, pws=0 requested. Count the visible linked web headings in order. Check for any Wire URL and the exact target separately. Keep organic heading counts separate from maps and headlines. Report the footer location and customization disclosure.",
+            "explicit_non_personalized_label": false,
+            "wire_article_on_first_page": false,
+            "wire_web_result_position": null,
+            "leading_relevant_sites": [
+              "www.visitpittsburgh.com",
+              "en.wikipedia.org",
+              "nextpittsburgh.com",
+              "www.pittsburghpa.gov",
+              "www.discovertheburgh.com"
+            ],
+            "linked_web_headings_checked": 6,
+            "other_wire_url_seen": false
+          },
+          "next_check": "2027-01-03",
+          "capture": "Recheck this broad query in Google pws=0, identify the strongest linked Wire URL and exact target. Record changes in device, location, personalization and local publisher results. Separate the citywide sample from article-specific terms and compare against GSC Web reporting."
+        },
+        {
+          "section": "citywide",
+          "slug": "news/business",
+          "canonical_url": "https://www.thepittsburghwire.com/news/business/",
+          "query": "Pittsburgh business news",
+          "baseline": {
+            "checked_at": "2026-12-27",
+            "footer_location": "Zelienople, Pennsylvania",
+            "measurement": "Chrome Google Web, pws=0 requested. Count the visible linked web headings in order. Check for any Wire URL and the exact target separately. Keep organic heading counts separate from maps and headlines. Report the footer location and customization disclosure.",
+            "explicit_non_personalized_label": false,
+            "wire_article_on_first_page": false,
+            "wire_web_result_position": null,
+            "leading_relevant_sites": [
+              "www.bizjournals.com",
+              "www.post-gazette.com",
+              "www.facebook.com",
+              "www.bizjournals.com",
+              "www.cbsnews.com"
+            ],
+            "linked_web_headings_checked": 9,
+            "other_wire_url_seen": false
+          },
+          "next_check": "2027-01-03",
+          "capture": "Recheck this broad query in Google pws=0, identify the strongest linked Wire URL and exact target. Record changes in device, location, personalization and local publisher results. Separate the citywide sample from article-specific terms and compare against GSC Web reporting."
+        },
+        {
+          "section": "citywide",
+          "slug": "news/transit",
+          "canonical_url": "https://www.thepittsburghwire.com/news/transit/",
+          "query": "Pittsburgh transit news",
+          "baseline": {
+            "checked_at": "2026-12-27",
+            "footer_location": "Zelienople, Pennsylvania",
+            "measurement": "Chrome Google Web, pws=0 requested. Count the visible linked web headings in order. Check for any Wire URL and the exact target separately. Keep organic heading counts separate from maps and headlines. Report the footer location and customization disclosure.",
+            "explicit_non_personalized_label": true,
+            "wire_article_on_first_page": false,
+            "wire_web_result_position": null,
+            "leading_relevant_sites": [
+              "www.rideprt.org",
+              "x.com",
+              "www.rideprt.org",
+              "www.cbsnews.com",
+              "www.facebook.com"
+            ],
+            "linked_web_headings_checked": 8,
+            "other_wire_url_seen": false
+          },
+          "next_check": "2027-01-03",
+          "capture": "Recheck this broad query in Google pws=0, identify the strongest linked Wire URL and exact target. Record changes in device, location, personalization and local publisher results. Separate the citywide sample from article-specific terms and compare against GSC Web reporting."
+        },
+        {
+          "section": "citywide",
+          "slug": "news/neighborhoods",
+          "canonical_url": "https://www.thepittsburghwire.com/news/neighborhoods/",
+          "query": "Pittsburgh neighborhood news",
+          "baseline": {
+            "checked_at": "2026-12-27",
+            "footer_location": "Zelienople, Pennsylvania",
+            "measurement": "Chrome Google Web, pws=0 requested. Count the visible linked web headings in order. Check for any Wire URL and the exact target separately. Keep organic heading counts separate from maps and headlines. Report the footer location and customization disclosure.",
+            "explicit_non_personalized_label": true,
+            "wire_article_on_first_page": true,
+            "wire_web_result_position": 4,
+            "leading_relevant_sites": [
+              "community.triblive.com",
+              "nextpittsburgh.com",
+              "www.cbsnews.com",
+              "www.thepittsburghwire.com",
+              "triblive.com"
+            ],
+            "linked_web_headings_checked": 9,
+            "other_wire_url_seen": false
+          },
+          "next_check": "2027-01-03",
+          "capture": "Recheck this broad query in Google pws=0, identify the strongest linked Wire URL and exact target. Record changes in device, location, personalization and local publisher results. Separate the citywide sample from article-specific terms and compare against GSC Web reporting."
+        },
+        {
+          "section": "citywide",
+          "slug": "best/things-to-do",
+          "canonical_url": "https://www.thepittsburghwire.com/best/things-to-do/",
+          "query": "free things to do in Pittsburgh",
+          "baseline": {
+            "checked_at": "2026-12-27",
+            "footer_location": "Zelienople, Pennsylvania",
+            "measurement": "Chrome Google Web, pws=0 requested. Count the visible linked web headings in order. Check for any Wire URL and the exact target separately. Keep organic heading counts separate from maps and headlines. Report the footer location and customization disclosure.",
+            "explicit_non_personalized_label": true,
+            "wire_article_on_first_page": false,
+            "wire_web_result_position": null,
+            "leading_relevant_sites": [
+              "www.visitpittsburgh.com",
+              "www.tripadvisor.com",
+              "www.reddit.com",
+              "www.eventbrite.com",
+              "www.phipps.conservatory.org"
+            ],
+            "linked_web_headings_checked": 8,
+            "other_wire_url_seen": false
+          },
+          "next_check": "2027-01-03",
+          "capture": "Recheck this broad query in Google pws=0, identify the strongest linked Wire URL and exact target. Record changes in device, location, personalization and local publisher results. Separate the citywide sample from article-specific terms and compare against GSC Web reporting."
+        }
+      ]
+    }
+  },
+  "search_console_performance": {
+    "property": "https://www.thepittsburghwire.com/",
+    "property_filter": "Google Search Console Search results. Chrome Web text, all devices and countries, Nov 29 to Dec 26, 2026 inclusive. UI abbreviations retained.",
+    "start": "2026-11-29",
+    "end": "2026-12-26",
+    "entire_site": {
+      "clicks_display": "2.75K",
+      "impressions_display": "499K",
+      "ctr": "0.6%",
+      "average_position": 10.1
+    },
+    "news_filter": {
+      "url_contains": "/news/",
+      "clicks_display": "2.23K",
+      "impressions_display": "186K",
+      "ctr": "1.2%",
+      "average_position": 8.7,
+      "pages_in_report": 677
+    },
+    "highest_impressions": [
+      "opal-grand-buffet-waterfront-homestead-pittsburgh",
+      "sokoya-east-liberty-japanese-izakaya-dinner",
+      "lawrenceville-cookie-tour-pittsburgh-december-2026",
+      "pittsburgh-market-square-holiday-market-december-2026",
+      "badamos-dormont-sandwich-shop-italian-market",
+      "gulf-tower-hotel-bardo-pittsburgh-luxury-conversion",
+      "pittsburgh-airport-pickup-free-wait-lot-guide",
+      "pittsburgh-locksmiths-shop-mobile-service-three-options",
+      "pittsburgh-christmas-new-years-holiday-services-2026-2027",
+      "cafe-raymond-brentwood-brownsville-road-october-2026"
+    ],
+    "pages_by_impressions": [
+      {
+        "url": "https://www.thepittsburghwire.com/news/opal-grand-buffet-waterfront-homestead-pittsburgh",
+        "clicks": 205,
+        "impressions": 29241,
+        "ctr_percent": 0.7,
+        "average_position": 8.7
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/news/sokoya-east-liberty-japanese-izakaya-dinner",
+        "clicks": 102,
+        "impressions": 8963,
+        "ctr_percent": 1.1,
+        "average_position": 8.3
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/news/lawrenceville-cookie-tour-pittsburgh-december-2026",
+        "clicks": 271,
+        "impressions": 7266,
+        "ctr_percent": 3.7,
+        "average_position": 5.2
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/news/pittsburgh-market-square-holiday-market-december-2026",
+        "clicks": 117,
+        "impressions": 5165,
+        "ctr_percent": 2.3,
+        "average_position": 6.4
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/news/badamos-dormont-sandwich-shop-italian-market",
+        "clicks": 20,
+        "impressions": 3688,
+        "ctr_percent": 0.5,
+        "average_position": 8.6
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/news/gulf-tower-hotel-bardo-pittsburgh-luxury-conversion",
+        "clicks": 13,
+        "impressions": 3649,
+        "ctr_percent": 0.4,
+        "average_position": 8.3
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/news/pittsburgh-airport-pickup-free-wait-lot-guide",
+        "clicks": 124,
+        "impressions": 3522,
+        "ctr_percent": 3.5,
+        "average_position": 6.7
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/news/pittsburgh-locksmiths-shop-mobile-service-three-options",
+        "clicks": 0,
+        "impressions": 3498,
+        "ctr_percent": 0,
+        "average_position": 8.4
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/news/pittsburgh-christmas-new-years-holiday-services-2026-2027",
+        "clicks": 23,
+        "impressions": 3320,
+        "ctr_percent": 0.7,
+        "average_position": 7.0
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/news/cafe-raymond-brentwood-brownsville-road-october-2026",
+        "clicks": 49,
+        "impressions": 3052,
+        "ctr_percent": 1.6,
+        "average_position": 5.5
+      }
+    ],
+    "page_query_evidence": [
+      {
+        "url": "https://www.thepittsburghwire.com/news/opal-grand-buffet-waterfront-homestead-pittsburgh",
+        "query": "opal grand buffet menu",
+        "clicks": 70,
+        "impressions": 3429,
+        "ctr_percent": 2,
+        "average_position": 7.5
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/news/opal-grand-buffet-waterfront-homestead-pittsburgh",
+        "query": "opal grand buffet",
+        "clicks": 18,
+        "impressions": 8970,
+        "ctr_percent": 0.2,
+        "average_position": 9.6
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/news/opal-grand-buffet-waterfront-homestead-pittsburgh",
+        "query": "opal grand buffet price",
+        "clicks": 18,
+        "impressions": 375,
+        "ctr_percent": 4.8,
+        "average_position": 3.6
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/news/opal-grand-buffet-waterfront-homestead-pittsburgh",
+        "query": "opal grand buffet menu with prices",
+        "clicks": 8,
+        "impressions": 404,
+        "ctr_percent": 2,
+        "average_position": 5.6
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/news/pittsburgh-locksmiths-shop-mobile-service-three-options",
+        "query": "best locksmith in pittsburgh",
+        "clicks": 0,
+        "impressions": 3386,
+        "ctr_percent": 0,
+        "average_position": 8.4
+      }
+    ],
+    "interpretation": "These pages were reviewed December 27. This is the earlier exposure window, not an outcome of those edits. Page filters can change aggregation. Do not add query rows to the totals. Repeat January 26 using December 28 through January 24."
+  },
+  "summary": {
+    "linked_headings": 63,
+    "observed_exact": 1,
+    "top_three": 0,
+    "query_count": 8,
+    "market_leadership_verified": false
+  }
+}

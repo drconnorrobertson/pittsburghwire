@@ -236,7 +236,8 @@ def main():
                     latest_follow_ups[entry["slug"], observation["query"]] = observation
     for benchmark, measurement in benchmarks:
         section = benchmark.get("section", "news")
-        print(f"\n{benchmark['next_check']} /{section}/{benchmark['slug']}")
+        target = benchmark.get("canonical_url") or f"/{section}/{benchmark['slug']}"
+        print(f"\n{benchmark['next_check']} {target}")
         print(f"Google query: {benchmark['query']}")
         key = (benchmark["slug"], benchmark["query"])
         baseline = latest_baselines.get(key) or benchmark.get("baseline")
