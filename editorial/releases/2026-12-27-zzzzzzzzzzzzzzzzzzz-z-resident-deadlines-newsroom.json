@@ -1,0 +1,550 @@
+{
+  "date": "2026-12-27",
+  "status": "published_verified",
+  "production_commit": "8c9425de33387ab8a3aad73c2244330df7f40684",
+  "quality_check": "December 27 updates with original dates preserved. Confirmed paragraphs on deployed pages in Chrome, source and reader review on all five. Reconciled January store history canonical with final production URL. No changes to original reporting dates.",
+  "entries": [
+    {
+      "section": "news",
+      "slug": "pittsburgh-pgh2050-comprehensive-plan-public-comment",
+      "url": "https://www.thepittsburghwire.com/news/pittsburgh-pgh2050-comprehensive-plan-public-comment",
+      "status": "update_verified",
+      "production_commit": "8c9425de33387ab8a3aad73c2244330df7f40684",
+      "content_review": "Read the revised policy file on the commission’s December 15 page. Replaced the superseded calendar and January 12 assumption with the January 4 to March 7 window and undated implementation session. Checked land, housing and paper examples against slides 2, 3, 15 and 16.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/pittsburgh-pgh2050-comprehensive-plan-public-comment",
+        "verified_at": "2026-12-28T00:38:03.003971+00:00",
+        "http": 200,
+        "words": 2247,
+        "body_sha256": "2e6e42b92aa90d2662925a325f5d99cf4b5102134fe5689922d10c2c7369b2dd",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-27"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_paragraph_words_chrome": 2247,
+        "horizontal_overflow_px": 0,
+        "missing_fragments": 0,
+        "news_sitemap_occurrences": 0,
+        "main_sitemap_occurrences": 1,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission."
+      },
+      "follow_up_check_from": "2027-01-04",
+      "follow_up": "Check EngagePGH for released draft and active input tools, offline review, office hours and implementation agenda. Recheck March 7 closure.",
+      "follow_up_sources": [
+        "https://www.pittsburghpa.gov/files/assets/city/v/1/dcp/documents/planning-commission/pc-december-15-2026/pgh2050-pc-briefing-presentation-_-section-3-_updated-2026-12-15.pdf#page=3",
+        "https://engage.pittsburghpa.gov/citywide-comprehensive-plan",
+        "https://www.pittsburghpa.gov/Business-Development/City-Planning/City-Planning-Meeting-Calendar/PC-Agendas/Planning-Commission-December-15-2026",
+        "https://www.pittsburghpa.gov/files/assets/city/v/1/dcp/documents/planning-commission/pc-december-15-2026/pgh2050-pc-briefing-presentation-_-section-3-_updated-2026-12-15.pdf#page=15",
+        "https://www.pittsburghpa.gov/files/assets/city/v/1/dcp/documents/planning-commission/pc-december-15-2026/pgh2050-pc-briefing-presentation-_-section-3-_updated-2026-12-15.pdf#page=16",
+        "https://www.pittsburghpa.gov/files/assets/city/v/1/dcp/documents/planning-commission/pc-december-1-2026/pgh2050-pc-briefing-presentation-_-section-2-_-2026-12-01.pdf#page=15",
+        "https://pgh2050.com/shareyourvoice",
+        "https://sasakistrategies.typeform.com/to/UXk638wo",
+        "https://www.pittsburghpa.gov/files/assets/city/v/1/dcp/documents/planning-commission/pc-december-15-2026/pgh2050-pc-briefing-presentation-_-section-3-_updated-2026-12-15.pdf#page=2",
+        "https://www.pittsburghpa.gov/Business-Development/City-Planning/City-Planning-Meeting-Calendar",
+        "https://www.pittsburghpa.gov/files/assets/city/v/1/dcp/documents/planning-commission/pc-december-1-2026/pgh2050-pc-briefing-presentation-_-section-2-_-2026-12-01.pdf#page=17",
+        "https://pgh2050.com/about",
+        "https://www.pittsburghpa.gov/files/assets/city/v/1/dcp/documents/planning-commission/pc-december-1-2026/pgh2050-pc-briefing-presentation-_-section-2-_-2026-12-01.pdf#page=43"
+      ],
+      "source_check": {
+        "date": "2026-12-27",
+        "summary": "Read the revised policy file on the commission’s December 15 page. Replaced the superseded calendar and January 12 assumption with the January 4 to March 7 window and undated implementation session. Checked land, housing and paper examples against slides 2, 3, 15 and 16."
+      },
+      "search_console": {
+        "previous_observation": {
+          "status": "inspection pending",
+          "next_check": "2026-12-03",
+          "public_query": "Pittsburgh PGH2050 comprehensive plan public comment December 2026",
+          "measurement": "Record exact-URL Web clicks and impressions in direct Search Console and the Wire’s placement, if visible, and local competing domains for the saved Google query. Record browser location and personalization settings and repeat in equal windows."
+        },
+        "status": "indexed",
+        "inspection_result": "URL is on Google. Page is indexed.",
+        "checked_at": "2026-12-27",
+        "source": "Google Search Console URL Inspection in Chrome, www URL-prefix property. Exact inspected URL verified before reading page indexing.",
+        "next_check": "2027-01-10"
+      }
+    },
+    {
+      "section": "news",
+      "slug": "pittsburgh-eco-agriculture-food-grants-december-2026",
+      "url": "https://www.thepittsburghwire.com/news/pittsburgh-eco-agriculture-food-grants-december-2026",
+      "status": "update_verified",
+      "production_commit": "8c9425de33387ab8a3aad73c2244330df7f40684",
+      "content_review": "Compared sponsor RFP and both applicant records including revised PEALI eligibility wording, project amounts, sponsor use, draft deadline and invitation dates. Confirmed separate community garden assistance and training through Grow Pittsburgh.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/pittsburgh-eco-agriculture-food-grants-december-2026",
+        "verified_at": "2026-12-28T00:38:03.011692+00:00",
+        "http": 200,
+        "words": 2911,
+        "body_sha256": "3b8bdac4b5085b2c360152eb369257c279e5b2ade7e2bfef35355aac0607db9c",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-27"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_paragraph_words_chrome": 2911,
+        "horizontal_overflow_px": 0,
+        "missing_fragments": 0,
+        "news_sitemap_occurrences": 0,
+        "main_sitemap_occurrences": 1,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission."
+      },
+      "follow_up_check_from": "2027-01-12",
+      "follow_up": "Verify the full application cutoff and current FAQ. Check invitations January 18, the January 26 garden information session, funding process in February, March 1 course and April payment timing.",
+      "follow_up_sources": [
+        "https://www.peali.org/request-for-proposals",
+        "https://drive.google.com/file/d/1bBhWPSDCEvy7xZiPSEh1DzduRHcNQsos/view?usp=sharing",
+        "https://www.grantinterface.com/Home/Logon?urlkey=thesampsonfoundation",
+        "https://www.peali.org/sankofa-village",
+        "https://www.peali.org/farmer-girl-eb",
+        "https://www.alleghenycounty.us/Services/Health-Department/Food-Safety/Restaurants-Retail-Shared-Kitchen-Users-and-Manufacturers/Shared-Kitchens",
+        "https://www.peali.org/mwanakuche-farm",
+        "https://www.growpittsburgh.org/community-gardens/new-garden-support/",
+        "https://www.pittsburghpa.gov/Business-Development/City-Planning/City-Planning-Programs/City-Farms-Garden-Program",
+        "https://www.growpittsburgh.org/grower-education-training/growing-growers/"
+      ],
+      "source_check": {
+        "date": "2026-12-27",
+        "summary": "Compared sponsor RFP and both applicant records including revised PEALI eligibility wording, project amounts, sponsor use, draft deadline and invitation dates. Confirmed separate community garden assistance and training through Grow Pittsburgh."
+      },
+      "search_console": {
+        "previous_observation": {
+          "status": "Unknown to Google in indexed report; live test eligible",
+          "last_checked": "2026-11-29",
+          "source": "Direct Chrome Google Search Console URL Inspection",
+          "indexing_request": "Daily quota exceeded",
+          "next_check": "2026-11-30"
+        },
+        "status": "indexed",
+        "inspection_result": "URL is on Google. Page is indexed.",
+        "checked_at": "2026-12-27",
+        "source": "Google Search Console URL Inspection in Chrome, www URL-prefix property. Exact inspected URL verified before reading page indexing.",
+        "next_check": "2027-01-10"
+      }
+    },
+    {
+      "section": "news",
+      "slug": "riverview-park-improvements-watsons-cabin-survey",
+      "url": "https://www.thepittsburghwire.com/news/riverview-park-improvements-watsons-cabin-survey",
+      "status": "update_verified",
+      "production_commit": "8c9425de33387ab8a3aad73c2244330df7f40684",
+      "content_review": "Checked December slide materials and public survey logistics against the city project. Distinguished alternative layouts and current features, survey registration, park shelter costs and proposed phases. Recheck January 16 to retire participation prompt.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/riverview-park-improvements-watsons-cabin-survey",
+        "verified_at": "2026-12-28T00:38:03.018398+00:00",
+        "http": 200,
+        "words": 2649,
+        "body_sha256": "b0b7e12e8e023594b816b856520e8879df79a453e3e4f677172227cacd3158f1",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-27"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_paragraph_words_chrome": 2649,
+        "horizontal_overflow_px": 0,
+        "missing_fragments": 0,
+        "news_sitemap_occurrences": 0,
+        "main_sitemap_occurrences": 1,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission."
+      },
+      "follow_up_check_from": "2027-01-14",
+      "follow_up": "Check project deadline, online participation, accessible diagrams and meeting summary. Shift to results after January 15, check for preferred design in spring.",
+      "follow_up_sources": [
+        "https://engage.pittsburghpa.gov/watsons-cabin",
+        "https://engage.pittsburghpa.gov/download_file/26786/2486",
+        "https://engage.pittsburghpa.gov/watsons-cabin/pittsburgh-parks-conservancy-working-community-stakeholders-redesign-watsons-cabin-and-locust-grove-shelter-site-what-are-your-p",
+        "https://engage.pittsburghpa.gov/download_file/26786/2486#page=18",
+        "https://engage.pittsburghpa.gov/download_file/26786/2486#page=19",
+        "https://engage.pittsburghpa.gov/download_file/26786/2486#page=11",
+        "https://engage.pittsburghpa.gov/download_file/26786/2486#page=12",
+        "https://www.pittsburghpa.gov/files/assets/city/v/1/dcp/documents/historic-nominations/11101_riverview_park_nr.pdf",
+        "https://engage.pittsburghpa.gov/download_file/26786/2486#page=24",
+        "https://engage.pittsburghpa.gov/download_file/26786/2486#page=16",
+        "https://engage.pittsburghpa.gov/download_file/26786/2486#page=17",
+        "https://pittsburgh.recdesk.com/Community/Facility/Detail?facilityId=308",
+        "https://www.pittsburghpa.gov/files/assets/city/v/2/parks/documents/updated-amenities-in-facilities-shelters-spreadsheet-12.10.24.pdf#page=1",
+        "https://ecode360.com/45446886",
+        "https://www.pittsburghpa.gov/News-articles/Homepage/Mayor-O%E2%80%99Connor-Announces-Reprogramming-of-Old-RAD-Funding-and-New-2027-Investment",
+        "https://engage.pittsburghpa.gov/download_file/26786/2486#page=8",
+        "https://www.pittsburghpa.gov/Resident-Services/311"
+      ],
+      "source_check": {
+        "date": "2026-12-27",
+        "summary": "Checked December slide materials and public survey logistics against the city project. Distinguished alternative layouts and current features, survey registration, park shelter costs and proposed phases. Recheck January 16 to retire participation prompt."
+      }
+    },
+    {
+      "section": "news",
+      "slug": "isalys-strip-district-pittsburgh-summer-2026",
+      "url": "https://www.thepittsburghwire.com/news/isalys-strip-district-pittsburgh-summer-2026",
+      "status": "update_verified",
+      "production_commit": "8c9425de33387ab8a3aad73c2244330df7f40684",
+      "content_review": "Corrected summer placeholder with December 15 operating status, confirmed phone and separate closing hours, and read all three primary menu PDFs. Calculated sandwich comparisons and family visit costs independently.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/isalys-strip-district-pittsburgh-summer-2026",
+        "verified_at": "2026-12-28T00:38:03.024152+00:00",
+        "http": 200,
+        "words": 2142,
+        "body_sha256": "56fb711ae101216e39a1bdc4c5415ecedfe5088475fc81b7b97426f3c3589394",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-27"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_paragraph_words_chrome": 2142,
+        "horizontal_overflow_px": 0,
+        "missing_fragments": 0,
+        "news_sitemap_occurrences": 0,
+        "main_sitemap_occurrences": 1,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission."
+      },
+      "follow_up_check_from": "2026-12-31",
+      "follow_up": "Check holiday exceptions on the restaurant’s visitor page. Compare deli hours separately with ice cream service and recheck menu PDFs.",
+      "follow_up_sources": [
+        "https://isalysrestaurant.com/visit-us/",
+        "https://isalysrestaurant.com/isalys-menu/",
+        "https://www.cbsnews.com/pittsburgh/news/isalys-strip-district-grand-opening/",
+        "https://www.pittsburghmagazine.com/isalys-opens-in-the-strip-district/",
+        "https://isalysrestaurant.com/wp-content/uploads/2026/12/isalys-menu-breakfast-lunch.pdf",
+        "https://isalysrestaurant.com/wp-content/uploads/2026/12/Isalys_Store_KidsMenu_14x8-121426.pdf",
+        "https://isalys.com/history/",
+        "https://isalysrestaurant.com/wp-content/uploads/2026/12/isalys-menu-ice-cream.pdf",
+        "https://isalys.com/find-store/",
+        "https://isalysrestaurant.com/",
+        "https://www.rideprt.org/schedule-finder",
+        "https://www.wpxi.com/news/local/isalys-opens-doors-strip-district-location/UD7V6ZTUGZHEXCUJFG3KWKXBZI/"
+      ],
+      "source_check": {
+        "date": "2026-12-27",
+        "summary": "Corrected summer placeholder with December 15 operating status, confirmed phone and separate closing hours, and read all three primary menu PDFs. Calculated sandwich comparisons and family visit costs independently."
+      },
+      "search_console": {
+        "performance_baseline": {
+          "start": "2026-11-09",
+          "end": "2026-12-06",
+          "clicks": 59,
+          "impressions": 2343,
+          "ctr_percent": 2.5,
+          "average_position": 6.8,
+          "next_check": "2027-01-11",
+          "comparison_instruction": "Use the exact page filter and Web search type after 28 complete days of the revision verified live."
+        }
+      }
+    },
+    {
+      "section": "news",
+      "slug": "isalys-strip-district-reopening-pittsburgh",
+      "url": "https://www.thepittsburghwire.com/news/isalys-strip-district-reopening-pittsburgh",
+      "status": "update_verified",
+      "production_commit": "8c9425de33387ab8a3aad73c2244330df7f40684",
+      "content_review": "Replaced dated announcement with Pittsburgh food history distinct from the service guide. Checked four names, scoop origin attribution, first-person memories, ownership timeline and opened store against direct records. Removed obsolete premises claims and supplied working navigation.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/isalys-strip-district-reopening-pittsburgh",
+        "verified_at": "2026-12-28T00:38:03.029132+00:00",
+        "http": 200,
+        "words": 2026,
+        "body_sha256": "6f6fb32990be9e601f1180873b29a6c43f0f0194984fc14b2b70f499a2ff56db",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-27"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_paragraph_words_chrome": 2026,
+        "horizontal_overflow_px": 0,
+        "missing_fragments": 0,
+        "news_sitemap_occurrences": 0,
+        "main_sitemap_occurrences": 1,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission."
+      },
+      "follow_up_check_from": "2027-02-01",
+      "follow_up": "Check for additional photographs or corrections to Homewood and Dormont accounts, plus public library and museum history resources.",
+      "follow_up_sources": [
+        "https://isalys.com/history/",
+        "https://www.cbsnews.com/pittsburgh/news/isalys-strip-district-grand-opening/",
+        "https://isalysrestaurant.com/wp-content/uploads/2026/12/isalys-menu-ice-cream.pdf",
+        "https://www.heinzhistorycenter.org/blog/the-supermarket-revolution-in-pittsburgh/",
+        "https://isalysrestaurant.com/wp-content/uploads/2026/12/isalys-menu-breakfast-lunch.pdf",
+        "https://isalys.com/deli-products/",
+        "https://isalys.com/recipes/",
+        "https://shop.heinzhistorycenter.org/products/isalys-chipped-ham-klondikes-and-other-tales-from-behind-the-counter",
+        "https://isalysrestaurant.com/"
+      ],
+      "source_check": {
+        "date": "2026-12-27",
+        "summary": "Replaced dated announcement with Pittsburgh food history distinct from the service guide. Checked four names, scoop origin attribution, first-person memories, ownership timeline and opened store against direct records. Removed obsolete premises claims and supplied working navigation."
+      }
+    }
+  ],
+  "preflight": {
+    "repeatable_search_benchmarks": {
+      "measurement": "Exact queries in Chrome with pws=0, visible Web headings, IP location and URL versus leading sources. Observe rank independently from submissions. Use direct GSC for clicks and impressions.",
+      "entries": [
+        {
+          "section": "news",
+          "slug": "pittsburgh-pgh2050-comprehensive-plan-public-comment",
+          "query": "Pittsburgh PGH2050 public comment dates",
+          "baseline": {
+            "checked_at": "2026-12-27",
+            "footer_location": "Zelienople, Pennsylvania",
+            "source": "Chrome Google Web pws=0, results not personalized. Position among visible linked web headings. Measured immediately before updating and publishing.",
+            "wire_article_on_first_page": true,
+            "wire_web_result_position": 1,
+            "leading_relevant_sites": [
+              "pittsburghpa.gov",
+              "wpxi.com",
+              "pgh2050.com",
+              "zonewire.co"
+            ],
+            "linked_web_headings_checked": 9
+          },
+          "next_check": "2027-01-03",
+          "capture": "Check unchanged query and exact article on Google Web in Chrome, record footer, normal result position, competing outlets and GSC URL metrics separately."
+        },
+        {
+          "section": "news",
+          "slug": "pittsburgh-eco-agriculture-food-grants-december-2026",
+          "query": "Pittsburgh PEALI food grants 2027",
+          "baseline": {
+            "checked_at": "2026-12-27",
+            "footer_location": "Zelienople, Pennsylvania",
+            "source": "Chrome Google Web pws=0, results not personalized. Position among visible linked web headings. Measured immediately before updating and publishing.",
+            "wire_article_on_first_page": true,
+            "wire_web_result_position": 1,
+            "leading_relevant_sites": [
+              "peali.org",
+              "engage.pittsburghpa.gov",
+              "pittsburghfoodpolicy.org",
+              "justharvest.org"
+            ],
+            "linked_web_headings_checked": 9
+          },
+          "next_check": "2027-01-03",
+          "capture": "Check unchanged query and exact article on Google Web in Chrome, record footer, normal result position, competing outlets and GSC URL metrics separately."
+        },
+        {
+          "section": "news",
+          "slug": "riverview-park-improvements-watsons-cabin-survey",
+          "query": "Riverview Park Watson’s Cabin survey",
+          "baseline": {
+            "checked_at": "2026-12-27",
+            "footer_location": "Zelienople, Pennsylvania",
+            "source": "Chrome Google Web pws=0, results not personalized. Position among visible linked web headings. Measured immediately before updating and publishing.",
+            "wire_article_on_first_page": true,
+            "wire_web_result_position": 4,
+            "leading_relevant_sites": [
+              "engage.pittsburghpa.gov",
+              "pittsburghparks.org",
+              "facebook.com",
+              "thenorthsidechronicle.com"
+            ],
+            "linked_web_headings_checked": 9
+          },
+          "next_check": "2027-01-03",
+          "capture": "Check unchanged query and exact article on Google Web in Chrome, record footer, normal result position, competing outlets and GSC URL metrics separately."
+        },
+        {
+          "section": "news",
+          "slug": "isalys-strip-district-pittsburgh-summer-2026",
+          "query": "Isaly’s Strip District hours",
+          "baseline": {
+            "checked_at": "2026-12-27",
+            "footer_location": "Zelienople, Pennsylvania",
+            "source": "Chrome Google Web pws=0, results not personalized. Position among visible linked web headings. Measured immediately before updating and publishing.",
+            "wire_article_on_first_page": false,
+            "wire_web_result_position": null,
+            "leading_relevant_sites": [
+              "isalysrestaurant.com",
+              "mapquest.com",
+              "facebook.com",
+              "yelp.com",
+              "order.toasttab.com"
+            ],
+            "linked_web_headings_checked": 8
+          },
+          "next_check": "2027-01-03",
+          "capture": "Check unchanged query and exact article on Google Web in Chrome, record footer, normal result position, competing outlets and GSC URL metrics separately."
+        },
+        {
+          "section": "news",
+          "slug": "isalys-strip-district-reopening-pittsburgh",
+          "query": "Isaly’s Pittsburgh history",
+          "baseline": {
+            "checked_at": "2026-12-27",
+            "footer_location": "Zelienople, Pennsylvania",
+            "source": "Chrome Google Web pws=0, results not personalized. Position among visible linked web headings. Measured immediately before updating and publishing.",
+            "wire_article_on_first_page": false,
+            "wire_web_result_position": null,
+            "leading_relevant_sites": [
+              "isalys.com",
+              "pittsburghmagazine.com",
+              "en.wikipedia.org",
+              "thepointofpittsburgh.com"
+            ],
+            "linked_web_headings_checked": 7
+          },
+          "next_check": "2027-01-03",
+          "capture": "Check unchanged query and exact article on Google Web in Chrome, record footer, normal result position, competing outlets and GSC URL metrics separately."
+        }
+      ]
+    }
+  },
+  "search_submission_receipts": {
+    "date": "2026-12-27",
+    "indexnow": {
+      "http_status": 200,
+      "canonical_urls": [
+        "https://www.thepittsburghwire.com/news/pittsburgh-pgh2050-comprehensive-plan-public-comment",
+        "https://www.thepittsburghwire.com/news/pittsburgh-eco-agriculture-food-grants-december-2026",
+        "https://www.thepittsburghwire.com/news/riverview-park-improvements-watsons-cabin-survey",
+        "https://www.thepittsburghwire.com/news/isalys-strip-district-pittsburgh-summer-2026",
+        "https://www.thepittsburghwire.com/news/isalys-strip-district-reopening-pittsburgh"
+      ],
+      "receipts": [
+        {
+          "urls": [
+            "https://www.thepittsburghwire.com/news/pittsburgh-pgh2050-comprehensive-plan-public-comment",
+            "https://www.thepittsburghwire.com/news/pittsburgh-eco-agriculture-food-grants-december-2026",
+            "https://www.thepittsburghwire.com/news/riverview-park-improvements-watsons-cabin-survey",
+            "https://www.thepittsburghwire.com/news/isalys-strip-district-pittsburgh-summer-2026",
+            "https://www.thepittsburghwire.com/news/isalys-strip-district-reopening-pittsburgh"
+          ],
+          "submitted": "2026-12-28T00:38:03.684475+00:00",
+          "key_checked": true,
+          "http": 200,
+          "response": ""
+        }
+      ]
+    },
+    "brave": {
+      "directly_accepted_urls": [
+        "https://www.thepittsburghwire.com/news/pittsburgh-pgh2050-comprehensive-plan-public-comment",
+        "https://www.thepittsburghwire.com/news/pittsburgh-eco-agriculture-food-grants-december-2026",
+        "https://www.thepittsburghwire.com/news/riverview-park-improvements-watsons-cabin-survey",
+        "https://www.thepittsburghwire.com/news/isalys-strip-district-pittsburgh-summer-2026",
+        "https://www.thepittsburghwire.com/news/isalys-strip-district-reopening-pittsburgh"
+      ],
+      "confirmation": "Success. Thank you for your submission."
+    },
+    "follow_up_batches": [
+      {
+        "date": "2026-12-27",
+        "urls": [
+          "https://www.thepittsburghwire.com/news/pittsburgh-pgh2050-comprehensive-plan-public-comment",
+          "https://www.thepittsburghwire.com/news/pittsburgh-eco-agriculture-food-grants-december-2026",
+          "https://www.thepittsburghwire.com/news/riverview-park-improvements-watsons-cabin-survey",
+          "https://www.thepittsburghwire.com/news/isalys-strip-district-pittsburgh-summer-2026",
+          "https://www.thepittsburghwire.com/news/isalys-strip-district-reopening-pittsburgh"
+        ],
+        "indexnow_http_status": 200,
+        "brave_direct_confirmed": true
+      }
+    ]
+  },
+  "direct_brave_remaining": 0,
+  "related_commits": [
+    "8c9425de33387ab8a3aad73c2244330df7f40684"
+  ],
+  "updated_navigation": {
+    "verification": [
+      {
+        "url": "https://www.thepittsburghwire.com/",
+        "status": 200,
+        "canonical": "https://www.thepittsburghwire.com/",
+        "verified": "2026-12-28T00:38:02.689967+00:00",
+        "linked": [
+          "https://www.thepittsburghwire.com/news/riverview-park-improvements-watsons-cabin-survey"
+        ],
+        "links_match": true
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/news/",
+        "status": 200,
+        "canonical": "https://www.thepittsburghwire.com/news/",
+        "verified": "2026-12-28T00:38:02.807055+00:00",
+        "linked": [
+          "https://www.thepittsburghwire.com/news/pittsburgh-pgh2050-comprehensive-plan-public-comment",
+          "https://www.thepittsburghwire.com/news/pittsburgh-eco-agriculture-food-grants-december-2026",
+          "https://www.thepittsburghwire.com/news/riverview-park-improvements-watsons-cabin-survey",
+          "https://www.thepittsburghwire.com/news/isalys-strip-district-pittsburgh-summer-2026",
+          "https://www.thepittsburghwire.com/news/isalys-strip-district-reopening-pittsburgh"
+        ],
+        "links_match": true
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/news/development/",
+        "status": 200,
+        "canonical": "https://www.thepittsburghwire.com/news/development/",
+        "verified": "2026-12-28T00:38:02.721617+00:00",
+        "linked": [
+          "https://www.thepittsburghwire.com/news/pittsburgh-pgh2050-comprehensive-plan-public-comment",
+          "https://www.thepittsburghwire.com/news/pittsburgh-eco-agriculture-food-grants-december-2026"
+        ],
+        "links_match": true
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/news/neighborhoods/",
+        "status": 200,
+        "canonical": "https://www.thepittsburghwire.com/news/neighborhoods/",
+        "verified": "2026-12-28T00:38:02.809215+00:00",
+        "linked": [
+          "https://www.thepittsburghwire.com/news/riverview-park-improvements-watsons-cabin-survey"
+        ],
+        "links_match": true
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/news/business/",
+        "status": 200,
+        "canonical": "https://www.thepittsburghwire.com/news/business/",
+        "verified": "2026-12-28T00:38:02.696098+00:00",
+        "linked": [
+          "https://www.thepittsburghwire.com/news/isalys-strip-district-pittsburgh-summer-2026",
+          "https://www.thepittsburghwire.com/news/isalys-strip-district-reopening-pittsburgh"
+        ],
+        "links_match": true
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/news/parks/",
+        "status": 200,
+        "canonical": "https://www.thepittsburghwire.com/news/parks/",
+        "verified": "2026-12-28T00:38:02.889094+00:00",
+        "linked": [
+          "https://www.thepittsburghwire.com/news/riverview-park-improvements-watsons-cabin-survey"
+        ],
+        "links_match": true
+      }
+    ],
+    "indexnow_http": 200,
+    "brave_direct_confirmed": true,
+    "submitted": "2026-12-28T00:38:03.793584+00:00",
+    "receipt": {
+      "urls": [
+        "https://www.thepittsburghwire.com/",
+        "https://www.thepittsburghwire.com/news/",
+        "https://www.thepittsburghwire.com/news/development/",
+        "https://www.thepittsburghwire.com/news/neighborhoods/",
+        "https://www.thepittsburghwire.com/news/business/",
+        "https://www.thepittsburghwire.com/news/parks/"
+      ],
+      "submitted": "2026-12-28T00:38:03.793584+00:00",
+      "key_checked": true,
+      "http": 200,
+      "response": ""
+    },
+    "scope": "Homepage, main news archive and four section archives, checked separately against the resulting production build for exact link titles and submitted directly to Brave and IndexNow."
+  }
+}
