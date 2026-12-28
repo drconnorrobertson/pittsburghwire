@@ -1,0 +1,181 @@
+{
+  "date": "2026-12-27",
+  "status": "published_verified",
+  "production_commit": "af332b68fe5a169b8f3d3f7e020f591384b54b52",
+  "quality_check": "Original Sunday article, 2288 visible paragraph words in production Chrome. Checked primary dates and amounts, seven artwork links, 93-route data context and two January opportunities. Linked live on both news indexes and present in both sitemaps. First publication on Dec 27. Search visibility recorded separately.",
+  "entries": [
+    {
+      "section": "news",
+      "slug": "pittsburgh-good-news-neighborhoods-december-2026",
+      "url": "https://www.thepittsburghwire.com/news/pittsburgh-good-news-neighborhoods-december-2026",
+      "status": "published_verified",
+      "production_commit": "af332b68fe5a169b8f3d3f7e020f591384b54b52",
+      "content_review": "Positive neighborhood roundup. Confirmed delivery versus party days, original and expanded prize counts, project awards versus work ahead, PRT calendar math and timing observations, water and CMU opportunities. Checked all three contributing reporters’ sections and links.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/pittsburgh-good-news-neighborhoods-december-2026",
+        "verified_at": "2026-12-28T00:23:05.970552+00:00",
+        "http": 200,
+        "words": 2288,
+        "body_sha256": "04be1906ee91fe7d6848400fb112501fecbe15ddd24d279449059e7eedb14e18",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-27"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_paragraph_words_chrome": 2288,
+        "horizontal_overflow_px": 0,
+        "missing_fragments": 0,
+        "news_sitemap_occurrences": 1,
+        "main_sitemap_occurrences": 1,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission."
+      },
+      "follow_up_check_from": "2027-01-04",
+      "follow_up": "Check Shadyside registration, TRAC needs, student application dates and newly confirmed youth host events. Keep December outcomes dated.",
+      "follow_up_sources": [
+        "https://www.bwschools.net/post-details-dbpp/~board/district-news-details/post/baldwin-whitehall-student-delivers-nearly-1000-toys-to-the-agency-that-brought-his-family-together",
+        "https://www.mlb.com/pirates/news/after-coordinating-giant-gifting-event-this-young-pirates-fan-wants-more",
+        "https://tracpgh.com/donate/",
+        "https://tracpgh.com/contact/",
+        "https://www.pittsburghpa.gov/City-Government/The-Mayor/Pittsburgh-America-250-City-Art-Poster-Project",
+        "https://www.pittsburghpa.gov/News-articles/Homepage/City-of-Pittsburgh-Announces-Winners-of-America-250-City-Art-Poster-Project",
+        "https://content.govdelivery.com/attachments/PAPITT/2026/12/11/file_attachments/3893565/Pittsburgh_A250Poster%20-%20Global%20Wordsmiths.pdf",
+        "https://content.govdelivery.com/bulletins/gd/PAPITT-4360f70?wgt_ref=PAPITT_WIDGET_4",
+        "https://content.govdelivery.com/attachments/PAPITT/2026/12/11/file_attachments/3893570/South%20Side%20Community%20Council.png",
+        "https://content.govdelivery.com/attachments/PAPITT/2026/12/11/file_attachments/3893569/Western%20PA%20School%20for%20Blind%20Children.jpg",
+        "https://content.govdelivery.com/attachments/PAPITT/2026/12/11/file_attachments/3893558/Mikal%20Burns%20Terney%20%281%29.jpg",
+        "https://content.govdelivery.com/attachments/PAPITT/2026/12/11/file_attachments/3893571/Screenshot%202026-10-06%20at%2015.28.55%20-%20Darnell%20Chambers.png",
+        "https://content.govdelivery.com/attachments/PAPITT/2026/12/11/file_attachments/3893584/2.png",
+        "https://content.govdelivery.com/attachments/PAPITT/2026/12/11/file_attachments/3893577/6.png",
+        "https://www.pittsburghpa.gov/News-articles/Homepage/City-of-Pittsburgh-Selects-10-Local-Youth-Led-Climate-Projects-to-Receive-Bloomberg-Philanthropies%E2%80%99-Youth-Climate-Action-Fund-Microgrants",
+        "https://rideprt.org/newsroom/news-releases/october-2026-ridership--pittsburgh-regional-transit/",
+        "https://data.wprdc.org/dataset/port-authority-monthly-average-on-time-performance-by-route",
+        "https://www.pgh2o.com/news-events/news/newsletter/2026-12-15-ceo-briefing-building-stronger-water-system-our-community",
+        "https://www.pgh2o.com/news-events/events-meetings/2027-01-05-neighborhood-lead-service-line-replacement-projects",
+        "https://cylab.cmu.edu/news/2026/12/23-cyber-autonomy-initiative-snyk-partnership.html",
+        "https://cylab.cmu.edu/news/2026/12/17-cyber-autonomy-initiative-sentinelone-partnership.html",
+        "https://cylab.cmu.edu/research/cyber-autonomy-initiative/index.html",
+        "https://snyk.io/news/snyk-acquires-developer-first-dast-provider-probely/",
+        "https://cylab.cmu.edu/partners/cylab-venture-network.html",
+        "https://cylab.cmu.edu/news/2026/06/09-cylab-venture-network-aws-startups.html",
+        "https://www.cylab.cmu.edu/about/visiting.html",
+        "https://www.cmu.edu/scs/s3d/reuse/spur/index.html"
+      ],
+      "source_check": {
+        "date": "2026-12-27",
+        "summary": "Positive neighborhood roundup. Confirmed delivery versus party days, original and expanded prize counts, project awards versus work ahead, PRT calendar math and timing observations, water and CMU opportunities. Checked all three contributing reporters’ sections and links."
+      }
+    }
+  ],
+  "preflight": {
+    "repeatable_search_benchmarks": {
+      "measurement": "Exact queries in Chrome with pws=0, visible Web headings, IP location and URL versus leading sources. Observe rank independently from submissions. Use direct GSC for clicks and impressions.",
+      "entries": [
+        {
+          "section": "news",
+          "slug": "pittsburgh-good-news-neighborhoods-december-2026",
+          "query": "Pittsburgh good news December 2026",
+          "baseline": {
+            "checked_at": "2026-12-27",
+            "footer_location": "Zelienople, Pennsylvania",
+            "source": "Chrome Google Web pws=0, results not personalized. Position among visible linked web headings. Release-day result may reflect an earlier version.",
+            "wire_article_on_first_page": false,
+            "wire_web_result_position": null,
+            "leading_relevant_sites": [
+              "facebook.com",
+              "youtube.com",
+              "pittsburghprogress.com",
+              "dailymotion.com",
+              "instagram.com",
+              "cbsnews.com",
+              "pittsburgh.citycast.fm"
+            ],
+            "linked_web_headings_checked": 9
+          },
+          "next_check": "2027-01-03",
+          "capture": "Check unchanged query and exact article on Google Web in Chrome, record footer, normal result position, competing outlets and GSC URL metrics separately."
+        }
+      ]
+    }
+  },
+  "search_submission_receipts": {
+    "date": "2026-12-27",
+    "indexnow": {
+      "http_status": 200,
+      "canonical_urls": [
+        "https://www.thepittsburghwire.com/news/pittsburgh-good-news-neighborhoods-december-2026"
+      ],
+      "receipts": [
+        {
+          "urls": [
+            "https://www.thepittsburghwire.com/news/pittsburgh-good-news-neighborhoods-december-2026"
+          ],
+          "submitted": "2026-12-28T00:23:06.671737+00:00",
+          "key_checked": true,
+          "http": 200,
+          "response": ""
+        }
+      ]
+    },
+    "brave": {
+      "directly_accepted_urls": [
+        "https://www.thepittsburghwire.com/news/pittsburgh-good-news-neighborhoods-december-2026"
+      ],
+      "confirmation": "Success. Thank you for your submission."
+    },
+    "follow_up_batches": [
+      {
+        "date": "2026-12-27",
+        "urls": [
+          "https://www.thepittsburghwire.com/news/pittsburgh-good-news-neighborhoods-december-2026"
+        ],
+        "indexnow_http_status": 200,
+        "brave_direct_confirmed": true
+      }
+    ]
+  },
+  "direct_brave_remaining": 0,
+  "related_commits": [
+    "af332b68fe5a169b8f3d3f7e020f591384b54b52"
+  ],
+  "updated_navigation": {
+    "verification": [
+      {
+        "url": "https://www.thepittsburghwire.com/news/",
+        "status": 200,
+        "canonical": "https://www.thepittsburghwire.com/news/",
+        "verified": "2026-12-28T00:23:05.819409+00:00",
+        "linked": [
+          "https://www.thepittsburghwire.com/news/pittsburgh-good-news-neighborhoods-december-2026"
+        ],
+        "links_match": true
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/news/neighborhoods/",
+        "status": 200,
+        "canonical": "https://www.thepittsburghwire.com/news/neighborhoods/",
+        "verified": "2026-12-28T00:23:05.823465+00:00",
+        "linked": [
+          "https://www.thepittsburghwire.com/news/pittsburgh-good-news-neighborhoods-december-2026"
+        ],
+        "links_match": true
+      }
+    ],
+    "indexnow_http": 200,
+    "brave_direct_confirmed": true,
+    "submitted": "2026-12-28T00:23:06.687395+00:00",
+    "receipt": {
+      "urls": [
+        "https://www.thepittsburghwire.com/news/",
+        "https://www.thepittsburghwire.com/news/neighborhoods/"
+      ],
+      "submitted": "2026-12-28T00:23:06.687395+00:00",
+      "key_checked": true,
+      "http": 200,
+      "response": ""
+    },
+    "scope": "Both changed news indexes, checked separately against the resulting production build for exact link titles and submitted directly to Brave and IndexNow."
+  }
+}
