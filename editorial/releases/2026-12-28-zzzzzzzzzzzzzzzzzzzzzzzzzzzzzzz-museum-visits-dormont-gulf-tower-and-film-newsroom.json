@@ -1,0 +1,565 @@
+{
+  "date": "2026-12-28",
+  "status": "published_verified",
+  "production_commit": "2ffd188a3e789bef7b850a755ece09a6f1261580",
+  "quality_check": "Production body, sitemap, canonical and mobile Chrome paragraph checks. Each article exceeded 2000 words after excluding the first three paragraphs.",
+  "entries": [
+    {
+      "section": "news",
+      "slug": "old-allegheny-county-jail-museum-pittsburgh-visits-january-2027",
+      "url": "https://www.thepittsburghwire.com/news/old-allegheny-county-jail-museum-pittsburgh-visits-january-2027",
+      "status": "published_verified",
+      "production_commit": "2ffd188a3e789bef7b850a755ece09a6f1261580",
+      "content_review": "Checked the PHLF calendar and separate dated notices against the Fifth Judicial District holiday calendar and court entrance map. Counted eight 90-minute windows through May. Compared 440 Ross Street visitor address with the federal survey's historic address. Read both national records and kept the different Osterling enlargement dates attributed. Checked Oakland weekday legs, both direction stop codes and the PPS return date.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/old-allegheny-county-jail-museum-pittsburgh-visits-january-2027",
+        "verified_at": "2026-12-28T21:23:57.403997+00:00",
+        "http": 200,
+        "words": 3432,
+        "body_sha256": "0ec7b0ba579a56ec3f013c98135db95dab15c84f7d99da154aaed7a37cad2e1b",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-28"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_after_three_lead_paragraphs": 3272,
+        "rendered_html_paragraph_count_with_jumps": 3469,
+        "visible_paragraph_words_chrome": 3432,
+        "count_note": "Counted visible main paragraphs. Excluded headings, related links and surrounding layout.",
+        "horizontal_overflow_px": 0,
+        "broken_fragment_targets": 0,
+        "main_sitemap_occurrences": 1,
+        "news_sitemap_occurrences": 1,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission.",
+        "brave_at": "2026-12-28T21:24:03.347Z",
+        "date_modified": "2026-12-28"
+      },
+      "follow_up_check_from": "2027-01-03",
+      "follow_up": "Verify Jan 3 for Monday docent hours, court closure and PRT detours, repeat Jan 4 before 11:30 and retire first public day after 1. Link Feb 1 as next date only after verifying the host. Check Jan 31. Feb 15 court closure. Mar 1, Mar 15, Apr 5, Apr 19, May 3 and May 17 are listed. Replace routes on a schedule change.",
+      "follow_up_sources": [
+        "https://phlf.org/events/",
+        "https://phlf.org/event/visit-the-old-allegheny-county-jail-museum/2027-01-04/",
+        "https://phlf.org/event/visit-the-old-allegheny-county-jail-museum/2027-02-01/",
+        "https://phlf.org/event/visit-the-old-allegheny-county-jail-museum/2027-03-01/",
+        "https://phlf.org/event/visit-the-old-allegheny-county-jail-museum/2027-03-15/",
+        "https://apps.alleghenycourts.us/general-information/CourtHolidayCalendar.aspx",
+        "https://phlf.org/series/visit-the-old-allegheny-county-jail-museum/",
+        "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa0000/pa0034/data/pa0034data.pdf",
+        "https://www.alleghenycourts.us/general-information/court-facility-map/",
+        "https://tile.loc.gov/storage-services/master/pnp/habshaer/pa/pa0000/pa0034/supp/pa0034supp.pdf",
+        "https://www.rideprt.org/developerresources/",
+        "https://www.rideprt.org/globalassets/active-schedules/61b.pdf",
+        "https://www.rideprt.org/globalassets/active-schedules/61a.pdf",
+        "https://www.rideprt.org/globalassets/active-schedules/61c.pdf",
+        "https://www.rideprt.org/globalassets/active-schedules/71b.pdf",
+        "https://www.rideprt.org/service-alerts-and-updates/",
+        "https://resources.finalsite.net/images/v1784221690/pghschoolsorg/rgkcjoroklzdfk98ojeq/PPS-2026-27-Calendar-11x17.pdf"
+      ],
+      "related_links": [
+        "/news/let-freedom-sing-pittsburgh-mlk-day-kelly-strayhorn-january-2027",
+        "/news/rivers-of-steel-museum-archives-fellowship-pittsburgh-december-2026",
+        "/news/pittsburgh-walking-tours-guided-food-self-guided"
+      ],
+      "source_check": {
+        "date": "2026-12-28",
+        "summary": "Checked the PHLF calendar and separate dated notices against the Fifth Judicial District holiday calendar and court entrance map. Counted eight 90-minute windows through May. Compared 440 Ross Street visitor address with the federal survey's historic address. Read both national records and kept the different Osterling enlargement dates attributed. Checked Oakland weekday legs, both direction stop codes and the PPS return date."
+      },
+      "original_publication_date": "2026-12-28",
+      "search_console": {
+        "status": "Pending direct inspection",
+        "next_check": "2026-12-31"
+      }
+    },
+    {
+      "section": "news",
+      "slug": "badamos-dormont-sandwich-shop-italian-market",
+      "url": "https://www.thepittsburghwire.com/news/badamos-dormont-sandwich-shop-italian-market",
+      "status": "updated_verified",
+      "production_commit": "2ffd188a3e789bef7b850a755ece09a6f1261580",
+      "content_review": "Preserved the opening correction and original address. Read operator menu and All Hours on Toast in public browser. Verified pickup closing time versus holiday uncertainty and made price comparisons for both Italian choices, the Heartbeat and separate grocery packs. Checked pizza and grocery doors, pickup rules, holiday service and card cost.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/badamos-dormont-sandwich-shop-italian-market",
+        "verified_at": "2026-12-28T21:23:57.413425+00:00",
+        "http": 200,
+        "words": 3459,
+        "body_sha256": "f7b2aaa0c16aa9fb61255d2c63aae702e379a8eea3f2c6c0a1ee59a1316e49b0",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-28"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_after_three_lead_paragraphs": 3334,
+        "rendered_html_paragraph_count_with_jumps": 3491,
+        "visible_paragraph_words_chrome": 3459,
+        "count_note": "Counted visible main paragraphs. Excluded headings, related links and surrounding layout.",
+        "horizontal_overflow_px": 0,
+        "broken_fragment_targets": 0,
+        "main_sitemap_occurrences": 1,
+        "news_sitemap_occurrences": 0,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission.",
+        "brave_at": "2026-12-28T21:24:05.990Z",
+        "date_modified": "2026-12-28"
+      },
+      "follow_up_check_from": "2026-12-31",
+      "follow_up": "Dec 31 and Jan 1 verify holiday exceptions directly. Retire Jan 1 transit directions after the holiday. Check Jan 6-10 menu availability and daily ordering, especially Heartbeat. Keep correction.",
+      "follow_up_sources": [
+        "https://toast.app/r/badamos-bodega-1511-potomac-ave/order?diningOption=pickup",
+        "https://order.toasttab.com/online/badamos-bodega-1511-potomac-ave",
+        "https://toast.app/r/badamos-bodega-1511-potomac-ave/order",
+        "https://order.toasttab.com/online/badamos-pizza-dormont",
+        "https://www.badamospizza.com/",
+        "https://toast.app/r/badamos-bodega-1511-potomac-ave/order?diningOption=delivery",
+        "https://boro.dormont.pa.us/public-transportation/",
+        "https://www.rideprt.org/service-alerts-and-updates/holiday-schedules/",
+        "https://www.rideprt.org/globalassets/active-schedules/rail/2026-holiday-schedule/red_silver-holiday-eff-10.18.26-thxxmasnyd.pdf",
+        "https://www.rideprt.org/fares-and-payment/readyfare-card/"
+      ],
+      "related_links": [
+        "/news/tambellini-co-brookline-italian-sandwich-shop-pittsburgh/",
+        "/municipalities/dormont-borough/"
+      ],
+      "source_check": {
+        "date": "2026-12-28",
+        "summary": "Preserved the opening correction and original address. Read operator menu and All Hours on Toast in public browser. Verified pickup closing time versus holiday uncertainty and made price comparisons for both Italian choices, the Heartbeat and separate grocery packs. Checked pizza and grocery doors, pickup rules, holiday service and card cost."
+      },
+      "original_publication_date": "2026-08-24",
+      "follow_up_completed_on": "2026-12-28",
+      "previous_version": "Existing editorial page. Persistent URL and actual reporting update date.",
+      "search_console": {
+        "status": "Pending direct inspection",
+        "next_check": "2026-12-31"
+      }
+    },
+    {
+      "section": "news",
+      "slug": "gulf-tower-hotel-bardo-pittsburgh-luxury-conversion",
+      "url": "https://www.thepittsburghwire.com/news/gulf-tower-hotel-bardo-pittsburgh-luxury-conversion",
+      "status": "updated_verified",
+      "production_commit": "2ffd188a3e789bef7b850a755ece09a6f1261580",
+      "content_review": "Compared 707 Grant project milestones across URA packets, November apartment counts, developer project listing, lodging pages and city license data including elevator, fire, mechanical and electrical work. Identified separate uses, reported target date rather than reservations, preserved earlier correction path, gave an alternative visitor plan and checked weather beacon.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/gulf-tower-hotel-bardo-pittsburgh-luxury-conversion",
+        "verified_at": "2026-12-28T21:23:57.421812+00:00",
+        "http": 200,
+        "words": 3491,
+        "body_sha256": "34baf06d3788972d94a5ec3e374449dd16c5e7747fb207a2335b7fe306d9bc2a",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-28"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_after_three_lead_paragraphs": 3329,
+        "rendered_html_paragraph_count_with_jumps": 3520,
+        "visible_paragraph_words_chrome": 3491,
+        "count_note": "Counted visible main paragraphs. Excluded headings, related links and surrounding layout.",
+        "horizontal_overflow_px": 0,
+        "broken_fragment_targets": 0,
+        "main_sitemap_occurrences": 1,
+        "news_sitemap_occurrences": 0,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission.",
+        "brave_at": "2026-12-28T21:24:07.453Z",
+        "date_modified": "2026-12-28"
+      },
+      "follow_up_check_from": "2027-01-07",
+      "follow_up": "Jan 7 review new permit file, operator target, partnership construction records and sidewalk scope. Check monthly before dates move and when a local booking link, tenants or construction milestones appear. Keep the April correction and May URL separate.",
+      "follow_up_sources": [
+        "https://data.wprdc.org/api/3/action/datastore_search?resource_id=f4d1177a-f597-4c32-8cbf-7885f56253f6&q=707%20GRANT&limit=100",
+        "https://rrpittsburgh.com/properties/gulf-tower/",
+        "https://www.pa.gov/governor/newsroom/2026-press-releases/shapiro-admin-breaks-ground-on-housing-projects-as-part-of-pitts",
+        "https://dced.pa.gov/newsroom/shapiro-administration-helps-celebrate-major-housing-renovation-project-as-part-of-revitalization-efforts-in-downtown-pittsburgh/",
+        "https://downtownpittsburgh.com/wp-content/uploads/2026/08/Q3-2026-State-of-Downtown-Pittsburgh.pdf#page=31",
+        "https://downtownpittsburgh.com/wp-content/uploads/2026/11/Q4-2026-State-of-Downtown-Residential.pdf#page=17",
+        "https://leftlanedevelopment.com/project/hotel-bardo-pittsburgh/",
+        "https://www.pa.gov/content/dam/copapwp-pagov/en/governor/documents/Downtown%20Pittsburgh%20Revitalization%20Package%20Fact%20Sheet%202025.pdf",
+        "https://leftlanedevelopment.com/",
+        "https://www.ura.org/media/W1siZiIsIjIwMjUvMDYvMTAvcGJ6NTUxZmF4X01BWV8yMDI1X1VSQV9SRUdVTEFSX0JPQVJEX01FRVRJTkdfTUlOVVRFU19GSU5BTC5wZGYiXV0/MAY%202025%20URA%20REGULAR%20BOARD%20MEETING%20MINUTES%20-FINAL.pdf#page=2",
+        "https://www.ura.org/media/W1siZiIsIjIwMjUvMTAvMDcvNnQyNGluOWw0cV9TRVBURU1CRVJfMjAyNV9VUkFfUkVHVUxBUl9CT0FSRF9NRUVUSU5HX01JTlVURVNfRklOQUwucGRmIl1d/SEPTEMBER%202025%20URA%20REGULAR%20BOARD%20MEETING%20MINUTES%20-%20FINAL.pdf#page=35",
+        "https://www.ura.org/media/W1siZiIsIjIwMjYvMDMvMTIvNDhmaXdvZ2MwM19GRUJSVUFSWV8yMDI2X1VSQV9SRUdVTEFSX0JPQVJEX01FRVRJTkdfTUlOVVRFUy5wZGYiXV0/FEBRUARY%202026%20URA%20REGULAR%20BOARD%20MEETING%20MINUTES.pdf#page=10",
+        "https://www.pa.gov/governor/newsroom/2026-press-releases/gov-shapiro-invests--134-million-in-100-projects-across-southwes",
+        "https://www.staybardo.com/",
+        "https://rrpittsburgh.com/conference-centers/",
+        "https://rrpittsburgh.com/management-contacts/",
+        "https://www.druryhotels.com/locations/pittsburgh-pa/drury-plaza-hotel-pittsburgh-downtown",
+        "https://www.druryhotels.com/content/historic-renovations-pittsburgh",
+        "https://www.monaco-pittsburgh.com/",
+        "https://www.monaco-pittsburgh.com/downtown-pittsburgh/map-directions/",
+        "https://phlf.org/wp-content/uploads/2018/02/Grant-Street-Walk-Tour-2018.pdf",
+        "https://www.pittsburghparking.com/Facilities/Grant-Street-Transportation-Center",
+        "https://www.visitpittsburgh.com/things-to-do/arts-culture/architecture/pittsburgh-skyline/",
+        "https://rrpittsburgh.com/wp-content/uploads/2018/08/Weather-Beacon.pdf",
+        "https://data.wprdc.org/dataset/pli-permits/resource/f4d1177a-f597-4c32-8cbf-7885f56253f6",
+        "https://www.pittsburghpa.gov/Business-Development/Permits-Licenses-and-Inspections/Permitting/Building-Development-Application",
+        "https://www.pittsburghpa.gov/Business-Development/Permits-Licenses-and-Inspections/OneStopPGH-Permit-Center",
+        "https://www.pittsburghpa.gov/Business-Development/Permits-Licenses-and-Inspections/References-Resources-and-Forms/Online-Occupancy-Search",
+        "https://downtownpittsburgh.com/research/"
+      ],
+      "related_links": [
+        "/news/gulf-tower-hotel-bardo-pittsburgh-2026",
+        "/news/421-seventh-avenue-downtown-pittsburgh-affordable-apartments-2027",
+        "/neighborhoods/downtown/"
+      ],
+      "source_check": {
+        "date": "2026-12-28",
+        "summary": "Compared 707 Grant project milestones across URA packets, November apartment counts, developer project listing, lodging pages and city license data including elevator, fire, mechanical and electrical work. Identified separate uses, reported target date rather than reservations, preserved earlier correction path, gave an alternative visitor plan and checked weather beacon."
+      },
+      "original_publication_date": "2026-05-22",
+      "follow_up_completed_on": "2026-12-28",
+      "previous_version": "Existing editorial page. Persistent URL and actual reporting update date.",
+      "search_console": {
+        "status": "Pending direct inspection",
+        "next_check": "2026-12-31"
+      }
+    },
+    {
+      "section": "news",
+      "slug": "pittsburgh-film-developing-labs-scans-negative-pickup",
+      "url": "https://www.thepittsburghwire.com/news/pittsburgh-film-developing-labs-scans-negative-pickup",
+      "status": "updated_verified",
+      "production_commit": "2ffd188a3e789bef7b850a755ece09a6f1261580",
+      "content_review": "Compared Bodega's posted fees and order page including their discrepancy. Checked ESP order document and estimates at Premier separately from store, club and postal rates. Compared a disposable camera with selected prints versus full set with negatives. Kept holiday completion as estimates.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/pittsburgh-film-developing-labs-scans-negative-pickup",
+        "verified_at": "2026-12-28T21:23:57.428871+00:00",
+        "http": 200,
+        "words": 3879,
+        "body_sha256": "e4caeb50854d29da2243a7485fd9cdf8b2a69c4f95f7db300810d60675d28d35",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-28"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_after_three_lead_paragraphs": 3712,
+        "rendered_html_paragraph_count_with_jumps": 3905,
+        "visible_paragraph_words_chrome": 3879,
+        "count_note": "Counted visible main paragraphs. Excluded headings, related links and surrounding layout.",
+        "horizontal_overflow_px": 0,
+        "broken_fragment_targets": 0,
+        "main_sitemap_occurrences": 1,
+        "news_sitemap_occurrences": 0,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission.",
+        "brave_at": "2026-12-28T21:24:08.934Z",
+        "date_modified": "2026-12-28"
+      },
+      "follow_up_check_from": "2027-01-02",
+      "follow_up": "Check holiday reopening, processing days and pickup windows. Jan 4-8 recheck fees against the operator calculator and current order form. Retire elapsed dates, keep scan and negative return details. No pickup promised.",
+      "follow_up_sources": [
+        "https://www.bodegafilmlab.com/price-list",
+        "https://www.bodegafilmlab.com/product/35mm-c-41-color-processing/334",
+        "https://www.bodegafilmlab.com/shop/printing-services/56ZSSFCTDE73UOGUWHMNTDTS",
+        "https://www.bodegafilmlab.com/faq-and-info-1",
+        "https://www.bodegafilmlab.com/",
+        "https://www.bodegafilmlab.com/shop/process-film/ROTNVOGGZ6OJJIH473C5UT6T",
+        "https://www.easternstandardphoto.com/film-lab",
+        "https://www.easternstandardphoto.com/s/2024-Develop-and-Scan-dhd8.pdf",
+        "https://www.easternstandardphoto.com/",
+        "https://www.easternstandardphoto.com/contact",
+        "https://www.sellcameras.net/film-processing",
+        "https://www.sellcameras.net/product-page/35mm-film-developing",
+        "https://www.developmint.shop/site/shop/film-processing",
+        "https://www.developmint.shop/site/product/c/film-processing?product=71470-c41-color-film",
+        "https://www.developmint.shop/site/product/c/film-processing?product=78935-the-works-c41-color-film-only",
+        "https://www.developmint.shop/site/product/c/film-processing?product=90452-color-film-special",
+        "https://www.developmint.shop/site/contact-us",
+        "https://www.opm.gov/policy-data-oversight/pay-leave/federal-holidays/",
+        "https://www.pghprintship.com/fine-art-reproductions",
+        "https://www.pghprintship.com/resources-faq-templates"
+      ],
+      "related_links": [
+        "/neighborhoods/bloomfield/",
+        "/news/pittsburgh-custom-picture-framing-three-options"
+      ],
+      "source_check": {
+        "date": "2026-12-28",
+        "summary": "Compared Bodega's posted fees and order page including their discrepancy. Checked ESP order document and estimates at Premier separately from store, club and postal rates. Compared a disposable camera with selected prints versus full set with negatives. Kept holiday completion as estimates."
+      },
+      "original_publication_date": "2026-10-13",
+      "follow_up_completed_on": "2026-12-28",
+      "previous_version": "Existing editorial page. Persistent URL and actual reporting update date.",
+      "search_console": {
+        "status": "Pending direct inspection",
+        "next_check": "2026-12-31"
+      }
+    }
+  ],
+  "search_submission_receipts": {
+    "date": "2026-12-28",
+    "indexnow": {
+      "http_status": 200,
+      "canonical_urls": [
+        "https://www.thepittsburghwire.com/news/old-allegheny-county-jail-museum-pittsburgh-visits-january-2027",
+        "https://www.thepittsburghwire.com/news/badamos-dormont-sandwich-shop-italian-market",
+        "https://www.thepittsburghwire.com/news/gulf-tower-hotel-bardo-pittsburgh-luxury-conversion",
+        "https://www.thepittsburghwire.com/news/pittsburgh-film-developing-labs-scans-negative-pickup"
+      ],
+      "receipts": [
+        {
+          "urls": [
+            "https://www.thepittsburghwire.com/news/old-allegheny-county-jail-museum-pittsburgh-visits-january-2027",
+            "https://www.thepittsburghwire.com/news/badamos-dormont-sandwich-shop-italian-market",
+            "https://www.thepittsburghwire.com/news/gulf-tower-hotel-bardo-pittsburgh-luxury-conversion",
+            "https://www.thepittsburghwire.com/news/pittsburgh-film-developing-labs-scans-negative-pickup"
+          ],
+          "submitted": "2026-12-28T21:23:58.043883+00:00",
+          "key_checked": true,
+          "http": 200,
+          "response": ""
+        }
+      ]
+    },
+    "brave": {
+      "directly_accepted_urls": [
+        "https://www.thepittsburghwire.com/news/old-allegheny-county-jail-museum-pittsburgh-visits-january-2027",
+        "https://www.thepittsburghwire.com/news/badamos-dormont-sandwich-shop-italian-market",
+        "https://www.thepittsburghwire.com/news/gulf-tower-hotel-bardo-pittsburgh-luxury-conversion",
+        "https://www.thepittsburghwire.com/news/pittsburgh-film-developing-labs-scans-negative-pickup"
+      ],
+      "confirmation": "Success. Thank you for your submission.",
+      "confirmations": [
+        {
+          "url": "https://www.thepittsburghwire.com/news/old-allegheny-county-jail-museum-pittsburgh-visits-january-2027",
+          "confirmed_at": "2026-12-28T21:24:03.347Z",
+          "confirmation": "Success. Thank you for your submission."
+        },
+        {
+          "url": "https://www.thepittsburghwire.com/news/badamos-dormont-sandwich-shop-italian-market",
+          "confirmed_at": "2026-12-28T21:24:05.990Z",
+          "confirmation": "Success. Thank you for your submission."
+        },
+        {
+          "url": "https://www.thepittsburghwire.com/news/gulf-tower-hotel-bardo-pittsburgh-luxury-conversion",
+          "confirmed_at": "2026-12-28T21:24:07.453Z",
+          "confirmation": "Success. Thank you for your submission."
+        },
+        {
+          "url": "https://www.thepittsburghwire.com/news/pittsburgh-film-developing-labs-scans-negative-pickup",
+          "confirmed_at": "2026-12-28T21:24:08.934Z",
+          "confirmation": "Success. Thank you for your submission."
+        }
+      ]
+    },
+    "follow_up_batches": [
+      {
+        "date": "2026-12-28",
+        "urls": [
+          "https://www.thepittsburghwire.com/",
+          "https://www.thepittsburghwire.com/news/",
+          "https://www.thepittsburghwire.com/news/arts-culture/",
+          "https://www.thepittsburghwire.com/news/business/",
+          "https://www.thepittsburghwire.com/news/real-estate/"
+        ],
+        "indexnow_http_status": 200,
+        "brave_direct_confirmed": true,
+        "receipts": [
+          {
+            "url": "https://www.thepittsburghwire.com/",
+            "confirmed_at": "2026-12-28T21:24:10.405Z",
+            "confirmation": "Success. Thank you for your submission."
+          },
+          {
+            "url": "https://www.thepittsburghwire.com/news/",
+            "confirmed_at": "2026-12-28T21:24:11.885Z",
+            "confirmation": "Success. Thank you for your submission."
+          },
+          {
+            "url": "https://www.thepittsburghwire.com/news/arts-culture/",
+            "confirmed_at": "2026-12-28T21:24:13.368Z",
+            "confirmation": "Success. Thank you for your submission."
+          },
+          {
+            "url": "https://www.thepittsburghwire.com/news/business/",
+            "confirmed_at": "2026-12-28T21:24:14.831Z",
+            "confirmation": "Success. Thank you for your submission."
+          },
+          {
+            "url": "https://www.thepittsburghwire.com/news/real-estate/",
+            "confirmed_at": "2026-12-28T21:24:16.266Z",
+            "confirmation": "Success. Thank you for your submission."
+          }
+        ]
+      }
+    ]
+  },
+  "direct_brave_remaining": 0,
+  "updated_navigation": {
+    "verification": [
+      {
+        "url": "https://www.thepittsburghwire.com/",
+        "status": 200,
+        "canonical": "https://www.thepittsburghwire.com/",
+        "verified": "2026-12-28T21:23:57.099112+00:00",
+        "linked": [
+          "https://www.thepittsburghwire.com/news/business/",
+          "https://www.thepittsburghwire.com/news/real-estate/",
+          "https://www.thepittsburghwire.com/news/development/",
+          "https://www.thepittsburghwire.com/news/people/",
+          "https://www.thepittsburghwire.com/news/union-project-pittsburgh-pottery-sale-application-january-2027",
+          "https://www.thepittsburghwire.com/news/rivers-of-steel-museum-archives-fellowship-pittsburgh-december-2026",
+          "https://www.thepittsburghwire.com/news/pittsburgh-zoo-kamin-gift-orangutans-2026",
+          "https://www.thepittsburghwire.com/news/pittsburgh-per-scholas-free-tech-training-january-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-opera-partenope-capa-tickets-january-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-marathon-free-kickoff-training-run-walk-january-9-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-first-time-homebuyer-down-payment-assistance",
+          "https://www.thepittsburghwire.com/news/station-square-pittsburgh-redevelopment-tif-plan-december-2026",
+          "https://www.thepittsburghwire.com/news/mellon-square-smithfield-street-restaurant-grant-pittsburgh",
+          "https://www.thepittsburghwire.com/news/westmoreland-museum-mlk-day-open-house-january-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-glass-center-scholarships-january-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-foundation-fall-grants-food-access-arts-december-2026",
+          "https://www.thepittsburghwire.com/news/pittsburgh-ellies-pet-pantry-stuff-a-doghouse-january-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-clo-academy-summer-camps-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-chess-club-january-open-house-beginner-classes-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-center-for-creative-reuse-january-donations-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-botanic-garden-january-family-programs-2027",
+          "https://www.thepittsburghwire.com/news/phipps-native-plant-conference-pittsburgh-2027",
+          "https://www.thepittsburghwire.com/news/old-allegheny-county-jail-museum-pittsburgh-visits-january-2027",
+          "https://www.thepittsburghwire.com/news/north-park-south-park-ice-skating-holiday-hours-prices-2026-2027",
+          "https://www.thepittsburghwire.com/news/national-aviary-internship-open-house-pittsburgh-january-2027",
+          "https://www.thepittsburghwire.com/news/millvale-free-guitar-classes-etna-ukulele-january-2027",
+          "https://www.thepittsburghwire.com/news/literacy-pittsburgh-tutor-training-beechview-shaler-oakland-2027",
+          "https://www.thepittsburghwire.com/news/let-freedom-sing-pittsburgh-mlk-day-kelly-strayhorn-january-2027",
+          "https://www.thepittsburghwire.com/news/grow-pittsburgh-garden-primer-phipps-homegrown-winter-2027",
+          "https://www.thepittsburghwire.com/news/community-kitchen-pittsburgh-hazelwood-cooking-essentials-winter-2027",
+          "https://www.thepittsburghwire.com/news/carnegie-museum-free-science-seminars-pittsburgh-2027",
+          "https://www.thepittsburghwire.com/news/assemble-six-inch-art-show-garfield-pittsburgh-2027",
+          "https://www.thepittsburghwire.com/news/andy-warhol-museum-teen-dj-academy-pittsburgh-2027",
+          "https://www.thepittsburghwire.com/news/three-rivers-arts-festival-juried-visual-art-exhibition-2027",
+          "https://www.thepittsburghwire.com/news/story-club-pittsburgh-free-story-slam-city-of-asylum-january-2027",
+          "https://www.thepittsburghwire.com/news/silver-eye-sistermoon-siri-kaur-pittsburgh-january-2027",
+          "https://www.thepittsburghwire.com/news/sewickley-public-library-winter-reading-2027",
+          "https://www.thepittsburghwire.com/news/schenley-ice-rink-mascot-skate-family-prices-pittsburgh-2027",
+          "https://www.thepittsburghwire.com/news/positive-news-pittsburgh",
+          "https://www.thepittsburghwire.com/news/pittsburgh-youth-hockey-beginners-winter-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-symphony-library-concerts-2027-hill-district",
+          "https://www.thepittsburghwire.com/news/pittsburgh-stacks-library-music-2026-albums",
+          "https://www.thepittsburghwire.com/news/pittsburgh-restaurant-week-winter-2027-menus-prices-january",
+          "https://www.thepittsburghwire.com/news/pittsburgh-prt-sunday-bus-routes-weekend-schedule",
+          "https://www.thepittsburghwire.com/news/pittsburgh-promise-scholarship-2027-2028-guide",
+          "https://www.thepittsburghwire.com/news/transit/",
+          "https://www.thepittsburghwire.com/news/neighborhoods/",
+          "https://www.thepittsburghwire.com/news/arts-culture/",
+          "https://www.thepittsburghwire.com/news/parks/",
+          "https://www.thepittsburghwire.com/news/resident-resources/"
+        ],
+        "links_match": true
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/news/",
+        "status": 200,
+        "canonical": "https://www.thepittsburghwire.com/news/",
+        "verified": "2026-12-28T21:23:57.210957+00:00",
+        "linked": [
+          "https://www.thepittsburghwire.com/news/old-allegheny-county-jail-museum-pittsburgh-visits-january-2027",
+          "https://www.thepittsburghwire.com/news/badamos-dormont-sandwich-shop-italian-market",
+          "https://www.thepittsburghwire.com/news/gulf-tower-hotel-bardo-pittsburgh-luxury-conversion",
+          "https://www.thepittsburghwire.com/news/pittsburgh-film-developing-labs-scans-negative-pickup"
+        ],
+        "links_match": true
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/news/arts-culture/",
+        "status": 200,
+        "canonical": "https://www.thepittsburghwire.com/news/arts-culture/",
+        "verified": "2026-12-28T21:23:57.156602+00:00",
+        "linked": [
+          "https://www.thepittsburghwire.com/news/old-allegheny-county-jail-museum-pittsburgh-visits-january-2027"
+        ],
+        "links_match": true
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/news/business/",
+        "status": 200,
+        "canonical": "https://www.thepittsburghwire.com/news/business/",
+        "verified": "2026-12-28T21:23:57.159489+00:00",
+        "linked": [
+          "https://www.thepittsburghwire.com/news/old-allegheny-county-jail-museum-pittsburgh-visits-january-2027",
+          "https://www.thepittsburghwire.com/news/badamos-dormont-sandwich-shop-italian-market",
+          "https://www.thepittsburghwire.com/news/pittsburgh-film-developing-labs-scans-negative-pickup"
+        ],
+        "links_match": true
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/news/real-estate/",
+        "status": 200,
+        "canonical": "https://www.thepittsburghwire.com/news/real-estate/",
+        "verified": "2026-12-28T21:23:57.072368+00:00",
+        "linked": [
+          "https://www.thepittsburghwire.com/news/gulf-tower-hotel-bardo-pittsburgh-luxury-conversion"
+        ],
+        "links_match": true
+      }
+    ],
+    "indexnow_http": 200,
+    "brave_direct_confirmed": true,
+    "submitted": "2026-12-28T21:23:58.030757+00:00",
+    "receipt": {
+      "urls": [
+        "https://www.thepittsburghwire.com/",
+        "https://www.thepittsburghwire.com/news/",
+        "https://www.thepittsburghwire.com/news/arts-culture/",
+        "https://www.thepittsburghwire.com/news/business/",
+        "https://www.thepittsburghwire.com/news/real-estate/"
+      ],
+      "submitted": "2026-12-28T21:23:58.030757+00:00",
+      "key_checked": true,
+      "http": 200,
+      "response": ""
+    },
+    "scope": "Directory cards and links verified live."
+  },
+  "preflight": {
+    "repeatable_search_benchmarks": {
+      "measurement": "Chrome Google Web. Record exact story and first Wire host separately. Compare the three highest linked web results by publisher, location and date. Benchmark only when linked results are readable.",
+      "entries": [
+        {
+          "slug": "old-allegheny-county-jail-museum-pittsburgh-visits-january-2027",
+          "section": "news",
+          "query": "Old Allegheny County jail museum January 4 2027 Pittsburgh free 440 Ross Street",
+          "canonical_url": "https://www.thepittsburghwire.com/news/old-allegheny-county-jail-museum-pittsburgh-visits-january-2027",
+          "next_check": "2027-01-04",
+          "capture": "Collect the first public Google Web heading list in Chrome. Retain the Pittsburgh location and local program or event date. No result position claimed at publication."
+        },
+        {
+          "slug": "badamos-dormont-sandwich-shop-italian-market",
+          "section": "news",
+          "query": "Badamos Dormont sandwich menu hours January Potomac pickup",
+          "canonical_url": "https://www.thepittsburghwire.com/news/badamos-dormont-sandwich-shop-italian-market",
+          "next_check": "2027-01-04",
+          "capture": "Collect the first public Google Web heading list in Chrome. Retain the Pittsburgh location and local program or event date. No result position claimed at publication."
+        },
+        {
+          "slug": "gulf-tower-hotel-bardo-pittsburgh-luxury-conversion",
+          "section": "news",
+          "query": "Gulf Tower Pittsburgh Hotel Bardo progress fall 2029 opening 225 apartments",
+          "canonical_url": "https://www.thepittsburghwire.com/news/gulf-tower-hotel-bardo-pittsburgh-luxury-conversion",
+          "next_check": "2027-01-04",
+          "capture": "Collect the first public Google Web heading list in Chrome. Retain the Pittsburgh location and local program or event date. No result position claimed at publication."
+        },
+        {
+          "slug": "pittsburgh-film-developing-labs-scans-negative-pickup",
+          "section": "news",
+          "query": "Pittsburgh develop disposable camera 27 photos scans prints Bloomfield costs",
+          "canonical_url": "https://www.thepittsburghwire.com/news/pittsburgh-film-developing-labs-scans-negative-pickup",
+          "next_check": "2027-01-04",
+          "capture": "Collect the first public Google Web heading list in Chrome. Retain the Pittsburgh location and local program or event date. No result position claimed at publication."
+        }
+      ]
+    }
+  },
+  "newsroom_evidence": {
+    "clock": "December 28, 2026 in Pittsburgh. Checked Jan 4, Feb 1, Mar 1 and 15 foundation listings. January 18 and February 15 are court closures. Accessible entrances from Fifth Judicial District. Offline review of Library of Congress PA-610 data and catalog cards and PPS district calendar.",
+    "transport": "Downloaded PRT and verified bytes identical to Dec 27. Calendar intersection for both regular Mondays included 3 and W. Used 61B (10274020), 61A (4238020 and 9231020), 61C (11570020) and 71B (6276020). Links to route PDFs and alerts. Outbound direction uses Steel Plaza 22888 rather than Ross 22884. Eastbound 61A trips 11318020 and 1537020, 61C 8795020 and 61B 4545020.",
+    "verification": "Public browser read Toast menu and rows 416–422 even though automated Chrome encountered a verification page. Checked county dates and a 1984 survey. Archives retain Aug 24, May 22 and Oct 13. No sales, telephone calls or reservations. No claim of January shop inventory or hotel opening certainty.",
+    "baseline": "Before edits from Nov 29 to Dec 26, Search Console Web logged 3688 impressions and 20 clicks for the grocery guide and 3649 impressions and 13 clicks for the tower report. Compare only after Jan 26 for a full equivalent window. December 28 Google comparison stopped at unusual traffic page. No recrawl or ranking claim."
+  }
+}
