@@ -1,0 +1,815 @@
+{
+  "date": "2026-12-28",
+  "status": "published_verified",
+  "production_commit": "b527777ac6fb9ac7fbe7a28e5cf6f149de46daeb",
+  "quality_check": "4,946 pages, 225,831 local links, 51,496 structured references, 4,378 sitemap addresses and no validation errors. One new story in news sitemap. Compared all five bodies and directory links on production. Chrome count verified separately. No change to earlier publication dates.",
+  "entries": [
+    {
+      "section": "news",
+      "slug": "pittsburgh-opera-partenope-capa-tickets-january-2027",
+      "url": "https://www.thepittsburghwire.com/news/pittsburgh-opera-partenope-capa-tickets-january-2027",
+      "status": "published_verified",
+      "production_commit": "b527777ac6fb9ac7fbe7a28e5cf6f149de46daeb",
+      "content_review": "Compared the listing for all four performances in the official sales portal with the December 7 announcement. Calculated the $56 pair total, checked Friday code, ages, group and student options, January 26 audio description and CAPA entrance. Reviewed timed introductions and a post-performance discussion against the running time and radio dates.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/pittsburgh-opera-partenope-capa-tickets-january-2027",
+        "verified_at": "2026-12-28T10:37:01.105241+00:00",
+        "http": 200,
+        "words": 2640,
+        "body_sha256": "07756e8bb4959c34dc5a4520f2013825c99c186c510a3f2caca63f44da5ec42b",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-28"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_paragraph_words_chrome": 2640,
+        "count_note": "Counted visible main paragraphs. Excluded headings, related links and surrounding layout.",
+        "horizontal_overflow_px": 0,
+        "broken_fragment_targets": 0,
+        "main_sitemap_occurrences": 1,
+        "news_sitemap_occurrences": 1,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission.",
+        "brave_at": "2026-12-28T10:37:50.004Z",
+        "date_modified": "2026-12-28"
+      },
+      "follow_up_check_from": "2027-01-04",
+      "follow_up": "Verify Friday code and price on each date as ticket inventory changes. Confirm pre-talk and artist event times before January 16 and January 22 and refresh after January 31.",
+      "follow_up_sources": [
+        "https://opera.culturaldistrict.org/production/105799/list_performances",
+        "https://pittsburghopera.org/calendar/",
+        "https://pittsburghopera.org/current-media-releases/pittsburgh-opera-presents-partenope-a-rom-com-300-years-in-the-making/",
+        "https://pittsburghopera.org/directions-and-parking/",
+        "https://pittsburghopera.org/tickets/promotions-and-discounts/",
+        "https://pittsburghopera.org/tickets/group-tickets/",
+        "https://pittsburghopera.org/season/partenope/",
+        "https://pittsburghopera.org/tickets/free-childcare-services/",
+        "https://pittsburghopera.org/tickets/student-tickets/cheapseats/",
+        "https://pittsburghopera.org/tickets/student-tickets/",
+        "https://pittsburghopera.org/events/pre-opera-talk-partenope1/",
+        "https://pittsburghopera.org/events/meet-the-artists-partenope/",
+        "https://www.chathambaroque.org/",
+        "https://pittsburghopera.org/events/wqed-preview-partenope1/",
+        "https://www.wqed.org/fm/",
+        "https://pittsburghopera.org/tickets/accessibility/",
+        "https://www.rideprt.org/Services/plan-your-trip/"
+      ],
+      "related_links": [
+        "/news/pittsburgh-music-lessons-three-programs-compare",
+        "/neighborhoods/allegheny-west/",
+        "/news/pittsburgh-symphony-library-concerts-2027-hill-district"
+      ],
+      "source_check": {
+        "date": "2026-12-28",
+        "summary": "Compared the listing for all four performances in the official sales portal with the December 7 announcement. Calculated the $56 pair total, checked Friday code, ages, group and student options, January 26 audio description and CAPA entrance. Reviewed timed introductions and a post-performance discussion against the running time and radio dates."
+      }
+    },
+    {
+      "section": "neighborhoods",
+      "slug": "arlington-heights",
+      "url": "https://www.thepittsburghwire.com/neighborhoods/arlington-heights/",
+      "status": "updated_verified",
+      "production_commit": "b527777ac6fb9ac7fbe7a28e5cf6f149de46daeb",
+      "content_review": "Checked the two-bedroom waitlist on both HACP pages. Reviewed all eight pages of the public housing form including signatures, examples, site chart and delivery options. Disclosed differing contact addresses and hours. Checked five resident assistance programs, pantry appointment, job training and contact routes.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/neighborhoods/arlington-heights/",
+        "verified_at": "2026-12-28T10:37:01.112415+00:00",
+        "http": 200,
+        "words": 2877,
+        "body_sha256": "d3e181ec30ead62b8da379af395dc9415081109d593a2e624d681ddba1937379",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-28"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_paragraph_words_chrome": 2877,
+        "count_note": "Local guide only, excluding date, jumps, maps, navigation, shared references and footer.",
+        "horizontal_overflow_px": 0,
+        "broken_fragment_targets": 0,
+        "main_sitemap_occurrences": 1,
+        "news_sitemap_occurrences": 0,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission.",
+        "brave_at": "2026-12-28T10:38:00.821Z",
+        "date_modified": "2026-12-28"
+      },
+      "follow_up_check_from": "2026-12-30",
+      "follow_up": "Check public housing and community waiting list, form revision, One Stop office hours and email discrepancy weekly. Keep list status distinct from move-in availability.",
+      "follow_up_sources": [
+        "https://www.hacp.gov/Resident-Living/Housing-Communities",
+        "https://www.pittsburghpa.gov/City-Government/The-City-Council/Districts/Bob-Charland-District-3",
+        "https://www.hacp.gov/Find-Housing/Housing-Options/Public-Housing-Communities/HACP-Managed-Communities/Arlington-Heights",
+        "https://www.hacp.gov/Find-Housing/Apply-for-Housing/Low-Income-Housing-Application",
+        "https://www.hacp.gov/files/assets/hacp/v/1/occupancy/documents/liph-pre-application-effective-3-10-26.pdf",
+        "https://www.hacp.gov/Find-Housing/Apply-for-Housing/Eligibility-Requirements",
+        "https://www.hacp.gov/About-Us/Contact-Us",
+        "https://www.hacp.gov/Supportive-Services/Resident-Employment",
+        "https://www.hacp.gov/Supportive-Services/Digital-Literacy/WOW-CyberBus",
+        "https://www.hacp.gov/Supportive-Services/Resident-Employment/Drivers-Education-Program",
+        "https://www.hacp.gov/Supportive-Services/Resident-Employment/Childcare-Resources",
+        "https://www.hacp.gov/Supportive-Services/Resident-Self-Sufficiency/Resident-Opportunity-and-Self-Sufficiency-Service-Coordinators",
+        "https://www.hacp.gov/Supportive-Services/Resident-Self-Sufficiency/Family-Self-Sufficiency-Program",
+        "https://www.rifpittsburgh.org/storymobile-1",
+        "https://www.brashearassociation.org/food-assistance",
+        "https://www.rideprt.org/Services/plan-your-trip/"
+      ],
+      "related_links": [
+        "/neighborhoods/arlington/",
+        "/news/pittsburgh-free-ged-classes-enrollment-guide",
+        "/news/pittsburgh-foundation-fall-grants-food-access-arts-december-2026"
+      ],
+      "source_check": {
+        "date": "2026-12-28",
+        "summary": "Checked the two-bedroom waitlist on both HACP pages. Reviewed all eight pages of the public housing form including signatures, examples, site chart and delivery options. Disclosed differing contact addresses and hours. Checked five resident assistance programs, pantry appointment, job training and contact routes."
+      },
+      "previous_version": "Existing editorial page. Persistent URL and actual reporting update date."
+    },
+    {
+      "section": "neighborhoods",
+      "slug": "banksville",
+      "url": "https://www.thepittsburghwire.com/neighborhoods/banksville/",
+      "status": "updated_verified",
+      "production_commit": "b527777ac6fb9ac7fbe7a28e5cf6f149de46daeb",
+      "content_review": "Compared two parks, shelter terms, field permits, school and fare deadlines, the combined 36 timetable against the holiday announcement, and the Potomac steps and parcels.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/neighborhoods/banksville/",
+        "verified_at": "2026-12-28T10:37:01.118419+00:00",
+        "http": 200,
+        "words": 2981,
+        "body_sha256": "413d494c13ca116ba6f7eb165ef799dc1847532f443154e89f758e7ff396b953",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-28"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_paragraph_words_chrome": 2981,
+        "count_note": "Local guide only, excluding date, jumps, maps, navigation, shared references and footer.",
+        "horizontal_overflow_px": 0,
+        "broken_fragment_targets": 0,
+        "main_sitemap_occurrences": 1,
+        "news_sitemap_occurrences": 0,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission.",
+        "brave_at": "2026-12-28T10:38:09.745Z",
+        "date_modified": "2026-12-28"
+      },
+      "follow_up_check_from": "2026-12-31",
+      "follow_up": "Refresh December 31 transit payment transition, January 2 bus dates, January 8 magnet deadline and January 11 field permits.",
+      "follow_up_sources": [
+        "https://www.pittsburghpa.gov/files/assets/city/v/4/parks/documents/updated-amenities-in-facilities-shelters-spreadsheet-10.31.25.pdf",
+        "https://www.pittsburghpa.gov/Recreation-Events/CitiParks/Our-Parks",
+        "https://www.pittsburghpa.gov/Recreation-Events/CitiParks/Park-Permits/Reserve-Park-Shelter/Frequently-Asked-Questions",
+        "https://pittsburgh.recdesk.com/Community/Calendar",
+        "https://pittsburgh.recdesk.com/Community/Facility",
+        "https://www.pittsburghpa.gov/Recreation-Events/CitiParks/Park-Permits/Reserve-Park-Shelter",
+        "https://www.pittsburghpa.gov/Recreation-Events/CitiParks/Park-Permits/Reserve-Park-Shelter/Picnic-Shelter-Regulations-Guidelines",
+        "https://pittsburgh.recdesk.com/Community/Facility/Detail?facilityId=365",
+        "https://pittsburgh.recdesk.com/Community/Facility/Detail?facilityId=367",
+        "https://www.pittsburghpa.gov/files/assets/city/v/1/parks/documents/field-court-permitting-policy-fall-2026_revised-10.20.26.pdf",
+        "https://pittsburgh.recdesk.com/Community/Facility/Detail?facilityId=366",
+        "https://pittsburgh.recdesk.com/Community/Facility/Detail?facilityId=552",
+        "https://www.pittsburghpa.gov/Recreation-Events/CitiParks/Park-Permits/Sports-Field-Permit",
+        "https://www.pittsburghpa.gov/Recreation-Events/CitiParks/Tennis/Tennis-Permit-Rules",
+        "https://rideprt.org/newsroom/news-releases/holiday-service-information--pittsburgh-regional-transit/",
+        "https://www.rideprt.org/globalassets/active-schedules/41.pdf",
+        "https://www.rideprt.org/fares-and-payment/readyfare-card/ReadyFare-Request-Form/",
+        "https://www.rideprt.org/fares-and-payment/readyfare-card/",
+        "https://www.rideprt.org/fares-and-payment/readyfare-card/readyfare-faqs/",
+        "https://rideprt.org/fares-and-passes/fare-information/",
+        "https://rideprt.org/contact-us/downtown-service-center/",
+        "https://www.pghschools.org/schools/k-5/banksville",
+        "https://www.pghschools.org/about/enrollment/welcome-wednesdays",
+        "https://www.pghschools.org/about/enrollment/magnet-schools-homepage/magnet-registration",
+        "https://www.pghschools.org/about/enrollment/home",
+        "https://engage.pittsburghpa.gov/city-steps/potomac-avenue-steps"
+      ],
+      "related_links": [
+        "/news/highmark-first-night-pittsburgh-new-years-eve-2027",
+        "/news/pittsburgh-prt-sunday-bus-routes-weekend-schedule",
+        "/news/pittsburgh-public-schools-winter-break-2026-2027",
+        "/news/pittsburgh-public-schools-magnet-lottery-january-8-2027",
+        "/news/1070-banksville-avenue-rezoning-hearing-november-30-2026"
+      ],
+      "source_check": {
+        "date": "2026-12-28",
+        "summary": "Compared two parks, shelter terms, field permits, school and fare deadlines, the combined 36 timetable against the holiday announcement, and the Potomac steps and parcels."
+      },
+      "previous_version": "Existing editorial page. Persistent URL and actual reporting update date."
+    },
+    {
+      "section": "neighborhoods",
+      "slug": "bedford-dwellings",
+      "url": "https://www.thepittsburghwire.com/neighborhoods/bedford-dwellings/",
+      "status": "updated_verified",
+      "production_commit": "b527777ac6fb9ac7fbe7a28e5cf6f149de46daeb",
+      "content_review": "Reviewed the December 11 HACP recording announcement, the film and studio hours, the Ammon court and bus times on Route 83, resident scholarship rules, January 20 tax scheduling and the difference between a URA agenda and board action.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/neighborhoods/bedford-dwellings/",
+        "verified_at": "2026-12-28T10:37:01.124216+00:00",
+        "http": 200,
+        "words": 3057,
+        "body_sha256": "179cc27087ffba3104e5f040714b5a1bdaa05e1009cec4fa474b1828b4ea9027",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-28"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_paragraph_words_chrome": 3057,
+        "count_note": "Local guide only, excluding date, jumps, maps, navigation, shared references and footer.",
+        "horizontal_overflow_px": 0,
+        "broken_fragment_targets": 0,
+        "main_sitemap_occurrences": 1,
+        "news_sitemap_occurrences": 0,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission.",
+        "brave_at": "2026-12-28T10:38:18.827Z",
+        "date_modified": "2026-12-28"
+      },
+      "follow_up_check_from": "2026-12-28",
+      "follow_up": "Confirm holiday schedule with any new official post before quoting attendance, recheck January 6 coaching, January 12 library visit, January 20 appointment scheduling, January 21 URA meeting and March 1 opening through May 31.",
+      "follow_up_sources": [
+        "https://www.hacp.gov/About-Us/News-and-Public-Information/Press-Releases/2026/HACPs-Creative-Arts-Corner-Studios-Encourage-Students-to-Explore-Their-Imaginations",
+        "https://www.hacp.gov/Supportive-Services/Digital-Literacy/Creative-Arts-Corner",
+        "https://pittsburghsymphony.org/production/111300/pso-in-the-libraries-clp-hill-district",
+        "https://www.pittsburghpa.gov/Recreation-Events/CitiParks/Recreation-Centers/Ammon-Recreation-Center",
+        "https://www.rideprt.org/globalassets/active-schedules/83.pdf",
+        "https://www.rideprt.org/Services/plan-your-trip/",
+        "https://www.hacp.gov/Supportive-Services/Clean-Slate-E3",
+        "https://www.hacp.gov/Supportive-Services/Resident-Employment",
+        "https://www.hacp.gov/Supportive-Services/Resident-Self-Sufficiency/Family-Self-Sufficiency-Program",
+        "https://www.hacp.gov/Supportive-Services",
+        "https://www.hacp.gov/Supportive-Services/Resident-Self-Sufficiency/Resident-Opportunity-and-Self-Sufficiency-Service-Coordinators",
+        "https://www.justharvest.org/freetaxprep",
+        "https://www.irs.gov/individuals/checklist-for-free-tax-return-preparation",
+        "https://www.hacp.gov/About-Us/Contact-Us",
+        "https://www.hacp.gov/Find-Housing/Housing-Options/Public-Housing-Communities/HACP-Managed-Communities/Bedford-Dwellings",
+        "https://www.hacp.gov/About-Us/In-Progress-Development-Projects/Choice-Neighborhoods-Bedford-Dwellings",
+        "https://www.hacp.gov/Find-Housing/Apply-for-Housing/Low-Income-Housing-Application",
+        "https://www.ura.org/media/W1siZiIsIjIwMjYvMTIvMDkvM2Z0bHc1dDgyel9ERUNFTUJFUl8yMDI2X1VSQV9SRUdVTEFSX0JPQVJEX01FRVRJTkdfQUdFTkRBX0ZJTkFMX3YyLnBkZiJdXQ/DECEMBER%202026%2B%20URA%20REGULAR%20BOARD%20MEETING%20AGENDA%20-FINAL-v2.pdf#page=2",
+        "https://www.ura.org/events/ura-annual-board-meeting-2027?day=01-21-2027",
+        "https://www.ura.org/pages/board-meeting-notices-agendas-and-minutes"
+      ],
+      "related_links": [
+        "/news/pittsburgh-public-schools-winter-break-2026-2027",
+        "/news/pittsburgh-symphony-library-concerts-2027-hill-district",
+        "/news/pittsburgh-winter-break-camps-december-2026",
+        "/news/bedford-dwellings-phase-two-hill-district-pittsburgh/",
+        "/guides/lower-hill-redevelopment-records/"
+      ],
+      "source_check": {
+        "date": "2026-12-28",
+        "summary": "Reviewed the December 11 HACP recording announcement, the film and studio hours, the Ammon court and bus times on Route 83, resident scholarship rules, January 20 tax scheduling and the difference between a URA agenda and board action."
+      },
+      "previous_version": "Existing editorial page. Persistent URL and actual reporting update date."
+    },
+    {
+      "section": "neighborhoods",
+      "slug": "beechview",
+      "url": "https://www.thepittsburghwire.com/neighborhoods/beechview/",
+      "status": "updated_verified",
+      "production_commit": "b527777ac6fb9ac7fbe7a28e5cf6f149de46daeb",
+      "content_review": "Compared city meal dates and noon reservation rules, the current Latin community office addresses and the project cost in URA records, school choice deadlines, business workshop, transit holiday service and platform access.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/neighborhoods/beechview/",
+        "verified_at": "2026-12-28T10:37:01.129391+00:00",
+        "http": 200,
+        "words": 3193,
+        "body_sha256": "8e3a437e99a7f869dd315d258bb4df3ebaa2662ad356fdf49530d1df5c5bb911",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-28"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_paragraph_words_chrome": 3193,
+        "count_note": "Local guide only, excluding date, jumps, maps, navigation, shared references and footer.",
+        "horizontal_overflow_px": 0,
+        "broken_fragment_targets": 0,
+        "main_sitemap_occurrences": 1,
+        "news_sitemap_occurrences": 0,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission.",
+        "brave_at": "2026-12-28T10:38:30.395Z",
+        "date_modified": "2026-12-28"
+      },
+      "follow_up_check_from": "2026-12-28",
+      "follow_up": "Before noon Eastern retire December 28 lunch example and verify December 31 meal options before December 29 noon. Refresh January 1 transit, January 4 and 8 school dates, recheck Red Line stop changes as posted.",
+      "follow_up_sources": [
+        "https://www.pittsburghpa.gov/files/assets/city/v/10/parks/documents/halcalendars/hal_lunch_menu01.pdf",
+        "https://www.pittsburghpa.gov/Recreation-Events/CitiParks/For-Seniors/Senior-Community-Centers",
+        "https://www.pittsburghpa.gov/Recreation-Events/CitiParks/For-Seniors/Senior-Community-Centers/Beechview-Senior-Healthy-Active-Living-Center",
+        "https://www.pittsburghpa.gov/Recreation-Events/CitiParks/For-Seniors",
+        "https://www.wesanews.org/identity-community/2026-10-01/pittsburgh-casa-san-jose-community-center",
+        "https://casasanjose.org/en/nuestra-nueva-casa-building-a-home-for-the-latino-community/",
+        "https://www.ura.org/media/W1siZiIsIjIwMjYvMDIvMTAvMmU4NDd5c2E5bV9GRUJSVUFSWV8yMDI2X1VSQV9SRUdVTEFSX0JPQVJEX01FRVRJTkdfQUdFTkRBX0ZJTkFMLnBkZiJdXQ/FEBRUARY%202026%20URA%20REGULAR%20BOARD%20MEETING%20AGENDA%20-%20FINAL.pdf#page=5",
+        "https://casasanjose.org/en/contact-us/",
+        "https://www.axios.com/local/pittsburgh/2026/10/16/casa-san-jose-beechview-community-center",
+        "https://www.pghschools.org/about/enrollment/magnet-schools-homepage",
+        "https://www.pghschools.org/about/enrollment/home",
+        "https://casasanjose.org/en/social-services/",
+        "https://casasanjose.org/es/servicios-sociales/",
+        "https://casasanjose.org/en/education-professional-development/",
+        "https://casasanjose.org/en/youth-program/",
+        "https://casasanjose.org/en/volunteer/",
+        "https://phdcincubator.org/en/contact/",
+        "https://phdcincubator.org/en/incubator/services/",
+        "https://phdcincubator.org/en/directory/",
+        "https://rideprt.org/globalassets/active-schedules/red-line.pdf",
+        "https://www.rideprt.org/Services/plan-your-trip/",
+        "https://rideprt.org/newsroom/news-releases/holiday-service-information--pittsburgh-regional-transit/",
+        "https://rideprt.org/fares-and-passes/fare-information/",
+        "https://rideprt.org/fares-and-payment/reduced-fare-programs/seniors/",
+        "https://archive.rideprt.org/inside-Pittsburgh-Regional-Transit/Accessible-Services-and-Features/transportation-options/",
+        "https://engage.rideprt.org/belasco"
+      ],
+      "related_links": [
+        "/news/pittsburgh-public-schools-magnet-lottery-january-8-2027",
+        "/news/pittsburgh-translation-services-three-providers-compare",
+        "/news/panhandle-bridge-rehabilitation-pittsburgh-light-rail-2027"
+      ],
+      "source_check": {
+        "date": "2026-12-28",
+        "summary": "Compared city meal dates and noon reservation rules, the current Latin community office addresses and the project cost in URA records, school choice deadlines, business workshop, transit holiday service and platform access."
+      },
+      "previous_version": "Existing editorial page. Persistent URL and actual reporting update date."
+    }
+  ],
+  "preflight": {
+    "repeatable_search_benchmarks": {
+      "entries": [
+        {
+          "section": "news",
+          "slug": "pittsburgh-opera-partenope-capa-tickets-january-2027",
+          "query": "Pittsburgh Opera Partenope January CAPA discount tickets Friday",
+          "canonical_url": "https://www.thepittsburghwire.com/news/pittsburgh-opera-partenope-capa-tickets-january-2027",
+          "baseline": {
+            "checked_at": "2026-12-28",
+            "footer_location": "Zelienople, Pennsylvania",
+            "source": "Google web search directly in Chrome with personalization off after release. Linked headings on the results page, including existing Wire pages.",
+            "wire_article_on_first_page": false,
+            "wire_web_result_position": null,
+            "leading_relevant_sites": [
+              "pittsburghopera.org",
+              "pittsburghopera.org",
+              "venuesit.com",
+              "opera.culturaldistrict.org",
+              "pittsburghopera.org",
+              "pittsburghopera.org",
+              "pittsburghopera.org",
+              "pittsburghopera.org",
+              "trustarts.org"
+            ],
+            "linked_web_headings_checked": 9
+          },
+          "next_check": "2027-01-04",
+          "capture": "Repeat the query under matching conditions. Record organizer and competitor sites separately."
+        },
+        {
+          "section": "neighborhoods",
+          "slug": "arlington-heights",
+          "query": "Arlington Heights Pittsburgh two bedroom waiting list Cordell Place application",
+          "canonical_url": "https://www.thepittsburghwire.com/neighborhoods/arlington-heights/",
+          "baseline": {
+            "checked_at": "2026-12-28",
+            "footer_location": "Zelienople, Pennsylvania",
+            "source": "Google web search directly in Chrome with personalization off after release. Linked headings on the results page, including existing Wire pages.",
+            "wire_article_on_first_page": false,
+            "wire_web_result_position": null,
+            "leading_relevant_sites": [
+              "www.hacp.gov",
+              "www.hacp.gov",
+              "affordablehousingonline.com",
+              "waymoreproject.com",
+              "hacp.myhousing.com",
+              "www.skyrise.com",
+              "www.hacp.gov",
+              "www.facebook.com",
+              "www.voucherhousing.org"
+            ],
+            "linked_web_headings_checked": 9
+          },
+          "next_check": "2027-01-04",
+          "capture": "Repeat the query under matching conditions. Record organizer and competitor sites separately."
+        },
+        {
+          "section": "neighborhoods",
+          "slug": "banksville",
+          "query": "Banksville Pittsburgh winter shelter rental Crane Avenue park birthday party",
+          "canonical_url": "https://www.thepittsburghwire.com/neighborhoods/banksville/",
+          "baseline": {
+            "checked_at": "2026-12-28",
+            "footer_location": "Zelienople, Pennsylvania",
+            "source": "Google web search directly in Chrome with personalization off after release. Linked headings on the results page, including existing Wire pages.",
+            "wire_article_on_first_page": false,
+            "wire_web_result_position": null,
+            "leading_relevant_sites": [
+              "reservethepark.com",
+              "pittsburgh.recdesk.com",
+              "www.pittsburghpa.gov",
+              "m.yelp.com",
+              "parkmagic.com",
+              "www.facebook.com",
+              "banksville-park.wheree.com",
+              "registerparks.pittsburghpa.gov",
+              "southhills.macaronikid.com"
+            ],
+            "linked_web_headings_checked": 9
+          },
+          "next_check": "2027-01-04",
+          "capture": "Repeat the query under matching conditions. Record organizer and competitor sites separately."
+        },
+        {
+          "section": "neighborhoods",
+          "slug": "bedford-dwellings",
+          "query": "Bedford Dwellings Pittsburgh free recording studio hours Bedford Avenue",
+          "canonical_url": "https://www.thepittsburghwire.com/neighborhoods/bedford-dwellings/",
+          "baseline": {
+            "checked_at": "2026-12-28",
+            "footer_location": "Zelienople, Pennsylvania",
+            "source": "Google web search directly in Chrome with personalization off after release. Linked headings on the results page, including existing Wire pages.",
+            "wire_article_on_first_page": false,
+            "wire_web_result_position": null,
+            "leading_relevant_sites": [
+              "www.hacp.gov",
+              "m.yelp.com",
+              "www.pittsburghartscouncil.org",
+              "www.mapquest.com",
+              "www.instagram.com",
+              "slbradio.org",
+              "newsinteractive.post-gazette.com",
+              "www.pittsburghpa.gov"
+            ],
+            "linked_web_headings_checked": 8
+          },
+          "next_check": "2027-01-04",
+          "capture": "Repeat the query under matching conditions. Record organizer and competitor sites separately."
+        },
+        {
+          "section": "neighborhoods",
+          "slug": "beechview",
+          "query": "Beechview Pittsburgh Broadway senior lunch reservation phone",
+          "canonical_url": "https://www.thepittsburghwire.com/neighborhoods/beechview/",
+          "baseline": {
+            "checked_at": "2026-12-28",
+            "footer_location": "Zelienople, Pennsylvania",
+            "source": "Google web search directly in Chrome with personalization off after release. Linked headings on the results page, including existing Wire pages.",
+            "wire_article_on_first_page": false,
+            "wire_web_result_position": null,
+            "leading_relevant_sites": [
+              "www.pittsburghpa.gov",
+              "www.pittsburghpa.gov",
+              "pittsburgh.recdesk.com",
+              "411-community.com",
+              "www.alleghenycounty.us",
+              "www.pittsburghpa.gov",
+              "trustarts.org",
+              "www.guide4seniorliving.com",
+              "www.facebook.com"
+            ],
+            "linked_web_headings_checked": 9
+          },
+          "next_check": "2027-01-04",
+          "capture": "Repeat the query under matching conditions. Record organizer and competitor sites separately."
+        }
+      ]
+    }
+  },
+  "search_submission_receipts": {
+    "date": "2026-12-28",
+    "indexnow": {
+      "http_status": 200,
+      "canonical_urls": [
+        "https://www.thepittsburghwire.com/news/pittsburgh-opera-partenope-capa-tickets-january-2027",
+        "https://www.thepittsburghwire.com/neighborhoods/arlington-heights/",
+        "https://www.thepittsburghwire.com/neighborhoods/banksville/",
+        "https://www.thepittsburghwire.com/neighborhoods/bedford-dwellings/",
+        "https://www.thepittsburghwire.com/neighborhoods/beechview/"
+      ],
+      "receipts": [
+        {
+          "urls": [
+            "https://www.thepittsburghwire.com/news/pittsburgh-opera-partenope-capa-tickets-january-2027",
+            "https://www.thepittsburghwire.com/neighborhoods/arlington-heights/",
+            "https://www.thepittsburghwire.com/neighborhoods/banksville/",
+            "https://www.thepittsburghwire.com/neighborhoods/bedford-dwellings/",
+            "https://www.thepittsburghwire.com/neighborhoods/beechview/"
+          ],
+          "submitted": "2026-12-28T10:37:01.638068+00:00",
+          "key_checked": true,
+          "http": 200,
+          "response": ""
+        }
+      ]
+    },
+    "brave": {
+      "directly_accepted_urls": [
+        "https://www.thepittsburghwire.com/news/pittsburgh-opera-partenope-capa-tickets-january-2027",
+        "https://www.thepittsburghwire.com/neighborhoods/arlington-heights/",
+        "https://www.thepittsburghwire.com/neighborhoods/banksville/",
+        "https://www.thepittsburghwire.com/neighborhoods/bedford-dwellings/",
+        "https://www.thepittsburghwire.com/neighborhoods/beechview/"
+      ],
+      "confirmation": "Success. Thank you for your submission.",
+      "confirmations": [
+        {
+          "url": "https://www.thepittsburghwire.com/news/pittsburgh-opera-partenope-capa-tickets-january-2027",
+          "confirmed_at": "2026-12-28T10:37:50.004Z",
+          "confirmation": "Success. Thank you for your submission."
+        },
+        {
+          "url": "https://www.thepittsburghwire.com/neighborhoods/arlington-heights/",
+          "confirmed_at": "2026-12-28T10:38:00.821Z",
+          "confirmation": "Success. Thank you for your submission."
+        },
+        {
+          "url": "https://www.thepittsburghwire.com/neighborhoods/banksville/",
+          "confirmed_at": "2026-12-28T10:38:09.745Z",
+          "confirmation": "Success. Thank you for your submission."
+        },
+        {
+          "url": "https://www.thepittsburghwire.com/neighborhoods/bedford-dwellings/",
+          "confirmed_at": "2026-12-28T10:38:18.827Z",
+          "confirmation": "Success. Thank you for your submission."
+        },
+        {
+          "url": "https://www.thepittsburghwire.com/neighborhoods/beechview/",
+          "confirmed_at": "2026-12-28T10:38:30.395Z",
+          "confirmation": "Success. Thank you for your submission."
+        }
+      ]
+    },
+    "follow_up_batches": [
+      {
+        "date": "2026-12-28",
+        "urls": [
+          "https://www.thepittsburghwire.com/",
+          "https://www.thepittsburghwire.com/neighborhoods",
+          "https://www.thepittsburghwire.com/news/",
+          "https://www.thepittsburghwire.com/news/arts-culture/",
+          "https://www.thepittsburghwire.com/news/people/"
+        ],
+        "indexnow_http_status": 200,
+        "brave_direct_confirmed": true,
+        "receipts": [
+          {
+            "url": "https://www.thepittsburghwire.com/",
+            "confirmed_at": "2026-12-28T10:38:41.290Z",
+            "confirmation": "Success. Thank you for your submission."
+          },
+          {
+            "url": "https://www.thepittsburghwire.com/neighborhoods",
+            "confirmed_at": "2026-12-28T10:38:50.539Z",
+            "confirmation": "Success. Thank you for your submission."
+          },
+          {
+            "url": "https://www.thepittsburghwire.com/news/",
+            "confirmed_at": "2026-12-28T10:39:00.850Z",
+            "confirmation": "Success. Thank you for your submission."
+          },
+          {
+            "url": "https://www.thepittsburghwire.com/news/arts-culture/",
+            "confirmed_at": "2026-12-28T10:39:09.948Z",
+            "confirmation": "Success. Thank you for your submission."
+          },
+          {
+            "url": "https://www.thepittsburghwire.com/news/people/",
+            "confirmed_at": "2026-12-28T10:39:19.290Z",
+            "confirmation": "Success. Thank you for your submission."
+          }
+        ]
+      }
+    ]
+  },
+  "direct_brave_remaining": 0,
+  "updated_navigation": {
+    "verification": [
+      {
+        "url": "https://www.thepittsburghwire.com/",
+        "status": 200,
+        "canonical": "https://www.thepittsburghwire.com/",
+        "verified": "2026-12-28T10:37:00.834018+00:00",
+        "linked": [
+          "https://www.thepittsburghwire.com/news/business/",
+          "https://www.thepittsburghwire.com/news/real-estate/",
+          "https://www.thepittsburghwire.com/news/development/",
+          "https://www.thepittsburghwire.com/news/people/",
+          "https://www.thepittsburghwire.com/news/pittsburgh-zoo-kamin-gift-orangutans-2026",
+          "https://www.thepittsburghwire.com/news/pittsburgh-opera-partenope-capa-tickets-january-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-home-child-care-course-trying-together-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-foundation-fall-grants-food-access-arts-december-2026",
+          "https://www.thepittsburghwire.com/news/pittsburgh-ellies-pet-pantry-stuff-a-doghouse-january-2027",
+          "https://www.thepittsburghwire.com/news/phipps-native-plant-conference-pittsburgh-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-first-time-homebuyer-down-payment-assistance",
+          "https://www.thepittsburghwire.com/news/station-square-pittsburgh-redevelopment-tif-plan-december-2026",
+          "https://www.thepittsburghwire.com/news/mellon-square-smithfield-street-restaurant-grant-pittsburgh",
+          "https://www.thepittsburghwire.com/news/westmoreland-museum-mlk-day-open-house-january-2027",
+          "https://www.thepittsburghwire.com/news/sewickley-public-library-winter-reading-2027",
+          "https://www.thepittsburghwire.com/news/schenley-ice-rink-mascot-skate-family-prices-pittsburgh-2027",
+          "https://www.thepittsburghwire.com/news/positive-news-pittsburgh",
+          "https://www.thepittsburghwire.com/news/pittsburgh-youth-hockey-beginners-winter-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-symphony-library-concerts-2027-hill-district",
+          "https://www.thepittsburghwire.com/news/pittsburgh-stacks-library-music-2026-albums",
+          "https://www.thepittsburghwire.com/news/pittsburgh-restaurant-week-winter-2027-menus-prices-january",
+          "https://www.thepittsburghwire.com/news/pittsburgh-prt-sunday-bus-routes-weekend-schedule",
+          "https://www.thepittsburghwire.com/news/pittsburgh-promise-scholarship-2027-2028-guide",
+          "https://www.thepittsburghwire.com/news/pittsburgh-mlk-day-of-service-volunteer-january-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-library-biblio-plus-comics-plus-hoopla-january-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-hillman-academy-high-school-internship-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-good-news-neighborhoods-december-2026",
+          "https://www.thepittsburghwire.com/news/pittsburgh-glass-center-free-community-day-january-18-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-free-winter-bird-walks-january-2027",
+          "https://www.thepittsburghwire.com/news/national-aviary-duck-days-pittsburgh-january-2027",
+          "https://www.thepittsburghwire.com/news/max-piekarski-north-hills-basketball-ai",
+          "https://www.thepittsburghwire.com/news/heinz-history-center-third-thursdays-hours-rad-pass-pittsburgh-2027",
+          "https://www.thepittsburghwire.com/news/greater-pittsburgh-regional-first-robotics-2027",
+          "https://www.thepittsburghwire.com/news/gibsonia-holiday-train-show-pittsburgh-locomotion-weekend-january-2027",
+          "https://www.thepittsburghwire.com/news/frick-winterfest-pittsburgh-january-16-2027",
+          "https://www.thepittsburghwire.com/news/free-pittsburgh-teen-museum-events-wintertide-kamin-2027",
+          "https://www.thepittsburghwire.com/news/envisioning-a-just-pittsburgh-home-art-showcase-2027",
+          "https://www.thepittsburghwire.com/news/east-liberty-free-cathedral-concerts-pittsburgh-january-2027",
+          "https://www.thepittsburghwire.com/news/chatham-small-business-pitch-competition-pittsburgh-2027",
+          "https://www.thepittsburghwire.com/news/casa-anchoa-vallozzis-pittsburgh-downtown-restaurant-loans",
+          "https://www.thepittsburghwire.com/news/carnegie-mellon-sams-free-summer-research-pittsburgh-2027",
+          "https://www.thepittsburghwire.com/news/california-kirkbride-community-orchard",
+          "https://www.thepittsburghwire.com/news/allegheny-land-trust-pittsburgh-volunteer-workdays-january-2027",
+          "https://www.thepittsburghwire.com/news/transit/",
+          "https://www.thepittsburghwire.com/news/neighborhoods/",
+          "https://www.thepittsburghwire.com/news/arts-culture/",
+          "https://www.thepittsburghwire.com/news/parks/",
+          "https://www.thepittsburghwire.com/news/resident-resources/"
+        ],
+        "links_match": true
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/neighborhoods",
+        "status": 200,
+        "canonical": "https://www.thepittsburghwire.com/neighborhoods",
+        "verified": "2026-12-28T10:37:00.811210+00:00",
+        "linked": [
+          "https://www.thepittsburghwire.com/neighborhoods/arlington-heights/",
+          "https://www.thepittsburghwire.com/neighborhoods/banksville/",
+          "https://www.thepittsburghwire.com/neighborhoods/bedford-dwellings/",
+          "https://www.thepittsburghwire.com/neighborhoods/beechview/"
+        ],
+        "links_match": true
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/news/",
+        "status": 200,
+        "canonical": "https://www.thepittsburghwire.com/news/",
+        "verified": "2026-12-28T10:37:01.024025+00:00",
+        "linked": [
+          "https://www.thepittsburghwire.com/news/pittsburgh-opera-partenope-capa-tickets-january-2027"
+        ],
+        "links_match": true
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/news/arts-culture/",
+        "status": 200,
+        "canonical": "https://www.thepittsburghwire.com/news/arts-culture/",
+        "verified": "2026-12-28T10:37:00.870641+00:00",
+        "linked": [
+          "https://www.thepittsburghwire.com/news/pittsburgh-opera-partenope-capa-tickets-january-2027"
+        ],
+        "links_match": true
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/news/people/",
+        "status": 200,
+        "canonical": "https://www.thepittsburghwire.com/news/people/",
+        "verified": "2026-12-28T10:37:00.881052+00:00",
+        "linked": [
+          "https://www.thepittsburghwire.com/news/pittsburgh-opera-partenope-capa-tickets-january-2027"
+        ],
+        "links_match": true
+      }
+    ],
+    "indexnow_http": 200,
+    "brave_direct_confirmed": true,
+    "submitted": "2026-12-28T10:37:01.638065+00:00",
+    "receipt": {
+      "urls": [
+        "https://www.thepittsburghwire.com/",
+        "https://www.thepittsburghwire.com/neighborhoods",
+        "https://www.thepittsburghwire.com/news/",
+        "https://www.thepittsburghwire.com/news/arts-culture/",
+        "https://www.thepittsburghwire.com/news/people/"
+      ],
+      "submitted": "2026-12-28T10:37:01.638065+00:00",
+      "key_checked": true,
+      "http": 200,
+      "response": ""
+    },
+    "scope": "Homepage, neighborhood directory, news and two news sections."
+  },
+  "google_property_comparison": {
+    "property": "https://www.thepittsburghwire.com/",
+    "method": "Google Search Console, Search results, Web. Chrome 28 days selected with the chart dated November 29 through December 26, then Compare last 28 days to previous period. Search Console rendered the date label incorrectly in comparison view. Prior dates calculated from immediately preceding 28 days. Exact counts read from metric labels. Page filters use URL containing the stated path. Web results can change as Google finishes processing the last dates.",
+    "checked_at": "2026-12-28",
+    "rows": [
+      {
+        "Group": "Whole site",
+        "Current": "2026-11-29 to 2026-12-26",
+        "Previous": "2026-11-01 to 2026-11-28",
+        "Current_clicks": 2749,
+        "Previous_clicks": 2742,
+        "Click_change": 7,
+        "Current_impressions": 499005,
+        "Previous_impressions": 449354,
+        "Impression_change": 49651,
+        "Current_CTR_percent": 0.6,
+        "Previous_CTR_percent": 0.6,
+        "Current_average_position": 10.1,
+        "Previous_average_position": 10.2
+      },
+      {
+        "Group": "/news/",
+        "Current": "2026-11-29 to 2026-12-26",
+        "Previous": "2026-11-01 to 2026-11-28",
+        "Current_clicks": 2227,
+        "Previous_clicks": 2164,
+        "Click_change": 63,
+        "Current_impressions": 185778,
+        "Previous_impressions": 178701,
+        "Impression_change": 7077,
+        "Current_CTR_percent": 1.2,
+        "Previous_CTR_percent": 1.2,
+        "Current_average_position": 8.7,
+        "Previous_average_position": 8.7
+      },
+      {
+        "Group": "/neighborhoods/",
+        "Current": "2026-11-29 to 2026-12-26",
+        "Previous": "2026-11-01 to 2026-11-28",
+        "Current_clicks": 37,
+        "Previous_clicks": 6,
+        "Click_change": 31,
+        "Current_impressions": 5839,
+        "Previous_impressions": 1425,
+        "Impression_change": 4414,
+        "Current_CTR_percent": 0.6,
+        "Previous_CTR_percent": 0.4,
+        "Current_average_position": 10.8,
+        "Previous_average_position": 12.9
+      },
+      {
+        "Group": "/guides/",
+        "Current": "2026-11-29 to 2026-12-26",
+        "Previous": "2026-11-01 to 2026-11-28",
+        "Current_clicks": 30,
+        "Previous_clicks": 3,
+        "Click_change": 27,
+        "Current_impressions": 6394,
+        "Previous_impressions": 1556,
+        "Impression_change": 4838,
+        "Current_CTR_percent": 0.5,
+        "Previous_CTR_percent": 0.2,
+        "Current_average_position": 11.4,
+        "Previous_average_position": 9.1
+      }
+    ],
+    "scope": "Neighborhood directory descendants, including new stories reported earlier. The periods close before the December 27 and December 28 releases. URL substring groups may overlap. Group sums need not equal property totals. The net change outside a single group cannot be attributed to a particular story from these totals.",
+    "follow_up": "Repeat on 2027-01-04 and look for exact URLs on settled dates. Verify losses by page and query. Repeat the frozen December 27 panel January 3."
+  },
+  "inspection": "Quota exceeded for Partenope in Google Search Console at 10:39 UTC on December 28. Retry after renewal. Submission receipts confirm a crawl request only.",
+  "next_neighborhood_work": [
+    "Beltzhoover",
+    "Bloomfield",
+    "Bluff",
+    "Bon Air"
+  ],
+  "google_web_url_baseline": {
+    "range": [
+      "2026-11-29",
+      "2026-12-26"
+    ],
+    "method": "Google Chrome, direct Search Console performance, 28 days, Web pages restricted to the two linked stories shown in the earlier panel. Baseline predates the December 28 changes.",
+    "clicks": 6,
+    "impressions": 253,
+    "ctr_percent": 2.4,
+    "position": 6.6,
+    "rows": [
+      {
+        "url": "https://www.thepittsburghwire.com/news/north-south-park-holiday-skating-december-2026",
+        "clicks": 3,
+        "impressions": 191,
+        "average_position": 6.9
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/news/pittsburgh-citisports-winter-futsal-registration-2027",
+        "clicks": 3,
+        "impressions": 62,
+        "average_position": 5.7
+      }
+    ]
+  }
+}
