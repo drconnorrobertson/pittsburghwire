@@ -97,6 +97,24 @@
   <link rel="stylesheet" href="/css/mobile.css" />
   <script src="/js/mobile-nav.js" defer></script>
   <script src="/js/site.js" defer></script>
+<style>
+.article-body .regional-finder{border-top:3px solid currentColor;margin:1.4em 0;min-width:0;max-width:100%}
+#team-choices:not([hidden]){display:grid;grid-template-columns:minmax(0,1fr) auto;gap:.55rem .9rem;align-items:center;padding:1rem 0;font:600 1rem/1.35 system-ui,sans-serif}
+#team-choices input,#team-choices select,#team-choices button{box-sizing:border-box;font:inherit;color:#142639;border:1px solid #767676;border-radius:3px;background:white;min-height:44px;min-width:0;padding:.45em .55em}
+#team-choices button{background:#142639;color:#fff;cursor:pointer}
+#team-choices output{text-align:right}
+#team-choices :focus-visible,.team-scroll:focus-visible{outline:3px solid #187392;outline-offset:2px}
+.team-scroll{max-width:100%;max-height:33rem;overflow:auto;scroll-margin-top:80px}
+.regional-finder table{border-collapse:collapse;width:100%;text-align:left;font-size:1rem;line-height:1.35}
+.regional-finder th,.regional-finder td{border-bottom:1px solid #c4c9cd;padding:.53rem .48rem;vertical-align:top}
+.regional-finder td:nth-child(2){overflow-wrap:anywhere;min-width:8rem}
+.regional-finder tbody tr:nth-child(2n){background:#f1f5f6}
+.regional-finder thead th{position:sticky;top:0;background:#142639;color:#fff}
+.regional-finder caption{text-align:left;padding:.65rem 0;font-size:1rem}
+.regional-finder tr[hidden]{display:none}
+@media(max-width:530px){#team-choices:not([hidden]){grid-template-columns:minmax(0,1fr)}#team-choices output{text-align:left}.regional-finder caption{max-width:76vw}}
+</style>
+
 </head>
 <body>
   <div class="topbar">
@@ -427,5 +445,38 @@
       <p class="site-footer-copy">&copy; 2026 The Pittsburgh Wire. All rights reserved. Pittsburgh, Pennsylvania.</p>
     </div>
   </footer>
+<script>
+document.addEventListener('DOMContentLoaded', () => {
+  const filters = document.querySelector('#team-choices');
+  const entries = Array.from(document.querySelectorAll('#team-finder tbody tr'));
+  const name = filters.querySelector('#team-name');
+  const origin = filters.querySelector('#team-place');
+  const previous = filters.querySelector('#team-before');
+  const tidy = s => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/\s+/g,' ').trim();
+  function updateTeams() {
+    const q = tidy(name.value);
+    let count = 0;
+    for (const row of entries) {
+      const fields = Array.from(row.cells).slice(0,3).map(c => c.textContent).join(' ');
+      const fits = (!origin.value || origin.value === row.dataset.origin)
+        && (!previous.value || previous.value === row.dataset.return)
+        && tidy(fields).includes(q);
+      row.hidden = !fits;
+      if (fits) count++;
+    }
+    filters.querySelector('output').textContent = count ? count + ' of ' + entries.length + ' teams' : 'No teams found. Try a different number or reset.';
+    document.querySelector('.team-scroll').scrollTop = 0;
+  }
+  filters.addEventListener('input',updateTeams);
+  filters.querySelector('button').addEventListener('click', () => {
+    name.value = origin.value = previous.value = '';
+    updateTeams();
+    name.focus();
+  });
+  filters.hidden = false;
+  updateTeams();
+});
+</script>
+
 </body>
 </html>
