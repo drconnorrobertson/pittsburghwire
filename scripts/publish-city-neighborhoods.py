@@ -276,6 +276,53 @@ def reference(item, by_slug, city):
 
 # Keep the map and the reporting on the same canonical page.
 VISIT_GUIDES = {
+    'south-shore': (
+        'South Shore winter cruises start January 16 at Station Square',
+        'Compare Gateway Clipper dinners, the February 6 family cruise and two Valentine boats. See costs for couples and kids, T connections and dock access.',
+        'Station Square cruises',
+    ),
+    'south-side-flats': (
+        'City Theatre lists $10 seats for a new comedy in the South Side Flats on January 24',
+        'Bobby Robotowitz comes to Bingham Street January 23–February 14. Compare three pay-what-you-want dates, ASL, captions, talkbacks and Sunday buses.',
+        'City Theatre',
+    ),
+    'south-side-slopes': (
+        'South Side Slopes retreats at St. Paul’s and a fund for first-time guests',
+        'Find four January 2027 weekends on Monastery Avenue, who can apply for a complimentary stay, public Mass times and the 51 stops for each direction.',
+        'Retreats at St. Paul’s',
+    ),
+
+    'perry-south': (
+        'Perry South families can join the Pittsburgh Project’s May 1 water crew',
+        'Check the January 1 kids race cutoff, the 15 bus to a free January 9 outing, fundraising minimums and the waitlist at 2801 North Charles.',
+        'School clubs and Pittsburgh Marathon water volunteers',
+    ),
+    'point-breeze-north': (
+        'Point Breeze North climbing for kids and ASCEND’s January 26 evaluation',
+        'Compare a $25 evaluation with four January lessons, plan a 71C or 74 ride and see when Thomas Boulevard summer camp prices change.',
+        'Youth climbing, bus times and summer camp',
+    ),
+    'polish-hill': (
+        'Polish Hill carols on January 2 and the new Route 54 bus stops',
+        'Find the 5:30 concert at 3058 Brereton, compare two Oakland departures, check temporary bus signs, donate at 3060 and plan West Penn visits.',
+        'Christmas carols and bus stops on Brereton Street',
+    ),
+    'ridgemont': (
+        'The 38 bus from Ridgemont gets kids to a craft before the Pokémon party',
+        'Compare January 9 arrivals at Green Tree Public Library, calculate a family fare, find the right library card and time a Wednesday book club trip.',
+        'Green Tree library events and the 38 bus',
+    ),
+    'sheraden': (
+        'Sheraden Library hosts a January book club and publishing workshop',
+        'Join Sheraden’s January 13 discussion of The Woman in the Dunes or meet Scribble House editors January 27. Get reading plans, branch details and Route 26 times.',
+        'Book club and Scribble House workshop',
+    ),
+    'south-oakland': (
+        'South Oakland charter school lottery closes January 22. Where to tour January 12',
+        'Environmental Charter School plans to open at 743 Technology Drive in August 2027. Families entering grades 6–10 can apply now. The January 12 visit is on Columbo Street.',
+        'School enrollment',
+    ),
+
     'mt-washington': (
         'Mount Washington food pantry sets January 26 pickup on Boggs Avenue',
         'Check the 12 food bank dates for 2027, two earlier Hilltop grocery options and the Route 43 stops for families going to the pantry and back.',
