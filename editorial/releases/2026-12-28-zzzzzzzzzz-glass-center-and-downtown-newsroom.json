@@ -1,0 +1,799 @@
+{
+  "date": "2026-12-28",
+  "status": "published_verified",
+  "production_commit": "259202d7d708689daac0786e8e78f05896044c0e",
+  "quality_check": "4,947 pages, 225,911 local links and 51,498 structured references. 4,379 sitemap URLs and zero errors. New story added to news XML, feed and four news surfaces. Matched the five article bodies and directory cards to deployed build. Measured main visible reporting in Chrome. One new report dated December 28, four existing pages updated without changing publication dates.",
+  "entries": [
+    {
+      "section": "news",
+      "slug": "pittsburgh-glass-center-scholarships-january-2027",
+      "url": "https://www.thepittsburghwire.com/news/pittsburgh-glass-center-scholarships-january-2027",
+      "status": "published_verified",
+      "production_commit": "259202d7d708689daac0786e8e78f05896044c0e",
+      "content_review": "We read the public forms and compared seven listings and eight sections, posted seat counts and the $175–225 half-tuition youth cost. The school gives different minimum ages for class and youth funding, so enrollment and scholarship terms are separated. The availability numbers reflect Monday morning.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/pittsburgh-glass-center-scholarships-january-2027",
+        "verified_at": "2026-12-28T11:57:13.002068+00:00",
+        "http": 200,
+        "words": 2426,
+        "body_sha256": "071e2e84c3d9e014c7298370174652c34f976702e7a50c23e1cec3a8c52e9992",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-28"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_paragraph_words_chrome": 2426,
+        "count_note": "Counted visible main paragraphs. Excluded headings, related links and surrounding layout.",
+        "horizontal_overflow_px": 0,
+        "broken_fragment_targets": 0,
+        "main_sitemap_occurrences": 1,
+        "news_sitemap_occurrences": 1,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission.",
+        "brave_at": "2026-12-28T11:59:02.408Z",
+        "date_modified": "2026-12-28"
+      },
+      "follow_up_check_from": "2027-01-02",
+      "follow_up": "Recheck all seven registration tables after reopening, eligibility at age 11 and links. Refresh January 5 before January 6, January 11 and March 15. Archive expired applications promptly.",
+      "follow_up_sources": [
+        "https://www.pittsburghglasscenter.org/scholarships/",
+        "https://www.pittsburghglasscenter.org/class-details/?classId=5dc0641da96811f185ff0affe5650d13",
+        "https://www.pittsburghglasscenter.org/class-details/?classId=a472ab03dd4b11f185ff0affe5650d13",
+        "https://www.pittsburghglasscenter.org/class-details/?classId=a4dde0a0dd4b11f185ff0affe5650d13",
+        "https://www.pittsburghglasscenter.org/class-details/?classId=a4c1b136dd4b11f185ff0affe5650d13",
+        "https://www.pittsburghglasscenter.org/youth-programs/",
+        "https://www.pittsburghglasscenter.org/class-details/?classId=a421c099dd4b11f185ff0affe5650d13",
+        "https://www.pittsburghglasscenter.org/si02-youth-teen-scholarship-application/",
+        "https://www.pittsburghglasscenter.org/class-details/?classId=f06ca2c6a96511f185ff0affe5650d13",
+        "https://www.pittsburghglasscenter.org/class-details/?classId=98d60e12a96911f185ff0affe5650d13",
+        "https://www.pittsburghglasscenter.org/multi-week-scholarship-application/",
+        "https://www.pittsburghglasscenter.org/class-policies/",
+        "https://www.pittsburghglasscenter.org/workshop-scholarship-form/",
+        "https://www.pittsburghglasscenter.org/summer-intensives/",
+        "https://www.pittsburghglasscenter.org/plan-a-visit/"
+      ],
+      "related_links": [
+        "/neighborhoods/garfield/",
+        "/news/pittsburgh-glass-center-free-community-day-january-18-2027"
+      ],
+      "source_check": {
+        "date": "2026-12-28",
+        "summary": "We read the public forms and compared seven listings and eight sections, posted seat counts and the $175–225 half-tuition youth cost. The school gives different minimum ages for class and youth funding, so enrollment and scholarship terms are separated. The availability numbers reflect Monday morning."
+      }
+    },
+    {
+      "section": "neighborhoods",
+      "slug": "brighton-heights",
+      "url": "https://www.thepittsburghwire.com/neighborhoods/brighton-heights/",
+      "status": "updated_verified",
+      "production_commit": "259202d7d708689daac0786e8e78f05896044c0e",
+      "content_review": "Compared the older trail route with the reopened Davis Avenue crossing. Verified the park survey date, playgrounds, free activities, lunch sites and the recurring community meeting rule. Qualified the meeting date pending confirmation.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/neighborhoods/brighton-heights/",
+        "verified_at": "2026-12-28T11:57:13.009200+00:00",
+        "http": 200,
+        "words": 2447,
+        "body_sha256": "a66c62d6dd3507847fe9396cf607854e6fcf0a5afad4ee2ae35008283c373fe6",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-28"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_paragraph_words_chrome": 2447,
+        "count_note": "Local guide only, excluding date, jumps, maps, navigation, shared references and footer.",
+        "horizontal_overflow_px": 0,
+        "broken_fragment_targets": 0,
+        "main_sitemap_occurrences": 1,
+        "news_sitemap_occurrences": 0,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission.",
+        "brave_at": "2026-12-28T11:59:12.248Z",
+        "date_modified": "2026-12-28"
+      },
+      "follow_up_check_from": "2027-01-04",
+      "follow_up": "Verify any changes to tree recycling, older adult meal locations and the proposed January 14 meeting. Recheck January 9, January 15 when the cabin survey closes and January 26.",
+      "follow_up_sources": [
+        "https://groundedpgh.org/wp-content/uploads/2017/01/NorthsideNeighborhoodTrails.compressed-1.pdf#page=6",
+        "https://www.pittsburghpa.gov/News-articles/Homepage/City-of-Pittsburgh-Celebrates-Grand-Reopening-of-Davis-Avenue-Bridge-Reconnecting-Brighton-Heights-to-Riverview-Park",
+        "https://engage.pittsburghpa.gov/davis-avenue-bridge",
+        "https://bikepgh.org/2025/06/12/davis-ave-bridge-grand-opening/",
+        "https://www.pittsburghpa.gov/files/assets/city/v/1/dcp/documents/public-art-amp-civic-design/19447_2_-_application_-_davis_ave_bridge_.pdf",
+        "https://www.brightonheights.org/brighton-heights-directory/categories/parks/",
+        "https://www.pittsburghpa.gov/files/assets/city/v/1/dcp/documents/20117_2023_city_of_pittsburgh_public_art__memorial_inventory.pdf",
+        "https://engage.pittsburghpa.gov/watsons-cabin",
+        "https://www.pittsburghpa.gov/Resident-Services/Trash-Recycling/Drop-Off-Info-Additional-Resources/Christmas-Tree-Recycling",
+        "https://www.pittsburghpa.gov/News-articles/Homepage/Public-Works-to-Open-11-Christmas-Tree-Recycling-Drop-Off-Locations-on-December-26-2026",
+        "https://engage.pittsburghpa.gov/jack-stack",
+        "https://engage.pittsburghpa.gov/marmaduke-playground",
+        "https://www.brightonheights.org/wp-content/uploads/2026/03/BHCF_2026_Mar_NL.pdf",
+        "https://www.brightonheights.org/front-page-style/sponsor-a-large-hanging-flower-basket-in-brighton-heights-business-district/",
+        "https://www.pittsburghpa.gov/Business-Development/Public-Works/Forestry-Division/Forestry-FAQ",
+        "https://www.pittsburghpa.gov/Business-Development/Public-Works/Forestry-Division/Tree-Planting",
+        "https://www.pittsburghpa.gov/Recreation-Events/CitiParks/For-Seniors/Senior-Community-Centers",
+        "https://www.pittsburghpa.gov/Recreation-Events/CitiParks/For-Seniors",
+        "https://www.pittsburghpa.gov/Recreation-Events/CitiParks/For-Seniors/Senior-Community-Centers/Sheraden-Senior-Healthy-Active-Living-Center",
+        "https://www.brightonheights.org/about-us/meetings/",
+        "https://www.brightonheights.org/calendar/",
+        "https://www.brightonheights.org/about-us/membership-donations/",
+        "https://www.brightonheights.org/about-us/committees/"
+      ],
+      "related_links": [
+        "/news/riverview-park-improvements-watsons-cabin-survey",
+        "/news/pittsburgh-christmas-tree-recycling-drop-off-scout-pickup-2026-2027",
+        "/news/jack-stack-playground-improvements-pittsburgh"
+      ],
+      "source_check": {
+        "date": "2026-12-28",
+        "summary": "Compared the older trail route with the reopened Davis Avenue crossing. Verified the park survey date, playgrounds, free activities, lunch sites and the recurring community meeting rule. Qualified the meeting date pending confirmation."
+      },
+      "previous_version": "Existing editorial page. Persistent URL and actual reporting update date."
+    },
+    {
+      "section": "neighborhoods",
+      "slug": "california-kirkbride",
+      "url": "https://www.thepittsburghwire.com/neighborhoods/california-kirkbride/",
+      "status": "updated_verified",
+      "production_commit": "259202d7d708689daac0786e8e78f05896044c0e",
+      "content_review": "Compared the holiday changes at two food providers with posted volunteer opportunities, age and registration rules, Project Destiny and on-site pantry contacts. Checked the 16 and 54 example and the orchard project.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/neighborhoods/california-kirkbride/",
+        "verified_at": "2026-12-28T11:57:13.015058+00:00",
+        "http": 200,
+        "words": 2373,
+        "body_sha256": "0077e1adf924339c4f261fd3f4ab640a93d3d23b44238d7946173fddcfec407b",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-28"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_paragraph_words_chrome": 2373,
+        "count_note": "Local guide only, excluding date, jumps, maps, navigation, shared references and footer.",
+        "horizontal_overflow_px": 0,
+        "broken_fragment_targets": 0,
+        "main_sitemap_occurrences": 1,
+        "news_sitemap_occurrences": 0,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission.",
+        "brave_at": "2026-12-28T11:59:33.221Z",
+        "date_modified": "2026-12-28"
+      },
+      "follow_up_check_from": "2026-12-30",
+      "follow_up": "Recheck the North Craig pickup and retire expired holiday windows. Confirm January 5 pantry reopening with Goodwill and spring orchard calendar before March 1.",
+      "follow_up_sources": [
+        "https://www.goodwillswpa.org/life-changing-services/housing-and-community-services/community-services/northsideoc/",
+        "https://www.goodwillswpa.org/about/contact-us/",
+        "https://pghcsi.org/event/pcsi-office-food-pantry-open-4/2026-12-28/",
+        "https://pghcsi.org/event/pcsi-office-food-pantry-open-4/2026-12-29/",
+        "https://pghcsi.org/event/pcsi-office-food-pantry-open-4/2026-12-30/",
+        "https://pghcsi.org/event/winter-holiday-break-pcsi-office-food-bank-closed-2/2026-12-31/",
+        "https://pghcsi.org/services/food-pantry-nutrition-support/",
+        "https://www.rideprt.org/globalassets/active-schedules/16.pdf",
+        "https://pghcsi.org/contact-us/getting-to-our-office/",
+        "https://www.rideprt.org/globalassets/active-schedules/54.pdf",
+        "https://www.rideprt.org/Services/plan-your-trip/",
+        "https://rideprt.org/fares-and-payment",
+        "https://rideprt.org/newsroom/news-releases/holiday-service-information--pittsburgh-regional-transit/",
+        "https://projectdestinypgh.org/thrive/",
+        "https://projectdestinypgh.org/referral-intake-form/",
+        "https://projectdestinypgh.org/",
+        "https://www.pa211.org/",
+        "https://pittsburghfoodbank.org/about/contact-us/",
+        "https://projectdestinypgh.org/early-learning-center/",
+        "https://projectdestinypgh.org/out-of-school-time-ost/",
+        "https://www.goodwillswpa.org/about/volunteer/",
+        "https://goodwillofsouthwesternpa.volunteerlocal.com/volunteer/",
+        "https://engage.pittsburghpa.gov/california-kirkbride-community-orchard",
+        "https://www.treepittsburgh.org/programs/releaf-california-kirkbride/"
+      ],
+      "related_links": [
+        "/news/pittsburgh-christmas-new-years-holiday-services-2026-2027",
+        "/news/pittsburgh-public-schools-winter-break-2026-2027",
+        "/news/california-kirkbride-community-orchard"
+      ],
+      "source_check": {
+        "date": "2026-12-28",
+        "summary": "Compared the holiday changes at two food providers with posted volunteer opportunities, age and registration rules, Project Destiny and on-site pantry contacts. Checked the 16 and 54 example and the orchard project."
+      },
+      "previous_version": "Existing editorial page. Persistent URL and actual reporting update date."
+    },
+    {
+      "section": "neighborhoods",
+      "slug": "downtown",
+      "url": "https://www.thepittsburghwire.com/neighborhoods/downtown/",
+      "status": "updated_verified",
+      "production_commit": "259202d7d708689daac0786e8e78f05896044c0e",
+      "content_review": "Matched First Avenue posted day, night, event and same-date holiday rates against free T boundaries. Compared civic lobby and winter plaza details, accessible entrances, closures, indoor gallery breaks, early neon and evening light schedules.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/neighborhoods/downtown/",
+        "verified_at": "2026-12-28T11:57:13.020793+00:00",
+        "http": 200,
+        "words": 2516,
+        "body_sha256": "ec6e8e45eebdaf0b94f03fa22b33adb9d46263cc4f8eff3412ee368941f3ebce",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-28"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_paragraph_words_chrome": 2516,
+        "count_note": "Local guide only, excluding date, jumps, maps, navigation, shared references and footer.",
+        "horizontal_overflow_px": 0,
+        "broken_fragment_targets": 0,
+        "main_sitemap_occurrences": 1,
+        "news_sitemap_occurrences": 0,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission.",
+        "brave_at": "2026-12-28T11:59:38.025Z",
+        "date_modified": "2026-12-28"
+      },
+      "follow_up_check_from": "2026-12-30",
+      "follow_up": "Reprice First Avenue, confirm winter park and rail notices and December 31 event rules. Recheck January 2 hours, Jan 10 for two closures, Jan 31 for sound installation and June 30 for Hold.",
+      "follow_up_sources": [
+        "https://www.pittsburghparking.com/Facilities/First-Avenue-Garage-and-Station",
+        "https://rideprt.org/Services/riding-the-t/",
+        "https://www.rideprt.org/",
+        "https://www.pittsburghpa.gov/City-Government/The-Mayor/City-County-Building",
+        "https://www.alleghenycounty.us/Parks-and-Events/Venue-Rentals/Allegheny-County-Courthouse",
+        "https://www.alleghenycourts.us/general-information/court-facility-map/",
+        "https://www.ppgplace.com/about/",
+        "https://www.ppgplace.com/directory/wintergarden/",
+        "https://www.ppgplace.com/parking/",
+        "https://trustarts.org/venues/wood-street-galleries",
+        "https://trustarts.org/exhibit/32773-2026/synaesthetic-systems-a-strangeloop-studios-retrospective",
+        "https://trustarts.org/exhibit/30963-2026/hprizm-sound-of-the-city",
+        "https://trustarts.org/pct_home/visual-arts/about",
+        "https://www.trustarts.org/pct_home/arts-landing/visit-rules",
+        "https://trustarts.org/exhibit/31587-2026/shikeith-hold",
+        "https://trustarts.org/exhibit/32784-2026/highmark-winter-glow",
+        "https://trustarts.org/pct_home/first-night/plan-your-visit",
+        "https://trustarts.org/pct_home/arts-landing/about",
+        "https://downtownpittsburgh.com/getting-around/restrooms/",
+        "https://downtownpittsburgh.com/about-pdp/on-street-services/"
+      ],
+      "related_links": [
+        "/neighborhoods/allegheny-center/",
+        "/news/pittsburgh-christmas-new-years-holiday-services-2026-2027",
+        "/news/highmark-first-night-pittsburgh-new-years-eve-2027",
+        "/news/free-art-galleries-pittsburgh-cultural-district-winter-2026-2027"
+      ],
+      "source_check": {
+        "date": "2026-12-28",
+        "summary": "Matched First Avenue posted day, night, event and same-date holiday rates against free T boundaries. Compared civic lobby and winter plaza details, accessible entrances, closures, indoor gallery breaks, early neon and evening light schedules."
+      },
+      "previous_version": "Existing editorial page. Persistent URL and actual reporting update date."
+    },
+    {
+      "section": "neighborhoods",
+      "slug": "central-northside",
+      "url": "https://www.thepittsburghwire.com/neighborhoods/central-northside/",
+      "status": "updated_verified",
+      "production_commit": "259202d7d708689daac0786e8e78f05896044c0e",
+      "content_review": "Checked three free Sunday readings against individual listings and stream options. Traced the house-poem walk. Compared the posted ZIP discount with two full-price day tickets. Reviewed final exhibition days and the outstanding youth fair time.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/neighborhoods/central-northside/",
+        "verified_at": "2026-12-28T11:57:13.026118+00:00",
+        "http": 200,
+        "words": 2631,
+        "body_sha256": "703240787117af57f2321ae15610c322faea6cbfaf3e5ee85222735b156022e3",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-28"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_paragraph_words_chrome": 2631,
+        "count_note": "Local guide only, excluding date, jumps, maps, navigation, shared references and footer.",
+        "horizontal_overflow_px": 0,
+        "broken_fragment_targets": 0,
+        "main_sitemap_occurrences": 1,
+        "news_sitemap_occurrences": 0,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission.",
+        "brave_at": "2026-12-28T11:59:50.453Z",
+        "date_modified": "2026-12-28"
+      },
+      "follow_up_check_from": "2026-12-30",
+      "follow_up": "Verify museum hours and ticketing for December 30 and January 2 and 3. Retire the show after January 3. Confirm poetry event times before January 10, 24 and 31 and youth event by January 18.",
+      "follow_up_sources": [
+        "https://cityofasylum.org/program/pgh-writes-free-association-reading-series-with-adrea-cha-laura-jackson-richard-st-john-and-damon-young/",
+        "https://cityofasylum.org/program/pgh-writes-pittsburgh-poetry-collectives-steel-city-poetry-slam/",
+        "https://cityofasylum.org/program/pgh-writes-where-the-rivers-meet-pittsburgh-poems-book-launch-with-20-poets/",
+        "https://cityofasylum.org/visit-us/",
+        "https://cityofasylum.org/creative-placemaking/alphabet-city-center/",
+        "https://cityofasylum.org/the-alphabet-reading-garden/",
+        "https://cityofasylum.org/creative-placemaking/river-of-words/",
+        "https://cityofasylum.org/creative-placemaking/",
+        "https://cityofasylum.org/creative-placemaking/city-of-asylum-house-publications/",
+        "https://cityofasylum.org/public-art/house-poem/",
+        "https://cityofasylum.org/public-art/winged-house/",
+        "https://cityofasylum.org/public-art/pittsburgh-burma-house/",
+        "https://cityofasylum.org/public-art/jazz-house/",
+        "https://cityofasylum.org/public-art/comma-house/",
+        "https://mattress.org/mattress-factory-museum-membership/",
+        "https://mattress.org/visit/",
+        "https://mattress.org/exhibition/9016/",
+        "https://mattress.org/visit/faq/",
+        "https://cityofasylum.org/program/pgh-writes-youth-poet-laureate-of-allegheny-county-2026-2027-commencement-reading/",
+        "https://cityofasylum.org/program/thursday-night-jazz-legendary-drummer-roger-humphries-rh-factor/",
+        "https://cityofasylum.org/program/thursday-night-jazz-james-johnson-iiis-originals/",
+        "https://cityofasylum.org/program/thursday-night-jazz-mike-tomaro-quintet-premieres-original-music/",
+        "https://cityofasylum.org/about-us/directions/"
+      ],
+      "related_links": [
+        "/news/west-north-avenue-hybrid-parking-pittsburgh-december-2026",
+        "/news/story-club-pittsburgh-free-story-slam-city-of-asylum-january-2027",
+        "/neighborhoods/allegheny-center/"
+      ],
+      "source_check": {
+        "date": "2026-12-28",
+        "summary": "Checked three free Sunday readings against individual listings and stream options. Traced the house-poem walk. Compared the posted ZIP discount with two full-price day tickets. Reviewed final exhibition days and the outstanding youth fair time."
+      },
+      "previous_version": "Existing editorial page. Persistent URL and actual reporting update date."
+    }
+  ],
+  "preflight": {
+    "repeatable_search_benchmarks": {
+      "entries": [
+        {
+          "section": "news",
+          "slug": "pittsburgh-glass-center-scholarships-january-2027",
+          "query": "Pittsburgh Glass Center scholarships January 2027 high school application due dates",
+          "canonical_url": "https://www.thepittsburghwire.com/news/pittsburgh-glass-center-scholarships-january-2027",
+          "baseline": {
+            "checked_at": "2026-12-28",
+            "footer_location": "Zelienople, Pennsylvania",
+            "source": "Google web search directly in Chrome with personalization off after publication. Linked headings on the results page, including existing Wire pages.",
+            "wire_article_on_first_page": false,
+            "wire_web_result_position": null,
+            "leading_relevant_sites": [
+              "pittsburghglasscenter.org",
+              "pittsburghglasscenter.org",
+              "instagram.com",
+              "pittsburghglasscenter.coursestorm.com",
+              "thepittsburghwire.com",
+              "instagram.com",
+              "pittsburghglasscenter.org",
+              "facebook.com",
+              "instagram.com"
+            ],
+            "linked_web_headings_checked": 9,
+            "other_wire_linked_position": 5,
+            "other_wire_url": "https://www.thepittsburghwire.com/news/pittsburgh-foundation-scholarships-2027-applications"
+          },
+          "next_check": "2027-01-04",
+          "capture": "Repeat the query under matching conditions. Record organizer and competitor sites separately."
+        },
+        {
+          "section": "neighborhoods",
+          "slug": "brighton-heights",
+          "query": "Brighton Heights Pittsburgh Davis Avenue Bridge Riverview Park walking map",
+          "canonical_url": "https://www.thepittsburghwire.com/neighborhoods/brighton-heights/",
+          "baseline": {
+            "checked_at": "2026-12-28",
+            "footer_location": "Zelienople, Pennsylvania",
+            "source": "Google web search directly in Chrome with personalization off after publication. Linked headings on the results page, including existing Wire pages.",
+            "wire_article_on_first_page": false,
+            "wire_web_result_position": null,
+            "leading_relevant_sites": [
+              "pittsburghparks.org",
+              "explorepgh.com",
+              "alltrails.com",
+              "groundedpgh.org",
+              "trailpittsburgh.org",
+              "onxmaps.com",
+              "forpark.org",
+              "pittsburgh.citycast.fm"
+            ],
+            "linked_web_headings_checked": 8
+          },
+          "next_check": "2027-01-04",
+          "capture": "Repeat the query under matching conditions. Record organizer and competitor sites separately."
+        },
+        {
+          "section": "neighborhoods",
+          "slug": "california-kirkbride",
+          "query": "California Kirkbride pantry Brighton Road Pittsburgh January 2027 pickup dates",
+          "canonical_url": "https://www.thepittsburghwire.com/neighborhoods/california-kirkbride/",
+          "baseline": {
+            "checked_at": "2026-12-28",
+            "footer_location": "Zelienople, Pennsylvania",
+            "source": "Google web search directly in Chrome with personalization off after publication. Linked headings on the results page, including existing Wire pages.",
+            "wire_article_on_first_page": false,
+            "wire_web_result_position": null,
+            "leading_relevant_sites": [
+              "pittsburghfoodbank.org",
+              "facebook.com",
+              "trulia.com",
+              "huggingface.co",
+              "cvsp.cs.ntua.gr",
+              "downloads.cs.stanford.edu",
+              "gntc.org",
+              "scribd.com",
+              "trulia.com"
+            ],
+            "linked_web_headings_checked": 9
+          },
+          "next_check": "2027-01-04",
+          "capture": "Repeat the query under matching conditions. Record organizer and competitor sites separately."
+        },
+        {
+          "section": "neighborhoods",
+          "slug": "downtown",
+          "query": "Downtown Pittsburgh First Avenue Garage weekend parking rates free T to Arts Landing",
+          "canonical_url": "https://www.thepittsburghwire.com/neighborhoods/downtown/",
+          "baseline": {
+            "checked_at": "2026-12-28",
+            "footer_location": "Zelienople, Pennsylvania",
+            "source": "Google web search directly in Chrome with personalization off after publication. Linked headings on the results page, including existing Wire pages.",
+            "wire_article_on_first_page": false,
+            "wire_web_result_position": null,
+            "leading_relevant_sites": [
+              "pittsburghparking.com",
+              "parkpgh.org",
+              "facebook.com",
+              "trustarts.org",
+              "m.yelp.com",
+              "parkpgh.org",
+              "parkopedia.com",
+              "spotangels.com",
+              "visitpittsburgh.com"
+            ],
+            "linked_web_headings_checked": 9
+          },
+          "next_check": "2027-01-04",
+          "capture": "Repeat the query under matching conditions. Record organizer and competitor sites separately."
+        },
+        {
+          "section": "neighborhoods",
+          "slug": "central-northside",
+          "query": "Central Northside Pittsburgh free poetry readings January 2027 Alphabet City Mattress Factory membership resident price",
+          "canonical_url": "https://www.thepittsburghwire.com/neighborhoods/central-northside/",
+          "baseline": {
+            "checked_at": "2026-12-28",
+            "footer_location": "Zelienople, Pennsylvania",
+            "source": "Google web search directly in Chrome with personalization off after publication. Linked headings on the results page, including existing Wire pages.",
+            "wire_article_on_first_page": false,
+            "wire_web_result_position": null,
+            "leading_relevant_sites": [
+              "facebook.com",
+              "nextpittsburgh.com",
+              "facebook.com",
+              "facebook.com",
+              "raleighandklee.com",
+              "govinfo.gov",
+              "verlag.gta.arch.ethz.ch",
+              "issuu.com",
+              "fliphtml5.com"
+            ],
+            "linked_web_headings_checked": 9
+          },
+          "next_check": "2027-01-04",
+          "capture": "Repeat the query under matching conditions. Record organizer and competitor sites separately."
+        }
+      ]
+    }
+  },
+  "search_submission_receipts": {
+    "date": "2026-12-28",
+    "indexnow": {
+      "http_status": 200,
+      "canonical_urls": [
+        "https://www.thepittsburghwire.com/news/pittsburgh-glass-center-scholarships-january-2027",
+        "https://www.thepittsburghwire.com/neighborhoods/brighton-heights/",
+        "https://www.thepittsburghwire.com/neighborhoods/california-kirkbride/",
+        "https://www.thepittsburghwire.com/neighborhoods/downtown/",
+        "https://www.thepittsburghwire.com/neighborhoods/central-northside/"
+      ],
+      "receipts": [
+        {
+          "urls": [
+            "https://www.thepittsburghwire.com/news/pittsburgh-glass-center-scholarships-january-2027",
+            "https://www.thepittsburghwire.com/neighborhoods/brighton-heights/",
+            "https://www.thepittsburghwire.com/neighborhoods/california-kirkbride/",
+            "https://www.thepittsburghwire.com/neighborhoods/downtown/",
+            "https://www.thepittsburghwire.com/neighborhoods/central-northside/"
+          ],
+          "submitted": "2026-12-28T11:57:13.826744+00:00",
+          "key_checked": true,
+          "http": 200,
+          "response": ""
+        }
+      ]
+    },
+    "brave": {
+      "directly_accepted_urls": [
+        "https://www.thepittsburghwire.com/news/pittsburgh-glass-center-scholarships-january-2027",
+        "https://www.thepittsburghwire.com/neighborhoods/brighton-heights/",
+        "https://www.thepittsburghwire.com/neighborhoods/california-kirkbride/",
+        "https://www.thepittsburghwire.com/neighborhoods/downtown/",
+        "https://www.thepittsburghwire.com/neighborhoods/central-northside/"
+      ],
+      "confirmation": "Success. Thank you for your submission.",
+      "confirmations": [
+        {
+          "url": "https://www.thepittsburghwire.com/news/pittsburgh-glass-center-scholarships-january-2027",
+          "confirmed_at": "2026-12-28T11:59:02.408Z",
+          "confirmation": "Success. Thank you for your submission."
+        },
+        {
+          "url": "https://www.thepittsburghwire.com/neighborhoods/brighton-heights/",
+          "confirmed_at": "2026-12-28T11:59:12.248Z",
+          "confirmation": "Success. Thank you for your submission."
+        },
+        {
+          "url": "https://www.thepittsburghwire.com/neighborhoods/california-kirkbride/",
+          "confirmed_at": "2026-12-28T11:59:33.221Z",
+          "confirmation": "Success. Thank you for your submission."
+        },
+        {
+          "url": "https://www.thepittsburghwire.com/neighborhoods/downtown/",
+          "confirmed_at": "2026-12-28T11:59:38.025Z",
+          "confirmation": "Success. Thank you for your submission."
+        },
+        {
+          "url": "https://www.thepittsburghwire.com/neighborhoods/central-northside/",
+          "confirmed_at": "2026-12-28T11:59:50.453Z",
+          "confirmation": "Success. Thank you for your submission."
+        }
+      ]
+    },
+    "follow_up_batches": [
+      {
+        "date": "2026-12-28",
+        "urls": [
+          "https://www.thepittsburghwire.com/",
+          "https://www.thepittsburghwire.com/neighborhoods",
+          "https://www.thepittsburghwire.com/news/",
+          "https://www.thepittsburghwire.com/news/arts-culture/",
+          "https://www.thepittsburghwire.com/news/people/"
+        ],
+        "indexnow_http_status": 200,
+        "brave_direct_confirmed": true,
+        "receipts": [
+          {
+            "url": "https://www.thepittsburghwire.com/",
+            "confirmed_at": "2026-12-28T12:00:03.713Z",
+            "confirmation": "Success. Thank you for your submission."
+          },
+          {
+            "url": "https://www.thepittsburghwire.com/neighborhoods",
+            "confirmed_at": "2026-12-28T12:00:17.017Z",
+            "confirmation": "Success. Thank you for your submission."
+          },
+          {
+            "url": "https://www.thepittsburghwire.com/news/",
+            "confirmed_at": "2026-12-28T12:00:26.020Z",
+            "confirmation": "Success. Thank you for your submission."
+          },
+          {
+            "url": "https://www.thepittsburghwire.com/news/arts-culture/",
+            "confirmed_at": "2026-12-28T12:00:36.305Z",
+            "confirmation": "Success. Thank you for your submission."
+          },
+          {
+            "url": "https://www.thepittsburghwire.com/news/people/",
+            "confirmed_at": "2026-12-28T12:00:50.962Z",
+            "confirmation": "Success. Thank you for your submission."
+          }
+        ]
+      }
+    ]
+  },
+  "direct_brave_remaining": 0,
+  "updated_navigation": {
+    "verification": [
+      {
+        "url": "https://www.thepittsburghwire.com/",
+        "status": 200,
+        "canonical": "https://www.thepittsburghwire.com/",
+        "verified": "2026-12-28T11:57:12.787918+00:00",
+        "linked": [
+          "https://www.thepittsburghwire.com/news/business/",
+          "https://www.thepittsburghwire.com/news/real-estate/",
+          "https://www.thepittsburghwire.com/news/development/",
+          "https://www.thepittsburghwire.com/news/people/",
+          "https://www.thepittsburghwire.com/news/pittsburgh-zoo-kamin-gift-orangutans-2026",
+          "https://www.thepittsburghwire.com/news/pittsburgh-opera-partenope-capa-tickets-january-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-home-child-care-course-trying-together-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-glass-center-scholarships-january-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-foundation-fall-grants-food-access-arts-december-2026",
+          "https://www.thepittsburghwire.com/news/pittsburgh-ellies-pet-pantry-stuff-a-doghouse-january-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-first-time-homebuyer-down-payment-assistance",
+          "https://www.thepittsburghwire.com/news/station-square-pittsburgh-redevelopment-tif-plan-december-2026",
+          "https://www.thepittsburghwire.com/news/mellon-square-smithfield-street-restaurant-grant-pittsburgh",
+          "https://www.thepittsburghwire.com/news/westmoreland-museum-mlk-day-open-house-january-2027",
+          "https://www.thepittsburghwire.com/news/silver-eye-sistermoon-siri-kaur-pittsburgh-january-2027",
+          "https://www.thepittsburghwire.com/news/sewickley-public-library-winter-reading-2027",
+          "https://www.thepittsburghwire.com/news/schenley-ice-rink-mascot-skate-family-prices-pittsburgh-2027",
+          "https://www.thepittsburghwire.com/news/positive-news-pittsburgh",
+          "https://www.thepittsburghwire.com/news/pittsburgh-youth-hockey-beginners-winter-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-symphony-library-concerts-2027-hill-district",
+          "https://www.thepittsburghwire.com/news/pittsburgh-stacks-library-music-2026-albums",
+          "https://www.thepittsburghwire.com/news/pittsburgh-restaurant-week-winter-2027-menus-prices-january",
+          "https://www.thepittsburghwire.com/news/pittsburgh-prt-sunday-bus-routes-weekend-schedule",
+          "https://www.thepittsburghwire.com/news/pittsburgh-promise-scholarship-2027-2028-guide",
+          "https://www.thepittsburghwire.com/news/pittsburgh-mlk-day-of-service-volunteer-january-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-library-biblio-plus-comics-plus-hoopla-january-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-hillman-academy-high-school-internship-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-good-news-neighborhoods-december-2026",
+          "https://www.thepittsburghwire.com/news/pittsburgh-glass-center-free-community-day-january-18-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-free-winter-bird-walks-january-2027",
+          "https://www.thepittsburghwire.com/news/national-aviary-duck-days-pittsburgh-january-2027",
+          "https://www.thepittsburghwire.com/news/max-piekarski-north-hills-basketball-ai",
+          "https://www.thepittsburghwire.com/news/heinz-history-center-third-thursdays-hours-rad-pass-pittsburgh-2027",
+          "https://www.thepittsburghwire.com/news/greater-pittsburgh-regional-first-robotics-2027",
+          "https://www.thepittsburghwire.com/news/gibsonia-holiday-train-show-pittsburgh-locomotion-weekend-january-2027",
+          "https://www.thepittsburghwire.com/news/frick-winterfest-pittsburgh-january-16-2027",
+          "https://www.thepittsburghwire.com/news/free-pittsburgh-teen-museum-events-wintertide-kamin-2027",
+          "https://www.thepittsburghwire.com/news/envisioning-a-just-pittsburgh-home-art-showcase-2027",
+          "https://www.thepittsburghwire.com/news/east-liberty-free-cathedral-concerts-pittsburgh-january-2027",
+          "https://www.thepittsburghwire.com/news/chatham-small-business-pitch-competition-pittsburgh-2027",
+          "https://www.thepittsburghwire.com/news/casa-anchoa-vallozzis-pittsburgh-downtown-restaurant-loans",
+          "https://www.thepittsburghwire.com/news/carnegie-mellon-sams-free-summer-research-pittsburgh-2027",
+          "https://www.thepittsburghwire.com/news/california-kirkbride-community-orchard",
+          "https://www.thepittsburghwire.com/news/transit/",
+          "https://www.thepittsburghwire.com/news/neighborhoods/",
+          "https://www.thepittsburghwire.com/news/arts-culture/",
+          "https://www.thepittsburghwire.com/news/parks/",
+          "https://www.thepittsburghwire.com/news/resident-resources/"
+        ],
+        "links_match": true
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/neighborhoods",
+        "status": 200,
+        "canonical": "https://www.thepittsburghwire.com/neighborhoods",
+        "verified": "2026-12-28T11:57:12.709470+00:00",
+        "linked": [
+          "https://www.thepittsburghwire.com/neighborhoods/brighton-heights/",
+          "https://www.thepittsburghwire.com/neighborhoods/california-kirkbride/",
+          "https://www.thepittsburghwire.com/neighborhoods/downtown/",
+          "https://www.thepittsburghwire.com/neighborhoods/central-northside/"
+        ],
+        "links_match": true
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/news/",
+        "status": 200,
+        "canonical": "https://www.thepittsburghwire.com/news/",
+        "verified": "2026-12-28T11:57:12.840067+00:00",
+        "linked": [
+          "https://www.thepittsburghwire.com/news/pittsburgh-glass-center-scholarships-january-2027"
+        ],
+        "links_match": true
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/news/arts-culture/",
+        "status": 200,
+        "canonical": "https://www.thepittsburghwire.com/news/arts-culture/",
+        "verified": "2026-12-28T11:57:12.779694+00:00",
+        "linked": [
+          "https://www.thepittsburghwire.com/news/pittsburgh-glass-center-scholarships-january-2027"
+        ],
+        "links_match": true
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/news/people/",
+        "status": 200,
+        "canonical": "https://www.thepittsburghwire.com/news/people/",
+        "verified": "2026-12-28T11:57:12.801718+00:00",
+        "linked": [
+          "https://www.thepittsburghwire.com/news/pittsburgh-glass-center-scholarships-january-2027"
+        ],
+        "links_match": true
+      }
+    ],
+    "indexnow_http": 200,
+    "brave_direct_confirmed": true,
+    "submitted": "2026-12-28T11:57:13.689632+00:00",
+    "receipt": {
+      "urls": [
+        "https://www.thepittsburghwire.com/",
+        "https://www.thepittsburghwire.com/neighborhoods",
+        "https://www.thepittsburghwire.com/news/",
+        "https://www.thepittsburghwire.com/news/arts-culture/",
+        "https://www.thepittsburghwire.com/news/people/"
+      ],
+      "submitted": "2026-12-28T11:57:13.689632+00:00",
+      "key_checked": true,
+      "http": 200,
+      "response": ""
+    },
+    "scope": "Front page, neighborhood index, news section, arts and people sections."
+  },
+  "google_property_comparison": {
+    "property": "https://www.thepittsburghwire.com/",
+    "method": "Google Search Console, Search results, Web. Chrome 28 days selected with the chart dated November 29 through December 26, then Compare last 28 days to previous period. Search Console rendered the date label incorrectly in comparison view. Prior dates calculated from immediately preceding 28 days. Exact counts read from metric labels. Page filters use URL containing the stated path. Web results can change as Google finishes processing the last dates.",
+    "checked_at": "2026-12-28",
+    "rows": [
+      {
+        "Group": "Whole site",
+        "Current": "2026-11-29 to 2026-12-26",
+        "Previous": "2026-11-01 to 2026-11-28",
+        "Current_clicks": 2749,
+        "Previous_clicks": 2742,
+        "Click_change": 7,
+        "Current_impressions": 499005,
+        "Previous_impressions": 449354,
+        "Impression_change": 49651,
+        "Current_CTR_percent": 0.6,
+        "Previous_CTR_percent": 0.6,
+        "Current_average_position": 10.1,
+        "Previous_average_position": 10.2
+      },
+      {
+        "Group": "/news/",
+        "Current": "2026-11-29 to 2026-12-26",
+        "Previous": "2026-11-01 to 2026-11-28",
+        "Current_clicks": 2227,
+        "Previous_clicks": 2164,
+        "Click_change": 63,
+        "Current_impressions": 185778,
+        "Previous_impressions": 178701,
+        "Impression_change": 7077,
+        "Current_CTR_percent": 1.2,
+        "Previous_CTR_percent": 1.2,
+        "Current_average_position": 8.7,
+        "Previous_average_position": 8.7
+      },
+      {
+        "Group": "/neighborhoods/",
+        "Current": "2026-11-29 to 2026-12-26",
+        "Previous": "2026-11-01 to 2026-11-28",
+        "Current_clicks": 37,
+        "Previous_clicks": 6,
+        "Click_change": 31,
+        "Current_impressions": 5839,
+        "Previous_impressions": 1425,
+        "Impression_change": 4414,
+        "Current_CTR_percent": 0.6,
+        "Previous_CTR_percent": 0.4,
+        "Current_average_position": 10.8,
+        "Previous_average_position": 12.9
+      },
+      {
+        "Group": "/guides/",
+        "Current": "2026-11-29 to 2026-12-26",
+        "Previous": "2026-11-01 to 2026-11-28",
+        "Current_clicks": 30,
+        "Previous_clicks": 3,
+        "Click_change": 27,
+        "Current_impressions": 6394,
+        "Previous_impressions": 1556,
+        "Impression_change": 4838,
+        "Current_CTR_percent": 0.5,
+        "Previous_CTR_percent": 0.2,
+        "Current_average_position": 11.4,
+        "Previous_average_position": 9.1
+      }
+    ],
+    "scope": "Neighborhood directory descendants, including new stories reported earlier. The periods close before the December 27 and December 28 releases. URL substring groups may overlap. Group sums need not equal property totals. The net change outside a single group cannot be attributed to a particular story from these totals.",
+    "follow_up": "Repeat on 2027-01-04 and look for exact URLs on settled dates. Verify losses by page and query. Repeat the frozen December 27 panel January 3."
+  },
+  "inspection": "URL Inspection property quota exceeded again in Chrome for the camp page December 28. Retry on reset. Confirmations only prove submission.",
+  "next_neighborhood_work": [
+    "Chartiers City",
+    "Crafton Heights",
+    "Crawford-Roberts",
+    "Duquesne Heights"
+  ],
+  "google_web_url_baseline": {
+    "range": [
+      "2026-11-29",
+      "2026-12-26"
+    ],
+    "method": "Chrome, Search Console Web performance for the exact Foundation URL. Prior reporting window.",
+    "clicks": 0,
+    "impressions": 33,
+    "position": 6.4,
+    "url": "https://www.thepittsburghwire.com/news/pittsburgh-foundation-scholarships-2027-applications"
+  }
+}
