@@ -1,0 +1,776 @@
+{
+  "date": "2026-12-27",
+  "status": "published_verified",
+  "production_commit": "be26f9b74b1e7a2ced05f87b433ba795025002be",
+  "quality_check": "Eight revisions, dates compared with previous live pages and dated headlines reviewed against primary calendars. Verified all eight in Chrome after release.",
+  "entries": [
+    {
+      "section": "news",
+      "slug": "pittsburgh-diy-resources-tool-library-bike-shop-makerspace",
+      "url": "https://www.thepittsburghwire.com/news/pittsburgh-diy-resources-tool-library-bike-shop-makerspace",
+      "status": "update_verified",
+      "production_commit": "be26f9b74b1e7a2ced05f87b433ba795025002be",
+      "content_review": "Replaced practice cases with tool catalog access, proof of address, fees, shift comparison, holiday returns and 2027 Free Ride classes. Compared Protohaven’s two published evening start times and checked the maker’s weekday and weekend prices, orientation, tool permissions and class voucher. Cross-linked DIY options with Repair Café.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/pittsburgh-diy-resources-tool-library-bike-shop-makerspace",
+        "verified_at": "2026-12-28T02:22:43.226569+00:00",
+        "http": 200,
+        "words": 2421,
+        "body_sha256": "675ad7e1ee7f9328900b8f63e6d53f5a17b84106726c051cb5fbc0850696fa25",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-27"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_paragraph_words_chrome": 2421,
+        "horizontal_overflow_px": 0,
+        "missing_fragments": 0,
+        "news_sitemap_occurrences": 0,
+        "main_sitemap_occurrences": 1,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission."
+      },
+      "follow_up_check_from": "2026-12-30",
+      "follow_up": "Confirm January 9 date and posted holiday shop closures, remove expired hours January 3. Recheck Free Ride event registration on January 10, 17, 24 and 31.",
+      "follow_up_sources": [
+        "https://www.millvalelibrary.org/millvale-tool-library/",
+        "https://www.repaircafepgh.com/events/2026-dec-repair-cafe-elgdf",
+        "https://www.millvalelibrary.org/our-tools/",
+        "https://www.millvalelibrary.org/",
+        "https://freeridepgh.org/open-shop/",
+        "https://freeridepgh.org/f-a-q/",
+        "https://freeridepgh.org/",
+        "https://www.eventbrite.com/e/intro-free-ride-repair-course-tickets-2006102523651",
+        "https://www.eventbrite.com/e/drive-train-free-ride-repair-course-tickets-2006101431384",
+        "https://protohaven.org/membership/",
+        "https://wiki.protohaven.org/books/members-handbook/page/membership",
+        "https://protohaven.org/contact/",
+        "https://protohaven.org/equipment/",
+        "https://wiki.protohaven.org/books/members-handbook/page/equipment-and-getting-access",
+        "https://www.repaircafepgh.com/events"
+      ],
+      "source_check": {
+        "date": "2026-12-27",
+        "summary": "Replaced practice cases with tool catalog access, proof of address, fees, shift comparison, holiday returns and 2027 Free Ride classes. Compared Protohaven’s two published evening start times and checked the maker’s weekday and weekend prices, orientation, tool permissions and class voucher. Cross-linked DIY options with Repair Café."
+      }
+    },
+    {
+      "section": "news",
+      "slug": "pittsburgh-independent-sewing-workspaces",
+      "url": "https://www.thepittsburghwire.com/news/pittsburgh-independent-sewing-workspaces",
+      "status": "update_verified",
+      "production_commit": "be26f9b74b1e7a2ced05f87b433ba795025002be",
+      "content_review": "Compared independent studio schedules, machine access, open-studio availability, makerspace training and monthly dues. Checked work before class and the library loan alternative, confirmed no new open-studio dates. Reviewed two conflicting evening schedules.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/pittsburgh-independent-sewing-workspaces",
+        "verified_at": "2026-12-28T02:22:43.235934+00:00",
+        "http": 200,
+        "words": 2690,
+        "body_sha256": "e70406406752f62bb2a208ad12c61f9e96ca551fb54d097a99d2565e9a05368e",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-27"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_paragraph_words_chrome": 2690,
+        "horizontal_overflow_px": 0,
+        "missing_fragments": 0,
+        "news_sitemap_occurrences": 0,
+        "main_sitemap_occurrences": 1,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission."
+      },
+      "follow_up_check_from": "2026-12-30",
+      "follow_up": "Check studio dates, December 31–January 1 closure and Protohaven entry time. Recheck January 2 and 11.",
+      "follow_up_sources": [
+        "https://protohaven.org/contact/",
+        "https://cutandsewstudio.com/open-studio/",
+        "https://cutandsewstudio.com/contact/",
+        "https://cutandsewstudio.com/class/assisted-open-studio-workshop/",
+        "https://www.instagram.com/cutandsewstudio/",
+        "https://protohaven.org/membership/",
+        "https://wiki.protohaven.org/books/members-handbook/page/membership",
+        "https://wiki.protohaven.org/books/members-handbook/page/equipment-and-getting-access",
+        "https://wiki.protohaven.org/books/tool-guides/chapter/textiles-consumer-sewing-machine",
+        "https://wiki.protohaven.org/books/tool-guides/chapter/textiles-juki-straight-stitch",
+        "https://wiki.protohaven.org/books/tool-guides/chapter/textiles-juki-walking-foot",
+        "https://wiki.protohaven.org/books/tool-guides/chapter/textiles-serger",
+        "https://wiki.protohaven.org/books/tool-guides/chapter/textiles-embroidery-machine",
+        "https://hackpgh.org/",
+        "https://www.hackpgh.org/fabrication-arts",
+        "https://hackpgh.org/equipment-list",
+        "https://hackpgh.org/rules-and-regulations",
+        "https://cutandsewstudio.com/faqs/"
+      ],
+      "source_check": {
+        "date": "2026-12-27",
+        "summary": "Compared independent studio schedules, machine access, open-studio availability, makerspace training and monthly dues. Checked work before class and the library loan alternative, confirmed no new open-studio dates. Reviewed two conflicting evening schedules."
+      }
+    },
+    {
+      "section": "guides",
+      "slug": "plan-frick-pittsburgh-campus-visit",
+      "url": "https://www.thepittsburghwire.com/guides/plan-frick-pittsburgh-campus-visit/",
+      "status": "update_verified",
+      "production_commit": "be26f9b74b1e7a2ced05f87b433ba795025002be",
+      "content_review": "Compared the free car and art museums, ground floor open house, ticketed Clayton tour and holiday sellout. Verified Winterfest hours, visitor access and distinct admission dates. Linked the current museum and event coverage.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/guides/plan-frick-pittsburgh-campus-visit/",
+        "verified_at": "2026-12-28T02:22:43.243256+00:00",
+        "http": 200,
+        "words": 2402,
+        "body_sha256": "2ecc87024b4800c03c6fab5ee8ab0a1a1ddff75f88852ce515b6a553fc6f24ce",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-27"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_paragraph_words_chrome": 2402,
+        "horizontal_overflow_px": 0,
+        "missing_fragments": 0,
+        "news_sitemap_occurrences": 0,
+        "main_sitemap_occurrences": 1,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission."
+      },
+      "follow_up_check_from": "2026-12-31",
+      "follow_up": "Check January 1 holiday closure and January 12 tours. Retire holiday programming January 4. Recheck January 16 free event, February 6 exhibition.",
+      "follow_up_sources": [
+        "https://www.thefrickpittsburgh.org/Winterfest",
+        "https://www.thefrickpittsburgh.org/plan-your-visit",
+        "https://www.thefrickpittsburgh.org/Event-General-Site-Admission",
+        "https://www.rideprt.org/",
+        "https://www.thefrickpittsburgh.org/Files/Admin/Frick_SiteMap-080525.pdf?d=20251217112627",
+        "https://www.thefrickpittsburgh.org/Exhibition-Tapun-Sa-Win",
+        "https://www.thefrickpittsburgh.org/Exhibition-Chinese-Porcelains-from-the-collection",
+        "https://www.thefrickpittsburgh.org/thefrickartmuseum",
+        "https://www.thefrickpittsburgh.org/Event-Car-and-Carriage-Museum",
+        "https://www.thefrickpittsburgh.org/Event-Wild-Goose-Chase-Scavenger-Hunt",
+        "https://www.thefrickpittsburgh.org/Exhibition-Duquesne-SoundWalk-at-the-Frick",
+        "https://www.fricksoundwalk.com/",
+        "https://www.thefrickpittsburgh.org/Event-Signature-Clayton-Tour-Experience-Gilded-Not-Golden",
+        "https://www.thefrickpittsburgh.org/clayton",
+        "https://www.thefrickpittsburgh.org/accessibility",
+        "https://www.thefrickpittsburgh.org/knowbeforeyougo",
+        "https://www.thefrickpittsburgh.org/cafe",
+        "https://www.thefrickpittsburgh.org/Event-Symphony-of-Nature-Winter-Sound-Bath-Concert",
+        "https://www.thefrickpittsburgh.org/Exhibition-Soul-Sound-Voice-Watercolors-by-Jerry-Pinkney"
+      ],
+      "source_check": {
+        "date": "2026-12-27",
+        "summary": "Compared the free car and art museums, ground floor open house, ticketed Clayton tour and holiday sellout. Verified Winterfest hours, visitor access and distinct admission dates. Linked the current museum and event coverage."
+      }
+    },
+    {
+      "section": "news",
+      "slug": "pittsburgh-craft-classes-glass-clay-fiber-three-studios",
+      "url": "https://www.thepittsburghwire.com/news/pittsburgh-craft-classes-glass-clay-fiber-three-studios",
+      "status": "update_verified",
+      "production_commit": "be26f9b74b1e7a2ced05f87b433ba795025002be",
+      "content_review": "Checked three distinct arts experiences. Compared $55 vs $30 glass options, collection times, ages, steps and accessible entrances. Distinguished waitlists from open seats and compared loom programs.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/pittsburgh-craft-classes-glass-clay-fiber-three-studios",
+        "verified_at": "2026-12-28T02:22:43.249824+00:00",
+        "http": 200,
+        "words": 2632,
+        "body_sha256": "2c6a1ec09845dfdf4232b6a89b2799b1648e1c14c5dfe780495df901cb09aae0",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-27"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_paragraph_words_chrome": 2632,
+        "horizontal_overflow_px": 0,
+        "missing_fragments": 0,
+        "news_sitemap_occurrences": 0,
+        "main_sitemap_occurrences": 1,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission."
+      },
+      "follow_up_check_from": "2027-01-02",
+      "follow_up": "Verify January 9 and 29 glass places, January 12 class registrations, January 22 waitlist and holiday announcements.",
+      "follow_up_sources": [
+        "https://www.pittsburghglasscenter.org/event/walk-in-make-it-now/2027-01-09/",
+        "https://www.pittsburghglasscenter.org/plan-a-visit/",
+        "https://www.pittsburghglasscenter.org/class-details/?classId=c2c3527ad65c11f185ff0affe5650d13",
+        "https://www.pittsburghglasscenter.org/class-details/?classId=be8c4380d65c11f185ff0affe5650d13",
+        "https://www.pittsburghglasscenter.org/class-details/?classId=2d2b5554f36c11f185ff0affe5650d13",
+        "https://www.pittsburghglasscenter.org/frequently-asked-questions/",
+        "https://www.pittsburghglasscenter.org/class-policies/",
+        "https://unionproject.org/events/january-clay-play-snow-pal-dish/",
+        "https://unionproject.org/events/clay-lamps-light-up-the-winter/",
+        "https://unionproject.org/events/wheel-101-morning-edition/",
+        "https://unionproject.org/events/wheel-101-11/",
+        "https://unionproject.org/visit/",
+        "https://contemporarycraft.org/event/intro-to-weaving-on-a-rigid-heddle-loom-series-with-jasmine-min-davis/",
+        "https://contemporarycraft.org/event/weekend-101-introduction-to-weaving-on-a-floor-loom-with-jamie-boyle/",
+        "https://www.eventbrite.com/e/intro-to-weaving-on-a-rigid-heddle-loom-series-with-jasmine-min-davis-registration-2005578104098?aff=oddtdtcreator",
+        "https://www.eventbrite.com/e/1998997087099?aff=oddtdtcreator",
+        "https://contemporarycraft.org/visit-and-contact/visit-or-contact-us/"
+      ],
+      "source_check": {
+        "date": "2026-12-27",
+        "summary": "Checked three distinct arts experiences. Compared $55 vs $30 glass options, collection times, ages, steps and accessible entrances. Distinguished waitlists from open seats and compared loom programs."
+      }
+    },
+    {
+      "section": "news",
+      "slug": "pittsburgh-adult-sewing-lessons-three-learning-options",
+      "url": "https://www.thepittsburghwire.com/news/pittsburgh-adult-sewing-lessons-three-learning-options",
+      "status": "update_verified",
+      "production_commit": "be26f9b74b1e7a2ced05f87b433ba795025002be",
+      "content_review": "Verified the $60 morning session, sold-out January options and $78 apron class. Explained the January 8 conflict and where to check current openings. Clarified machine and materials arrangements.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/pittsburgh-adult-sewing-lessons-three-learning-options",
+        "verified_at": "2026-12-28T02:22:43.255484+00:00",
+        "http": 200,
+        "words": 2343,
+        "body_sha256": "06a39649653875107e217441524114a4aad1c08492ff0b7fba1b5cd3be8c5be1",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-27"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_paragraph_words_chrome": 2343,
+        "horizontal_overflow_px": 0,
+        "missing_fragments": 0,
+        "news_sitemap_occurrences": 0,
+        "main_sitemap_occurrences": 1,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission."
+      },
+      "follow_up_check_from": "2027-01-01",
+      "follow_up": "Check noon pattern registration and January 12 seating. Refresh apron and January 18 class options after earlier classes end.",
+      "follow_up_sources": [
+        "https://cutandsewstudio.com/class/intro-to-sewing-for-adults/",
+        "https://www.workshoppgh.com/classes",
+        "https://www.workshoppgh.com/product/sew101-april9sun23/DXYHMNG65B54MRBVO4SXZQQJ?cs=true&cst=custom",
+        "https://www.firecrackerfabrics.com/shop/Cut-and-Sew-Studio-Class-Supplies.htm",
+        "https://www.firecrackerfabrics.com/facts-faqs-frequently-asked-questions.htm",
+        "https://www.workshoppgh.com/product/sew101-april9sun23/KDVZHIZGMUED6OE6IZWVE5Z3?cs=true&cst=custom",
+        "https://www.workshoppgh.com/product/sew101-april9sun23/QXEDHB5XEIU7JZB7DNZT6Z42?cs=true&cst=custom",
+        "https://cutandsewstudio.com/class/basics-of-working-with-a-pattern/",
+        "https://cutandsewstudio.com/registration-policies/",
+        "https://www.oldflamemending.com/lessons",
+        "https://www.oldflamemending.com/",
+        "https://cutandsewstudio.com/class/assisted-open-studio-workshop/"
+      ],
+      "source_check": {
+        "date": "2026-12-27",
+        "summary": "Verified the $60 morning session, sold-out January options and $78 apron class. Explained the January 8 conflict and where to check current openings. Clarified machine and materials arrangements."
+      }
+    },
+    {
+      "section": "news",
+      "slug": "pittsburgh-craft-supply-donation-guide",
+      "url": "https://www.thepittsburghwire.com/news/pittsburgh-craft-supply-donation-guide",
+      "status": "update_verified",
+      "production_commit": "be26f9b74b1e7a2ced05f87b433ba795025002be",
+      "content_review": "Compared preferred intake times with shop hours and mask rules. Flagged holiday closure and nine temporary holds. Checked the copier-box limit, stackable boxes, appointments, pickup fees, donation categories, alternate destinations and separate dock hours.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/pittsburgh-craft-supply-donation-guide",
+        "verified_at": "2026-12-28T02:22:43.260798+00:00",
+        "http": 200,
+        "words": 2405,
+        "body_sha256": "fe1ebe30596b8481a0e14dc5ec1a4892bdebc22f88aaaf3ec0342e9bf9467b50",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-27"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_paragraph_words_chrome": 2405,
+        "horizontal_overflow_px": 0,
+        "missing_fragments": 0,
+        "news_sitemap_occurrences": 0,
+        "main_sitemap_occurrences": 1,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission."
+      },
+      "follow_up_check_from": "2027-01-02",
+      "follow_up": "Check reopening, remove holiday notices and recheck temporary donation holds, Square booking and receiving dock schedule.",
+      "follow_up_sources": [
+        "https://pccr.org/",
+        "https://pccr.org/material-donations/material-donations-2/",
+        "https://pccr.org/material-donations/donation-guide/",
+        "https://pccr.org/material-donations/material-donations-b-np/",
+        "https://pccr.org/material-donations/business-pickup-service/",
+        "https://pccr.org/visit/",
+        "https://cjreuse.org/materials/",
+        "https://www.goodwillswpa.org/donate/homepickup/",
+        "https://prc.org/workshops-collection-events/collection-events/household-chemicals/",
+        "https://www.pittsburghpa.gov/Resident-Services/Trash-Recycling/Drop-Off-Info-Additional-Resources/Recycling-Drop-Off-Locations",
+        "https://cjreuse.org/donate/",
+        "https://pccr.org/material-donations/elsewhere-2/"
+      ],
+      "source_check": {
+        "date": "2026-12-27",
+        "summary": "Compared preferred intake times with shop hours and mask rules. Flagged holiday closure and nine temporary holds. Checked the copier-box limit, stackable boxes, appointments, pickup fees, donation categories, alternate destinations and separate dock hours."
+      }
+    },
+    {
+      "section": "news",
+      "slug": "pittsburgh-group-clay-workshops-planning-guide",
+      "url": "https://www.thepittsburghwire.com/news/pittsburgh-group-clay-workshops-planning-guide",
+      "status": "update_verified",
+      "production_commit": "be26f9b74b1e7a2ced05f87b433ba795025002be",
+      "content_review": "Compared eight-person costs including tax treatment and pickup versus hands-on sessions. Checked three first-party studio calendars, private minimums, sold out dates and whether firing is included.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/pittsburgh-group-clay-workshops-planning-guide",
+        "verified_at": "2026-12-28T02:22:43.265632+00:00",
+        "http": 200,
+        "words": 2517,
+        "body_sha256": "3125bb3483e978befc9ba3c77abc3b4fabacd17a528bce96cd10ce0606750731",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-27"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_paragraph_words_chrome": 2517,
+        "horizontal_overflow_px": 0,
+        "missing_fragments": 0,
+        "news_sitemap_occurrences": 0,
+        "main_sitemap_occurrences": 1,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission."
+      },
+      "follow_up_check_from": "2027-01-02",
+      "follow_up": "Recheck January class inventory, pickup arrangements, room sizes, private quote terms and birthday deposits.",
+      "follow_up_sources": [
+        "https://thatpotteryplacepittsburgh.com/pottery-wheels-lessons",
+        "https://thatpotteryplacepittsburgh.com/pottery-wheel-party",
+        "https://thatpotteryplacepittsburgh.com/parties-and-groups",
+        "https://pittsburghpottery.com/products/weekend-wheel-throwing",
+        "https://pittsburghpottery.com/collections/classes",
+        "https://www.katylynnpottery.com/",
+        "https://www.katylynnpottery.com/private-events-1",
+        "https://unionproject.org/group-programs-mobile-studio/",
+        "https://unionproject.org/visit/",
+        "https://fireborn.com/private-lessons/",
+        "https://unionproject.org/events/january-clay-play-snow-pal-dish/",
+        "https://unionproject.org/events/wheel-101-morning-edition/"
+      ],
+      "source_check": {
+        "date": "2026-12-27",
+        "summary": "Compared eight-person costs including tax treatment and pickup versus hands-on sessions. Checked three first-party studio calendars, private minimums, sold out dates and whether firing is included."
+      }
+    },
+    {
+      "section": "news",
+      "slug": "pittsburgh-repair-cafe-construction-junction-december-2026",
+      "url": "https://www.thepittsburghwire.com/news/pittsburgh-repair-cafe-construction-junction-december-2026",
+      "status": "update_verified",
+      "production_commit": "be26f9b74b1e7a2ced05f87b433ba795025002be",
+      "content_review": "Reported the corrected January 9 meeting and January 2 inventory closure. Checked six stations, hours, age and arrival rules, accessibility, parking and February 6 calendar. Preserved historic December reporting and linked tool borrowing and bike help.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/pittsburgh-repair-cafe-construction-junction-december-2026",
+        "verified_at": "2026-12-28T02:22:43.270160+00:00",
+        "http": 200,
+        "words": 2477,
+        "body_sha256": "c605264a0385d5384d175baffd23b32ca052e5f99e5eb3ceb7a57e3b9958cf50",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-27"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_paragraph_words_chrome": 2477,
+        "horizontal_overflow_px": 0,
+        "missing_fragments": 0,
+        "news_sitemap_occurrences": 0,
+        "main_sitemap_occurrences": 1,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission."
+      },
+      "follow_up_check_from": "2027-01-07",
+      "follow_up": "Check the calendar and dated entry together, confirm January 9 stations and accessibility, then review February 6 after the January meetup.",
+      "follow_up_sources": [
+        "https://www.repaircafepgh.com/events/2026-dec-repair-cafe-elgdf",
+        "https://www.repaircafepgh.com/events",
+        "https://cjreuse.org/events/",
+        "https://www.repaircafepgh.com/news/may-repair-caf-recap",
+        "https://www.repaircafepgh.com/events/2026-dec-repair-cafe",
+        "https://www.repaircafepgh.com/news/who-can-volunteer-at-repair-caf-pittsburgh-kzpaa",
+        "https://www.repaircafepgh.com/about",
+        "https://www.repaircafe.org/en/house-rules/",
+        "https://www.repaircafepgh.com/",
+        "https://cjreuse.org/materials/",
+        "https://pccr.org/material-donations/donation-guide/",
+        "https://www.epa.gov/recycle/used-lithium-ion-batteries",
+        "https://www.repaircafepgh.com/news/who-can-volunteer-at-repair-caf-pittsburgh",
+        "https://www.repaircafepgh.com/get-involved/volunteer"
+      ],
+      "source_check": {
+        "date": "2026-12-27",
+        "summary": "Reported the corrected January 9 meeting and January 2 inventory closure. Checked six stations, hours, age and arrival rules, accessibility, parking and February 6 calendar. Preserved historic December reporting and linked tool borrowing and bike help."
+      },
+      "search_console": {
+        "previous_observation": {
+          "status": "inspection pending",
+          "next_check": "2026-12-03",
+          "public_query": "Pittsburgh Repair Cafe Construction Junction December 5 2026"
+        },
+        "status": "indexed",
+        "inspection_result": "URL is on Google. Page is indexed.",
+        "checked_at": "2026-12-27",
+        "source": "Google Search Console URL Inspection in Chrome, www URL-prefix property. Exact inspected URL verified before reading page indexing.",
+        "next_check": "2027-01-10"
+      }
+    }
+  ],
+  "preflight": {
+    "repeatable_search_benchmarks": {
+      "measurement": "Exact queries in Chrome with pws=0, visible Web headings, IP location and URL versus leading sources. Observe rank independently from submissions. Use direct GSC for clicks and impressions.",
+      "entries": [
+        {
+          "section": "news",
+          "slug": "pittsburgh-diy-resources-tool-library-bike-shop-makerspace",
+          "query": "Pittsburgh tool library tool borrowing",
+          "baseline": {
+            "checked_at": "2026-12-27",
+            "footer_location": "Zelienople, Pennsylvania",
+            "source": "Chrome Google Web pws=0, results not personalized. Position among visible linked web headings. Measured in Chrome before publishing this refresh.",
+            "wire_article_on_first_page": false,
+            "wire_web_result_position": null,
+            "leading_relevant_sites": [
+              "millvalelibrary.org",
+              "aclalibraries.org",
+              "midtoolibrary.org",
+              "carnegielibrary.org",
+              "reddit.com"
+            ],
+            "linked_web_headings_checked": 8
+          },
+          "next_check": "2027-01-03",
+          "capture": "Check unchanged query and exact article on Google Web in Chrome, record footer, normal result position, competing outlets and GSC URL metrics separately.",
+          "canonical_url": "https://www.thepittsburghwire.com/news/pittsburgh-diy-resources-tool-library-bike-shop-makerspace"
+        },
+        {
+          "section": "news",
+          "slug": "pittsburgh-independent-sewing-workspaces",
+          "query": "Pittsburgh sewing studio rental",
+          "baseline": {
+            "checked_at": "2026-12-27",
+            "footer_location": "Zelienople, Pennsylvania",
+            "source": "Chrome Google Web pws=0, results not personalized. Position among visible linked web headings. Measured in Chrome before publishing this refresh.",
+            "wire_article_on_first_page": false,
+            "wire_web_result_position": null,
+            "leading_relevant_sites": [
+              "contemporarycraft.org",
+              "pittsburghartscouncil.org",
+              "cutandsewstudio.com",
+              "thecampcouture.com",
+              "facebook.com"
+            ],
+            "linked_web_headings_checked": 9
+          },
+          "next_check": "2027-01-03",
+          "capture": "Check unchanged query and exact article on Google Web in Chrome, record footer, normal result position, competing outlets and GSC URL metrics separately.",
+          "canonical_url": "https://www.thepittsburghwire.com/news/pittsburgh-independent-sewing-workspaces"
+        },
+        {
+          "section": "guides",
+          "slug": "plan-frick-pittsburgh-campus-visit",
+          "query": "The Frick Pittsburgh free admission",
+          "baseline": {
+            "checked_at": "2026-12-27",
+            "footer_location": "Zelienople, Pennsylvania",
+            "source": "Chrome Google Web pws=0, results not personalized. Position among visible linked web headings. Measured in Chrome before publishing this refresh.",
+            "wire_article_on_first_page": false,
+            "wire_web_result_position": null,
+            "leading_relevant_sites": [
+              "thefrickpittsburgh.org",
+              "frick.org",
+              "facebook.com",
+              "visitpittsburgh.com"
+            ],
+            "linked_web_headings_checked": 8
+          },
+          "next_check": "2027-01-03",
+          "capture": "Check unchanged query and exact article on Google Web in Chrome, record footer, normal result position, competing outlets and GSC URL metrics separately.",
+          "canonical_url": "https://www.thepittsburghwire.com/guides/plan-frick-pittsburgh-campus-visit/"
+        },
+        {
+          "section": "news",
+          "slug": "pittsburgh-craft-classes-glass-clay-fiber-three-studios",
+          "query": "Pittsburgh glass clay fiber classes",
+          "baseline": {
+            "checked_at": "2026-12-27",
+            "footer_location": "Zelienople, Pennsylvania",
+            "source": "Chrome Google Web pws=0, results not personalized. Position among visible linked web headings. Measured in Chrome before publishing this refresh.",
+            "wire_article_on_first_page": true,
+            "wire_web_result_position": 2,
+            "leading_relevant_sites": [
+              "pittsburghglasscenter.org",
+              "fireborn.com",
+              "campcopeland.com",
+              "pittsburghglasscenter.coursestorm.com",
+              "thatpotteryplacepittsburgh.com"
+            ],
+            "linked_web_headings_checked": 9
+          },
+          "next_check": "2027-01-03",
+          "capture": "Check unchanged query and exact article on Google Web in Chrome, record footer, normal result position, competing outlets and GSC URL metrics separately.",
+          "canonical_url": "https://www.thepittsburghwire.com/news/pittsburgh-craft-classes-glass-clay-fiber-three-studios"
+        },
+        {
+          "section": "news",
+          "slug": "pittsburgh-adult-sewing-lessons-three-learning-options",
+          "query": "Pittsburgh sewing classes beginners",
+          "baseline": {
+            "checked_at": "2026-12-27",
+            "footer_location": "Zelienople, Pennsylvania",
+            "source": "Chrome Google Web pws=0, results not personalized. Position among visible linked web headings. Measured in Chrome before publishing this refresh.",
+            "wire_article_on_first_page": false,
+            "wire_web_result_position": null,
+            "leading_relevant_sites": [
+              "cutandsewstudio.com",
+              "yelp.com",
+              "shopcommunityed.ccac.edu",
+              "reddit.com",
+              "facebook.com",
+              "prototypepgh.org"
+            ],
+            "linked_web_headings_checked": 8
+          },
+          "next_check": "2027-01-03",
+          "capture": "Check unchanged query and exact article on Google Web in Chrome, record footer, normal result position, competing outlets and GSC URL metrics separately.",
+          "canonical_url": "https://www.thepittsburghwire.com/news/pittsburgh-adult-sewing-lessons-three-learning-options"
+        },
+        {
+          "section": "news",
+          "slug": "pittsburgh-craft-supply-donation-guide",
+          "query": "Pittsburgh craft supply donation",
+          "baseline": {
+            "checked_at": "2026-12-27",
+            "footer_location": "Zelienople, Pennsylvania",
+            "source": "Chrome Google Web pws=0, results not personalized. Position among visible linked web headings. Measured in Chrome before publishing this refresh.",
+            "wire_article_on_first_page": true,
+            "wire_web_result_position": 3,
+            "leading_relevant_sites": [
+              "pccr.org",
+              "facebook.com",
+              "psychology.pitt.edu",
+              "ktvz.com",
+              "m.yelp.com"
+            ],
+            "linked_web_headings_checked": 8
+          },
+          "next_check": "2027-01-03",
+          "capture": "Check unchanged query and exact article on Google Web in Chrome, record footer, normal result position, competing outlets and GSC URL metrics separately.",
+          "canonical_url": "https://www.thepittsburghwire.com/news/pittsburgh-craft-supply-donation-guide"
+        },
+        {
+          "section": "news",
+          "slug": "pittsburgh-group-clay-workshops-planning-guide",
+          "query": "Pittsburgh group pottery workshops",
+          "baseline": {
+            "checked_at": "2026-12-27",
+            "footer_location": "Zelienople, Pennsylvania",
+            "source": "Chrome Google Web pws=0, results not personalized. Position among visible linked web headings. Measured in Chrome before publishing this refresh.",
+            "wire_article_on_first_page": false,
+            "wire_web_result_position": null,
+            "leading_relevant_sites": [
+              "pittsburghpottery.com",
+              "unionproject.org",
+              "katiesclaystudio.com",
+              "thatpotteryplacepittsburgh.com",
+              "pghartsmedia.org"
+            ],
+            "linked_web_headings_checked": 8
+          },
+          "next_check": "2027-01-03",
+          "capture": "Check unchanged query and exact article on Google Web in Chrome, record footer, normal result position, competing outlets and GSC URL metrics separately.",
+          "canonical_url": "https://www.thepittsburghwire.com/news/pittsburgh-group-clay-workshops-planning-guide"
+        },
+        {
+          "section": "news",
+          "slug": "pittsburgh-repair-cafe-construction-junction-december-2026",
+          "query": "Pittsburgh Repair Cafe January 2027",
+          "baseline": {
+            "checked_at": "2026-12-27",
+            "footer_location": "Zelienople, Pennsylvania",
+            "source": "Chrome Google Web pws=0, results not personalized. Position among visible linked web headings. Measured in Chrome before publishing this refresh.",
+            "wire_article_on_first_page": true,
+            "wire_web_result_position": 2,
+            "leading_relevant_sites": [
+              "repaircafepgh.com",
+              "instagram.com",
+              "app.betterimpact.com",
+              "facebook.com",
+              "cjreuse.org"
+            ],
+            "linked_web_headings_checked": 9
+          },
+          "next_check": "2027-01-03",
+          "capture": "Check unchanged query and exact article on Google Web in Chrome, record footer, normal result position, competing outlets and GSC URL metrics separately.",
+          "canonical_url": "https://www.thepittsburghwire.com/news/pittsburgh-repair-cafe-construction-junction-december-2026"
+        }
+      ]
+    }
+  },
+  "search_submission_receipts": {
+    "date": "2026-12-27",
+    "indexnow": {
+      "http_status": 200,
+      "canonical_urls": [
+        "https://www.thepittsburghwire.com/news/pittsburgh-diy-resources-tool-library-bike-shop-makerspace",
+        "https://www.thepittsburghwire.com/news/pittsburgh-independent-sewing-workspaces",
+        "https://www.thepittsburghwire.com/guides/plan-frick-pittsburgh-campus-visit/",
+        "https://www.thepittsburghwire.com/news/pittsburgh-craft-classes-glass-clay-fiber-three-studios",
+        "https://www.thepittsburghwire.com/news/pittsburgh-adult-sewing-lessons-three-learning-options",
+        "https://www.thepittsburghwire.com/news/pittsburgh-craft-supply-donation-guide",
+        "https://www.thepittsburghwire.com/news/pittsburgh-group-clay-workshops-planning-guide",
+        "https://www.thepittsburghwire.com/news/pittsburgh-repair-cafe-construction-junction-december-2026"
+      ],
+      "receipts": [
+        {
+          "urls": [
+            "https://www.thepittsburghwire.com/news/pittsburgh-diy-resources-tool-library-bike-shop-makerspace",
+            "https://www.thepittsburghwire.com/news/pittsburgh-independent-sewing-workspaces",
+            "https://www.thepittsburghwire.com/guides/plan-frick-pittsburgh-campus-visit/",
+            "https://www.thepittsburghwire.com/news/pittsburgh-craft-classes-glass-clay-fiber-three-studios",
+            "https://www.thepittsburghwire.com/news/pittsburgh-adult-sewing-lessons-three-learning-options",
+            "https://www.thepittsburghwire.com/news/pittsburgh-craft-supply-donation-guide",
+            "https://www.thepittsburghwire.com/news/pittsburgh-group-clay-workshops-planning-guide",
+            "https://www.thepittsburghwire.com/news/pittsburgh-repair-cafe-construction-junction-december-2026"
+          ],
+          "submitted": "2026-12-28T02:22:43.969853+00:00",
+          "key_checked": true,
+          "http": 200,
+          "response": ""
+        }
+      ]
+    },
+    "brave": {
+      "directly_accepted_urls": [
+        "https://www.thepittsburghwire.com/news/pittsburgh-diy-resources-tool-library-bike-shop-makerspace",
+        "https://www.thepittsburghwire.com/news/pittsburgh-independent-sewing-workspaces",
+        "https://www.thepittsburghwire.com/guides/plan-frick-pittsburgh-campus-visit/",
+        "https://www.thepittsburghwire.com/news/pittsburgh-craft-classes-glass-clay-fiber-three-studios",
+        "https://www.thepittsburghwire.com/news/pittsburgh-adult-sewing-lessons-three-learning-options",
+        "https://www.thepittsburghwire.com/news/pittsburgh-craft-supply-donation-guide",
+        "https://www.thepittsburghwire.com/news/pittsburgh-group-clay-workshops-planning-guide",
+        "https://www.thepittsburghwire.com/news/pittsburgh-repair-cafe-construction-junction-december-2026"
+      ],
+      "confirmation": "Success. Thank you for your submission."
+    },
+    "follow_up_batches": [
+      {
+        "date": "2026-12-27",
+        "urls": [
+          "https://www.thepittsburghwire.com/news/pittsburgh-diy-resources-tool-library-bike-shop-makerspace",
+          "https://www.thepittsburghwire.com/news/pittsburgh-independent-sewing-workspaces",
+          "https://www.thepittsburghwire.com/guides/plan-frick-pittsburgh-campus-visit/",
+          "https://www.thepittsburghwire.com/news/pittsburgh-craft-classes-glass-clay-fiber-three-studios",
+          "https://www.thepittsburghwire.com/news/pittsburgh-adult-sewing-lessons-three-learning-options",
+          "https://www.thepittsburghwire.com/news/pittsburgh-craft-supply-donation-guide",
+          "https://www.thepittsburghwire.com/news/pittsburgh-group-clay-workshops-planning-guide",
+          "https://www.thepittsburghwire.com/news/pittsburgh-repair-cafe-construction-junction-december-2026"
+        ],
+        "indexnow_http_status": 200,
+        "brave_direct_confirmed": true
+      }
+    ]
+  },
+  "direct_brave_remaining": 0,
+  "related_commits": [
+    "be26f9b74b1e7a2ced05f87b433ba795025002be"
+  ],
+  "updated_navigation": {
+    "verification": [
+      {
+        "url": "https://www.thepittsburghwire.com/news/",
+        "status": 200,
+        "canonical": "https://www.thepittsburghwire.com/news/",
+        "verified": "2026-12-28T02:22:42.886795+00:00",
+        "linked": [
+          "https://www.thepittsburghwire.com/news/pittsburgh-diy-resources-tool-library-bike-shop-makerspace",
+          "https://www.thepittsburghwire.com/news/pittsburgh-independent-sewing-workspaces",
+          "https://www.thepittsburghwire.com/news/pittsburgh-craft-classes-glass-clay-fiber-three-studios",
+          "https://www.thepittsburghwire.com/news/pittsburgh-adult-sewing-lessons-three-learning-options",
+          "https://www.thepittsburghwire.com/news/pittsburgh-craft-supply-donation-guide",
+          "https://www.thepittsburghwire.com/news/pittsburgh-group-clay-workshops-planning-guide",
+          "https://www.thepittsburghwire.com/news/pittsburgh-repair-cafe-construction-junction-december-2026"
+        ],
+        "links_match": true
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/news/neighborhoods/",
+        "status": 200,
+        "canonical": "https://www.thepittsburghwire.com/news/neighborhoods/",
+        "verified": "2026-12-28T02:22:42.924648+00:00",
+        "linked": [
+          "https://www.thepittsburghwire.com/news/pittsburgh-independent-sewing-workspaces",
+          "https://www.thepittsburghwire.com/news/pittsburgh-craft-classes-glass-clay-fiber-three-studios",
+          "https://www.thepittsburghwire.com/news/pittsburgh-craft-supply-donation-guide",
+          "https://www.thepittsburghwire.com/news/pittsburgh-group-clay-workshops-planning-guide",
+          "https://www.thepittsburghwire.com/news/pittsburgh-repair-cafe-construction-junction-december-2026"
+        ],
+        "links_match": true
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/news/business/",
+        "status": 200,
+        "canonical": "https://www.thepittsburghwire.com/news/business/",
+        "verified": "2026-12-28T02:22:42.842718+00:00",
+        "linked": [
+          "https://www.thepittsburghwire.com/news/pittsburgh-diy-resources-tool-library-bike-shop-makerspace",
+          "https://www.thepittsburghwire.com/news/pittsburgh-adult-sewing-lessons-three-learning-options"
+        ],
+        "links_match": true
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/news/resident-resources/",
+        "status": 200,
+        "canonical": "https://www.thepittsburghwire.com/news/resident-resources/",
+        "verified": "2026-12-28T02:22:42.852473+00:00",
+        "linked": [
+          "https://www.thepittsburghwire.com/news/pittsburgh-repair-cafe-construction-junction-december-2026"
+        ],
+        "links_match": true
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/best/things-to-do/itineraries/pittsburgh-east-end-art-and-gardens/",
+        "status": 200,
+        "canonical": "https://www.thepittsburghwire.com/best/things-to-do/itineraries/pittsburgh-east-end-art-and-gardens/",
+        "verified": "2026-12-28T02:22:42.776348+00:00",
+        "linked": [
+          "https://www.thepittsburghwire.com/guides/plan-frick-pittsburgh-campus-visit/"
+        ],
+        "links_match": true
+      }
+    ],
+    "indexnow_http": 200,
+    "brave_direct_confirmed": true,
+    "submitted": "2026-12-28T02:22:43.812031+00:00",
+    "receipt": {
+      "urls": [
+        "https://www.thepittsburghwire.com/news/",
+        "https://www.thepittsburghwire.com/news/neighborhoods/",
+        "https://www.thepittsburghwire.com/news/business/",
+        "https://www.thepittsburghwire.com/news/resident-resources/",
+        "https://www.thepittsburghwire.com/best/things-to-do/itineraries/pittsburgh-east-end-art-and-gardens/"
+      ],
+      "submitted": "2026-12-28T02:22:43.812031+00:00",
+      "key_checked": true,
+      "http": 200,
+      "response": ""
+    },
+    "scope": "News, business, neighborhoods and resident resources plus the East End art itinerary linking to the Frick."
+  }
+}
