@@ -276,6 +276,32 @@ def reference(item, by_slug, city):
 
 # Keep the map and the reporting on the same canonical page.
 VISIT_GUIDES = {
+    'east-allegheny': (
+        'East Allegheny, Pittsburgh guide to Deutschtown shows and buses',
+        'Compare five January shows under $14 at The Government Center, find which act has a February ticket and follow the Clark family’s story along East Ohio Street.',
+        'The Government Center and East Ohio Street',
+    ),
+    'east-carnegie': (
+        'East Carnegie, Pittsburgh guide to Bishop Canevin visits and aid',
+        'Check the January 8 magnet cutoff, February 4 visit and February 13 test. Compare two tuition years, family travel, the aid session and the East Carnegie playground.',
+        'Morange Road tours and high school options',
+    ),
+    'elliott': (
+        'Elliott, Pittsburgh guide to the winter skyline and two parks',
+        'Check sunrise at the overlook, find a neighborhood mosaic, help count birds on February 12–15 and compare picnic shelters at two Elliott parks.',
+        'West End Overlook and the Walbridge Street mosaic',
+    ),
+    'esplen': (
+        'Esplen, Pittsburgh guide to the Linden Street crossing and winter help',
+        'Compare project timelines at Linden, Stafford and West Carson. Find help with snow, sidewalk repairs, a block cleanup and Chartiers Creek volunteering in Esplen.',
+        'Linden Street Gateway and Chartiers Creek',
+    ),
+    'friendship': (
+        'Friendship, Pittsburgh guide to Baum Grove and the house tour',
+        'Save the October 3 house tour date, compare January meetings, reserve Baum Grove, join a block cleanup or ask about the Friendship school’s next chapter.',
+        'Baum Grove, school applications and the house tour',
+    ),
+
     'chartiers-city': (
         'Chartiers City, Pittsburgh guide to Route 27 and Chartiers Park',
         'Find six city bus stops in Chartiers City and compare $130 and $162 shelters. Check the playground address, spring games and refund dates.',
