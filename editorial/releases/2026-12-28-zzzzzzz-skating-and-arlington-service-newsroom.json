@@ -1,0 +1,458 @@
+{
+  "date": "2026-12-28",
+  "status": "published_verified",
+  "production_commit": "1c424f22f3ed980f1cabd6c2cac81af568460160",
+  "quality_check": "4,945 pages, 225,762 local links, 51,494 structured references, 4,377 sitemap addresses and no validation errors. The new report appears once in News XML. The two November stories retain original dates. All three bodies and four navigation pages matched. Chrome count verified separately. No change to earlier publication dates.",
+  "entries": [
+    {
+      "section": "news",
+      "slug": "north-park-south-park-ice-skating-holiday-hours-prices-2026-2027",
+      "url": "https://www.thepittsburghwire.com/news/north-park-south-park-ice-skating-holiday-hours-prices-2026-2027",
+      "status": "updated_verified",
+      "production_commit": "1c424f22f3ed980f1cabd6c2cac81af568460160",
+      "content_review": "Checked individual ticket prices in Chrome and documented the weekday premium, precise online purchase cutoffs and route to the companion New Year booking report.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/north-park-south-park-ice-skating-holiday-hours-prices-2026-2027",
+        "verified_at": "2026-12-28T09:48:06.494104+00:00",
+        "http": 200,
+        "words": 2544,
+        "body_sha256": "776657cbf429dda6742bbb4f004fc2b0cf05ca15ebbb10cd8cc2db7d5ae09930",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-28"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_paragraph_words_chrome": 2544,
+        "count_note": "Counted visible main paragraphs. Excluded headings, related links and surrounding layout.",
+        "horizontal_overflow_px": 0,
+        "broken_fragment_targets": 0,
+        "main_sitemap_occurrences": 1,
+        "news_sitemap_occurrences": 1,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission.",
+        "brave_at": "2026-12-28T09:48:48.580Z",
+        "date_modified": "2026-12-28",
+        "headline_update": "Focused on the weekday prices in ticket details. Added three advance purchase cutoffs and a link to the earlier holiday guide."
+      },
+      "follow_up_check_from": "2026-12-30",
+      "follow_up": "Recheck remaining session prices and update the lead at the end of school break. Retire the weekday example after December 30.",
+      "follow_up_sources": [
+        "https://www.alleghenycounty.us/Parks-and-Events/Activities/Ice-Skating-and-Hockey/North-Park-Skating-Calendar",
+        "https://www.alleghenycounty.us/Parks-and-Events/Activities/Ice-Skating-and-Hockey/South-Park-Skating-Calendar",
+        "https://anc.apm.activecommunities.com/alleghenyparks/activity/search?activity_keyword=public+skate&activity_select_param=2&center_ids=2&onlineSiteId=0&viewMode=list",
+        "https://anc.apm.activecommunities.com/alleghenyparks/activity/search?activity_keyword=public+skate&activity_select_param=2&center_ids=3&onlineSiteId=0&viewMode=list",
+        "https://www.alleghenycounty.us/Parks-and-Events/Activities/Ice-Skating-and-Hockey",
+        "https://apm.activecommunities.com/alleghenyparks/Activity_Search/north-park---12-28-2026-public-skate-3-00pm-6-00pm/23396?locale=en-US",
+        "https://apm.activecommunities.com/alleghenyparks/Activity_Search/south-park---12-29-2026-public-skate-11-30am-2-30pm/23404?locale=en-US",
+        "https://apm.activecommunities.com/alleghenyparks/Activity_Search/south-park---1-2-2027-public-skate-11-30am-2-30pm/23463?locale=en-US",
+        "https://www.alleghenycounty.us/News-Articles/Allegheny-County-Press-Releases/December-2026/12-1-26-Ice-Rinks"
+      ],
+      "related_links": [
+        "/news/north-south-park-holiday-skating-december-2026",
+        "/news/pittsburgh-public-schools-winter-break-2026-2027",
+        "/news/pittsburgh-youth-hockey-beginners-winter-2027",
+        "/news/schenley-ice-rink-mascot-skate-family-prices-pittsburgh-2027",
+        "/news/highmark-first-night-pittsburgh-new-years-eve-2027",
+        "/news/first-day-hikes-near-pittsburgh-january-1-2027"
+      ],
+      "source_check": {
+        "date": "2026-12-28",
+        "summary": "Checked individual ticket prices in Chrome and documented the weekday premium, precise online purchase cutoffs and route to the companion New Year booking report."
+      },
+      "previous_version": "Same-day revision of the December 28 story. The first release includes the original live comparison and both submission confirmations."
+    },
+    {
+      "section": "news",
+      "slug": "north-south-park-holiday-skating-december-2026",
+      "url": "https://www.thepittsburghwire.com/news/north-south-park-holiday-skating-december-2026",
+      "status": "updated_verified",
+      "production_commit": "1c424f22f3ed980f1cabd6c2cac81af568460160",
+      "content_review": "Checked the date conflict against the registration title. Added holiday break fees and the separate price comparison with a date-specific link.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/north-south-park-holiday-skating-december-2026",
+        "verified_at": "2026-12-28T09:48:06.501730+00:00",
+        "http": 200,
+        "words": 2405,
+        "body_sha256": "233dde9f57e2c50e52c1c949acb129968a1da02f70d8fce820b9f95084e9008a",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-28"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_paragraph_words_chrome": 2405,
+        "count_note": "Counted visible main paragraphs. Excluded headings, related links and surrounding layout.",
+        "horizontal_overflow_px": 0,
+        "broken_fragment_targets": 0,
+        "main_sitemap_occurrences": 1,
+        "news_sitemap_occurrences": 0,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission.",
+        "brave_at": "2026-12-28T09:49:03.231Z",
+        "date_modified": "2026-12-28"
+      },
+      "follow_up_check_from": "2026-12-31",
+      "follow_up": "Contact rink if listing still shows conflicting years. Recheck January 3 and convert to ongoing coverage after the holiday.",
+      "follow_up_sources": [
+        "https://www.alleghenycounty.us/Parks-and-Events/Activities/Ice-Skating-and-Hockey/North-Park-Skating-Calendar",
+        "https://www.alleghenycounty.us/Parks-and-Events/Activities/Ice-Skating-and-Hockey/South-Park-Skating-Calendar",
+        "https://anc.apm.activecommunities.com/alleghenyparks/activity/search?activity_keyword=public+skate&activity_select_param=2&center_ids=2&onlineSiteId=0&viewMode=list",
+        "https://anc.apm.activecommunities.com/alleghenyparks/activity/search?activity_keyword=public+skate&activity_select_param=2&center_ids=3&onlineSiteId=0&viewMode=list",
+        "https://anc.apm.activecommunities.com/alleghenyparks/activity/search/detail/23335?onlineSiteId=0&from_original_cui=true",
+        "https://www.alleghenycounty.us/News-Articles/Allegheny-County-Press-Releases/December-2026/12-1-26-Ice-Rinks",
+        "https://www.alleghenycounty.us/Parks-and-Events/Activities/Ice-Skating-and-Hockey",
+        "https://www.facebook.com/AlleghenyCountyParks/",
+        "https://www.alleghenycounty.us/Parks-and-Events/Special-Events/Skate-into-the-Holidays"
+      ],
+      "related_links": [
+        "/news/north-park-south-park-ice-skating-holiday-hours-prices-2026-2027",
+        "/news/north-park-holiday-laser-show-december-2026",
+        "/news/schenley-ice-rink-mascot-skate-family-prices-pittsburgh-2027",
+        "/best/things-to-do/this-weekend/"
+      ],
+      "source_check": {
+        "date": "2026-12-28",
+        "summary": "Checked the date conflict against the registration title. Added holiday break fees and the separate price comparison with a date-specific link."
+      },
+      "previous_version": "Existing editorial page. Persistent URL and actual reporting update date."
+    },
+    {
+      "section": "news",
+      "slug": "pittsburgh-citisports-winter-futsal-registration-2027",
+      "url": "https://www.thepittsburghwire.com/news/pittsburgh-citisports-winter-futsal-registration-2027",
+      "status": "updated_verified",
+      "production_commit": "1c424f22f3ed980f1cabd6c2cac81af568460160",
+      "content_review": "Checked both younger futsal divisions alongside the regular game room program and school break schedule at Arlington. Included the center phone number, eligible ages and special hours.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/pittsburgh-citisports-winter-futsal-registration-2027",
+        "verified_at": "2026-12-28T09:48:06.508016+00:00",
+        "http": 200,
+        "words": 2191,
+        "body_sha256": "b27694cc625ce2531ab87dd638013615b8eb56a5cc6c5c17f39240e4f4450fc7",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-28"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_paragraph_words_chrome": 2191,
+        "count_note": "Counted visible main paragraphs. Excluded headings, related links and surrounding layout.",
+        "horizontal_overflow_px": 0,
+        "broken_fragment_targets": 0,
+        "main_sitemap_occurrences": 1,
+        "news_sitemap_occurrences": 0,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission.",
+        "brave_at": "2026-12-28T09:49:12.343Z",
+        "date_modified": "2026-12-28"
+      },
+      "follow_up_check_from": "2026-12-31",
+      "follow_up": "Retire camp hours after December 31, confirm holiday exceptions and match each division to the opening week beginning January 4.",
+      "follow_up_sources": [
+        "https://www.pittsburghpa.gov/Recreation-Events/CitiParks/CitiSports/Futsal",
+        "https://www.pittsburghpa.gov/Recreation-Events/CitiParks/Recreation-Centers/West-Penn-Recreation-Center",
+        "https://www.pittsburghpa.gov/Recreation-Events/CitiParks/Recreation-Centers/Phillips-Recreation-Center",
+        "https://www.pittsburghpa.gov/Recreation-Events/CitiParks/Recreation-Centers/Arlington-Recreation-Center",
+        "https://www.rideprt.org/globalassets/active-schedules/51.pdf",
+        "https://rideprt.org/globalassets/active-schedules/54.pdf",
+        "https://rideprt.org/globalassets/active-schedules/48.pdf",
+        "https://rideprt.org/Services/view-all-schedules/",
+        "https://rideprt.org/service-alerts-and-updates/detours/",
+        "https://www.ussoccer.com/soccer-forward/resource-hub/10-basic-futsal-rules",
+        "https://www.pittsburghpa.gov/Recreation-Events/CitiParks/CitiSports/Volleyball"
+      ],
+      "related_links": [
+        "/neighborhoods/arlington/",
+        "/guides/read-transit-service-alert/",
+        "/news/pittsburgh-free-youth-volleyball-west-penn-winter-2027"
+      ],
+      "source_check": {
+        "date": "2026-12-28",
+        "summary": "Checked both younger futsal divisions alongside the regular game room program and school break schedule at Arlington. Included the center phone number, eligible ages and special hours."
+      },
+      "previous_version": "Existing editorial page. Persistent URL and actual reporting update date."
+    }
+  ],
+  "preflight": {
+    "repeatable_search_benchmarks": {
+      "entries": []
+    }
+  },
+  "search_submission_receipts": {
+    "date": "2026-12-28",
+    "indexnow": {
+      "http_status": 200,
+      "canonical_urls": [
+        "https://www.thepittsburghwire.com/news/north-park-south-park-ice-skating-holiday-hours-prices-2026-2027",
+        "https://www.thepittsburghwire.com/news/north-south-park-holiday-skating-december-2026",
+        "https://www.thepittsburghwire.com/news/pittsburgh-citisports-winter-futsal-registration-2027"
+      ],
+      "receipts": [
+        {
+          "urls": [
+            "https://www.thepittsburghwire.com/news/north-park-south-park-ice-skating-holiday-hours-prices-2026-2027",
+            "https://www.thepittsburghwire.com/news/north-south-park-holiday-skating-december-2026",
+            "https://www.thepittsburghwire.com/news/pittsburgh-citisports-winter-futsal-registration-2027"
+          ],
+          "submitted": "2026-12-28T09:48:06.973188+00:00",
+          "key_checked": true,
+          "http": 200,
+          "response": ""
+        }
+      ]
+    },
+    "brave": {
+      "directly_accepted_urls": [
+        "https://www.thepittsburghwire.com/news/north-park-south-park-ice-skating-holiday-hours-prices-2026-2027",
+        "https://www.thepittsburghwire.com/news/north-south-park-holiday-skating-december-2026",
+        "https://www.thepittsburghwire.com/news/pittsburgh-citisports-winter-futsal-registration-2027"
+      ],
+      "confirmation": "Success. Thank you for your submission.",
+      "confirmations": [
+        {
+          "url": "https://www.thepittsburghwire.com/news/north-park-south-park-ice-skating-holiday-hours-prices-2026-2027",
+          "confirmed_at": "2026-12-28T09:48:48.580Z",
+          "confirmation": "Success. Thank you for your submission."
+        },
+        {
+          "url": "https://www.thepittsburghwire.com/news/north-south-park-holiday-skating-december-2026",
+          "confirmed_at": "2026-12-28T09:49:03.231Z",
+          "confirmation": "Success. Thank you for your submission."
+        },
+        {
+          "url": "https://www.thepittsburghwire.com/news/pittsburgh-citisports-winter-futsal-registration-2027",
+          "confirmed_at": "2026-12-28T09:49:12.343Z",
+          "confirmation": "Success. Thank you for your submission."
+        }
+      ]
+    },
+    "follow_up_batches": [
+      {
+        "date": "2026-12-28",
+        "urls": [
+          "https://www.thepittsburghwire.com/",
+          "https://www.thepittsburghwire.com/news/",
+          "https://www.thepittsburghwire.com/news/people/",
+          "https://www.thepittsburghwire.com/news/parks/"
+        ],
+        "indexnow_http_status": 200,
+        "brave_direct_confirmed": true,
+        "receipts": [
+          {
+            "url": "https://www.thepittsburghwire.com/",
+            "confirmed_at": "2026-12-28T09:49:27.724Z",
+            "confirmation": "Success. Thank you for your submission."
+          },
+          {
+            "url": "https://www.thepittsburghwire.com/news/",
+            "confirmed_at": "2026-12-28T09:49:42.381Z",
+            "confirmation": "Success. Thank you for your submission."
+          },
+          {
+            "url": "https://www.thepittsburghwire.com/news/people/",
+            "confirmed_at": "2026-12-28T09:49:52.923Z",
+            "confirmation": "Success. Thank you for your submission."
+          },
+          {
+            "url": "https://www.thepittsburghwire.com/news/parks/",
+            "confirmed_at": "2026-12-28T09:50:03.132Z",
+            "confirmation": "Success. Thank you for your submission."
+          }
+        ]
+      }
+    ]
+  },
+  "direct_brave_remaining": 0,
+  "updated_navigation": {
+    "verification": [
+      {
+        "url": "https://www.thepittsburghwire.com/",
+        "status": 200,
+        "canonical": "https://www.thepittsburghwire.com/",
+        "verified": "2026-12-28T09:48:06.296067+00:00",
+        "linked": [
+          "https://www.thepittsburghwire.com/news/business/",
+          "https://www.thepittsburghwire.com/news/real-estate/",
+          "https://www.thepittsburghwire.com/news/development/",
+          "https://www.thepittsburghwire.com/news/people/",
+          "https://www.thepittsburghwire.com/news/pittsburgh-zoo-kamin-gift-orangutans-2026",
+          "https://www.thepittsburghwire.com/news/pittsburgh-home-child-care-course-trying-together-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-foundation-fall-grants-food-access-arts-december-2026",
+          "https://www.thepittsburghwire.com/news/pittsburgh-ellies-pet-pantry-stuff-a-doghouse-january-2027",
+          "https://www.thepittsburghwire.com/news/phipps-native-plant-conference-pittsburgh-2027",
+          "https://www.thepittsburghwire.com/news/north-park-south-park-ice-skating-holiday-hours-prices-2026-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-first-time-homebuyer-down-payment-assistance",
+          "https://www.thepittsburghwire.com/news/station-square-pittsburgh-redevelopment-tif-plan-december-2026",
+          "https://www.thepittsburghwire.com/news/mellon-square-smithfield-street-restaurant-grant-pittsburgh",
+          "https://www.thepittsburghwire.com/news/westmoreland-museum-mlk-day-open-house-january-2027",
+          "https://www.thepittsburghwire.com/news/schenley-ice-rink-mascot-skate-family-prices-pittsburgh-2027",
+          "https://www.thepittsburghwire.com/news/positive-news-pittsburgh",
+          "https://www.thepittsburghwire.com/news/pittsburgh-youth-hockey-beginners-winter-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-symphony-library-concerts-2027-hill-district",
+          "https://www.thepittsburghwire.com/news/pittsburgh-stacks-library-music-2026-albums",
+          "https://www.thepittsburghwire.com/news/pittsburgh-restaurant-week-winter-2027-menus-prices-january",
+          "https://www.thepittsburghwire.com/news/pittsburgh-prt-sunday-bus-routes-weekend-schedule",
+          "https://www.thepittsburghwire.com/news/pittsburgh-promise-scholarship-2027-2028-guide",
+          "https://www.thepittsburghwire.com/news/pittsburgh-mlk-day-of-service-volunteer-january-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-library-biblio-plus-comics-plus-hoopla-january-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-hillman-academy-high-school-internship-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-good-news-neighborhoods-december-2026",
+          "https://www.thepittsburghwire.com/news/pittsburgh-glass-center-free-community-day-january-18-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-free-winter-bird-walks-january-2027",
+          "https://www.thepittsburghwire.com/news/national-aviary-duck-days-pittsburgh-january-2027",
+          "https://www.thepittsburghwire.com/news/max-piekarski-north-hills-basketball-ai",
+          "https://www.thepittsburghwire.com/news/heinz-history-center-third-thursdays-hours-rad-pass-pittsburgh-2027",
+          "https://www.thepittsburghwire.com/news/greater-pittsburgh-regional-first-robotics-2027",
+          "https://www.thepittsburghwire.com/news/gibsonia-holiday-train-show-pittsburgh-locomotion-weekend-january-2027",
+          "https://www.thepittsburghwire.com/news/frick-winterfest-pittsburgh-january-16-2027",
+          "https://www.thepittsburghwire.com/news/free-pittsburgh-teen-museum-events-wintertide-kamin-2027",
+          "https://www.thepittsburghwire.com/news/envisioning-a-just-pittsburgh-home-art-showcase-2027",
+          "https://www.thepittsburghwire.com/news/east-liberty-free-cathedral-concerts-pittsburgh-january-2027",
+          "https://www.thepittsburghwire.com/news/chatham-small-business-pitch-competition-pittsburgh-2027",
+          "https://www.thepittsburghwire.com/news/casa-anchoa-vallozzis-pittsburgh-downtown-restaurant-loans",
+          "https://www.thepittsburghwire.com/news/carnegie-mellon-sams-free-summer-research-pittsburgh-2027",
+          "https://www.thepittsburghwire.com/news/california-kirkbride-community-orchard",
+          "https://www.thepittsburghwire.com/news/allegheny-land-trust-pittsburgh-volunteer-workdays-january-2027",
+          "https://www.thepittsburghwire.com/news/421-seventh-avenue-downtown-pittsburgh-affordable-apartments-2027",
+          "https://www.thepittsburghwire.com/news/transit/",
+          "https://www.thepittsburghwire.com/news/neighborhoods/",
+          "https://www.thepittsburghwire.com/news/arts-culture/",
+          "https://www.thepittsburghwire.com/news/parks/",
+          "https://www.thepittsburghwire.com/news/resident-resources/"
+        ],
+        "links_match": true
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/news/",
+        "status": 200,
+        "canonical": "https://www.thepittsburghwire.com/news/",
+        "verified": "2026-12-28T09:48:06.302090+00:00",
+        "linked": [
+          "https://www.thepittsburghwire.com/news/north-park-south-park-ice-skating-holiday-hours-prices-2026-2027",
+          "https://www.thepittsburghwire.com/news/north-south-park-holiday-skating-december-2026",
+          "https://www.thepittsburghwire.com/news/pittsburgh-citisports-winter-futsal-registration-2027"
+        ],
+        "links_match": true
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/news/people/",
+        "status": 200,
+        "canonical": "https://www.thepittsburghwire.com/news/people/",
+        "verified": "2026-12-28T09:48:06.237192+00:00",
+        "linked": [
+          "https://www.thepittsburghwire.com/news/north-park-south-park-ice-skating-holiday-hours-prices-2026-2027"
+        ],
+        "links_match": true
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/news/parks/",
+        "status": 200,
+        "canonical": "https://www.thepittsburghwire.com/news/parks/",
+        "verified": "2026-12-28T09:48:06.257743+00:00",
+        "linked": [
+          "https://www.thepittsburghwire.com/news/north-park-south-park-ice-skating-holiday-hours-prices-2026-2027",
+          "https://www.thepittsburghwire.com/news/north-south-park-holiday-skating-december-2026",
+          "https://www.thepittsburghwire.com/news/pittsburgh-citisports-winter-futsal-registration-2027"
+        ],
+        "links_match": true
+      }
+    ],
+    "indexnow_http": 200,
+    "brave_direct_confirmed": true,
+    "submitted": "2026-12-28T09:48:06.890112+00:00",
+    "receipt": {
+      "urls": [
+        "https://www.thepittsburghwire.com/",
+        "https://www.thepittsburghwire.com/news/",
+        "https://www.thepittsburghwire.com/news/people/",
+        "https://www.thepittsburghwire.com/news/parks/"
+      ],
+      "submitted": "2026-12-28T09:48:06.890112+00:00",
+      "key_checked": true,
+      "http": 200,
+      "response": ""
+    },
+    "scope": "Homepage, news, people and parks."
+  },
+  "google_property_comparison": {
+    "property": "https://www.thepittsburghwire.com/",
+    "method": "Google Search Console, Search results, Web. Chrome 28 days selected with the chart dated November 29 through December 26, then Compare last 28 days to previous period. Search Console rendered the date label incorrectly in comparison view. Prior dates calculated from immediately preceding 28 days. Exact counts read from metric labels. Page filters use URL containing the stated path. Web results can change as Google finishes processing the last dates.",
+    "checked_at": "2026-12-28",
+    "rows": [
+      {
+        "Group": "Whole site",
+        "Current": "2026-11-29 to 2026-12-26",
+        "Previous": "2026-11-01 to 2026-11-28",
+        "Current_clicks": 2749,
+        "Previous_clicks": 2742,
+        "Click_change": 7,
+        "Current_impressions": 499005,
+        "Previous_impressions": 449354,
+        "Impression_change": 49651,
+        "Current_CTR_percent": 0.6,
+        "Previous_CTR_percent": 0.6,
+        "Current_average_position": 10.1,
+        "Previous_average_position": 10.2
+      },
+      {
+        "Group": "/news/",
+        "Current": "2026-11-29 to 2026-12-26",
+        "Previous": "2026-11-01 to 2026-11-28",
+        "Current_clicks": 2227,
+        "Previous_clicks": 2164,
+        "Click_change": 63,
+        "Current_impressions": 185778,
+        "Previous_impressions": 178701,
+        "Impression_change": 7077,
+        "Current_CTR_percent": 1.2,
+        "Previous_CTR_percent": 1.2,
+        "Current_average_position": 8.7,
+        "Previous_average_position": 8.7
+      },
+      {
+        "Group": "/neighborhoods/",
+        "Current": "2026-11-29 to 2026-12-26",
+        "Previous": "2026-11-01 to 2026-11-28",
+        "Current_clicks": 37,
+        "Previous_clicks": 6,
+        "Click_change": 31,
+        "Current_impressions": 5839,
+        "Previous_impressions": 1425,
+        "Impression_change": 4414,
+        "Current_CTR_percent": 0.6,
+        "Previous_CTR_percent": 0.4,
+        "Current_average_position": 10.8,
+        "Previous_average_position": 12.9
+      },
+      {
+        "Group": "/guides/",
+        "Current": "2026-11-29 to 2026-12-26",
+        "Previous": "2026-11-01 to 2026-11-28",
+        "Current_clicks": 30,
+        "Previous_clicks": 3,
+        "Click_change": 27,
+        "Current_impressions": 6394,
+        "Previous_impressions": 1556,
+        "Impression_change": 4838,
+        "Current_CTR_percent": 0.5,
+        "Previous_CTR_percent": 0.2,
+        "Current_average_position": 11.4,
+        "Previous_average_position": 9.1
+      }
+    ],
+    "scope": "Neighborhood directory descendants, including new stories reported earlier. The periods close before the December 27 and December 28 releases. URL substring groups may overlap. Group sums need not equal property totals. The net change outside a single group cannot be attributed to a particular story from these totals.",
+    "follow_up": "Repeat on 2027-01-04 and look for exact URLs on settled dates. Verify losses by page and query. Repeat the frozen December 27 panel January 3."
+  },
+  "inspection": "The December 28 property quota was exhausted before this release. Retry after renewal. No ranking or indexing assumption from IndexNow, Brave or sitemap status.",
+  "next_neighborhood_work": [
+    "Arlington Heights",
+    "Banksville",
+    "Bedford Dwellings",
+    "Beechview"
+  ],
+  "related_release": "editorial/releases/2026-12-28-zzzzzz-holiday-skating-and-four-neighborhoods-newsroom.json"
+}

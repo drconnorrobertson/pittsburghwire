@@ -1,0 +1,794 @@
+{
+  "date": "2026-12-28",
+  "status": "published_verified",
+  "production_commit": "52706047748ddec7461df70c2ac55d3373746fe1",
+  "quality_check": "4,945 pages, 225,759 local links, 51,494 structured references, 4,377 sitemap addresses and no validation errors. One new story in news sitemap. Compared all five bodies and directory links on production. Chrome count verified separately. No change to earlier publication dates.",
+  "entries": [
+    {
+      "section": "news",
+      "slug": "north-park-south-park-ice-skating-holiday-hours-prices-2026-2027",
+      "url": "https://www.thepittsburghwire.com/news/north-park-south-park-ice-skating-holiday-hours-prices-2026-2027",
+      "status": "published_verified",
+      "production_commit": "52706047748ddec7461df70c2ac55d3373746fe1",
+      "content_review": "Compared 16 public sessions per rink, 32 total, with prices for 11 individual county listings in Chrome. Calculated group and family totals and checked rental sizes, walkers, advance sales and session limits.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/north-park-south-park-ice-skating-holiday-hours-prices-2026-2027",
+        "verified_at": "2026-12-28T09:35:26.248250+00:00",
+        "http": 200,
+        "words": 2545,
+        "body_sha256": "ba2ab4ed95dffc4c368bb0a174e28403200b1e153772390bd0e0e2c71f5700f6",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-28"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_paragraph_words_chrome": 2545,
+        "count_note": "Counted visible main paragraphs. Excluded headings, related links and surrounding layout.",
+        "horizontal_overflow_px": 0,
+        "broken_fragment_targets": 0,
+        "main_sitemap_occurrences": 1,
+        "news_sitemap_occurrences": 1,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission.",
+        "brave_at": "2026-12-28T09:36:03.238Z",
+        "date_modified": "2026-12-28"
+      },
+      "follow_up_check_from": "2026-12-30",
+      "follow_up": "Check county calendars, holiday ticket pricing, conditions, rental sizes and availability. Revisit December 31 and January 3. Use the ticket listing, not a predicted discount.",
+      "follow_up_sources": [
+        "https://www.alleghenycounty.us/Parks-and-Events/Activities/Ice-Skating-and-Hockey/North-Park-Skating-Calendar",
+        "https://www.alleghenycounty.us/Parks-and-Events/Activities/Ice-Skating-and-Hockey/South-Park-Skating-Calendar",
+        "https://anc.apm.activecommunities.com/alleghenyparks/activity/search?activity_keyword=public+skate&activity_select_param=2&center_ids=2&onlineSiteId=0&viewMode=list",
+        "https://anc.apm.activecommunities.com/alleghenyparks/activity/search?activity_keyword=public+skate&activity_select_param=2&center_ids=3&onlineSiteId=0&viewMode=list",
+        "https://www.alleghenycounty.us/Parks-and-Events/Activities/Ice-Skating-and-Hockey",
+        "https://apm.activecommunities.com/alleghenyparks/Activity_Search/north-park---12-28-2026-public-skate-3-00pm-6-00pm/23396?locale=en-US",
+        "https://apm.activecommunities.com/alleghenyparks/Activity_Search/south-park---12-29-2026-public-skate-11-30am-2-30pm/23404?locale=en-US",
+        "https://apm.activecommunities.com/alleghenyparks/Activity_Search/south-park---1-2-2027-public-skate-11-30am-2-30pm/23463?locale=en-US",
+        "https://www.alleghenycounty.us/News-Articles/Allegheny-County-Press-Releases/December-2026/12-1-26-Ice-Rinks"
+      ],
+      "related_links": [
+        "/news/north-south-park-holiday-skating-december-2026",
+        "/news/pittsburgh-public-schools-winter-break-2026-2027",
+        "/news/pittsburgh-youth-hockey-beginners-winter-2027",
+        "/news/schenley-ice-rink-mascot-skate-family-prices-pittsburgh-2027",
+        "/news/highmark-first-night-pittsburgh-new-years-eve-2027",
+        "/news/first-day-hikes-near-pittsburgh-january-1-2027"
+      ],
+      "source_check": {
+        "date": "2026-12-28",
+        "summary": "Compared 16 public sessions per rink, 32 total, with prices for 11 individual county listings in Chrome. Calculated group and family totals and checked rental sizes, walkers, advance sales and session limits."
+      }
+    },
+    {
+      "section": "neighborhoods",
+      "slug": "allegheny-center",
+      "url": "https://www.thepittsburghwire.com/neighborhoods/allegheny-center/",
+      "status": "updated_verified",
+      "production_commit": "52706047748ddec7461df70c2ac55d3373746fe1",
+      "content_review": "Reviewed holiday flag sewing times, climbing eligibility, times and admission at both buildings, sensory access, music hall and library use, local arts and January exhibits.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/neighborhoods/allegheny-center/",
+        "verified_at": "2026-12-28T09:35:26.256339+00:00",
+        "http": 200,
+        "words": 2726,
+        "body_sha256": "83bd1e42e1d7d175af4e00c57d36b9080663838a6c44f3c44fe193345cf49c03",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-28"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_paragraph_words_chrome": 2726,
+        "count_note": "Local guide only, excluding date, jumps, maps, navigation, shared references and footer.",
+        "horizontal_overflow_px": 0,
+        "broken_fragment_targets": 0,
+        "main_sitemap_occurrences": 1,
+        "news_sitemap_occurrences": 0,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission.",
+        "brave_at": "2026-12-28T09:36:12.680Z",
+        "date_modified": "2026-12-28"
+      },
+      "follow_up_check_from": "2026-12-29",
+      "follow_up": "Check museum holiday sewing sessions and climbing access. Retire December hours after December 31, refresh closures January 3 and January 12, 16 and 17 events.",
+      "follow_up_sources": [
+        "https://museumlab.org/privatecal/festive-sewing/",
+        "https://museumlab.org/privatecal/museumlab-open-hours-6/",
+        "https://museumlab.org/",
+        "https://pittsburghkids.org/privatecal/month/2026-12/",
+        "https://pittsburghkids.org/visit/plan-your-visit/",
+        "https://www.aviary.org/visit/hours-admissions/",
+        "https://www.newhazletttheater.org/visit",
+        "https://pittsburghkids.org/about/our-story/",
+        "https://www.newhazletttheater.org/about/",
+        "https://museumlab.org/about/our-story/",
+        "https://nedkahn.com/portfolio/articulated-cloud",
+        "https://pittsburghkids.org/about/our-campus/buhl-community-park/",
+        "https://freelandbuck.com/projects/over-view",
+        "https://museumlab.org/explore/art-at-museumlab/",
+        "https://museumlab.org/explore/gymlacium/",
+        "https://museumlab.org/mlabpass/",
+        "https://pittsburghkids.org/tickets/",
+        "https://radpass.org/",
+        "https://pittsburghkids.org/visit/plan-your-visit/admission-discounts/",
+        "https://pittsburghkids.org/year-of-kindness/",
+        "https://museumlab.org/visit/accessibility/",
+        "https://pittsburghkids.org/visit/plan-your-visit/directions-and-parking/",
+        "https://museumlab.org/wp-content/uploads/2025/07/MLabJuly2025.pdf",
+        "https://pittsburghkids.org/visit/plan-your-visit/accessibility/",
+        "https://pittsburghkids.org/the-cafe/",
+        "https://pittsburghkids.org/exhibit/beautifulday/",
+        "https://pittsburghkids.org/exhibit/pigeon-comes-to-pittsburgh/",
+        "https://www.aviary.org/visit/guest-policies-faqs/"
+      ],
+      "related_links": [
+        "/news/pittsburgh-rad-pass-library-card-tickets-guide",
+        "/news/mister-rogers-sweater-drive-pittsburgh-november-2026",
+        "/news/pittsburgh-childrens-museum-fred-rogers-exhibit-2026",
+        "/news/national-aviary-duck-days-pittsburgh-january-2027"
+      ],
+      "source_check": {
+        "date": "2026-12-28",
+        "summary": "Reviewed holiday flag sewing times, climbing eligibility, times and admission at both buildings, sensory access, music hall and library use, local arts and January exhibits."
+      },
+      "previous_version": "Existing editorial page. Persistent URL and actual reporting update date."
+    },
+    {
+      "section": "neighborhoods",
+      "slug": "allegheny-west",
+      "url": "https://www.thepittsburghwire.com/neighborhoods/allegheny-west/",
+      "status": "updated_verified",
+      "production_commit": "52706047748ddec7461df70c2ac55d3373746fe1",
+      "content_review": "Reviewed Emmanuel jazz and participation, Calvary concert details, audition recording rules, membership meeting and registration, Beech Avenue histories and masonry process.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/neighborhoods/allegheny-west/",
+        "verified_at": "2026-12-28T09:35:26.262787+00:00",
+        "http": 200,
+        "words": 2753,
+        "body_sha256": "720868728d0e5b91a8ad5d2df01b9210f28ebaae4277aa4b9b4695c56bedb65a",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-28"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_paragraph_words_chrome": 2753,
+        "count_note": "Local guide only, excluding date, jumps, maps, navigation, shared references and footer.",
+        "horizontal_overflow_px": 0,
+        "broken_fragment_targets": 0,
+        "main_sitemap_occurrences": 1,
+        "news_sitemap_occurrences": 0,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission.",
+        "brave_at": "2026-12-28T09:36:22.682Z",
+        "date_modified": "2026-12-28"
+      },
+      "follow_up_check_from": "2027-01-03",
+      "follow_up": "Verify audition requirements and January 10 jazz. Check neighborhood meeting January 11 and January 17 admission and parking with concert hosts.",
+      "follow_up_sources": [
+        "https://emmanuelpgh.org/jazz-emmanuel-season-35-the-language-of-jazz/",
+        "https://emmanuelpgh.org/contact-us/",
+        "https://emmanuelpgh.org/normal-opportunities-for-worship/jazz/",
+        "https://emmanuelpgh.org/join-us/",
+        "https://alleghenywest.org/pittsburgh-youth-symphony-orchestra-strings-at-tiffany-concert-series/",
+        "https://pyso.org/about-the-orchestra/",
+        "https://pyso.org/tickets/",
+        "https://calvarypgh.com/contact",
+        "https://calvarypgh.com/worship-in-person",
+        "https://pyso.org/audition/",
+        "https://calvarypgh.com/our-history",
+        "https://emmanuelpgh.org/adivine-celebration/archilecture/",
+        "https://calvarypgh.com/ahps",
+        "https://alleghenywest.org/",
+        "https://alleghenywest.org/awcc-membership-meeting-agenda-december-8-2026/",
+        "https://alleghenywest.org/get-involved/allegheny-west-civic-council/membership-meetings/",
+        "https://alleghenywest.org/get-involved/allegheny-west-civic-council/newsletter/",
+        "https://alleghenywest.org/get-involved/allegheny-west-civic-council/becoming-a-member/",
+        "https://alleghenywest.org/get-involved/volunteer/",
+        "https://alleghenywest.org/project/948-950-beech-avenue/",
+        "https://alleghenywest.org/project/935-beech-avenue/",
+        "https://alleghenywest.org/about/photo-archive/",
+        "https://www.pittsburghpa.gov/files/assets/city/v/1/dcp/documents/historic-nominations/05_allegheny_west_guidelines.pdf",
+        "https://www.pittsburghpa.gov/Business-Development/City-Planning/Historic-Preservation-Program/Designations-and-Districts",
+        "https://alleghenywest.org/live/historic-preservation/local-review-committee/",
+        "https://www.pittsburghpa.gov/Business-Development/City-Planning/Development-Review/Apply-for-Historic-Review"
+      ],
+      "related_links": [
+        "/news/pittsburgh-symphony-library-concerts-2027-hill-district"
+      ],
+      "source_check": {
+        "date": "2026-12-28",
+        "summary": "Reviewed Emmanuel jazz and participation, Calvary concert details, audition recording rules, membership meeting and registration, Beech Avenue histories and masonry process."
+      },
+      "previous_version": "Existing editorial page. Persistent URL and actual reporting update date."
+    },
+    {
+      "section": "neighborhoods",
+      "slug": "allentown",
+      "url": "https://www.thepittsburghwire.com/neighborhoods/allentown/",
+      "status": "updated_verified",
+      "production_commit": "52706047748ddec7461df70c2ac55d3373746fe1",
+      "content_review": "Checked the fall 2027 vendor timetable against older forms, city vendor inspections, county food program, local shop and space fees, pitch eligibility, show tickets and bus access.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/neighborhoods/allentown/",
+        "verified_at": "2026-12-28T09:35:26.268820+00:00",
+        "http": 200,
+        "words": 2780,
+        "body_sha256": "609fd83f298a5785ae363fcec9fb2bf0a3683f4025fb6d8da8878d6b3a639a54",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-28"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_paragraph_words_chrome": 2780,
+        "count_note": "Local guide only, excluding date, jumps, maps, navigation, shared references and footer.",
+        "horizontal_overflow_px": 0,
+        "broken_fragment_targets": 0,
+        "main_sitemap_occurrences": 1,
+        "news_sitemap_occurrences": 0,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission.",
+        "brave_at": "2026-12-28T09:36:32.657Z",
+        "date_modified": "2026-12-28"
+      },
+      "follow_up_check_from": "2026-12-31",
+      "follow_up": "Recheck fall applications on the market vendor page before linking to forms, January inspection rules and January 3, 7 and 8 listings. Check pitch deadline January 29.",
+      "follow_up_sources": [
+        "https://www.allentownnightmarket.com/vendors",
+        "https://www.allentownnightmarket.com/become-a-vendor",
+        "https://www.allentownnightmarket.com/",
+        "https://www.pittsburghpa.gov/Business-Development/Permits-Licenses-and-Inspections/Licensing/Business-Licenses/Vending",
+        "https://www.pittsburghpa.gov/files/assets/city/v/1/pli/documents/pli-bulletins/vending-rules-and-regulations-2026.pdf#page=9",
+        "https://www.alleghenycounty.us/Services/Health-Department/Food-Safety/Restaurants-Retail-Shared-Kitchen-Users-and-Manufacturers/Festival-Food-Vendors",
+        "https://www.allentownnightmarket.com/about",
+        "https://www.allentownnightmarket.com/guest-info",
+        "https://www.pghhilltopalliance.org/atownpgh",
+        "https://northavecandles.com/pages/where-to-find-north-ave-candles-stockists-and-events",
+        "https://northavecandles.com/pages/about",
+        "https://www.grimwizard.com/",
+        "https://www.grimwizard.com/copy-of-menu",
+        "https://www.pghhilltopalliance.org/smallbusinessresources",
+        "https://www.pghhilltopalliance.org/ourbusinessdistricts",
+        "https://www.pghhilltopalliance.org/_files/ugd/d3db7d_23a6391344414eb38c5ba5b852eb63d2.pdf",
+        "https://www.pghhilltopalliance.org/_files/ugd/d3db7d_270928a89fde48ce9025d5625b1e897b.pdf",
+        "https://www.ura.org/pages/facade-program",
+        "https://www.cwe.chatham.edu/events/cwe-pitch-competition-spring2027",
+        "https://www.bottlerocketpgh.com/bar",
+        "https://app.opendate.io/e/steelers-game-vs-titans-january-03-2027-712954",
+        "https://app.opendate.io/e/the-pitt-watch-party-january-07-2027-806336?default_theme=true",
+        "https://app.opendate.io/e/ibbt-as-if-a-clueless-party-january-08-2027-806376?default_theme=true",
+        "https://www.bottlerocketpgh.com/faq",
+        "https://www.bottlerocketpgh.com/standby",
+        "https://www.allentownnightmarket.com/location",
+        "https://www.rideprt.org/globalassets/active-schedules/oct-2026/48_EFF_10.18.26.pdf#page=2",
+        "https://rideprt.org/fares-and-passes/fare-information/"
+      ],
+      "related_links": [
+        "/news/pittsburgh-commercial-facade-grant-program-77-businesses",
+        "/news/chatham-small-business-pitch-competition-pittsburgh-2027",
+        "/news/pittsburgh-small-business-resources-guide"
+      ],
+      "source_check": {
+        "date": "2026-12-28",
+        "summary": "Checked the fall 2027 vendor timetable against older forms, city vendor inspections, county food program, local shop and space fees, pitch eligibility, show tickets and bus access."
+      },
+      "previous_version": "Existing editorial page. Persistent URL and actual reporting update date."
+    },
+    {
+      "section": "neighborhoods",
+      "slug": "arlington",
+      "url": "https://www.thepittsburghwire.com/neighborhoods/arlington/",
+      "status": "updated_verified",
+      "production_commit": "52706047748ddec7461df70c2ac55d3373746fe1",
+      "content_review": "Checked gym times by age, winter camp hours, two futsal dates, addresses, three stair counts, pantry eligibility, field fees and the Route 48 weekday and holiday plans.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/neighborhoods/arlington/",
+        "verified_at": "2026-12-28T09:35:26.274193+00:00",
+        "http": 200,
+        "words": 2715,
+        "body_sha256": "a0173e62c7ca8d2525ff8ce4302ce5e1f0597ba26c2fcc8ba4e54e71499f4589",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-28"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_paragraph_words_chrome": 2715,
+        "count_note": "Local guide only, excluding date, jumps, maps, navigation, shared references and footer.",
+        "horizontal_overflow_px": 0,
+        "broken_fragment_targets": 0,
+        "main_sitemap_occurrences": 1,
+        "news_sitemap_occurrences": 0,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission.",
+        "brave_at": "2026-12-28T09:42:18.580Z",
+        "date_modified": "2026-12-28"
+      },
+      "follow_up_check_from": "2026-12-30",
+      "follow_up": "Check December 31 camp hours, weekend service and regular programming after school resumes. Review January 5 and 7 futsal and February gaming end date.",
+      "follow_up_sources": [
+        "https://www.pittsburghpa.gov/News-articles/Homepage/Mayor-Corey-O%E2%80%99Connor-Announces-CitiParks-Winter-Camps-to-Support-Pittsburgh-Families-During-Holiday-Break",
+        "https://www.pittsburghpa.gov/Recreation-Events/CitiParks/Recreation-Centers/Arlington-Recreation-Center",
+        "https://resources.finalsite.net/images/v1784221690/pghschoolsorg/rgkcjoroklzdfk98ojeq/PPS-2026-27-Calendar-11x17.pdf",
+        "https://www.pittsburghpa.gov/Recreation-Events/CitiParks/CitiSports/Futsal",
+        "https://www.pghschools.org/schools/k-8/arlington",
+        "https://www.pittsburghpa.gov/Recreation-Events/CitiParks/Aquatics/Spray-Parks",
+        "https://www.southsideslopes.org/steptrek/route/?st_route=blackroute_2025",
+        "https://www.pittsburghpa.gov/City-Government/The-City-Council/Districts/Bob-Charland-District-3",
+        "https://www.pittsburghpa.gov/Recreation-Events/CitiParks/Our-Parks/South-Side-Park",
+        "https://www.rideprt.org/globalassets/active-schedules/oct-2026/48_EFF_10.18.26.pdf",
+        "https://www.rideprt.org/Services/plan-your-trip/",
+        "https://rideprt.org/newsroom/news-releases/holiday-service-information--pittsburgh-regional-transit/",
+        "https://rideprt.org/fares-and-passes/fare-information/",
+        "https://www.brashearassociation.org/food-assistance",
+        "https://www.pittsburghpa.gov/Recreation-Events/CitiParks/Park-Permits/Sports-Field-Permit",
+        "https://www.pittsburghpa.gov/Resident-Services/311/Contacting-311"
+      ],
+      "related_links": [
+        "/news/pittsburgh-public-schools-winter-break-2026-2027",
+        "/news/pittsburgh-citisports-winter-futsal-registration-2027",
+        "/news/south-side-park-orchard-volunteer-january-2027",
+        "/news/highmark-first-night-pittsburgh-new-years-eve-2027"
+      ],
+      "source_check": {
+        "date": "2026-12-28",
+        "summary": "Checked gym times by age, winter camp hours, two futsal dates, addresses, three stair counts, pantry eligibility, field fees and the Route 48 weekday and holiday plans."
+      },
+      "previous_version": "Existing editorial page. Persistent URL and actual reporting update date."
+    }
+  ],
+  "preflight": {
+    "repeatable_search_benchmarks": {
+      "entries": [
+        {
+          "section": "news",
+          "slug": "north-park-south-park-ice-skating-holiday-hours-prices-2026-2027",
+          "query": "North Park South Park ice skating holiday hours Allegheny County New Year prices",
+          "canonical_url": "https://www.thepittsburghwire.com/news/north-park-south-park-ice-skating-holiday-hours-prices-2026-2027",
+          "baseline": {
+            "checked_at": "2026-12-28",
+            "footer_location": "Zelienople, Pennsylvania",
+            "source": "Google web search directly in Chrome with personalization off after release. Linked headings on the results page, including existing Wire pages.",
+            "wire_article_on_first_page": false,
+            "wire_web_result_position": null,
+            "leading_relevant_sites": [
+              "www.alleghenycounty.us",
+              "www.alleghenycounty.us",
+              "thelareaugroup.com",
+              "lizcaplan.com",
+              "www.alleghenycounty.us",
+              "www.thepittsburghwire.com",
+              "kimmariesellsluxury.com",
+              "pittsburgh.kidsoutandabout.com",
+              "www.alleghenycounty.us"
+            ],
+            "linked_web_headings_checked": 9,
+            "other_wire_url": "https://www.thepittsburghwire.com/news/north-south-park-holiday-skating-december-2026",
+            "other_wire_linked_position": 6
+          },
+          "next_check": "2027-01-04",
+          "capture": "Repeat the query under matching conditions. Record organizer and competitor sites separately."
+        },
+        {
+          "section": "neighborhoods",
+          "slug": "allegheny-center",
+          "query": "Allegheny Center MuseumLab free sewing holiday hours Pittsburgh",
+          "canonical_url": "https://www.thepittsburghwire.com/neighborhoods/allegheny-center/",
+          "baseline": {
+            "checked_at": "2026-12-28",
+            "footer_location": "Zelienople, Pennsylvania",
+            "source": "Google web search directly in Chrome with personalization off after release. Linked headings on the results page, including existing Wire pages.",
+            "wire_article_on_first_page": false,
+            "wire_web_result_position": null,
+            "leading_relevant_sites": [
+              "pittsburghkids.org",
+              "museumlab.org",
+              "www.facebook.com",
+              "museumlab.org",
+              "www.instagram.com",
+              "pittsburghkids.org",
+              "museumlab.org",
+              "downtownpittsburgh.com",
+              "www.planomato.com"
+            ],
+            "linked_web_headings_checked": 9
+          },
+          "next_check": "2027-01-04",
+          "capture": "Repeat the query under matching conditions. Record organizer and competitor sites separately."
+        },
+        {
+          "section": "neighborhoods",
+          "slug": "allegheny-west",
+          "query": "Allegheny West Pittsburgh Jazz at Emmanuel January 10 2027 Calvary strings concert",
+          "canonical_url": "https://www.thepittsburghwire.com/neighborhoods/allegheny-west/",
+          "baseline": {
+            "checked_at": "2026-12-28",
+            "footer_location": "Zelienople, Pennsylvania",
+            "source": "Google web search directly in Chrome with personalization off after release. Linked headings on the results page, including existing Wire pages.",
+            "wire_article_on_first_page": false,
+            "wire_web_result_position": null,
+            "leading_relevant_sites": [
+              "jazzcentral.org",
+              "www.wzum.org",
+              "emmanuelpgh.org",
+              "www.wzum.org",
+              "www.episcopalpgh.org",
+              "emmanuelpgh.org",
+              "thecorryjournal.com",
+              "triblive.com"
+            ],
+            "linked_web_headings_checked": 8
+          },
+          "next_check": "2027-01-04",
+          "capture": "Repeat the query under matching conditions. Record organizer and competitor sites separately."
+        },
+        {
+          "section": "neighborhoods",
+          "slug": "allentown",
+          "query": "Allentown Pittsburgh Night Market fall 2027 vendor application",
+          "canonical_url": "https://www.thepittsburghwire.com/neighborhoods/allentown/",
+          "baseline": {
+            "checked_at": "2026-12-28",
+            "footer_location": "Zelienople, Pennsylvania",
+            "source": "Google web search directly in Chrome with personalization off after release. Linked headings on the results page, including existing Wire pages.",
+            "wire_article_on_first_page": false,
+            "wire_web_result_position": null,
+            "leading_relevant_sites": [
+              "www.allentownnightmarket.com",
+              "www.allentownnightmarket.com",
+              "www.facebook.com",
+              "www.allentownnightmarket.com",
+              "www.facebook.com",
+              "vendorsmap.com",
+              "www.facebook.com",
+              "shuc.org",
+              "www.allentownfair.com"
+            ],
+            "linked_web_headings_checked": 9
+          },
+          "next_check": "2027-01-04",
+          "capture": "Repeat the query under matching conditions. Record organizer and competitor sites separately."
+        },
+        {
+          "section": "neighborhoods",
+          "slug": "arlington",
+          "query": "Arlington Pittsburgh recreation center winter camp futsal Salisbury hours",
+          "canonical_url": "https://www.thepittsburghwire.com/neighborhoods/arlington/",
+          "baseline": {
+            "checked_at": "2026-12-28",
+            "footer_location": "Zelienople, Pennsylvania",
+            "source": "Google web search directly in Chrome with personalization off after release. Linked headings on the results page, including existing Wire pages.",
+            "wire_article_on_first_page": false,
+            "wire_web_result_position": null,
+            "leading_relevant_sites": [
+              "www.pittsburghpa.gov",
+              "www.thepittsburghwire.com",
+              "www.pittsburghpa.gov",
+              "www.facebook.com",
+              "www.pittsburghpa.gov",
+              "www.activekids.com",
+              "thegreentreesportsplex.ezleagues.ezfacility.com",
+              "www.activityhero.com"
+            ],
+            "linked_web_headings_checked": 8,
+            "other_wire_url": "https://www.thepittsburghwire.com/news/pittsburgh-citisports-winter-futsal-registration-2027",
+            "other_wire_linked_position": 2
+          },
+          "next_check": "2027-01-04",
+          "capture": "Repeat the query under matching conditions. Record organizer and competitor sites separately."
+        }
+      ]
+    }
+  },
+  "search_submission_receipts": {
+    "date": "2026-12-28",
+    "indexnow": {
+      "http_status": 200,
+      "canonical_urls": [
+        "https://www.thepittsburghwire.com/news/north-park-south-park-ice-skating-holiday-hours-prices-2026-2027",
+        "https://www.thepittsburghwire.com/neighborhoods/allegheny-center/",
+        "https://www.thepittsburghwire.com/neighborhoods/allegheny-west/",
+        "https://www.thepittsburghwire.com/neighborhoods/allentown/",
+        "https://www.thepittsburghwire.com/neighborhoods/arlington/"
+      ],
+      "receipts": [
+        {
+          "urls": [
+            "https://www.thepittsburghwire.com/news/north-park-south-park-ice-skating-holiday-hours-prices-2026-2027",
+            "https://www.thepittsburghwire.com/neighborhoods/allegheny-center/",
+            "https://www.thepittsburghwire.com/neighborhoods/allegheny-west/",
+            "https://www.thepittsburghwire.com/neighborhoods/allentown/",
+            "https://www.thepittsburghwire.com/neighborhoods/arlington/"
+          ],
+          "submitted": "2026-12-28T09:35:27.409355+00:00",
+          "key_checked": true,
+          "http": 200,
+          "response": ""
+        }
+      ]
+    },
+    "brave": {
+      "directly_accepted_urls": [
+        "https://www.thepittsburghwire.com/news/north-park-south-park-ice-skating-holiday-hours-prices-2026-2027",
+        "https://www.thepittsburghwire.com/neighborhoods/allegheny-center/",
+        "https://www.thepittsburghwire.com/neighborhoods/allegheny-west/",
+        "https://www.thepittsburghwire.com/neighborhoods/allentown/",
+        "https://www.thepittsburghwire.com/neighborhoods/arlington/"
+      ],
+      "confirmation": "Success. Thank you for your submission.",
+      "confirmations": [
+        {
+          "url": "https://www.thepittsburghwire.com/news/north-park-south-park-ice-skating-holiday-hours-prices-2026-2027",
+          "confirmed_at": "2026-12-28T09:36:03.238Z",
+          "confirmation": "Success. Thank you for your submission."
+        },
+        {
+          "url": "https://www.thepittsburghwire.com/neighborhoods/allegheny-center/",
+          "confirmed_at": "2026-12-28T09:36:12.680Z",
+          "confirmation": "Success. Thank you for your submission."
+        },
+        {
+          "url": "https://www.thepittsburghwire.com/neighborhoods/allegheny-west/",
+          "confirmed_at": "2026-12-28T09:36:22.682Z",
+          "confirmation": "Success. Thank you for your submission."
+        },
+        {
+          "url": "https://www.thepittsburghwire.com/neighborhoods/allentown/",
+          "confirmed_at": "2026-12-28T09:36:32.657Z",
+          "confirmation": "Success. Thank you for your submission."
+        },
+        {
+          "url": "https://www.thepittsburghwire.com/neighborhoods/arlington/",
+          "confirmed_at": "2026-12-28T09:42:18.580Z",
+          "confirmation": "Success. Thank you for your submission."
+        }
+      ]
+    },
+    "follow_up_batches": [
+      {
+        "date": "2026-12-28",
+        "urls": [
+          "https://www.thepittsburghwire.com/",
+          "https://www.thepittsburghwire.com/neighborhoods",
+          "https://www.thepittsburghwire.com/news/",
+          "https://www.thepittsburghwire.com/news/people/",
+          "https://www.thepittsburghwire.com/news/parks/"
+        ],
+        "indexnow_http_status": 200,
+        "brave_direct_confirmed": true,
+        "receipts": [
+          {
+            "url": "https://www.thepittsburghwire.com/",
+            "confirmed_at": "2026-12-28T09:42:30.545Z",
+            "confirmation": "Success. Thank you for your submission."
+          },
+          {
+            "url": "https://www.thepittsburghwire.com/neighborhoods",
+            "confirmed_at": "2026-12-28T09:42:42.216Z",
+            "confirmation": "Success. Thank you for your submission."
+          },
+          {
+            "url": "https://www.thepittsburghwire.com/news/",
+            "confirmed_at": "2026-12-28T09:42:54.255Z",
+            "confirmation": "Success. Thank you for your submission."
+          },
+          {
+            "url": "https://www.thepittsburghwire.com/news/people/",
+            "confirmed_at": "2026-12-28T09:43:13.143Z",
+            "confirmation": "Success. Thank you for your submission."
+          },
+          {
+            "url": "https://www.thepittsburghwire.com/news/parks/",
+            "confirmed_at": "2026-12-28T09:43:39.561Z",
+            "confirmation": "Success. Thank you for your submission."
+          }
+        ]
+      }
+    ]
+  },
+  "direct_brave_remaining": 0,
+  "updated_navigation": {
+    "verification": [
+      {
+        "url": "https://www.thepittsburghwire.com/",
+        "status": 200,
+        "canonical": "https://www.thepittsburghwire.com/",
+        "verified": "2026-12-28T09:35:26.064354+00:00",
+        "linked": [
+          "https://www.thepittsburghwire.com/news/business/",
+          "https://www.thepittsburghwire.com/news/real-estate/",
+          "https://www.thepittsburghwire.com/news/development/",
+          "https://www.thepittsburghwire.com/news/people/",
+          "https://www.thepittsburghwire.com/news/pittsburgh-zoo-kamin-gift-orangutans-2026",
+          "https://www.thepittsburghwire.com/news/pittsburgh-home-child-care-course-trying-together-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-foundation-fall-grants-food-access-arts-december-2026",
+          "https://www.thepittsburghwire.com/news/pittsburgh-ellies-pet-pantry-stuff-a-doghouse-january-2027",
+          "https://www.thepittsburghwire.com/news/phipps-native-plant-conference-pittsburgh-2027",
+          "https://www.thepittsburghwire.com/news/north-park-south-park-ice-skating-holiday-hours-prices-2026-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-first-time-homebuyer-down-payment-assistance",
+          "https://www.thepittsburghwire.com/news/station-square-pittsburgh-redevelopment-tif-plan-december-2026",
+          "https://www.thepittsburghwire.com/news/mellon-square-smithfield-street-restaurant-grant-pittsburgh",
+          "https://www.thepittsburghwire.com/news/westmoreland-museum-mlk-day-open-house-january-2027",
+          "https://www.thepittsburghwire.com/news/schenley-ice-rink-mascot-skate-family-prices-pittsburgh-2027",
+          "https://www.thepittsburghwire.com/news/positive-news-pittsburgh",
+          "https://www.thepittsburghwire.com/news/pittsburgh-youth-hockey-beginners-winter-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-symphony-library-concerts-2027-hill-district",
+          "https://www.thepittsburghwire.com/news/pittsburgh-stacks-library-music-2026-albums",
+          "https://www.thepittsburghwire.com/news/pittsburgh-restaurant-week-winter-2027-menus-prices-january",
+          "https://www.thepittsburghwire.com/news/pittsburgh-prt-sunday-bus-routes-weekend-schedule",
+          "https://www.thepittsburghwire.com/news/pittsburgh-promise-scholarship-2027-2028-guide",
+          "https://www.thepittsburghwire.com/news/pittsburgh-mlk-day-of-service-volunteer-january-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-library-biblio-plus-comics-plus-hoopla-january-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-hillman-academy-high-school-internship-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-good-news-neighborhoods-december-2026",
+          "https://www.thepittsburghwire.com/news/pittsburgh-glass-center-free-community-day-january-18-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-free-winter-bird-walks-january-2027",
+          "https://www.thepittsburghwire.com/news/national-aviary-duck-days-pittsburgh-january-2027",
+          "https://www.thepittsburghwire.com/news/max-piekarski-north-hills-basketball-ai",
+          "https://www.thepittsburghwire.com/news/heinz-history-center-third-thursdays-hours-rad-pass-pittsburgh-2027",
+          "https://www.thepittsburghwire.com/news/greater-pittsburgh-regional-first-robotics-2027",
+          "https://www.thepittsburghwire.com/news/gibsonia-holiday-train-show-pittsburgh-locomotion-weekend-january-2027",
+          "https://www.thepittsburghwire.com/news/frick-winterfest-pittsburgh-january-16-2027",
+          "https://www.thepittsburghwire.com/news/free-pittsburgh-teen-museum-events-wintertide-kamin-2027",
+          "https://www.thepittsburghwire.com/news/envisioning-a-just-pittsburgh-home-art-showcase-2027",
+          "https://www.thepittsburghwire.com/news/east-liberty-free-cathedral-concerts-pittsburgh-january-2027",
+          "https://www.thepittsburghwire.com/news/chatham-small-business-pitch-competition-pittsburgh-2027",
+          "https://www.thepittsburghwire.com/news/casa-anchoa-vallozzis-pittsburgh-downtown-restaurant-loans",
+          "https://www.thepittsburghwire.com/news/carnegie-mellon-sams-free-summer-research-pittsburgh-2027",
+          "https://www.thepittsburghwire.com/news/california-kirkbride-community-orchard",
+          "https://www.thepittsburghwire.com/news/allegheny-land-trust-pittsburgh-volunteer-workdays-january-2027",
+          "https://www.thepittsburghwire.com/news/421-seventh-avenue-downtown-pittsburgh-affordable-apartments-2027",
+          "https://www.thepittsburghwire.com/news/transit/",
+          "https://www.thepittsburghwire.com/news/neighborhoods/",
+          "https://www.thepittsburghwire.com/news/arts-culture/",
+          "https://www.thepittsburghwire.com/news/parks/",
+          "https://www.thepittsburghwire.com/news/resident-resources/"
+        ],
+        "links_match": true
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/neighborhoods",
+        "status": 200,
+        "canonical": "https://www.thepittsburghwire.com/neighborhoods",
+        "verified": "2026-12-28T09:35:26.015572+00:00",
+        "linked": [
+          "https://www.thepittsburghwire.com/neighborhoods/allegheny-center/",
+          "https://www.thepittsburghwire.com/neighborhoods/allegheny-west/",
+          "https://www.thepittsburghwire.com/neighborhoods/allentown/",
+          "https://www.thepittsburghwire.com/neighborhoods/arlington/"
+        ],
+        "links_match": true
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/news/",
+        "status": 200,
+        "canonical": "https://www.thepittsburghwire.com/news/",
+        "verified": "2026-12-28T09:35:26.014168+00:00",
+        "linked": [
+          "https://www.thepittsburghwire.com/news/north-park-south-park-ice-skating-holiday-hours-prices-2026-2027"
+        ],
+        "links_match": true
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/news/people/",
+        "status": 200,
+        "canonical": "https://www.thepittsburghwire.com/news/people/",
+        "verified": "2026-12-28T09:35:25.928224+00:00",
+        "linked": [
+          "https://www.thepittsburghwire.com/news/north-park-south-park-ice-skating-holiday-hours-prices-2026-2027"
+        ],
+        "links_match": true
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/news/parks/",
+        "status": 200,
+        "canonical": "https://www.thepittsburghwire.com/news/parks/",
+        "verified": "2026-12-28T09:35:25.983743+00:00",
+        "linked": [
+          "https://www.thepittsburghwire.com/news/north-park-south-park-ice-skating-holiday-hours-prices-2026-2027"
+        ],
+        "links_match": true
+      }
+    ],
+    "indexnow_http": 200,
+    "brave_direct_confirmed": true,
+    "submitted": "2026-12-28T09:35:26.727366+00:00",
+    "receipt": {
+      "urls": [
+        "https://www.thepittsburghwire.com/",
+        "https://www.thepittsburghwire.com/neighborhoods",
+        "https://www.thepittsburghwire.com/news/",
+        "https://www.thepittsburghwire.com/news/people/",
+        "https://www.thepittsburghwire.com/news/parks/"
+      ],
+      "submitted": "2026-12-28T09:35:26.727366+00:00",
+      "key_checked": true,
+      "http": 200,
+      "response": ""
+    },
+    "scope": "Homepage, neighborhood directory, news and two news sections."
+  },
+  "google_property_comparison": {
+    "property": "https://www.thepittsburghwire.com/",
+    "method": "Google Search Console, Search results, Web. Chrome 28 days selected with the chart dated November 29 through December 26, then Compare last 28 days to previous period. Search Console rendered the date label incorrectly in comparison view. Prior dates calculated from immediately preceding 28 days. Exact counts read from metric labels. Page filters use URL containing the stated path. Web results can change as Google finishes processing the last dates.",
+    "checked_at": "2026-12-28",
+    "rows": [
+      {
+        "Group": "Whole site",
+        "Current": "2026-11-29 to 2026-12-26",
+        "Previous": "2026-11-01 to 2026-11-28",
+        "Current_clicks": 2749,
+        "Previous_clicks": 2742,
+        "Click_change": 7,
+        "Current_impressions": 499005,
+        "Previous_impressions": 449354,
+        "Impression_change": 49651,
+        "Current_CTR_percent": 0.6,
+        "Previous_CTR_percent": 0.6,
+        "Current_average_position": 10.1,
+        "Previous_average_position": 10.2
+      },
+      {
+        "Group": "/news/",
+        "Current": "2026-11-29 to 2026-12-26",
+        "Previous": "2026-11-01 to 2026-11-28",
+        "Current_clicks": 2227,
+        "Previous_clicks": 2164,
+        "Click_change": 63,
+        "Current_impressions": 185778,
+        "Previous_impressions": 178701,
+        "Impression_change": 7077,
+        "Current_CTR_percent": 1.2,
+        "Previous_CTR_percent": 1.2,
+        "Current_average_position": 8.7,
+        "Previous_average_position": 8.7
+      },
+      {
+        "Group": "/neighborhoods/",
+        "Current": "2026-11-29 to 2026-12-26",
+        "Previous": "2026-11-01 to 2026-11-28",
+        "Current_clicks": 37,
+        "Previous_clicks": 6,
+        "Click_change": 31,
+        "Current_impressions": 5839,
+        "Previous_impressions": 1425,
+        "Impression_change": 4414,
+        "Current_CTR_percent": 0.6,
+        "Previous_CTR_percent": 0.4,
+        "Current_average_position": 10.8,
+        "Previous_average_position": 12.9
+      },
+      {
+        "Group": "/guides/",
+        "Current": "2026-11-29 to 2026-12-26",
+        "Previous": "2026-11-01 to 2026-11-28",
+        "Current_clicks": 30,
+        "Previous_clicks": 3,
+        "Click_change": 27,
+        "Current_impressions": 6394,
+        "Previous_impressions": 1556,
+        "Impression_change": 4838,
+        "Current_CTR_percent": 0.5,
+        "Previous_CTR_percent": 0.2,
+        "Current_average_position": 11.4,
+        "Previous_average_position": 9.1
+      }
+    ],
+    "scope": "Neighborhood directory descendants, including new stories reported earlier. The periods close before the December 27 and December 28 releases. URL substring groups may overlap. Group sums need not equal property totals. The net change outside a single group cannot be attributed to a particular story from these totals.",
+    "follow_up": "Repeat on 2027-01-04 and look for exact URLs on settled dates. Verify losses by page and query. Repeat the frozen December 27 panel January 3."
+  },
+  "inspection": "The December 28 property quota was exhausted before this release. Retry after renewal. No ranking or indexing assumption from IndexNow, Brave or sitemap status.",
+  "next_neighborhood_work": [
+    "Arlington Heights",
+    "Banksville",
+    "Bedford Dwellings",
+    "Beechview"
+  ]
+}
