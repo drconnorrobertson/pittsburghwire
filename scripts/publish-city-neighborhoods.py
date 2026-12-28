@@ -276,6 +276,27 @@ def reference(item, by_slug, city):
 
 # Keep the map and the reporting on the same canonical page.
 VISIT_GUIDES = {
+    'allegheny-center': (
+        'Allegheny Center, Pittsburgh guide to free MuseumLab visits',
+        'Find free winter workshops on Children’s Way, plan a $5 climb, see the old Carnegie library and compare quiet spaces and admission next door.',
+        'MuseumLab and the old Carnegie library',
+    ),
+    'allegheny-west': (
+        'Allegheny West, Pittsburgh guide to January music and Beech Avenue',
+        'Hear January jazz at Emmanuel and young string players at Calvary. Find auditions, civic meeting details, Beech Avenue history and help with masonry.',
+        'Jazz at Emmanuel and strings at Calvary',
+    ),
+    'allentown': (
+        'Allentown, Pittsburgh guide to the Night Market and Warrington',
+        'Check when Allentown Night Market plans to take fall applications, how food truck inspections work and which January shows are coming to Bottlerocket.',
+        'Night Market applications and Warrington shops',
+    ),
+    'arlington': (
+        'Arlington, Pittsburgh guide to Salisbury Street and Fernleaf',
+        'Find free winter camp, January futsal nights, gym hours, the stairs to Arlington Playground, Route 48 trips and ways to organize an outdoor game.',
+        'Salisbury Street gym and Fernleaf playground',
+    ),
+
     'point-breeze': (
         'Point Breeze, Pittsburgh guide to Clayton and the Frick',
         'Join the January 7 restoration lecture at the Frick, see how conservators found Clayton’s earlier color, and follow the Point Breeze neighborhood walk.',
