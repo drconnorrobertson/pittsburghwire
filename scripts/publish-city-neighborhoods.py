@@ -276,6 +276,12 @@ def reference(item, by_slug, city):
 
 # Keep the map and the reporting on the same canonical page.
 VISIT_GUIDES = {
+    'fairywood': (
+        'Fairywood, Pittsburgh guide to Cedarwood Homes and rides',
+        'Find the cottage leasing office at 1862 Broadhead Fording Road, compare two senior housing plans, check four Village Road stops and budget a shared ride.',
+        'Cedarwood rentals and Village Road rides',
+    ),
+
     'east-allegheny': (
         'East Allegheny, Pittsburgh guide to Deutschtown shows and buses',
         'Compare five January shows under $14 at The Government Center, find which act has a February ticket and follow the Clark family’s story along East Ohio Street.',
