@@ -1,0 +1,1205 @@
+{
+  "date": "2026-12-27",
+  "status": "published_verified",
+  "production_commit": "160205a96da8fbb5eff94d236e45ebc5cce5cd11",
+  "quality_check": "All route figures matched the agency calendar on two independent counts. Production text, structured dates, eligibility, archive links, weekday labels and trip totals verified in HTML and Chrome.",
+  "entries": [
+    {
+      "section": "news",
+      "slug": "pittsburgh-prt-sunday-bus-routes-weekend-schedule",
+      "url": "https://www.thepittsburghwire.com/news/pittsburgh-prt-sunday-bus-routes-weekend-schedule",
+      "status": "published_verified",
+      "production_commit": "160205a96da8fbb5eff94d236e45ebc5cce5cd11",
+      "content_review": "Original transit data reporting. Checked the holiday release and calendar exceptions. Parsed 95 active bus labels and verified all 2,612 Friday holiday trips against Sunday by direction, destination, boarding rules, times and stop order. Separated Friday clock starts from service-day trips. Built a usable route filter and verified 95 rows in production, 67 Sunday routes, 28 routes without Sunday service, one weekend-only route and the 28X search. Confirmed all three column sums in Chrome.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/pittsburgh-prt-sunday-bus-routes-weekend-schedule",
+        "verified_at": "2026-12-28T02:58:33.506937+00:00",
+        "http": 200,
+        "words": 2470,
+        "body_sha256": "3bd7acf8267d3a9356c0950fa0473e931ab8a039c6685c26df7ef3c09799f028",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-27"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_paragraph_words_chrome": 2470,
+        "horizontal_overflow_px": 0,
+        "missing_fragments": 0,
+        "news_sitemap_occurrences": 1,
+        "main_sitemap_occurrences": 1,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission."
+      },
+      "follow_up_check_from": "2026-12-30",
+      "follow_up": "Check PRT planned departures, event detours and transfer points December 30 and 31. Recheck January 1. On January 2 update the holiday lead, retire event information and retain the dated New Year analysis as history. Revisit the winter feed before February 15 and replace it by February 20.",
+      "follow_up_sources": [
+        "https://www.rideprt.org/Services/view-all-schedules/",
+        "https://www.rideprt.org/developerresources/",
+        "https://www.rideprt.org/globalassets/active-schedules/53.pdf",
+        "https://www.rideprt.org/globalassets/active-schedules/y47.pdf",
+        "https://www.rideprt.org/globalassets/active-schedules/17.pdf",
+        "https://www.rideprt.org/globalassets/active-schedules/p1.pdf",
+        "https://truetime.rideprt.org/map?selector=tripplanner",
+        "https://www.rideprt.org/globalassets/active-schedules/71b.pdf",
+        "https://www.rideprt.org/globalassets/active-schedules/28x.pdf",
+        "https://www.rideprt.org/globalassets/active-schedules/51.pdf",
+        "https://rideprt.org/newsroom/news-releases/holiday-service-information--pittsburgh-regional-transit/",
+        "https://trustarts.org/pct_home/first-night/plan-your-visit",
+        "https://www.rideprt.org/service-alerts-and-updates/",
+        "https://www.rideprt.org/detours",
+        "https://rideprt.org/globalassets/active-schedules/rail/2026-holiday-schedule/red_silver-holiday-eff-10.18.26-thxxmasnyd.pdf",
+        "https://rideprt.org/globalassets/active-schedules/blue-line.pdf",
+        "https://www.rideprt.org/",
+        "https://truetime.rideprt.org/",
+        "https://www.rideprt.org/developerresources/GTFS.zip",
+        "https://gtfs.org/documentation/schedule/reference/#stop_timestxt"
+      ],
+      "source_check": {
+        "date": "2026-12-27",
+        "summary": "Original transit data reporting. Checked the holiday release and calendar exceptions. Parsed 95 active bus labels and verified all 2,612 Friday holiday trips against Sunday by direction, destination, boarding rules, times and stop order. Separated Friday clock starts from service-day trips. Built a usable route filter and verified 95 rows in production, 67 Sunday routes, 28 routes without Sunday service, one weekend-only route and the 28X search. Confirmed all three column sums in Chrome."
+      }
+    }
+  ],
+  "preflight": {
+    "repeatable_search_benchmarks": {
+      "measurement": "Exact queries in Chrome with pws=0, visible Web headings, IP location and URL versus leading sources. Observe rank independently from submissions. Use direct GSC for clicks and impressions.",
+      "entries": [
+        {
+          "section": "news",
+          "slug": "pittsburgh-prt-sunday-bus-routes-weekend-schedule",
+          "query": "Which Pittsburgh bus routes run on Sundays",
+          "baseline": {
+            "checked_at": "2026-12-27",
+            "footer_location": "Zelienople, Pennsylvania",
+            "source": "Chrome Google Web pws=0, results not personalized. Position among visible linked web headings. Measured in Chrome before publishing this refresh.",
+            "wire_article_on_first_page": false,
+            "wire_web_result_position": null,
+            "leading_relevant_sites": [
+              "rideprt.org",
+              "en.wikipedia.org"
+            ],
+            "linked_web_headings_checked": 9
+          },
+          "next_check": "2027-01-03",
+          "capture": "Check unchanged query and exact article on Google Web in Chrome, record footer, normal result position, competing outlets and GSC URL metrics separately.",
+          "canonical_url": "https://www.thepittsburghwire.com/news/pittsburgh-prt-sunday-bus-routes-weekend-schedule"
+        }
+      ]
+    }
+  },
+  "search_submission_receipts": {
+    "date": "2026-12-27",
+    "indexnow": {
+      "http_status": 200,
+      "canonical_urls": [
+        "https://www.thepittsburghwire.com/news/pittsburgh-prt-sunday-bus-routes-weekend-schedule"
+      ],
+      "receipts": [
+        {
+          "urls": [
+            "https://www.thepittsburghwire.com/news/pittsburgh-prt-sunday-bus-routes-weekend-schedule"
+          ],
+          "submitted": "2026-12-28T02:58:34.297387+00:00",
+          "key_checked": true,
+          "http": 200,
+          "response": ""
+        }
+      ]
+    },
+    "brave": {
+      "directly_accepted_urls": [
+        "https://www.thepittsburghwire.com/news/pittsburgh-prt-sunday-bus-routes-weekend-schedule"
+      ],
+      "confirmation": "Success. Thank you for your submission."
+    },
+    "follow_up_batches": [
+      {
+        "date": "2026-12-27",
+        "urls": [
+          "https://www.thepittsburghwire.com/news/pittsburgh-prt-sunday-bus-routes-weekend-schedule"
+        ],
+        "indexnow_http_status": 200,
+        "brave_direct_confirmed": true
+      }
+    ]
+  },
+  "direct_brave_remaining": 0,
+  "related_commits": [
+    "160205a96da8fbb5eff94d236e45ebc5cce5cd11"
+  ],
+  "updated_navigation": {
+    "verification": [
+      {
+        "url": "https://www.thepittsburghwire.com/",
+        "status": 200,
+        "canonical": "https://www.thepittsburghwire.com/",
+        "verified": "2026-12-28T02:58:33.380122+00:00",
+        "linked": [
+          "https://www.thepittsburghwire.com/news/business/",
+          "https://www.thepittsburghwire.com/news/real-estate/",
+          "https://www.thepittsburghwire.com/news/development/",
+          "https://www.thepittsburghwire.com/news/people/",
+          "https://www.thepittsburghwire.com/news/three-rivers-arts-festival-juried-visual-art-exhibition-2027",
+          "https://www.thepittsburghwire.com/news/story-club-pittsburgh-free-story-slam-city-of-asylum-january-2027",
+          "https://www.thepittsburghwire.com/news/silver-eye-sistermoon-siri-kaur-pittsburgh-january-2027",
+          "https://www.thepittsburghwire.com/news/sewickley-public-library-winter-reading-2027",
+          "https://www.thepittsburghwire.com/news/schenley-ice-rink-mascot-skate-family-prices-pittsburgh-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-symphony-library-concerts-2027-hill-district",
+          "https://www.thepittsburghwire.com/news/station-square-pittsburgh-redevelopment-tif-plan-december-2026",
+          "https://www.thepittsburghwire.com/news/mellon-square-smithfield-street-restaurant-grant-pittsburgh",
+          "https://www.thepittsburghwire.com/news/westmoreland-museum-mlk-day-open-house-january-2027",
+          "https://www.thepittsburghwire.com/news/south-side-park-orchard-volunteer-january-2027",
+          "https://www.thepittsburghwire.com/news/max-piekarski-north-hills-basketball-ai",
+          "https://www.thepittsburghwire.com/news/kiski-precision-machining-apprenticeship-guide",
+          "https://www.thepittsburghwire.com/news/pittsburgh-america-250-city-art-poster-deadline-october-14",
+          "https://www.thepittsburghwire.com/news/pittsburgh-library-biblio-plus-comics-plus-hoopla-january-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-good-news-neighborhoods-december-2026",
+          "https://www.thepittsburghwire.com/news/national-aviary-duck-days-pittsburgh-january-2027",
+          "https://www.thepittsburghwire.com/news/heinz-history-center-third-thursdays-hours-rad-pass-pittsburgh-2027",
+          "https://www.thepittsburghwire.com/news/gibsonia-holiday-train-show-pittsburgh-locomotion-weekend-january-2027",
+          "https://www.thepittsburghwire.com/news/frick-winterfest-pittsburgh-january-16-2027",
+          "https://www.thepittsburghwire.com/news/free-pittsburgh-teen-museum-events-wintertide-kamin-2027",
+          "https://www.thepittsburghwire.com/news/envisioning-a-just-pittsburgh-home-art-showcase-2027",
+          "https://www.thepittsburghwire.com/news/chatham-small-business-pitch-competition-pittsburgh-2027",
+          "https://www.thepittsburghwire.com/news/casa-anchoa-vallozzis-pittsburgh-downtown-restaurant-loans",
+          "https://www.thepittsburghwire.com/news/carnegie-mellon-sams-free-summer-research-pittsburgh-2027",
+          "https://www.thepittsburghwire.com/news/california-kirkbride-community-orchard",
+          "https://www.thepittsburghwire.com/news/allegheny-land-trust-pittsburgh-volunteer-workdays-january-2027",
+          "https://www.thepittsburghwire.com/news/421-seventh-avenue-downtown-pittsburgh-affordable-apartments-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-christmas-tree-recycling-drop-off-scout-pickup-2026-2027",
+          "https://www.thepittsburghwire.com/news/first-day-hikes-near-pittsburgh-january-1-2027",
+          "https://www.thepittsburghwire.com/news/riverview-park-improvements-watsons-cabin-survey",
+          "https://www.thepittsburghwire.com/news/pittsburgh-zoo-penguins-on-parade-winter-2026-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-foundation-scholarships-2027-applications",
+          "https://www.thepittsburghwire.com/news/manchester-park-renovation-state-grant-2026",
+          "https://www.thepittsburghwire.com/news/grable-foundation-youth-grants-2027",
+          "https://www.thepittsburghwire.com/news/allegheny-library-community-support-december-2026",
+          "https://www.thepittsburghwire.com/news/west-end-bridge-connectors-manchester-riverfront-pittsburgh",
+          "https://www.thepittsburghwire.com/news/tree-pittsburgh-tree-tender-course-december-5-2026",
+          "https://www.thepittsburghwire.com/news/tina-williams-brewer-concept-art-gallery-december-2026",
+          "https://www.thepittsburghwire.com/news/three-rivers-arts-festival-artist-market-2027-application",
+          "https://www.thepittsburghwire.com/news/transit/",
+          "https://www.thepittsburghwire.com/news/neighborhoods/",
+          "https://www.thepittsburghwire.com/news/arts-culture/",
+          "https://www.thepittsburghwire.com/news/parks/",
+          "https://www.thepittsburghwire.com/news/resident-resources/"
+        ],
+        "links_match": true
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/news/",
+        "status": 200,
+        "canonical": "https://www.thepittsburghwire.com/news/",
+        "verified": "2026-12-28T02:58:33.492792+00:00",
+        "linked": [
+          "https://www.thepittsburghwire.com/news/pittsburgh-prt-sunday-bus-routes-weekend-schedule"
+        ],
+        "links_match": true
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/news/neighborhoods/",
+        "status": 200,
+        "canonical": "https://www.thepittsburghwire.com/news/neighborhoods/",
+        "verified": "2026-12-28T02:58:33.439612+00:00",
+        "linked": [
+          "https://www.thepittsburghwire.com/news/pittsburgh-prt-sunday-bus-routes-weekend-schedule"
+        ],
+        "links_match": true
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/news/transit/",
+        "status": 200,
+        "canonical": "https://www.thepittsburghwire.com/news/transit/",
+        "verified": "2026-12-28T02:58:33.396602+00:00",
+        "linked": [
+          "https://www.thepittsburghwire.com/news/pittsburgh-prt-sunday-bus-routes-weekend-schedule"
+        ],
+        "links_match": true
+      }
+    ],
+    "indexnow_http": 200,
+    "brave_direct_confirmed": true,
+    "submitted": "2026-12-28T02:58:34.297436+00:00",
+    "receipt": {
+      "urls": [
+        "https://www.thepittsburghwire.com/",
+        "https://www.thepittsburghwire.com/news/",
+        "https://www.thepittsburghwire.com/news/neighborhoods/",
+        "https://www.thepittsburghwire.com/news/transit/"
+      ],
+      "submitted": "2026-12-28T02:58:34.297436+00:00",
+      "key_checked": true,
+      "http": 200,
+      "response": ""
+    },
+    "scope": "Home navigation changed after the new article. Verified all news, transit and neighborhood archives. The transit archive carries a direct link to the finder."
+  },
+  "reporting_data": {
+    "schedule_feed": {
+      "url": "https://www.rideprt.org/developerresources/GTFS.zip",
+      "downloaded_pittsburgh": "2026-12-27",
+      "sha256": "6a1c9df298b1e8ccf3ec56eadad5bafe1b7df96229281e194ef0999b56f629d0",
+      "feed": {
+        "feed_publisher_name": "PAAC",
+        "feed_publisher_url": "http://www.portauthority.org/paac/default.aspx",
+        "feed_lang": "en",
+        "feed_start_date": "20261018",
+        "feed_end_date": "20270220",
+        "feed_version": "S1000171",
+        "feed_contact_email": "",
+        "feed_contact_url": ""
+      },
+      "service_ids": {
+        "20261231": [
+          "3",
+          "W"
+        ],
+        "20270101": [
+          "2",
+          "W"
+        ],
+        "20270102": [
+          "4",
+          "S"
+        ],
+        "20270103": [
+          "1",
+          "U"
+        ],
+        "20270108": [
+          "3",
+          "W"
+        ]
+      },
+      "route_counts": [
+        [
+          "1",
+          "Freeport Road",
+          63,
+          38,
+          38,
+          38,
+          63
+        ],
+        [
+          "2",
+          "Mount Royal",
+          36,
+          14,
+          16,
+          14,
+          36
+        ],
+        [
+          "4",
+          "Troy Hill",
+          46,
+          14,
+          22,
+          14,
+          46
+        ],
+        [
+          "6",
+          "Spring Hill",
+          63,
+          50,
+          73,
+          50,
+          63
+        ],
+        [
+          "7",
+          "Spring Garden",
+          12,
+          0,
+          0,
+          0,
+          12
+        ],
+        [
+          "8",
+          "Perrysville",
+          106,
+          46,
+          62,
+          46,
+          106
+        ],
+        [
+          "11",
+          "Fineview",
+          25,
+          9,
+          16,
+          9,
+          25
+        ],
+        [
+          "12",
+          "Mcknight",
+          49,
+          33,
+          53,
+          33,
+          49
+        ],
+        [
+          "13",
+          "Bellevue",
+          78,
+          42,
+          74,
+          42,
+          78
+        ],
+        [
+          "14",
+          "Ohio Valley",
+          48,
+          30,
+          34,
+          30,
+          48
+        ],
+        [
+          "15",
+          "Charles",
+          61,
+          37,
+          62,
+          37,
+          61
+        ],
+        [
+          "16",
+          "Brighton",
+          110,
+          72,
+          80,
+          72,
+          110
+        ],
+        [
+          "17",
+          "Shadeland",
+          66,
+          44,
+          36,
+          44,
+          66
+        ],
+        [
+          "18",
+          "Manchester",
+          23,
+          0,
+          0,
+          0,
+          23
+        ],
+        [
+          "19L",
+          "Emsworth Limited",
+          13,
+          0,
+          0,
+          0,
+          13
+        ],
+        [
+          "20",
+          "Kennedy",
+          36,
+          18,
+          26,
+          18,
+          36
+        ],
+        [
+          "21",
+          "Coraopolis",
+          60,
+          38,
+          38,
+          38,
+          60
+        ],
+        [
+          "22",
+          "Mccoy",
+          52,
+          16,
+          38,
+          16,
+          52
+        ],
+        [
+          "24",
+          "West Park",
+          62,
+          32,
+          34,
+          32,
+          62
+        ],
+        [
+          "26",
+          "Chartiers",
+          62,
+          28,
+          36,
+          28,
+          62
+        ],
+        [
+          "27",
+          "Fairywood",
+          60,
+          32,
+          34,
+          32,
+          60
+        ],
+        [
+          "28X",
+          "Airport Flyer",
+          76,
+          80,
+          80,
+          80,
+          76
+        ],
+        [
+          "29",
+          "Robinson",
+          52,
+          16,
+          30,
+          16,
+          52
+        ],
+        [
+          "31",
+          "Bridgeville",
+          54,
+          28,
+          28,
+          28,
+          54
+        ],
+        [
+          "36",
+          "Banksville",
+          40,
+          14,
+          18,
+          14,
+          40
+        ],
+        [
+          "38",
+          "Green Tree",
+          56,
+          24,
+          28,
+          24,
+          56
+        ],
+        [
+          "39",
+          "Brookline",
+          76,
+          15,
+          28,
+          15,
+          76
+        ],
+        [
+          "40",
+          "Mount Washington",
+          51,
+          26,
+          36,
+          26,
+          51
+        ],
+        [
+          "41",
+          "Bower Hill",
+          44,
+          24,
+          34,
+          24,
+          44
+        ],
+        [
+          "43",
+          "Bailey",
+          36,
+          25,
+          36,
+          25,
+          36
+        ],
+        [
+          "44",
+          "Knoxville",
+          46,
+          26,
+          34,
+          26,
+          46
+        ],
+        [
+          "48",
+          "Arlington",
+          76,
+          48,
+          74,
+          48,
+          76
+        ],
+        [
+          "51",
+          "Carrick",
+          210,
+          86,
+          134,
+          86,
+          210
+        ],
+        [
+          "51L",
+          "Carrick Limited",
+          14,
+          0,
+          0,
+          0,
+          14
+        ],
+        [
+          "52L",
+          "Homeville Limited",
+          15,
+          0,
+          0,
+          0,
+          15
+        ],
+        [
+          "53",
+          "Homestead Park",
+          0,
+          16,
+          28,
+          16,
+          0
+        ],
+        [
+          "53L",
+          "Homestead Park Limited",
+          38,
+          0,
+          0,
+          0,
+          38
+        ],
+        [
+          "54",
+          "North Side-Oakland-South Side",
+          109,
+          49,
+          71,
+          49,
+          109
+        ],
+        [
+          "55",
+          "Glassport",
+          35,
+          30,
+          30,
+          30,
+          35
+        ],
+        [
+          "56",
+          "Lincoln Place",
+          54,
+          32,
+          34,
+          32,
+          54
+        ],
+        [
+          "57",
+          "Hazelwood",
+          52,
+          46,
+          48,
+          46,
+          52
+        ],
+        [
+          "58",
+          "Greenfield",
+          40,
+          18,
+          24,
+          18,
+          40
+        ],
+        [
+          "59",
+          "Mon Valley",
+          53,
+          28,
+          36,
+          28,
+          53
+        ],
+        [
+          "60",
+          "Mckeesport - Walnut",
+          16,
+          11,
+          11,
+          11,
+          16
+        ],
+        [
+          "61A",
+          "North Braddock",
+          120,
+          62,
+          98,
+          62,
+          120
+        ],
+        [
+          "61B",
+          "Braddock-Swissvale",
+          122,
+          62,
+          98,
+          62,
+          122
+        ],
+        [
+          "61C",
+          "Mckeesport-Homestead",
+          122,
+          62,
+          98,
+          62,
+          122
+        ],
+        [
+          "61D",
+          "Murray Short",
+          120,
+          62,
+          98,
+          62,
+          120
+        ],
+        [
+          "64",
+          "Lawrenceville - Waterfront",
+          72,
+          52,
+          74,
+          52,
+          72
+        ],
+        [
+          "65",
+          "Squirrel Hill",
+          15,
+          0,
+          0,
+          0,
+          15
+        ],
+        [
+          "67",
+          "Monroeville",
+          54,
+          28,
+          30,
+          28,
+          54
+        ],
+        [
+          "69",
+          "Trafford",
+          48,
+          20,
+          20,
+          20,
+          48
+        ],
+        [
+          "71",
+          "Edgewood Town Center",
+          12,
+          0,
+          0,
+          0,
+          12
+        ],
+        [
+          "71A",
+          "Negley Short",
+          126,
+          62,
+          98,
+          62,
+          126
+        ],
+        [
+          "71B",
+          "Highland Park",
+          124,
+          62,
+          98,
+          62,
+          124
+        ],
+        [
+          "71C",
+          "Point Breeze Short",
+          124,
+          62,
+          98,
+          62,
+          124
+        ],
+        [
+          "71D",
+          "Hamilton Short",
+          122,
+          62,
+          98,
+          62,
+          122
+        ],
+        [
+          "74",
+          "Homewood-Squirrel Hill",
+          50,
+          20,
+          38,
+          20,
+          50
+        ],
+        [
+          "75",
+          "Ellsworth",
+          92,
+          50,
+          60,
+          50,
+          92
+        ],
+        [
+          "77",
+          "Penn Hills",
+          48,
+          32,
+          32,
+          32,
+          48
+        ],
+        [
+          "79",
+          "East Hills",
+          49,
+          29,
+          52,
+          29,
+          49
+        ],
+        [
+          "81",
+          "Oak Hill",
+          60,
+          44,
+          48,
+          44,
+          60
+        ],
+        [
+          "82",
+          "Lincoln",
+          116,
+          80,
+          80,
+          80,
+          116
+        ],
+        [
+          "83",
+          "Bedford Hill",
+          56,
+          44,
+          44,
+          44,
+          56
+        ],
+        [
+          "86",
+          "Liberty",
+          70,
+          60,
+          74,
+          60,
+          70
+        ],
+        [
+          "87",
+          "Friendship",
+          78,
+          18,
+          44,
+          18,
+          78
+        ],
+        [
+          "88",
+          "Penn",
+          70,
+          56,
+          58,
+          56,
+          70
+        ],
+        [
+          "89",
+          "Garfield Commons",
+          32,
+          28,
+          34,
+          28,
+          32
+        ],
+        [
+          "91",
+          "Butler Street",
+          115,
+          59,
+          69,
+          59,
+          115
+        ],
+        [
+          "93",
+          "Lawrenceville - Hazelwood",
+          60,
+          18,
+          24,
+          18,
+          60
+        ],
+        [
+          "G2",
+          "West Busway",
+          94,
+          64,
+          68,
+          64,
+          94
+        ],
+        [
+          "G3",
+          "Moon Flyer",
+          14,
+          0,
+          0,
+          0,
+          14
+        ],
+        [
+          "G31",
+          "Bridgeville Flyer",
+          10,
+          0,
+          0,
+          0,
+          10
+        ],
+        [
+          "O1",
+          "Ross Flyer",
+          20,
+          0,
+          0,
+          0,
+          20
+        ],
+        [
+          "O5",
+          "Thompson Run Flyer",
+          6,
+          0,
+          0,
+          0,
+          6
+        ],
+        [
+          "O12",
+          "Mcknight Flyer",
+          15,
+          0,
+          0,
+          0,
+          15
+        ],
+        [
+          "P1",
+          "East Busway-All Stops",
+          202,
+          90,
+          132,
+          90,
+          202
+        ],
+        [
+          "P3",
+          "East Busway-Oakland",
+          94,
+          0,
+          0,
+          0,
+          94
+        ],
+        [
+          "P7",
+          "Mckeesport Flyer",
+          23,
+          0,
+          0,
+          0,
+          23
+        ],
+        [
+          "P10",
+          "Allegheny Valley Flyer",
+          10,
+          0,
+          0,
+          0,
+          10
+        ],
+        [
+          "P12",
+          "Holiday Park Flyer",
+          20,
+          0,
+          0,
+          0,
+          20
+        ],
+        [
+          "P13",
+          "Mount Royal Flyer",
+          6,
+          0,
+          0,
+          0,
+          6
+        ],
+        [
+          "P16",
+          "Penn Hills Flyer",
+          22,
+          0,
+          0,
+          0,
+          22
+        ],
+        [
+          "P17",
+          "Lincoln Park Flyer",
+          28,
+          0,
+          0,
+          0,
+          28
+        ],
+        [
+          "P67",
+          "Monroeville Flyer",
+          8,
+          0,
+          0,
+          0,
+          8
+        ],
+        [
+          "P68",
+          "Braddock Hills Flyer",
+          42,
+          31,
+          31,
+          31,
+          42
+        ],
+        [
+          "P69",
+          "Trafford Flyer",
+          8,
+          0,
+          0,
+          0,
+          8
+        ],
+        [
+          "P71",
+          "Swissvale Flyer",
+          14,
+          0,
+          0,
+          0,
+          14
+        ],
+        [
+          "P76",
+          "Lincoln Highway Flyer",
+          15,
+          0,
+          0,
+          0,
+          15
+        ],
+        [
+          "P78",
+          "Oakmont Flyer",
+          44,
+          0,
+          0,
+          0,
+          44
+        ],
+        [
+          "Y1",
+          "Large Flyer",
+          6,
+          0,
+          0,
+          0,
+          6
+        ],
+        [
+          "Y45",
+          "Baldwin Manor Flyer",
+          6,
+          0,
+          0,
+          0,
+          6
+        ],
+        [
+          "Y46",
+          "Elizabeth Flyer",
+          48,
+          30,
+          32,
+          30,
+          48
+        ],
+        [
+          "Y47",
+          "Curry Flyer",
+          34,
+          0,
+          36,
+          0,
+          34
+        ],
+        [
+          "Y49",
+          "Prospect Flyer",
+          36,
+          28,
+          32,
+          28,
+          36
+        ]
+      ],
+      "exceptions": [
+        {
+          "service_id": "2",
+          "date": "20261231",
+          "exception_type": "2"
+        },
+        {
+          "service_id": "2",
+          "date": "20270101",
+          "exception_type": "1"
+        },
+        {
+          "service_id": "2",
+          "date": "20270108",
+          "exception_type": "2"
+        },
+        {
+          "service_id": "3",
+          "date": "20270101",
+          "exception_type": "2"
+        }
+      ]
+    },
+    "stop_comparison": {
+      "matches": 2612,
+      "exceptions": 0,
+      "method": "Match schedule days 2027-01-01 and 2027-01-03 using route, direction, headsign, ordered stops, times and passenger service rules. Account for duplicate patterns."
+    },
+    "scheduled_bus_trips": [
+      5276,
+      2612,
+      3510,
+      2612,
+      5276
+    ],
+    "routes_in_service": [
+      94,
+      67,
+      68,
+      67,
+      94
+    ],
+    "after_midnight_starts": [
+      94,
+      30,
+      106,
+      30,
+      94
+    ],
+    "holiday_rail": {
+      "red": 58,
+      "silver": 56,
+      "blue": 0
+    },
+    "article_qa": {
+      "all": 95,
+      "holiday_or_sunday": 67,
+      "off_sunday": 28,
+      "weekend_only": 1,
+      "airport": "28X",
+      "nonsense_search_matches": 0
+    }
+  },
+  "companion_visibility": {
+    "date": "2026-12-27",
+    "query": "Pittsburgh New Year’s Day bus schedule 2027 routes",
+    "target": "https://www.thepittsburghwire.com/news/pittsburgh-christmas-new-years-holiday-services-2026-2027",
+    "result_position": 1,
+    "visible_web_headings": 8,
+    "location": "Zelienople, Pennsylvania",
+    "note": "Existing service guide seen first before publication. The new article addresses different reader intent with weekend route counts. No ranking gain attributed to today’s publication."
+  }
+}
