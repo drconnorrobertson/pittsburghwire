@@ -276,6 +276,33 @@ def reference(item, by_slug, city):
 
 # Keep the map and the reporting on the same canonical page.
 VISIT_GUIDES = {
+    'middle-hill': (
+        'Middle Hill families have until December 30 to sign up for winter basketball',
+        'Find youth sports costs, compare swim programs by age and check January garden workshops near Centre Avenue in Pittsburgh’s Middle Hill.',
+        'Winter basketball, swim lessons and gardening',
+    ),
+    'morningside': (
+        'Morningside softball registration opens in January for spring 2027',
+        'Get the Lady Bulldogs signup email, compare two siblings’ previous costs, find Heth’s and Natoli, and check which 87 buses serve Chislett at Hampton.',
+        'Spring softball and two neighborhood parks',
+    ),
+
+    'lower-lawrenceville': (
+        'Lower Lawrenceville, Pittsburgh guide to Clemente Museum tickets',
+        'Compare admission for two adults and two teenagers, explore the former firehouse and check the conflicting January 5 hours before heading to Penn Avenue.',
+        'Clemente Museum dates and family prices',
+    ),
+    'manchester': (
+        'Manchester schools and which form to use for fall 2027',
+        'Check the school year on the charter waiting list, the district address search, preschool prices and the 25 minutes between a local after-school start and dismissal.',
+        'School choices and MuseumLab',
+    ),
+    'marshall-shadeland': (
+        'Marshall-Shadeland students can try free ALCOSAN science workshops',
+        'Find 2027 Saturday workshops on Preble Avenue, compare summer science programs, try job shadowing and find a family activity at Woods Run library.',
+        'Free engineering and science workshops',
+    ),
+
     'knoxville': (
         'Knoxville, Pittsburgh guide to the new library play space',
         'See the treehouse Knoxville families helped plan, learn the birds from its proposed signs and find Brashear’s afterschool and senior programs.',
