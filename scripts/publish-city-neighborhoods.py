@@ -73,10 +73,14 @@ def route(slug):
     return f"/neighborhoods/{slug}/"
 
 
-def inject(path, markup):
+def inject(path, markup, article=""):
     page = path.read_text()
     page = re.sub(r"<!-- city-neighborhood-reference:start -->.*?<!-- city-neighborhood-reference:end -->\n?",
                   "", page, flags=re.S)
+    if "<!-- neighborhood-feature -->" in page:
+        page = page.replace("<!-- neighborhood-feature -->", article, 1)
+    else:
+        markup += article
     marker = '<!-- neighborhood-finder -->' if '<!-- neighborhood-finder -->' in page else '<footer class="site-footer">'
     if page.count(marker) != 1:
         raise ValueError(f"Expected a single site footer in {path}")
@@ -272,6 +276,27 @@ def reference(item, by_slug, city):
 
 # Keep the map and the reporting on the same canonical page.
 VISIT_GUIDES = {
+    'central-oakland': (
+        'Central Oakland, Pittsburgh guide to winter lights and the neighborhood plan',
+        'Find the January 20 planning discussion, a Forbes Avenue light show, parking permit costs, student services and collection dates in Central Oakland.',
+        'Winter lights and planning',
+    ),
+    'east-hills': (
+        'East Hills, Pittsburgh guide to the park and family programs',
+        'Follow the East Hills Park vote, find family programs on East Hills Drive and compare January school dates, grocery pickups and transit options.',
+        'Park plans and family programs',
+    ),
+    'east-liberty': (
+        'East Liberty, Pittsburgh guide to King Day concerts and markets',
+        'Find the January 2027 Let Freedom Sing concerts, choir rehearsal, Kelly Strayhorn family program, pantry hours and East Liberty’s Saturday farmers market.',
+        'King Day concerts and markets',
+    ),
+    'fineview': (
+        'Fineview, Pittsburgh guide to the steps, overlook and Route 11',
+        'Join Fineview’s January 4 housing discussion, take the bus to the overlook, find the park pavilion and follow the proposal for a North Side greenway.',
+        'Steps, overlook and Route 11',
+    ),
+
     'brookline': (
         'Brookline, Pittsburgh guide to the Boulevard and library',
         'Plan a Sunday on Brookline Boulevard with game tables at 730, breakfast at Pitaland, local library history, recreation schedules and a neighborhood map.',
@@ -308,10 +333,6 @@ def publish():
         path = ROOT / url.strip("/") / "index.html"
         content = reference(item, by_slug, data["city"])
         article = local_guide(guides / (item["slug"] + ".html.inc"))
-        content += article
-        if item["existing"]:
-            inject(path, content)
-            continue
         title = item["name"] + ", Pittsburgh"
         description = f"Find {item['name']} on Pittsburgh’s neighborhood map, see bordering areas, and check official boundary and ward sources."
         page_title = title + " Neighborhood Map"
@@ -319,10 +340,17 @@ def publish():
             if not article:
                 raise ValueError(f"Missing neighborhood guide for {item['slug']}")
             page_title, description, _ = VISIT_GUIDES[item["slug"]]
+            article = article.replace('class="city-reference city-local-guide"',
+                                      'id="local-visit" class="city-reference city-local-guide"', 1)
+        if item["existing"]:
+            inject(path, content, article)
+            continue
+        if item["slug"] in VISIT_GUIDES:
             jump = link("#local-visit", "Read the guide")
             prefix = '<p class="city-reference">' + jump + " · " + link("#boundary-details", "See the map") + "</p>"
-            content = prefix + content.replace('class="city-reference city-local-guide"',
-                                                'id="local-visit" class="city-reference city-local-guide"', 1)
+            content = prefix + content + article
+        else:
+            content += article
         body = f'''<div class="breadcrumb">{link("/", "Home")}<span>/</span>{link(INDEX, "Neighborhoods")}</div>
 <header class="page-head"><h1 class="page-title">{escape(title)}</h1><p class="page-deck">{escape(description)}</p></header><main>{content}</main>'''
         page = page_shell(escape(page_title + " | The Pittsburgh Wire"), escape(description),
@@ -380,9 +408,12 @@ def publish():
     entries = []
     for item in items:
         loc = f'<loc>{SITE}{route(item["slug"])}</loc>'
-        if loc not in xml:
-            source = guides / (item["slug"] + ".html.inc")
-            reviewed = re.search(r'<time datetime="(\d{4}-\d\d-\d\d)">', source.read_text()) if source.is_file() else None
+        source = guides / (item["slug"] + ".html.inc")
+        reviewed = re.search(r'<time datetime="(\d{4}-\d\d-\d\d)">', source.read_text()) if source.is_file() else None
+        if loc in xml and reviewed:
+            xml = re.sub(re.escape(loc) + r"\s*<lastmod>[^<]+</lastmod>",
+                         f"{loc}\n    <lastmod>{reviewed[1]}</lastmod>", xml, count=1)
+        elif loc not in xml:
             stamp = f"<lastmod>{reviewed[1]}</lastmod>" if reviewed else ""
             entries.append(f"  <url>{loc}{stamp}</url>\n")
     sitemap.write_text(xml.replace("</urlset>", "".join(entries) + "</urlset>", 1))
