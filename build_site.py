@@ -519,6 +519,7 @@ def build_category_pages(repo, articles, today=None):
     <section aria-labelledby="transit-resources">
       <h2 id="transit-resources">Plan a trip or improve a local route</h2>
       <ul>
+        <li><a href="/news/pittsburgh-prt-sunday-bus-routes-weekend-schedule">Look up PRT bus trips by route for Friday, Saturday and Sunday</a></li>
         <li><a href="/news/pittsburgh-airport-28x-bus-new-terminal">Ride the 28X bus to Pittsburgh International Airport</a></li>
         <li><a href="/guides/pittsburgh-snow-plow-map/">Check Pittsburgh’s snow plow map</a></li>
         <li><a href="/news/active-allegheny-walking-biking-grant-december-4-2026">{grant_label}</a></li>
