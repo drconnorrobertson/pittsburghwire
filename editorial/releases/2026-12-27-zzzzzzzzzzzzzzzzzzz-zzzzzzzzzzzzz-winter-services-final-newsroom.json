@@ -1,0 +1,230 @@
+{
+  "date": "2026-12-27",
+  "status": "published_verified",
+  "production_commit": "1c9a23f5eb50c0414a664fed227648627323bed3",
+  "quality_check": "Built prior and current revisions. Exactly three changed public pages. 4,939 pages, 225,391 local links, 51,482 structured IDs, 4,371 sitemap URLs, zero errors. Verified visible published and revised dates, Chrome paragraph counts, live article hashes, canonicals, archive and XML discovery. Tree entry alone appeared in news XML with its original publication date.",
+  "entries": [
+    {
+      "section": "news",
+      "slug": "garfield-bloomfield-winter-coat-giveaway-december-19-2026",
+      "url": "https://www.thepittsburghwire.com/news/garfield-bloomfield-winter-coat-giveaway-december-19-2026",
+      "status": "updated_verified",
+      "production_commit": "1c9a23f5eb50c0414a664fed227648627323bed3",
+      "content_review": "Verified the Kingsley building closure dates and conflicting closet hours, checked the nursery move to Wilkinsburg, verified the parish venue in Plum and confirmed the three-bag donation limit. Added call-ahead guidance for families and transit riders.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/garfield-bloomfield-winter-coat-giveaway-december-19-2026",
+        "verified_at": "2026-12-28T04:52:03.759931+00:00",
+        "http": 200,
+        "words": 2313,
+        "body_sha256": "c824fdd09a67abe9ab78a5467e7cae7b574fd2eae3ac084444f758dccf9663c1",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-27"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_paragraph_words_chrome": 2313,
+        "original_date": "2026-12-10",
+        "modified": "2026-12-27",
+        "horizontal_overflow": false,
+        "brave": "Success. Thank you for your submission.",
+        "indexnow_http": 200
+      },
+      "follow_up_check_from": "2026-12-30",
+      "follow_up": "Recheck JereCare location and holiday access using dated public notices. Retire holiday closures after January 3 and continue to distinguish the host building schedule from clothing distribution.",
+      "follow_up_sources": [
+        "https://jeremiahsplace.org/free-pittsburgh-closet/",
+        "https://www.holyfamilypgh.org/free-clothing-closet",
+        "https://www.freestorewilkinsburg.org/",
+        "https://bloomfield-garfield.org/contact/",
+        "https://jeremiahsplace.org/frequently-asked-questions-jeremiahs-place-expansion/",
+        "https://www.kingsleyassociation.org/post/december-2026-newsletter",
+        "https://www.kingsleyassociation.org/contact",
+        "https://holyfamilypgh.org/opv-events",
+        "https://www.pa211.org/",
+        "https://www.ncjwpgh.org/clothing-distribution",
+        "https://bloomfield-garfield.org/community/holiday-cheer-2026/",
+        "https://bloomfield-garfield.org/wp-content/uploads/2026/11/Bulletin-Vol.-51-No.-12-December-2026-WEB.pdf#page=8"
+      ],
+      "search_observation": {
+        "query": "Pittsburgh free winter coats for kids December 2026",
+        "position": 1,
+        "ordered_hosts": [
+          "thepittsburghwire.com",
+          "yahoo.com",
+          "instagram.com",
+          "facebook.com",
+          "elrc5.alleghenycounty.us",
+          "wpxi.com",
+          "tryingtogether.org",
+          "hacp.gov",
+          "kidsburgh.org"
+        ],
+        "date_checked": "2026-12-27",
+        "location": "Zelienople, Pennsylvania",
+        "method": "Direct Chrome Google Web pws=0 linked external result headings",
+        "repeat_from": "2027-01-03"
+      }
+    },
+    {
+      "section": "news",
+      "slug": "pittsburgh-property-tax-rent-rebate-december-31-2026",
+      "url": "https://www.thepittsburghwire.com/news/pittsburgh-property-tax-rent-rebate-december-31-2026",
+      "status": "updated_verified",
+      "production_commit": "1c9a23f5eb50c0414a664fed227648627323bed3",
+      "content_review": "Checked the 2025 claim year, extended postmark deadline, income bands and maximums, subsidy line, canceled check distinction, escrow evidence, and separate Pittsburgh and county tax contacts.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/pittsburgh-property-tax-rent-rebate-december-31-2026",
+        "verified_at": "2026-12-28T04:52:03.768306+00:00",
+        "http": 200,
+        "words": 2565,
+        "body_sha256": "6f5e8db0d2f1240ea45e0ab8b3fa169154e364ce2abd76aeacd7df06f51b8570",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-27"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_paragraph_words_chrome": 2565,
+        "original_date": "2026-11-28",
+        "modified": "2026-12-27",
+        "horizontal_overflow": false,
+        "brave": "Success. Thank you for your submission.",
+        "indexnow_http": 200
+      },
+      "follow_up_check_from": "2026-12-30",
+      "follow_up": "Recheck appointments, holiday access and filing guidance. January 1 replace deadline calls with current Revenue status tools and officially announced claim-year instructions.",
+      "follow_up_sources": [
+        "https://www.pa.gov/agencies/revenue/ptrr",
+        "https://www.pa.gov/content/dam/copapwp-pagov/en/revenue/documents/formsandpublications/formsforindividuals/ptrr/documents/2025_pa-1000_inst.pdf",
+        "https://mypath.pa.gov/",
+        "https://www.pa.gov/services/revenue/apply-for-property-tax-or-rent-rebate",
+        "https://www.pa.gov/agencies/revenue/contact-us/district-offices",
+        "https://www.pa.gov/agencies/revenue/ptrr/property-tax-rent-rebate-program-forms-and-information",
+        "https://www.pa.gov/content/dam/copapwp-pagov/en/revenue/documents/formsandpublications/formsforindividuals/ptrr/documents/dfo-03.pdf",
+        "https://www.pa.gov/content/dam/copapwp-pagov/en/revenue/documents/formsandpublications/formsforindividuals/ptrr/documents/2025_pa-1000rc.pdf",
+        "https://www.alleghenycountytreasurer.us/Treasurers-Office/Customer-Service",
+        "https://www.pittsburghpa.gov/City-Government/Finance-Budget/Taxes/Real-Estate-Taxes",
+        "https://www.pa.gov/content/dam/copapwp-pagov/en/revenue/documents/getassistance/legislativeaffairs/documents/dor_legislative_guide.pdf",
+        "https://www.pa.gov/agencies/revenue/ptrr/ptrr-tutorials",
+        "https://faq.usps.com/s/article/Requirements-and-Standards-for-Sending-Domestic-Mail",
+        "https://tools.usps.com/locations/",
+        "https://www.pa.gov/agencies/revenue/ptrr/ptrr-support",
+        "https://www.pa.gov/services/revenue/track-status-of-property-tax-or-rent-rebate"
+      ],
+      "search_observation": {
+        "query": "Pittsburgh rent rebate deadline December 31 2026",
+        "position": 3,
+        "ordered_hosts": [
+          "pa.gov",
+          "pa.gov",
+          "thepittsburghwire.com",
+          "senatorlindseywilliams.com",
+          "pasilc.org",
+          "facebook.com",
+          "pasenate.com",
+          "patreasury.gov"
+        ],
+        "date_checked": "2026-12-27",
+        "location": "Zelienople, Pennsylvania",
+        "method": "Direct Chrome Google Web pws=0 linked external result headings",
+        "repeat_from": "2027-01-03"
+      }
+    },
+    {
+      "section": "news",
+      "slug": "pittsburgh-christmas-tree-recycling-drop-off-scout-pickup-2026-2027",
+      "url": "https://www.thepittsburghwire.com/news/pittsburgh-christmas-tree-recycling-drop-off-scout-pickup-2026-2027",
+      "status": "updated_verified",
+      "production_commit": "1c9a23f5eb50c0414a664fed227648627323bed3",
+      "content_review": "Rechecked all six city-linked Scout forms in Chrome and compared pickup days, both conflicting cutoffs, neighborhood boundaries, county park lot directions, collection hours, and the nine extra city days. Removed stale same-day garbage guidance.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/pittsburgh-christmas-tree-recycling-drop-off-scout-pickup-2026-2027",
+        "verified_at": "2026-12-28T04:52:03.774630+00:00",
+        "http": 200,
+        "words": 2541,
+        "body_sha256": "6246950aaaff97581374a129e4e0dc4b2600edf5c37f58832ba068ed57829977",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-27"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_paragraph_words_chrome": 2541,
+        "original_date": "2026-12-26",
+        "modified": "2026-12-27",
+        "horizontal_overflow": false,
+        "brave": "Success. Thank you for your submission.",
+        "indexnow_http": 200
+      },
+      "follow_up_check_from": "2027-01-04",
+      "follow_up": "Check six forms for availability before January 6. Retire filled or expired routes and give county and city alternatives. Recheck January 11, 18 and 27 for pickup and recycling changes.",
+      "follow_up_sources": [
+        "https://www.pittsburghpa.gov/News-articles/Homepage/Public-Works-to-Open-11-Christmas-Tree-Recycling-Drop-Off-Locations-on-December-26-2026",
+        "https://www.pittsburghpa.gov/Resident-Services/Trash-Recycling/Drop-Off-Info-Additional-Resources/Christmas-Tree-Recycling",
+        "https://docs.google.com/forms/d/e/1FAIpQLSeFqNOvExbR0WVva_2HJUfMNLy3CNi145cw07MALOxq5WjFLg/viewform",
+        "https://docs.google.com/forms/d/e/1FAIpQLSfemQFfkFTY1i1-EAZ0WOEK-CQ4bNaMKnRuwxaE9AobzGgYNA/viewform",
+        "https://docs.google.com/forms/d/e/1FAIpQLSdRnQKimMin5O8GVsKPBBh9VJXxv-fgGWHQQUvkk7cIQcGLlQ/viewform",
+        "https://docs.google.com/forms/d/e/1FAIpQLScmP1fI0iRgwo8G0xFprcLwTosrNXLPMIj45HBPbezy2va3bg/viewform",
+        "https://docs.google.com/forms/d/e/1FAIpQLSen6v1rsr89t3c8J8R_Cee2V_ftSzVd5PWsyqF-MMb1gMjnzA/viewform",
+        "https://docs.google.com/forms/d/e/1FAIpQLSc3KEnsLoe943OM6UQj_l_YTSnQ4Fl2NPowMvCXJuiMSbHTUw/viewform",
+        "https://www.alleghenycounty.us/Parks-and-Events/Special-Events/Christmas-Tree-Recycling/Christmas-Tree-Recycling-Program"
+      ],
+      "search_observation": {
+        "query": "Pittsburgh Christmas tree pickup January 2027 Scouts",
+        "position": 2,
+        "ordered_hosts": [
+          "pittsburghpa.gov",
+          "thepittsburghwire.com",
+          "cbsnews.com",
+          "wpxi.com",
+          "pennlive.com",
+          "alleghenycounty.us",
+          "pittsburghpa.gov",
+          "wtae.com"
+        ],
+        "date_checked": "2026-12-27",
+        "location": "Zelienople, Pennsylvania",
+        "method": "Direct Chrome Google Web pws=0 linked external result headings",
+        "repeat_from": "2027-01-03"
+      }
+    }
+  ],
+  "search_submission_receipts": {
+    "date": "2026-12-27",
+    "indexnow": {
+      "http_status": 200,
+      "canonical_urls": [
+        "https://www.thepittsburghwire.com/news/garfield-bloomfield-winter-coat-giveaway-december-19-2026",
+        "https://www.thepittsburghwire.com/news/pittsburgh-property-tax-rent-rebate-december-31-2026",
+        "https://www.thepittsburghwire.com/news/pittsburgh-christmas-tree-recycling-drop-off-scout-pickup-2026-2027"
+      ],
+      "receipts": [
+        {
+          "urls": [
+            "https://www.thepittsburghwire.com/news/garfield-bloomfield-winter-coat-giveaway-december-19-2026",
+            "https://www.thepittsburghwire.com/news/pittsburgh-property-tax-rent-rebate-december-31-2026",
+            "https://www.thepittsburghwire.com/news/pittsburgh-christmas-tree-recycling-drop-off-scout-pickup-2026-2027"
+          ],
+          "submitted": "2026-12-28T04:52:04.503242+00:00",
+          "key_checked": true,
+          "http": 200,
+          "response": ""
+        }
+      ]
+    },
+    "brave": {
+      "directly_accepted_urls": [
+        "https://www.thepittsburghwire.com/news/garfield-bloomfield-winter-coat-giveaway-december-19-2026",
+        "https://www.thepittsburghwire.com/news/pittsburgh-property-tax-rent-rebate-december-31-2026",
+        "https://www.thepittsburghwire.com/news/pittsburgh-christmas-tree-recycling-drop-off-scout-pickup-2026-2027"
+      ],
+      "confirmation": "Success. Thank you for your submission."
+    }
+  },
+  "direct_brave_remaining": [],
+  "search_comparison": "Three separate service searches during publication verification. Keep apart from 159-query panel. The results can reflect earlier copies. Search visibility does not establish crawl timing."
+}
