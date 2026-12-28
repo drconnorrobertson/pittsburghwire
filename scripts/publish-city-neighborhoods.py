@@ -276,6 +276,27 @@ def reference(item, by_slug, city):
 
 # Keep the map and the reporting on the same canonical page.
 VISIT_GUIDES = {
+    'central-lawrenceville': (
+        'Central Lawrenceville, Pittsburgh guide to movies and bowling',
+        'Compare January 8 and 9 movies at Row House Cinema with bowling on 44th Street. Find ticket prices, accessible seating, league dates and the Butler Street map.',
+        'Butler Street movies and bowling',
+    ),
+    'chateau': (
+        'Chateau, Pittsburgh guide to jazz, museums and the river trail',
+        'Find MCG Youth’s January 4 jazz deadline, concert times, museum entrances and the Ohio River trail detour along Metropolitan Street in Chateau.',
+        'Jazz, museums and the river trail',
+    ),
+    'glen-hazel': (
+        'Glen Hazel, Pittsburgh guide to Kane, senior lunches and Route 57',
+        'Find the Glen Hazel senior center inside Kane, compare Route 57 arrival times and reach local housing, garden, youth and family programs.',
+        'Kane, senior lunches and Route 57',
+    ),
+    'perry-north': (
+        'Perry North, Pittsburgh guide to Observatory Hill and Riverview Park',
+        'Plan a Riverview Park walk or reunion, follow 2027 trail funding and learn how to reserve a free April tour of Allegheny Observatory in Perry North.',
+        'Observatory tours and Riverview Park',
+    ),
+
     'central-oakland': (
         'Central Oakland, Pittsburgh guide to winter lights and the neighborhood plan',
         'Find the January 20 planning discussion, a Forbes Avenue light show, parking permit costs, student services and collection dates in Central Oakland.',
