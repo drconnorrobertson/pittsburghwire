@@ -1,0 +1,2152 @@
+{
+  "date": "2026-12-28",
+  "status": "published_verified",
+  "production_commit": "34151f1ce16295cf514455878836c0759234e54c",
+  "quality_check": "Checked 4,957 pages, 226,583 internal links, 51,518 structured URLs, 4,389 sitemap addresses, 3,006 attributed profiles and seven curated guides. No build errors. Chrome main paragraphs matched all 17 published word counts. No viewport overflow or unresolved section jumps observed.",
+  "entries": [
+    {
+      "section": "neighborhoods",
+      "slug": "spring-garden",
+      "url": "https://www.thepittsburghwire.com/neighborhoods/spring-garden/",
+      "status": "updated_verified",
+      "production_commit": "34151f1ce16295cf514455878836c0759234e54c",
+      "content_review": "Compared PRT plan and approval with the six current weekday Route 7 trips, verified neighborhood boundaries, the meeting block and food distribution, and separated future evening goals from current service.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/neighborhoods/spring-garden/",
+        "verified_at": "2026-12-28T17:35:15.898307+00:00",
+        "http": 200,
+        "words": 2559,
+        "body_sha256": "5bf59cdd80480345b3ed1a8515007e300a4ae0c3ab4d2f7cdb6d2e673aa5fa8c",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-28"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_paragraph_words_chrome": 2559,
+        "count_note": "Local guide only, excluding date, jumps, maps, navigation, shared references and footer.",
+        "horizontal_overflow_px": 0,
+        "broken_fragment_targets": 0,
+        "main_sitemap_occurrences": 1,
+        "news_sitemap_occurrences": 0,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission.",
+        "brave_at": "2026-12-28T17:35:38.654Z",
+        "date_modified": "2026-12-28"
+      },
+      "follow_up_check_from": "2027-01-04",
+      "follow_up": "Check the alliance January meeting and food availability January 4. Recheck January 11, 12, 16, 19, 26 and February 9 and 20. Review PRT changes through August.",
+      "follow_up_sources": [
+        "https://engage.rideprt.org/buslineredesign/BLR-route-7",
+        "https://www.rideprt.org/newsroom/news-releases/prt-board-approves-bus-line-refresh--pittsburgh-regional-transit/",
+        "https://engage.rideprt.org/buslineredesign/BLR-finaldraft-findmyroute",
+        "https://engage.rideprt.org/buslineredesign",
+        "https://www.rideprt.org/business-center/developer-resources/",
+        "https://www.rideprt.org/globalassets/active-schedules/oct-2026/15_EFF_10.18.26.pdf#page=2",
+        "https://truetime.rideprt.org/bustime/home.jsp",
+        "https://www.rideprt.org/Services/plan-your-trip/",
+        "https://www.rideprt.org/developerresources/GTFS.zip",
+        "https://www.casged.org/",
+        "https://www.pittsburghpa.gov/Safety/Police/Police-Zones/Police-Zone-1",
+        "https://www.casged.org/events",
+        "https://www.pittsburghpa.gov/files/assets/city/v/1/dcp/documents/25434_pittsburgh_spring_garden_inventory_report.pdf#page=87",
+        "https://data.wprdc.org/dataset/pittsburgh-street-centerlines",
+        "https://data.wprdc.org/dataset/neighborhoods2",
+        "https://www.casged.org/meeting-minutes",
+        "https://www.casged.org/foodcity",
+        "https://www.pittsburghpa.gov/Business-Development/City-Planning/City-Planning-Programs/RCO/DAM",
+        "https://engage.pittsburghpa.gov/spring-garden",
+        "https://search.pa211.org/search/ab8ed84d-7892-59b2-ac30-b6b1e803af7d"
+      ],
+      "related_links": [
+        "/neighborhoods/spring-hill-city-view/",
+        "/neighborhoods/east-allegheny/",
+        "/news/spring-garden-playground-improvements-pittsburgh"
+      ],
+      "source_check": {
+        "date": "2026-12-28",
+        "summary": "Compared PRT plan and approval with the six current weekday Route 7 trips, verified neighborhood boundaries, the meeting block and food distribution, and separated future evening goals from current service."
+      },
+      "previous_version": "Existing editorial page. Persistent URL and actual reporting update date.",
+      "search_console": {
+        "status": "Pending direct verification. Property quota returned December 28 after 100 direct results.",
+        "next_check": "2026-12-31",
+        "performance_baseline": {
+          "clicks": 1,
+          "impressions": 26,
+          "next_check": "2027-01-27",
+          "period_start": "2026-11-29",
+          "period_end": "2026-12-26",
+          "source": "Chrome Google Search Console, verified URL prefix, final Web 28 days ending Dec 26. Exact guide rows selected through aggregate regex. Compare Dec 28 to Jan 24."
+        }
+      }
+    },
+    {
+      "section": "neighborhoods",
+      "slug": "spring-hill-city-view",
+      "url": "https://www.thepittsburghwire.com/neighborhoods/spring-hill-city-view/",
+      "status": "updated_verified",
+      "production_commit": "34151f1ce16295cf514455878836c0759234e54c",
+      "content_review": "Checked the civic league meeting cards and cleanup against the 2027 calendar. Confirmed membership, snow assistance, meeting address and January weekend transit.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/neighborhoods/spring-hill-city-view/",
+        "verified_at": "2026-12-28T17:35:15.905792+00:00",
+        "http": 200,
+        "words": 2656,
+        "body_sha256": "2ecf5f1e28d919b156a869f00920b3fa23ba9f4d7ee49691a66b848dc1fce998",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-28"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_paragraph_words_chrome": 2656,
+        "count_note": "Local guide only, excluding date, jumps, maps, navigation, shared references and footer.",
+        "horizontal_overflow_px": 0,
+        "broken_fragment_targets": 0,
+        "main_sitemap_occurrences": 1,
+        "news_sitemap_occurrences": 0,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission.",
+        "brave_at": "2026-12-28T17:35:46.940Z",
+        "date_modified": "2026-12-28"
+      },
+      "follow_up_check_from": "2027-01-07",
+      "follow_up": "Check snow matching January 7–10 and league announcements on February 22. Confirm March 1, April 5 and 10, April 30, May 3, September 7 and 13, October 4 and November.",
+      "follow_up_sources": [
+        "https://shcl.org/calendar.html",
+        "https://shcl.org/contact.html",
+        "https://www.pittsburghpa.gov/Resident-Services/Community-Programming/Snow-Angels",
+        "https://shcl.org/membership.html",
+        "https://data.wprdc.org/dataset/pittsburgh-street-centerlines",
+        "https://shcl.org/history.html",
+        "https://shcl.org/donate.html",
+        "https://www.rideprt.org/developerresources/GTFS.zip",
+        "https://www.rideprt.org/Services/plan-your-trip/",
+        "https://engage.pittsburghpa.gov/spring-hill",
+        "https://www.pittsburghpa.gov/Resident-Services/Trash-Recycling/Environmental-Enforcement/Volunteer-Applications",
+        "https://www.pittsburghpa.gov/files/assets/city/v/1/dpw/documents/anti-litter/download-volunteer-pdf-clean-up-application.pdf",
+        "https://www.pittsburghpa.gov/Resident-Services/Trash-Recycling/Environmental-Enforcement/Frequently-Asked-Questions",
+        "https://www.pittsburghpa.gov/files/assets/city/v/2/dpw/documents/volunteer-toolkit-4.26.pdf",
+        "https://shcl.org/"
+      ],
+      "related_links": [
+        "/news/pittsburgh-snow-angels-sidewalk-help-2026-2027",
+        "/news/spring-hill-park-improvements-pittsburgh"
+      ],
+      "source_check": {
+        "date": "2026-12-28",
+        "summary": "Checked the civic league meeting cards and cleanup against the 2027 calendar. Confirmed membership, snow assistance, meeting address and January weekend transit."
+      },
+      "previous_version": "Existing editorial page. Persistent URL and actual reporting update date.",
+      "search_console": {
+        "status": "Pending direct verification. Property quota returned December 28 after 100 direct results.",
+        "next_check": "2026-12-31",
+        "performance_baseline": {
+          "clicks": 0,
+          "impressions": 27,
+          "next_check": "2027-01-27",
+          "period_start": "2026-11-29",
+          "period_end": "2026-12-26",
+          "source": "Chrome Google Search Console, verified URL prefix, final Web 28 days ending Dec 26. Exact guide rows selected through aggregate regex. Compare Dec 28 to Jan 24."
+        }
+      }
+    },
+    {
+      "section": "neighborhoods",
+      "slug": "squirrel-hill-north",
+      "url": "https://www.thepittsburghwire.com/neighborhoods/squirrel-hill-north/",
+      "status": "updated_verified",
+      "production_commit": "34151f1ce16295cf514455878836c0759234e54c",
+      "content_review": "Matched the dated January 30 charity concert card to the organizer and venue, resolved the year in old calendar text and verified the campus walk, food beneficiary, return service and the later concert.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/neighborhoods/squirrel-hill-north/",
+        "verified_at": "2026-12-28T17:35:15.912248+00:00",
+        "http": 200,
+        "words": 2351,
+        "body_sha256": "bf96d7f1648d0556ba51af7f72c367c597a8a53087efba58a048545ffedee48a",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-28"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_paragraph_words_chrome": 2351,
+        "count_note": "Local guide only, excluding date, jumps, maps, navigation, shared references and footer.",
+        "horizontal_overflow_px": 0,
+        "broken_fragment_targets": 0,
+        "main_sitemap_occurrences": 1,
+        "news_sitemap_occurrences": 0,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission.",
+        "brave_at": "2026-12-28T17:35:53.355Z",
+        "date_modified": "2026-12-28"
+      },
+      "follow_up_check_from": "2027-01-06",
+      "follow_up": "Watch for corrected calendar text January 6, 22 and 29–30. Retire the January 30 lead January 31. Check February concerts, tree access and timetable February 5, 19–20 and 27.",
+      "follow_up_sources": [
+        "https://events.chatham.edu/event/music-for-food-happy-birthday-mozart-3827",
+        "https://events.chatham.edu/event/music-for-food-happy-birthday-mozart",
+        "https://events.chatham.edu/james-laughlin-music-center",
+        "https://mozarteum.at/en/wolfgang-amade-mozart",
+        "https://www.chatham.edu/academics/undergraduate/arts-management/faculty/pauline-rovkah.html",
+        "https://musicforfood.net/pittsburgh",
+        "https://pittsburghfoodbank.org/find-food/get-help/",
+        "https://www.pittsburghpa.gov/City-Government/The-City-Council/Neighborhoods-Wards",
+        "https://www.chatham.edu/_documents/shadyside-campus-chatham-arboretum-map-2024.pdf#page=1",
+        "https://www.chatham.edu/locations/shadyside-campus/arboretum.html",
+        "https://plants.ces.ncsu.edu/plants/acer-griseum/common-name/paper-bark-maple/",
+        "https://plants.ces.ncsu.edu/plants/betula-nigra/",
+        "https://plants.ces.ncsu.edu/plants/pinus-strobus/common-name/eastern-white-pine/",
+        "https://plants.ces.ncsu.edu/plants/metasequoia-glyptostroboides/",
+        "https://www.rideprt.org/globalassets/active-schedules/74.pdf",
+        "https://www.rideprt.org/developerresources/",
+        "https://www.rideprt.org/globalassets/active-schedules/67.pdf",
+        "https://truetime.rideprt.org/map?selector=tripplanner",
+        "https://www.chatham.edu/locations/shadyside-campus/directions-and-map.html",
+        "https://events.chatham.edu/event/flutelore-featuring-works-by-katherine-hoover-john-thow-eve-beglarian-and-more",
+        "https://events.chatham.edu/event/friday-afternoon-musicale",
+        "https://events.chatham.edu/event/music-for-food-magnificent-beethoven-featuring-beethovens-piano-trio",
+        "https://events.chatham.edu/event/music-for-food-magnificent-beethoven"
+      ],
+      "related_links": [
+        "/news/pittsburgh-free-winter-bird-walks-january-2027",
+        "/news/pittsburgh-symphony-library-concerts-2027-hill-district"
+      ],
+      "source_check": {
+        "date": "2026-12-28",
+        "summary": "Matched the dated January 30 charity concert card to the organizer and venue, resolved the year in old calendar text and verified the campus walk, food beneficiary, return service and the later concert."
+      },
+      "previous_version": "Existing editorial page. Persistent URL and actual reporting update date.",
+      "search_console": {
+        "status": "Pending direct verification. Property quota returned December 28 after 100 direct results.",
+        "next_check": "2026-12-31",
+        "performance_baseline": {
+          "clicks": 1,
+          "impressions": 59,
+          "next_check": "2027-01-27",
+          "period_start": "2026-11-29",
+          "period_end": "2026-12-26",
+          "source": "Chrome Google Search Console, verified URL prefix, final Web 28 days ending Dec 26. Exact guide rows selected through aggregate regex. Compare Dec 28 to Jan 24."
+        }
+      }
+    },
+    {
+      "section": "neighborhoods",
+      "slug": "squirrel-hill-south",
+      "url": "https://www.thepittsburghwire.com/neighborhoods/squirrel-hill-south/",
+      "status": "updated_verified",
+      "production_commit": "34151f1ce16295cf514455878836c0759234e54c",
+      "content_review": "Cross-checked 19 Squirrel Hill JCC aquatics listings for seven sibling options against age, times, fees, Monday exceptions and published swim assistance.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/neighborhoods/squirrel-hill-south/",
+        "verified_at": "2026-12-28T17:35:15.918024+00:00",
+        "http": 200,
+        "words": 2763,
+        "body_sha256": "c1f36fcd8d369742666cec5ef5e92d1815043e5ee404740070eb7b94358a4d7a",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-28"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_paragraph_words_chrome": 2763,
+        "count_note": "Local guide only, excluding date, jumps, maps, navigation, shared references and footer.",
+        "horizontal_overflow_px": 0,
+        "broken_fragment_targets": 0,
+        "main_sitemap_occurrences": 1,
+        "news_sitemap_occurrences": 0,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission.",
+        "brave_at": "2026-12-28T17:35:59.444Z",
+        "date_modified": "2026-12-28"
+      },
+      "follow_up_check_from": "2026-12-31",
+      "follow_up": "Check rates and class space December 31, January 4–7, 9–11, 15–18, 21, 24 and 25. Review February 15 and before each program ends.",
+      "follow_up_sources": [
+        "https://jccpgh.org/class-and-programs-search-data/",
+        "https://jccpgh.org/class-and-programs-search/",
+        "https://jccpgh.org/sports-and-aquatics/aquatics/aquatics-squirrel-hill/",
+        "https://jccpgh.org/sports-and-aquatics/aquatics/",
+        "https://jccpgh.org/event/holiday-hours/",
+        "https://jccpgh.org/join/scholarships/",
+        "https://jccpgh.org/join/squirrel-hill/",
+        "https://jccpgh.org/programs-and-registration/",
+        "https://jccpgh.org/online-community-faq/",
+        "https://jccpgh.org/locations-and-hours/",
+        "https://jccpgh.org/building-community-jcc-town-square/",
+        "https://jccpgh.org/contact/"
+      ],
+      "related_links": [
+        "/news/pittsburgh-adult-swim-lessons-three-options",
+        "/guides/read-pittsburgh-pool-program-schedules/"
+      ],
+      "source_check": {
+        "date": "2026-12-28",
+        "summary": "Cross-checked 19 Squirrel Hill JCC aquatics listings for seven sibling options against age, times, fees, Monday exceptions and published swim assistance."
+      },
+      "previous_version": "Existing editorial page. Persistent URL and actual reporting update date.",
+      "search_console": {
+        "status": "Pending direct verification. Property quota returned December 28 after 100 direct results.",
+        "next_check": "2026-12-31",
+        "performance_baseline": {
+          "clicks": 2,
+          "impressions": 624,
+          "next_check": "2027-01-27",
+          "period_start": "2026-11-29",
+          "period_end": "2026-12-26",
+          "source": "Chrome Google Search Console, verified URL prefix, final Web 28 days ending Dec 26. Exact guide rows selected through aggregate regex. Compare Dec 28 to Jan 24."
+        }
+      }
+    },
+    {
+      "section": "neighborhoods",
+      "slug": "st-clair",
+      "url": "https://www.thepittsburghwire.com/neighborhoods/st-clair/",
+      "status": "updated_verified",
+      "production_commit": "34151f1ce16295cf514455878836c0759234e54c",
+      "content_review": "Reviewed former St. Clair Village farm site, partners, group workdays and youth programming. Treated Grow Pittsburgh’s January 26 intake as independent from hours at Hilltop Urban Farm.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/neighborhoods/st-clair/",
+        "verified_at": "2026-12-28T17:35:15.923440+00:00",
+        "http": 200,
+        "words": 2344,
+        "body_sha256": "e93505f90db00b2b0ad8f54e3247b4154ce11e672523a45c73580833b6a88671",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-28"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_paragraph_words_chrome": 2344,
+        "count_note": "Local guide only, excluding date, jumps, maps, navigation, shared references and footer.",
+        "horizontal_overflow_px": 0,
+        "broken_fragment_targets": 0,
+        "main_sitemap_occurrences": 1,
+        "news_sitemap_occurrences": 0,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission.",
+        "brave_at": "2026-12-28T17:36:09.143Z",
+        "date_modified": "2026-12-28"
+      },
+      "follow_up_check_from": "2027-01-04",
+      "follow_up": "Check January 4 and 19 for tours, youth activities and signup availability. Recheck the January 26 online hour, refresh January 27 and revisit February 19–20, March 1 and March 2 for the separate training cycle.",
+      "follow_up_sources": [
+        "https://www.growpittsburgh.org/grower-education-training/growing-growers/",
+        "https://www.hilltopurbanfarm.org/get-involved",
+        "https://www.hilltopurbanfarm.org/where-to-find-us",
+        "https://www.hilltopurbanfarm.org/contact-us",
+        "https://www.hilltopurbanfarm.org/about-the-site",
+        "https://www.hilltopurbanfarm.org/our-purpose",
+        "https://www.hilltopurbanfarm.org/youth-farm-and-orchards",
+        "https://www.eventbrite.com/e/growing-growers-program-an-info-session-tickets-2004815597420",
+        "https://www.growpittsburgh.org/grower-education-training/grower-education-training-programs-faq/",
+        "https://www.growpittsburgh.org/grower-education-training/garden-primer/",
+        "https://www.growpittsburgh.org/grower-education-training/scholarships/",
+        "https://www.growpittsburgh.org/locations/garden-resource-center/",
+        "https://www.hilltopurbanfarm.org/farmer-incubation-program",
+        "https://www.rideprt.org/developerresources/GTFS.zip",
+        "https://www.rideprt.org/Services/plan-your-trip/"
+      ],
+      "related_links": [
+        "/news/grow-pittsburgh-garden-primer-phipps-homegrown-winter-2027"
+      ],
+      "source_check": {
+        "date": "2026-12-28",
+        "summary": "Reviewed former St. Clair Village farm site, partners, group workdays and youth programming. Treated Grow Pittsburgh’s January 26 intake as independent from hours at Hilltop Urban Farm."
+      },
+      "previous_version": "Existing editorial page. Persistent URL and actual reporting update date.",
+      "search_console": {
+        "status": "Pending direct verification. Property quota returned December 28 after 100 direct results.",
+        "next_check": "2026-12-31",
+        "performance_baseline": {
+          "clicks": 1,
+          "impressions": 33,
+          "next_check": "2027-01-27",
+          "period_start": "2026-11-29",
+          "period_end": "2026-12-26",
+          "source": "Chrome Google Search Console, verified URL prefix, final Web 28 days ending Dec 26. Exact guide rows selected through aggregate regex. Compare Dec 28 to Jan 24."
+        }
+      }
+    },
+    {
+      "section": "neighborhoods",
+      "slug": "stanton-heights",
+      "url": "https://www.thepittsburghwire.com/neighborhoods/stanton-heights/",
+      "status": "updated_verified",
+      "production_commit": "34151f1ce16295cf514455878836c0759234e54c",
+      "content_review": "Verified Neighbor Night invitation time against the standing association description. Used the January 13 invitation and compared dates, step mosaic and the outbound and inbound 87 near Sunnyside.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/neighborhoods/stanton-heights/",
+        "verified_at": "2026-12-28T17:35:15.928394+00:00",
+        "http": 200,
+        "words": 2357,
+        "body_sha256": "b97e79be88ac4a2a12b488923ac5bed912705ac8bfda2ceaf4936739692edde1",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-28"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_paragraph_words_chrome": 2357,
+        "count_note": "Local guide only, excluding date, jumps, maps, navigation, shared references and footer.",
+        "horizontal_overflow_px": 0,
+        "broken_fragment_targets": 0,
+        "main_sitemap_occurrences": 1,
+        "news_sitemap_occurrences": 0,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission.",
+        "brave_at": "2026-12-28T17:36:18.562Z",
+        "date_modified": "2026-12-28"
+      },
+      "follow_up_check_from": "2027-01-06",
+      "follow_up": "Verify January 6, 12 and 13 start time and venue, then refresh January 14 and review February activities. Replace expired trips on February 20.",
+      "follow_up_sources": [
+        "https://events.humanitix.com/january-neighbor-night",
+        "https://nces.ed.gov/ccd/schoolsearch/school_detail.asp?ID=421917006757&Miles=10&SchoolPageNum=1&Search=1&Zip=15116",
+        "https://www.stantonheights.org/about",
+        "https://www.stantonheights.org/events",
+        "https://events.humanitix.com/january-neighbor-night/contact",
+        "https://www.rideprt.org/developerresources/GTFS.zip",
+        "https://www.rideprt.org/Services/plan-your-trip/",
+        "https://engage.pittsburghpa.gov/city-steps/stanton-mccandless-ave-steps",
+        "https://www.stantonheights.org/mosaic",
+        "https://www.stantonheights.org/events/stanton-heights-steps-ribbon-cutting-celebration",
+        "https://data.wprdc.org/dataset/pittsburgh-street-centerlines",
+        "https://engage.pittsburghpa.gov/city-steps/56th-street-steps",
+        "https://engage.pittsburghpa.gov/city-steps",
+        "https://www.pittsburghpa.gov/Resident-Services/311/Contacting-311",
+        "https://www.stantonheights.org/join"
+      ],
+      "related_links": [
+        "/neighborhoods/stanton-heights/",
+        "/news/pittsburgh-city-steps-construction-contract-november-2026"
+      ],
+      "source_check": {
+        "date": "2026-12-28",
+        "summary": "Verified Neighbor Night invitation time against the standing association description. Used the January 13 invitation and compared dates, step mosaic and the outbound and inbound 87 near Sunnyside."
+      },
+      "previous_version": "Existing editorial page. Persistent URL and actual reporting update date.",
+      "search_console": {
+        "status": "Pending direct verification. Property quota returned December 28 after 100 direct results.",
+        "next_check": "2026-12-31",
+        "performance_baseline": {
+          "clicks": 0,
+          "impressions": 11,
+          "next_check": "2027-01-27",
+          "period_start": "2026-11-29",
+          "period_end": "2026-12-26",
+          "source": "Chrome Google Search Console, verified URL prefix, final Web 28 days ending Dec 26. Exact guide rows selected through aggregate regex. Compare Dec 28 to Jan 24."
+        }
+      }
+    },
+    {
+      "section": "neighborhoods",
+      "slug": "strip-district",
+      "url": "https://www.thepittsburghwire.com/neighborhoods/strip-district/",
+      "status": "updated_verified",
+      "production_commit": "34151f1ce16295cf514455878836c0759234e54c",
+      "content_review": "Opened all six January Enrico Biscotti cooking dates and checked each stock notice. Compared brunch and dinner prices by meal choice, bus times for five service dates, card redemption and street meters.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/neighborhoods/strip-district/",
+        "verified_at": "2026-12-28T17:35:15.933074+00:00",
+        "http": 200,
+        "words": 2554,
+        "body_sha256": "da359213d6d20a55a79bb277607429f0ad426e25a02e5805e58a169b7f15c4b7",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-28"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_paragraph_words_chrome": 2554,
+        "count_note": "Local guide only, excluding date, jumps, maps, navigation, shared references and footer.",
+        "horizontal_overflow_px": 0,
+        "broken_fragment_targets": 0,
+        "main_sitemap_occurrences": 1,
+        "news_sitemap_occurrences": 0,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission.",
+        "brave_at": "2026-12-28T17:36:25.964Z",
+        "date_modified": "2026-12-28"
+      },
+      "follow_up_check_from": "2026-12-29",
+      "follow_up": "Refresh inventory December 29 through January 3. Retire past listings Jan 4, 10, 11, 16, 18, 23, 25. Refresh Feb 4–6 and 20 and verify current slots and price options.",
+      "follow_up_sources": [
+        "https://www.enricobiscotti.com/bakery-online/classes-and-dinners/",
+        "https://www.enricobiscotti.com/shop/bread-making-class-sunday-january-3rd-2027/",
+        "https://www.enricobiscotti.com/shop/bread-making-class-sunday-january-17th-2027/",
+        "https://www.enricobiscotti.com/shop/neapolitan-pizza-class-saturday-january-9th-2027/",
+        "https://www.enricobiscotti.com/shop/sauce-making-class-sunday-january-10th-2027/",
+        "https://www.enricobiscotti.com/shop/neapolitan-pizza-class-friday-january-22nd-2027/",
+        "https://www.enricobiscotti.com/shop/neapolitan-pizza-class-friday-january-15th-2027/",
+        "https://www.enricobiscotti.com/shop/enrico-brunch-sunday-january-24th-2027/",
+        "https://www.enricobiscotti.com/shop/big-italian-throw-down-dinner-sunday-january-24th-2027/",
+        "https://www.enricobiscotti.com/shop/first-friday-dinner-friday-februaryr-5th-2027/",
+        "https://www.enricobiscotti.com/contact-enrico-biscotti/",
+        "https://www.rideprt.org/globalassets/active-schedules/91.pdf",
+        "https://www.rideprt.org/developerresources/GTFS.zip",
+        "https://rideprt.org/fares-and-payment",
+        "https://rideprt.org/service-alerts-and-updates/detours/",
+        "https://www.rideprt.org/Services/plan-your-trip/",
+        "https://www.pittsburghparking.com/Enforcement-and-Metered-Parking/Meter-Policies",
+        "https://www.stripdistrictneighbors.org/directions-parking/",
+        "https://www.enricobiscotti.com/shop/enrico-biscotti-gift-cards/",
+        "https://www.enricobiscotti.com/shop/enrico-biscotti-physical-gift-cards/"
+      ],
+      "related_links": [
+        "/news/best-things-to-do-strip-district-pittsburgh/",
+        "/news/strip-district-food-guide-pittsburgh"
+      ],
+      "source_check": {
+        "date": "2026-12-28",
+        "summary": "Opened all six January Enrico Biscotti cooking dates and checked each stock notice. Compared brunch and dinner prices by meal choice, bus times for five service dates, card redemption and street meters."
+      },
+      "previous_version": "Existing editorial page. Persistent URL and actual reporting update date.",
+      "search_console": {
+        "status": "Pending direct verification. Property quota returned December 28 after 100 direct results.",
+        "next_check": "2026-12-31",
+        "performance_baseline": {
+          "clicks": 1,
+          "impressions": 156,
+          "next_check": "2027-01-27",
+          "period_start": "2026-11-29",
+          "period_end": "2026-12-26",
+          "source": "Chrome Google Search Console, verified URL prefix, final Web 28 days ending Dec 26. Exact guide rows selected through aggregate regex. Compare Dec 28 to Jan 24."
+        }
+      }
+    },
+    {
+      "section": "neighborhoods",
+      "slug": "swisshelm-park",
+      "url": "https://www.thepittsburghwire.com/neighborhoods/swisshelm-park/",
+      "status": "updated_verified",
+      "production_commit": "34151f1ce16295cf514455878836c0759234e54c",
+      "content_review": "Read the adopted November 12 URA minutes on page 10 and the prior April measure for the solar site. Reconciled the October planning schedule with the rescission. Verified the school list, park acreage and public meeting steps. Procurement remains a target.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/neighborhoods/swisshelm-park/",
+        "verified_at": "2026-12-28T17:35:15.937646+00:00",
+        "http": 200,
+        "words": 2885,
+        "body_sha256": "bf2347a1700b1df9ea386e3a19ce600e1aaa3c7b060cee6faaed655f29e9b181",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-28"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_paragraph_words_chrome": 2885,
+        "count_note": "Local guide only, excluding date, jumps, maps, navigation, shared references and footer.",
+        "horizontal_overflow_px": 0,
+        "broken_fragment_targets": 0,
+        "main_sitemap_occurrences": 1,
+        "news_sitemap_occurrences": 0,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission.",
+        "brave_at": "2026-12-28T17:36:34.711Z",
+        "date_modified": "2026-12-28"
+      },
+      "follow_up_check_from": "2027-01-04",
+      "follow_up": "Revisit site cleanup January 4. Check agenda Jan 12, 19–21, comment and record Jan 22, February 18, March 31 procurement, June 30 selection, September 30 design and each official project change.",
+      "follow_up_sources": [
+        "https://www.ura.org/media/W1siZiIsIjIwMjYvMTIvMTEvNGNxb3hzdDh5Zl9OT1ZFTUJFUl8yMDI2X1VSQV9SRUdVTEFSX0JPQVJEX01FRVRJTkdfTUlOVVRFU19GSU5BTC5kb2N4LnBkZiJdXQ/NOVEMBER%202026%20URA%20REGULAR%20BOARD%20MEETING%20MINUTES%20-FINAL.docx.pdf#page=10",
+        "https://www.ura.org/news/ura-announces-plans-for-swisshelm-park-solar-array-partnership-lease",
+        "https://www.swisshelmforward.org/post/the-ura-s-swisshelm-park-solar-project",
+        "https://www.ura.org/pages/swisshelm-park-solar",
+        "https://www.ura.org/events/ura-annual-board-meeting-2027?day=01-21-2027",
+        "https://www.ura.org/pages/board-meeting-notices-agendas-and-minutes",
+        "https://www.swisshelmforward.org/",
+        "https://www.ura.org/media/W1siZiIsIjIwMjYvMDUvMTEvNzcxZThneTkybF9BUFJJTF8yMDI2X1VSQV9SRUdVTEFSX0JPQVJEX01FRVRJTkdfQUdFTkRBX19fRklOQUwucGRmIl1d/APRIL_2026_URA_REGULAR_BOARD_MEETING_AGENDA_-_FINAL.pdf#page=5",
+        "https://www.ura.org/media/W1siZiIsIjIwMjUvMTAvMjIvNWluc3VmeGN4Ml8xODA2NjlfQ1YwMl9DNzAwX1JldmlzZWQucGRmIl1d/180669-CV02-C700%20Revised.pdf",
+        "https://www.ura.org/pages/proposals-bids",
+        "https://www.ura.org/media/W1siZiIsIjIwMjYvMTIvMDkvM2Z0bHc1dDgyel9ERUNFTUJFUl8yMDI2X1VSQV9SRUdVTEFSX0JPQVJEX01FRVRJTkdfQUdFTkRBX0ZJTkFMX3YyLnBkZiJdXQ/DECEMBER%202026%2B%20URA%20REGULAR%20BOARD%20MEETING%20AGENDA%20-FINAL-v2.pdf"
+      ],
+      "related_links": [
+        "/neighborhoods/swisshelm-park/",
+        "/news/frick-environmental-center-accessibility-upgrades-pittsburgh"
+      ],
+      "source_check": {
+        "date": "2026-12-28",
+        "summary": "Read the adopted November 12 URA minutes on page 10 and the prior April measure for the solar site. Reconciled the October planning schedule with the rescission. Verified the school list, park acreage and public meeting steps. Procurement remains a target."
+      },
+      "previous_version": "Existing editorial page. Persistent URL and actual reporting update date.",
+      "search_console": {
+        "status": "Pending direct verification. Property quota returned December 28 after 100 direct results.",
+        "next_check": "2026-12-31",
+        "performance_baseline": {
+          "clicks": 0,
+          "impressions": 19,
+          "next_check": "2027-01-27",
+          "period_start": "2026-11-29",
+          "period_end": "2026-12-26",
+          "source": "Chrome Google Search Console, verified URL prefix, final Web 28 days ending Dec 26. Exact guide rows selected through aggregate regex. Compare Dec 28 to Jan 24."
+        }
+      }
+    },
+    {
+      "section": "neighborhoods",
+      "slug": "terrace-village",
+      "url": "https://www.thepittsburghwire.com/neighborhoods/terrace-village/",
+      "status": "updated_verified",
+      "production_commit": "34151f1ce16295cf514455878836c0759234e54c",
+      "content_review": "Matched the sports complex to the city neighborhood and counted six Saturdays and five Sundays with free entry. Compared the district break and opposing calendars. Kept the March 30 listing provisional and flagged timetable expiry ahead of first pitch.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/neighborhoods/terrace-village/",
+        "verified_at": "2026-12-28T17:35:15.942059+00:00",
+        "http": 200,
+        "words": 2546,
+        "body_sha256": "fad46260112aca095b9b35ac428cbde586565f4beca9c1aacae39722dbb63cd9",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-28"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_paragraph_words_chrome": 2546,
+        "count_note": "Local guide only, excluding date, jumps, maps, navigation, shared references and footer.",
+        "horizontal_overflow_px": 0,
+        "broken_fragment_targets": 0,
+        "main_sitemap_occurrences": 1,
+        "news_sitemap_occurrences": 0,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission.",
+        "brave_at": "2026-12-28T17:36:42.630Z",
+        "date_modified": "2026-12-28"
+      },
+      "follow_up_check_from": "2027-01-05",
+      "follow_up": "Review January 5 and February 15, then replace winter timetable Feb 20. Check opener on Feb 24, March 2, 5, 16, 25–27, 30, April 7, 9, 20, 23, 28 and May 7, 11, 14–16. Recheck bag policy, weather, March 30 listing and gate times.",
+      "follow_up_sources": [
+        "https://pittsburghpanthers.com/sports/baseball/schedule/2027",
+        "https://bucknellbison.com/sports/baseball/schedule",
+        "https://pittsburghpanthers.com/news/2026/11/18/pitt-baseball-releases-2027-schedule",
+        "https://pittsburghpanthers.com/facilities/charles-l-cost-field/23",
+        "https://gorhody.com/sports/baseball/schedule/2027?grid=true",
+        "https://resources.finalsite.net/images/v1784221690/pghschoolsorg/rgkcjoroklzdfk98ojeq/PPS-2026-27-Calendar-11x17.pdf",
+        "https://calendar.pitt.edu/petersen_sports_complex_286",
+        "https://mapcarta.com/es/W1215631569",
+        "https://data.wprdc.org/dataset/neighborhoods2",
+        "https://pittsburghpanthers.com/sports/2022/11/11/dev-know-before-you-go",
+        "https://www.rideprt.org/business-center/developer-resources/",
+        "https://www.rideprt.org/globalassets/future-service-update-schedules/oct-2026/81_EFF_10.18.26.pdf#page=1",
+        "https://www.rideprt.org/Services/plan-your-trip/",
+        "https://www.pc.pitt.edu/visitor-and-daily-parking",
+        "https://pittsburghpanthers.com/sports/2017/6/17/clear-bag-policy?id=60"
+      ],
+      "related_links": [
+        "/neighborhoods/middle-hill/",
+        "/neighborhoods/west-oakland/"
+      ],
+      "source_check": {
+        "date": "2026-12-28",
+        "summary": "Matched the sports complex to the city neighborhood and counted six Saturdays and five Sundays with free entry. Compared the district break and opposing calendars. Kept the March 30 listing provisional and flagged timetable expiry ahead of first pitch."
+      },
+      "previous_version": "Existing editorial page. Persistent URL and actual reporting update date.",
+      "search_console": {
+        "status": "Pending direct verification. Property quota returned December 28 after 100 direct results.",
+        "next_check": "2026-12-31",
+        "performance_baseline": {
+          "clicks": 0,
+          "impressions": 15,
+          "next_check": "2027-01-27",
+          "period_start": "2026-11-29",
+          "period_end": "2026-12-26",
+          "source": "Chrome Google Search Console, verified URL prefix, final Web 28 days ending Dec 26. Exact guide rows selected through aggregate regex. Compare Dec 28 to Jan 24."
+        }
+      }
+    },
+    {
+      "section": "neighborhoods",
+      "slug": "troy-hill",
+      "url": "https://www.thepittsburghwire.com/neighborhoods/troy-hill/",
+      "status": "updated_verified",
+      "production_commit": "34151f1ce16295cf514455878836c0759234e54c",
+      "content_review": "Compared January 16 Penn Brewery tour checkout price with local history trail, Park Service and contemporary preservation records. Compared first and second buses and checked four mural credits.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/neighborhoods/troy-hill/",
+        "verified_at": "2026-12-28T17:35:15.946104+00:00",
+        "http": 200,
+        "words": 2774,
+        "body_sha256": "74e9a4be61467c65141cb91129d709a47f02b9fd25837fbc6911d510c93eb1ac",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-28"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_paragraph_words_chrome": 2774,
+        "count_note": "Local guide only, excluding date, jumps, maps, navigation, shared references and footer.",
+        "horizontal_overflow_px": 0,
+        "broken_fragment_targets": 0,
+        "main_sitemap_occurrences": 1,
+        "news_sitemap_occurrences": 0,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission.",
+        "brave_at": "2026-12-28T17:36:53.261Z",
+        "date_modified": "2026-12-28"
+      },
+      "follow_up_check_from": "2027-01-05",
+      "follow_up": "Review seats January 5 and 15–16 then replace the dated invitation January 17. Recheck timetable February 20 and refresh future dates.",
+      "follow_up_sources": [
+        "https://www.pennbrew.com/tours",
+        "https://events.leapevents.com/event/penn-brewery-tour-jan16",
+        "https://www.pennbrew.com/contact",
+        "https://npgallery.nps.gov/AssetDetail/NRIS/87001984",
+        "https://troyhillpittsburgh.com/wp-content/uploads/2017/06/2017-Troy-Hill-House-Tour-Brochure.pdf#page=9",
+        "https://www.pennbrew.com/our-story-1",
+        "https://www.pennbrew.com/spaces",
+        "https://phlf.org/wp-content/uploads/2015/05/097_PHLF_NEWS_1986_Spring.pdf#page=5",
+        "https://phlf.org/wp-content/uploads/2015/05/101_PHLF_NEWS_1987_Spring.pdf#page=4",
+        "https://alleghenycity.org/william-rimmel-award/2010-tom-and-mary-beth-pastorius/",
+        "https://www.rideprt.org/globalassets/active-schedules/4.pdf#page=2",
+        "https://www.rideprt.org/developerresources/",
+        "https://truetime.rideprt.org/home",
+        "https://troyhillpittsburgh.com/public-art/",
+        "https://www.pittsburghpa.gov/files/assets/city/v/1/dcp/documents/5004_troy_hill_survey_report.pdf#page=14",
+        "https://www.pennbrew.com/",
+        "https://www.pennbrew.com/restaurants",
+        "https://www.pennbrew.com/menu-image",
+        "https://troyhillpittsburgh.com/membership/"
+      ],
+      "related_links": [
+        "/guides/read-transit-service-alert/",
+        "/news/butterfat-gelato-east-ohio-street-north-side-pittsburgh"
+      ],
+      "source_check": {
+        "date": "2026-12-28",
+        "summary": "Compared January 16 Penn Brewery tour checkout price with local history trail, Park Service and contemporary preservation records. Compared first and second buses and checked four mural credits."
+      },
+      "previous_version": "Existing editorial page. Persistent URL and actual reporting update date.",
+      "search_console": {
+        "status": "Pending direct verification. Property quota returned December 28 after 100 direct results.",
+        "next_check": "2026-12-31",
+        "performance_baseline": {
+          "clicks": 0,
+          "impressions": 28,
+          "next_check": "2027-01-27",
+          "period_start": "2026-11-29",
+          "period_end": "2026-12-26",
+          "source": "Chrome Google Search Console, verified URL prefix, final Web 28 days ending Dec 26. Exact guide rows selected through aggregate regex. Compare Dec 28 to Jan 24."
+        }
+      }
+    },
+    {
+      "section": "neighborhoods",
+      "slug": "upper-hill",
+      "url": "https://www.thepittsburghwire.com/neighborhoods/upper-hill/",
+      "status": "updated_verified",
+      "production_commit": "34151f1ce16295cf514455878836c0759234e54c",
+      "content_review": "Cross-checked the September 1937 photo in the city inventory with the exact recreation site and a separate Cornell registration. Distinguished a self-guided Upper Hill count from the January webinar.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/neighborhoods/upper-hill/",
+        "verified_at": "2026-12-28T17:35:15.950089+00:00",
+        "http": 200,
+        "words": 3152,
+        "body_sha256": "ddc19b552e6f934dadb5cb0c5ad72b2e1d11c9038fb18d5c3046de84b3fc39be",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-28"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_paragraph_words_chrome": 3152,
+        "count_note": "Local guide only, excluding date, jumps, maps, navigation, shared references and footer.",
+        "horizontal_overflow_px": 0,
+        "broken_fragment_targets": 0,
+        "main_sitemap_occurrences": 1,
+        "news_sitemap_occurrences": 0,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission.",
+        "brave_at": "2026-12-28T17:37:00.646Z",
+        "date_modified": "2026-12-28"
+      },
+      "follow_up_check_from": "2027-01-04",
+      "follow_up": "Check instructor and signup January 4 and 11–14, revisit January 20–31, February 9, 12–15 and 20, replace event dates afterward. Check park access every two weeks.",
+      "follow_up_sources": [
+        "https://dl.allaboutbirds.org/live-event-wonders-of-winter-birding",
+        "https://www.birdcount.org/webinar/",
+        "https://www.pittsburghpa.gov/files/assets/city/v/1/dcp/documents/18952_upper_hill_inventory_report_02-19-2021_reduced.pdf#page=2",
+        "https://engage.pittsburghpa.gov/robert-e-williams",
+        "https://www.pittsburghpa.gov/City-Government/The-City-Council/Districts/R.-Daniel-Lavelle-District-6/Redevelopment-of-the-Robert-E.-Williams-Shelter",
+        "https://www.pittsburghpa.gov/files/assets/city/v/1/dcp/documents/18952_upper_hill_inventory_report_02-19-2021_reduced.pdf#page=20",
+        "https://www.pittsburghpa.gov/files/assets/city/v/1/dcp/documents/18952_upper_hill_inventory_report_02-19-2021_reduced.pdf#page=40",
+        "https://www.pittsburghpa.gov/files/assets/city/v/1/dcp/documents/18952_upper_hill_inventory_report_02-19-2021_reduced.pdf#page=48",
+        "https://www.r3a.com/work/schenley-heights-pavilion-at-robert-e-williams-memorial-park/",
+        "https://www.pittsburghpa.gov/files/assets/city/v/1/dcp/documents/public-art-amp-civic-design/14899_2_-_robert_e_williams_memorial_park.pdf#page=12",
+        "https://carnegiemnh.org/red-bird/",
+        "https://www.allaboutbirds.org/guide/Northern_Cardinal/id",
+        "https://www.pa.gov/agencies/pgc/wildlife/discover-pa-wildlife/mourning-dove",
+        "https://www.birdcount.org/",
+        "https://www.birdcount.org/learn/faqs/",
+        "https://www.birdcount.org/tools/counting-instructions/",
+        "https://www.birdcount.org/group-counts/",
+        "https://support.ebird.org/en/support/solutions/articles/48000957911-enter-sightings-on-the-ebird-website",
+        "https://support.ebird.org/en/support/solutions/articles/48000948757",
+        "https://www.birdcount.org/merlin-bird-id-app/"
+      ],
+      "related_links": [
+        "/guides/research-historical-pittsburgh-photographs/",
+        "/guides/read-ebird-checklists-pittsburgh-outing/"
+      ],
+      "source_check": {
+        "date": "2026-12-28",
+        "summary": "Cross-checked the September 1937 photo in the city inventory with the exact recreation site and a separate Cornell registration. Distinguished a self-guided Upper Hill count from the January webinar."
+      },
+      "previous_version": "Existing editorial page. Persistent URL and actual reporting update date.",
+      "search_console": {
+        "status": "Pending direct verification. Property quota returned December 28 after 100 direct results.",
+        "next_check": "2026-12-31",
+        "performance_baseline": {
+          "clicks": 1,
+          "impressions": 37,
+          "next_check": "2027-01-27",
+          "period_start": "2026-11-29",
+          "period_end": "2026-12-26",
+          "source": "Chrome Google Search Console, verified URL prefix, final Web 28 days ending Dec 26. Exact guide rows selected through aggregate regex. Compare Dec 28 to Jan 24."
+        }
+      }
+    },
+    {
+      "section": "neighborhoods",
+      "slug": "west-oakland",
+      "url": "https://www.thepittsburghwire.com/neighborhoods/west-oakland/",
+      "status": "updated_verified",
+      "production_commit": "34151f1ce16295cf514455878836c0759234e54c",
+      "content_review": "Matched Carlow’s January 6 virtual session and transfer calendar to the official application terms, CCAC completion rules, PA transfer database and a January 13 61A ride to campus.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/neighborhoods/west-oakland/",
+        "verified_at": "2026-12-28T17:35:15.953871+00:00",
+        "http": 200,
+        "words": 2569,
+        "body_sha256": "2466ed7f0774d44b189211020fbca1c99a9e1cdf177c32c5a188c416ae4314fa",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-28"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_paragraph_words_chrome": 2569,
+        "count_note": "Local guide only, excluding date, jumps, maps, navigation, shared references and footer.",
+        "horizontal_overflow_px": 0,
+        "broken_fragment_targets": 0,
+        "main_sitemap_occurrences": 1,
+        "news_sitemap_occurrences": 0,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission.",
+        "brave_at": "2026-12-28T17:37:08.396Z",
+        "date_modified": "2026-12-28"
+      },
+      "follow_up_check_from": "2027-01-04",
+      "follow_up": "Review Jan 4 for office availability, Jan 6 meeting at 6–7 p.m., then Jan 7, 11, 13 and 18. Replace the trip after Feb 20 and monitor fall transfer dates.",
+      "follow_up_sources": [
+        "https://www.carlow.edu/event/virtual-event-transfer-today-2/",
+        "https://admissions.carlow.edu/register/?id=f1b4d511-b5fb-4e8a-a430-f8cbe47a1656",
+        "https://www.carlow.edu/admissions-aid/visit-carlow/schedule-your-visit/undergraduate-visits/",
+        "https://www.carlow.edu/wp-content/uploads/2026/08/UNDERGRADUATE-Course-Catalog-2026-2027.pdf#page=19",
+        "https://www.carlow.edu/wp-content/uploads/2026/03/2026-2027-Academic-Calendar.pdf#page=1",
+        "https://www.carlow.edu/admissions-aid/admissions/undergraduate-admissions/",
+        "https://www.carlow.edu/admissions-aid/admissions/apply/transfer-student/",
+        "https://www.carlow.edu/admissions-aid/admissions/undergraduate-admissions/adult-undergraduate/",
+        "https://www.carlow.edu/wp-content/uploads/2026/08/UNDERGRADUATE-Course-Catalog-2026-2027.pdf#page=18",
+        "https://www.carlow.edu/wp-content/uploads/2026/08/UNDERGRADUATE-Course-Catalog-2026-2027.pdf#page=51",
+        "https://collegetransfer.pa.gov/CarlowUniversity/TransferProfile/tabid/261/Default.aspx",
+        "https://www.carlow.edu/transfer/",
+        "https://www.carlow.edu/wp-content/uploads/2026/08/UNDERGRADUATE-Course-Catalog-2026-2027.pdf#page=54",
+        "https://www.carlow.edu/admissions-aid/tuition-financial-aid/financial-aid/undergraduate-aid/transfer-aid/scholarships/",
+        "https://data.wprdc.org/dataset/pittsburgh-street-centerlines",
+        "https://data.wprdc.org/dataset/neighborhoods2",
+        "https://www.carlow.edu/wp-content/uploads/2025/08/FAC-001-Campus-Map_digital.pdf",
+        "https://www.carlow.edu/pittsburgh/",
+        "https://www.rideprt.org/business-center/developer-resources/",
+        "https://www.rideprt.org/Services/plan-your-trip/"
+      ],
+      "related_links": [
+        "/neighborhoods/south-oakland/",
+        "/neighborhoods/central-oakland/"
+      ],
+      "source_check": {
+        "date": "2026-12-28",
+        "summary": "Matched Carlow’s January 6 virtual session and transfer calendar to the official application terms, CCAC completion rules, PA transfer database and a January 13 61A ride to campus."
+      },
+      "previous_version": "Existing editorial page. Persistent URL and actual reporting update date.",
+      "search_console": {
+        "status": "Pending direct verification. Property quota returned December 28 after 100 direct results.",
+        "next_check": "2026-12-31",
+        "performance_baseline": {
+          "clicks": 0,
+          "impressions": 26,
+          "next_check": "2027-01-27",
+          "period_start": "2026-11-29",
+          "period_end": "2026-12-26",
+          "source": "Chrome Google Search Console, verified URL prefix, final Web 28 days ending Dec 26. Exact guide rows selected through aggregate regex. Compare Dec 28 to Jan 24."
+        }
+      }
+    },
+    {
+      "section": "neighborhoods",
+      "slug": "westwood",
+      "url": "https://www.thepittsburghwire.com/neighborhoods/westwood/",
+      "status": "updated_verified",
+      "production_commit": "34151f1ce16295cf514455878836c0759234e54c",
+      "content_review": "Verified Westwood residence criterion, named the two different pantry intake times and asked readers to confirm before a visit. Matched January dates to the food bank distribution sheet, active public eligibility form and school address. Checked both bus directions.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/neighborhoods/westwood/",
+        "verified_at": "2026-12-28T17:35:15.957339+00:00",
+        "http": 200,
+        "words": 2674,
+        "body_sha256": "b73fcd3a16cd2bfc76c5794e01a156b191d9cf71e8584efacfbab0ffd083e299",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-28"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_paragraph_words_chrome": 2674,
+        "count_note": "Local guide only, excluding date, jumps, maps, navigation, shared references and footer.",
+        "horizontal_overflow_px": 0,
+        "broken_fragment_targets": 0,
+        "main_sitemap_occurrences": 1,
+        "news_sitemap_occurrences": 0,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission.",
+        "brave_at": "2026-12-28T17:37:19.539Z",
+        "date_modified": "2026-12-28"
+      },
+      "follow_up_check_from": "2027-01-04",
+      "follow_up": "Confirm January 5 hours and January 11 volunteers. Check January 18–19 distribution and weather, January 20 and 26. Verify February 15–16, March 15, April 19, May 17, June 14, and update state tables June 30.",
+      "follow_up_sources": [
+        "https://unitypresbyterianchurch.org/food-pantry-clients/",
+        "https://www.pittsburghpa.gov/Recreation-Events/CitiParks/Our-Parks",
+        "https://pittsburghfoodbank.org/find-food/get-help/",
+        "https://pittsburghfoodbank.org/about/contact-us/",
+        "https://unitypresbyterianchurch.org/food-pantry/",
+        "https://www.pa.gov/agencies/pda/food/food-assistance/the-emergency-food-assistance-program",
+        "https://www.pa.gov/content/dam/copapwp-pagov/en/pda/documents/food/food_assistance/the-emergency-food-assistance-program/documents/2026-2027%20declaration%20of%20need%20form%20-%20english.pdf",
+        "https://pittsburghfoodbank.org/wp-content/uploads/2026/12/2027-Distribution-schedule-8-1.pdf",
+        "https://www.rideprt.org/developerresources/GTFS.zip",
+        "https://www.rideprt.org/Services/plan-your-trip/",
+        "https://truetime.rideprt.org/",
+        "https://unitypresbyterianchurch.org/food-pantry-donations/",
+        "https://pittsburghfoodbank.org/get-involved/host-a-food-and-fund-drive/food-fund-drive-resources/",
+        "https://findfood.pittsburghfoodbank.org/s/",
+        "https://pittsburghfoodbank.org/what-we-do/individuals-families/doorstep-delivery/"
+      ],
+      "related_links": [
+        "/neighborhoods/westwood/",
+        "/neighborhoods/sheraden/",
+        "/news/pittsburgh-ellies-pet-pantry-stuff-a-doghouse-january-2027"
+      ],
+      "source_check": {
+        "date": "2026-12-28",
+        "summary": "Verified Westwood residence criterion, named the two different pantry intake times and asked readers to confirm before a visit. Matched January dates to the food bank distribution sheet, active public eligibility form and school address. Checked both bus directions."
+      },
+      "previous_version": "Existing editorial page. Persistent URL and actual reporting update date.",
+      "search_console": {
+        "status": "Pending direct verification. Property quota returned December 28 after 100 direct results.",
+        "next_check": "2026-12-31",
+        "performance_baseline": {
+          "clicks": 0,
+          "impressions": 36,
+          "next_check": "2027-01-27",
+          "period_start": "2026-11-29",
+          "period_end": "2026-12-26",
+          "source": "Chrome Google Search Console, verified URL prefix, final Web 28 days ending Dec 26. Exact guide rows selected through aggregate regex. Compare Dec 28 to Jan 24."
+        }
+      }
+    },
+    {
+      "section": "neighborhoods",
+      "slug": "windgap",
+      "url": "https://www.thepittsburghwire.com/neighborhoods/windgap/",
+      "status": "updated_verified",
+      "production_commit": "34151f1ce16295cf514455878836c0759234e54c",
+      "content_review": "Verified the January 2 beginner class for riders 16 and older, paired Windgap stops with Saturday service at a common Downtown transfer point and verified library card rules, Thursday job help and return trips. Reconciled printed and dated times.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/neighborhoods/windgap/",
+        "verified_at": "2026-12-28T17:35:15.960759+00:00",
+        "http": 200,
+        "words": 2870,
+        "body_sha256": "7525ce1f4a09c43c72f70286dd68a59ef8fd5a323bf65f45f89ea2ae323f4dc3",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-28"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_paragraph_words_chrome": 2870,
+        "count_note": "Local guide only, excluding date, jumps, maps, navigation, shared references and footer.",
+        "horizontal_overflow_px": 0,
+        "broken_fragment_targets": 0,
+        "main_sitemap_occurrences": 1,
+        "news_sitemap_occurrences": 0,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission.",
+        "brave_at": "2026-12-28T17:37:27.947Z",
+        "date_modified": "2026-12-28"
+      },
+      "follow_up_check_from": "2026-12-31",
+      "follow_up": "Verify December 31 holiday CareerLink and January 2 class, January 6, 7 and 9 recurring classes. Retire past dates and review February 19 and 20 timetable.",
+      "follow_up_sources": [
+        "https://forstorox.org/calendar/beginning-tai-chi-sat/",
+        "https://forstorox.org/sto-rox-public-library/",
+        "https://forstorox.org/calendar/beginning-tai-chi-sat-268-547/",
+        "https://forstorox.org/calendar/beginning-tai-chi-sat-268/",
+        "https://www.rideprt.org/globalassets/active-schedules/27.pdf",
+        "https://www.rideprt.org/globalassets/active-schedules/24.pdf",
+        "https://www.rideprt.org/developerresources/GTFS.zip",
+        "https://rideprt.org/fares-and-payment",
+        "https://www.rideprt.org/Services/plan-your-trip/",
+        "https://rideprt.org/Detours/ByRoute/27-Fairywood",
+        "https://rideprt.org/service-alerts-and-updates/detours/",
+        "https://forstorox.org/programs/for-community/sto-rox-public-library-policies/#cards",
+        "https://librarycatalog.einetwork.net/",
+        "https://forstorox.org/calendar/pa-careerlink-at-sto-rox-public-library/"
+      ],
+      "related_links": [
+        "/neighborhoods/chartiers-city/",
+        "/neighborhoods/sheraden/",
+        "/neighborhoods/fairywood/",
+        "/news/pittsburgh-library-biblio-plus-comics-plus-hoopla-january-2027"
+      ],
+      "source_check": {
+        "date": "2026-12-28",
+        "summary": "Verified the January 2 beginner class for riders 16 and older, paired Windgap stops with Saturday service at a common Downtown transfer point and verified library card rules, Thursday job help and return trips. Reconciled printed and dated times."
+      },
+      "previous_version": "Existing editorial page. Persistent URL and actual reporting update date.",
+      "search_console": {
+        "status": "Pending direct verification. Property quota returned December 28 after 100 direct results.",
+        "next_check": "2026-12-31",
+        "performance_baseline": {
+          "clicks": 0,
+          "impressions": 15,
+          "next_check": "2027-01-27",
+          "period_start": "2026-11-29",
+          "period_end": "2026-12-26",
+          "source": "Chrome Google Search Console, verified URL prefix, final Web 28 days ending Dec 26. Exact guide rows selected through aggregate regex. Compare Dec 28 to Jan 24."
+        }
+      }
+    },
+    {
+      "section": "news",
+      "slug": "millvale-music-festival-2027-applications-deadlines",
+      "url": "https://www.thepittsburghwire.com/news/millvale-music-festival-2027-applications-deadlines",
+      "status": "updated_verified",
+      "production_commit": "34151f1ce16295cf514455878836c0759234e54c",
+      "content_review": "Verified January 1 for music on the organizer’s official six-category submission calendar, plus the February, March and April cutoffs and May dates. Added an application calendar and an example of testing a direct music link and checking members’ availability.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/millvale-music-festival-2027-applications-deadlines",
+        "verified_at": "2026-12-28T17:35:15.964052+00:00",
+        "http": 200,
+        "words": 2336,
+        "body_sha256": "d99c8d2fa827736d75d1b1c4150addd3a96d1a53d0a8417e3fc68e6b72c79b73",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-28"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_paragraph_words_chrome": 2336,
+        "count_note": "Counted visible main paragraphs. Excluded headings, related links and surrounding layout.",
+        "horizontal_overflow_px": 0,
+        "broken_fragment_targets": 0,
+        "main_sitemap_occurrences": 1,
+        "news_sitemap_occurrences": 0,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission.",
+        "brave_at": "2026-12-28T17:37:35.483Z",
+        "date_modified": "2026-12-28"
+      },
+      "follow_up_check_from": "2026-12-31",
+      "follow_up": "Verify January 1 submission cutoff and retire it promptly January 2. Check all other application dates February 12–15, March 14–16, March 31 and April 1–2. Recheck May 21–22 event details.",
+      "follow_up_sources": [
+        "https://www.millvalemusic.org/submissions",
+        "https://www.millvalemusic.org/faq",
+        "https://www.millvalemusic.org/volunteer-staff",
+        "https://www.millvalemusic.org/_files/ugd/7ad06a_55fc3c14dfb1426a9daa2fb5c69c1028.pdf",
+        "https://www.millvalemusic.org/"
+      ],
+      "related_links": [
+        "/municipalities/millvale-borough/"
+      ],
+      "source_check": {
+        "date": "2026-12-28",
+        "summary": "Verified January 1 for music on the organizer’s official six-category submission calendar, plus the February, March and April cutoffs and May dates. Added an application calendar and an example of testing a direct music link and checking members’ availability."
+      },
+      "original_publication_date": "2026-11-29",
+      "previous_version": "Existing editorial page. Persistent URL and actual reporting update date.",
+      "search_console": {
+        "status": "Check the latest reporting date on next inspection",
+        "next_check": "2026-12-31"
+      }
+    },
+    {
+      "section": "news",
+      "slug": "poketa-road-closure-penn-hills-detour-december-2026",
+      "url": "https://www.thepittsburghwire.com/news/poketa-road-closure-penn-hills-detour-december-2026",
+      "status": "updated_verified",
+      "production_commit": "34151f1ce16295cf514455878836c0759234e54c",
+      "content_review": "Kept the December 18 completion estimate distinct from actual through access. Checked the Penn Hills holiday distribution and dated school and neighborhood stops. Removed same-day travel calls as the scheduled windows progressed.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/poketa-road-closure-penn-hills-detour-december-2026",
+        "verified_at": "2026-12-28T17:35:15.967276+00:00",
+        "http": 200,
+        "words": 2293,
+        "body_sha256": "fa67b5e2ed15193909d35f11811aa35d3485a9d6fe393502e7c196d7d74fd819",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-28"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_paragraph_words_chrome": 2293,
+        "count_note": "Counted visible main paragraphs. Excluded headings, related links and surrounding layout.",
+        "horizontal_overflow_px": 0,
+        "broken_fragment_targets": 0,
+        "main_sitemap_occurrences": 1,
+        "news_sitemap_occurrences": 0,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission.",
+        "brave_at": "2026-12-28T17:37:42.865Z",
+        "date_modified": "2026-12-28"
+      },
+      "follow_up_check_from": "2026-12-29",
+      "follow_up": "Check 511PA, District 11 and Penn Hills daily until there is a positive through-travel notice. Refresh detours and retire the holiday example when winter break ends.",
+      "follow_up_sources": [
+        "https://www.511pa.com/list/events/traffic",
+        "https://www.pa.gov/agencies/penndot/regional-offices/district-11",
+        "https://pennhillspa.gov/penndot-road-closure-notice-poketa-road-sr-2074/",
+        "https://www.pa.gov/agencies/penndot/news-and-media/newsroom/district-11/2026/route-2074-poketa-road-emergency-repair-project-begins-tuesday-i",
+        "https://www.pa.gov/agencies/penndot/news-and-media/newsroom/district-11/2026/reminder--route-2074-poketa-road-emergency-repair-project-begins",
+        "https://pennhillspa.gov/bulletin-board/",
+        "https://www.511pa.com/",
+        "https://www.511pa.com/about/faq",
+        "https://www.511pa.com/about/help",
+        "https://www.phsd.org/departments/transportation",
+        "https://www.phsd.org/departments/transportation/bus-status",
+        "https://lms.phsd.org/about-us/newsroomlms/news-detailslms/~board/superintendent/post/phamily-holiday-food-drive-distribution-set-for-dec-28",
+        "https://www.pa.gov/agencies/penndot/news-and-media/newsroom/district-11/2026/shannon-road--poketa-road-improvement-project-begins-tuesday-in-",
+        "https://www.pa.gov/services/penndot/report-a-roadway-concern",
+        "https://pennhillspa.gov/public-works/"
+      ],
+      "related_links": [
+        "/municipalities/penn-hills-municipality/",
+        "/guides/read-street-closure-notice/"
+      ],
+      "source_check": {
+        "date": "2026-12-28",
+        "summary": "Kept the December 18 completion estimate distinct from actual through access. Checked the Penn Hills holiday distribution and dated school and neighborhood stops. Removed same-day travel calls as the scheduled windows progressed."
+      },
+      "original_publication_date": "2026-11-28",
+      "previous_version": "Existing editorial page. Persistent URL and actual reporting update date.",
+      "search_console": {
+        "status": "Check the latest reporting date on next inspection",
+        "next_check": "2026-12-31"
+      }
+    },
+    {
+      "section": "news",
+      "slug": "pittsburgh-i279-i579-lane-restrictions-november-30-december-4-2026",
+      "url": "https://www.thepittsburghwire.com/news/pittsburgh-i279-i579-lane-restrictions-november-30-december-4-2026",
+      "status": "updated_verified",
+      "production_commit": "34151f1ce16295cf514455878836c0759234e54c",
+      "content_review": "Compared the reversible lane notice for Monday and tree work on the boulevard on both dates. Distinguished published HOV hours from a live gate status. Kept the Tuesday Verona window separate.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/pittsburgh-i279-i579-lane-restrictions-november-30-december-4-2026",
+        "verified_at": "2026-12-28T17:35:15.970580+00:00",
+        "http": 200,
+        "words": 2433,
+        "body_sha256": "6aacbd4df88c3fc5fd5f7bd504430a1f7199955597d417cff5e5943739156d94",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-28"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_paragraph_words_chrome": 2433,
+        "count_note": "Counted visible main paragraphs. Excluded headings, related links and surrounding layout.",
+        "horizontal_overflow_px": 0,
+        "broken_fragment_targets": 0,
+        "main_sitemap_occurrences": 1,
+        "news_sitemap_occurrences": 0,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission.",
+        "brave_at": "2026-12-28T17:37:51.106Z",
+        "date_modified": "2026-12-28"
+      },
+      "follow_up_check_from": "2026-12-29",
+      "follow_up": "Check 511PA and district updates December 29 before 9 a.m. and after 3 p.m. Retire completed windows and recheck Jan 2.",
+      "follow_up_sources": [
+        "https://www.511pa.com/list/events/traffic",
+        "https://www.pa.gov/agencies/penndot/news-and-media/newsroom/district-11/2026/i-279-anti-icing-system-maintenance-work-continues-monday-in-all",
+        "https://www.pa.gov/agencies/penndot/regional-offices/district-11/hov",
+        "https://www.pa.gov/agencies/penndot/news-and-media/newsroom/district-11/2026/i-279--i-579--high-occupancy-vehicle--hov--lane-inspection-activ",
+        "https://engagement.alleghenycounty.us/jacks-run-bridge-no-3-replacement-project",
+        "https://www.pa.gov/agencies/penndot/news-and-media/newsroom/district-11/2026/route-2073-allegheny-river-boulevard-vegetation-maintenance-work",
+        "https://www.pa.gov/agencies/penndot/news-and-media/newsroom/district-11/2026/edgewood-avenue-lane-closures-begin-monday-in-edgewood",
+        "https://www.pa.gov/agencies/penndot/news-and-media/newsroom/district-11/2026/i-376-parkway-east-ramp-restrictions-begin-friday-night-in-alleg",
+        "https://www.pa.gov/agencies/penndot/news-and-media/newsroom/district-11/2026/i-376-parkway-east-ramp-closures-next-week-in-churchill",
+        "https://www.511pa.com/",
+        "https://www.pa.gov/agencies/penndot/news-and-media/media-resources/511pa"
+      ],
+      "related_links": [
+        "/news/jacks-run-bridge-ross-replacement-detour-november-2026",
+        "/guides/read-street-closure-notice/"
+      ],
+      "source_check": {
+        "date": "2026-12-28",
+        "summary": "Compared the reversible lane notice for Monday and tree work on the boulevard on both dates. Distinguished published HOV hours from a live gate status. Kept the Tuesday Verona window separate."
+      },
+      "original_publication_date": "2026-11-28",
+      "previous_version": "Existing editorial page. Persistent URL and actual reporting update date.",
+      "search_console": {
+        "status": "Check the latest reporting date on next inspection",
+        "next_check": "2026-12-31"
+      }
+    }
+  ],
+  "preflight": {
+    "repeatable_search_benchmarks": {
+      "entries": [
+        {
+          "section": "neighborhoods",
+          "slug": "spring-garden",
+          "query": "Spring Garden Pittsburgh bus Tell Street evening service 2027",
+          "canonical_url": "https://www.thepittsburghwire.com/neighborhoods/spring-garden/",
+          "baseline": {
+            "checked_at": "2026-12-28",
+            "footer_location": "Zelienople, Pennsylvania",
+            "source": "Google web search directly in Chrome with personalization off before publication. Linked headings on the results page, including existing Wire pages.",
+            "wire_article_on_first_page": false,
+            "wire_web_result_position": null,
+            "leading_relevant_sites": [
+              "engage.rideprt.org",
+              "https://www.thepittsburghwire.com/news/pittsburgh-prt-bus-line-refresh-2027",
+              "urbaneel.com",
+              "www.rideprt.org",
+              "engage.rideprt.org"
+            ],
+            "linked_web_headings_checked": 9,
+            "other_wire_linked_position": 2,
+            "other_wire_url": "https://www.thepittsburghwire.com/news/pittsburgh-prt-bus-line-refresh-2027",
+            "other_wire_positions": [
+              [
+                2,
+                "https://www.thepittsburghwire.com/news/pittsburgh-prt-bus-line-refresh-2027"
+              ]
+            ]
+          },
+          "next_check": "2027-01-04",
+          "capture": "Repeat the query under matching conditions. Record organizer and competitor sites separately."
+        },
+        {
+          "section": "neighborhoods",
+          "slug": "spring-hill-city-view",
+          "query": "Spring Hill Pittsburgh civic league cleanup date 2027",
+          "canonical_url": "https://www.thepittsburghwire.com/neighborhoods/spring-hill-city-view/",
+          "baseline": {
+            "checked_at": "2026-12-28",
+            "footer_location": "Zelienople, Pennsylvania",
+            "source": "Google web search directly in Chrome with personalization off before publication. Linked headings on the results page, including existing Wire pages.",
+            "wire_article_on_first_page": false,
+            "wire_web_result_position": null,
+            "leading_relevant_sites": [
+              "www.shcl.org",
+              "www.facebook.com",
+              "www.facebook.com",
+              "www.teamingpro.com",
+              "www.pittsburghpa.gov"
+            ],
+            "linked_web_headings_checked": 8
+          },
+          "next_check": "2027-01-04",
+          "capture": "Repeat the query under matching conditions. Record organizer and competitor sites separately."
+        },
+        {
+          "section": "neighborhoods",
+          "slug": "squirrel-hill-north",
+          "query": "Squirrel Hill North Mozart benefit January 30 Chatham Welker Room",
+          "canonical_url": "https://www.thepittsburghwire.com/neighborhoods/squirrel-hill-north/",
+          "baseline": {
+            "checked_at": "2026-12-28",
+            "footer_location": "Location unavailable",
+            "source": "Google web search directly in Chrome with personalization off before publication. Linked headings on the results page, including existing Wire pages.",
+            "wire_article_on_first_page": false,
+            "wire_web_result_position": null,
+            "leading_relevant_sites": [
+              "events.chatham.edu",
+              "events.chatham.edu",
+              "carnegielibrary.org",
+              "dam.assets.ohio.gov",
+              "archive.org"
+            ],
+            "linked_web_headings_checked": 6
+          },
+          "next_check": "2027-01-04",
+          "capture": "Repeat the query under matching conditions. Record organizer and competitor sites separately."
+        },
+        {
+          "section": "neighborhoods",
+          "slug": "squirrel-hill-south",
+          "query": "Squirrel Hill Pittsburgh JCC swim lessons January 2027 price",
+          "canonical_url": "https://www.thepittsburghwire.com/neighborhoods/squirrel-hill-south/",
+          "baseline": {
+            "checked_at": "2026-12-28",
+            "footer_location": "Zelienople, Pennsylvania",
+            "source": "Google web search directly in Chrome with personalization off before publication. Linked headings on the results page, including existing Wire pages.",
+            "wire_article_on_first_page": false,
+            "wire_web_result_position": null,
+            "leading_relevant_sites": [
+              "jccpgh.org",
+              "jccpgh.org",
+              "www.facebook.com",
+              "www.instagram.com",
+              "jccpgh.org"
+            ],
+            "linked_web_headings_checked": 9
+          },
+          "next_check": "2027-01-04",
+          "capture": "Repeat the query under matching conditions. Record organizer and competitor sites separately."
+        },
+        {
+          "section": "neighborhoods",
+          "slug": "st-clair",
+          "query": "St Clair Pittsburgh Hilltop Urban Farm volunteer tours dates 2027",
+          "canonical_url": "https://www.thepittsburghwire.com/neighborhoods/st-clair/",
+          "baseline": {
+            "checked_at": "2026-12-28",
+            "footer_location": "Zelienople, Pennsylvania",
+            "source": "Google web search directly in Chrome with personalization off before publication. Linked headings on the results page, including existing Wire pages.",
+            "wire_article_on_first_page": false,
+            "wire_web_result_position": null,
+            "leading_relevant_sites": [
+              "www.hilltopurbanfarm.org",
+              "www.facebook.com",
+              "www.instagram.com",
+              "www.hilltopurbanfarm.org",
+              "lifeinpittsburgh.com"
+            ],
+            "linked_web_headings_checked": 9
+          },
+          "next_check": "2027-01-04",
+          "capture": "Repeat the query under matching conditions. Record organizer and competitor sites separately."
+        },
+        {
+          "section": "neighborhoods",
+          "slug": "stanton-heights",
+          "query": "Stanton Heights Pittsburgh community meeting Sunnyside January 2027",
+          "canonical_url": "https://www.thepittsburghwire.com/neighborhoods/stanton-heights/",
+          "baseline": {
+            "checked_at": "2026-12-28",
+            "footer_location": "Zelienople, Pennsylvania",
+            "source": "Google web search directly in Chrome with personalization off before publication. Linked headings on the results page, including existing Wire pages.",
+            "wire_article_on_first_page": false,
+            "wire_web_result_position": null,
+            "leading_relevant_sites": [
+              "stantonheights.wordpress.com",
+              "www.stantonheights.org",
+              "www.facebook.com",
+              "www.stantonheights.org",
+              "www.pghschools.org"
+            ],
+            "linked_web_headings_checked": 8
+          },
+          "next_check": "2027-01-04",
+          "capture": "Repeat the query under matching conditions. Record organizer and competitor sites separately."
+        },
+        {
+          "section": "neighborhoods",
+          "slug": "strip-district",
+          "query": "Enrico Biscotti bread making January Pittsburgh 2027 tickets for two",
+          "canonical_url": "https://www.thepittsburghwire.com/neighborhoods/strip-district/",
+          "baseline": {
+            "checked_at": "2026-12-28",
+            "footer_location": "Location unavailable",
+            "source": "Google web search directly in Chrome with personalization off before publication. Linked headings on the results page, including existing Wire pages.",
+            "wire_article_on_first_page": false,
+            "wire_web_result_position": null,
+            "leading_relevant_sites": [
+              "www.enricobiscotti.com",
+              "www.enricobiscotti.com",
+              "www.enricobiscotti.com",
+              "www.enricobiscotti.com",
+              "www.enricobiscotti.com"
+            ],
+            "linked_web_headings_checked": 6
+          },
+          "next_check": "2027-01-04",
+          "capture": "Repeat the query under matching conditions. Record organizer and competitor sites separately."
+        },
+        {
+          "section": "neighborhoods",
+          "slug": "swisshelm-park",
+          "query": "Swisshelm Park solar project Pittsburgh 2027 timeline school sites",
+          "canonical_url": "https://www.thepittsburghwire.com/neighborhoods/swisshelm-park/",
+          "baseline": {
+            "checked_at": "2026-12-28",
+            "footer_location": "Zelienople, Pennsylvania",
+            "source": "Google web search directly in Chrome with personalization off before publication. Linked headings on the results page, including existing Wire pages.",
+            "wire_article_on_first_page": false,
+            "wire_web_result_position": null,
+            "leading_relevant_sites": [
+              "triblive.com",
+              "www.ura.org",
+              "www.pittsburghpa.gov",
+              "www.wesa.fm",
+              "www.post-gazette.com"
+            ],
+            "linked_web_headings_checked": 9
+          },
+          "next_check": "2027-01-04",
+          "capture": "Repeat the query under matching conditions. Record organizer and competitor sites separately."
+        },
+        {
+          "section": "neighborhoods",
+          "slug": "terrace-village",
+          "query": "Pittsburgh Terrace Village free Pitt softball home games how to get there 2027",
+          "canonical_url": "https://www.thepittsburghwire.com/neighborhoods/terrace-village/",
+          "baseline": {
+            "checked_at": "2026-12-28",
+            "footer_location": "Zelienople, Pennsylvania",
+            "source": "Google web search directly in Chrome with personalization off before publication. Linked headings on the results page, including existing Wire pages.",
+            "wire_article_on_first_page": false,
+            "wire_web_result_position": null,
+            "leading_relevant_sites": [
+              "www.facebook.com",
+              "pittsburghpanthers.com",
+              "www.facebook.com",
+              "seatgeek.com",
+              "triblive.com"
+            ],
+            "linked_web_headings_checked": 9
+          },
+          "next_check": "2027-01-04",
+          "capture": "Repeat the query under matching conditions. Record organizer and competitor sites separately."
+        },
+        {
+          "section": "neighborhoods",
+          "slug": "troy-hill",
+          "query": "Troy Hill Penn Brewery tour Saturday January 16 Pittsburgh price",
+          "canonical_url": "https://www.thepittsburghwire.com/neighborhoods/troy-hill/",
+          "baseline": {
+            "checked_at": "2026-12-28",
+            "footer_location": "Location unavailable",
+            "source": "Google web search directly in Chrome with personalization off before publication. Linked headings on the results page, including existing Wire pages.",
+            "wire_article_on_first_page": false,
+            "wire_web_result_position": null,
+            "leading_relevant_sites": [
+              "events.leapevents.com",
+              "www.pennbrew.com",
+              "www.stubhub.com",
+              "www.ticketsonsale.com"
+            ],
+            "linked_web_headings_checked": 4
+          },
+          "next_check": "2027-01-04",
+          "capture": "Repeat the query under matching conditions. Record organizer and competitor sites separately."
+        },
+        {
+          "section": "neighborhoods",
+          "slug": "upper-hill",
+          "query": "Upper Hill Pittsburgh winter backyard bird count free talk January 2027",
+          "canonical_url": "https://www.thepittsburghwire.com/neighborhoods/upper-hill/",
+          "baseline": {
+            "checked_at": "2026-12-28",
+            "footer_location": "Location unavailable",
+            "source": "Google web search directly in Chrome with personalization off before publication. Linked headings on the results page, including existing Wire pages.",
+            "wire_article_on_first_page": false,
+            "wire_web_result_position": null,
+            "leading_relevant_sites": [
+              "www.facebook.com",
+              "www.aswp.org",
+              "www.birdcount.org",
+              "westernpa.wildones.org",
+              "www.bartramaudubon.org"
+            ],
+            "linked_web_headings_checked": 9
+          },
+          "next_check": "2027-01-04",
+          "capture": "Repeat the query under matching conditions. Record organizer and competitor sites separately."
+        },
+        {
+          "section": "neighborhoods",
+          "slug": "west-oakland",
+          "query": "West Oakland Pittsburgh Carlow transfer info session January 6",
+          "canonical_url": "https://www.thepittsburghwire.com/neighborhoods/west-oakland/",
+          "baseline": {
+            "checked_at": "2026-12-28",
+            "footer_location": "Location unavailable",
+            "source": "Google web search directly in Chrome with personalization off before publication. Linked headings on the results page, including existing Wire pages.",
+            "wire_article_on_first_page": false,
+            "wire_web_result_position": null,
+            "leading_relevant_sites": [
+              "www.carlow.edu",
+              "admissions.carlow.edu",
+              "admissions.carlow.edu",
+              "www.carlow.edu",
+              "www.facebook.com"
+            ],
+            "linked_web_headings_checked": 9
+          },
+          "next_check": "2027-01-04",
+          "capture": "Repeat the query under matching conditions. Record organizer and competitor sites separately."
+        },
+        {
+          "section": "neighborhoods",
+          "slug": "westwood",
+          "query": "Westwood Pittsburgh food pantry January 2027 Unity distribution time",
+          "canonical_url": "https://www.thepittsburghwire.com/neighborhoods/westwood/",
+          "baseline": {
+            "checked_at": "2026-12-28",
+            "footer_location": "Location unavailable",
+            "source": "Google web search directly in Chrome with personalization off before publication. Linked headings on the results page, including existing Wire pages.",
+            "wire_article_on_first_page": false,
+            "wire_web_result_position": null,
+            "leading_relevant_sites": [
+              "pittsburghfoodbank.org",
+              "pittsburghfoodbank.org",
+              "unitypresbyterianchurch.org",
+              "www.facebook.com",
+              "unitypresbyterianchurch.org"
+            ],
+            "linked_web_headings_checked": 9
+          },
+          "next_check": "2027-01-04",
+          "capture": "Repeat the query under matching conditions. Record organizer and competitor sites separately."
+        },
+        {
+          "section": "neighborhoods",
+          "slug": "windgap",
+          "query": "Windgap Pittsburgh tai chi beginner 27 bus Father Ryan January 2",
+          "canonical_url": "https://www.thepittsburghwire.com/neighborhoods/windgap/",
+          "baseline": {
+            "checked_at": "2026-12-28",
+            "footer_location": "Zelienople, Pennsylvania",
+            "source": "Google web search directly in Chrome with personalization off before publication. Linked headings on the results page, including existing Wire pages.",
+            "wire_article_on_first_page": false,
+            "wire_web_result_position": null,
+            "leading_relevant_sites": [
+              "omeka.wilkes.edu",
+              "www.pacodeandbulletin.gov",
+              "www.congress.gov",
+              "issuu.com",
+              "news.scranton.edu"
+            ],
+            "linked_web_headings_checked": 9
+          },
+          "next_check": "2027-01-04",
+          "capture": "Repeat the query under matching conditions. Record organizer and competitor sites separately."
+        },
+        {
+          "section": "news",
+          "slug": "millvale-music-festival-2027-applications-deadlines",
+          "query": "Millvale Music Festival deadline band application 2027 Pittsburgh",
+          "canonical_url": "https://www.thepittsburghwire.com/news/millvale-music-festival-2027-applications-deadlines",
+          "baseline": {
+            "checked_at": "2026-12-28",
+            "footer_location": "Location unavailable",
+            "source": "Google web search directly in Chrome with personalization off before publication. Linked headings on the results page, including existing Wire pages.",
+            "wire_article_on_first_page": true,
+            "wire_web_result_position": 2,
+            "leading_relevant_sites": [
+              "www.millvalemusic.org",
+              "https://www.thepittsburghwire.com/news/millvale-music-festival-2027-applications-deadlines",
+              "www.millvalemusic.org",
+              "www.facebook.com",
+              "www.instagram.com"
+            ],
+            "linked_web_headings_checked": 9
+          },
+          "next_check": "2027-01-04",
+          "capture": "Repeat the query under matching conditions. Record organizer and competitor sites separately."
+        },
+        {
+          "section": "news",
+          "slug": "poketa-road-closure-penn-hills-detour-december-2026",
+          "query": "Penn Hills Poketa Road December 28 update is it open 2026",
+          "canonical_url": "https://www.thepittsburghwire.com/news/poketa-road-closure-penn-hills-detour-december-2026",
+          "baseline": {
+            "checked_at": "2026-12-28",
+            "footer_location": "Location unavailable",
+            "source": "Google web search directly in Chrome with personalization off before publication. Linked headings on the results page, including existing Wire pages.",
+            "wire_article_on_first_page": true,
+            "wire_web_result_position": 4,
+            "leading_relevant_sites": [
+              "www.facebook.com",
+              "pennhillspa.gov",
+              "www.pa.gov",
+              "https://www.thepittsburghwire.com/news/poketa-road-closure-penn-hills-detour-december-2026",
+              "www.facebook.com"
+            ],
+            "linked_web_headings_checked": 8
+          },
+          "next_check": "2027-01-04",
+          "capture": "Repeat the query under matching conditions. Record organizer and competitor sites separately."
+        },
+        {
+          "section": "news",
+          "slug": "pittsburgh-i279-i579-lane-restrictions-november-30-december-4-2026",
+          "query": "Pittsburgh Parkway North HOV December 29 hours Verona trees",
+          "canonical_url": "https://www.thepittsburghwire.com/news/pittsburgh-i279-i579-lane-restrictions-november-30-december-4-2026",
+          "baseline": {
+            "checked_at": "2026-12-28",
+            "footer_location": "Location unavailable",
+            "source": "Google web search directly in Chrome with personalization off before publication. Linked headings on the results page, including existing Wire pages.",
+            "wire_article_on_first_page": false,
+            "wire_web_result_position": null,
+            "leading_relevant_sites": [
+              "pennwatch.org",
+              "www.pa.gov",
+              "www.facebook.com",
+              "www.alleghenycounty.us",
+              "www.unionprogress.com"
+            ],
+            "linked_web_headings_checked": 8
+          },
+          "next_check": "2027-01-04",
+          "capture": "Repeat the query under matching conditions. Record organizer and competitor sites separately."
+        }
+      ]
+    }
+  },
+  "search_submission_receipts": {
+    "date": "2026-12-28",
+    "indexnow": {
+      "http_status": 200,
+      "canonical_urls": [
+        "https://www.thepittsburghwire.com/neighborhoods/spring-garden/",
+        "https://www.thepittsburghwire.com/neighborhoods/spring-hill-city-view/",
+        "https://www.thepittsburghwire.com/neighborhoods/squirrel-hill-north/",
+        "https://www.thepittsburghwire.com/neighborhoods/squirrel-hill-south/",
+        "https://www.thepittsburghwire.com/neighborhoods/st-clair/",
+        "https://www.thepittsburghwire.com/neighborhoods/stanton-heights/",
+        "https://www.thepittsburghwire.com/neighborhoods/strip-district/",
+        "https://www.thepittsburghwire.com/neighborhoods/swisshelm-park/",
+        "https://www.thepittsburghwire.com/neighborhoods/terrace-village/",
+        "https://www.thepittsburghwire.com/neighborhoods/troy-hill/",
+        "https://www.thepittsburghwire.com/neighborhoods/upper-hill/",
+        "https://www.thepittsburghwire.com/neighborhoods/west-oakland/",
+        "https://www.thepittsburghwire.com/neighborhoods/westwood/",
+        "https://www.thepittsburghwire.com/neighborhoods/windgap/",
+        "https://www.thepittsburghwire.com/news/millvale-music-festival-2027-applications-deadlines",
+        "https://www.thepittsburghwire.com/news/poketa-road-closure-penn-hills-detour-december-2026",
+        "https://www.thepittsburghwire.com/news/pittsburgh-i279-i579-lane-restrictions-november-30-december-4-2026"
+      ],
+      "receipts": [
+        {
+          "urls": [
+            "https://www.thepittsburghwire.com/neighborhoods/spring-garden/",
+            "https://www.thepittsburghwire.com/neighborhoods/spring-hill-city-view/",
+            "https://www.thepittsburghwire.com/neighborhoods/squirrel-hill-north/",
+            "https://www.thepittsburghwire.com/neighborhoods/squirrel-hill-south/",
+            "https://www.thepittsburghwire.com/neighborhoods/st-clair/",
+            "https://www.thepittsburghwire.com/neighborhoods/stanton-heights/",
+            "https://www.thepittsburghwire.com/neighborhoods/strip-district/",
+            "https://www.thepittsburghwire.com/neighborhoods/swisshelm-park/",
+            "https://www.thepittsburghwire.com/neighborhoods/terrace-village/",
+            "https://www.thepittsburghwire.com/neighborhoods/troy-hill/",
+            "https://www.thepittsburghwire.com/neighborhoods/upper-hill/",
+            "https://www.thepittsburghwire.com/neighborhoods/west-oakland/",
+            "https://www.thepittsburghwire.com/neighborhoods/westwood/",
+            "https://www.thepittsburghwire.com/neighborhoods/windgap/",
+            "https://www.thepittsburghwire.com/news/millvale-music-festival-2027-applications-deadlines",
+            "https://www.thepittsburghwire.com/news/poketa-road-closure-penn-hills-detour-december-2026",
+            "https://www.thepittsburghwire.com/news/pittsburgh-i279-i579-lane-restrictions-november-30-december-4-2026"
+          ],
+          "submitted": "2026-12-28T17:35:16.974500+00:00",
+          "key_checked": true,
+          "http": 200,
+          "response": ""
+        }
+      ]
+    },
+    "brave": {
+      "directly_accepted_urls": [
+        "https://www.thepittsburghwire.com/neighborhoods/spring-garden/",
+        "https://www.thepittsburghwire.com/neighborhoods/spring-hill-city-view/",
+        "https://www.thepittsburghwire.com/neighborhoods/squirrel-hill-north/",
+        "https://www.thepittsburghwire.com/neighborhoods/squirrel-hill-south/",
+        "https://www.thepittsburghwire.com/neighborhoods/st-clair/",
+        "https://www.thepittsburghwire.com/neighborhoods/stanton-heights/",
+        "https://www.thepittsburghwire.com/neighborhoods/strip-district/",
+        "https://www.thepittsburghwire.com/neighborhoods/swisshelm-park/",
+        "https://www.thepittsburghwire.com/neighborhoods/terrace-village/",
+        "https://www.thepittsburghwire.com/neighborhoods/troy-hill/",
+        "https://www.thepittsburghwire.com/neighborhoods/upper-hill/",
+        "https://www.thepittsburghwire.com/neighborhoods/west-oakland/",
+        "https://www.thepittsburghwire.com/neighborhoods/westwood/",
+        "https://www.thepittsburghwire.com/neighborhoods/windgap/",
+        "https://www.thepittsburghwire.com/news/millvale-music-festival-2027-applications-deadlines",
+        "https://www.thepittsburghwire.com/news/poketa-road-closure-penn-hills-detour-december-2026",
+        "https://www.thepittsburghwire.com/news/pittsburgh-i279-i579-lane-restrictions-november-30-december-4-2026"
+      ],
+      "confirmation": "Success. Thank you for your submission.",
+      "confirmations": [
+        {
+          "url": "https://www.thepittsburghwire.com/neighborhoods/spring-garden/",
+          "confirmed_at": "2026-12-28T17:35:38.654Z",
+          "confirmation": "Success. Thank you for your submission."
+        },
+        {
+          "url": "https://www.thepittsburghwire.com/neighborhoods/spring-hill-city-view/",
+          "confirmed_at": "2026-12-28T17:35:46.940Z",
+          "confirmation": "Success. Thank you for your submission."
+        },
+        {
+          "url": "https://www.thepittsburghwire.com/neighborhoods/squirrel-hill-north/",
+          "confirmed_at": "2026-12-28T17:35:53.355Z",
+          "confirmation": "Success. Thank you for your submission."
+        },
+        {
+          "url": "https://www.thepittsburghwire.com/neighborhoods/squirrel-hill-south/",
+          "confirmed_at": "2026-12-28T17:35:59.444Z",
+          "confirmation": "Success. Thank you for your submission."
+        },
+        {
+          "url": "https://www.thepittsburghwire.com/neighborhoods/st-clair/",
+          "confirmed_at": "2026-12-28T17:36:09.143Z",
+          "confirmation": "Success. Thank you for your submission."
+        },
+        {
+          "url": "https://www.thepittsburghwire.com/neighborhoods/stanton-heights/",
+          "confirmed_at": "2026-12-28T17:36:18.562Z",
+          "confirmation": "Success. Thank you for your submission."
+        },
+        {
+          "url": "https://www.thepittsburghwire.com/neighborhoods/strip-district/",
+          "confirmed_at": "2026-12-28T17:36:25.964Z",
+          "confirmation": "Success. Thank you for your submission."
+        },
+        {
+          "url": "https://www.thepittsburghwire.com/neighborhoods/swisshelm-park/",
+          "confirmed_at": "2026-12-28T17:36:34.711Z",
+          "confirmation": "Success. Thank you for your submission."
+        },
+        {
+          "url": "https://www.thepittsburghwire.com/neighborhoods/terrace-village/",
+          "confirmed_at": "2026-12-28T17:36:42.630Z",
+          "confirmation": "Success. Thank you for your submission."
+        },
+        {
+          "url": "https://www.thepittsburghwire.com/neighborhoods/troy-hill/",
+          "confirmed_at": "2026-12-28T17:36:53.261Z",
+          "confirmation": "Success. Thank you for your submission."
+        },
+        {
+          "url": "https://www.thepittsburghwire.com/neighborhoods/upper-hill/",
+          "confirmed_at": "2026-12-28T17:37:00.646Z",
+          "confirmation": "Success. Thank you for your submission."
+        },
+        {
+          "url": "https://www.thepittsburghwire.com/neighborhoods/west-oakland/",
+          "confirmed_at": "2026-12-28T17:37:08.396Z",
+          "confirmation": "Success. Thank you for your submission."
+        },
+        {
+          "url": "https://www.thepittsburghwire.com/neighborhoods/westwood/",
+          "confirmed_at": "2026-12-28T17:37:19.539Z",
+          "confirmation": "Success. Thank you for your submission."
+        },
+        {
+          "url": "https://www.thepittsburghwire.com/neighborhoods/windgap/",
+          "confirmed_at": "2026-12-28T17:37:27.947Z",
+          "confirmation": "Success. Thank you for your submission."
+        },
+        {
+          "url": "https://www.thepittsburghwire.com/news/millvale-music-festival-2027-applications-deadlines",
+          "confirmed_at": "2026-12-28T17:37:35.483Z",
+          "confirmation": "Success. Thank you for your submission."
+        },
+        {
+          "url": "https://www.thepittsburghwire.com/news/poketa-road-closure-penn-hills-detour-december-2026",
+          "confirmed_at": "2026-12-28T17:37:42.865Z",
+          "confirmation": "Success. Thank you for your submission."
+        },
+        {
+          "url": "https://www.thepittsburghwire.com/news/pittsburgh-i279-i579-lane-restrictions-november-30-december-4-2026",
+          "confirmed_at": "2026-12-28T17:37:51.106Z",
+          "confirmation": "Success. Thank you for your submission."
+        }
+      ]
+    },
+    "follow_up_batches": [
+      {
+        "date": "2026-12-28",
+        "urls": [
+          "https://www.thepittsburghwire.com/neighborhoods",
+          "https://www.thepittsburghwire.com/news/",
+          "https://www.thepittsburghwire.com/news/arts-culture/",
+          "https://www.thepittsburghwire.com/news/neighborhoods/",
+          "https://www.thepittsburghwire.com/news/transit/"
+        ],
+        "indexnow_http_status": 200,
+        "brave_direct_confirmed": true,
+        "receipts": [
+          {
+            "url": "https://www.thepittsburghwire.com/neighborhoods",
+            "confirmed_at": "2026-12-28T17:37:58.494Z",
+            "confirmation": "Success. Thank you for your submission."
+          },
+          {
+            "url": "https://www.thepittsburghwire.com/news/",
+            "confirmed_at": "2026-12-28T17:38:06.912Z",
+            "confirmation": "Success. Thank you for your submission."
+          },
+          {
+            "url": "https://www.thepittsburghwire.com/news/arts-culture/",
+            "confirmed_at": "2026-12-28T17:38:14.341Z",
+            "confirmation": "Success. Thank you for your submission."
+          },
+          {
+            "url": "https://www.thepittsburghwire.com/news/neighborhoods/",
+            "confirmed_at": "2026-12-28T17:38:24.529Z",
+            "confirmation": "Success. Thank you for your submission."
+          },
+          {
+            "url": "https://www.thepittsburghwire.com/news/transit/",
+            "confirmed_at": "2026-12-28T17:38:34.050Z",
+            "confirmation": "Success. Thank you for your submission."
+          }
+        ]
+      }
+    ]
+  },
+  "direct_brave_remaining": 0,
+  "updated_navigation": {
+    "verification": [
+      {
+        "url": "https://www.thepittsburghwire.com/neighborhoods",
+        "status": 200,
+        "canonical": "https://www.thepittsburghwire.com/neighborhoods",
+        "verified": "2026-12-28T17:35:15.063737+00:00",
+        "linked": [
+          "https://www.thepittsburghwire.com/neighborhoods/spring-garden/",
+          "https://www.thepittsburghwire.com/neighborhoods/spring-hill-city-view/",
+          "https://www.thepittsburghwire.com/neighborhoods/squirrel-hill-north/",
+          "https://www.thepittsburghwire.com/neighborhoods/squirrel-hill-south/",
+          "https://www.thepittsburghwire.com/neighborhoods/st-clair/",
+          "https://www.thepittsburghwire.com/neighborhoods/stanton-heights/",
+          "https://www.thepittsburghwire.com/neighborhoods/strip-district/",
+          "https://www.thepittsburghwire.com/neighborhoods/swisshelm-park/",
+          "https://www.thepittsburghwire.com/neighborhoods/terrace-village/",
+          "https://www.thepittsburghwire.com/neighborhoods/troy-hill/",
+          "https://www.thepittsburghwire.com/neighborhoods/upper-hill/",
+          "https://www.thepittsburghwire.com/neighborhoods/west-oakland/",
+          "https://www.thepittsburghwire.com/neighborhoods/westwood/",
+          "https://www.thepittsburghwire.com/neighborhoods/windgap/"
+        ],
+        "links_match": true
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/news/",
+        "status": 200,
+        "canonical": "https://www.thepittsburghwire.com/news/",
+        "verified": "2026-12-28T17:35:15.060602+00:00",
+        "linked": [
+          "https://www.thepittsburghwire.com/news/millvale-music-festival-2027-applications-deadlines",
+          "https://www.thepittsburghwire.com/news/poketa-road-closure-penn-hills-detour-december-2026",
+          "https://www.thepittsburghwire.com/news/pittsburgh-i279-i579-lane-restrictions-november-30-december-4-2026"
+        ],
+        "links_match": true
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/news/arts-culture/",
+        "status": 200,
+        "canonical": "https://www.thepittsburghwire.com/news/arts-culture/",
+        "verified": "2026-12-28T17:35:15.024325+00:00",
+        "linked": [
+          "https://www.thepittsburghwire.com/news/millvale-music-festival-2027-applications-deadlines"
+        ],
+        "links_match": true
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/news/neighborhoods/",
+        "status": 200,
+        "canonical": "https://www.thepittsburghwire.com/news/neighborhoods/",
+        "verified": "2026-12-28T17:35:14.975170+00:00",
+        "linked": [
+          "https://www.thepittsburghwire.com/news/millvale-music-festival-2027-applications-deadlines",
+          "https://www.thepittsburghwire.com/news/poketa-road-closure-penn-hills-detour-december-2026",
+          "https://www.thepittsburghwire.com/news/pittsburgh-i279-i579-lane-restrictions-november-30-december-4-2026"
+        ],
+        "links_match": true
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/news/transit/",
+        "status": 200,
+        "canonical": "https://www.thepittsburghwire.com/news/transit/",
+        "verified": "2026-12-28T17:35:14.953425+00:00",
+        "linked": [
+          "https://www.thepittsburghwire.com/news/poketa-road-closure-penn-hills-detour-december-2026",
+          "https://www.thepittsburghwire.com/news/pittsburgh-i279-i579-lane-restrictions-november-30-december-4-2026"
+        ],
+        "links_match": true
+      }
+    ],
+    "indexnow_http": 200,
+    "brave_direct_confirmed": true,
+    "submitted": "2026-12-28T17:35:16.023820+00:00",
+    "receipt": {
+      "urls": [
+        "https://www.thepittsburghwire.com/neighborhoods",
+        "https://www.thepittsburghwire.com/news/",
+        "https://www.thepittsburghwire.com/news/arts-culture/",
+        "https://www.thepittsburghwire.com/news/neighborhoods/",
+        "https://www.thepittsburghwire.com/news/transit/"
+      ],
+      "submitted": "2026-12-28T17:35:16.023820+00:00",
+      "key_checked": true,
+      "http": 200,
+      "response": ""
+    },
+    "scope": "Directory cards and links verified live."
+  },
+  "google_property_comparison": {
+    "property": "https://www.thepittsburghwire.com/",
+    "method": "Google Search Console, Search results, Web. Chrome 28 days selected with the chart dated November 29 through December 26, then Compare last 28 days to previous period. Search Console rendered the date label incorrectly in comparison view. Prior dates calculated from immediately preceding 28 days. Exact counts read from metric labels. Page filters use URL containing the stated path. Web results can change as Google finishes processing the last dates.",
+    "checked_at": "2026-12-28",
+    "rows": [
+      {
+        "Group": "Whole site",
+        "Current": "2026-11-29 to 2026-12-26",
+        "Previous": "2026-11-01 to 2026-11-28",
+        "Current_clicks": 2749,
+        "Previous_clicks": 2742,
+        "Click_change": 7,
+        "Current_impressions": 499005,
+        "Previous_impressions": 449354,
+        "Impression_change": 49651,
+        "Current_CTR_percent": 0.6,
+        "Previous_CTR_percent": 0.6,
+        "Current_average_position": 10.1,
+        "Previous_average_position": 10.2
+      },
+      {
+        "Group": "/news/",
+        "Current": "2026-11-29 to 2026-12-26",
+        "Previous": "2026-11-01 to 2026-11-28",
+        "Current_clicks": 2227,
+        "Previous_clicks": 2164,
+        "Click_change": 63,
+        "Current_impressions": 185778,
+        "Previous_impressions": 178701,
+        "Impression_change": 7077,
+        "Current_CTR_percent": 1.2,
+        "Previous_CTR_percent": 1.2,
+        "Current_average_position": 8.7,
+        "Previous_average_position": 8.7
+      },
+      {
+        "Group": "/neighborhoods/",
+        "Current": "2026-11-29 to 2026-12-26",
+        "Previous": "2026-11-01 to 2026-11-28",
+        "Current_clicks": 37,
+        "Previous_clicks": 6,
+        "Click_change": 31,
+        "Current_impressions": 5839,
+        "Previous_impressions": 1425,
+        "Impression_change": 4414,
+        "Current_CTR_percent": 0.6,
+        "Previous_CTR_percent": 0.4,
+        "Current_average_position": 10.8,
+        "Previous_average_position": 12.9
+      },
+      {
+        "Group": "/guides/",
+        "Current": "2026-11-29 to 2026-12-26",
+        "Previous": "2026-11-01 to 2026-11-28",
+        "Current_clicks": 30,
+        "Previous_clicks": 3,
+        "Click_change": 27,
+        "Current_impressions": 6394,
+        "Previous_impressions": 1556,
+        "Impression_change": 4838,
+        "Current_CTR_percent": 0.5,
+        "Previous_CTR_percent": 0.2,
+        "Current_average_position": 11.4,
+        "Previous_average_position": 9.1
+      }
+    ],
+    "scope": "Neighborhood directory descendants, including new stories reported earlier. The periods close before the December 27 and December 28 releases. URL substring groups may overlap. Group sums need not equal property totals. The net change outside a single group cannot be attributed to a particular story from these totals.",
+    "follow_up": "Repeat on 2027-01-04 and look for exact URLs on settled dates. Verify losses by page and query. Repeat the frozen December 27 panel January 3."
+  },
+  "editorial_record": "All 14 remaining short neighborhood guides updated with Dec 28 reporting. Counted visible article paragraphs alone. Existing canonical addresses and original dates retained for dated work. Current 90-neighborhood audit, sitemap checks and direct search receipts attached in newsroom files.",
+  "inspection": "Search Console returned the daily property limit on the next inspection after 100 completed. See the separate direct inspection register and morning checks. Do not infer a new crawl from delivery.",
+  "guide_performance": {
+    "property": "https://www.thepittsburghwire.com/",
+    "source": "Google Search Console Web, directly in Chrome with 28-day selection and 14 neighborhood paths. Capture Dec 28 2026.",
+    "start": "2026-11-29",
+    "end": "2026-12-26",
+    "url_rows": [
+      {
+        "url": "https://www.thepittsburghwire.com/neighborhoods/spring-garden/",
+        "clicks": 1,
+        "impressions": 26
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/neighborhoods/spring-hill-city-view/",
+        "clicks": 0,
+        "impressions": 27
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/neighborhoods/squirrel-hill-north/",
+        "clicks": 1,
+        "impressions": 59
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/neighborhoods/squirrel-hill-south/",
+        "clicks": 2,
+        "impressions": 624
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/neighborhoods/st-clair/",
+        "clicks": 1,
+        "impressions": 33
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/neighborhoods/stanton-heights/",
+        "clicks": 0,
+        "impressions": 11
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/neighborhoods/strip-district/",
+        "clicks": 1,
+        "impressions": 156
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/neighborhoods/swisshelm-park/",
+        "clicks": 0,
+        "impressions": 19
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/neighborhoods/terrace-village/",
+        "clicks": 0,
+        "impressions": 15
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/neighborhoods/troy-hill/",
+        "clicks": 0,
+        "impressions": 28
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/neighborhoods/upper-hill/",
+        "clicks": 1,
+        "impressions": 37
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/neighborhoods/west-oakland/",
+        "clicks": 0,
+        "impressions": 26
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/neighborhoods/westwood/",
+        "clicks": 0,
+        "impressions": 36
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/neighborhoods/windgap/",
+        "clicks": 0,
+        "impressions": 15
+      }
+    ],
+    "total_clicks": 7,
+    "impressions_sum": 1112,
+    "average_ctr_percent": 0.6,
+    "average_position": 10.2,
+    "top_query": {
+      "text": "squirrel hill",
+      "clicks": 0,
+      "impressions": 539
+    },
+    "repeat_on": "2027-01-27",
+    "window": "2026-12-28 through 2027-01-24"
+  },
+  "standalone_city_queries": {
+    "recorded": "2026-12-28",
+    "method": "Chrome Google Web pws=0, before release, visible linked web headings only. Omit the initial empty calendar capture, count the successful retest. Results can vary with place and date. Repeat January 4.",
+    "requests": [
+      {
+        "query": "Pittsburgh news",
+        "location": "Zelienople, Pennsylvania",
+        "first_three": [
+          "www.wtae.com",
+          "www.wpxi.com",
+          "www.cbsnews.com"
+        ],
+        "rank": null,
+        "results_reviewed": 6
+      },
+      {
+        "query": "positive Pittsburgh news",
+        "location": "Zelienople, Pennsylvania",
+        "first_three": [
+          "www.wpxi.com",
+          "www.cbsnews.com",
+          "www.wtae.com"
+        ],
+        "rank": null,
+        "results_reviewed": 8
+      },
+      {
+        "query": "Pittsburgh neighborhood news",
+        "location": "Not displayed",
+        "first_three": [
+          "community.triblive.com",
+          "nextpittsburgh.com",
+          "www.cbsnews.com"
+        ],
+        "rank": 4,
+        "results_reviewed": 9
+      },
+      {
+        "query": "things to do in Pittsburgh this weekend",
+        "location": "Zelienople, Pennsylvania",
+        "first_three": [
+          "www.visitpittsburgh.com",
+          "downtownpittsburgh.com",
+          "nextpittsburgh.com"
+        ],
+        "rank": null,
+        "results_reviewed": 9
+      },
+      {
+        "query": "free things to do in Pittsburgh with kids",
+        "location": "Zelienople, Pennsylvania",
+        "first_three": [
+          "www.reddit.com",
+          "www.visitpittsburgh.com",
+          "www.kidsburgh.org"
+        ],
+        "rank": null,
+        "results_reviewed": 8
+      },
+      {
+        "query": "Pittsburgh neighborhood guide",
+        "location": "Zelienople, Pennsylvania",
+        "first_three": [
+          "www.visitpittsburgh.com",
+          "nextpittsburgh.com",
+          "www.reddit.com"
+        ],
+        "rank": null,
+        "results_reviewed": 8
+      }
+    ]
+  },
+  "origin_dates": "The 14 neighborhood URLs are updates with visible Dec 28 reporting. The three news articles preserve November 29, November 28 and November 28 originals. Actual revision date Dec 28."
+}
