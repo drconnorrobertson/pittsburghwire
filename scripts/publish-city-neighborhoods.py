@@ -276,6 +276,27 @@ def reference(item, by_slug, city):
 
 # Keep the map and the reporting on the same canonical page.
 VISIT_GUIDES = {
+    'brighton-heights': (
+        'Brighton Heights, Pittsburgh guide to Davis Avenue and Riverview',
+        'Follow the Davis Avenue Bridge to Riverview Park, comment on Watson’s Cabin by January 15 and find gardens, lunch sites and tree recycling at Jack Stack.',
+        'Davis Avenue Bridge walks and neighborhood programs',
+    ),
+    'california-kirkbride': (
+        'California-Kirkbride, Pittsburgh guide to pantry dates and buses',
+        'Compare grocery pickup on Brighton Road and North Craig Street, check fares from Calbride Place and find Project Destiny child care, school programs and family help.',
+        'Brighton Road groceries and California Avenue family programs',
+    ),
+    'downtown': (
+        'Downtown Pittsburgh guide to free T rides and winter walks',
+        'Compare $6 garage hours with special event prices, find art in the Grant Street lobby and plan a trip from First Avenue to the free lights at Arts Landing.',
+        'First Avenue parking, the free T and Grant Street architecture',
+    ),
+    'central-northside': (
+        'Central Northside, Pittsburgh guide to free poetry and museum passes',
+        'Find three free Sunday readings at Alphabet City in January, read poems on houses and compare the Mattress Factory’s $30 neighborhood pass with two visits.',
+        'Sunday poetry and the Mexican War Streets',
+    ),
+
     'beltzhoover': (
         'Beltzhoover, Pittsburgh guide to the school apartments and Route 44',
         'See how the old school became 39 homes. Find a Beltzhoover garden, winter produce, repair help for residents, East Warrington programs and buses Downtown.',
