@@ -1,0 +1,467 @@
+{
+  "date": "2026-12-28",
+  "status": "published_verified",
+  "production_commit": "ddbaf72b953c5c68677c3c2e5b7917e64629a309",
+  "quality_check": "4,950 pages, 226,091 local links and 51,504 structured references. 4,382 sitemap URLs and zero errors. New story added to news XML, feed and four news surfaces. Matched the two article bodies and directory cards to deployed build. Measured main visible reporting in Chrome. One new report dated December 28, one existing page updated without changing publication dates.",
+  "entries": [
+    {
+      "section": "news",
+      "slug": "assemble-six-inch-art-show-garfield-pittsburgh-2027",
+      "url": "https://www.thepittsburghwire.com/news/assemble-six-inch-art-show-garfield-pittsburgh-2027",
+      "status": "published_verified",
+      "production_commit": "ddbaf72b953c5c68677c3c2e5b7917e64629a309",
+      "content_review": "Compared the call, intake steps, public ticket price ranges, artist preview and Friday sale with costs for youth programs. No available seats or sales assumed.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/assemble-six-inch-art-show-garfield-pittsburgh-2027",
+        "verified_at": "2026-12-28T12:56:16.569562+00:00",
+        "http": 200,
+        "words": 2464,
+        "body_sha256": "f1e6d4590cd78da2819abc0a97842822b67f756436f40020ec9067f4584efdf0",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-28"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_paragraph_words_chrome": 2464,
+        "count_note": "Counted visible main paragraphs. Excluded headings, related links and surrounding layout.",
+        "horizontal_overflow_px": 0,
+        "broken_fragment_targets": 0,
+        "main_sitemap_occurrences": 1,
+        "news_sitemap_occurrences": 1,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission.",
+        "brave_at": "2026-12-28T12:56:50.682Z",
+        "date_modified": "2026-12-28"
+      },
+      "follow_up_check_from": "2027-01-04",
+      "follow_up": "Verify spring programs, Jan 15 and 21 workshop space on Jan 14 and 20, Jan 22 cutoff, Feb 4 and 5 sale rules and retire Feb 6.",
+      "follow_up_sources": [
+        "https://assemblepgh.org/6x6/",
+        "https://www.eventbrite.com/e/6x6-maker-night-tickets-2005921320668",
+        "https://www.eventbrite.com/e/queer-craft-night-6x6-making-tickets-2005920857282",
+        "https://bloomfield-garfield.org/penn-ave-strategic-plan/unblurred/",
+        "https://assemblepgh.org/about_assemble/what_is_assemble_nonprofit_organization_education/",
+        "https://assemblepgh.org/about_assemble/gallery/",
+        "https://assemblepgh.org/program-type/day-camps/",
+        "https://assemblepgh.org/program-type/assemble-afterschool/",
+        "https://assemblepgh.org/program-type/saturday-crafternoons/",
+        "https://assemblepgh.org/assemble-events/",
+        "https://assemblepgh.org/get-involved/become-a-guest-expert/"
+      ],
+      "related_links": [
+        "/news/pittsburgh-glass-center-free-community-day-january-18-2027",
+        "/news/three-rivers-arts-festival-juried-visual-art-exhibition-2027"
+      ],
+      "source_check": {
+        "date": "2026-12-28",
+        "summary": "Compared the call, intake steps, public ticket price ranges, artist preview and Friday sale with costs for youth programs. No available seats or sales assumed."
+      }
+    },
+    {
+      "section": "neighborhoods",
+      "slug": "fairywood",
+      "url": "https://www.thepittsburghwire.com/neighborhoods/fairywood/",
+      "status": "updated_verified",
+      "production_commit": "ddbaf72b953c5c68677c3c2e5b7917e64629a309",
+      "content_review": "Checked the management and authority addresses and income rules. Separated the occupied cottages from the proposed units, four transit stops, trip costs and lunch arrangements.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/neighborhoods/fairywood/",
+        "verified_at": "2026-12-28T12:56:16.575805+00:00",
+        "http": 200,
+        "words": 2456,
+        "body_sha256": "7cd2750a2b5078e8a35d41f278c55dc9953f553ef4eaf65201f7c5f8b360b3c9",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-28"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_paragraph_words_chrome": 2456,
+        "count_note": "Local guide only, excluding date, jumps, maps, navigation, shared references and footer.",
+        "horizontal_overflow_px": 0,
+        "broken_fragment_targets": 0,
+        "main_sitemap_occurrences": 1,
+        "news_sitemap_occurrences": 0,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission.",
+        "brave_at": "2026-12-28T12:57:00.475Z",
+        "date_modified": "2026-12-28"
+      },
+      "follow_up_check_from": "2027-01-04",
+      "follow_up": "Check rent list, admission and proposed villas. Recheck Jan 6 transport, Jan 11 dated outings, Jan 15 meals and Feb 15 transit.",
+      "follow_up_sources": [
+        "https://www.livecedarwood.com/apartments/pa/pittsburgh/contact-us",
+        "https://www.trekdevelopment.com/properties/cedarwood-homes",
+        "https://www.hacp.gov/Find-Housing/Housing-Options/Public-Housing-Communities/Privately-Managed-Communities/Cedarwood-Homes-Senior-Community",
+        "https://www.livecedarwood.com/",
+        "https://hacp.org/pr-cedarwoodhomes/",
+        "https://www.livecedarwood.com/apartments/pa/pittsburgh/floor-plans",
+        "https://www.livecedarwood.com/apartments/pa/pittsburgh/photo-gallery",
+        "https://www.hacp.gov/Find-Housing/Apply-for-Housing",
+        "https://www.hacp.gov/Find-Housing/Housing-Options/Public-Housing-Communities/Privately-Managed-Communities",
+        "https://www.ura.org/news/ura-board-to-vote-on-funding-for-three-affordable-housing-projects-providing-over-260-affordable-bedrooms-in-fairywood-hazelwood-and-the-hill-district",
+        "https://www.ura.org/media/W1siZiIsIjIwMjQvMTIvMTEvNjVtbnhocHNrZV9EZWNlbWJlcl8yMDI0X1VSQV9SZWd1bGFyX0JvYXJkX01lZXRpbmdfQWdlbmRhX0ZpbmFsLnBkZiJdXQ/December%202024%20URA%20Regular%20Board%20Meeting%20Agenda%20Final.pdf",
+        "https://www.pahousingsearch.com/",
+        "https://iris.phfa.org/renters/",
+        "https://www.rideprt.org/developerresources/GTFS.zip",
+        "https://www.rideprt.org/globalassets/active-schedules/27.pdf",
+        "https://rideprt.org/fares-and-payment/reduced-fare-programs/seniors/",
+        "https://myaccessride.com/is-access-for-me/",
+        "https://myaccessride.com/wp-content/uploads/2024/05/65-Plus-Application-and-Instructions-for-web-2.24.html",
+        "https://myaccessride.com/wp-content/uploads/2025/09/RiderGuide_65Plus_08182025.html",
+        "https://www.pittsburghpa.gov/Recreation-Events/CitiParks/For-Seniors/Senior-Community-Centers/Sheraden-Senior-Healthy-Active-Living-Center",
+        "https://www.pittsburghpa.gov/City-Government/City-Information/City-Directory/Senior-Community-Centers",
+        "https://www.alleghenycounty.us/Services/Seniors/SeniorLine"
+      ],
+      "related_links": [
+        "/news/pittsburgh-prt-sunday-bus-routes-weekend-schedule",
+        "/news/pittsburgh-prt-bus-line-refresh-2027"
+      ],
+      "source_check": {
+        "date": "2026-12-28",
+        "summary": "Checked the management and authority addresses and income rules. Separated the occupied cottages from the proposed units, four transit stops, trip costs and lunch arrangements."
+      },
+      "previous_version": "Existing editorial page. Persistent URL and actual reporting update date."
+    }
+  ],
+  "preflight": {
+    "repeatable_search_benchmarks": {
+      "entries": [
+        {
+          "section": "news",
+          "slug": "assemble-six-inch-art-show-garfield-pittsburgh-2027",
+          "query": "Assemble Garfield 6x6 January 2027 Pittsburgh free maker nights benefit show",
+          "canonical_url": "https://www.thepittsburghwire.com/news/assemble-six-inch-art-show-garfield-pittsburgh-2027",
+          "baseline": {
+            "checked_at": "2026-12-28",
+            "footer_location": "Zelienople, Pennsylvania",
+            "source": "Google web search directly in Chrome with personalization off after publication. Linked headings on the results page, including existing Wire pages.",
+            "wire_article_on_first_page": false,
+            "wire_web_result_position": null,
+            "leading_relevant_sites": [
+              "assemblepgh.org",
+              "www.eventbrite.com",
+              "www.planomato.com",
+              "qburgh.com",
+              "www.evntally.com",
+              "allevents.in",
+              "www.eventbrite.com",
+              "assemblepgh.org",
+              "www.instagram.com"
+            ],
+            "linked_web_headings_checked": 9
+          },
+          "next_check": "2027-01-04",
+          "capture": "Repeat the query under matching conditions. Record organizer and competitor sites separately."
+        },
+        {
+          "section": "neighborhoods",
+          "slug": "fairywood",
+          "query": "Fairywood Pittsburgh Cedarwood Homes senior cottages leasing office bus stops",
+          "canonical_url": "https://www.thepittsburghwire.com/neighborhoods/fairywood/",
+          "baseline": {
+            "checked_at": "2026-12-28",
+            "footer_location": "Zelienople, Pennsylvania",
+            "source": "Google web search directly in Chrome with personalization off after publication. Linked headings on the results page, including existing Wire pages.",
+            "wire_article_on_first_page": false,
+            "wire_web_result_position": null,
+            "leading_relevant_sites": [
+              "www.rideprt.org",
+              "www.transit.land",
+              "pittsburgh.bostonlines.com",
+              "moovitapp.com",
+              "www.transsee.ca",
+              "transitapp.com",
+              "engage.rideprt.org",
+              "www.pittsburghpa.gov",
+              "citymapper.com"
+            ],
+            "linked_web_headings_checked": 9
+          },
+          "next_check": "2027-01-04",
+          "capture": "Repeat the query under matching conditions. Record organizer and competitor sites separately."
+        }
+      ]
+    }
+  },
+  "search_submission_receipts": {
+    "date": "2026-12-28",
+    "indexnow": {
+      "http_status": 200,
+      "canonical_urls": [
+        "https://www.thepittsburghwire.com/news/assemble-six-inch-art-show-garfield-pittsburgh-2027",
+        "https://www.thepittsburghwire.com/neighborhoods/fairywood/"
+      ],
+      "receipts": [
+        {
+          "urls": [
+            "https://www.thepittsburghwire.com/news/assemble-six-inch-art-show-garfield-pittsburgh-2027",
+            "https://www.thepittsburghwire.com/neighborhoods/fairywood/"
+          ],
+          "submitted": "2026-12-28T12:56:17.099315+00:00",
+          "key_checked": true,
+          "http": 200,
+          "response": ""
+        }
+      ]
+    },
+    "brave": {
+      "directly_accepted_urls": [
+        "https://www.thepittsburghwire.com/news/assemble-six-inch-art-show-garfield-pittsburgh-2027",
+        "https://www.thepittsburghwire.com/neighborhoods/fairywood/"
+      ],
+      "confirmation": "Success. Thank you for your submission.",
+      "confirmations": [
+        {
+          "url": "https://www.thepittsburghwire.com/news/assemble-six-inch-art-show-garfield-pittsburgh-2027",
+          "confirmed_at": "2026-12-28T12:56:50.682Z",
+          "confirmation": "Success. Thank you for your submission."
+        },
+        {
+          "url": "https://www.thepittsburghwire.com/neighborhoods/fairywood/",
+          "confirmed_at": "2026-12-28T12:57:00.475Z",
+          "confirmation": "Success. Thank you for your submission."
+        }
+      ]
+    },
+    "follow_up_batches": [
+      {
+        "date": "2026-12-28",
+        "urls": [
+          "https://www.thepittsburghwire.com/",
+          "https://www.thepittsburghwire.com/neighborhoods",
+          "https://www.thepittsburghwire.com/news/",
+          "https://www.thepittsburghwire.com/news/arts-culture/",
+          "https://www.thepittsburghwire.com/news/business/"
+        ],
+        "indexnow_http_status": 200,
+        "brave_direct_confirmed": true,
+        "receipts": [
+          {
+            "url": "https://www.thepittsburghwire.com/",
+            "confirmed_at": "2026-12-28T12:57:12.302Z",
+            "confirmation": "Success. Thank you for your submission."
+          },
+          {
+            "url": "https://www.thepittsburghwire.com/neighborhoods",
+            "confirmed_at": "2026-12-28T12:57:24.406Z",
+            "confirmation": "Success. Thank you for your submission."
+          },
+          {
+            "url": "https://www.thepittsburghwire.com/news/",
+            "confirmed_at": "2026-12-28T12:57:35.303Z",
+            "confirmation": "Success. Thank you for your submission."
+          },
+          {
+            "url": "https://www.thepittsburghwire.com/news/arts-culture/",
+            "confirmed_at": "2026-12-28T12:57:46.101Z",
+            "confirmation": "Success. Thank you for your submission."
+          },
+          {
+            "url": "https://www.thepittsburghwire.com/news/business/",
+            "confirmed_at": "2026-12-28T12:57:57.507Z",
+            "confirmation": "Success. Thank you for your submission."
+          }
+        ]
+      }
+    ]
+  },
+  "direct_brave_remaining": 0,
+  "updated_navigation": {
+    "verification": [
+      {
+        "url": "https://www.thepittsburghwire.com/",
+        "status": 200,
+        "canonical": "https://www.thepittsburghwire.com/",
+        "verified": "2026-12-28T12:56:16.480657+00:00",
+        "linked": [
+          "https://www.thepittsburghwire.com/news/business/",
+          "https://www.thepittsburghwire.com/news/real-estate/",
+          "https://www.thepittsburghwire.com/news/development/",
+          "https://www.thepittsburghwire.com/news/people/",
+          "https://www.thepittsburghwire.com/news/pittsburgh-zoo-kamin-gift-orangutans-2026",
+          "https://www.thepittsburghwire.com/news/pittsburgh-per-scholas-free-tech-training-january-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-opera-partenope-capa-tickets-january-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-home-child-care-course-trying-together-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-glass-center-scholarships-january-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-foundation-fall-grants-food-access-arts-december-2026",
+          "https://www.thepittsburghwire.com/news/pittsburgh-first-time-homebuyer-down-payment-assistance",
+          "https://www.thepittsburghwire.com/news/station-square-pittsburgh-redevelopment-tif-plan-december-2026",
+          "https://www.thepittsburghwire.com/news/mellon-square-smithfield-street-restaurant-grant-pittsburgh",
+          "https://www.thepittsburghwire.com/news/westmoreland-museum-mlk-day-open-house-january-2027",
+          "https://www.thepittsburghwire.com/news/assemble-six-inch-art-show-garfield-pittsburgh-2027",
+          "https://www.thepittsburghwire.com/news/three-rivers-arts-festival-juried-visual-art-exhibition-2027",
+          "https://www.thepittsburghwire.com/news/story-club-pittsburgh-free-story-slam-city-of-asylum-january-2027",
+          "https://www.thepittsburghwire.com/news/silver-eye-sistermoon-siri-kaur-pittsburgh-january-2027",
+          "https://www.thepittsburghwire.com/news/sewickley-public-library-winter-reading-2027",
+          "https://www.thepittsburghwire.com/news/schenley-ice-rink-mascot-skate-family-prices-pittsburgh-2027",
+          "https://www.thepittsburghwire.com/news/positive-news-pittsburgh",
+          "https://www.thepittsburghwire.com/news/pittsburgh-youth-hockey-beginners-winter-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-symphony-library-concerts-2027-hill-district",
+          "https://www.thepittsburghwire.com/news/pittsburgh-stacks-library-music-2026-albums",
+          "https://www.thepittsburghwire.com/news/pittsburgh-restaurant-week-winter-2027-menus-prices-january",
+          "https://www.thepittsburghwire.com/news/pittsburgh-prt-sunday-bus-routes-weekend-schedule",
+          "https://www.thepittsburghwire.com/news/pittsburgh-promise-scholarship-2027-2028-guide",
+          "https://www.thepittsburghwire.com/news/pittsburgh-mlk-day-of-service-volunteer-january-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-library-biblio-plus-comics-plus-hoopla-january-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-hillman-academy-high-school-internship-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-good-news-neighborhoods-december-2026",
+          "https://www.thepittsburghwire.com/news/pittsburgh-glass-center-free-community-day-january-18-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-free-winter-bird-walks-january-2027",
+          "https://www.thepittsburghwire.com/news/national-aviary-duck-days-pittsburgh-january-2027",
+          "https://www.thepittsburghwire.com/news/max-piekarski-north-hills-basketball-ai",
+          "https://www.thepittsburghwire.com/news/heinz-history-center-third-thursdays-hours-rad-pass-pittsburgh-2027",
+          "https://www.thepittsburghwire.com/news/greater-pittsburgh-regional-first-robotics-2027",
+          "https://www.thepittsburghwire.com/news/gibsonia-holiday-train-show-pittsburgh-locomotion-weekend-january-2027",
+          "https://www.thepittsburghwire.com/news/frick-winterfest-pittsburgh-january-16-2027",
+          "https://www.thepittsburghwire.com/news/free-pittsburgh-teen-museum-events-wintertide-kamin-2027",
+          "https://www.thepittsburghwire.com/news/envisioning-a-just-pittsburgh-home-art-showcase-2027",
+          "https://www.thepittsburghwire.com/news/east-liberty-free-cathedral-concerts-pittsburgh-january-2027",
+          "https://www.thepittsburghwire.com/news/chatham-small-business-pitch-competition-pittsburgh-2027",
+          "https://www.thepittsburghwire.com/news/transit/",
+          "https://www.thepittsburghwire.com/news/neighborhoods/",
+          "https://www.thepittsburghwire.com/news/arts-culture/",
+          "https://www.thepittsburghwire.com/news/parks/",
+          "https://www.thepittsburghwire.com/news/resident-resources/"
+        ],
+        "links_match": true
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/neighborhoods",
+        "status": 200,
+        "canonical": "https://www.thepittsburghwire.com/neighborhoods",
+        "verified": "2026-12-28T12:56:16.441055+00:00",
+        "linked": [
+          "https://www.thepittsburghwire.com/neighborhoods/fairywood/"
+        ],
+        "links_match": true
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/news/",
+        "status": 200,
+        "canonical": "https://www.thepittsburghwire.com/news/",
+        "verified": "2026-12-28T12:56:16.453780+00:00",
+        "linked": [
+          "https://www.thepittsburghwire.com/news/assemble-six-inch-art-show-garfield-pittsburgh-2027"
+        ],
+        "links_match": true
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/news/arts-culture/",
+        "status": 200,
+        "canonical": "https://www.thepittsburghwire.com/news/arts-culture/",
+        "verified": "2026-12-28T12:56:16.475215+00:00",
+        "linked": [
+          "https://www.thepittsburghwire.com/news/assemble-six-inch-art-show-garfield-pittsburgh-2027"
+        ],
+        "links_match": true
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/news/business/",
+        "status": 200,
+        "canonical": "https://www.thepittsburghwire.com/news/business/",
+        "verified": "2026-12-28T12:56:16.525357+00:00",
+        "linked": [
+          "https://www.thepittsburghwire.com/news/assemble-six-inch-art-show-garfield-pittsburgh-2027"
+        ],
+        "links_match": true
+      }
+    ],
+    "indexnow_http": 200,
+    "brave_direct_confirmed": true,
+    "submitted": "2026-12-28T12:56:17.255069+00:00",
+    "receipt": {
+      "urls": [
+        "https://www.thepittsburghwire.com/",
+        "https://www.thepittsburghwire.com/neighborhoods",
+        "https://www.thepittsburghwire.com/news/",
+        "https://www.thepittsburghwire.com/news/arts-culture/",
+        "https://www.thepittsburghwire.com/news/business/"
+      ],
+      "submitted": "2026-12-28T12:56:17.255069+00:00",
+      "key_checked": true,
+      "http": 200,
+      "response": ""
+    },
+    "scope": "Front page, neighborhood index, news section, arts and business sections."
+  },
+  "google_property_comparison": {
+    "property": "https://www.thepittsburghwire.com/",
+    "method": "Google Search Console, Search results, Web. Chrome 28 days selected with the chart dated November 29 through December 26, then Compare last 28 days to previous period. Search Console rendered the date label incorrectly in comparison view. Prior dates calculated from immediately preceding 28 days. Exact counts read from metric labels. Page filters use URL containing the stated path. Web results can change as Google finishes processing the last dates.",
+    "checked_at": "2026-12-28",
+    "rows": [
+      {
+        "Group": "Whole site",
+        "Current": "2026-11-29 to 2026-12-26",
+        "Previous": "2026-11-01 to 2026-11-28",
+        "Current_clicks": 2749,
+        "Previous_clicks": 2742,
+        "Click_change": 7,
+        "Current_impressions": 499005,
+        "Previous_impressions": 449354,
+        "Impression_change": 49651,
+        "Current_CTR_percent": 0.6,
+        "Previous_CTR_percent": 0.6,
+        "Current_average_position": 10.1,
+        "Previous_average_position": 10.2
+      },
+      {
+        "Group": "/news/",
+        "Current": "2026-11-29 to 2026-12-26",
+        "Previous": "2026-11-01 to 2026-11-28",
+        "Current_clicks": 2227,
+        "Previous_clicks": 2164,
+        "Click_change": 63,
+        "Current_impressions": 185778,
+        "Previous_impressions": 178701,
+        "Impression_change": 7077,
+        "Current_CTR_percent": 1.2,
+        "Previous_CTR_percent": 1.2,
+        "Current_average_position": 8.7,
+        "Previous_average_position": 8.7
+      },
+      {
+        "Group": "/neighborhoods/",
+        "Current": "2026-11-29 to 2026-12-26",
+        "Previous": "2026-11-01 to 2026-11-28",
+        "Current_clicks": 37,
+        "Previous_clicks": 6,
+        "Click_change": 31,
+        "Current_impressions": 5839,
+        "Previous_impressions": 1425,
+        "Impression_change": 4414,
+        "Current_CTR_percent": 0.6,
+        "Previous_CTR_percent": 0.4,
+        "Current_average_position": 10.8,
+        "Previous_average_position": 12.9
+      },
+      {
+        "Group": "/guides/",
+        "Current": "2026-11-29 to 2026-12-26",
+        "Previous": "2026-11-01 to 2026-11-28",
+        "Current_clicks": 30,
+        "Previous_clicks": 3,
+        "Click_change": 27,
+        "Current_impressions": 6394,
+        "Previous_impressions": 1556,
+        "Impression_change": 4838,
+        "Current_CTR_percent": 0.5,
+        "Previous_CTR_percent": 0.2,
+        "Current_average_position": 11.4,
+        "Previous_average_position": 9.1
+      }
+    ],
+    "scope": "Neighborhood directory descendants, including new stories reported earlier. The periods close before the December 27 and December 28 releases. URL substring groups may overlap. Group sums need not equal property totals. The net change outside a single group cannot be attributed to a particular story from these totals.",
+    "follow_up": "Repeat on 2027-01-04 and look for exact URLs on settled dates. Verify losses by page and query. Repeat the frozen December 27 panel January 3."
+  },
+  "inspection": "URL Inspection property quota exceeded again in Chrome for the camp page December 28. Retry on reset. Confirmations only prove submission.",
+  "next_neighborhood_work": [
+    "Garfield",
+    "Greenfield",
+    "Hays",
+    "Hazelwood"
+  ]
+}
