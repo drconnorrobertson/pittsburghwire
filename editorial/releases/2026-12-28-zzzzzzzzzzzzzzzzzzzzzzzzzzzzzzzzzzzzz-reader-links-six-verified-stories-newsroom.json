@@ -1,0 +1,628 @@
+{
+  "date": "2026-12-28",
+  "status": "published_verified",
+  "production_commit": "e9c4b12e729c0ab8095765ab93408e6dec2406a5",
+  "quality_check": "Production body, sitemap, canonical and mobile Chrome paragraph checks. Each article exceeded 2000 words after excluding the first three paragraphs.",
+  "entries": [
+    {
+      "section": "news",
+      "slug": "pittsburgh-winter-break-camps-december-2026",
+      "url": "https://www.thepittsburghwire.com/news/pittsburgh-winter-break-camps-december-2026",
+      "status": "updated_verified",
+      "production_commit": "e9c4b12e729c0ab8095765ab93408e6dec2406a5",
+      "content_review": "Compared Green Tree all ages, Penn Hills ages 5, 6, and grades 6–12 with the WinterTide and library pass plans. Added family Dec 31 timing, age split and direct walk-in alternative. Tested menu and guide link on phone.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/pittsburgh-winter-break-camps-december-2026",
+        "verified_at": "2026-12-28T23:10:58.134386+00:00",
+        "http": 200,
+        "words": 2711,
+        "body_sha256": "76a70e67929558aab49f41f29340c35af3ba1346de5aea8aaa137c91e24281ce",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-28"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_after_three_lead_paragraphs": 2528,
+        "rendered_html_paragraph_count_with_jumps": 2734,
+        "visible_paragraph_words_chrome": 2711,
+        "count_note": "Counted visible main paragraphs. Excluded headings, related links and surrounding layout.",
+        "horizontal_overflow_px": 0,
+        "broken_fragment_targets": 0,
+        "main_sitemap_occurrences": 1,
+        "news_sitemap_occurrences": 0,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission.",
+        "brave_at": "2026-12-28T23:11:01.478Z",
+        "date_modified": "2026-12-28",
+        "mobile_in_article_targets": [
+          {
+            "from": "https://www.thepittsburghwire.com/news/pittsburgh-winter-break-camps-december-2026",
+            "anchor": "Noon Year’s Eve reporting",
+            "target": "https://www.thepittsburghwire.com/news/noon-years-eve-pittsburgh-kids-free-parties-december-31-2026",
+            "headline": "Pittsburgh Noon Year’s Eve 2026: Green Tree skips signup, Penn Hills splits by age",
+            "checked_at": "2026-12-28T23:10:37.469Z"
+          }
+        ]
+      },
+      "follow_up_check_from": "2026-12-29",
+      "follow_up": "Recheck winter camp supply, ages, cancellations and library invitation on Dec 29–31. After Dec 31 remove the dated invite, update the headline for the archive, preserve the original reporting and verify future winter calendar before another camp offer.",
+      "follow_up_sources": [
+        "https://www.pittsburghpa.gov/Recreation-Events/CitiParks/Recreation-Centers/Magee-Recreation-Center",
+        "https://www.pittsburghpa.gov/News-articles/Homepage/Mayor-Corey-O%E2%80%99Connor-Announces-CitiParks-Winter-Camps-to-Support-Pittsburgh-Families-During-Holiday-Break",
+        "https://assemblepgh.jumbula.com/day-camps",
+        "https://assemblepgh.jumbula.com/2026IHFall/CozyWinterWonderlandDayCamp5th8th",
+        "https://assemblepgh.jumbula.com/2026IHFall/CozyWinterWonderlandDayCamp1st2nd",
+        "https://assemblepgh.jumbula.com/2026IHFall/CozyWinterWonderlandDayCamp3rd4th",
+        "https://pittsburghkids.org/day-camps/",
+        "https://www.aviary.org/national-aviary-events/seasonal-events-at-the-national-aviary/",
+        "https://shop.aviary.org/#/Education/Programs?Event=OneDayCampWinter&Date=2026-12-29&Time=09:00%20AM",
+        "https://shop.aviary.org/#/Education/Programs?Event=OneDayCampWinter&Date=2026-12-30&Time=09:00%20AM",
+        "https://www.care.com/marketing/thecitizensciencelab/activities/8076963-winter-break-camp-hill-district",
+        "https://www.care.com/marketing/thecitizensciencelab/activities/8076964-winter-break-camp-hill-district",
+        "https://www.care.com/marketing/thecitizensciencelab/activities/8076962-winter-break-camp-hill-district",
+        "https://carnegiemnh.org/event/wintertide-2026/2026-12-28/"
+      ],
+      "related_links": [
+        "/news/pittsburgh-public-schools-winter-break-2026-2027",
+        "/neighborhoods/greenfield/",
+        "/news/pittsburgh-clo-academy-summer-camps-2027",
+        "/news/free-pittsburgh-teen-museum-events-wintertide-kamin-2027",
+        "/news/pittsburgh-rad-pass-library-card-tickets-guide",
+        "/news/noon-years-eve-pittsburgh-kids-free-parties-december-31-2026"
+      ],
+      "source_check": {
+        "date": "2026-12-28",
+        "summary": "Compared Green Tree all ages, Penn Hills ages 5, 6, and grades 6–12 with the WinterTide and library pass plans. Added family Dec 31 timing, age split and direct walk-in alternative. Tested menu and guide link on phone."
+      },
+      "original_publication_date": "2026-11-29",
+      "follow_up_completed_on": "2026-12-28",
+      "previous_version": "Existing editorial page. Persistent URL and actual reporting update date.",
+      "search_console": {
+        "status": "Pending direct inspection",
+        "next_check": "2026-12-31"
+      }
+    },
+    {
+      "section": "news",
+      "slug": "north-park-south-park-ice-skating-holiday-hours-prices-2026-2027",
+      "url": "https://www.thepittsburghwire.com/news/north-park-south-park-ice-skating-holiday-hours-prices-2026-2027",
+      "status": "updated_verified",
+      "production_commit": "e9c4b12e729c0ab8095765ab93408e6dec2406a5",
+      "content_review": "Compared Green Tree 11 to noon and Penn Hills start with 2 p.m. South Park family plan. Added two-hour lunch/travel window and county skating choices. Actual Dec 31 copy only.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/north-park-south-park-ice-skating-holiday-hours-prices-2026-2027",
+        "verified_at": "2026-12-28T23:10:58.142697+00:00",
+        "http": 200,
+        "words": 2645,
+        "body_sha256": "423e806eebe6278644327e7317680568eecaf27f90cb945e147ae248c30ef18a",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-28"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_after_three_lead_paragraphs": 2445,
+        "rendered_html_paragraph_count_with_jumps": 2661,
+        "visible_paragraph_words_chrome": 2645,
+        "count_note": "Counted visible main paragraphs. Excluded headings, related links and surrounding layout.",
+        "horizontal_overflow_px": 0,
+        "broken_fragment_targets": 0,
+        "main_sitemap_occurrences": 1,
+        "news_sitemap_occurrences": 0,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission.",
+        "brave_at": "2026-12-28T23:11:02.987Z",
+        "date_modified": "2026-12-28",
+        "mobile_in_article_targets": [
+          {
+            "from": "https://www.thepittsburghwire.com/news/north-park-south-park-ice-skating-holiday-hours-prices-2026-2027",
+            "anchor": "free daytime countdowns on Dec. 31",
+            "target": "https://www.thepittsburghwire.com/news/noon-years-eve-pittsburgh-kids-free-parties-december-31-2026",
+            "headline": "Pittsburgh Noon Year’s Eve 2026: Green Tree skips signup, Penn Hills splits by age",
+            "checked_at": "2026-12-28T23:10:37.956Z"
+          }
+        ]
+      },
+      "follow_up_check_from": "2026-12-30",
+      "follow_up": "Recheck county public sessions, lunch window and library countdowns on Dec 30 and 31. Retire countdown after Dec 31 and holiday rink dates Jan 1 and Jan 3 as each passes.",
+      "follow_up_sources": [
+        "https://www.alleghenycounty.us/Parks-and-Events/Activities/Ice-Skating-and-Hockey/North-Park-Skating-Calendar",
+        "https://www.alleghenycounty.us/Parks-and-Events/Activities/Ice-Skating-and-Hockey/South-Park-Skating-Calendar",
+        "https://anc.apm.activecommunities.com/alleghenyparks/activity/search?activity_keyword=public+skate&activity_select_param=2&center_ids=2&onlineSiteId=0&viewMode=list",
+        "https://anc.apm.activecommunities.com/alleghenyparks/activity/search?activity_keyword=public+skate&activity_select_param=2&center_ids=3&onlineSiteId=0&viewMode=list",
+        "https://www.alleghenycounty.us/Parks-and-Events/Activities/Ice-Skating-and-Hockey",
+        "https://apm.activecommunities.com/alleghenyparks/Activity_Search/north-park---12-28-2026-public-skate-3-00pm-6-00pm/23396?locale=en-US",
+        "https://apm.activecommunities.com/alleghenyparks/Activity_Search/south-park---12-29-2026-public-skate-11-30am-2-30pm/23404?locale=en-US",
+        "https://apm.activecommunities.com/alleghenyparks/Activity_Search/south-park---1-2-2027-public-skate-11-30am-2-30pm/23463?locale=en-US",
+        "https://www.alleghenycounty.us/News-Articles/Allegheny-County-Press-Releases/December-2026/12-1-26-Ice-Rinks"
+      ],
+      "related_links": [
+        "/news/north-south-park-holiday-skating-december-2026",
+        "/news/pittsburgh-public-schools-winter-break-2026-2027",
+        "/news/noon-years-eve-pittsburgh-kids-free-parties-december-31-2026",
+        "/news/pittsburgh-youth-hockey-beginners-winter-2027",
+        "/news/schenley-ice-rink-mascot-skate-family-prices-pittsburgh-2027",
+        "/news/highmark-first-night-pittsburgh-new-years-eve-2027",
+        "/news/first-day-hikes-near-pittsburgh-january-1-2027"
+      ],
+      "source_check": {
+        "date": "2026-12-28",
+        "summary": "Compared Green Tree 11 to noon and Penn Hills start with 2 p.m. South Park family plan. Added two-hour lunch/travel window and county skating choices. Actual Dec 31 copy only."
+      },
+      "original_publication_date": "2026-12-28",
+      "follow_up_completed_on": "2026-12-28",
+      "previous_version": "Existing editorial page. Persistent URL and actual reporting update date.",
+      "search_console": {
+        "status": "Pending direct inspection",
+        "next_check": "2026-12-31"
+      }
+    },
+    {
+      "section": "news",
+      "slug": "independent-bookstores-pittsburgh-area-five-stops",
+      "url": "https://www.thepittsburghwire.com/news/independent-bookstores-pittsburgh-area-five-stops",
+      "status": "updated_verified",
+      "production_commit": "e9c4b12e729c0ab8095765ab93408e6dec2406a5",
+      "content_review": "Checked organizer PDF, Writers’ Row and workshop stipends. Added a Pittsburgh bookseller section covering first online application, keeping physical copies for stores, Jan 4, 250 cap and Jan 31 workshop options, and in-page menu.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/independent-bookstores-pittsburgh-area-five-stops",
+        "verified_at": "2026-12-28T23:10:58.150080+00:00",
+        "http": 200,
+        "words": 2711,
+        "body_sha256": "975e72f622bfd9afbecc705a92ad1fd84e799866987bd7383f537b6d599b8a64",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-28"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_after_three_lead_paragraphs": 2550,
+        "rendered_html_paragraph_count_with_jumps": 2711,
+        "visible_paragraph_words_chrome": 2734,
+        "count_note": "Counted visible main paragraphs. Excluded headings, related links and surrounding layout.",
+        "horizontal_overflow_px": 0,
+        "broken_fragment_targets": 0,
+        "main_sitemap_occurrences": 1,
+        "news_sitemap_occurrences": 0,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission.",
+        "brave_at": "2026-12-28T23:11:04.485Z",
+        "date_modified": "2026-12-28",
+        "mobile_in_article_targets": [
+          {
+            "from": "https://www.thepittsburghwire.com/news/independent-bookstores-pittsburgh-area-five-stops",
+            "anchor": "festival and local bookstore application guide",
+            "target": "https://www.thepittsburghwire.com/news/pittsburgh-bookstore-local-author-submissions",
+            "headline": "Pgh Book Fest sets Jan. 4 cutoff for Pittsburgh writers, with a limit of 250 applications",
+            "checked_at": "2026-12-28T23:10:38.563Z"
+          }
+        ]
+      },
+      "follow_up_check_from": "2026-12-29",
+      "follow_up": "Open festival program listings Dec 29, Jan 2 and Jan 4 before retaining the Jan 4 application invite. Retire when closed. Verify the Jan 13 and Jan 18 store dates, Jan 31 poetry event and workshop fee.",
+      "follow_up_sources": [
+        "https://mainstreetragbookstore.com/product/where-the-rivers-meet-a-main-street-rag-anthology/",
+        "https://mainstreetrag.com/where-the-rivers-meet-anthology/",
+        "https://cityofasylum.org/program/pgh-writes-where-the-rivers-meet-pittsburgh-poems-book-launch-with-20-poets/",
+        "https://cityofasylumbooks.org/contact-us",
+        "https://cityofasylumbooks.org/about-us",
+        "https://cityofasylum.org/program/world-literature-elif-shafaks-in-one-brief-moment-all-eternity-with-anderson-tepper/",
+        "https://whitewhalebookstore.com/events/",
+        "https://whitewhalebookstore.com/",
+        "https://penguinbookshop.com/event/2027-01-11/court-forgotten-melody-midnight-pick",
+        "https://penguinbookshop.com/events/2027/01",
+        "https://penguinbookshop.com/current-store-info",
+        "https://www.riverstonebookstore.com/events/riverstone-around-the-globe-mc-ft-centroeuropa",
+        "https://www.riverstonebookstore.com/",
+        "https://www.riverstonebookstore.com/events/squirrel-hill-book-club-ft-the-world-according-to-garp",
+        "https://www.riverstonebookstore.com/events/riverstone-romantics-book-club-ft-bedside-manner",
+        "https://beyondbedtimebooks.com/",
+        "https://cityofasylum.org/program/pgh-writes-youth-poet-laureate-of-allegheny-county-2026-2027-commencement-reading/",
+        "https://cityofasylum.org/programs/month/2027-01/",
+        "https://pghbookfest.org/wp-content/uploads/2026/11/Pgh-Book-Fest-2027-Writers-Row-One-Pager.pdf"
+      ],
+      "related_links": [
+        "/directory/white-whale-bookstore/",
+        "/neighborhoods/bloomfield/",
+        "/directory/penguin-bookshop/",
+        "/municipalities/sewickley-borough/",
+        "/directory/riverstone-books-mccandless/",
+        "/directory/riverstone-books-squirrel-hill/",
+        "/municipalities/dormont-borough/",
+        "/news/pittsburgh-bookstore-local-author-submissions"
+      ],
+      "source_check": {
+        "date": "2026-12-28",
+        "summary": "Checked organizer PDF, Writers’ Row and workshop stipends. Added a Pittsburgh bookseller section covering first online application, keeping physical copies for stores, Jan 4, 250 cap and Jan 31 workshop options, and in-page menu."
+      },
+      "original_publication_date": "2026-10-09",
+      "follow_up_completed_on": "2026-12-28",
+      "previous_version": "Existing editorial page. Persistent URL and actual reporting update date.",
+      "search_console": {
+        "status": "Pending direct inspection",
+        "next_check": "2026-12-31"
+      }
+    },
+    {
+      "section": "news",
+      "slug": "national-aviary-internship-open-house-pittsburgh-january-2027",
+      "url": "https://www.thepittsburghwire.com/news/national-aviary-internship-open-house-pittsburgh-january-2027",
+      "status": "updated_verified",
+      "production_commit": "e9c4b12e729c0ab8095765ab93408e6dec2406a5",
+      "content_review": "Checked teen form and zoo attendance for summer 2027 against entry-level Aviary positions with age 18 minimum. Added teen volunteer calendar, April 3 and first-week distinction. Tested volunteer link and career topic jumps.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/national-aviary-internship-open-house-pittsburgh-january-2027",
+        "verified_at": "2026-12-28T23:10:58.156551+00:00",
+        "http": 200,
+        "words": 2937,
+        "body_sha256": "9be3697482358c63800e22fd83c9968a90d8027ef9d82cad38e601980f23a3b3",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-28"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_after_three_lead_paragraphs": 2761,
+        "rendered_html_paragraph_count_with_jumps": 2959,
+        "visible_paragraph_words_chrome": 2937,
+        "count_note": "Counted visible main paragraphs. Excluded headings, related links and surrounding layout.",
+        "horizontal_overflow_px": 0,
+        "broken_fragment_targets": 0,
+        "main_sitemap_occurrences": 1,
+        "news_sitemap_occurrences": 0,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission.",
+        "brave_at": "2026-12-28T23:11:05.967Z",
+        "date_modified": "2026-12-28",
+        "mobile_in_article_targets": [
+          {
+            "from": "https://www.thepittsburghwire.com/news/national-aviary-internship-open-house-pittsburgh-january-2027",
+            "anchor": "Pittsburgh Zoo’s teen volunteer calendar",
+            "target": "https://www.thepittsburghwire.com/news/pittsburgh-zoo-teen-docent-volunteer-application-january-2027",
+            "headline": "Pittsburgh Zoo seeks teen and adult volunteers for 2027. Apply by Jan. 15",
+            "checked_at": "2026-12-28T23:10:39.103Z"
+          }
+        ]
+      },
+      "follow_up_check_from": "2027-01-03",
+      "follow_up": "Confirm Jan 7 open house, zoo availability, age and interview requirement Jan 3 and 7. Update after Jan 7 and Jan 15 and preserve Aviary intern requirements.",
+      "follow_up_sources": [
+        "https://shop.aviary.org/#/Education/Programs?Event=InternOpenHouse&Date=2027-01-07&Time=05:30%20PM",
+        "https://www.aviary.org/about-us/join-our-team/internships/",
+        "https://studentaid.gov/articles/8-things-federal-work-study/",
+        "https://www.careerdevelopment.chatham.edu/internship-information",
+        "https://www.cmu.edu/career/students-and-alumni/funding-opportunities/summer-internship-experience-fund/index.html",
+        "https://www.aviary.org/visit/directions-parking/",
+        "https://www.novaplace.com/explore/park",
+        "https://www.aviary.org/visit/accessibility/",
+        "https://www.aviary.org/contact-us/",
+        "https://www.rideprt.org/Services/plan-your-trip/",
+        "https://www.rideprt.org/fares-and-payment",
+        "https://www.cmu.edu/transportation/transport/prt.html",
+        "https://www.rideprt.org/fares-and-payment/readyfare-card/"
+      ],
+      "related_links": [
+        "/news/national-aviary-duck-days-pittsburgh-january-2027",
+        "/news/pittsburgh-free-winter-bird-walks-january-2027",
+        "/news/pittsburgh-zoo-teen-docent-volunteer-application-january-2027"
+      ],
+      "source_check": {
+        "date": "2026-12-28",
+        "summary": "Checked teen form and zoo attendance for summer 2027 against entry-level Aviary positions with age 18 minimum. Added teen volunteer calendar, April 3 and first-week distinction. Tested volunteer link and career topic jumps."
+      },
+      "original_publication_date": "2026-12-28",
+      "follow_up_completed_on": "2026-12-28",
+      "previous_version": "Existing editorial page. Persistent URL and actual reporting update date.",
+      "search_console": {
+        "status": "Pending direct inspection",
+        "next_check": "2026-12-31"
+      }
+    },
+    {
+      "section": "news",
+      "slug": "pittsburgh-marathon-free-kickoff-training-run-walk-january-9-2027",
+      "url": "https://www.thepittsburghwire.com/news/pittsburgh-marathon-free-kickoff-training-run-walk-january-9-2027",
+      "status": "updated_verified",
+      "production_commit": "e9c4b12e729c0ab8095765ab93408e6dec2406a5",
+      "content_review": "Checked the public Cranberry target, timetable, $29 opening access and local January gym costs for a second workout in bad weather. Tested both gym comparison and membership term links.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/pittsburgh-marathon-free-kickoff-training-run-walk-january-9-2027",
+        "verified_at": "2026-12-28T23:10:58.162613+00:00",
+        "http": 200,
+        "words": 3548,
+        "body_sha256": "86777425e4e1de4a3d91a3225653c1e71da47afb5ac59d961861ca81b76ccc55",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-28"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_after_three_lead_paragraphs": 3360,
+        "rendered_html_paragraph_count_with_jumps": 3574,
+        "visible_paragraph_words_chrome": 3548,
+        "count_note": "Counted visible main paragraphs. Excluded headings, related links and surrounding layout.",
+        "horizontal_overflow_px": 0,
+        "broken_fragment_targets": 0,
+        "main_sitemap_occurrences": 1,
+        "news_sitemap_occurrences": 0,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission.",
+        "brave_at": "2026-12-28T23:11:07.453Z",
+        "date_modified": "2026-12-28",
+        "mobile_in_article_targets": [
+          {
+            "from": "https://www.thepittsburghwire.com/news/pittsburgh-marathon-free-kickoff-training-run-walk-january-9-2027",
+            "anchor": "January gym comparison",
+            "target": "https://www.thepittsburghwire.com/news/best-gyms-pittsburgh-editorial-picks",
+            "headline": "Three Pittsburgh gyms for January and what ASCEND’s $20.27 offer costs",
+            "checked_at": "2026-12-28T23:10:39.606Z"
+          },
+          {
+            "from": "https://www.thepittsburghwire.com/news/pittsburgh-marathon-free-kickoff-training-run-walk-january-9-2027",
+            "anchor": "Cranberry opening and membership schedule",
+            "target": "https://www.thepittsburghwire.com/news/mecka-fitness-cranberry-planned-opening-membership-terms",
+            "headline": "Mecka Fitness targets January for Cranberry. Here’s what the $29 buys",
+            "checked_at": "2026-12-28T23:10:40.043Z"
+          }
+        ]
+      },
+      "follow_up_check_from": "2027-01-03",
+      "follow_up": "Jan 3 and 8 verify kickoff, outdoor group calendars, indoor costs and specific first Cranberry session. Check Dec 31 fitness promotions have retired and update kickoff details after Jan 9.",
+      "follow_up_sources": [
+        "https://www.thepittsburghmarathon.com/pages/kickoff-training-run",
+        "https://raceroster.com/events/2027/167179/dicks-sporting-goods-pittsburgh-marathon-weekend-kickoff-training-run",
+        "https://www.stripdistrictterminal.com/visit",
+        "https://www.thepittsburghmarathon.com/news/make-2027-your-year-to-move-p3r-helps-first-time-runners-get-started",
+        "https://routes.rungoapp.com/route/XXviwBW8HT",
+        "https://routes.rungoapp.com/route/KeA5wUv0CE",
+        "https://www.rideprt.org/developerresources/",
+        "https://www.rideprt.org/Services/plan-your-trip/",
+        "https://rideprt.org/fares-and-payment",
+        "https://rideprt.org/service-alerts-and-updates/detours/",
+        "https://alcoparking.com/lot-garage/1600-smallman-garage/",
+        "https://alcoparking.com/lot-garage/strip-district-terminal-lot/",
+        "https://www.cityofbridgesrunclub.com/group-runs",
+        "https://www.cityofbridgesrunclub.com/cbrc-faqs",
+        "https://www.thepittsburghmarathon.com/pages/rcr",
+        "https://www.thepittsburghmarathon.com/races/5k",
+        "https://www.thepittsburghmarathon.com/pages/Half-Marathon-Walking-Division",
+        "https://www.thepittsburghmarathon.com/races/marathon-relay",
+        "https://www.thepittsburghmarathon.com/pages/first-year-movers"
+      ],
+      "related_links": [
+        "/news/pittsburgh-running-shoe-fitting-two-store-options",
+        "/news/best-gyms-pittsburgh-editorial-picks",
+        "/news/mecka-fitness-cranberry-planned-opening-membership-terms",
+        "/neighborhoods/strip-district/"
+      ],
+      "source_check": {
+        "date": "2026-12-28",
+        "summary": "Checked the public Cranberry target, timetable, $29 opening access and local January gym costs for a second workout in bad weather. Tested both gym comparison and membership term links."
+      },
+      "original_publication_date": "2026-12-28",
+      "follow_up_completed_on": "2026-12-28",
+      "previous_version": "Existing editorial page. Persistent URL and actual reporting update date.",
+      "search_console": {
+        "status": "Pending direct inspection",
+        "next_check": "2026-12-31"
+      }
+    },
+    {
+      "section": "news",
+      "slug": "pittsburgh-indoor-climbing-two-first-visit-options",
+      "url": "https://www.thepittsburghwire.com/news/pittsburgh-indoor-climbing-two-first-visit-options",
+      "status": "updated_verified",
+      "production_commit": "e9c4b12e729c0ab8095765ab93408e6dec2406a5",
+      "content_review": "Used ASCEND offer, $148 pass and required $87 plus $20.27 months. Linked Point Breeze after the two-day price examples. Verified jump destinations and reader click.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/pittsburgh-indoor-climbing-two-first-visit-options",
+        "verified_at": "2026-12-28T23:10:58.168149+00:00",
+        "http": 200,
+        "words": 3227,
+        "body_sha256": "d49791eaf6b76d2809b93f4143e96b71aa97a6bd3b6927ac0902e892875808ff",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-28"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_after_three_lead_paragraphs": 3057,
+        "rendered_html_paragraph_count_with_jumps": 3255,
+        "visible_paragraph_words_chrome": 3227,
+        "count_note": "Counted visible main paragraphs. Excluded headings, related links and surrounding layout.",
+        "horizontal_overflow_px": 0,
+        "broken_fragment_targets": 0,
+        "main_sitemap_occurrences": 1,
+        "news_sitemap_occurrences": 0,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission.",
+        "brave_at": "2026-12-28T23:11:08.956Z",
+        "date_modified": "2026-12-28",
+        "mobile_in_article_targets": [
+          {
+            "from": "https://www.thepittsburghwire.com/news/pittsburgh-indoor-climbing-two-first-visit-options",
+            "anchor": "Point Breeze winter pass and rental calculations",
+            "target": "https://www.thepittsburghwire.com/news/best-gyms-pittsburgh-editorial-picks",
+            "headline": "Three Pittsburgh gyms for January and what ASCEND’s $20.27 offer costs",
+            "checked_at": "2026-12-28T23:10:40.512Z"
+          }
+        ]
+      },
+      "follow_up_check_from": "2026-12-31",
+      "follow_up": "Verify the ASCEND offer, gear and regular prices, then retire the ten-visit holiday invitation Jan 1. Check regular Feb 1 dues and renewal requirement with the operator before update.",
+      "follow_up_sources": [
+        "https://www.ascendclimbing.com/locations/point-breeze-pittsburgh",
+        "https://ironcityboulders.com/visit/",
+        "https://www.ascendclimbing.com/your-visit/faqs",
+        "https://ironcityboulders.com/programs/classes/",
+        "https://app.rockgympro.com/b/widget/?a=offering&iframeid=&mode=p&offering_guid=e2ffc74fb75a4308bab3833d1b3e2af7",
+        "https://www.ascendclimbing.com/your-visit/admission",
+        "https://ironcityboulders.com/visit/kids-climb-for-cheap-at-icb/",
+        "https://www.ascendclimbing.com/your-visit/first-visit",
+        "https://ironcityboulders.com/visit/about/gym-policies/",
+        "https://ironcityboulders.com/programs/kids/discover-climbing-club/",
+        "https://ironcityboulders.com/",
+        "https://www.rideprt.org/business-center/developer-resources/",
+        "https://www.rideprt.org/Services/plan-your-trip/"
+      ],
+      "related_links": [
+        "/news/pittsburgh-public-schools-winter-break-2026-2027",
+        "/news/best-gyms-pittsburgh-editorial-picks",
+        "/neighborhoods/point-breeze-north/",
+        "/neighborhoods/upper-lawrenceville/",
+        "/news/north-park-south-park-ice-skating-holiday-hours-prices-2026-2027"
+      ],
+      "source_check": {
+        "date": "2026-12-28",
+        "summary": "Used ASCEND offer, $148 pass and required $87 plus $20.27 months. Linked Point Breeze after the two-day price examples. Verified jump destinations and reader click."
+      },
+      "original_publication_date": "2026-10-13",
+      "follow_up_completed_on": "2026-12-28",
+      "previous_version": "Existing editorial page. Persistent URL and actual reporting update date.",
+      "search_console": {
+        "status": "Pending direct inspection",
+        "next_check": "2026-12-31"
+      }
+    }
+  ],
+  "search_submission_receipts": {
+    "date": "2026-12-28",
+    "indexnow": {
+      "http_status": 200,
+      "canonical_urls": [
+        "https://www.thepittsburghwire.com/news/pittsburgh-winter-break-camps-december-2026",
+        "https://www.thepittsburghwire.com/news/north-park-south-park-ice-skating-holiday-hours-prices-2026-2027",
+        "https://www.thepittsburghwire.com/news/independent-bookstores-pittsburgh-area-five-stops",
+        "https://www.thepittsburghwire.com/news/national-aviary-internship-open-house-pittsburgh-january-2027",
+        "https://www.thepittsburghwire.com/news/pittsburgh-marathon-free-kickoff-training-run-walk-january-9-2027",
+        "https://www.thepittsburghwire.com/news/pittsburgh-indoor-climbing-two-first-visit-options"
+      ],
+      "receipts": [
+        {
+          "urls": [
+            "https://www.thepittsburghwire.com/news/pittsburgh-winter-break-camps-december-2026",
+            "https://www.thepittsburghwire.com/news/north-park-south-park-ice-skating-holiday-hours-prices-2026-2027",
+            "https://www.thepittsburghwire.com/news/independent-bookstores-pittsburgh-area-five-stops",
+            "https://www.thepittsburghwire.com/news/national-aviary-internship-open-house-pittsburgh-january-2027",
+            "https://www.thepittsburghwire.com/news/pittsburgh-marathon-free-kickoff-training-run-walk-january-9-2027",
+            "https://www.thepittsburghwire.com/news/pittsburgh-indoor-climbing-two-first-visit-options"
+          ],
+          "submitted": "2026-12-28T23:10:58.732538+00:00",
+          "key_checked": true,
+          "http": 200,
+          "response": ""
+        }
+      ]
+    },
+    "brave": {
+      "directly_accepted_urls": [
+        "https://www.thepittsburghwire.com/news/pittsburgh-winter-break-camps-december-2026",
+        "https://www.thepittsburghwire.com/news/north-park-south-park-ice-skating-holiday-hours-prices-2026-2027",
+        "https://www.thepittsburghwire.com/news/independent-bookstores-pittsburgh-area-five-stops",
+        "https://www.thepittsburghwire.com/news/national-aviary-internship-open-house-pittsburgh-january-2027",
+        "https://www.thepittsburghwire.com/news/pittsburgh-marathon-free-kickoff-training-run-walk-january-9-2027",
+        "https://www.thepittsburghwire.com/news/pittsburgh-indoor-climbing-two-first-visit-options"
+      ],
+      "confirmation": "Success. Thank you for your submission.",
+      "confirmations": [
+        {
+          "url": "https://www.thepittsburghwire.com/news/pittsburgh-winter-break-camps-december-2026",
+          "confirmed_at": "2026-12-28T23:11:01.478Z",
+          "confirmation": "Success. Thank you for your submission."
+        },
+        {
+          "url": "https://www.thepittsburghwire.com/news/north-park-south-park-ice-skating-holiday-hours-prices-2026-2027",
+          "confirmed_at": "2026-12-28T23:11:02.987Z",
+          "confirmation": "Success. Thank you for your submission."
+        },
+        {
+          "url": "https://www.thepittsburghwire.com/news/independent-bookstores-pittsburgh-area-five-stops",
+          "confirmed_at": "2026-12-28T23:11:04.485Z",
+          "confirmation": "Success. Thank you for your submission."
+        },
+        {
+          "url": "https://www.thepittsburghwire.com/news/national-aviary-internship-open-house-pittsburgh-january-2027",
+          "confirmed_at": "2026-12-28T23:11:05.967Z",
+          "confirmation": "Success. Thank you for your submission."
+        },
+        {
+          "url": "https://www.thepittsburghwire.com/news/pittsburgh-marathon-free-kickoff-training-run-walk-january-9-2027",
+          "confirmed_at": "2026-12-28T23:11:07.453Z",
+          "confirmation": "Success. Thank you for your submission."
+        },
+        {
+          "url": "https://www.thepittsburghwire.com/news/pittsburgh-indoor-climbing-two-first-visit-options",
+          "confirmed_at": "2026-12-28T23:11:08.956Z",
+          "confirmation": "Success. Thank you for your submission."
+        }
+      ]
+    }
+  },
+  "direct_brave_remaining": 0,
+  "preflight": {
+    "repeatable_search_benchmarks": {
+      "measurement": "Chrome Google Web. Record exact story and first Wire host separately. Compare the three highest linked web results by publisher, location and date. Benchmark only when linked results are readable.",
+      "entries": [
+        {
+          "slug": "pittsburgh-winter-break-camps-december-2026",
+          "section": "news",
+          "query": "Pittsburgh free camps winter break December 31 family options",
+          "canonical_url": "https://www.thepittsburghwire.com/news/pittsburgh-winter-break-camps-december-2026",
+          "next_check": "2027-01-04",
+          "capture": "Collect the first public Google Web heading list in Chrome. Retain the Pittsburgh location and local program or event date. No result position claimed at publication."
+        },
+        {
+          "slug": "north-park-south-park-ice-skating-holiday-hours-prices-2026-2027",
+          "section": "news",
+          "query": "North Park and South Park skating admission December 31 2026",
+          "canonical_url": "https://www.thepittsburghwire.com/news/north-park-south-park-ice-skating-holiday-hours-prices-2026-2027",
+          "next_check": "2027-01-04",
+          "capture": "Collect the first public Google Web heading list in Chrome. Retain the Pittsburgh location and local program or event date. No result position claimed at publication."
+        },
+        {
+          "slug": "independent-bookstores-pittsburgh-area-five-stops",
+          "section": "news",
+          "query": "Pittsburgh independent bookstores local author book events January",
+          "canonical_url": "https://www.thepittsburghwire.com/news/independent-bookstores-pittsburgh-area-five-stops",
+          "next_check": "2027-01-04",
+          "capture": "Collect the first public Google Web heading list in Chrome. Retain the Pittsburgh location and local program or event date. No result position claimed at publication."
+        },
+        {
+          "slug": "national-aviary-internship-open-house-pittsburgh-january-2027",
+          "section": "news",
+          "query": "Pittsburgh aviary internship January open house students age 17",
+          "canonical_url": "https://www.thepittsburghwire.com/news/national-aviary-internship-open-house-pittsburgh-january-2027",
+          "next_check": "2027-01-04",
+          "capture": "Collect the first public Google Web heading list in Chrome. Retain the Pittsburgh location and local program or event date. No result position claimed at publication."
+        },
+        {
+          "slug": "pittsburgh-marathon-free-kickoff-training-run-walk-january-9-2027",
+          "section": "news",
+          "query": "Pittsburgh marathon January training run 2027 January 9",
+          "canonical_url": "https://www.thepittsburghwire.com/news/pittsburgh-marathon-free-kickoff-training-run-walk-january-9-2027",
+          "next_check": "2027-01-04",
+          "capture": "Collect the first public Google Web heading list in Chrome. Retain the Pittsburgh location and local program or event date. No result position claimed at publication."
+        },
+        {
+          "slug": "pittsburgh-indoor-climbing-two-first-visit-options",
+          "section": "news",
+          "query": "indoor climbing Pittsburgh first visit ASCEND price shoes",
+          "canonical_url": "https://www.thepittsburghwire.com/news/pittsburgh-indoor-climbing-two-first-visit-options",
+          "next_check": "2027-01-04",
+          "capture": "Collect the first public Google Web heading list in Chrome. Retain the Pittsburgh location and local program or event date. No result position claimed at publication."
+        }
+      ]
+    }
+  },
+  "newsroom_evidence": {
+    "clock": "Pittsburgh December 28. Reused existing booking evidence and direct festival documents. Six existing stories gained seven article links. Older layouts gained 31 jump destinations, all tested. No listing page changed in this release.",
+    "search": "Body-only audit of news pages found no incoming contextual links from other stories to the noon or Pittsburgh writer pages. Excluded related cards and directories. Measured connected reader routes only. Google performance requires a later observation."
+  }
+}
