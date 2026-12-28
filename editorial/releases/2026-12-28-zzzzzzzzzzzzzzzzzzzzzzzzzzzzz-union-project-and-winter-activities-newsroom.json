@@ -1,0 +1,584 @@
+{
+  "date": "2026-12-28",
+  "status": "published_verified",
+  "production_commit": "5cd12e595d8a6bbc08310ded7e752bd32bdea73d",
+  "quality_check": "Production body, sitemap, canonical and mobile Chrome paragraph checks. Each article exceeded 2000 words after excluding the first three paragraphs.",
+  "entries": [
+    {
+      "section": "news",
+      "slug": "union-project-pittsburgh-pottery-sale-application-january-2027",
+      "url": "https://www.thepittsburghwire.com/news/union-project-pittsburgh-pottery-sale-application-january-2027",
+      "status": "published_verified",
+      "production_commit": "5cd12e595d8a6bbc08310ded7e752bd32bdea73d",
+      "content_review": "Read the jury criteria, booth and Spotlight Gallery terms, dates, visitor services, contact window and studio policies. Inspected the live dropdown, five required photos, three extra fields and 800-character maximum in Chrome. Calculated break-even sales and bowl counts for all three fee examples and checked delivery timing. Omitted undated sales and visitor estimates because the host calls them results of a future sale.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/union-project-pittsburgh-pottery-sale-application-january-2027",
+        "verified_at": "2026-12-28T20:45:14.688600+00:00",
+        "http": 200,
+        "words": 2947,
+        "body_sha256": "db998666c3ab2450b020d194bcfaa6b53db71cd3244cdaba21aceb486a00bd56",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-28"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_after_three_lead_paragraphs": 2767,
+        "rendered_html_paragraph_count_with_jumps": 2975,
+        "visible_paragraph_words_chrome": 2947,
+        "count_note": "Counted visible main paragraphs. Excluded headings, related links and surrounding layout.",
+        "horizontal_overflow_px": 0,
+        "broken_fragment_targets": 0,
+        "main_sitemap_occurrences": 1,
+        "news_sitemap_occurrences": 1,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission.",
+        "brave_at": "2026-12-28T20:45:20.273Z",
+        "date_modified": "2026-12-28"
+      },
+      "follow_up_check_from": "2027-01-04",
+      "follow_up": "On Jan 4 verify reopening, operator hours and live form. Recheck Jan 9 and 10 for extensions. After 11:59 pm Jan 10 remove active invitations and preserve original dates. Check decisions Jan 31, agreements and fee in February, artist roster in March, April delivery and May 8 accessibility and final times.",
+      "follow_up_sources": [
+        "https://unionproject.org/moaps-application/",
+        "https://unionproject.org/visit/",
+        "https://unionproject.org/contact-us/",
+        "https://unionproject.org/open-studio/",
+        "https://unionproject.org/events/mother-of-all-pottery-sales-2027/"
+      ],
+      "related_links": [
+        "/news/pittsburgh-ceramics-independent-studio-firing-options",
+        "/news/three-rivers-arts-festival-artist-market-2027-application"
+      ],
+      "source_check": {
+        "date": "2026-12-28",
+        "summary": "Read the jury criteria, booth and Spotlight Gallery terms, dates, visitor services, contact window and studio policies. Inspected the live dropdown, five required photos, three extra fields and 800-character maximum in Chrome. Calculated break-even sales and bowl counts for all three fee examples and checked delivery timing. Omitted undated sales and visitor estimates because the host calls them results of a future sale."
+      },
+      "original_publication_date": "2026-12-28",
+      "search_console": {
+        "status": "Pending direct inspection",
+        "next_check": "2026-12-31"
+      }
+    },
+    {
+      "section": "news",
+      "slug": "pittsburgh-cooking-classes-three-options-compare",
+      "url": "https://www.thepittsburghwire.com/news/pittsburgh-cooking-classes-three-options-compare",
+      "status": "updated_verified",
+      "production_commit": "5cd12e595d8a6bbc08310ded7e752bd32bdea73d",
+      "content_review": "Compared advertised Jan 11, 13, 14 and 18 classes and separate child tickets. Reconciled seven date-night waitlists against series fees and two differing change terms. Reviewed the Phipps age, ingredient and refund rules. Gave no seat or price promise for the Phipps ticket calendar.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/pittsburgh-cooking-classes-three-options-compare",
+        "verified_at": "2026-12-28T20:45:14.696715+00:00",
+        "http": 200,
+        "words": 3034,
+        "body_sha256": "f4513153b8c6cc000db19f089c23b364bd0f29a73e09da0588a5c8a7bff43aa4",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-28"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_after_three_lead_paragraphs": 2887,
+        "rendered_html_paragraph_count_with_jumps": 3061,
+        "visible_paragraph_words_chrome": 3034,
+        "count_note": "Counted visible main paragraphs. Excluded headings, related links and surrounding layout.",
+        "horizontal_overflow_px": 0,
+        "broken_fragment_targets": 0,
+        "main_sitemap_occurrences": 1,
+        "news_sitemap_occurrences": 0,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission.",
+        "brave_at": "2026-12-28T20:45:21.778Z",
+        "date_modified": "2026-12-28"
+      },
+      "follow_up_check_from": "2026-12-31",
+      "follow_up": "Recheck CRATE inventory including separate add-on ticket and couples waitlists. Confirm Phipps January prices and schedule from the ticket calendar only if readable. Update dated offers after each class.",
+      "follow_up_sources": [
+        "https://www.cratecook.com/january26/2027/1/11/class",
+        "https://www.cratecook.com/january26/2027/1/13/class",
+        "https://www.cratecook.com/classes",
+        "https://www.cratecook.com/january26/2027/1/14/class",
+        "https://www.cratecook.com/january26/2027/1/18/class",
+        "https://www.gaynorsschoolofcooking.com/index.php/programs/kids-parties",
+        "https://checkout.gaynorsschoolofcooking.com/p/n/cvhDvQ3q/v5",
+        "https://checkout.gaynorsschoolofcooking.com/p/n/cvhDvQ3q/v5/calendar_day_view",
+        "https://www.gaynorsschoolofcooking.com/index.php/programs/the-art-of-fine-cooking-series",
+        "https://www.gaynorsschoolofcooking.com/images/Fine_Cooking_I_Course_Information.pdf",
+        "https://www.phipps.conservatory.org/classes-and-programs/botany-hall-kitchen",
+        "https://www.phipps.conservatory.org/classes-and-programs/for-adults/adult-education-policies",
+        "https://www.phipps.conservatory.org/classes-and-programs/for-adults/culinary-arts/",
+        "https://www.cratecook.com/contact-crate",
+        "https://www.cratecook.com/new-page"
+      ],
+      "related_links": [
+        "/directory/gaynors-school-of-cooking/",
+        "/neighborhoods/south-side-flats/",
+        "/news/community-kitchen-pittsburgh-hazelwood-cooking-essentials-winter-2027",
+        "/neighborhoods/oakland/"
+      ],
+      "source_check": {
+        "date": "2026-12-28",
+        "summary": "Compared advertised Jan 11, 13, 14 and 18 classes and separate child tickets. Reconciled seven date-night waitlists against series fees and two differing change terms. Reviewed the Phipps age, ingredient and refund rules. Gave no seat or price promise for the Phipps ticket calendar."
+      },
+      "original_publication_date": "2026-10-13",
+      "follow_up_completed_on": "2026-12-28",
+      "previous_version": "Existing editorial page. Persistent URL and actual reporting update date.",
+      "search_console": {
+        "status": "Pending direct inspection",
+        "next_check": "2026-12-31"
+      }
+    },
+    {
+      "section": "news",
+      "slug": "pittsburgh-area-movie-theaters-art-classic-films",
+      "url": "https://www.thepittsburghwire.com/news/pittsburgh-area-movie-theaters-art-classic-films",
+      "status": "updated_verified",
+      "production_commit": "5cd12e595d8a6bbc08310ded7e752bd32bdea73d",
+      "content_review": "Checked Row House Lawrenceville and Hollywood programs and sessions, single location passes, fees, reservations, exchanges and accessible seating. Compared Harris series dates and guest nights with the individual screening pages. Left general admission unpriced where the theater did not show it.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/pittsburgh-area-movie-theaters-art-classic-films",
+        "verified_at": "2026-12-28T20:45:14.703957+00:00",
+        "http": 200,
+        "words": 3364,
+        "body_sha256": "ea98787a241e90a7c656282842df11d29b41fc240a471d8e2275a386638e5e7e",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-28"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_after_three_lead_paragraphs": 3192,
+        "rendered_html_paragraph_count_with_jumps": 3389,
+        "visible_paragraph_words_chrome": 3364,
+        "count_note": "Counted visible main paragraphs. Excluded headings, related links and surrounding layout.",
+        "horizontal_overflow_px": 0,
+        "broken_fragment_targets": 0,
+        "main_sitemap_occurrences": 1,
+        "news_sitemap_occurrences": 0,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission.",
+        "brave_at": "2026-12-28T20:45:23.253Z",
+        "date_modified": "2026-12-28"
+      },
+      "follow_up_check_from": "2026-12-31",
+      "follow_up": "Verify Jan 1 passes and individual showtimes Dec 31. Replace opening after Jan 1, then recheck Harris guest nights, January 16 and 23 print and accessibility before screenings. Retire January dates after their last shows.",
+      "follow_up_sources": [
+        "https://rowhousecinemas.com/lawrenceville/film-series/public-domain-day/",
+        "https://rowhousecinemas.com/lawrenceville/movies/limite-2/",
+        "https://rowhousecinemas.com/lawrenceville/movies/frankenstein-1931/",
+        "https://rowhousecinemas.com/lawrenceville/movies/monkey-business/",
+        "https://rowhousecinemas.com/lawrenceville/ticket-packs/public-domain-day-lawrenceville/",
+        "https://rowhousecinemas.com/lawrenceville/events-2/",
+        "https://rowhousecinemas.com/hollywood/film-series/public-domain-day/",
+        "https://rowhousecinemas.com/hollywood/movies/a-nous-la-liberte/",
+        "https://rowhousecinemas.com/hollywood/movies/dracula/",
+        "https://rowhousecinemas.com/hollywood/movies/le-million/",
+        "https://rowhousecinemas.com/hollywood/ticket-packs/public-domain-day-2/",
+        "https://rowhousecinemas.com/hollywood/parking-directions/",
+        "https://www.trustarts.org/pct_home/visit/facilities/harris-theater",
+        "https://www.trustarts.org/production/111273/international-art-house-classics-rocco-and-his-brothers-1960",
+        "https://www.trustarts.org/production/111350/international-art-house-classics-werckmeister-harmonies-2000",
+        "https://www.trustarts.org/production/111277/international-art-house-classics-the-leopard-1963",
+        "https://www.trustarts.org/production/111281/international-art-house-classics-linnocente-1976-4k-restoration",
+        "https://rowhousecinemas.com/lawrenceville/movies/remember-the-titans/",
+        "https://rowhousecinemas.com/lawrenceville/movies/event-horizon/",
+        "https://rowhousecinemas.com/lawrenceville/film-series/in-memoriam/",
+        "https://rowhousecinemas.com/hollywood/film-series/michael-caine/",
+        "https://rowhousecinemas.com/lawrenceville/movies/cult-o-rama-cult-of-carpenter/",
+        "https://rowhousecinemas.com/lawrenceville/movies/m3gan/",
+        "https://rowhousecinemas.com/lawrenceville/film-series/ai-is-bad-and-scary/",
+        "https://rowhousecinemas.com/lawrenceville/movies/singin-in-the-rain-2/",
+        "https://rowhousecinemas.com/lawrenceville/film-series/quiet-on-set/",
+        "https://rowhousecinemas.com/hollywood/movies/the-rocky-horror-picture-show/",
+        "https://rowhousecinemas.com/hollywood/movies/the-third-man/",
+        "https://www.trustarts.org/production/110345/sleepaway-camp-the-midnight-mass-experience",
+        "https://www.trustarts.org/production/111447/these-people",
+        "https://rowhousecinemas.com/lawrenceville/accessibility/",
+        "https://rowhousecinemas.com/lawrenceville/contact/",
+        "https://rowhousecinemas.com/lawrenceville/parking/",
+        "https://rowhousecinemas.com/hollywood/accessibility/",
+        "https://rowhousecinemas.com/hollywood/contact/",
+        "https://trustarts.org/pct_home/visit/accessibility",
+        "https://rowhousecinemas.com/lawrenceville/policies/",
+        "https://rowhousecinemas.com/hollywood/policies/"
+      ],
+      "related_links": [
+        "/news/badamos-dormont-sandwich-shop-italian-market",
+        "/neighborhoods/downtown/",
+        "/neighborhoods/lawrenceville/",
+        "/news/pittsburgh-rad-pass-library-card-tickets-guide",
+        "/news/heinz-history-center-third-thursdays-hours-rad-pass-pittsburgh-2027",
+        "/news/pittsburgh-museums-rainy-day-five-options",
+        "/directory",
+        "/news/pittsburgh-area-pinball-arcade-games-three-venues",
+        "/news/pittsburgh-tabletop-game-stores-three-options",
+        "/news/independent-bookstores-pittsburgh-area-five-stops",
+        "/news/",
+        "/news/business/",
+        "/news/real-estate/",
+        "/news/development/",
+        "/news/people/",
+        "/news/neighborhoods/",
+        "/best/",
+        "/neighborhoods",
+        "/weekly",
+        "/author",
+        "/contact",
+        "/about",
+        "/privacy"
+      ],
+      "source_check": {
+        "date": "2026-12-28",
+        "summary": "Checked Row House Lawrenceville and Hollywood programs and sessions, single location passes, fees, reservations, exchanges and accessible seating. Compared Harris series dates and guest nights with the individual screening pages. Left general admission unpriced where the theater did not show it."
+      },
+      "original_publication_date": "2026-10-10",
+      "follow_up_completed_on": "2026-12-28",
+      "previous_version": "Existing editorial page. Persistent URL and actual reporting update date.",
+      "search_console": {
+        "status": "Pending direct inspection",
+        "next_check": "2026-12-31"
+      }
+    },
+    {
+      "section": "news",
+      "slug": "pittsburgh-piano-tuning-three-service-options",
+      "url": "https://www.thepittsburghwire.com/news/pittsburgh-piano-tuning-three-service-options",
+      "status": "updated_verified",
+      "production_commit": "5cd12e595d8a6bbc08310ded7e752bd32bdea73d",
+      "content_review": "Compared posted first and routine fees, winter pitch correction, repairs, event use and pre-purchase inspection estimates at three Pittsburgh providers. Distinguished minimum charges from listed line items. Checked booking and contact pages, using the contact URL for a broken scheduler.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/pittsburgh-piano-tuning-three-service-options",
+        "verified_at": "2026-12-28T20:45:14.710187+00:00",
+        "http": 200,
+        "words": 3615,
+        "body_sha256": "da8cf75e8b223944ce9304ebf5ae12cfade5e3d3031c35bd98ef5450dfd148b1",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-28"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_after_three_lead_paragraphs": 3432,
+        "rendered_html_paragraph_count_with_jumps": 3643,
+        "visible_paragraph_words_chrome": 3615,
+        "count_note": "Counted visible main paragraphs. Excluded headings, related links and surrounding layout.",
+        "horizontal_overflow_px": 0,
+        "broken_fragment_targets": 0,
+        "main_sitemap_occurrences": 1,
+        "news_sitemap_occurrences": 0,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission.",
+        "brave_at": "2026-12-28T20:45:24.717Z",
+        "date_modified": "2026-12-28"
+      },
+      "follow_up_check_from": "2027-01-06",
+      "follow_up": "Recheck winter appointment fees, availability and service minimums with operator pages. Check whether Leininger booking link works before using it.",
+      "follow_up_sources": [
+        "https://www.debatinpiano.com/services",
+        "https://www.historicpianoworkshop.com/services",
+        "https://pianoburgh.com/services-3/",
+        "https://www.ptg.org/piano/care/servicing",
+        "https://pianoburgh.com/faq/",
+        "https://pianoburgh.com/contact/",
+        "https://www.debatinpiano.com/",
+        "https://gazelleapp.io/scheduling/ZTkF7ZTsCR2vfFrbHd4nyLCS",
+        "https://www.historicpianoworkshop.com/contact",
+        "https://www.ptg.org/piano/care/care-faqs",
+        "https://www.steinway.com/news/features/utilty/service-and-maintenance",
+        "https://www.ptg.org/piano/buying",
+        "https://www.ptg.org/",
+        "https://www.historicpianoworkshop.com/about",
+        "https://pianoburgh.com/allentown/"
+      ],
+      "related_links": [
+        "/news/pittsburgh-piano-showrooms-used-instruments-event-rentals",
+        "/news/pittsburgh-music-lessons-three-programs-compare"
+      ],
+      "source_check": {
+        "date": "2026-12-28",
+        "summary": "Compared posted first and routine fees, winter pitch correction, repairs, event use and pre-purchase inspection estimates at three Pittsburgh providers. Distinguished minimum charges from listed line items. Checked booking and contact pages, using the contact URL for a broken scheduler."
+      },
+      "original_publication_date": "2026-10-13",
+      "follow_up_completed_on": "2026-12-28",
+      "previous_version": "Existing editorial page. Persistent URL and actual reporting update date.",
+      "search_console": {
+        "status": "Pending direct inspection",
+        "next_check": "2026-12-31"
+      }
+    }
+  ],
+  "search_submission_receipts": {
+    "date": "2026-12-28",
+    "indexnow": {
+      "http_status": 200,
+      "canonical_urls": [
+        "https://www.thepittsburghwire.com/news/union-project-pittsburgh-pottery-sale-application-january-2027",
+        "https://www.thepittsburghwire.com/news/pittsburgh-cooking-classes-three-options-compare",
+        "https://www.thepittsburghwire.com/news/pittsburgh-area-movie-theaters-art-classic-films",
+        "https://www.thepittsburghwire.com/news/pittsburgh-piano-tuning-three-service-options"
+      ],
+      "receipts": [
+        {
+          "urls": [
+            "https://www.thepittsburghwire.com/news/union-project-pittsburgh-pottery-sale-application-january-2027",
+            "https://www.thepittsburghwire.com/news/pittsburgh-cooking-classes-three-options-compare",
+            "https://www.thepittsburghwire.com/news/pittsburgh-area-movie-theaters-art-classic-films",
+            "https://www.thepittsburghwire.com/news/pittsburgh-piano-tuning-three-service-options"
+          ],
+          "submitted": "2026-12-28T20:45:15.137900+00:00",
+          "key_checked": true,
+          "http": 200,
+          "response": ""
+        }
+      ]
+    },
+    "brave": {
+      "directly_accepted_urls": [
+        "https://www.thepittsburghwire.com/news/union-project-pittsburgh-pottery-sale-application-january-2027",
+        "https://www.thepittsburghwire.com/news/pittsburgh-cooking-classes-three-options-compare",
+        "https://www.thepittsburghwire.com/news/pittsburgh-area-movie-theaters-art-classic-films",
+        "https://www.thepittsburghwire.com/news/pittsburgh-piano-tuning-three-service-options"
+      ],
+      "confirmation": "Success. Thank you for your submission.",
+      "confirmations": [
+        {
+          "url": "https://www.thepittsburghwire.com/news/union-project-pittsburgh-pottery-sale-application-january-2027",
+          "confirmed_at": "2026-12-28T20:45:20.273Z",
+          "confirmation": "Success. Thank you for your submission."
+        },
+        {
+          "url": "https://www.thepittsburghwire.com/news/pittsburgh-cooking-classes-three-options-compare",
+          "confirmed_at": "2026-12-28T20:45:21.778Z",
+          "confirmation": "Success. Thank you for your submission."
+        },
+        {
+          "url": "https://www.thepittsburghwire.com/news/pittsburgh-area-movie-theaters-art-classic-films",
+          "confirmed_at": "2026-12-28T20:45:23.253Z",
+          "confirmation": "Success. Thank you for your submission."
+        },
+        {
+          "url": "https://www.thepittsburghwire.com/news/pittsburgh-piano-tuning-three-service-options",
+          "confirmed_at": "2026-12-28T20:45:24.717Z",
+          "confirmation": "Success. Thank you for your submission."
+        }
+      ]
+    },
+    "follow_up_batches": [
+      {
+        "date": "2026-12-28",
+        "urls": [
+          "https://www.thepittsburghwire.com/",
+          "https://www.thepittsburghwire.com/news/",
+          "https://www.thepittsburghwire.com/news/arts-culture/",
+          "https://www.thepittsburghwire.com/news/neighborhoods/",
+          "https://www.thepittsburghwire.com/news/business/"
+        ],
+        "indexnow_http_status": 200,
+        "brave_direct_confirmed": true,
+        "receipts": [
+          {
+            "url": "https://www.thepittsburghwire.com/",
+            "confirmed_at": "2026-12-28T20:45:25.677Z",
+            "confirmation": "Success. Thank you for your submission."
+          },
+          {
+            "url": "https://www.thepittsburghwire.com/news/",
+            "confirmed_at": "2026-12-28T20:45:27.134Z",
+            "confirmation": "Success. Thank you for your submission."
+          },
+          {
+            "url": "https://www.thepittsburghwire.com/news/arts-culture/",
+            "confirmed_at": "2026-12-28T20:45:28.602Z",
+            "confirmation": "Success. Thank you for your submission."
+          },
+          {
+            "url": "https://www.thepittsburghwire.com/news/neighborhoods/",
+            "confirmed_at": "2026-12-28T20:45:30.065Z",
+            "confirmation": "Success. Thank you for your submission."
+          },
+          {
+            "url": "https://www.thepittsburghwire.com/news/business/",
+            "confirmed_at": "2026-12-28T20:45:31.538Z",
+            "confirmation": "Success. Thank you for your submission."
+          }
+        ]
+      }
+    ]
+  },
+  "direct_brave_remaining": 0,
+  "updated_navigation": {
+    "verification": [
+      {
+        "url": "https://www.thepittsburghwire.com/",
+        "status": 200,
+        "canonical": "https://www.thepittsburghwire.com/",
+        "verified": "2026-12-28T20:45:14.356869+00:00",
+        "linked": [
+          "https://www.thepittsburghwire.com/news/business/",
+          "https://www.thepittsburghwire.com/news/real-estate/",
+          "https://www.thepittsburghwire.com/news/development/",
+          "https://www.thepittsburghwire.com/news/people/",
+          "https://www.thepittsburghwire.com/news/union-project-pittsburgh-pottery-sale-application-january-2027",
+          "https://www.thepittsburghwire.com/news/rivers-of-steel-museum-archives-fellowship-pittsburgh-december-2026",
+          "https://www.thepittsburghwire.com/news/pittsburgh-zoo-kamin-gift-orangutans-2026",
+          "https://www.thepittsburghwire.com/news/pittsburgh-per-scholas-free-tech-training-january-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-opera-partenope-capa-tickets-january-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-marathon-free-kickoff-training-run-walk-january-9-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-first-time-homebuyer-down-payment-assistance",
+          "https://www.thepittsburghwire.com/news/station-square-pittsburgh-redevelopment-tif-plan-december-2026",
+          "https://www.thepittsburghwire.com/news/mellon-square-smithfield-street-restaurant-grant-pittsburgh",
+          "https://www.thepittsburghwire.com/news/westmoreland-museum-mlk-day-open-house-january-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-glass-center-scholarships-january-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-foundation-fall-grants-food-access-arts-december-2026",
+          "https://www.thepittsburghwire.com/news/pittsburgh-ellies-pet-pantry-stuff-a-doghouse-january-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-clo-academy-summer-camps-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-chess-club-january-open-house-beginner-classes-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-center-for-creative-reuse-january-donations-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-botanic-garden-january-family-programs-2027",
+          "https://www.thepittsburghwire.com/news/phipps-native-plant-conference-pittsburgh-2027",
+          "https://www.thepittsburghwire.com/news/north-park-south-park-ice-skating-holiday-hours-prices-2026-2027",
+          "https://www.thepittsburghwire.com/news/national-aviary-internship-open-house-pittsburgh-january-2027",
+          "https://www.thepittsburghwire.com/news/millvale-free-guitar-classes-etna-ukulele-january-2027",
+          "https://www.thepittsburghwire.com/news/literacy-pittsburgh-tutor-training-beechview-shaler-oakland-2027",
+          "https://www.thepittsburghwire.com/news/grow-pittsburgh-garden-primer-phipps-homegrown-winter-2027",
+          "https://www.thepittsburghwire.com/news/community-kitchen-pittsburgh-hazelwood-cooking-essentials-winter-2027",
+          "https://www.thepittsburghwire.com/news/carnegie-museum-free-science-seminars-pittsburgh-2027",
+          "https://www.thepittsburghwire.com/news/assemble-six-inch-art-show-garfield-pittsburgh-2027",
+          "https://www.thepittsburghwire.com/news/andy-warhol-museum-teen-dj-academy-pittsburgh-2027",
+          "https://www.thepittsburghwire.com/news/three-rivers-arts-festival-juried-visual-art-exhibition-2027",
+          "https://www.thepittsburghwire.com/news/story-club-pittsburgh-free-story-slam-city-of-asylum-january-2027",
+          "https://www.thepittsburghwire.com/news/silver-eye-sistermoon-siri-kaur-pittsburgh-january-2027",
+          "https://www.thepittsburghwire.com/news/sewickley-public-library-winter-reading-2027",
+          "https://www.thepittsburghwire.com/news/schenley-ice-rink-mascot-skate-family-prices-pittsburgh-2027",
+          "https://www.thepittsburghwire.com/news/positive-news-pittsburgh",
+          "https://www.thepittsburghwire.com/news/pittsburgh-youth-hockey-beginners-winter-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-symphony-library-concerts-2027-hill-district",
+          "https://www.thepittsburghwire.com/news/pittsburgh-stacks-library-music-2026-albums",
+          "https://www.thepittsburghwire.com/news/pittsburgh-restaurant-week-winter-2027-menus-prices-january",
+          "https://www.thepittsburghwire.com/news/pittsburgh-prt-sunday-bus-routes-weekend-schedule",
+          "https://www.thepittsburghwire.com/news/pittsburgh-promise-scholarship-2027-2028-guide",
+          "https://www.thepittsburghwire.com/news/pittsburgh-mlk-day-of-service-volunteer-january-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-library-biblio-plus-comics-plus-hoopla-january-2027",
+          "https://www.thepittsburghwire.com/news/transit/",
+          "https://www.thepittsburghwire.com/news/neighborhoods/",
+          "https://www.thepittsburghwire.com/news/arts-culture/",
+          "https://www.thepittsburghwire.com/news/parks/",
+          "https://www.thepittsburghwire.com/news/resident-resources/"
+        ],
+        "links_match": true
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/news/",
+        "status": 200,
+        "canonical": "https://www.thepittsburghwire.com/news/",
+        "verified": "2026-12-28T20:45:14.464147+00:00",
+        "linked": [
+          "https://www.thepittsburghwire.com/news/union-project-pittsburgh-pottery-sale-application-january-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-cooking-classes-three-options-compare",
+          "https://www.thepittsburghwire.com/news/pittsburgh-area-movie-theaters-art-classic-films",
+          "https://www.thepittsburghwire.com/news/pittsburgh-piano-tuning-three-service-options"
+        ],
+        "links_match": true
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/news/arts-culture/",
+        "status": 200,
+        "canonical": "https://www.thepittsburghwire.com/news/arts-culture/",
+        "verified": "2026-12-28T20:45:14.310728+00:00",
+        "linked": [
+          "https://www.thepittsburghwire.com/news/union-project-pittsburgh-pottery-sale-application-january-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-area-movie-theaters-art-classic-films"
+        ],
+        "links_match": true
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/news/neighborhoods/",
+        "status": 200,
+        "canonical": "https://www.thepittsburghwire.com/news/neighborhoods/",
+        "verified": "2026-12-28T20:45:14.383225+00:00",
+        "linked": [
+          "https://www.thepittsburghwire.com/news/pittsburgh-area-movie-theaters-art-classic-films"
+        ],
+        "links_match": true
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/news/business/",
+        "status": 200,
+        "canonical": "https://www.thepittsburghwire.com/news/business/",
+        "verified": "2026-12-28T20:45:14.451634+00:00",
+        "linked": [
+          "https://www.thepittsburghwire.com/news/union-project-pittsburgh-pottery-sale-application-january-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-cooking-classes-three-options-compare",
+          "https://www.thepittsburghwire.com/news/pittsburgh-piano-tuning-three-service-options"
+        ],
+        "links_match": true
+      }
+    ],
+    "indexnow_http": 200,
+    "brave_direct_confirmed": true,
+    "submitted": "2026-12-28T20:45:15.162550+00:00",
+    "receipt": {
+      "urls": [
+        "https://www.thepittsburghwire.com/",
+        "https://www.thepittsburghwire.com/news/",
+        "https://www.thepittsburghwire.com/news/arts-culture/",
+        "https://www.thepittsburghwire.com/news/neighborhoods/",
+        "https://www.thepittsburghwire.com/news/business/"
+      ],
+      "submitted": "2026-12-28T20:45:15.162550+00:00",
+      "key_checked": true,
+      "http": 200,
+      "response": ""
+    },
+    "scope": "Directory cards and links verified live."
+  },
+  "preflight": {
+    "repeatable_search_benchmarks": {
+      "measurement": "Chrome Google Web. Record exact story and first Wire host separately. Compare the three highest linked web results by publisher, location and date. Benchmark only when linked results are readable.",
+      "entries": [
+        {
+          "slug": "union-project-pittsburgh-pottery-sale-application-january-2027",
+          "section": "news",
+          "query": "Union Project Mother of All Pottery Sales application Pittsburgh 2027",
+          "canonical_url": "https://www.thepittsburghwire.com/news/union-project-pittsburgh-pottery-sale-application-january-2027",
+          "next_check": "2027-01-04",
+          "capture": "Collect the first public Google Web heading list in Chrome. Retain the Pittsburgh location and local program or event date. No result position claimed at publication."
+        },
+        {
+          "slug": "pittsburgh-cooking-classes-three-options-compare",
+          "section": "news",
+          "query": "Pittsburgh January cooking classes parent child CRATE price",
+          "canonical_url": "https://www.thepittsburghwire.com/news/pittsburgh-cooking-classes-three-options-compare",
+          "next_check": "2027-01-04",
+          "capture": "Collect the first public Google Web heading list in Chrome. Retain the Pittsburgh location and local program or event date. No result position claimed at publication."
+        },
+        {
+          "slug": "pittsburgh-area-movie-theaters-art-classic-films",
+          "section": "news",
+          "query": "Pittsburgh January 1 movie day pass Row House Dormont 2027",
+          "canonical_url": "https://www.thepittsburghwire.com/news/pittsburgh-area-movie-theaters-art-classic-films",
+          "next_check": "2027-01-04",
+          "capture": "Collect the first public Google Web heading list in Chrome. Retain the Pittsburgh location and local program or event date. No result position claimed at publication."
+        },
+        {
+          "slug": "pittsburgh-piano-tuning-three-service-options",
+          "section": "news",
+          "query": "piano tuning Pittsburgh cost first visit pitch adjustment",
+          "canonical_url": "https://www.thepittsburghwire.com/news/pittsburgh-piano-tuning-three-service-options",
+          "next_check": "2027-01-04",
+          "capture": "Collect the first public Google Web heading list in Chrome. Retain the Pittsburgh location and local program or event date. No result position claimed at publication."
+        }
+      ]
+    }
+  },
+  "newsroom_evidence": {
+    "clock": "Checked December 28, 2026 in Pittsburgh. Chrome showed the public artist application open. Examined eight file inputs, the preference list, and the 800-character limit without uploading or applying.",
+    "comparison": "Gallery 70 percent versus booth gross less the artist-selected cost. Verified a $40 example at 9, 13 and 17 units. Compared Jan 10 and Jan 31 against May 8. Retained Oct 13, Oct 10 and Oct 13 archive dates respectively.",
+    "availability": "Operator listings, no reservations or transactions. Phipps enrollment blocked at the catalog. Only the confirmed program rules are reported. Harris prices and technician availability remain open where unlisted.",
+    "baseline": "December 28 Chrome and Search Console baseline predates new reporting. Next comparison January 4."
+  }
+}
