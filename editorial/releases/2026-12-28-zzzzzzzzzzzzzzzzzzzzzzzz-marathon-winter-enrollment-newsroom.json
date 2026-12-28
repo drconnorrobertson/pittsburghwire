@@ -1,0 +1,579 @@
+{
+  "date": "2026-12-28",
+  "status": "published_verified",
+  "production_commit": "0d9696163de5f7a41ee2beb49c32b971c502eecd",
+  "quality_check": "Production body, sitemap, canonical and mobile Chrome paragraph checks. Each article exceeded 2000 words after excluding the first three paragraphs.",
+  "entries": [
+    {
+      "section": "news",
+      "slug": "pittsburgh-marathon-free-kickoff-training-run-walk-january-9-2027",
+      "url": "https://www.thepittsburghwire.com/news/pittsburgh-marathon-free-kickoff-training-run-walk-january-9-2027",
+      "status": "published_verified",
+      "production_commit": "0d9696163de5f7a41ee2beb49c32b971c502eecd",
+      "content_review": "Compared January 9 host and Race Roster information with the live public registration screen and walking section. Traced both posted maps including different locations in the final directions. Checked Saturday bus departures, return times, fares, parking cost splits, alternate club events and May timing.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/pittsburgh-marathon-free-kickoff-training-run-walk-january-9-2027",
+        "verified_at": "2026-12-28T19:30:52.094505+00:00",
+        "http": 200,
+        "words": 3447,
+        "body_sha256": "cab28fd5a49a2d634c0bd909146a4470ec3746af39ea0ff1c6b1fa347a8521b0",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-28"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_after_three_lead_paragraphs": 3259,
+        "rendered_html_paragraph_count_with_jumps": 3473,
+        "visible_paragraph_words_chrome": 3447,
+        "count_note": "Counted visible main paragraphs. Excluded headings, related links and surrounding layout.",
+        "horizontal_overflow_px": 0,
+        "broken_fragment_targets": 0,
+        "main_sitemap_occurrences": 1,
+        "news_sitemap_occurrences": 1,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission.",
+        "brave_at": "2026-12-28T19:30:55.302Z",
+        "date_modified": "2026-12-28"
+      },
+      "follow_up_check_from": "2027-01-02",
+      "follow_up": "Check City of Bridges January 2 and 5–7 after each gathering. Recheck alert feed, both RunGo tracks, holiday PRT changes, event partner and registration pages Jan 6, 8 and again before the 8 am assembly Jan 9. Retire the January 9 signup once it starts. Check Sunday May 2 and Saturday May 1 guidance separately before promoting registration.",
+      "follow_up_sources": [
+        "https://www.thepittsburghmarathon.com/pages/kickoff-training-run",
+        "https://raceroster.com/events/2027/167179/dicks-sporting-goods-pittsburgh-marathon-weekend-kickoff-training-run",
+        "https://www.stripdistrictterminal.com/visit",
+        "https://www.thepittsburghmarathon.com/news/make-2027-your-year-to-move-p3r-helps-first-time-runners-get-started",
+        "https://routes.rungoapp.com/route/XXviwBW8HT",
+        "https://routes.rungoapp.com/route/KeA5wUv0CE",
+        "https://www.rideprt.org/developerresources/",
+        "https://www.rideprt.org/Services/plan-your-trip/",
+        "https://rideprt.org/fares-and-payment",
+        "https://rideprt.org/service-alerts-and-updates/detours/",
+        "https://alcoparking.com/lot-garage/1600-smallman-garage/",
+        "https://alcoparking.com/lot-garage/strip-district-terminal-lot/",
+        "https://www.cityofbridgesrunclub.com/group-runs",
+        "https://www.cityofbridgesrunclub.com/cbrc-faqs",
+        "https://www.thepittsburghmarathon.com/pages/rcr",
+        "https://www.thepittsburghmarathon.com/races/5k",
+        "https://www.thepittsburghmarathon.com/pages/Half-Marathon-Walking-Division",
+        "https://www.thepittsburghmarathon.com/races/marathon-relay",
+        "https://www.thepittsburghmarathon.com/pages/first-year-movers"
+      ],
+      "related_links": [
+        "/news/pittsburgh-running-shoe-fitting-two-store-options",
+        "/neighborhoods/strip-district/"
+      ],
+      "source_check": {
+        "date": "2026-12-28",
+        "summary": "Compared January 9 host and Race Roster information with the live public registration screen and walking section. Traced both posted maps including different locations in the final directions. Checked Saturday bus departures, return times, fares, parking cost splits, alternate club events and May timing."
+      },
+      "original_publication_date": "2026-12-28",
+      "search_console": {
+        "status": "Pending direct inspection",
+        "next_check": "2026-12-31"
+      }
+    },
+    {
+      "section": "news",
+      "slug": "pittsburgh-bowling-three-centers-hours-booking",
+      "url": "https://www.thepittsburghwire.com/news/pittsburgh-bowling-three-centers-hours-booking",
+      "status": "updated_verified",
+      "production_commit": "0d9696163de5f7a41ee2beb49c32b971c502eecd",
+      "content_review": "Calculated one family visit and two-game and time-pass examples. Rechecked hours during school break, 21+ entry rules, and New Year’s Eve package cutoffs and pricing in three locations. Removed unsupported prices at the former third option.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/pittsburgh-bowling-three-centers-hours-booking",
+        "verified_at": "2026-12-28T19:30:52.103463+00:00",
+        "http": 200,
+        "words": 3129,
+        "body_sha256": "cf12d74a1c722251c8bcaa5f793b69a3629fcb1dab8d24ba5408b3ece45c083f",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-28"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_after_three_lead_paragraphs": 2955,
+        "rendered_html_paragraph_count_with_jumps": 3163,
+        "visible_paragraph_words_chrome": 3129,
+        "count_note": "Counted visible main paragraphs. Excluded headings, related links and surrounding layout.",
+        "horizontal_overflow_px": 0,
+        "broken_fragment_targets": 0,
+        "main_sitemap_occurrences": 1,
+        "news_sitemap_occurrences": 0,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission.",
+        "brave_at": "2026-12-28T19:30:56.913Z",
+        "date_modified": "2026-12-28"
+      },
+      "follow_up_check_from": "2026-12-29",
+      "follow_up": "Dec 29–30 verify winter break openings and New Year’s Eve reservations. Dec 31 before 3 pm update day-use deadline and party status. Jan 1 and 3 retire holiday material. Jan 4–6 check normal prices and posted Sunday hours. Recheck family entry terms.",
+      "follow_up_sources": [
+        "https://www.zone28.com/information",
+        "https://www.pinsbar.com/kids",
+        "https://www.pinsbar.com/locations/pittsburgh",
+        "https://www.pinsbar.com/duckpin-bowling",
+        "https://www.pinsbar.com/locations/pittsburgh/pittsburgh-faqs",
+        "https://www.arsenalbowl.com/specials",
+        "https://www.arsenalbowl.com/hours",
+        "https://www.arsenalbowl.com/how-to",
+        "https://www.arsenalbowl.com/about",
+        "https://www.zone28.com/bowling",
+        "https://www.zone28.com/summer-at-zone-28",
+        "https://www.arsenalbowl.com/",
+        "https://www.zone28.com/new-years-eve-bowling",
+        "https://www.zone28.com/ada-compliance"
+      ],
+      "related_links": [
+        "/neighborhoods/central-lawrenceville/",
+        "/neighborhoods/south-side-flats/",
+        "/news/pittsburgh-public-schools-winter-break-2026-2027"
+      ],
+      "source_check": {
+        "date": "2026-12-28",
+        "summary": "Calculated one family visit and two-game and time-pass examples. Rechecked hours during school break, 21+ entry rules, and New Year’s Eve package cutoffs and pricing in three locations. Removed unsupported prices at the former third option."
+      },
+      "original_publication_date": "2026-10-10",
+      "previous_version": "Existing editorial page. Persistent URL and actual reporting update date.",
+      "search_console": {
+        "status": "Pending direct inspection",
+        "next_check": "2026-12-31"
+      }
+    },
+    {
+      "section": "news",
+      "slug": "pittsburgh-adult-dance-classes-three-options",
+      "url": "https://www.thepittsburghwire.com/news/pittsburgh-adult-dance-classes-three-options",
+      "status": "updated_verified",
+      "production_commit": "0d9696163de5f7a41ee2beb49c32b971c502eecd",
+      "content_review": "Compared beginner January 10–16 class names and posted prices at three studios with community contra dance. Checked holiday timing, eligibility for a trial, late cancellation, start and end dates and reservation gates.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/pittsburgh-adult-dance-classes-three-options",
+        "verified_at": "2026-12-28T19:30:52.110858+00:00",
+        "http": 200,
+        "words": 2988,
+        "body_sha256": "fc4ce78e52e206d2ff313d4c9fa465c8e211fdab21d74d19a7422dfdcfe665f3",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-28"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_after_three_lead_paragraphs": 2824,
+        "rendered_html_paragraph_count_with_jumps": 2988,
+        "visible_paragraph_words_chrome": 3001,
+        "count_note": "Counted visible main paragraphs. Excluded headings, related links and surrounding layout.",
+        "horizontal_overflow_px": 0,
+        "broken_fragment_targets": 0,
+        "main_sitemap_occurrences": 1,
+        "news_sitemap_occurrences": 0,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission.",
+        "brave_at": "2026-12-28T19:30:58.410Z",
+        "date_modified": "2026-12-28"
+      },
+      "follow_up_check_from": "2027-01-04",
+      "follow_up": "Verify openings January 4 and January 9. Refresh Jan 10–16 once each class begins. Check availability using publicly posted provider calendars, live music lesson times January 15, South Side deadlines and January or February PBT group end dates.",
+      "follow_up_sources": [
+        "https://zahiyaonline.punchpass.com/calendar?date=2027-01-01",
+        "https://zahiyaonline.punchpass.com/classes/20359509?source=cal",
+        "https://zahiyaonline.punchpass.com/classes/20403211?source=cal",
+        "https://artinmotionpgh.com/faq/",
+        "https://artinmotionpgh.com/",
+        "https://artinmotionpgh.com/student-registration-form/",
+        "https://zahiyaonline.punchpass.com/classes",
+        "https://zahiyaonline.punchpass.com/classes/20362656?source=cal",
+        "https://zahiyaonline.punchpass.com/classes/20369333?source=cal",
+        "https://zahiyaonline.punchpass.com/classes/20374015?source=cal",
+        "https://zahiyaonline.punchpass.com/classes/20367713?source=cal",
+        "https://zahiyaonline.punchpass.com/classes/20412936?source=cal",
+        "https://zahiyaonline.punchpass.com/classes/20417703?source=cal",
+        "https://artinmotionpgh.com/our-classes/",
+        "https://zahiyaonline.punchpass.com/classes/20382540?source=cal",
+        "https://zahiyaonline.punchpass.com/classes/20382541?source=cal",
+        "https://zahiyaonline.punchpass.com/classes/20382538?source=cal",
+        "https://zahiyaonline.punchpass.com/classes/20426181?source=cal",
+        "https://pittsburghcontra.org/",
+        "https://pittsburghcontra.org/home/directions-2/",
+        "https://pittsburghcontra.org/home/contra-faq/",
+        "https://pittsburghcontra.org/schedule/",
+        "https://www.firewalldance.com/book-online",
+        "https://www.firewalldance.com/service-page/beginner-hip-hop",
+        "https://www.firewalldance.com/service-page/ballet-all-levels",
+        "https://www.firewalldance.com/services-7",
+        "https://www.firewalldance.com/service-page/beginner-tap",
+        "https://www.firewalldance.com/booking-calendar/beginner-hip-hop",
+        "https://pbt.org/pbts/community-division/dancefitness/workshops/",
+        "https://pbt.org/pbts/community-division/dancefitness/",
+        "https://pbt.org/pbts/community-division/dancefitness/studio-etiquette/",
+        "https://www.firewalldance.com/pricing-plans/plans-pricing",
+        "https://artinmotionpgh.com/schedule/",
+        "https://zahiyaonline.punchpass.com/catalogs/purchase/pass/218536",
+        "https://zahiyaonline.punchpass.com/catalogs/purchase/pass/217823"
+      ],
+      "related_links": [
+        "/municipalities/sharpsburg-borough/",
+        "/neighborhoods/south-side-flats/",
+        "/neighborhoods/strip-district/"
+      ],
+      "source_check": {
+        "date": "2026-12-28",
+        "summary": "Compared beginner January 10–16 class names and posted prices at three studios with community contra dance. Checked holiday timing, eligibility for a trial, late cancellation, start and end dates and reservation gates."
+      },
+      "original_publication_date": "2026-10-13",
+      "previous_version": "Existing editorial page. Persistent URL and actual reporting update date.",
+      "search_console": {
+        "status": "Pending direct inspection",
+        "next_check": "2026-12-31"
+      }
+    },
+    {
+      "section": "news",
+      "slug": "pittsburgh-adult-swim-lessons-three-options",
+      "url": "https://www.thepittsburghwire.com/news/pittsburgh-adult-swim-lessons-three-options",
+      "status": "updated_verified",
+      "production_commit": "0d9696163de5f7a41ee2beb49c32b971c502eecd",
+      "content_review": "Reviewed six area swim sites, the Hill District course-specific deadline, exact costs, enrollment, travel and holiday hours, instructor and visitor access. Disclosed separate level and pricing conflicts. Directed readers to the Monroeville operator to confirm times.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/pittsburgh-adult-swim-lessons-three-options",
+        "verified_at": "2026-12-28T19:30:52.117607+00:00",
+        "http": 200,
+        "words": 3620,
+        "body_sha256": "f3d663eb872fc630715b52b0a8543b2c2e8d906e81066a8ac37e16bab32de865",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-28"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_after_three_lead_paragraphs": 3419,
+        "rendered_html_paragraph_count_with_jumps": 3620,
+        "visible_paragraph_words_chrome": 3633,
+        "count_note": "Counted visible main paragraphs. Excluded headings, related links and surrounding layout.",
+        "horizontal_overflow_px": 0,
+        "broken_fragment_targets": 0,
+        "main_sitemap_occurrences": 1,
+        "news_sitemap_occurrences": 0,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission.",
+        "brave_at": "2026-12-28T19:30:59.877Z",
+        "date_modified": "2026-12-28"
+      },
+      "follow_up_check_from": "2026-12-30",
+      "follow_up": "Check branch hours and session availability Dec 30. Recheck Jan 2, 3, 5, 7, 8 and 9. Confirm actual start, deadline and published provider listing differences. Refresh once individual deadlines pass and confirm remaining winter classes.",
+      "follow_up_sources": [
+        "https://pittsburgh.recliquecore.com/programs/82750/aquatics-adult-lessons-13/?locations=-1",
+        "https://www.pittsburghymca.org/locations/thelma-lovette-ymca",
+        "https://www.pittsburghymca.org/swimlessons",
+        "https://www.pittsburghymca.org/locations/baierl-family-ymca",
+        "https://www.pittsburghymca.org/locations/sampson-family-ymca",
+        "https://www.pittsburghymca.org/winter2026",
+        "https://www.pittsburghymca.org/locations/spencer-family-ymca",
+        "https://britishswimschool.com/pittsburgh/programs/adult/",
+        "https://britishswimschool.com/pittsburgh/programs/young-adult/",
+        "https://britishswimschool.com/pittsburgh/location/residence-inn-monroeville/",
+        "https://britishswimschool.com/pittsburgh/faqs/",
+        "https://jccpgh.org/sports-and-aquatics/aquatics/aquatics-south-hills/",
+        "https://jccpgh.org/sports-and-aquatics/aquatics/",
+        "https://jccpgh.org/programs-and-registration/",
+        "https://jccpgh.org/class-and-programs-search-data/",
+        "https://jccpgh.org/locations-and-hours/",
+        "https://jccpgh.org/contact/",
+        "https://www.pittsburghymca.org/policies",
+        "https://www.pittsburghymca.org/holidayhours",
+        "https://jccpgh.org/event/holiday-hours/",
+        "https://www.rideprt.org/developerresources/",
+        "https://truetime.rideprt.org/map?selector=tripplanner",
+        "https://truetime.rideprt.org/home"
+      ],
+      "related_links": [
+        "/news/pittsburgh-christmas-new-years-holiday-services-2026-2027",
+        "/guides/read-pittsburgh-pool-program-schedules/",
+        "/guides/read-transit-service-alert/"
+      ],
+      "source_check": {
+        "date": "2026-12-28",
+        "summary": "Reviewed six area swim sites, the Hill District course-specific deadline, exact costs, enrollment, travel and holiday hours, instructor and visitor access. Disclosed separate level and pricing conflicts. Directed readers to the Monroeville operator to confirm times."
+      },
+      "original_publication_date": "2026-10-13",
+      "previous_version": "Existing editorial page. Persistent URL and actual reporting update date.",
+      "search_console": {
+        "status": "Pending direct inspection",
+        "next_check": "2026-12-31"
+      }
+    }
+  ],
+  "search_submission_receipts": {
+    "date": "2026-12-28",
+    "indexnow": {
+      "http_status": 200,
+      "canonical_urls": [
+        "https://www.thepittsburghwire.com/news/pittsburgh-marathon-free-kickoff-training-run-walk-january-9-2027",
+        "https://www.thepittsburghwire.com/news/pittsburgh-bowling-three-centers-hours-booking",
+        "https://www.thepittsburghwire.com/news/pittsburgh-adult-dance-classes-three-options",
+        "https://www.thepittsburghwire.com/news/pittsburgh-adult-swim-lessons-three-options"
+      ],
+      "receipts": [
+        {
+          "urls": [
+            "https://www.thepittsburghwire.com/news/pittsburgh-marathon-free-kickoff-training-run-walk-january-9-2027",
+            "https://www.thepittsburghwire.com/news/pittsburgh-bowling-three-centers-hours-booking",
+            "https://www.thepittsburghwire.com/news/pittsburgh-adult-dance-classes-three-options",
+            "https://www.thepittsburghwire.com/news/pittsburgh-adult-swim-lessons-three-options"
+          ],
+          "submitted": "2026-12-28T19:30:52.685709+00:00",
+          "key_checked": true,
+          "http": 200,
+          "response": ""
+        }
+      ]
+    },
+    "brave": {
+      "directly_accepted_urls": [
+        "https://www.thepittsburghwire.com/news/pittsburgh-marathon-free-kickoff-training-run-walk-january-9-2027",
+        "https://www.thepittsburghwire.com/news/pittsburgh-bowling-three-centers-hours-booking",
+        "https://www.thepittsburghwire.com/news/pittsburgh-adult-dance-classes-three-options",
+        "https://www.thepittsburghwire.com/news/pittsburgh-adult-swim-lessons-three-options"
+      ],
+      "confirmation": "Success. Thank you for your submission.",
+      "confirmations": [
+        {
+          "url": "https://www.thepittsburghwire.com/news/pittsburgh-marathon-free-kickoff-training-run-walk-january-9-2027",
+          "confirmed_at": "2026-12-28T19:30:55.302Z",
+          "confirmation": "Success. Thank you for your submission."
+        },
+        {
+          "url": "https://www.thepittsburghwire.com/news/pittsburgh-bowling-three-centers-hours-booking",
+          "confirmed_at": "2026-12-28T19:30:56.913Z",
+          "confirmation": "Success. Thank you for your submission."
+        },
+        {
+          "url": "https://www.thepittsburghwire.com/news/pittsburgh-adult-dance-classes-three-options",
+          "confirmed_at": "2026-12-28T19:30:58.410Z",
+          "confirmation": "Success. Thank you for your submission."
+        },
+        {
+          "url": "https://www.thepittsburghwire.com/news/pittsburgh-adult-swim-lessons-three-options",
+          "confirmed_at": "2026-12-28T19:30:59.877Z",
+          "confirmation": "Success. Thank you for your submission."
+        }
+      ]
+    },
+    "follow_up_batches": [
+      {
+        "date": "2026-12-28",
+        "urls": [
+          "https://www.thepittsburghwire.com/",
+          "https://www.thepittsburghwire.com/news/",
+          "https://www.thepittsburghwire.com/news/neighborhoods/",
+          "https://www.thepittsburghwire.com/news/business/",
+          "https://www.thepittsburghwire.com/news/schools/"
+        ],
+        "indexnow_http_status": 200,
+        "brave_direct_confirmed": true,
+        "receipts": [
+          {
+            "url": "https://www.thepittsburghwire.com/",
+            "confirmed_at": "2026-12-28T19:31:01.357Z",
+            "confirmation": "Success. Thank you for your submission."
+          },
+          {
+            "url": "https://www.thepittsburghwire.com/news/",
+            "confirmed_at": "2026-12-28T19:31:02.827Z",
+            "confirmation": "Success. Thank you for your submission."
+          },
+          {
+            "url": "https://www.thepittsburghwire.com/news/neighborhoods/",
+            "confirmed_at": "2026-12-28T19:31:04.293Z",
+            "confirmation": "Success. Thank you for your submission."
+          },
+          {
+            "url": "https://www.thepittsburghwire.com/news/business/",
+            "confirmed_at": "2026-12-28T19:31:05.761Z",
+            "confirmation": "Success. Thank you for your submission."
+          },
+          {
+            "url": "https://www.thepittsburghwire.com/news/schools/",
+            "confirmed_at": "2026-12-28T19:31:07.259Z",
+            "confirmation": "Success. Thank you for your submission."
+          }
+        ]
+      }
+    ]
+  },
+  "direct_brave_remaining": 0,
+  "updated_navigation": {
+    "verification": [
+      {
+        "url": "https://www.thepittsburghwire.com/",
+        "status": 200,
+        "canonical": "https://www.thepittsburghwire.com/",
+        "verified": "2026-12-28T19:30:51.837468+00:00",
+        "linked": [
+          "https://www.thepittsburghwire.com/news/business/",
+          "https://www.thepittsburghwire.com/news/real-estate/",
+          "https://www.thepittsburghwire.com/news/development/",
+          "https://www.thepittsburghwire.com/news/people/",
+          "https://www.thepittsburghwire.com/news/pittsburgh-zoo-kamin-gift-orangutans-2026",
+          "https://www.thepittsburghwire.com/news/pittsburgh-per-scholas-free-tech-training-january-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-opera-partenope-capa-tickets-january-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-marathon-free-kickoff-training-run-walk-january-9-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-home-child-care-course-trying-together-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-glass-center-scholarships-january-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-first-time-homebuyer-down-payment-assistance",
+          "https://www.thepittsburghwire.com/news/station-square-pittsburgh-redevelopment-tif-plan-december-2026",
+          "https://www.thepittsburghwire.com/news/mellon-square-smithfield-street-restaurant-grant-pittsburgh",
+          "https://www.thepittsburghwire.com/news/westmoreland-museum-mlk-day-open-house-january-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-foundation-fall-grants-food-access-arts-december-2026",
+          "https://www.thepittsburghwire.com/news/pittsburgh-chess-club-january-open-house-beginner-classes-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-center-for-creative-reuse-january-donations-2027",
+          "https://www.thepittsburghwire.com/news/phipps-native-plant-conference-pittsburgh-2027",
+          "https://www.thepittsburghwire.com/news/north-park-south-park-ice-skating-holiday-hours-prices-2026-2027",
+          "https://www.thepittsburghwire.com/news/national-aviary-internship-open-house-pittsburgh-january-2027",
+          "https://www.thepittsburghwire.com/news/millvale-free-guitar-classes-etna-ukulele-january-2027",
+          "https://www.thepittsburghwire.com/news/literacy-pittsburgh-tutor-training-beechview-shaler-oakland-2027",
+          "https://www.thepittsburghwire.com/news/grow-pittsburgh-garden-primer-phipps-homegrown-winter-2027",
+          "https://www.thepittsburghwire.com/news/community-kitchen-pittsburgh-hazelwood-cooking-essentials-winter-2027",
+          "https://www.thepittsburghwire.com/news/carnegie-museum-free-science-seminars-pittsburgh-2027",
+          "https://www.thepittsburghwire.com/news/assemble-six-inch-art-show-garfield-pittsburgh-2027",
+          "https://www.thepittsburghwire.com/news/andy-warhol-museum-teen-dj-academy-pittsburgh-2027",
+          "https://www.thepittsburghwire.com/news/three-rivers-arts-festival-juried-visual-art-exhibition-2027",
+          "https://www.thepittsburghwire.com/news/story-club-pittsburgh-free-story-slam-city-of-asylum-january-2027",
+          "https://www.thepittsburghwire.com/news/silver-eye-sistermoon-siri-kaur-pittsburgh-january-2027",
+          "https://www.thepittsburghwire.com/news/sewickley-public-library-winter-reading-2027",
+          "https://www.thepittsburghwire.com/news/schenley-ice-rink-mascot-skate-family-prices-pittsburgh-2027",
+          "https://www.thepittsburghwire.com/news/positive-news-pittsburgh",
+          "https://www.thepittsburghwire.com/news/pittsburgh-youth-hockey-beginners-winter-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-symphony-library-concerts-2027-hill-district",
+          "https://www.thepittsburghwire.com/news/pittsburgh-stacks-library-music-2026-albums",
+          "https://www.thepittsburghwire.com/news/pittsburgh-restaurant-week-winter-2027-menus-prices-january",
+          "https://www.thepittsburghwire.com/news/pittsburgh-prt-sunday-bus-routes-weekend-schedule",
+          "https://www.thepittsburghwire.com/news/pittsburgh-promise-scholarship-2027-2028-guide",
+          "https://www.thepittsburghwire.com/news/pittsburgh-mlk-day-of-service-volunteer-january-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-library-biblio-plus-comics-plus-hoopla-january-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-hillman-academy-high-school-internship-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-good-news-neighborhoods-december-2026",
+          "https://www.thepittsburghwire.com/news/pittsburgh-glass-center-free-community-day-january-18-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-free-winter-bird-walks-january-2027",
+          "https://www.thepittsburghwire.com/news/transit/",
+          "https://www.thepittsburghwire.com/news/neighborhoods/",
+          "https://www.thepittsburghwire.com/news/arts-culture/",
+          "https://www.thepittsburghwire.com/news/parks/",
+          "https://www.thepittsburghwire.com/news/resident-resources/"
+        ],
+        "links_match": true
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/news/",
+        "status": 200,
+        "canonical": "https://www.thepittsburghwire.com/news/",
+        "verified": "2026-12-28T19:30:51.874315+00:00",
+        "linked": [
+          "https://www.thepittsburghwire.com/news/pittsburgh-marathon-free-kickoff-training-run-walk-january-9-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-bowling-three-centers-hours-booking",
+          "https://www.thepittsburghwire.com/news/pittsburgh-adult-dance-classes-three-options",
+          "https://www.thepittsburghwire.com/news/pittsburgh-adult-swim-lessons-three-options"
+        ],
+        "links_match": true
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/news/neighborhoods/",
+        "status": 200,
+        "canonical": "https://www.thepittsburghwire.com/news/neighborhoods/",
+        "verified": "2026-12-28T19:30:51.883546+00:00",
+        "linked": [
+          "https://www.thepittsburghwire.com/news/pittsburgh-marathon-free-kickoff-training-run-walk-january-9-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-bowling-three-centers-hours-booking"
+        ],
+        "links_match": true
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/news/business/",
+        "status": 200,
+        "canonical": "https://www.thepittsburghwire.com/news/business/",
+        "verified": "2026-12-28T19:30:51.863331+00:00",
+        "linked": [
+          "https://www.thepittsburghwire.com/news/pittsburgh-adult-dance-classes-three-options",
+          "https://www.thepittsburghwire.com/news/pittsburgh-adult-swim-lessons-three-options"
+        ],
+        "links_match": true
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/news/schools/",
+        "status": 200,
+        "canonical": "https://www.thepittsburghwire.com/news/schools/",
+        "verified": "2026-12-28T19:30:51.897575+00:00",
+        "linked": [
+          "https://www.thepittsburghwire.com/news/pittsburgh-marathon-free-kickoff-training-run-walk-january-9-2027"
+        ],
+        "links_match": true
+      }
+    ],
+    "indexnow_http": 200,
+    "brave_direct_confirmed": true,
+    "submitted": "2026-12-28T19:30:52.460811+00:00",
+    "receipt": {
+      "urls": [
+        "https://www.thepittsburghwire.com/",
+        "https://www.thepittsburghwire.com/news/",
+        "https://www.thepittsburghwire.com/news/neighborhoods/",
+        "https://www.thepittsburghwire.com/news/business/",
+        "https://www.thepittsburghwire.com/news/schools/"
+      ],
+      "submitted": "2026-12-28T19:30:52.460811+00:00",
+      "key_checked": true,
+      "http": 200,
+      "response": ""
+    },
+    "scope": "Directory cards and links verified live."
+  },
+  "preflight": {
+    "repeatable_search_benchmarks": {
+      "measurement": "Chrome Google Web. Record exact story and first Wire host separately. Compare the three highest linked web results by publisher, location and date. Benchmark only when linked results are readable.",
+      "entries": [
+        {
+          "slug": "pittsburgh-marathon-free-kickoff-training-run-walk-january-9-2027",
+          "section": "news",
+          "query": "Pittsburgh Marathon January 9 2027 free training walk",
+          "canonical_url": "https://www.thepittsburghwire.com/news/pittsburgh-marathon-free-kickoff-training-run-walk-january-9-2027",
+          "next_check": "2027-01-04",
+          "capture": "Collect the first public Google Web heading list in Chrome. Keep location and early registration windows. No result position claimed at publication."
+        },
+        {
+          "slug": "pittsburgh-bowling-three-centers-hours-booking",
+          "section": "news",
+          "query": "Pittsburgh bowling with kids Sunday cost New Years Eve",
+          "canonical_url": "https://www.thepittsburghwire.com/news/pittsburgh-bowling-three-centers-hours-booking",
+          "next_check": "2027-01-04",
+          "capture": "Collect the first public Google Web heading list in Chrome. Keep location and early registration windows. No result position claimed at publication."
+        },
+        {
+          "slug": "pittsburgh-adult-dance-classes-three-options",
+          "section": "news",
+          "query": "adult dance classes Pittsburgh January 2027 beginner",
+          "canonical_url": "https://www.thepittsburghwire.com/news/pittsburgh-adult-dance-classes-three-options",
+          "next_check": "2027-01-04",
+          "capture": "Collect the first public Google Web heading list in Chrome. Keep location and early registration windows. No result position claimed at publication."
+        },
+        {
+          "slug": "pittsburgh-adult-swim-lessons-three-options",
+          "section": "news",
+          "query": "Pittsburgh adult swim lessons January registration prices",
+          "canonical_url": "https://www.thepittsburghwire.com/news/pittsburgh-adult-swim-lessons-three-options",
+          "next_check": "2027-01-04",
+          "capture": "Collect the first public Google Web heading list in Chrome. Keep location and early registration windows. No result position claimed at publication."
+        }
+      ]
+    }
+  },
+  "newsroom_evidence": {
+    "clock": "Dec 28 Eastern time. Four lead and service stories.",
+    "comparison": "Counted 112 days between January 9 and May 1. Sample 3.08 and 6.16 mile times and 7:30 garage arrival comparisons independently calculated. The short route has a final text label that differs from the meeting location. Readers are advised to ask the host where to reconvene. Free alternative to paid studio classes in the dance story.",
+    "transit": "Pittsburgh Regional Transit schedule downloaded Dec 27. Revenue-service trips checked for Saturday January 9 using calendar exceptions, stop sequence and boarding restrictions. Ride times at stops 20182, 2172, 8882, 21284, 16111, 3294, 21286, 2174 and 3133. Other trip options appear in the swim report.",
+    "availability": "No registration, purchases, contact with organizations or authentication for protected systems. Seat counts can change. The January 9 Training Run option appeared on the public form. First-year race information and free entry link were checked separately.",
+    "baseline": "December 28 Search Console baseline and public local competitor panel are preserved in the previous release ledger. Recheck early January on the same query set."
+  }
+}
