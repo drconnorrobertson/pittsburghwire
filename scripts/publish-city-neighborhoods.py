@@ -276,6 +276,22 @@ def reference(item, by_slug, city):
 
 # Keep the map and the reporting on the same canonical page.
 VISIT_GUIDES = {
+    'garfield': (
+        'Garfield, Pittsburgh guide to free afterschool classes and jobs',
+        'Match grade levels to free Assemble classes on Penn Avenue, get job help at 113 North Pacific, compare diploma options and find a shift at Garfield Community Farm.',
+        'After school on Penn and work on North Pacific',
+    ),
+    'greenfield': (
+        'Greenfield, Pittsburgh guide to spring baseball fees and fields',
+        'Check age cutoffs and 2027 Greenfield Baseball fees for siblings, compare concession shifts with buyouts and find the winter gyms and home fields.',
+        'Baseball fees and Magee activities',
+    ),
+    'hays': (
+        'Hays, Pittsburgh guide to eagle cameras and winter park dates',
+        'Compare the two Pittsburgh eagle cameras, try a five-minute observation log and check the four January Sundays with a special rule at Hays Woods.',
+        'Eagle cameras and winter visits to Hays Woods',
+    ),
+
     'fairywood': (
         'Fairywood, Pittsburgh guide to Cedarwood Homes and rides',
         'Find the cottage leasing office at 1862 Broadhead Fording Road, compare two senior housing plans, check four Village Road stops and budget a shared ride.',
@@ -585,16 +601,24 @@ def publish():
     sitemap = ROOT / "sitemap.xml"
     xml = sitemap.read_text()
     entries = []
+    directory_dates = []
     for item in items:
         loc = f'<loc>{SITE}{route(item["slug"])}</loc>'
         source = guides / (item["slug"] + ".html.inc")
         reviewed = re.search(r'<time datetime="(\d{4}-\d\d-\d\d)">', source.read_text()) if source.is_file() else None
+        if reviewed and item["slug"] in VISIT_GUIDES:
+            directory_dates.append(reviewed[1])
         if loc in xml and reviewed:
             xml = re.sub(re.escape(loc) + r"\s*<lastmod>[^<]+</lastmod>",
                          f"{loc}\n    <lastmod>{reviewed[1]}</lastmod>", xml, count=1)
         elif loc not in xml:
             stamp = f"<lastmod>{reviewed[1]}</lastmod>" if reviewed else ""
             entries.append(f"  <url>{loc}{stamp}</url>\n")
+    # The directory labels change when a neighborhood gains a local guide.
+    if directory_dates:
+        index_loc = f'<loc>{SITE}{INDEX}</loc>'
+        xml = re.sub(re.escape(index_loc) + r"\s*<lastmod>[^<]+</lastmod>",
+                     f"{index_loc}\n    <lastmod>{max(directory_dates)}</lastmod>", xml, count=1)
     sitemap.write_text(xml.replace("</urlset>", "".join(entries) + "</urlset>", 1))
     return added
 

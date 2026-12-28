@@ -35,6 +35,7 @@ for slug in NEWS_BEATS:
     url = f"{SITE}/news/{slug}/"
     if url not in listed:
         entries.append(f"  <url><loc>{url}</loc></url>\n")
+        listed.add(url)
 modified_dates = {}
 feed_discovery = '  <link rel="alternate" type="application/rss+xml" title="The Pittsburgh Wire News" href="/news-rss.xml" />\n'
 feed_limit = 60
@@ -89,6 +90,16 @@ for article in articles:
         if url not in listed:
             entries.append(f"  <url><loc>{url}</loc><lastmod>{lastmod}</lastmod></url>\n")
             listed.add(url)
+# A new card changes the listing. An edit deep in the linked story may
+# leave the listing untouched, so use the publication dates of linked stories.
+publication_dates = {"/news/" + article["slug"]: article["date"] for article in articles}
+for route in ["/", "/news/"] + [f"/news/{slug}/" for slug in (*CATEGORIES.values(), *NEWS_BEATS)]:
+    page = ROOT / route.strip("/") / "index.html"
+    links = re.findall(r'<a\s[^>]*href="(/news/[^"/?#]+)"', page.read_text(encoding="utf-8"))
+    latest = max((publication_dates[link] for link in links if link in publication_dates), default=None)
+    if latest:
+        modified_dates[SITE + route] = latest
+
 # Neighborhood guide edits carry their own reviewed date in page metadata.
 for page in (ROOT / "neighborhoods").glob("*/index.html"):
     html = page.read_text(encoding="utf-8")
@@ -121,8 +132,9 @@ def refresh_lastmod(match):
     return entry.replace("</loc>", f"</loc><lastmod>{updated}</lastmod>", 1)
 
 
+xml = xml.replace("</urlset>", "".join(entries) + "</urlset>", 1)
 xml = re.sub(r"<url>.*?</url>", refresh_lastmod, xml, flags=re.S)
-sitemap.write_text(xml.replace("</urlset>", "".join(entries) + "</urlset>", 1), encoding="utf-8")
+sitemap.write_text(xml, encoding="utf-8")
 
 rss = ET.Element("rss", version="2.0")
 channel = ET.SubElement(rss, "channel")
