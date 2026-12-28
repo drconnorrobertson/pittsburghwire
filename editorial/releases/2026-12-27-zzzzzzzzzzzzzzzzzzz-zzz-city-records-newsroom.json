@@ -1,0 +1,366 @@
+{
+  "date": "2026-12-27",
+  "status": "published_verified",
+  "production_commit": "78c6f02d8ad665c39a9f7c244e208311d026a8b8",
+  "quality_check": "Closed three dated assignments. Primary record and service reviews. All paragraphs counted in production Chrome including nested sections. Reviewed home metadata, archive story links and 2096 paragraph words before footer in production. Citywide measurement Jan 3 remains separate from release checks.",
+  "entries": [
+    {
+      "section": "news",
+      "slug": "pittsburgh-city-steps-construction-contract-november-2026",
+      "url": "https://www.thepittsburghwire.com/news/pittsburgh-city-steps-construction-contract-november-2026",
+      "status": "update_verified",
+      "production_commit": "78c6f02d8ad665c39a9f7c244e208311d026a8b8",
+      "content_review": "Cross-referenced five state IDs with the October bid, city project pages and separate resolutions for construction and engineering. Distinguished work authorization from an actual closure.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/pittsburgh-city-steps-construction-contract-november-2026",
+        "verified_at": "2026-12-28T01:03:00.747836+00:00",
+        "http": 200,
+        "words": 2842,
+        "body_sha256": "6ef37af109c28dfb1e4cfd5f792e100e21edd64e5b3eb1cc43fc008b1f09042d",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-27"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_paragraph_words_chrome": 2842,
+        "horizontal_overflow_px": 0,
+        "missing_fragments": 0,
+        "news_sitemap_occurrences": 0,
+        "main_sitemap_occurrences": 1,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission."
+      },
+      "follow_up_check_from": "2027-01-04",
+      "follow_up": "Check the five city sites for work notices and the state packet for a final status and funding change. Keep Herron Station and Downing separate.",
+      "follow_up_sources": [
+        "https://www.pa.gov/content/dam/copapwp-pagov/en/penndot/documents/about-us/commissions-committees/stc-meeting-materials/draftstcbook_12_16_2026.pdf#page=95",
+        "https://www.constructionbidsource.com/archives/bid-notices/845345",
+        "https://engage.pittsburghpa.gov/city-steps",
+        "https://engage.pittsburghpa.gov/city-steps/potomac-avenue-steps",
+        "https://engage.pittsburghpa.gov/city-steps/clairhaven-street-steps",
+        "https://engage.pittsburghpa.gov/city-steps/dickson-street-steps",
+        "https://engage.pittsburghpa.gov/city-steps/ottawa-street-steps",
+        "https://engage.pittsburghpa.gov/city-steps/56th-street-steps",
+        "https://www.paconstructors.org/01LETDOCUMENTS/PENNDOT/LETTING_RESULTS/2026/102226.pdf",
+        "https://pittsburgh.legistar.com/LegislationDetail.aspx?GUID=1963AC7C-9ABA-4FD1-8226-C2F815E23E45&ID=8313261",
+        "https://pittsburgh.legistar.com/MeetingDetail.aspx?G=B84377D7-CD7F-434A-A5AB-A7BCD775D91D&GID=115&LEGID=12138",
+        "https://pittsburgh.legistar.com/MeetingDetail.aspx?GUID=79F5F235-6318-4E96-BF26-25FFB23EF5EE&ID=1467962&Options=info%7C&Search=",
+        "https://pittsburgh.legistar.com/LegislationDetail.aspx?ID=8313260&GUID=E3C422C4-DE07-4846-94E7-93E59C581EFB&G=B84377D7-CD7F-434A-A5AB-A7BCD775D91D&Options=&Search=",
+        "https://pittsburgh.legistar.com/View.ashx?M=F&ID=16123181&GUID=960E8D4B-E10E-448F-A272-07138DFE6BEF",
+        "https://pittsburgh.legistar.com/View.ashx?GUID=33EF310E-99E6-47E5-BEC5-A94C198B4A49&ID=1190051&M=M",
+        "https://engage.pittsburghpa.gov/downing-street-steps",
+        "https://www.pittsburghpa.gov/Business-Development/Mobility-and-Infrastructure/Plans/City-Steps",
+        "https://www.pittsburghpa.gov/Resident-Services/311/Contacting-311"
+      ],
+      "source_check": {
+        "date": "2026-12-27",
+        "summary": "Cross-referenced five state IDs with the October bid, city project pages and separate resolutions for construction and engineering. Distinguished work authorization from an actual closure."
+      }
+    },
+    {
+      "section": "news",
+      "slug": "pittsburgh-city-council-gun-violence-discussion-december-14-2026",
+      "url": "https://www.thepittsburghwire.com/news/pittsburgh-city-council-gun-violence-discussion-december-14-2026",
+      "status": "update_verified",
+      "production_commit": "78c6f02d8ad665c39a9f7c244e208311d026a8b8",
+      "content_review": "Compared six municipal locations with the seven named by Operation Better Block. Attributed enrollment figures and response times. Verified selection process, school partner details and the municipal outreach address. Included official meeting and municipal recording with secondary summaries for context.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/pittsburgh-city-council-gun-violence-discussion-december-14-2026",
+        "verified_at": "2026-12-28T01:03:00.757085+00:00",
+        "http": 200,
+        "words": 2477,
+        "body_sha256": "2b2a1ae652d5722837d137cd9c06b7f5c232fa41ab817d844a4ec727d47227c9",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-27"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_paragraph_words_chrome": 2477,
+        "horizontal_overflow_px": 0,
+        "missing_fragments": 0,
+        "news_sitemap_occurrences": 0,
+        "main_sitemap_occurrences": 1,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission."
+      },
+      "follow_up_check_from": "2027-01-06",
+      "follow_up": "Confirm school coordinators and midyear training, the seventh school listing and any public evaluation timeline. Track the local December 14 discussion separately from votes.",
+      "follow_up_sources": [
+        "https://operationbetterblock.com/programs/violence-prevention/",
+        "https://www.pittsburghpa.gov/Safety/Public-Safety/Office-of-Community-Services-Violence-Prevention/Safe-Passage",
+        "https://operationbetterblock.com/contact/",
+        "https://newera412.com/resources/",
+        "https://www.pittsburghpa.gov/Safety/Office-of-Community-Health-and-Safety/Community-Engagement",
+        "https://www.pittsburghpa.gov/Safety/Public-Safety/Violence-Prevention",
+        "https://www.pittsburghpa.gov/Safety/Public-Safety/Office-of-Community-Services-Violence-Prevention/Violence-Prevention",
+        "https://www.pittsburghpa.gov/Safety/Office-of-Community-Health-and-Safety",
+        "https://www.pittsburghpa.gov/Safety/Office-of-Community-Health-and-Safety/Health-and-Safety-Resources/Domestic-Violence-Resource-Guide",
+        "https://www.pittsburghpa.gov/Resident-Services/311",
+        "https://citizenportal.ai/source/13011525/pittsburgh-city-council-post-agenda-121426",
+        "https://app.govly.com/public/meetings/146141",
+        "https://pittsburgh.legistar.com/MeetingDetail.aspx?GUID=7B967BBA-08BB-400D-9D47-16849BC923E5&ID=1468009&Options=info%7C&Search=",
+        "https://www.youtube.com/watch?v=Ucm93x3EpxU",
+        "https://www.pittsburghpa.gov/City-Government/The-City-Council/Clerks-Office/Council-Meeting-Schedule",
+        "https://www.pittsburghpa.gov/City-Government/The-City-Council/Clerks-Office/Legislative-Information-Center",
+        "https://pittsburgh.legistar.com/Legislation.aspx"
+      ],
+      "source_check": {
+        "date": "2026-12-27",
+        "summary": "Compared six municipal locations with the seven named by Operation Better Block. Attributed enrollment figures and response times. Verified selection process, school partner details and the municipal outreach address. Included official meeting and municipal recording with secondary summaries for context."
+      }
+    },
+    {
+      "section": "news",
+      "slug": "pittsburgh-zara-lonergan-demolition-public-comment-december-2026",
+      "url": "https://www.thepittsburghwire.com/news/pittsburgh-zara-lonergan-demolition-public-comment-december-2026",
+      "status": "update_verified",
+      "production_commit": "78c6f02d8ad665c39a9f7c244e208311d026a8b8",
+      "content_review": "Verified two December 16 permits, current issued status and $70,400 combined estimate. Distinguished 45,900 from 24,500, permitting from completion and HUD authorization. Reviewed site protection and lot care details. Federal portal search unavailable.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/pittsburgh-zara-lonergan-demolition-public-comment-december-2026",
+        "verified_at": "2026-12-28T01:03:00.764526+00:00",
+        "http": 200,
+        "words": 2237,
+        "body_sha256": "7504f2f7389138a601f1804a0f6e350b9ffb84602a8155a1518e02d55637c314",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-27"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_paragraph_words_chrome": 2237,
+        "horizontal_overflow_px": 0,
+        "missing_fragments": 0,
+        "news_sitemap_occurrences": 0,
+        "main_sitemap_occurrences": 1,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission."
+      },
+      "follow_up_check_from": "2027-01-04",
+      "follow_up": "Look for later city inspection and closure rows January 4–7 and any public HUD decision. Ask city to confirm dates only when that outreach is authorized.",
+      "follow_up_sources": [
+        "https://data.wprdc.org/api/3/action/datastore_search?resource_id=f4d1177a-f597-4c32-8cbf-7885f56253f6&filters=%7B%22permit_id%22%3A%5B%22DP-2026-07944%22%2C%22DP-2026-07946%22%5D%7D&fields=permit_id,address,neighborhood,parcel_num,contractor_name,issue_date,status,total_project_value,work_description",
+        "https://data.wprdc.org/dataset/pli-permits/resource/f4d1177a-f597-4c32-8cbf-7885f56253f6",
+        "https://data.wprdc.org/dataset/condemned-properties",
+        "https://www.pittsburghpa.gov/files/assets/city/v/1/omb/documents/public-participation/public-notice-fall-demos-py26.pdf",
+        "https://data.wprdc.org/dataset/street-closures",
+        "https://www.pittsburghpa.gov/Business-Development/Mobility-and-Infrastructure/Maps",
+        "https://pittsburghpa.maps.arcgis.com/apps/instant/slider/index.html?appid=c0928b12c1054874b308b4992bbd43bd",
+        "https://www.pittsburghpa.gov/City-Government/Finance-Budget/Management-Budget/Community-Development/Public-Participation",
+        "https://cpd.hud.gov/cpd-public/environmental-reviews",
+        "https://www.govinfo.gov/content/pkg/CFR-2025-title24-vol1/xhtml/CFR-2025-title24-vol1-part58.html",
+        "https://www.pittsburghpa.gov/City-Government/Finance-Budget/Management-Budget/Community-Development/Environmental-Review",
+        "https://www.pittsburghpa.gov/City-Government/Legal-Services/Department-of-Law/Right-to-Know/Making-a-Request",
+        "https://www.pittsburghpa.gov/Business-Development/Permits-Licenses-and-Inspections/OneStopPGH-Permit-Center/What-is-the-Status-of-My-Permit",
+        "https://experience.arcgis.com/experience/89d500285ecd4804ae9945d93d424569",
+        "https://www.pittsburghpa.gov/Business-Development/Permits-Licenses-and-Inspections/Permitting/Demolition-Permit",
+        "https://www.pittsburghpa.gov/Resident-Services/311/Contacting-311",
+        "https://www.pittsburghpa.gov/Business-Development/Permits-Licenses-and-Inspections/Condemned-Buildings/Condemned-Under-Contract-and-Razed-Properties"
+      ],
+      "source_check": {
+        "date": "2026-12-27",
+        "summary": "Verified two December 16 permits, current issued status and $70,400 combined estimate. Distinguished 45,900 from 24,500, permitting from completion and HUD authorization. Reviewed site protection and lot care details. Federal portal search unavailable."
+      },
+      "search_console": {
+        "previous_observation": {
+          "status": "inspection pending",
+          "next_check": "2026-12-03",
+          "public_query": "138 Zara Street 304 Lonergan Street Pittsburgh demolition",
+          "measurement": "Inspect the canonical in Google Search Console and record first Web impressions and clicks. In a browser record competing results, location and personalization for the same query. Compare again after the public comment deadline."
+        },
+        "status": "indexed",
+        "inspection_result": "URL is on Google. Page is indexed.",
+        "checked_at": "2026-12-27",
+        "source": "Google Search Console URL Inspection in Chrome, www URL-prefix property. Exact inspected URL verified before reading page indexing.",
+        "next_check": "2027-01-10"
+      }
+    }
+  ],
+  "preflight": {
+    "repeatable_search_benchmarks": {
+      "measurement": "Exact queries in Chrome with pws=0, visible Web headings, IP location and URL versus leading sources. Observe rank independently from submissions. Use direct GSC for clicks and impressions.",
+      "entries": [
+        {
+          "section": "news",
+          "slug": "pittsburgh-city-steps-construction-contract-november-2026",
+          "query": "Pittsburgh city steps construction agreement",
+          "baseline": {
+            "checked_at": "2026-12-27",
+            "footer_location": "Zelienople, Pennsylvania",
+            "source": "Chrome Google Web pws=0, results not personalized. Position among visible linked web headings. Measured during deployment before the new homepage appeared in the browser.",
+            "wire_article_on_first_page": true,
+            "wire_web_result_position": 1,
+            "leading_relevant_sites": [
+              "pittsburgh.legistar.com",
+              "cityhallradar.com",
+              "engage.pittsburghpa.gov"
+            ],
+            "linked_web_headings_checked": 8
+          },
+          "next_check": "2027-01-03",
+          "capture": "Check unchanged query and exact article on Google Web in Chrome, record footer, normal result position, competing outlets and GSC URL metrics separately."
+        },
+        {
+          "section": "news",
+          "slug": "pittsburgh-city-council-gun-violence-discussion-december-14-2026",
+          "query": "Safe Passage Pittsburgh schools",
+          "baseline": {
+            "checked_at": "2026-12-27",
+            "footer_location": "Zelienople, Pennsylvania",
+            "source": "Chrome Google Web pws=0, results not personalized. Position among visible linked web headings. Measured during deployment before the new homepage appeared in the browser.",
+            "wire_article_on_first_page": false,
+            "wire_web_result_position": null,
+            "leading_relevant_sites": [
+              "pittsburghpa.gov",
+              "operationbetterblock.com",
+              "hillmanfoundation.com",
+              "wesa.fm"
+            ],
+            "linked_web_headings_checked": 7
+          },
+          "next_check": "2027-01-03",
+          "capture": "Check unchanged query and exact article on Google Web in Chrome, record footer, normal result position, competing outlets and GSC URL metrics separately."
+        },
+        {
+          "section": "news",
+          "slug": "pittsburgh-zara-lonergan-demolition-public-comment-december-2026",
+          "query": "Zara Street Lonergan Street Pittsburgh permits",
+          "baseline": {
+            "checked_at": "2026-12-27",
+            "footer_location": "Zelienople, Pennsylvania",
+            "source": "Chrome Google Web pws=0, results not personalized. Position among visible linked web headings. Measured during deployment before the new homepage appeared in the browser.",
+            "wire_article_on_first_page": false,
+            "wire_web_result_position": null,
+            "leading_relevant_sites": [
+              "pittsburghpa.gov",
+              "buildpermitradar.com",
+              "thepermitsheet.com",
+              "permitsbycounty.com"
+            ],
+            "linked_web_headings_checked": 9
+          },
+          "next_check": "2027-01-03",
+          "capture": "Check unchanged query and exact article on Google Web in Chrome, record footer, normal result position, competing outlets and GSC URL metrics separately."
+        }
+      ]
+    }
+  },
+  "search_submission_receipts": {
+    "date": "2026-12-27",
+    "indexnow": {
+      "http_status": 200,
+      "canonical_urls": [
+        "https://www.thepittsburghwire.com/news/pittsburgh-city-steps-construction-contract-november-2026",
+        "https://www.thepittsburghwire.com/news/pittsburgh-city-council-gun-violence-discussion-december-14-2026",
+        "https://www.thepittsburghwire.com/news/pittsburgh-zara-lonergan-demolition-public-comment-december-2026"
+      ],
+      "receipts": [
+        {
+          "urls": [
+            "https://www.thepittsburghwire.com/news/pittsburgh-city-steps-construction-contract-november-2026",
+            "https://www.thepittsburghwire.com/news/pittsburgh-city-council-gun-violence-discussion-december-14-2026",
+            "https://www.thepittsburghwire.com/news/pittsburgh-zara-lonergan-demolition-public-comment-december-2026"
+          ],
+          "submitted": "2026-12-28T01:03:01.349783+00:00",
+          "key_checked": true,
+          "http": 200,
+          "response": ""
+        }
+      ]
+    },
+    "brave": {
+      "directly_accepted_urls": [
+        "https://www.thepittsburghwire.com/news/pittsburgh-city-steps-construction-contract-november-2026",
+        "https://www.thepittsburghwire.com/news/pittsburgh-city-council-gun-violence-discussion-december-14-2026",
+        "https://www.thepittsburghwire.com/news/pittsburgh-zara-lonergan-demolition-public-comment-december-2026"
+      ],
+      "confirmation": "Success. Thank you for your submission."
+    },
+    "follow_up_batches": [
+      {
+        "date": "2026-12-27",
+        "urls": [
+          "https://www.thepittsburghwire.com/news/pittsburgh-city-steps-construction-contract-november-2026",
+          "https://www.thepittsburghwire.com/news/pittsburgh-city-council-gun-violence-discussion-december-14-2026",
+          "https://www.thepittsburghwire.com/news/pittsburgh-zara-lonergan-demolition-public-comment-december-2026"
+        ],
+        "indexnow_http_status": 200,
+        "brave_direct_confirmed": true
+      }
+    ]
+  },
+  "direct_brave_remaining": 0,
+  "related_commits": [
+    "78c6f02d8ad665c39a9f7c244e208311d026a8b8"
+  ],
+  "updated_navigation": {
+    "verification": [
+      {
+        "url": "https://www.thepittsburghwire.com/",
+        "status": 200,
+        "canonical": "https://www.thepittsburghwire.com/",
+        "verified": "2026-12-28T01:03:00.544866+00:00",
+        "linked": [],
+        "links_match": true,
+        "search_title": "Pittsburgh News & Neighborhood Stories | The Pittsburgh Wire",
+        "description": "Read positive Pittsburgh news about neighborhood projects, local business openings and community events. Find free activities, transit updates and resident guides.",
+        "paragraph_words": 2096
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/news/",
+        "status": 200,
+        "canonical": "https://www.thepittsburghwire.com/news/",
+        "verified": "2026-12-28T01:03:00.554705+00:00",
+        "linked": [
+          "https://www.thepittsburghwire.com/news/pittsburgh-city-steps-construction-contract-november-2026",
+          "https://www.thepittsburghwire.com/news/pittsburgh-city-council-gun-violence-discussion-december-14-2026",
+          "https://www.thepittsburghwire.com/news/pittsburgh-zara-lonergan-demolition-public-comment-december-2026"
+        ],
+        "links_match": true
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/news/neighborhoods/",
+        "status": 200,
+        "canonical": "https://www.thepittsburghwire.com/news/neighborhoods/",
+        "verified": "2026-12-28T01:03:00.546326+00:00",
+        "linked": [
+          "https://www.thepittsburghwire.com/news/pittsburgh-city-steps-construction-contract-november-2026",
+          "https://www.thepittsburghwire.com/news/pittsburgh-city-council-gun-violence-discussion-december-14-2026",
+          "https://www.thepittsburghwire.com/news/pittsburgh-zara-lonergan-demolition-public-comment-december-2026"
+        ],
+        "links_match": true
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/news/government/",
+        "status": 200,
+        "canonical": "https://www.thepittsburghwire.com/news/government/",
+        "verified": "2026-12-28T01:03:00.450290+00:00",
+        "linked": [
+          "https://www.thepittsburghwire.com/news/pittsburgh-city-council-gun-violence-discussion-december-14-2026"
+        ],
+        "links_match": true
+      }
+    ],
+    "indexnow_http": 200,
+    "brave_direct_confirmed": true,
+    "submitted": "2026-12-28T01:03:01.339228+00:00",
+    "receipt": {
+      "urls": [
+        "https://www.thepittsburghwire.com/",
+        "https://www.thepittsburghwire.com/news/",
+        "https://www.thepittsburghwire.com/news/neighborhoods/",
+        "https://www.thepittsburghwire.com/news/government/"
+      ],
+      "submitted": "2026-12-28T01:03:01.339228+00:00",
+      "key_checked": true,
+      "http": 200,
+      "response": ""
+    },
+    "scope": "Homepage, main news archive and two section archives, checked separately against the resulting production build for article links and homepage metadata and submitted directly to Brave and IndexNow."
+  }
+}
