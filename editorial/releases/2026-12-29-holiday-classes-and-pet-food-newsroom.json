@@ -725,7 +725,74 @@
           "query": "Allegheny County dog license 2027 Pittsburgh online fee",
           "canonical_url": "https://www.thepittsburghwire.com/news/pittsburgh-allegheny-county-dog-license-2027-prices-renewal-january",
           "next_check": "2027-01-05",
-          "capture": "Compare the same search in Chrome. Record date and actual Google location, at most ten readable page links and first competing operator, Wire site and target URL separately. Keep any location change visible and repeat January 29."
+          "capture": "Compare the same search in Chrome. Record date and actual Google location, at most ten readable page links and first competing operator, Wire site and target URL separately. Keep any location change visible and repeat January 29.",
+          "baseline": {
+            "captured_utc": "2026-12-29T06:40:39.352Z",
+            "wire_web_result_position": 4,
+            "wire_article_position": 4,
+            "wire_article_on_first_page": true,
+            "footer_location": "Zelienople, Pennsylvania",
+            "linked_web_headings_seen": 10,
+            "top_three_hosts": [
+              "www.alleghenycountytreasurer.us",
+              "www.alleghenycountytreasurer.us",
+              "www.padoglicense.com"
+            ],
+            "display_heading": "2027 dog licenses in Pittsburgh and Allegheny County",
+            "scope": "Direct Google in Chrome Web pws=0. Some old titles observed. No gain attributed to new release. Include original dates and changed seasonal nature at comparison.",
+            "links": [
+              {
+                "text": "Allegheny County Dog Licensing",
+                "url": "https://www.alleghenycountytreasurer.us/Licenses-and-Permits/Dog-License",
+                "host": "www.alleghenycountytreasurer.us"
+              },
+              {
+                "text": "Treasurer Announces Start of 2027 Dog License Sales ...",
+                "url": "https://www.alleghenycountytreasurer.us/News-articles/Dog-Licensing-Software-Launched",
+                "host": "www.alleghenycountytreasurer.us"
+              },
+              {
+                "text": "ePetLicensing.com - Apply. Pay. Print. Your Pet License ...",
+                "url": "https://www.padoglicense.com/",
+                "host": "www.padoglicense.com"
+              },
+              {
+                "text": "2027 dog licenses in Pittsburgh and Allegheny County",
+                "url": "https://www.thepittsburghwire.com/news/pittsburgh-allegheny-county-dog-license-2027-prices-renewal-january",
+                "host": "www.thepittsburghwire.com"
+              },
+              {
+                "text": "Apply for a Dog License",
+                "url": "https://www.pa.gov/services/pda/apply-for-a-dog-license",
+                "host": "www.pa.gov"
+              },
+              {
+                "text": "Sit, roll over, renew: Allegheny County unleashes new dog ...",
+                "url": "https://community.triblive.com/news/4200548",
+                "host": "community.triblive.com"
+              },
+              {
+                "text": "Dog Licenses - Pittsburgh, PA",
+                "url": "https://www.pittsburghpa.gov/Safety/Animal-Care-Control/Dog-Licenses",
+                "host": "www.pittsburghpa.gov"
+              },
+              {
+                "text": "Allegheny County launches online dog licensing portal",
+                "url": "https://www.facebook.com/100091497789731/posts/dog-owners-in-allegheny-county-pennsylvania-can-now-buy-and-renew-their-pet-lice/1097090516684198/",
+                "host": "www.facebook.com"
+              },
+              {
+                "text": "Allegheny County Unveils New Online Dog Licensing Portal",
+                "url": "https://www.petfriendlypa.com/dog-licensing-portal-pa/",
+                "host": "www.petfriendlypa.com"
+              },
+              {
+                "text": "Dog licenses - Allegheny County Treasurer Licensing",
+                "url": "https://alleghenycountytreasurerlicensing.onconcourse.com/dog-licenses",
+                "host": "alleghenycountytreasurerlicensing.onconcourse.com"
+              }
+            ]
+          }
         },
         {
           "slug": "pittsburgh-bookstore-local-author-submissions",
@@ -733,7 +800,74 @@
           "query": "Pgh Book Fest 2027 Writers Row application deadline",
           "canonical_url": "https://www.thepittsburghwire.com/news/pittsburgh-bookstore-local-author-submissions",
           "next_check": "2027-01-05",
-          "capture": "Compare the same search in Chrome. Record date and actual Google location, at most ten readable page links and first competing operator, Wire site and target URL separately. Keep any location change visible and repeat January 29."
+          "capture": "Compare the same search in Chrome. Record date and actual Google location, at most ten readable page links and first competing operator, Wire site and target URL separately. Keep any location change visible and repeat January 29.",
+          "baseline": {
+            "captured_utc": "2026-12-29T06:40:48.997Z",
+            "wire_web_result_position": null,
+            "wire_article_position": null,
+            "wire_article_on_first_page": false,
+            "footer_location": "Zelienople, Pennsylvania",
+            "linked_web_headings_seen": 10,
+            "top_three_hosts": [
+              "pghbookfest.org",
+              "pghbookfest.org",
+              "www.facebook.com"
+            ],
+            "display_heading": "",
+            "scope": "Direct Google in Chrome Web pws=0. Some old titles observed. No gain attributed to new release. Include original dates and changed seasonal nature at comparison.",
+            "links": [
+              {
+                "text": "Sixth Annual Pgh Book Fest",
+                "url": "https://pghbookfest.org/wp-content/uploads/2026/11/Pgh-Book-Fest-2027-Writers-Row-One-Pager.pdf",
+                "host": "pghbookfest.org"
+              },
+              {
+                "text": "Programming Applications",
+                "url": "https://pghbookfest.org/programming-applications/",
+                "host": "pghbookfest.org"
+              },
+              {
+                "text": "Author applications are now open for 2027 Pgh Book Fest ...",
+                "url": "https://www.facebook.com/pghbookfest/posts/author-applications-are-now-open-for-2027-pgh-book-fest-the-festival-takes-place/1739530588174965/",
+                "host": "www.facebook.com"
+              },
+              {
+                "text": "WRITER'S ROW APPLICATIONS ARE NOW OPEN ...",
+                "url": "https://www.instagram.com/p/C2IOansPGUS/?hl=en",
+                "host": "www.instagram.com"
+              },
+              {
+                "text": "Pgh Book Fest",
+                "url": "https://pghbookfest.org/",
+                "host": "pghbookfest.org"
+              },
+              {
+                "text": "Hey, authors! Your next chapter could start at Pgh Book ...",
+                "url": "https://www.facebook.com/pghbookfest/posts/hey-authors-your-next-chapter-could-start-at-pgh-book-fest-applications-are-open/1788255816635775/",
+                "host": "www.facebook.com"
+              },
+              {
+                "text": "Sixth Annual Pgh Book Fest",
+                "url": "https://pghbookfest.org/wp-content/uploads/2026/12/Pgh-Book-Fest-2027-Vendor-One-Pager.pdf",
+                "host": "pghbookfest.org"
+              },
+              {
+                "text": "Pgh book fest 2027 workshop applications open",
+                "url": "https://www.facebook.com/pghbookfest/posts/have-an-idea-worth-sharing-wed-love-to-hear-it-workshop-applications-are-open-fo/1806267654834591/",
+                "host": "www.facebook.com"
+              },
+              {
+                "text": "FAQs – Pgh Book Fest",
+                "url": "https://pghbookfest.org/faqs/",
+                "host": "pghbookfest.org"
+              },
+              {
+                "text": "Looking for PGH BOOK FEST books? If you're looking ...",
+                "url": "https://www.instagram.com/reel/DYQNrGSRqWw/",
+                "host": "www.instagram.com"
+              }
+            ]
+          }
         },
         {
           "slug": "pittsburgh-glass-center-first-class-options",
@@ -741,7 +875,74 @@
           "query": "Pittsburgh Glass Center beginner classes January 2027 prices",
           "canonical_url": "https://www.thepittsburghwire.com/news/pittsburgh-glass-center-first-class-options",
           "next_check": "2027-01-05",
-          "capture": "Compare the same search in Chrome. Record date and actual Google location, at most ten readable page links and first competing operator, Wire site and target URL separately. Keep any location change visible and repeat January 29."
+          "capture": "Compare the same search in Chrome. Record date and actual Google location, at most ten readable page links and first competing operator, Wire site and target URL separately. Keep any location change visible and repeat January 29.",
+          "baseline": {
+            "captured_utc": "2026-12-29T06:40:56.331Z",
+            "wire_web_result_position": 4,
+            "wire_article_position": null,
+            "wire_article_on_first_page": false,
+            "footer_location": "Zelienople, Pennsylvania",
+            "linked_web_headings_seen": 10,
+            "top_three_hosts": [
+              "www.pittsburghglasscenter.org",
+              "pittsburghglasscenter.coursestorm.com",
+              "badatfirst.com"
+            ],
+            "display_heading": "",
+            "scope": "Direct Google in Chrome Web pws=0. Some old titles observed. No gain attributed to new release. Include original dates and changed seasonal nature at comparison.",
+            "links": [
+              {
+                "text": "Classes",
+                "url": "https://www.pittsburghglasscenter.org/classes/",
+                "host": "www.pittsburghglasscenter.org"
+              },
+              {
+                "text": "Payment Plan Available | Pittsburgh Glass Center - CourseStorm",
+                "url": "https://pittsburghglasscenter.coursestorm.com/category/payment-plan-available?page=7",
+                "host": "pittsburghglasscenter.coursestorm.com"
+              },
+              {
+                "text": "Glass blowing classes in Pittsburgh - Bad at First",
+                "url": "https://badatfirst.com/pittsburgh/glass-blowing-classes/",
+                "host": "badatfirst.com"
+              },
+              {
+                "text": "Pittsburgh Glass Center sets January 6 and 11 scholarship ...",
+                "url": "https://www.thepittsburghwire.com/news/pittsburgh-glass-center-scholarships-january-2027",
+                "host": "www.thepittsburghwire.com"
+              },
+              {
+                "text": "Glass Mosaic Workshop with Pittsburgh Glass Center",
+                "url": "https://thewestmoreland.org/event/glass-mosaic-workshop-with-pittsburgh-glass-center/",
+                "host": "thewestmoreland.org"
+              },
+              {
+                "text": "In-School and Community Programs",
+                "url": "https://www.pittsburghglasscenter.org/in-school-and-community-programs/",
+                "host": "www.pittsburghglasscenter.org"
+              },
+              {
+                "text": "Plan a Visit",
+                "url": "https://www.pittsburghglasscenter.org/plan-a-visit/",
+                "host": "www.pittsburghglasscenter.org"
+              },
+              {
+                "text": "Hot Glass 1 - Pittsburgh Glass Center - CourseStorm",
+                "url": "https://pittsburghglasscenter.coursestorm.com/course/hot-glass-112",
+                "host": "pittsburghglasscenter.coursestorm.com"
+              },
+              {
+                "text": "Pittsburgh Glass Center: Home",
+                "url": "https://www.pittsburghglasscenter.org/",
+                "host": "www.pittsburghglasscenter.org"
+              },
+              {
+                "text": "Glass Making Class Pittsburgh",
+                "url": "https://www.facebook.com/fb-answers/glass-making-class-pittsburgh/",
+                "host": "www.facebook.com"
+              }
+            ]
+          }
         },
         {
           "slug": "pittsburgh-childrens-museum-fred-rogers-exhibit-2026",
@@ -749,7 +950,74 @@
           "query": "Children's Museum Pittsburgh Fred Rogers exhibit last day",
           "canonical_url": "https://www.thepittsburghwire.com/news/pittsburgh-childrens-museum-fred-rogers-exhibit-2026",
           "next_check": "2027-01-05",
-          "capture": "Compare the same search in Chrome. Record date and actual Google location, at most ten readable page links and first competing operator, Wire site and target URL separately. Keep any location change visible and repeat January 29."
+          "capture": "Compare the same search in Chrome. Record date and actual Google location, at most ten readable page links and first competing operator, Wire site and target URL separately. Keep any location change visible and repeat January 29.",
+          "baseline": {
+            "captured_utc": "2026-12-29T06:41:03.664Z",
+            "wire_web_result_position": null,
+            "wire_article_position": null,
+            "wire_article_on_first_page": false,
+            "footer_location": "Zelienople, Pennsylvania",
+            "linked_web_headings_seen": 10,
+            "top_three_hosts": [
+              "pittsburghkids.org",
+              "www.fredrogers.org",
+              "www.facebook.com"
+            ],
+            "display_heading": "",
+            "scope": "Direct Google in Chrome Web pws=0. Some old titles observed. No gain attributed to new release. Include original dates and changed seasonal nature at comparison.",
+            "links": [
+              {
+                "text": "It's a Beautiful Day to Be You",
+                "url": "https://pittsburghkids.org/exhibit/beautifulday/",
+                "host": "pittsburghkids.org"
+              },
+              {
+                "text": "Inspired by Mister Rogers, Daniel Tiger & Donkey Hodie ...",
+                "url": "https://www.fredrogers.org/2026/07/24/new-exhibit-childrens-museum-pittsburgh/",
+                "host": "www.fredrogers.org"
+              },
+              {
+                "text": "Donkey Hodie and Purple Panda meet and greet ...",
+                "url": "https://www.facebook.com/pittsburghkids/posts/to-celebrate-the-final-weeks-of-our-exhibit-its-a-beautiful-day-to-be-you-inspir/1573617361464246/",
+                "host": "www.facebook.com"
+              },
+              {
+                "text": "Inspired by Mister Rogers, Daniel Tiger & Donkey Hodie, ...",
+                "url": "https://pittsburghkids.org/wp-content/uploads/2026/09/CMP-FRP-BD2BU-Oct-Opening-FINAL-9.28.2026.pdf",
+                "host": "pittsburghkids.org"
+              },
+              {
+                "text": "Children's Museum of Pittsburgh: Home",
+                "url": "https://pittsburghkids.org/",
+                "host": "pittsburghkids.org"
+              },
+              {
+                "text": "The Children's Museum's new exhibit brings the kindness ...",
+                "url": "https://www.kidsburgh.org/the-childrens-museums-new-exhibit-brings-the-kindness-of-mister-rogers-daniel-tiger-donkey-hodie-to-local-families/",
+                "host": "www.kidsburgh.org"
+              },
+              {
+                "text": "It's a Beautiful Day to Be You: Inspired by Mister Rogers ...",
+                "url": "https://pittsburghkidsdesign.org/exhibit/its-a-beautiful-day-to-be-you/",
+                "host": "pittsburghkidsdesign.org"
+              },
+              {
+                "text": "Inspired by Mister Rogers",
+                "url": "https://pittsburghkids.org/wp-content/uploads/2026/07/CMP-FRP-BD2BU-July-2026-Press-Release-FINAL.pdf",
+                "host": "pittsburghkids.org"
+              },
+              {
+                "text": "Fred Rogers Exhibit",
+                "url": "https://www.fredrogersinstitute.org/exhibit",
+                "host": "www.fredrogersinstitute.org"
+              },
+              {
+                "text": "To celebrate the final weeks of our exhibit, It's a Beautiful ...",
+                "url": "https://www.instagram.com/p/DgiC_3DiDbm/",
+                "host": "www.instagram.com"
+              }
+            ]
+          }
         },
         {
           "slug": "pittsburgh-ellies-pet-pantry-stuff-a-doghouse-january-2027",
@@ -757,11 +1025,145 @@
           "query": "Pittsburgh pet food pantry January 2027 pickup",
           "canonical_url": "https://www.thepittsburghwire.com/news/pittsburgh-ellies-pet-pantry-stuff-a-doghouse-january-2027",
           "next_check": "2027-01-05",
-          "capture": "Compare the same search in Chrome. Record date and actual Google location, at most ten readable page links and first competing operator, Wire site and target URL separately. Keep any location change visible and repeat January 29."
+          "capture": "Compare the same search in Chrome. Record date and actual Google location, at most ten readable page links and first competing operator, Wire site and target URL separately. Keep any location change visible and repeat January 29.",
+          "baseline": {
+            "captured_utc": "2026-12-29T06:41:10.998Z",
+            "wire_web_result_position": 1,
+            "wire_article_position": 1,
+            "wire_article_on_first_page": true,
+            "footer_location": "Zelienople, Pennsylvania",
+            "linked_web_headings_seen": 10,
+            "top_three_hosts": [
+              "www.thepittsburghwire.com",
+              "www.post-gazette.com",
+              "humaneanimalrescue.org"
+            ],
+            "display_heading": "Pittsburgh pet food drive continues as Ellie's Pet Pantry heads ...",
+            "scope": "Direct Google in Chrome Web pws=0. Some old titles observed. No gain attributed to new release. Include original dates and changed seasonal nature at comparison.",
+            "links": [
+              {
+                "text": "Pittsburgh pet food drive continues as Ellie's Pet Pantry heads ...",
+                "url": "https://www.thepittsburghwire.com/news/pittsburgh-ellies-pet-pantry-stuff-a-doghouse-january-2027",
+                "host": "www.thepittsburghwire.com"
+              },
+              {
+                "text": "Helping paws and open hearts: Pet pantries offer food and ...",
+                "url": "https://www.post-gazette.com/culture/goodness/pet-food-pantries-food-banks-pittsburgh-KNY7YE7M7BD4BKW7RAFKCCVMXA/",
+                "host": "www.post-gazette.com"
+              },
+              {
+                "text": "Ellie's Pet Pantry - Humane Animal ...",
+                "url": "https://humaneanimalrescue.org/programs-and-services/other-programs/ellies-pet-pantry/",
+                "host": "humaneanimalrescue.org"
+              },
+              {
+                "text": "Household essentials and dog food assistance needed ...",
+                "url": "https://www.facebook.com/photo.php?fbid=1951914305827581&set=gm.2397606811001017&type=3",
+                "host": "www.facebook.com"
+              },
+              {
+                "text": "Humane Animal Rescue - “Ellie's Pet Pantry” NorthSide",
+                "url": "https://pittsburghfoodbank.org/resources/humane-animal-rescue-ellies-pet-pantry-northside/",
+                "host": "pittsburghfoodbank.org"
+              },
+              {
+                "text": "Pet Food Banks and Pantries in Pennsylvania",
+                "url": "https://lowcostvetnearme.com/pet-food-banks/pennsylvania/",
+                "host": "lowcostvetnearme.com"
+              },
+              {
+                "text": "Singing Winds Food Pantry",
+                "url": "https://www.cotraic.org/food-pantry",
+                "host": "www.cotraic.org"
+              },
+              {
+                "text": "The Dr. John P. Ruffing Pet Food Pantry and @ ...",
+                "url": "https://www.instagram.com/reel/DU6L260jw8j/",
+                "host": "www.instagram.com"
+              },
+              {
+                "text": "Free Pet Food Pantry in Pittsburgh - Outgoing",
+                "url": "https://www.outgoing.world/activity/free-pet-food-pantry-14a1312742ac",
+                "host": "www.outgoing.world"
+              },
+              {
+                "text": "Pittsburgh pet food pantry for those in need",
+                "url": "https://www.facebook.com/groups/shopbellevuepa/posts/2233708250878572/",
+                "host": "www.facebook.com"
+              }
+            ]
+          }
         }
       ]
     },
-    "search_attempt": "December 29, Chrome Google Web. The first query returned no readable set of web headings in this check. No ranks assigned. Retry when the result list is visible."
+    "search_method_note": "A separate headless check returned no list of links. Verified results below came from Google Web directly in the desktop Chrome window. Search footer showed Zelienople, Pennsylvania. No ranking change can be inferred from this snapshot.",
+    "publication_snapshot": [
+      {
+        "term": "Allegheny County dog license 2027 Pittsburgh online fee",
+        "checked": "2026-12-29T06:40:39.352Z",
+        "footer_location": "Zelienople, Pennsylvania",
+        "target": "https://www.thepittsburghwire.com/news/pittsburgh-allegheny-county-dog-license-2027-prices-renewal-january",
+        "wire_article": 4,
+        "headings_seen": 10,
+        "top_three_hosts": [
+          "www.alleghenycountytreasurer.us",
+          "www.alleghenycountytreasurer.us",
+          "www.padoglicense.com"
+        ]
+      },
+      {
+        "term": "Pgh Book Fest 2027 Writers Row application deadline",
+        "checked": "2026-12-29T06:40:48.997Z",
+        "footer_location": "Zelienople, Pennsylvania",
+        "target": "https://www.thepittsburghwire.com/news/pittsburgh-bookstore-local-author-submissions",
+        "wire_article": null,
+        "headings_seen": 10,
+        "top_three_hosts": [
+          "pghbookfest.org",
+          "pghbookfest.org",
+          "www.facebook.com"
+        ]
+      },
+      {
+        "term": "Pittsburgh Glass Center beginner classes January 2027 prices",
+        "checked": "2026-12-29T06:40:56.331Z",
+        "footer_location": "Zelienople, Pennsylvania",
+        "target": "https://www.thepittsburghwire.com/news/pittsburgh-glass-center-first-class-options",
+        "wire_article": null,
+        "headings_seen": 10,
+        "top_three_hosts": [
+          "www.pittsburghglasscenter.org",
+          "pittsburghglasscenter.coursestorm.com",
+          "badatfirst.com"
+        ]
+      },
+      {
+        "term": "Children's Museum Pittsburgh Fred Rogers exhibit last day",
+        "checked": "2026-12-29T06:41:03.664Z",
+        "footer_location": "Zelienople, Pennsylvania",
+        "target": "https://www.thepittsburghwire.com/news/pittsburgh-childrens-museum-fred-rogers-exhibit-2026",
+        "wire_article": null,
+        "headings_seen": 10,
+        "top_three_hosts": [
+          "pittsburghkids.org",
+          "www.fredrogers.org",
+          "www.facebook.com"
+        ]
+      },
+      {
+        "term": "Pittsburgh pet food pantry January 2027 pickup",
+        "checked": "2026-12-29T06:41:10.998Z",
+        "footer_location": "Zelienople, Pennsylvania",
+        "target": "https://www.thepittsburghwire.com/news/pittsburgh-ellies-pet-pantry-stuff-a-doghouse-january-2027",
+        "wire_article": 1,
+        "headings_seen": 10,
+        "top_three_hosts": [
+          "www.thepittsburghwire.com",
+          "www.post-gazette.com",
+          "humaneanimalrescue.org"
+        ]
+      }
+    ]
   },
   "newsroom_evidence": {
     "clock": "Early Tuesday, Dec. 29, 2026 in Pittsburgh. Public operator checks. No purchases, applications or reservations.",
