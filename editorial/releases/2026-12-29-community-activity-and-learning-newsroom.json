@@ -1,0 +1,1147 @@
+{
+  "date": "2026-12-29",
+  "status": "published_verified",
+  "production_commit": "034ea7e52daf36f6932f2b020f89540123df3a2e",
+  "quality_check": "Production body, sitemap, canonical and mobile Chrome paragraph checks. Each article exceeded 2000 words after excluding the first four paragraphs.",
+  "entries": [
+    {
+      "section": "news",
+      "slug": "pittsburgh-per-scholas-free-tech-training-january-2027",
+      "url": "https://www.thepittsburghwire.com/news/pittsburgh-per-scholas-free-tech-training-january-2027",
+      "status": "updated_verified",
+      "production_commit": "034ea7e52daf36f6932f2b020f89540123df3a2e",
+      "content_review": "Matched five campus titles to six local schedule rows. Compared the now elapsed December 28 coding deadline with its current three nonlocal choices. Confirmed February 2 deadline and February 16 remote start, differentiated Glassport from Pittsburgh and translated the workload into a schedule.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/pittsburgh-per-scholas-free-tech-training-january-2027",
+        "verified_at": "2026-12-29T05:38:14.358010+00:00",
+        "http": 200,
+        "words": 2995,
+        "body_sha256": "c7ab9a528a55cc7d5a2a39de922fe1037d5a26375a94f655aba4c2c569f18b19",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-29"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_after_four_lead_paragraphs": 2776,
+        "rendered_html_paragraph_count_with_jumps": 2995,
+        "visible_paragraph_words_chrome": 2995,
+        "count_note": "Counted visible main paragraphs. Excluded headings, related links and surrounding layout.",
+        "horizontal_overflow_px": 0,
+        "broken_fragment_targets": 0,
+        "main_sitemap_occurrences": 1,
+        "news_sitemap_occurrences": 1,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission.",
+        "brave_at": "2026-12-29T05:38:29.200Z",
+        "date_modified": "2026-12-29"
+      },
+      "follow_up_check_from": "2027-01-04",
+      "follow_up": "Check whether Pittsburgh coding returns after holiday closing. Reopen Feb 2 and 16 intake and details. Review Mar 15, 22 and 29, Apr 5 and 19, May 10 and 24 as listings turn.",
+      "follow_up_sources": [
+        "https://www.perscholas.org/locations/pittsburgh/",
+        "https://www.perscholas.org/learners/apply-now/?screen=contact",
+        "https://www.perscholas.org/courses/ai-native-software-development/?location=pittsburgh",
+        "https://www.perscholas.org/courses/ai-native-business-intelligence/?location=pittsburgh",
+        "https://www.perscholas.org/courses/ai-enabled-it-support/?location=pittsburgh",
+        "https://www.perscholas.org/courses/cybersecurity-with-ai-tools/?location=pittsburgh",
+        "https://www.perscholas.org/courses/aws-re-start/?location=pittsburgh",
+        "https://www.perscholas.org/courses/salesforce-administrator-with-agentforce/?location=pittsburgh",
+        "https://www.perscholas.org/learners/learner-support-team/",
+        "https://www.perscholas.org/learner/financial-resources/",
+        "https://www.perscholas.org/learners/how-to-apply/",
+        "https://www.perscholas.org/learners/income-policy/",
+        "https://www.perscholas.org/contact-admissions/",
+        "https://www.perscholas.org/learners/document-verification-portal/",
+        "https://www.perscholas.org/learners/work-authorization-policy/",
+        "https://www.perscholas.org/learners/apply-now/",
+        "https://www.perscholas.org/learners/learner-faqs/",
+        "https://www.perscholas.org/learner-interview-resources/"
+      ],
+      "related_links": [
+        "/news/homewood-entrepreneur-fridays-free-small-business-consulting",
+        "/neighborhoods/downtown/",
+        "/news/chatham-small-business-pitch-competition-pittsburgh-2027",
+        "/neighborhoods/crawford-roberts/"
+      ],
+      "source_check": {
+        "date": "2026-12-29",
+        "summary": "Matched five campus titles to six local schedule rows. Compared the now elapsed December 28 coding deadline with its current three nonlocal choices. Confirmed February 2 deadline and February 16 remote start, differentiated Glassport from Pittsburgh and translated the workload into a schedule."
+      },
+      "original_publication_date": "2026-12-28",
+      "follow_up_completed_on": "2026-12-29",
+      "previous_version": "Existing editorial page. Persistent URL and actual reporting update date.",
+      "previous_review": {
+        "reporting": "After December 28 move next Pittsburgh start and February 2 date to lead. Update January 4 after winter break and Jan 11 on preparation and coding launch. Recheck Feb 2 and 16, Mar 15, 22 and 29, Apr 5 and 19, May 10 and 24 for each city-specific intake.",
+        "recorded": "2026-12-29",
+        "completed": "2026-12-29"
+      },
+      "search_console": {
+        "status": "Awaiting direct URL inspection",
+        "next_check": "2027-01-02",
+        "coverage_note": "No matching performance row for the exact canonical filter. December 27 or 28 stories were new at or after the end of the November 30 to December 27 period. The May page has a trailing slash and no row. Keep missing values blank.",
+        "first_performance_check": "2027-01-29"
+      },
+      "follow_up_due_review": {
+        "performed": "2026-12-29",
+        "observation": "Matched five campus titles to six local schedule rows. Compared the now elapsed December 28 coding deadline with its current three nonlocal choices. Confirmed February 2 deadline and February 16 remote start, differentiated Glassport from Pittsburgh and translated the workload into a schedule.",
+        "next_check": "2027-01-04"
+      }
+    },
+    {
+      "section": "news",
+      "slug": "free-homework-help-pittsburgh-wilkinsburg-library-tutoring-january-2027",
+      "url": "https://www.thepittsburghwire.com/news/free-homework-help-pittsburgh-wilkinsburg-library-tutoring-january-2027",
+      "status": "updated_verified",
+      "production_commit": "034ea7e52daf36f6932f2b020f89540123df3a2e",
+      "content_review": "Checked the Wilkinsburg tutor form against 11 dates, counted 34 start options over six dates and 12 at or after 5 p.m. Distinguished a time choice from confirmed availability.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/free-homework-help-pittsburgh-wilkinsburg-library-tutoring-january-2027",
+        "verified_at": "2026-12-29T05:38:14.365142+00:00",
+        "http": 200,
+        "words": 2969,
+        "body_sha256": "591bf8330a61f9a37b0cedcc031b2c9fbf461e640290e0e55b0ebf71ce91bc4f",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-29"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_after_four_lead_paragraphs": 2751,
+        "rendered_html_paragraph_count_with_jumps": 2993,
+        "visible_paragraph_words_chrome": 2969,
+        "count_note": "Counted visible main paragraphs. Excluded headings, related links and surrounding layout.",
+        "horizontal_overflow_px": 0,
+        "broken_fragment_targets": 0,
+        "main_sitemap_occurrences": 1,
+        "news_sitemap_occurrences": 0,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission.",
+        "brave_at": "2026-12-29T05:38:32.502Z",
+        "date_modified": "2026-12-29"
+      },
+      "follow_up_check_from": "2026-12-30",
+      "follow_up": "Check the live choices Dec 30, Jan 3 and 4 ahead of Wilkinsburg tutoring and the school term. Confirm registration and attendance separately.",
+      "follow_up_sources": [
+        "https://wilkinsburg.librarycalendar.com/event/tutoring-ms-steph-2758",
+        "https://docs.google.com/forms/d/e/1FAIpQLSeaz9UXbFYdp2XJijTVaRX--STHI9nTejeM4QFSrSepcwJ7Tg/viewform",
+        "https://wilkinsburg.librarycalendar.com/event/tutoring-ms-steph-2759",
+        "https://wilkinsburg.librarycalendar.com/event/tutoring-ms-steph-2760",
+        "https://wilkinsburg.librarycalendar.com/event/tutoring-ms-steph-2761",
+        "https://wilkinsburg.librarycalendar.com/event/tutoring-ms-steph-2762",
+        "https://wilkinsburg.librarycalendar.com/event/tutoring-ms-steph-2763",
+        "https://wilkinsburg.librarycalendar.com/event/tutoring-ms-steph-2764",
+        "https://wilkinsburg.librarycalendar.com/event/tutoring-ms-steph-2765",
+        "https://wilkinsburg.librarycalendar.com/event/tutoring-ms-steph-2766",
+        "https://wilkinsburg.librarycalendar.com/event/tutoring-ms-steph-2767",
+        "https://wilkinsburg.librarycalendar.com/event/tutoring-ms-steph-2768",
+        "https://resources.finalsite.net/images/v1784221690/pghschoolsorg/rgkcjoroklzdfk98ojeq/PPS-2026-27-Calendar-11x17.pdf",
+        "https://wilkinsburglibrary.org/childrens-teens-library/",
+        "https://wilkinsburglibrary.org/hours-location/",
+        "https://wilkinsburglibrary.org/wp-content/uploads/2024/05/Policy-108-Childrens-room-policy.pdf",
+        "https://carnegielibrary.libanswers.com/info/faq/296208",
+        "https://lhh.tutor.com/?ProgramGUID=ceab9bcb-53a5-4ce1-9189-2924c9810eb1",
+        "https://www.mtlebanonlibrary.org/161/Learning-Resources",
+        "https://elibrary.einetwork.net/tutor-com-live-homework-help/",
+        "https://sewickleylibrary.org/kids/homework-help/",
+        "https://www.pghschools.org/departments/library-services/homepage",
+        "https://selfreg.einetwork.net/",
+        "https://wilkinsburglibrary.org/get-a-library-card/",
+        "https://wilkinsburg.librarycalendar.com/event/snow-dough-2825",
+        "https://wilkinsburg.librarycalendar.com/event/lego-challenge-winter-2824",
+        "https://www.gwensgirls.org/academic-support-initiative/",
+        "https://gwensgirls.org/contact-us/"
+      ],
+      "related_links": [
+        "/news/pittsburgh-school-break-january-18-20-camps-frick-scholarship-2027",
+        "/news/pittsburgh-library-biblio-plus-comics-plus-hoopla-january-2027"
+      ],
+      "source_check": {
+        "date": "2026-12-29",
+        "summary": "Checked the Wilkinsburg tutor form against 11 dates, counted 34 start options over six dates and 12 at or after 5 p.m. Distinguished a time choice from confirmed availability."
+      },
+      "original_publication_date": "2026-12-28",
+      "follow_up_completed_on": "2026-12-29",
+      "previous_version": "Existing editorial page. Persistent URL and actual reporting update date.",
+      "previous_review": {
+        "reporting": "Refresh Wilkinsburg form first Dec 29 and every library day to Jan 28. Match calendar to actual menu and timestamp count. Retire elapsed afternoons. Check Jan 4–7, 9, 11–15 semester lead, 18–21 break, 25–28. Replace January calendar Jan 29 using fresh source pages. Refresh library sign-in, hours and program-year discrepancy.",
+        "recorded": "2026-12-29",
+        "completed": "2026-12-29"
+      },
+      "search_console": {
+        "status": "Pending direct inspection",
+        "next_check": "2026-12-31",
+        "coverage_note": "No matching performance row for the exact canonical filter. December 27 or 28 stories were new at or after the end of the November 30 to December 27 period. The May page has a trailing slash and no row. Keep missing values blank.",
+        "first_performance_check": "2027-01-29"
+      },
+      "follow_up_due_review": {
+        "performed": "2026-12-29",
+        "observation": "Checked the Wilkinsburg tutor form against 11 dates, counted 34 start options over six dates and 12 at or after 5 p.m. Distinguished a time choice from confirmed availability.",
+        "next_check": "2026-12-30"
+      }
+    },
+    {
+      "section": "news",
+      "slug": "literacy-pittsburgh-tutor-training-beechview-shaler-oakland-2027",
+      "url": "https://www.thepittsburghwire.com/news/literacy-pittsburgh-tutor-training-beechview-shaler-oakland-2027",
+      "status": "updated_verified",
+      "production_commit": "034ea7e52daf36f6932f2b020f89540123df3a2e",
+      "content_review": "Compared the four public training dates with seven application choices, checked the three March and April additions and the March 7 Sunday option. Preserved address, host and transit detail.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/literacy-pittsburgh-tutor-training-beechview-shaler-oakland-2027",
+        "verified_at": "2026-12-29T05:38:14.371524+00:00",
+        "http": 200,
+        "words": 3072,
+        "body_sha256": "3fea42285ed41595f0e5ab1fdda94d8dc1d33d902909aa5d22274343ce416eaf",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-29"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_after_four_lead_paragraphs": 2835,
+        "rendered_html_paragraph_count_with_jumps": 3072,
+        "visible_paragraph_words_chrome": 3072,
+        "count_note": "Counted visible main paragraphs. Excluded headings, related links and surrounding layout.",
+        "horizontal_overflow_px": 0,
+        "broken_fragment_targets": 0,
+        "main_sitemap_occurrences": 1,
+        "news_sitemap_occurrences": 0,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission.",
+        "brave_at": "2026-12-29T05:38:35.800Z",
+        "date_modified": "2026-12-29"
+      },
+      "follow_up_check_from": "2027-01-05",
+      "follow_up": "Reopen the calendar and application Jan 5. Verify January 6 and 16, Feb 2 and 6 and March 5 and 7 and Apr 3. Retire forms as posted options close.",
+      "follow_up_sources": [
+        "https://www.literacypittsburgh.org/volunteer-training/",
+        "https://www.literacypittsburgh.org/literacy-tutor/",
+        "https://www.literacypittsburgh.org/volunteer-application/",
+        "https://www.literacypittsburgh.org/news/being-tutor-faq/",
+        "https://www.literacypittsburgh.org/school-tutoring-signup/",
+        "https://www.literacypittsburgh.org/sign-up-now/",
+        "https://www.rideprt.org/developerresources/",
+        "https://www.rideprt.org/developerresources/GTFS.zip",
+        "https://rideprt.org/service-alerts-and-updates/detours/",
+        "https://www.rideprt.org/Services/plan-your-trip/",
+        "https://shalerlibrary.org/location/visit/",
+        "https://rideprt.org/fares-and-payment",
+        "https://www.literacypittsburgh.org/contact/"
+      ],
+      "related_links": [
+        "/news/free-homework-help-pittsburgh-wilkinsburg-library-tutoring-january-2027",
+        "/neighborhoods/beechview/",
+        "/neighborhoods/west-oakland/"
+      ],
+      "source_check": {
+        "date": "2026-12-29",
+        "summary": "Compared the four public training dates with seven application choices, checked the three March and April additions and the March 7 Sunday option. Preserved address, host and transit detail."
+      },
+      "original_publication_date": "2026-12-28",
+      "follow_up_completed_on": "2026-12-29",
+      "previous_version": "Existing editorial page. Persistent URL and actual reporting update date.",
+      "previous_review": {
+        "reporting": "Check training availability and routes before Jan 6, 16 and Feb 2. Clear elapsed sessions and recheck PRT schedule in February.",
+        "recorded": "2027-01-05",
+        "completed": "2026-12-29"
+      },
+      "search_console": {
+        "status": "Pending direct inspection",
+        "next_check": "2026-12-31",
+        "coverage_note": "No matching performance row for the exact canonical filter. December 27 or 28 stories were new at or after the end of the November 30 to December 27 period. The May page has a trailing slash and no row. Keep missing values blank.",
+        "first_performance_check": "2027-01-29"
+      },
+      "follow_up_due_review": {
+        "performed": "2026-12-29",
+        "observation": "Compared the four public training dates with seven application choices, checked the three March and April additions and the March 7 Sunday option. Preserved address, host and transit detail.",
+        "next_check": "2027-01-05"
+      }
+    },
+    {
+      "section": "news",
+      "slug": "free-pittsburgh-teen-museum-events-wintertide-kamin-2027",
+      "url": "https://www.thepittsburghwire.com/news/free-pittsburgh-teen-museum-events-wintertide-kamin-2027",
+      "status": "updated_verified",
+      "production_commit": "034ea7e52daf36f6932f2b020f89540123df3a2e",
+      "content_review": "Read organizer calendar, Oakland public event time, admission categories and teen eligibility. Checked 1 to 4 p.m. against a 10 a.m. form and corrected previous-day call advice.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/free-pittsburgh-teen-museum-events-wintertide-kamin-2027",
+        "verified_at": "2026-12-29T05:38:14.376865+00:00",
+        "http": 200,
+        "words": 2473,
+        "body_sha256": "901172faa4dfccd4eebf862830ac7213b770fb0b28881d529b8308c92ae51355",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-29"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_after_four_lead_paragraphs": 2126,
+        "rendered_html_paragraph_count_with_jumps": 2473,
+        "visible_paragraph_words_chrome": 2473,
+        "count_note": "Counted visible main paragraphs. Excluded headings, related links and surrounding layout.",
+        "horizontal_overflow_px": 0,
+        "broken_fragment_targets": 0,
+        "main_sitemap_occurrences": 1,
+        "news_sitemap_occurrences": 0,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission.",
+        "brave_at": "2026-12-29T05:38:39.033Z",
+        "date_modified": "2026-12-29"
+      },
+      "follow_up_check_from": "2026-12-29",
+      "follow_up": "After 4 p.m. Tue Dec 29 remove elapsed teen lounge invitation, then check Jan 7 registration.",
+      "follow_up_sources": [
+        "https://kaminsciencecenter.org/events/teen-nights/",
+        "https://carnegiemnh.org/event/wintertide-teen-lounge/",
+        "https://my.carnegiemuseums.org/440/179022?site=MNH",
+        "https://carnegiemnh.org/event/wintertide-2026-2026-12-29/",
+        "https://carnegiemnh.org/visitor-information/",
+        "https://carnegiemnh.org/visitor-policies/",
+        "https://kaminsciencecenter.org/exhibits/sports360/",
+        "https://kaminsciencecenter.org/visit/accessibility/",
+        "https://kaminsciencecenter.org/visit/parking/",
+        "https://www.rideprt.org/Services/riding-the-t/",
+        "https://carnegiemuseums.org/membership/free-teen-membership/"
+      ],
+      "related_links": [
+        "/news/pittsburgh-winter-break-camps-december-2026",
+        "/guides/read-transit-service-alert/",
+        "/news/pittsburgh-rad-pass-library-card-tickets-guide"
+      ],
+      "source_check": {
+        "date": "2026-12-29",
+        "summary": "Read organizer calendar, Oakland public event time, admission categories and teen eligibility. Checked 1 to 4 p.m. against a 10 a.m. form and corrected previous-day call advice."
+      },
+      "original_publication_date": "2026-12-27",
+      "follow_up_completed_on": "2026-12-29",
+      "previous_version": "Existing editorial page. Persistent URL and actual reporting update date.",
+      "previous_review": {
+        "reporting": "Check admission for the Oakland teen event before 1 p.m. Move it into the past after 4 p.m. Check Kamin reservations January 7.",
+        "recorded": "2026-12-29",
+        "completed": "2026-12-29"
+      },
+      "search_console": {
+        "status": "Awaiting direct URL inspection",
+        "next_check": "2027-01-02",
+        "coverage_note": "No matching performance row for the exact canonical filter. December 27 or 28 stories were new at or after the end of the November 30 to December 27 period. The May page has a trailing slash and no row. Keep missing values blank.",
+        "first_performance_check": "2027-01-29"
+      },
+      "follow_up_due_review": {
+        "performed": "2026-12-29",
+        "observation": "Read organizer calendar, Oakland public event time, admission categories and teen eligibility. Checked 1 to 4 p.m. against a 10 a.m. form and corrected previous-day call advice.",
+        "next_check": "2026-12-29"
+      }
+    },
+    {
+      "section": "news",
+      "slug": "kamin-science-center-half-price-holiday-admission-pittsburgh-2026",
+      "url": "https://www.thepittsburghwire.com/news/kamin-science-center-half-price-holiday-admission-pittsburgh-2026",
+      "status": "updated_verified",
+      "production_commit": "034ea7e52daf36f6932f2b020f89540123df3a2e",
+      "content_review": "Opened all six noon tabs beginning Dec 29 through Jan 3. Confirmed three ticket prices, retained Dec 29 after-opening action and removed Monday time options. No reservations.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/kamin-science-center-half-price-holiday-admission-pittsburgh-2026",
+        "verified_at": "2026-12-29T05:38:14.384453+00:00",
+        "http": 200,
+        "words": 2685,
+        "body_sha256": "9493360bce21b5bbb833ce0b8f2306f05f66e1cc14de3e1e443a411722314614",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-29"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_after_four_lead_paragraphs": 2419,
+        "rendered_html_paragraph_count_with_jumps": 2685,
+        "visible_paragraph_words_chrome": 2685,
+        "count_note": "Counted visible main paragraphs. Excluded headings, related links and surrounding layout.",
+        "horizontal_overflow_px": 0,
+        "broken_fragment_targets": 0,
+        "main_sitemap_occurrences": 1,
+        "news_sitemap_occurrences": 0,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission.",
+        "brave_at": "2026-12-29T05:38:42.311Z",
+        "date_modified": "2026-12-29"
+      },
+      "follow_up_check_from": "2026-12-29",
+      "follow_up": "Recheck Jan 1 through Jan 3 noon ticket categories after 10 a.m. Dec 29 and each morning through Jan 3. Remove elapsed dates at closing.",
+      "follow_up_sources": [
+        "https://my.carnegiemuseums.org/",
+        "https://kaminsciencecenter.org/holiday/",
+        "https://my.carnegiemuseums.org/events/kamin-general-admission26?endDate=2027-01-03&kid=1&site=KSC&startDate=2026-11-28&view=list",
+        "https://kaminsciencecenter.org/visit/hours-and-closures/",
+        "https://my.carnegiemuseums.org/176940/178130",
+        "https://my.carnegiemuseums.org/176940/176941",
+        "https://my.carnegiemuseums.org/176940/176942",
+        "https://kaminsciencecenter.org/visit/pricing-and-tickets/",
+        "https://kaminsciencecenter.org/exhibits/requin-submarine/",
+        "https://kaminsciencecenter.org/exhibits/miniature-railroad/",
+        "https://baynelibrary.org/about/history/",
+        "https://kaminsciencecenter.org/exhibits/little-learner-clubhouse/",
+        "https://kaminsciencecenter.org/visit/parking/",
+        "https://kaminsciencecenter.org/visit/",
+        "https://kaminsciencecenter.org/visit/accessibility/"
+      ],
+      "related_links": [
+        "/news/highmark-first-night-pittsburgh-new-years-eve-2027",
+        "/news/free-pittsburgh-teen-museum-events-wintertide-kamin-2027",
+        "/guides/read-transit-service-alert/",
+        "/guides/plan-kamin-science-center-visit/"
+      ],
+      "source_check": {
+        "date": "2026-12-29",
+        "summary": "Opened all six noon tabs beginning Dec 29 through Jan 3. Confirmed three ticket prices, retained Dec 29 after-opening action and removed Monday time options. No reservations."
+      },
+      "original_publication_date": "2026-11-29",
+      "follow_up_completed_on": "2026-12-29",
+      "previous_version": "Existing editorial page. Persistent URL and actual reporting update date.",
+      "previous_review": {
+        "reporting": "Check January 1–3 ticket availability after offices open. Retire December 28 slots at close, then confirm holiday booking December 31 and January 3.",
+        "recorded": "2026-12-29",
+        "completed": "2026-12-29"
+      },
+      "search_console": {
+        "inspection_date": "2026-12-27",
+        "inspection": "URL is on Google, pre-release version.",
+        "next_check": "2026-12-30",
+        "request_result": "Indexing requested. Added to priority crawl queue.",
+        "performance_baseline": {
+          "source": "Verified property in Chrome. Google Search Console Web, seven exact canonical pages via anchored expression. Individual page row.",
+          "start": "2026-11-30",
+          "end": "2026-12-27",
+          "clicks": 0,
+          "impressions": 43,
+          "ctr_percent": 0.0,
+          "average_position": 6.3,
+          "next_check": "2027-01-29",
+          "comparison_instruction": "Compare Dec 29 through Jan 25. Document which time-sensitive road notices and bakery calendars changed."
+        }
+      },
+      "follow_up_due_review": {
+        "performed": "2026-12-29",
+        "observation": "Opened all six noon tabs beginning Dec 29 through Jan 3. Confirmed three ticket prices, retained Dec 29 after-opening action and removed Monday time options. No reservations.",
+        "next_check": "2026-12-29"
+      }
+    },
+    {
+      "section": "news",
+      "slug": "pittsburgh-record-shops-concert-visit-guide",
+      "url": "https://www.thepittsburghwire.com/news/pittsburgh-record-shops-concert-visit-guide",
+      "status": "updated_verified",
+      "production_commit": "034ea7e52daf36f6932f2b020f89540123df3a2e",
+      "content_review": "Compared official Government Center calendar with operator-linked ticket screens and artist dates. Highlighted the $10 plus $1.79 Jan 5 show and kept price limits explicit for Etix. No cart actions.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/pittsburgh-record-shops-concert-visit-guide",
+        "verified_at": "2026-12-29T05:38:14.389387+00:00",
+        "http": 200,
+        "words": 3098,
+        "body_sha256": "c1b299ade98442d4829345382ec70f58226438994b0041dc7a75dce219a973f8",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-29"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_after_four_lead_paragraphs": 2842,
+        "rendered_html_paragraph_count_with_jumps": 3129,
+        "visible_paragraph_words_chrome": 3098,
+        "count_note": "Counted visible main paragraphs. Excluded headings, related links and surrounding layout.",
+        "horizontal_overflow_px": 0,
+        "broken_fragment_targets": 0,
+        "main_sitemap_occurrences": 1,
+        "news_sitemap_occurrences": 0,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission.",
+        "brave_at": "2026-12-29T05:38:45.599Z",
+        "date_modified": "2026-12-29"
+      },
+      "follow_up_check_from": "2026-12-31",
+      "follow_up": "Check Jan 5 and Jan 17 promoter pages Dec 31 then Jan 3, 5, 10 and 17. Resolve status of January versus February dates. Recheck at source before quoting final charges.",
+      "follow_up_sources": [
+        "https://www.thegovernmentcenter.com/",
+        "https://www.thegovernmentcenter.com/events/john-davis-the-cicadas-peter-peter-hughes",
+        "https://events.humanitix.com/john-davis-and-the-cicadas-peter-peter-hughes",
+        "https://events.humanitix.com/john-davis-and-the-cicadas-peter-peter-hughes/tickets",
+        "https://peterpeterhughes.bandcamp.com/album/half-staff-blues",
+        "https://hellbendervinyl.com/pages/pittsburgh",
+        "https://hellbendervinyl.com/pages/about",
+        "https://johnhdavis.com/2026/11/14/tour-announcement/",
+        "https://jdsoundbite.bandcamp.com/album/i-saw-sonora-hypnotized",
+        "https://www.thegovernmentcenter.com/event/list",
+        "https://www.thegovernmentcenter.com/events/eliza-edens-julianna-warner-vireo",
+        "https://events.humanitix.com/eliza-edens-julianna-warner-vireo",
+        "https://events.humanitix.com/eliza-edens-julianna-warner-vireo/tickets",
+        "https://events.humanitix.com/instrument-sects-populator",
+        "https://events.humanitix.com/instrument-sects-populator/tickets",
+        "https://www.thegovernmentcenter.com/contact",
+        "https://www.thegovernmentcenter.com/about",
+        "https://www.preservingconcerts.com/about-1",
+        "https://www.preservingconcerts.com/services-7",
+        "https://druskyentertainment.com/event/divorced-dad-rock-new-years-eve/preserving/",
+        "https://www.preservingconcerts.com/events/divorced-dad-rock-night",
+        "https://www.preservingconcerts.com/contact",
+        "https://www.instagram.com/preservingrecordshop/",
+        "https://druskyentertainment.com/venue/preserving/",
+        "https://druskyentertainment.com/event/annisokay/preserving/",
+        "https://www.preservingconcerts.com/shows"
+      ],
+      "related_links": [
+        "/directory/the-government-center/",
+        "/news/highmark-first-night-pittsburgh-new-years-eve-2027",
+        "/directory/preserving-record-shop/",
+        "/news/pittsburgh-record-stores-three-vinyl-shopping-stops",
+        "/news/pittsburgh-record-collection-selling-guide"
+      ],
+      "source_check": {
+        "date": "2026-12-29",
+        "summary": "Compared official Government Center calendar with operator-linked ticket screens and artist dates. Highlighted the $10 plus $1.79 Jan 5 show and kept price limits explicit for Etix. No cart actions."
+      },
+      "original_publication_date": "2026-11-08",
+      "follow_up_completed_on": "2026-12-29",
+      "previous_version": "Existing editorial page. Persistent URL and actual reporting update date.",
+      "previous_review": {
+        "reporting": "Confirm promoter and ticket links Dec 29–31. Retire New Year’s Eve Jan 1. Refresh store hours Jan 3, 10, 17 and 24. Recheck Eliza Edens date with both calendars and seller, January 17 show and Jan 18 record before and after release. Update Jan 20–21 and Feb 17–18 concert details.",
+        "recorded": "2026-12-29",
+        "completed": "2026-12-29"
+      },
+      "search_console": {
+        "status": "Pending direct inspection",
+        "next_check": "2026-12-31",
+        "performance_baseline": {
+          "source": "Verified property in Chrome. Google Search Console Web, seven exact canonical pages via anchored expression. Individual page row.",
+          "start": "2026-11-30",
+          "end": "2026-12-27",
+          "clicks": 0,
+          "impressions": 14,
+          "ctr_percent": 0.0,
+          "average_position": 6.8,
+          "next_check": "2027-01-29",
+          "comparison_instruction": "Compare Dec 29 through Jan 25. Document which time-sensitive road notices and bakery calendars changed."
+        }
+      },
+      "follow_up_due_review": {
+        "performed": "2026-12-29",
+        "observation": "Compared official Government Center calendar with operator-linked ticket screens and artist dates. Highlighted the $10 plus $1.79 Jan 5 show and kept price limits explicit for Etix. No cart actions.",
+        "next_check": "2026-12-31"
+      }
+    },
+    {
+      "section": "news",
+      "slug": "independent-bookstores-pittsburgh-area-five-stops",
+      "url": "https://www.thepittsburghwire.com/news/independent-bookstores-pittsburgh-area-five-stops",
+      "status": "updated_verified",
+      "production_commit": "034ea7e52daf36f6932f2b020f89540123df3a2e",
+      "content_review": "Read the literary festival call, posted contract and registration timetable, venue calendar and January events. March 12 signature date, January category deadlines and $150 workshop terms. Availability unconfirmed.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/independent-bookstores-pittsburgh-area-five-stops",
+        "verified_at": "2026-12-29T05:38:14.393974+00:00",
+        "http": 200,
+        "words": 3003,
+        "body_sha256": "ab4fb0d379129c3466dc5b3d030f5d384d36658f48585a1f57ff2e101d81c78e",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-29"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_after_four_lead_paragraphs": 2797,
+        "rendered_html_paragraph_count_with_jumps": 3003,
+        "visible_paragraph_words_chrome": 3026,
+        "count_note": "Counted visible main paragraphs. Excluded headings, related links and surrounding layout.",
+        "horizontal_overflow_px": 0,
+        "broken_fragment_targets": 0,
+        "main_sitemap_occurrences": 1,
+        "news_sitemap_occurrences": 0,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission.",
+        "brave_at": "2026-12-29T05:38:48.866Z",
+        "date_modified": "2026-12-29"
+      },
+      "follow_up_check_from": "2027-01-04",
+      "follow_up": "Verify cap and Writers’ Row on Jan 4. Retire elapsed window and confirm Jan 31 and Mar 12 contract language with festival. Confirm launch and January shop calendars.",
+      "follow_up_sources": [
+        "https://mainstreetragbookstore.com/product/where-the-rivers-meet-a-main-street-rag-anthology/",
+        "https://mainstreetrag.com/where-the-rivers-meet-anthology/",
+        "https://cityofasylum.org/program/pgh-writes-where-the-rivers-meet-pittsburgh-poems-book-launch-with-20-poets/",
+        "https://cityofasylumbooks.org/contact-us",
+        "https://cityofasylumbooks.org/about-us",
+        "https://cityofasylum.org/program/world-literature-elif-shafaks-in-one-brief-moment-all-eternity-with-anderson-tepper/",
+        "https://whitewhalebookstore.com/events/",
+        "https://whitewhalebookstore.com/",
+        "https://penguinbookshop.com/event/2027-01-11/court-forgotten-melody-midnight-pick",
+        "https://penguinbookshop.com/events/2027/01",
+        "https://penguinbookshop.com/current-store-info",
+        "https://www.riverstonebookstore.com/events/riverstone-around-the-globe-mc-ft-centroeuropa",
+        "https://www.riverstonebookstore.com/",
+        "https://www.riverstonebookstore.com/events/squirrel-hill-book-club-ft-the-world-according-to-garp",
+        "https://www.riverstonebookstore.com/events/riverstone-romantics-book-club-ft-bedside-manner",
+        "https://beyondbedtimebooks.com/",
+        "https://cityofasylum.org/program/pgh-writes-youth-poet-laureate-of-allegheny-county-2026-2027-commencement-reading/",
+        "https://cityofasylum.org/programs/month/2027-01/",
+        "https://pghbookfest.org/programming-applications/",
+        "https://pghbookfest.org/wp-content/uploads/2026/11/Pgh-Book-Fest-2027-Writers-Row-One-Pager.pdf",
+        "https://pghbookfest.org/wp-content/uploads/2026/12/Pgh-Book-Fest-2027-Workshops-One-Pager.pdf"
+      ],
+      "related_links": [
+        "/news/pittsburgh-library-yarn-swaps-knitting-crochet-january-2027",
+        "/directory/white-whale-bookstore/",
+        "/neighborhoods/bloomfield/",
+        "/directory/penguin-bookshop/",
+        "/municipalities/sewickley-borough/",
+        "/directory/riverstone-books-mccandless/",
+        "/directory/riverstone-books-squirrel-hill/",
+        "/municipalities/dormont-borough/",
+        "/news/pittsburgh-bookstore-local-author-submissions"
+      ],
+      "source_check": {
+        "date": "2026-12-29",
+        "summary": "Read the literary festival call, posted contract and registration timetable, venue calendar and January events. March 12 signature date, January category deadlines and $150 workshop terms. Availability unconfirmed."
+      },
+      "original_publication_date": "2026-10-09",
+      "follow_up_completed_on": "2026-12-29",
+      "previous_version": "Existing editorial page. Persistent URL and actual reporting update date.",
+      "previous_review": {
+        "reporting": "Open festival program listings Dec 29, Jan 2 and Jan 4 before retaining the Jan 4 application invite. Retire when closed. Verify the Jan 13 and Jan 18 store dates, Jan 31 poetry event and workshop fee.",
+        "recorded": "2026-12-29",
+        "completed": "2026-12-29"
+      },
+      "search_console": {
+        "status": "Pending direct inspection",
+        "next_check": "2026-12-31",
+        "performance_baseline": {
+          "source": "Verified property in Chrome. Google Search Console Web, seven exact canonical pages via anchored expression. Individual page row.",
+          "start": "2026-11-30",
+          "end": "2026-12-27",
+          "clicks": 1,
+          "impressions": 256,
+          "ctr_percent": 0.4,
+          "average_position": 10.1,
+          "next_check": "2027-01-29",
+          "comparison_instruction": "Compare Dec 29 through Jan 25. Document which time-sensitive road notices and bakery calendars changed."
+        }
+      },
+      "follow_up_due_review": {
+        "performed": "2026-12-29",
+        "observation": "Read the literary festival call, posted contract and registration timetable, venue calendar and January events. March 12 signature date, January category deadlines and $150 workshop terms. Availability unconfirmed.",
+        "next_check": "2027-01-04"
+      }
+    },
+    {
+      "section": "news",
+      "slug": "noon-years-eve-pittsburgh-kids-free-parties-december-31-2026",
+      "url": "https://www.thepittsburghwire.com/news/noon-years-eve-pittsburgh-kids-free-parties-december-31-2026",
+      "status": "updated_verified",
+      "production_commit": "034ea7e52daf36f6932f2b020f89540123df3a2e",
+      "content_review": "Reopened the two Penn Hills children forms, teen page, Green Tree no-registration instructions and Bakery Square waitlist. Compared separate room and arrival needs for families with siblings.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/noon-years-eve-pittsburgh-kids-free-parties-december-31-2026",
+        "verified_at": "2026-12-29T05:38:14.398525+00:00",
+        "http": 200,
+        "words": 3523,
+        "body_sha256": "b6aa00ca5668935045dc9f946d443a8cca334287285e0334f75dd32217c6c90a",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-29"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_after_four_lead_paragraphs": 3272,
+        "rendered_html_paragraph_count_with_jumps": 3551,
+        "visible_paragraph_words_chrome": 3523,
+        "count_note": "Counted visible main paragraphs. Excluded headings, related links and surrounding layout.",
+        "horizontal_overflow_px": 0,
+        "broken_fragment_targets": 0,
+        "main_sitemap_occurrences": 1,
+        "news_sitemap_occurrences": 0,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission.",
+        "brave_at": "2026-12-29T05:38:52.133Z",
+        "date_modified": "2026-12-29"
+      },
+      "follow_up_check_from": "2026-12-30",
+      "follow_up": "Check all Penn Hills age entries and Green Tree holiday program, East End waitlist Dec 30 and 31. Retire after countdown Jan 1.",
+      "follow_up_sources": [
+        "https://www.bakery-square.com/events/noon-years-eve-2026?edid=1913",
+        "https://greentreepl.librarycalendar.com/event/noon-years-eve-party-5430",
+        "https://www.greentreelibrary.org/about/location-hours-contact-us.html",
+        "https://pennhills.librarycalendar.com/event/noon-years-eve-storytime-21039",
+        "https://pennhills.librarycalendar.com/event/maker-lab-party-props-21040",
+        "https://pennhillslibrary.org/location/visit/",
+        "https://pennhills.librarycalendar.com/events/upcoming",
+        "https://pennhills.librarycalendar.com/event/noon-years-eve-22021",
+        "https://www.pittsburghzoo.org/event/noon-years-eve/",
+        "https://www.pittsburghzoo.org/plan-your-visit/",
+        "https://www.pittsburghzoo.org/plan-your-visit/zoo-map/",
+        "https://pittsburghkids.org/tickets/",
+        "https://pittsburghkids.org/privatecal/list/",
+        "https://pittsburghkids.org/visit/plan-your-visit/directions-and-parking/",
+        "https://secure.pittsburghkids.org/2739/4612",
+        "https://pittsburghkids.org/visit/plan-your-visit/admission-discounts/"
+      ],
+      "related_links": [
+        "/news/pittsburgh-library-biblio-plus-comics-plus-hoopla-january-2027",
+        "/news/pittsburgh-zoo-penguins-on-parade-winter-2026-2027",
+        "/news/neville-roller-drome-october-skating-lessons-guide",
+        "/news/highmark-first-night-pittsburgh-new-years-eve-2027",
+        "/news/pittsburgh-christmas-new-years-holiday-services-2026-2027",
+        "/news/pittsburgh-public-schools-winter-break-2026-2027"
+      ],
+      "source_check": {
+        "date": "2026-12-29",
+        "summary": "Reopened the two Penn Hills children forms, teen page, Green Tree no-registration instructions and Bakery Square waitlist. Compared separate room and arrival needs for families with siblings."
+      },
+      "original_publication_date": "2026-12-28",
+      "follow_up_completed_on": "2026-12-29",
+      "previous_version": "Existing editorial page. Persistent URL and actual reporting update date.",
+      "previous_review": {
+        "reporting": "Reopen both Penn Hills age forms and teen listing, walk-in Green Tree times and the East End waitlist Dec 29–31. Dec 31 morning confirm tickets, cancellations and fees, remove invitations on Jan 1 and record the dated schedule in past tense. Replace early pickup and afternoon invites once finished.",
+        "recorded": "2026-12-29",
+        "completed": "2026-12-29"
+      },
+      "search_console": {
+        "status": "Pending direct inspection",
+        "next_check": "2026-12-31",
+        "coverage_note": "No matching performance row for the exact canonical filter. December 27 or 28 stories were new at or after the end of the November 30 to December 27 period. The May page has a trailing slash and no row. Keep missing values blank.",
+        "first_performance_check": "2027-01-29"
+      },
+      "follow_up_due_review": {
+        "performed": "2026-12-29",
+        "observation": "Reopened the two Penn Hills children forms, teen page, Green Tree no-registration instructions and Bakery Square waitlist. Compared separate room and arrival needs for families with siblings.",
+        "next_check": "2026-12-30"
+      }
+    },
+    {
+      "section": "news",
+      "slug": "59th-carnegie-international-pittsburgh-art-2026",
+      "url": "https://www.thepittsburghwire.com/news/59th-carnegie-international-pittsburgh-art-2026/",
+      "status": "updated_verified",
+      "production_commit": "034ea7e52daf36f6932f2b020f89540123df3a2e",
+      "content_review": "Reopened the Carnegie Institute holiday calendar, admission pages and tour schedules. Confirmed Dec 29 exceptional Tuesday, Dec 31 shortening and extended Jan 2–3 evenings. Added timed itinerary with Oakland teen lounge eligibility.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/59th-carnegie-international-pittsburgh-art-2026/",
+        "verified_at": "2026-12-29T05:38:14.402684+00:00",
+        "http": 200,
+        "words": 2949,
+        "body_sha256": "e7a98a4df81ce9a4c0a3639b6e3f9694e776819b00c1a61ede0171d9206ea30f",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-29"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_after_four_lead_paragraphs": 2677,
+        "rendered_html_paragraph_count_with_jumps": 2974,
+        "visible_paragraph_words_chrome": 2949,
+        "count_note": "Counted visible main paragraphs. Excluded headings, related links and surrounding layout.",
+        "horizontal_overflow_px": 0,
+        "broken_fragment_targets": 0,
+        "main_sitemap_occurrences": 1,
+        "news_sitemap_occurrences": 0,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission.",
+        "brave_at": "2026-12-29T05:38:55.400Z",
+        "date_modified": "2026-12-29"
+      },
+      "follow_up_check_from": "2026-12-30",
+      "follow_up": "Verify Dec 30 screening, Dec 31 early close, Jan 2 tours and closing Jan 3. Replace elapsed weekday and holiday offers, check the holiday rooms Jan 10.",
+      "follow_up_sources": [
+        "https://carnegieart.org/exhibition/59th-carnegie-international/",
+        "https://carnegiemnh.org/visitor-information/",
+        "https://carnegieart.org/visit/come-visit/",
+        "https://carnegiemuseums.org/our-museums/plan-a-visit/",
+        "https://carnegieart.org/event/daily-collection-tours/",
+        "https://carnegieart.org/event/how-art-moves-us-afternoon/",
+        "https://carnegieart.org/people/ginger-brooks-takahashi/",
+        "https://carnegieart.org/wp-content/uploads/2026/05/CI59_Checklist_Carnegie_Museum_of_Art.pdf",
+        "https://carnegieart.org/resource/ginger-brooks-takahashi-and-g-peter-jemison/",
+        "https://carnegieart.org/international/59th-carnegie-international/59th-carnegie-international-programs/",
+        "https://carnegieart.org/event/tomorrow-was-yesterday/",
+        "https://carnegieart.org/art/art-around-you/hall-of-architecture/carnegie-trees/",
+        "https://carnegieart.org/exhibition/neapolitan-presepio/",
+        "https://carnegieart.org/visit/come-visit/frequently-asked-questions/",
+        "https://carnegieart.org/resource/if-the-word-we-texts/",
+        "https://carnegieart.org/art/art-around-you/sculpture-court/"
+      ],
+      "related_links": [
+        "/news/highmark-first-night-pittsburgh-new-years-eve-2027",
+        "/news/free-pittsburgh-teen-museum-events-wintertide-kamin-2027",
+        "/news/pittsburgh-rad-pass-library-card-tickets-guide",
+        "/news/kamin-science-center-half-price-holiday-admission-pittsburgh-2026",
+        "/news/prt-readyfare-connectcard-pittsburgh-december-31-switch-2026"
+      ],
+      "source_check": {
+        "date": "2026-12-29",
+        "summary": "Reopened the Carnegie Institute holiday calendar, admission pages and tour schedules. Confirmed Dec 29 exceptional Tuesday, Dec 31 shortening and extended Jan 2–3 evenings. Added timed itinerary with Oakland teen lounge eligibility."
+      },
+      "original_publication_date": "2026-05-06",
+      "follow_up_completed_on": "2026-12-29",
+      "previous_version": "Existing editorial page. Persistent URL and actual reporting update date.",
+      "previous_review": {
+        "reporting": "Check Dec 29 opening, Dec 30 screening and Dec 31 early close. On Jan 2 and 3 verify hours, retire the weekday offer and movement invitation when over. Jan 4 replace future International prompts with confirmed retrospective and direct readers to both holiday displays until Jan 10. Check Jan 11.",
+        "recorded": "2026-12-29",
+        "completed": "2026-12-29"
+      },
+      "search_console": {
+        "status": "Pending direct inspection",
+        "next_check": "2026-12-31",
+        "coverage_note": "No matching performance row for the exact canonical filter. December 27 or 28 stories were new at or after the end of the November 30 to December 27 period. The May page has a trailing slash and no row. Keep missing values blank.",
+        "first_performance_check": "2027-01-29"
+      },
+      "follow_up_due_review": {
+        "performed": "2026-12-29",
+        "observation": "Reopened the Carnegie Institute holiday calendar, admission pages and tour schedules. Confirmed Dec 29 exceptional Tuesday, Dec 31 shortening and extended Jan 2–3 evenings. Added timed itinerary with Oakland teen lounge eligibility.",
+        "next_check": "2026-12-30"
+      }
+    }
+  ],
+  "search_submission_receipts": {
+    "date": "2026-12-29",
+    "indexnow": {
+      "http_status": 200,
+      "canonical_urls": [
+        "https://www.thepittsburghwire.com/news/pittsburgh-per-scholas-free-tech-training-january-2027",
+        "https://www.thepittsburghwire.com/news/free-homework-help-pittsburgh-wilkinsburg-library-tutoring-january-2027",
+        "https://www.thepittsburghwire.com/news/literacy-pittsburgh-tutor-training-beechview-shaler-oakland-2027",
+        "https://www.thepittsburghwire.com/news/free-pittsburgh-teen-museum-events-wintertide-kamin-2027",
+        "https://www.thepittsburghwire.com/news/kamin-science-center-half-price-holiday-admission-pittsburgh-2026",
+        "https://www.thepittsburghwire.com/news/pittsburgh-record-shops-concert-visit-guide",
+        "https://www.thepittsburghwire.com/news/independent-bookstores-pittsburgh-area-five-stops",
+        "https://www.thepittsburghwire.com/news/noon-years-eve-pittsburgh-kids-free-parties-december-31-2026",
+        "https://www.thepittsburghwire.com/news/59th-carnegie-international-pittsburgh-art-2026/"
+      ],
+      "receipts": [
+        {
+          "urls": [
+            "https://www.thepittsburghwire.com/news/pittsburgh-per-scholas-free-tech-training-january-2027",
+            "https://www.thepittsburghwire.com/news/free-homework-help-pittsburgh-wilkinsburg-library-tutoring-january-2027",
+            "https://www.thepittsburghwire.com/news/literacy-pittsburgh-tutor-training-beechview-shaler-oakland-2027",
+            "https://www.thepittsburghwire.com/news/free-pittsburgh-teen-museum-events-wintertide-kamin-2027",
+            "https://www.thepittsburghwire.com/news/kamin-science-center-half-price-holiday-admission-pittsburgh-2026",
+            "https://www.thepittsburghwire.com/news/pittsburgh-record-shops-concert-visit-guide",
+            "https://www.thepittsburghwire.com/news/independent-bookstores-pittsburgh-area-five-stops",
+            "https://www.thepittsburghwire.com/news/noon-years-eve-pittsburgh-kids-free-parties-december-31-2026",
+            "https://www.thepittsburghwire.com/news/59th-carnegie-international-pittsburgh-art-2026/"
+          ],
+          "submitted": "2026-12-29T05:38:15.009026+00:00",
+          "key_checked": true,
+          "http": 200,
+          "response": ""
+        }
+      ]
+    },
+    "brave": {
+      "directly_accepted_urls": [
+        "https://www.thepittsburghwire.com/news/pittsburgh-per-scholas-free-tech-training-january-2027",
+        "https://www.thepittsburghwire.com/news/free-homework-help-pittsburgh-wilkinsburg-library-tutoring-january-2027",
+        "https://www.thepittsburghwire.com/news/literacy-pittsburgh-tutor-training-beechview-shaler-oakland-2027",
+        "https://www.thepittsburghwire.com/news/free-pittsburgh-teen-museum-events-wintertide-kamin-2027",
+        "https://www.thepittsburghwire.com/news/kamin-science-center-half-price-holiday-admission-pittsburgh-2026",
+        "https://www.thepittsburghwire.com/news/pittsburgh-record-shops-concert-visit-guide",
+        "https://www.thepittsburghwire.com/news/independent-bookstores-pittsburgh-area-five-stops",
+        "https://www.thepittsburghwire.com/news/noon-years-eve-pittsburgh-kids-free-parties-december-31-2026",
+        "https://www.thepittsburghwire.com/news/59th-carnegie-international-pittsburgh-art-2026/"
+      ],
+      "confirmation": "Success. Thank you for your submission.",
+      "confirmations": [
+        {
+          "url": "https://www.thepittsburghwire.com/news/pittsburgh-per-scholas-free-tech-training-january-2027",
+          "confirmed_at": "2026-12-29T05:38:29.200Z",
+          "confirmation": "Success. Thank you for your submission."
+        },
+        {
+          "url": "https://www.thepittsburghwire.com/news/free-homework-help-pittsburgh-wilkinsburg-library-tutoring-january-2027",
+          "confirmed_at": "2026-12-29T05:38:32.502Z",
+          "confirmation": "Success. Thank you for your submission."
+        },
+        {
+          "url": "https://www.thepittsburghwire.com/news/literacy-pittsburgh-tutor-training-beechview-shaler-oakland-2027",
+          "confirmed_at": "2026-12-29T05:38:35.800Z",
+          "confirmation": "Success. Thank you for your submission."
+        },
+        {
+          "url": "https://www.thepittsburghwire.com/news/free-pittsburgh-teen-museum-events-wintertide-kamin-2027",
+          "confirmed_at": "2026-12-29T05:38:39.033Z",
+          "confirmation": "Success. Thank you for your submission."
+        },
+        {
+          "url": "https://www.thepittsburghwire.com/news/kamin-science-center-half-price-holiday-admission-pittsburgh-2026",
+          "confirmed_at": "2026-12-29T05:38:42.311Z",
+          "confirmation": "Success. Thank you for your submission."
+        },
+        {
+          "url": "https://www.thepittsburghwire.com/news/pittsburgh-record-shops-concert-visit-guide",
+          "confirmed_at": "2026-12-29T05:38:45.599Z",
+          "confirmation": "Success. Thank you for your submission."
+        },
+        {
+          "url": "https://www.thepittsburghwire.com/news/independent-bookstores-pittsburgh-area-five-stops",
+          "confirmed_at": "2026-12-29T05:38:48.866Z",
+          "confirmation": "Success. Thank you for your submission."
+        },
+        {
+          "url": "https://www.thepittsburghwire.com/news/noon-years-eve-pittsburgh-kids-free-parties-december-31-2026",
+          "confirmed_at": "2026-12-29T05:38:52.133Z",
+          "confirmation": "Success. Thank you for your submission."
+        },
+        {
+          "url": "https://www.thepittsburghwire.com/news/59th-carnegie-international-pittsburgh-art-2026/",
+          "confirmed_at": "2026-12-29T05:38:55.400Z",
+          "confirmation": "Success. Thank you for your submission."
+        }
+      ]
+    },
+    "follow_up_batches": [
+      {
+        "date": "2026-12-29",
+        "urls": [
+          "https://www.thepittsburghwire.com/",
+          "https://www.thepittsburghwire.com/news/",
+          "https://www.thepittsburghwire.com/news/arts-culture/",
+          "https://www.thepittsburghwire.com/news/resident-resources/",
+          "https://www.thepittsburghwire.com/news/business/",
+          "https://www.thepittsburghwire.com/news/schools/"
+        ],
+        "indexnow_http_status": 200,
+        "brave_direct_confirmed": true,
+        "receipts": [
+          {
+            "url": "https://www.thepittsburghwire.com/",
+            "confirmed_at": "2026-12-29T05:38:58.700Z",
+            "confirmation": "Success. Thank you for your submission."
+          },
+          {
+            "url": "https://www.thepittsburghwire.com/news/",
+            "confirmed_at": "2026-12-29T05:39:01.966Z",
+            "confirmation": "Success. Thank you for your submission."
+          },
+          {
+            "url": "https://www.thepittsburghwire.com/news/arts-culture/",
+            "confirmed_at": "2026-12-29T05:39:05.245Z",
+            "confirmation": "Success. Thank you for your submission."
+          },
+          {
+            "url": "https://www.thepittsburghwire.com/news/resident-resources/",
+            "confirmed_at": "2026-12-29T05:39:08.533Z",
+            "confirmation": "Success. Thank you for your submission."
+          },
+          {
+            "url": "https://www.thepittsburghwire.com/news/business/",
+            "confirmed_at": "2026-12-29T05:39:11.834Z",
+            "confirmation": "Success. Thank you for your submission."
+          },
+          {
+            "url": "https://www.thepittsburghwire.com/news/schools/",
+            "confirmed_at": "2026-12-29T05:39:15.133Z",
+            "confirmation": "Success. Thank you for your submission."
+          }
+        ]
+      }
+    ]
+  },
+  "direct_brave_remaining": 0,
+  "updated_navigation": {
+    "verification": [
+      {
+        "url": "https://www.thepittsburghwire.com/",
+        "status": 200,
+        "canonical": "https://www.thepittsburghwire.com/",
+        "verified": "2026-12-29T05:38:15.289559+00:00",
+        "linked": [
+          "https://www.thepittsburghwire.com/news/business/",
+          "https://www.thepittsburghwire.com/news/real-estate/",
+          "https://www.thepittsburghwire.com/news/development/",
+          "https://www.thepittsburghwire.com/news/people/",
+          "https://www.thepittsburghwire.com/news/pittsburgh-crate-coffee-cooking-class-january-16-2027-greentree",
+          "https://www.thepittsburghwire.com/news/union-project-pittsburgh-pottery-sale-application-january-2027",
+          "https://www.thepittsburghwire.com/news/rivers-of-steel-museum-archives-fellowship-pittsburgh-december-2026",
+          "https://www.thepittsburghwire.com/news/prt-readyfare-connectcard-pittsburgh-december-31-switch-2026",
+          "https://www.thepittsburghwire.com/news/pittsburgh-zoo-teen-docent-volunteer-application-january-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-zoo-kamin-gift-orangutans-2026",
+          "https://www.thepittsburghwire.com/news/pittsburgh-first-time-homebuyer-down-payment-assistance",
+          "https://www.thepittsburghwire.com/news/station-square-pittsburgh-redevelopment-tif-plan-december-2026",
+          "https://www.thepittsburghwire.com/news/mellon-square-smithfield-street-restaurant-grant-pittsburgh",
+          "https://www.thepittsburghwire.com/news/westmoreland-museum-mlk-day-open-house-january-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-united-way-january-grants-2027-food-falk-allegheny-county",
+          "https://www.thepittsburghwire.com/news/pittsburgh-symphony-schooltime-free-heinz-hall-bus-funding-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-per-scholas-free-tech-training-january-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-pennsylvania-outdoor-corps-park-crew-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-opera-partenope-capa-tickets-january-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-marathon-free-kickoff-training-run-walk-january-9-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-library-yarn-swaps-knitting-crochet-january-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-home-child-care-course-trying-together-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-governors-school-sciences-carnegie-mellon-january-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-glass-center-scholarships-january-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-free-job-prep-school-oakland-january-2027-pcsi-incentive",
+          "https://www.thepittsburghwire.com/news/pittsburgh-foundation-trade-school-scholarship-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-foundation-fall-grants-food-access-arts-december-2026",
+          "https://www.thepittsburghwire.com/news/pittsburgh-flag-football-schenley-park-2027-registration-deadlines",
+          "https://www.thepittsburghwire.com/news/pittsburgh-ellies-pet-pantry-stuff-a-doghouse-january-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-csa-pickup-days-who-cooks-for-you-farm-january-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-concert-society-young-artist-auditions-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-clo-academy-summer-camps-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-chess-club-january-open-house-beginner-classes-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-center-for-creative-reuse-january-donations-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-botanic-garden-january-family-programs-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-allegheny-county-dog-license-2027-prices-renewal-january",
+          "https://www.thepittsburghwire.com/news/pitt-young-writers-institute-2027-pittsburgh-registration-extended-day",
+          "https://www.thepittsburghwire.com/news/phipps-winter-lights-orchids-pittsburgh-january-2027",
+          "https://www.thepittsburghwire.com/news/phipps-native-plant-conference-pittsburgh-2027",
+          "https://www.thepittsburghwire.com/news/old-allegheny-county-jail-museum-pittsburgh-visits-january-2027",
+          "https://www.thepittsburghwire.com/news/north-park-south-park-ice-skating-holiday-hours-prices-2026-2027",
+          "https://www.thepittsburghwire.com/news/north-hills-community-outreach-pantry-dates-allison-park-millvale-january-2027",
+          "https://www.thepittsburghwire.com/news/noon-years-eve-pittsburgh-kids-free-parties-december-31-2026",
+          "https://www.thepittsburghwire.com/news/national-aviary-internship-open-house-pittsburgh-january-2027",
+          "https://www.thepittsburghwire.com/news/millvale-free-guitar-classes-etna-ukulele-january-2027",
+          "https://www.thepittsburghwire.com/news/literacy-pittsburgh-tutor-training-beechview-shaler-oakland-2027",
+          "https://www.thepittsburghwire.com/news/transit/",
+          "https://www.thepittsburghwire.com/news/neighborhoods/",
+          "https://www.thepittsburghwire.com/news/arts-culture/",
+          "https://www.thepittsburghwire.com/news/parks/",
+          "https://www.thepittsburghwire.com/news/resident-resources/"
+        ],
+        "links_match": true
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/news/",
+        "status": 200,
+        "canonical": "https://www.thepittsburghwire.com/news/",
+        "verified": "2026-12-29T05:38:15.372459+00:00",
+        "linked": [
+          "https://www.thepittsburghwire.com/news/pittsburgh-per-scholas-free-tech-training-january-2027",
+          "https://www.thepittsburghwire.com/news/free-homework-help-pittsburgh-wilkinsburg-library-tutoring-january-2027",
+          "https://www.thepittsburghwire.com/news/literacy-pittsburgh-tutor-training-beechview-shaler-oakland-2027",
+          "https://www.thepittsburghwire.com/news/free-pittsburgh-teen-museum-events-wintertide-kamin-2027",
+          "https://www.thepittsburghwire.com/news/kamin-science-center-half-price-holiday-admission-pittsburgh-2026",
+          "https://www.thepittsburghwire.com/news/pittsburgh-record-shops-concert-visit-guide",
+          "https://www.thepittsburghwire.com/news/independent-bookstores-pittsburgh-area-five-stops",
+          "https://www.thepittsburghwire.com/news/noon-years-eve-pittsburgh-kids-free-parties-december-31-2026",
+          "https://www.thepittsburghwire.com/news/59th-carnegie-international-pittsburgh-art-2026/"
+        ],
+        "links_match": true
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/news/arts-culture/",
+        "status": 200,
+        "canonical": "https://www.thepittsburghwire.com/news/arts-culture/",
+        "verified": "2026-12-29T05:38:15.327499+00:00",
+        "linked": [
+          "https://www.thepittsburghwire.com/news/free-homework-help-pittsburgh-wilkinsburg-library-tutoring-january-2027",
+          "https://www.thepittsburghwire.com/news/kamin-science-center-half-price-holiday-admission-pittsburgh-2026",
+          "https://www.thepittsburghwire.com/news/pittsburgh-record-shops-concert-visit-guide",
+          "https://www.thepittsburghwire.com/news/noon-years-eve-pittsburgh-kids-free-parties-december-31-2026"
+        ],
+        "links_match": true
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/news/resident-resources/",
+        "status": 200,
+        "canonical": "https://www.thepittsburghwire.com/news/resident-resources/",
+        "verified": "2026-12-29T05:38:15.275658+00:00",
+        "linked": [
+          "https://www.thepittsburghwire.com/news/pittsburgh-per-scholas-free-tech-training-january-2027"
+        ],
+        "links_match": true
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/news/business/",
+        "status": 200,
+        "canonical": "https://www.thepittsburghwire.com/news/business/",
+        "verified": "2026-12-29T05:38:15.324484+00:00",
+        "linked": [
+          "https://www.thepittsburghwire.com/news/pittsburgh-per-scholas-free-tech-training-january-2027",
+          "https://www.thepittsburghwire.com/news/literacy-pittsburgh-tutor-training-beechview-shaler-oakland-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-record-shops-concert-visit-guide",
+          "https://www.thepittsburghwire.com/news/noon-years-eve-pittsburgh-kids-free-parties-december-31-2026"
+        ],
+        "links_match": true
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/news/schools/",
+        "status": 200,
+        "canonical": "https://www.thepittsburghwire.com/news/schools/",
+        "verified": "2026-12-29T05:38:15.405297+00:00",
+        "linked": [
+          "https://www.thepittsburghwire.com/news/literacy-pittsburgh-tutor-training-beechview-shaler-oakland-2027"
+        ],
+        "links_match": true
+      }
+    ],
+    "indexnow_http": 200,
+    "brave_direct_confirmed": true,
+    "submitted": "2026-12-29T05:38:15.875223+00:00",
+    "receipt": {
+      "urls": [
+        "https://www.thepittsburghwire.com/",
+        "https://www.thepittsburghwire.com/news/",
+        "https://www.thepittsburghwire.com/news/arts-culture/",
+        "https://www.thepittsburghwire.com/news/resident-resources/",
+        "https://www.thepittsburghwire.com/news/business/",
+        "https://www.thepittsburghwire.com/news/schools/"
+      ],
+      "submitted": "2026-12-29T05:38:15.875223+00:00",
+      "key_checked": true,
+      "http": 200,
+      "response": ""
+    },
+    "scope": "Compared home, news and four section listings with their deployment. Verified all nine links from the newsroom."
+  },
+  "reader_routes": [],
+  "preflight": {
+    "repeatable_search_benchmarks": {
+      "measurement": "Chrome Google Web. Record exact story and first Wire host separately. Record the three highest linked results by publisher, location and date. Benchmark only when linked results are readable.",
+      "entries": []
+    }
+  },
+  "newsroom_evidence": {
+    "clock": "Tuesday, December 29, 2026. Calendars and public application screens verified shortly after midnight Pittsburgh time, before business opening. No form submissions.",
+    "sources": [
+      "Matched five campus titles to six local schedule rows. Compared the now elapsed December 28 coding deadline with its current three nonlocal choices. Confirmed February 2 deadline and February 16 remote start, differentiated Glassport from Pittsburgh and translated the workload into a schedule.",
+      "Checked the Wilkinsburg tutor form against 11 dates, counted 34 start options over six dates and 12 at or after 5 p.m. Distinguished a time choice from confirmed availability.",
+      "Compared the four public training dates with seven application choices, checked the three March and April additions and the March 7 Sunday option. Preserved address, host and transit detail.",
+      "Read organizer calendar, Oakland public event time, admission categories and teen eligibility. Checked 1 to 4 p.m. against a 10 a.m. form and corrected previous-day call advice.",
+      "Opened all six noon tabs beginning Dec 29 through Jan 3. Confirmed three ticket prices, retained Dec 29 after-opening action and removed Monday time options. No reservations.",
+      "Compared official Government Center calendar with operator-linked ticket screens and artist dates. Highlighted the $10 plus $1.79 Jan 5 show and kept price limits explicit for Etix. No cart actions.",
+      "Read the literary festival call, posted contract and registration timetable, venue calendar and January events. March 12 signature date, January category deadlines and $150 workshop terms. Availability unconfirmed.",
+      "Reopened the two Penn Hills children forms, teen page, Green Tree no-registration instructions and Bakery Square waitlist. Compared separate room and arrival needs for families with siblings.",
+      "Reopened the Carnegie Institute holiday calendar, admission pages and tour schedules. Confirmed Dec 29 exceptional Tuesday, Dec 31 shortening and extended Jan 2–3 evenings. Added timed itinerary with Oakland teen lounge eligibility."
+    ]
+  },
+  "search_console_baselines": {
+    "service": "Direct Web report in Chrome for the verified property. Nov 30 through Dec 27 page filter. Three rows returned from nine selected. No zero imputation.",
+    "initial_clicks": 1,
+    "initial_impressions": 313,
+    "average_position": 9.5,
+    "reported": {
+      "https://www.thepittsburghwire.com/news/independent-bookstores-pittsburgh-area-five-stops": {
+        "clicks": 1,
+        "impressions": 256,
+        "ctr_percent": 0.4,
+        "average_position": 10.1
+      },
+      "https://www.thepittsburghwire.com/news/kamin-science-center-half-price-holiday-admission-pittsburgh-2026": {
+        "clicks": 0,
+        "impressions": 43,
+        "ctr_percent": 0.0,
+        "average_position": 6.3
+      },
+      "https://www.thepittsburghwire.com/news/pittsburgh-record-shops-concert-visit-guide": {
+        "clicks": 0,
+        "impressions": 14,
+        "ctr_percent": 0.0,
+        "average_position": 6.8
+      }
+    }
+  }
+}
