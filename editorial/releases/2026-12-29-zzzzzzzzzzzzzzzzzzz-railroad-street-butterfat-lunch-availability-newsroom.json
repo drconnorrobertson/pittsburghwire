@@ -1,0 +1,461 @@
+{
+  "date": "2026-12-29",
+  "status": "published_verified",
+  "production_commit": "f4e53c100b54a92451a5f8e6f8950515bb0e547c",
+  "quality_check": "Production body, sitemap, canonical and mobile Chrome paragraph checks. Each article exceeded 2000 words after excluding the first four paragraphs.",
+  "entries": [
+    {
+      "section": "news",
+      "slug": "pittsburgh-electronics-recycling-tv-computer-drop-off-january-2027",
+      "url": "https://www.thepittsburghwire.com/news/pittsburgh-electronics-recycling-tv-computer-drop-off-january-2027",
+      "status": "updated_verified",
+      "production_commit": "f4e53c100b54a92451a5f8e6f8950515bb0e547c",
+      "content_review": "2026-12-29 12:13:05–07 EST. Chrome on Noble’s Pittsburgh page and Acuity. Dec 29 and 31 disabled. 39 and 48 starts for Jan 5 and 7. Compared live story and current HEAD. No booking made. Independently compared each edited paragraph against the archived paper and the Chrome availability snapshot. Kept the booking controls and provider terms at the source.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/pittsburgh-electronics-recycling-tv-computer-drop-off-january-2027",
+        "verified_at": "2026-12-29T17:23:09.682987+00:00",
+        "http": 200,
+        "words": 3346,
+        "body_sha256": "1f907e602d24276773d2638bac6abf97c74c6336227e39c2e9625e100b3373da",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-29"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_after_four_lead_paragraphs": 3146,
+        "rendered_html_paragraph_count_with_jumps": 3366,
+        "visible_paragraph_words_chrome": 3346,
+        "count_note": "Counted visible main paragraphs. Excluded headings, related links and surrounding layout.",
+        "horizontal_overflow_px": 0,
+        "broken_fragment_targets": 0,
+        "main_sitemap_occurrences": 1,
+        "news_sitemap_occurrences": 0,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission.",
+        "brave_at": "2026-12-29T17:23:13.954Z",
+        "date_modified": "2026-12-29"
+      },
+      "follow_up_check_from": "2026-12-30",
+      "follow_up": "Recheck Noble immediately before release, Dec 31 and at the start of Jan 5 and Jan 7. Replace expired dates and recalculate each hourly total.",
+      "follow_up_sources": [
+        "https://www.pittsburghpa.gov/Resident-Services/Trash-Recycling/Drop-Off-Info-Additional-Resources/Electronic-Waste-and-Household-Hazardous-Waste-Disposal",
+        "https://nobleenviro.com/Pittsburgh/",
+        "https://app.acuityscheduling.com/schedule.php?owner=18776701&calendarID=6717808",
+        "https://nobleenviro.com/Pittsburgh/#pitt-weekly-drop",
+        "https://www.pittsburghpa.gov/Resident-Services/311/Contacting-311",
+        "https://nobleenvironmentalspecialtyrecycling.myshopify.com/products/computer-monitor",
+        "https://nobleenvironmentalspecialtyrecycling.myshopify.com/products/computers",
+        "https://nobleenvironmentalspecialtyrecycling.myshopify.com/",
+        "https://evolutionecycling.com/residential-drop-offs/",
+        "https://www.guardianstorage.com/free-electronic-recycling/",
+        "https://evolutionecycling.com/services/electronic-recycling/tvs-and-television-equipment-crt/",
+        "https://www.goodwillswpa.org/donate/computers/",
+        "https://www.goodwillswpa.org/donate/goods/donation-center-locations/",
+        "https://consumer.ftc.gov/articles/how-remove-your-personal-information-you-get-rid-your-computer",
+        "https://consumer.ftc.gov/articles/how-remove-your-personal-information-you-get-rid-your-phone",
+        "https://www.pittsburghpa.gov/Resident-Services/Trash-Recycling/Drop-Off-Info-Additional-Resources/Recycling-Drop-Off-Locations",
+        "https://www.alleghenycounty.us/Services/Health-Department/Waste-and-Water-Related-Programs/Recycling",
+        "https://www.pa.gov/agencies/dep/programs-and-services/waste-programs/recycling-in-pennsylvania/electronics-recycling/electronics-collection-programs"
+      ],
+      "related_links": [
+        "/neighborhoods/lawrenceville/",
+        "/news/pittsburgh-center-for-creative-reuse-january-donations-2027",
+        "/news/pittsburgh-christmas-tree-recycling-drop-off-scout-pickup-2026-2027",
+        "/news/westmoreland-cleanways-recycling-drop-off-fees-guide"
+      ],
+      "source_check": {
+        "date": "2026-12-29",
+        "summary": "2026-12-29 12:13:05–07 EST. Chrome on Noble’s Pittsburgh page and Acuity. Dec 29 and 31 disabled. 39 and 48 starts for Jan 5 and 7. Compared live story and current HEAD. No booking made. Independently compared each edited paragraph against the archived paper and the Chrome availability snapshot. Kept the booking controls and provider terms at the source."
+      },
+      "original_publication_date": "2026-12-29",
+      "previous_version": "Existing local article or service guide updated at its original address.",
+      "follow_up_due_review": {
+        "performed": "2026-12-29",
+        "observation": "2026-12-29 12:13:05–07 EST. Chrome on Noble’s Pittsburgh page and Acuity. Dec 29 and 31 disabled. 39 and 48 starts for Jan 5 and 7. Compared live story and current HEAD. No booking made. Independently compared each edited paragraph against the archived paper and the Chrome availability snapshot. Kept the booking controls and provider terms at the source.",
+        "next_check": "2026-12-30"
+      },
+      "follow_up_completed_on": "2026-12-29",
+      "search_console": {
+        "status": "Awaiting direct inspection",
+        "next_check": "2027-01-02"
+      }
+    },
+    {
+      "section": "news",
+      "slug": "butterfat-gelato-east-ohio-street-north-side-pittsburgh",
+      "url": "https://www.thepittsburghwire.com/news/butterfat-gelato-east-ohio-street-north-side-pittsburgh",
+      "status": "updated_verified",
+      "production_commit": "f4e53c100b54a92451a5f8e6f8950515bb0e547c",
+      "content_review": "2026-12-29 12:13:04–05 EST. Chrome on five class options, public stock and three enabled date selections. Winter notice and ten-minute arrival policy verified 12:14:03 EST. Compared live story and current HEAD. No tickets added. Independently compared each edited paragraph against the archived paper and the Chrome availability snapshot. Kept the booking controls and provider terms at the source.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/butterfat-gelato-east-ohio-street-north-side-pittsburgh",
+        "verified_at": "2026-12-29T17:23:09.691168+00:00",
+        "http": 200,
+        "words": 2700,
+        "body_sha256": "fe087bf557fa08290934497d7eb526ce928899ce9ff90cc1d84eb09e7ec152af",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-29"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_after_four_lead_paragraphs": 2509,
+        "rendered_html_paragraph_count_with_jumps": 2700,
+        "visible_paragraph_words_chrome": 2700,
+        "count_note": "Counted visible main paragraphs. Excluded headings, related links and surrounding layout.",
+        "horizontal_overflow_px": 0,
+        "broken_fragment_targets": 0,
+        "main_sitemap_occurrences": 1,
+        "news_sitemap_occurrences": 0,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission.",
+        "brave_at": "2026-12-29T17:23:15.465Z",
+        "date_modified": "2026-12-29"
+      },
+      "follow_up_check_from": "2026-12-30",
+      "follow_up": "Recheck before publication and Dec 30, Jan 14, Jan 30–31, Feb 1, Feb 10 and Feb 24 for availability, winter schedule, arrival instructions and changed dates.",
+      "follow_up_sources": [
+        "https://www.instagram.com/butterfatpgh/",
+        "https://butterfatgelato.com/visit",
+        "https://butterfatgelato.com/store/p/make-gelato-with-butterfat",
+        "https://butterfatgelato.com/butterfat",
+        "https://www.post-gazette.com/life/food/2026/08/03/butterfat-hand-crafted-gelato-sorbetto-pittsburgh-east-allegheny/stories/202607290064/",
+        "https://www.axios.com/local/pittsburgh/2026/08/03/butterfat-scoops-into-north-side",
+        "https://butterfatgelato.com/faq",
+        "https://butterfatgelato.com/giftcard",
+        "https://butterfatgelato.com/catering",
+        "https://figandashpgh.com/",
+        "https://figandashpgh.com/menu",
+        "https://butterfatgelato.com/contact-us"
+      ],
+      "related_links": [
+        "/news/amboy-filipino-restaurant-deutschtown-pittsburgh-rafael-vencio"
+      ],
+      "source_check": {
+        "date": "2026-12-29",
+        "summary": "2026-12-29 12:13:04–05 EST. Chrome on five class options, public stock and three enabled date selections. Winter notice and ten-minute arrival policy verified 12:14:03 EST. Compared live story and current HEAD. No tickets added. Independently compared each edited paragraph against the archived paper and the Chrome availability snapshot. Kept the booking controls and provider terms at the source."
+      },
+      "original_publication_date": "2026-08-12",
+      "previous_version": "Existing local article or service guide updated at its original address.",
+      "follow_up_due_review": {
+        "performed": "2026-12-29",
+        "observation": "2026-12-29 12:13:04–05 EST. Chrome on five class options, public stock and three enabled date selections. Winter notice and ten-minute arrival policy verified 12:14:03 EST. Compared live story and current HEAD. No tickets added. Independently compared each edited paragraph against the archived paper and the Chrome availability snapshot. Kept the booking controls and provider terms at the source.",
+        "next_check": "2026-12-30"
+      },
+      "follow_up_completed_on": "2026-12-29",
+      "search_console": {
+        "status": "Awaiting direct inspection",
+        "next_check": "2027-01-02"
+      }
+    }
+  ],
+  "search_submission_receipts": {
+    "date": "2026-12-29",
+    "indexnow": {
+      "http_status": 200,
+      "canonical_urls": [
+        "https://www.thepittsburghwire.com/news/pittsburgh-electronics-recycling-tv-computer-drop-off-january-2027",
+        "https://www.thepittsburghwire.com/news/butterfat-gelato-east-ohio-street-north-side-pittsburgh"
+      ],
+      "receipts": [
+        {
+          "urls": [
+            "https://www.thepittsburghwire.com/news/pittsburgh-electronics-recycling-tv-computer-drop-off-january-2027",
+            "https://www.thepittsburghwire.com/news/butterfat-gelato-east-ohio-street-north-side-pittsburgh"
+          ],
+          "submitted": "2026-12-29T17:23:10.411440+00:00",
+          "key_checked": true,
+          "http": 200,
+          "response": ""
+        }
+      ]
+    },
+    "brave": {
+      "directly_accepted_urls": [
+        "https://www.thepittsburghwire.com/news/pittsburgh-electronics-recycling-tv-computer-drop-off-january-2027",
+        "https://www.thepittsburghwire.com/news/butterfat-gelato-east-ohio-street-north-side-pittsburgh"
+      ],
+      "confirmation": "Success. Thank you for your submission.",
+      "confirmations": [
+        {
+          "url": "https://www.thepittsburghwire.com/news/pittsburgh-electronics-recycling-tv-computer-drop-off-january-2027",
+          "confirmed_at": "2026-12-29T17:23:13.954Z",
+          "confirmation": "Success. Thank you for your submission."
+        },
+        {
+          "url": "https://www.thepittsburghwire.com/news/butterfat-gelato-east-ohio-street-north-side-pittsburgh",
+          "confirmed_at": "2026-12-29T17:23:15.465Z",
+          "confirmation": "Success. Thank you for your submission."
+        }
+      ]
+    },
+    "follow_up_batches": [
+      {
+        "date": "2026-12-29",
+        "urls": [
+          "https://www.thepittsburghwire.com/",
+          "https://www.thepittsburghwire.com/news/",
+          "https://www.thepittsburghwire.com/news/business/",
+          "https://www.thepittsburghwire.com/news/neighborhoods/"
+        ],
+        "indexnow_http_status": 200,
+        "brave_direct_confirmed": true,
+        "receipts": [
+          {
+            "url": "https://www.thepittsburghwire.com/",
+            "confirmed_at": "2026-12-29T17:23:16.945Z",
+            "confirmation": "Success. Thank you for your submission."
+          },
+          {
+            "url": "https://www.thepittsburghwire.com/news/",
+            "confirmed_at": "2026-12-29T17:23:18.426Z",
+            "confirmation": "Success. Thank you for your submission."
+          },
+          {
+            "url": "https://www.thepittsburghwire.com/news/business/",
+            "confirmed_at": "2026-12-29T17:23:19.895Z",
+            "confirmation": "Success. Thank you for your submission."
+          },
+          {
+            "url": "https://www.thepittsburghwire.com/news/neighborhoods/",
+            "confirmed_at": "2026-12-29T17:23:21.361Z",
+            "confirmation": "Success. Thank you for your submission."
+          }
+        ]
+      }
+    ]
+  },
+  "direct_brave_remaining": 0,
+  "updated_navigation": {
+    "verification": [
+      {
+        "url": "https://www.thepittsburghwire.com/",
+        "status": 200,
+        "canonical": "https://www.thepittsburghwire.com/",
+        "verified": "2026-12-29T17:23:10.690057+00:00",
+        "linked": [
+          "https://www.thepittsburghwire.com/news/business/",
+          "https://www.thepittsburghwire.com/news/real-estate/",
+          "https://www.thepittsburghwire.com/news/development/",
+          "https://www.thepittsburghwire.com/news/people/",
+          "https://www.thepittsburghwire.com/news/pizza-with-a-purpose-cranberry-ticket-price-food-boxes-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-science-workshop-penn-hills-library-january-february-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-puzzle-swaps-january-2027-penn-hills-gibsonia-plum",
+          "https://www.thepittsburghwire.com/news/pittsburgh-fiber-sunday-andrea-finch-structural-quilting-lawrenceville-january-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-electronics-recycling-tv-computer-drop-off-january-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-crate-coffee-cooking-class-january-16-2027-greentree",
+          "https://www.thepittsburghwire.com/news/pittsburgh-first-time-homebuyer-down-payment-assistance",
+          "https://www.thepittsburghwire.com/news/station-square-pittsburgh-redevelopment-tif-plan-december-2026",
+          "https://www.thepittsburghwire.com/news/mellon-square-smithfield-street-restaurant-grant-pittsburgh",
+          "https://www.thepittsburghwire.com/news/westmoreland-museum-mlk-day-open-house-january-2027",
+          "https://www.thepittsburghwire.com/news/mcg-youth-pittsburgh-jazz-winter-classes-january-2027",
+          "https://www.thepittsburghwire.com/news/garfield-out-of-body-irma-freeman-center-sarver-january-16-2027",
+          "https://www.thepittsburghwire.com/news/enrico-biscotti-bread-pizza-classes-strip-district-january-2027",
+          "https://www.thepittsburghwire.com/news/duquesne-small-business-workshops-pittsburgh-january-2027",
+          "https://www.thepittsburghwire.com/news/boyce-park-snow-tubing-skiing-hours-prices-winter-2026-2027",
+          "https://www.thepittsburghwire.com/news/union-project-pittsburgh-pottery-sale-application-january-2027",
+          "https://www.thepittsburghwire.com/news/rivers-of-steel-museum-archives-fellowship-pittsburgh-december-2026",
+          "https://www.thepittsburghwire.com/news/prt-readyfare-connectcard-pittsburgh-december-31-switch-2026",
+          "https://www.thepittsburghwire.com/news/pittsburgh-zoo-teen-docent-volunteer-application-january-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-zoo-kamin-gift-orangutans-2026",
+          "https://www.thepittsburghwire.com/news/pittsburgh-united-way-january-grants-2027-food-falk-allegheny-county",
+          "https://www.thepittsburghwire.com/news/pittsburgh-symphony-schooltime-free-heinz-hall-bus-funding-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-school-break-january-18-20-camps-frick-scholarship-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-polar-plunge-2027-special-olympics-spring-sports",
+          "https://www.thepittsburghwire.com/news/pittsburgh-per-scholas-free-tech-training-january-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-pennsylvania-outdoor-corps-park-crew-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-opera-partenope-capa-tickets-january-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-marathon-free-kickoff-training-run-walk-january-9-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-library-yarn-swaps-knitting-crochet-january-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-home-child-care-course-trying-together-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-governors-school-sciences-carnegie-mellon-january-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-glass-center-scholarships-january-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-free-job-prep-school-oakland-january-2027-pcsi-incentive",
+          "https://www.thepittsburghwire.com/news/pittsburgh-foundation-trade-school-scholarship-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-foundation-fall-grants-food-access-arts-december-2026",
+          "https://www.thepittsburghwire.com/news/pittsburgh-flag-football-schenley-park-2027-registration-deadlines",
+          "https://www.thepittsburghwire.com/news/pittsburgh-ellies-pet-pantry-stuff-a-doghouse-january-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-csa-pickup-days-who-cooks-for-you-farm-january-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-concert-society-young-artist-auditions-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-clo-academy-summer-camps-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-chess-club-january-open-house-beginner-classes-2027",
+          "https://www.thepittsburghwire.com/news/transit/",
+          "https://www.thepittsburghwire.com/news/neighborhoods/",
+          "https://www.thepittsburghwire.com/news/arts-culture/",
+          "https://www.thepittsburghwire.com/news/parks/",
+          "https://www.thepittsburghwire.com/news/resident-resources/"
+        ],
+        "links_match": true
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/news/",
+        "status": 200,
+        "canonical": "https://www.thepittsburghwire.com/news/",
+        "verified": "2026-12-29T17:23:10.715843+00:00",
+        "linked": [
+          "https://www.thepittsburghwire.com/news/pittsburgh-electronics-recycling-tv-computer-drop-off-january-2027",
+          "https://www.thepittsburghwire.com/news/butterfat-gelato-east-ohio-street-north-side-pittsburgh"
+        ],
+        "links_match": true
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/news/business/",
+        "status": 200,
+        "canonical": "https://www.thepittsburghwire.com/news/business/",
+        "verified": "2026-12-29T17:23:10.757875+00:00",
+        "linked": [
+          "https://www.thepittsburghwire.com/news/pittsburgh-electronics-recycling-tv-computer-drop-off-january-2027",
+          "https://www.thepittsburghwire.com/news/butterfat-gelato-east-ohio-street-north-side-pittsburgh"
+        ],
+        "links_match": true
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/news/neighborhoods/",
+        "status": 200,
+        "canonical": "https://www.thepittsburghwire.com/news/neighborhoods/",
+        "verified": "2026-12-29T17:23:10.685675+00:00",
+        "linked": [
+          "https://www.thepittsburghwire.com/news/pittsburgh-electronics-recycling-tv-computer-drop-off-january-2027"
+        ],
+        "links_match": true
+      }
+    ],
+    "indexnow_http": 200,
+    "brave_direct_confirmed": true,
+    "submitted": "2026-12-29T17:23:11.227281+00:00",
+    "receipt": {
+      "urls": [
+        "https://www.thepittsburghwire.com/",
+        "https://www.thepittsburghwire.com/news/",
+        "https://www.thepittsburghwire.com/news/business/",
+        "https://www.thepittsburghwire.com/news/neighborhoods/"
+      ],
+      "submitted": "2026-12-29T17:23:11.227281+00:00",
+      "key_checked": true,
+      "http": 200,
+      "response": ""
+    },
+    "scope": "Rechecked the home lead and News, Business listings. The existing neighborhood directory link to recycling was also rechecked and submitted. No new editorial counts attributed to any navigation changes."
+  },
+  "checked_public_inventory": [
+    {
+      "url": "https://app.acuityscheduling.com/schedule/37b28fb9/appointment/86628172/calendar/6717808?calendarIds=6717808",
+      "status": 200,
+      "observation": "Tuesday, December 29, 2026 at 12:13:05 PM EST",
+      "i": 0,
+      "jan": [
+        "January 5, 2027",
+        "January 7, 2027",
+        "January 12, 2027",
+        "January 14, 2027",
+        "January 19, 2027",
+        "January 21, 2027",
+        "January 26, 2027",
+        "January 28, 2027"
+      ],
+      "dec": [],
+      "fifth": {
+        "observed": "Tuesday, December 29, 2026 at 12:13:05 PM EST",
+        "count": 39,
+        "first": "3:00 PM",
+        "last": "6:25 PM",
+        "hours": [
+          0,
+          11,
+          11,
+          11,
+          6
+        ],
+        "missing": [
+          "2:30 PM",
+          "2:35 PM",
+          "2:40 PM",
+          "2:45 PM",
+          "2:50 PM",
+          "2:55 PM",
+          "3:15 PM",
+          "4:00 PM",
+          "5:00 PM"
+        ]
+      },
+      "seventh": {
+        "observed": "Tuesday, December 29, 2026 at 12:13:06 PM EST",
+        "count": 48,
+        "first": "2:30 PM",
+        "last": "6:25 PM",
+        "hours": [
+          6,
+          12,
+          12,
+          12,
+          6
+        ],
+        "missing": []
+      },
+      "month": "December 2026",
+      "observed": "Tuesday, December 29, 2026 at 12:13:07 PM EST",
+      "disabled": [
+        true,
+        true
+      ],
+      "bookingLink": "https://app.acuityscheduling.com/schedule.php?owner=18776701&calendarID=6717808",
+      "operator": "https://nobleenviro.com/Pittsburgh/",
+      "article": "https://www.thepittsburghwire.com/news/pittsburgh-electronics-recycling-tv-computer-drop-off-january-2027",
+      "comparison": "Prior 91 starts for Jan 5/7 down to 87, December 29 and 31 disabled. Update lines 6,10,16,151,161,163–164,169–172."
+    },
+    {
+      "url": "https://butterfatgelato.com/store/p/make-gelato-with-butterfat",
+      "status": 200,
+      "observation": "Tuesday, December 29, 2026 at 12:13:04 PM EST",
+      "i": 1,
+      "check": [
+        [
+          "Thursday, January 14, 2027 · Gelato · 6–7:30 PM (Sold Out)",
+          true,
+          0
+        ],
+        [
+          "Saturday, January 30, 2027 · Gelato · 6–7:30 PM (Sold Out)",
+          true,
+          0
+        ],
+        [
+          "Sunday, January 31, 2027 · Gelato · 2–3:30 PM",
+          false,
+          8
+        ],
+        [
+          "Wednesday February 10, 2027 · Gelato · 6–7:30 PM",
+          false,
+          3
+        ],
+        [
+          "Wednesday February 24, 2027 · Sorbetto · 6–7:30 PM",
+          false,
+          8
+        ]
+      ],
+      "choices": [
+        [
+          "Sunday, January 31, 2027 · Gelato · 2–3:30 PM",
+          true
+        ],
+        [
+          "Wednesday February 10, 2027 · Gelato · 6–7:30 PM",
+          true
+        ],
+        [
+          "Wednesday February 24, 2027 · Sorbetto · 6–7:30 PM",
+          true
+        ]
+      ],
+      "observed": "Tuesday, December 29, 2026 at 12:13:05 PM EST",
+      "article": "https://www.thepittsburghwire.com/news/butterfat-gelato-east-ohio-street-north-side-pittsburgh",
+      "hours": "https://butterfatgelato.com/visit",
+      "comparison": "New Sunday January 31, 2–3:30 p.m., 8 places. Jan 14/30 sold out. 19 seats available across three classes. Update deck, second lead and lines 163,168–171."
+    }
+  ]
+}
