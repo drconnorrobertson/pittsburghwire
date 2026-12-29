@@ -1,0 +1,1000 @@
+{
+  "date": "2026-12-29",
+  "status": "published_verified",
+  "production_commit": "c987ce35dd57a200952a421a54d8c9bcb2d605b9",
+  "quality_check": "Production body, sitemap, canonical and mobile Chrome paragraph checks. Each article exceeded 2000 words after excluding the first four paragraphs.",
+  "entries": [
+    {
+      "section": "news",
+      "slug": "pittsburgh-puzzle-swaps-january-2027-penn-hills-gibsonia-plum",
+      "url": "https://www.thepittsburghwire.com/news/pittsburgh-puzzle-swaps-january-2027-penn-hills-gibsonia-plum",
+      "status": "published_verified",
+      "production_commit": "c987ce35dd57a200952a421a54d8c9bcb2d605b9",
+      "content_review": "Matched four library event calendars and a YMCA roster. Identified the Penn Hills intake ambiguity, Jan. 9 one-for-one terms, Sampson’s two-box limit, a filled contest in Shaler and a repeat Mt. Lebanon morning. Included library borrowing and the Feb. 6 notice.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/pittsburgh-puzzle-swaps-january-2027-penn-hills-gibsonia-plum",
+        "verified_at": "2026-12-29T08:22:49.810474+00:00",
+        "http": 200,
+        "words": 2829,
+        "body_sha256": "b8c30b37144edf0c0ab9eabe95f35364d692212efdd6b2a558c6dfaf1fa5b05a",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-29"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_after_four_lead_paragraphs": 2627,
+        "rendered_html_paragraph_count_with_jumps": 2855,
+        "visible_paragraph_words_chrome": 2829,
+        "count_note": "Counted visible main paragraphs. Excluded headings, related links and surrounding layout.",
+        "horizontal_overflow_px": 0,
+        "broken_fragment_targets": 0,
+        "main_sitemap_occurrences": 1,
+        "news_sitemap_occurrences": 1,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission.",
+        "brave_at": "2026-12-29T08:23:06.324Z",
+        "date_modified": "2026-12-29"
+      },
+      "follow_up_check_from": "2026-12-31",
+      "follow_up": "Before noon Dec. 31 check Penn Hills intake, then Jan. 2, 6, 9, 15, 28, 29 and 30. Retire elapsed sessions. Confirm February return and revisit Feb. 6, 19 and Mar. 19.",
+      "follow_up_sources": [
+        "https://pennhills.librarycalendar.com/event/puzzle-exchange-21672",
+        "https://pennhills.librarycalendar.com/events/week/2026/12/29",
+        "https://pennhillslibrary.org/location/visit/",
+        "https://pennhills.librarycalendar.com/event/diy-jigsaw-puzzles-22024",
+        "https://northerntier.librarycalendar.com/event/puzzle-swap-19954",
+        "https://northerntier.librarycalendar.com/events/week/2027/01/04",
+        "https://northerntierlibrary.org/hours/",
+        "https://mtlebanon.librarycalendar.com/event/puzzle-program-31183",
+        "https://mtlebanon.librarycalendar.com/event/puzzle-program-31184",
+        "https://mtlebanon.librarycalendar.com/event/puzzle-program-31185",
+        "https://www.pittsburghymca.org/locations/sampson-family-ymca",
+        "https://pittsburgh.recliquecore.com/programs/72408/events/?locations=22",
+        "https://shaler.librarycalendar.com/event/puzzle-competition-24284",
+        "https://www.alleghenyvalleylibrary.org/wp-content/uploads/2020/10/Community-Library-Puzzle-Program.pdf",
+        "https://www.alleghenyvalleylibrary.org/contact-information/",
+        "https://pennhills.librarycalendar.com/event/puzzle-exchange-21673"
+      ],
+      "related_links": [
+        "/news/pittsburgh-science-workshop-penn-hills-library-january-february-2027",
+        "/news/pittsburgh-used-and-rental-board-games",
+        "/news/pittsburgh-rad-pass-library-card-tickets-guide"
+      ],
+      "source_check": {
+        "date": "2026-12-29",
+        "summary": "Matched four library event calendars and a YMCA roster. Identified the Penn Hills intake ambiguity, Jan. 9 one-for-one terms, Sampson’s two-box limit, a filled contest in Shaler and a repeat Mt. Lebanon morning. Included library borrowing and the Feb. 6 notice."
+      },
+      "original_publication_date": "2026-12-29",
+      "search_console": {
+        "status": "Pending direct inspection",
+        "next_check": "2027-01-02",
+        "coverage_note": "New puzzle swap story first ran Dec. 29, after the baseline ended."
+      },
+      "follow_up_due_review": {
+        "performed": "2026-12-29",
+        "observation": "Matched four library event calendars and a YMCA roster. Identified the Penn Hills intake ambiguity, Jan. 9 one-for-one terms, Sampson’s two-box limit, a filled contest in Shaler and a repeat Mt. Lebanon morning. Included library borrowing and the Feb. 6 notice.",
+        "next_check": "2026-12-31"
+      }
+    },
+    {
+      "section": "news",
+      "slug": "pittsburgh-restaurants-private-dining-rooms-six-options",
+      "url": "https://www.thepittsburghwire.com/news/pittsburgh-restaurants-private-dining-rooms-six-options",
+      "status": "updated_verified",
+      "production_commit": "c987ce35dd57a200952a421a54d8c9bcb2d605b9",
+      "content_review": "Rechecked six operator room listings, DiAnoia’s menu arithmetic and beverage minimums, confirmation windows, seating, access and buyout differences. Backed weekend comparison with a 40-person example.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/pittsburgh-restaurants-private-dining-rooms-six-options",
+        "verified_at": "2026-12-29T08:22:49.818266+00:00",
+        "http": 200,
+        "words": 2919,
+        "body_sha256": "b5f5c5c41fb6bdfc78afea8800450e1c33659e976e241372bb20dd7220eb882c",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-29"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_after_four_lead_paragraphs": 2728,
+        "rendered_html_paragraph_count_with_jumps": 2919,
+        "visible_paragraph_words_chrome": 2944,
+        "count_note": "Counted visible main paragraphs. Excluded headings, related links and surrounding layout.",
+        "horizontal_overflow_px": 0,
+        "broken_fragment_targets": 0,
+        "main_sitemap_occurrences": 1,
+        "news_sitemap_occurrences": 0,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission.",
+        "brave_at": "2026-12-29T08:23:09.503Z",
+        "date_modified": "2026-12-29"
+      },
+      "follow_up_check_from": "2027-01-04",
+      "follow_up": "Reopen room details and menu PDFs on Jan. 4. Verify weekday costs, accessible routes, upstairs capacities, bar rules and the Altius policy. Retain the dated quote examples only while underlying prices hold.",
+      "follow_up_sources": [
+        "https://dianoiaseatery.com/private-dining-room-private-event-space-in-pittsburgh/",
+        "https://dianoiaseatery.com/wp-content/uploads/2026/10/NEW-Evening-Giulietta-Brochure.pdf",
+        "https://dianoiaseatery.com/reservations/",
+        "https://dianoiaseatery.com/family-style-dining/",
+        "https://dianoiaseatery.com/wp-content/uploads/2026/12/Family-Style-12-15-26.pdf",
+        "https://www.barmarcopgh.com/events/",
+        "https://www.barmarcopgh.com/wine-room",
+        "https://www.barmarcopgh.com/reservations-1",
+        "https://www.altaviapgh.com/reservations",
+        "https://www.altaviapgh.com/private-events",
+        "https://wiglewhiskey.com/private-events/",
+        "https://altiuspgh.com/private-dining/overview/",
+        "https://www.cinderlands.com/private-events-at-cinderlands/",
+        "https://www.cinderlands.com/lunch-events/",
+        "https://www.cinderlands.com/rehearsal-dinners/",
+        "https://coopdevillepgh.com/activities/duckpin-bowling/"
+      ],
+      "related_links": [
+        "/news/best-things-to-do-downtown-pittsburgh/",
+        "/news/strip-district-food-guide-pittsburgh",
+        "/news/pittsburgh-inclines-guide-monongahela-duquesne",
+        "/news/pittsburgh-arcade-party-booking-guide"
+      ],
+      "source_check": {
+        "date": "2026-12-29",
+        "summary": "Rechecked six operator room listings, DiAnoia’s menu arithmetic and beverage minimums, confirmation windows, seating, access and buyout differences. Backed weekend comparison with a 40-person example."
+      },
+      "original_publication_date": "2026-10-12",
+      "follow_up_completed_on": "2026-12-29",
+      "previous_version": "Existing editorial page. Persistent URL and actual reporting update date.",
+      "search_console": {
+        "status": "Pending direct inspection",
+        "next_check": "2027-01-02",
+        "performance_baseline": {
+          "source": "Verified property in Chrome. Google Search Console Web, four exact pages via anchored expression. Three matched articles in this release. Individual page row.",
+          "start": "2026-11-30",
+          "end": "2026-12-27",
+          "clicks": 10,
+          "impressions": 838,
+          "ctr_percent": 1.2,
+          "average_position": 18.6,
+          "next_check": "2027-01-29",
+          "comparison_instruction": "Compare Dec 29 through Jan 25. Document which deadlines and program dates passed."
+        }
+      },
+      "follow_up_due_review": {
+        "performed": "2026-12-29",
+        "observation": "Rechecked six operator room listings, DiAnoia’s menu arithmetic and beverage minimums, confirmation windows, seating, access and buyout differences. Backed weekend comparison with a 40-person example.",
+        "next_check": "2027-01-04"
+      }
+    },
+    {
+      "section": "news",
+      "slug": "pittsburgh-airport-pickup-free-wait-lot-guide",
+      "url": "https://www.thepittsburghwire.com/news/pittsburgh-airport-pickup-free-wait-lot-guide",
+      "status": "updated_verified",
+      "production_commit": "c987ce35dd57a200952a421a54d8c9bcb2d605b9",
+      "content_review": "Matched PIT maps, public FAQ prices and the free waiting hour to actual locations. Compared the garage and lot after 45, 75, 90 and 125 minutes. Included baggage, indoor greeting, shuttle, holiday 28X and transfer options.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/pittsburgh-airport-pickup-free-wait-lot-guide",
+        "verified_at": "2026-12-29T08:22:49.993916+00:00",
+        "http": 200,
+        "words": 3002,
+        "body_sha256": "a8a5a05902f8eae162ebc63e7d3697b9b8e50c7f779e93777dbc0713f3a5e7ec",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-29"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_after_four_lead_paragraphs": 2806,
+        "rendered_html_paragraph_count_with_jumps": 3002,
+        "visible_paragraph_words_chrome": 3009,
+        "count_note": "Counted visible main paragraphs. Excluded headings, related links and surrounding layout.",
+        "horizontal_overflow_px": 0,
+        "broken_fragment_targets": 0,
+        "main_sitemap_occurrences": 1,
+        "news_sitemap_occurrences": 0,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission.",
+        "brave_at": "2026-12-29T08:23:12.758Z",
+        "date_modified": "2026-12-29"
+      },
+      "follow_up_check_from": "2026-12-31",
+      "follow_up": "Check holiday schedules, posted garage, lot and shuttle rates Dec. 31 and Jan. 1. Retire examples Jan. 2 and Jan. 5. Verify links, signs and holiday transit before the final bus.",
+      "follow_up_sources": [
+        "https://flypittsburgh.com/pittsburgh-international-airport/map/#/profile?location=LOC-953JTAP0",
+        "https://flypittsburgh.com/pittsburgh-international-airport/map/#/profile?location=LOC-L5RR4XGX",
+        "https://flypittsburgh.com/pittsburgh-international-airport/map/#/profile?location=LOC-A3TW4N4F&node=n_68a715bff9e9bc2a2b5f1be5",
+        "https://flypittsburgh.com/pittsburgh-international-airport/parking/",
+        "https://flypittsburgh.com/pittsburgh-international-airport/map/#/profile?location=LOC-FVXJM17R",
+        "https://flypittsburgh.com/pittsburgh-international-airport/map/#/profile?location=LOC-AOT4UZJ3",
+        "https://flypittsburgh.com/pittsburgh-international-airport/map/#/profile?location=Parking%20pay%20station",
+        "https://flypittsburgh.com/pittsburgh-international-airport/map/#/profile?location=LOC-VA97D2T1",
+        "https://flypittsburgh.com/pittsburgh-international-airport/contact-us/pit-faqs/",
+        "https://blueskypit.com/know-before-you-go-tips-for-your-inaugural-trip-at-the-new-pit/",
+        "https://flypittsburgh.com/pittsburgh-international-airport/flights/airlines/",
+        "https://flypittsburgh.com/pittsburgh-international-airport/flights/flight-status/",
+        "https://www.511pa.com/",
+        "https://flypittsburgh.com/pittsburgh-international-airport/accessibility/",
+        "https://flypittsburgh.com/pittsburgh-international-airport/ground-transport/",
+        "https://www.rideprt.org/services/airport-service/",
+        "https://www.rideprt.org/fares-and-payment/",
+        "https://www.rideprt.org/service-alerts-and-updates/holiday-schedules/",
+        "https://www.rideprt.org/globalassets/active-schedules/28x.pdf",
+        "https://truetime.rideprt.org/",
+        "https://flypittsburgh.com/pittsburgh-international-airport/contact-us/lost-found/"
+      ],
+      "related_links": [
+        "/news/prt-readyfare-connectcard-pittsburgh-december-31-switch-2026",
+        "/news/pittsburgh-airport-28x-bus-new-terminal",
+        "/guides/pittsburgh-airport-lost-and-found/"
+      ],
+      "source_check": {
+        "date": "2026-12-29",
+        "summary": "Matched PIT maps, public FAQ prices and the free waiting hour to actual locations. Compared the garage and lot after 45, 75, 90 and 125 minutes. Included baggage, indoor greeting, shuttle, holiday 28X and transfer options."
+      },
+      "original_publication_date": "2026-10-13",
+      "follow_up_completed_on": "2026-12-29",
+      "previous_version": "Existing editorial page. Persistent URL and actual reporting update date.",
+      "search_console": {
+        "source": "Google Search Console URL Inspection in Chrome, https://www.thepittsburghwire.com/ property",
+        "status": "Indexed",
+        "inspection_result": "URL is on Google. Page is indexed.",
+        "checked_at": "2026-12-28",
+        "performance_baseline": {
+          "source": "Verified property in Chrome. Google Search Console Web, four exact pages via anchored expression. Three matched articles in this release. Individual page row.",
+          "start": "2026-11-30",
+          "end": "2026-12-27",
+          "clicks": 116,
+          "impressions": 3424,
+          "ctr_percent": 3.4,
+          "average_position": 6.8,
+          "next_check": "2027-01-29",
+          "comparison_instruction": "Compare Dec 29 through Jan 25. Document which deadlines and program dates passed."
+        }
+      },
+      "follow_up_due_review": {
+        "performed": "2026-12-29",
+        "observation": "Matched PIT maps, public FAQ prices and the free waiting hour to actual locations. Compared the garage and lot after 45, 75, 90 and 125 minutes. Included baggage, indoor greeting, shuttle, holiday 28X and transfer options.",
+        "next_check": "2026-12-31"
+      }
+    },
+    {
+      "section": "news",
+      "slug": "pinball-pa-november-2026-gift-card-offer",
+      "url": "https://www.thepittsburghwire.com/news/pinball-pa-november-2026-gift-card-offer",
+      "status": "updated_verified",
+      "production_commit": "c987ce35dd57a200952a421a54d8c9bcb2d605b9",
+      "content_review": "Marked the Nov. 1 through 26 bonus as historical. Matched Dec. 31 and Jan. 1 hours, prices for a trio and four gift products, reentry rules, game history and the current destination of the party URL.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/pinball-pa-november-2026-gift-card-offer",
+        "verified_at": "2026-12-29T08:22:50.002783+00:00",
+        "http": 200,
+        "words": 2919,
+        "body_sha256": "6003278ce9d88fd0e9a60c93b590f3407d98180046a3d367c5b130485a04c130",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-29"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_after_four_lead_paragraphs": 2756,
+        "rendered_html_paragraph_count_with_jumps": 2919,
+        "visible_paragraph_words_chrome": 2960,
+        "count_note": "Counted visible main paragraphs. Excluded headings, related links and surrounding layout.",
+        "horizontal_overflow_px": 0,
+        "broken_fragment_targets": 0,
+        "main_sitemap_occurrences": 1,
+        "news_sitemap_occurrences": 0,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission.",
+        "brave_at": "2026-12-29T08:23:15.058Z",
+        "date_modified": "2026-12-29"
+      },
+      "follow_up_check_from": "2026-12-30",
+      "follow_up": "Check public holiday hours by noon Dec. 30 and again Dec. 31 and Jan. 1. Retire date-specific advice Jan. 2. Confirm gift terms and game alerts, then check opening series details.",
+      "follow_up_sources": [
+        "https://www.pinballpa.com/new-years-eve/",
+        "https://www.pinballpa.com/",
+        "https://www.pinballpa.com/pacman-parties/",
+        "https://www.pinballpa.com/gift-cards/",
+        "https://www.pinballpa.com/admission/",
+        "https://www.pinballpa.com/memberships/",
+        "https://www.pinballpa.com/games/",
+        "https://www.mlb.com/press-release/pirates-announce-2027-regular-season-schedule",
+        "https://pinball-restorations.com/product/sold-1973-williams-upper-deck-baseball-pitch-bat/",
+        "https://www.museumofplay.org/blog/play-like-a-man-how-atari-gave-adults-permission-to-play/",
+        "https://www.kineticist.com/news/bally-world-cup-soccer-tutorial",
+        "https://www.icegame.com/games/super-chexx-pro/"
+      ],
+      "related_links": [
+        "/news/pittsburgh-arcade-party-booking-guide",
+        "/news/pittsburgh-area-pinball-arcade-games-three-venues",
+        "/news/pittsburgh-bowling-three-centers-hours-booking"
+      ],
+      "source_check": {
+        "date": "2026-12-29",
+        "summary": "Marked the Nov. 1 through 26 bonus as historical. Matched Dec. 31 and Jan. 1 hours, prices for a trio and four gift products, reentry rules, game history and the current destination of the party URL."
+      },
+      "original_publication_date": "2026-11-08",
+      "follow_up_completed_on": "2026-12-29",
+      "previous_version": "Existing editorial page. Persistent URL and actual reporting update date.",
+      "search_console": {
+        "status": "Pending direct inspection",
+        "next_check": "2027-01-02",
+        "performance_baseline": {
+          "source": "Verified property in Chrome. Google Search Console Web, four exact pages via anchored expression. Three matched articles in this release. Individual page row.",
+          "start": "2026-11-30",
+          "end": "2026-12-27",
+          "clicks": 0,
+          "impressions": 15,
+          "ctr_percent": 0.0,
+          "average_position": 6.3,
+          "next_check": "2027-01-29",
+          "comparison_instruction": "Compare Dec 29 through Jan 25. Document which deadlines and program dates passed."
+        }
+      },
+      "follow_up_due_review": {
+        "performed": "2026-12-29",
+        "observation": "Marked the Nov. 1 through 26 bonus as historical. Matched Dec. 31 and Jan. 1 hours, prices for a trio and four gift products, reentry rules, game history and the current destination of the party URL.",
+        "next_check": "2026-12-30"
+      }
+    }
+  ],
+  "search_submission_receipts": {
+    "date": "2026-12-29",
+    "indexnow": {
+      "http_status": 200,
+      "canonical_urls": [
+        "https://www.thepittsburghwire.com/news/pittsburgh-puzzle-swaps-january-2027-penn-hills-gibsonia-plum",
+        "https://www.thepittsburghwire.com/news/pittsburgh-restaurants-private-dining-rooms-six-options",
+        "https://www.thepittsburghwire.com/news/pittsburgh-airport-pickup-free-wait-lot-guide",
+        "https://www.thepittsburghwire.com/news/pinball-pa-november-2026-gift-card-offer"
+      ],
+      "receipts": [
+        {
+          "urls": [
+            "https://www.thepittsburghwire.com/news/pittsburgh-puzzle-swaps-january-2027-penn-hills-gibsonia-plum",
+            "https://www.thepittsburghwire.com/news/pittsburgh-restaurants-private-dining-rooms-six-options",
+            "https://www.thepittsburghwire.com/news/pittsburgh-airport-pickup-free-wait-lot-guide",
+            "https://www.thepittsburghwire.com/news/pinball-pa-november-2026-gift-card-offer"
+          ],
+          "submitted": "2026-12-29T08:22:50.469470+00:00",
+          "key_checked": true,
+          "http": 200,
+          "response": ""
+        }
+      ]
+    },
+    "brave": {
+      "directly_accepted_urls": [
+        "https://www.thepittsburghwire.com/news/pittsburgh-puzzle-swaps-january-2027-penn-hills-gibsonia-plum",
+        "https://www.thepittsburghwire.com/news/pittsburgh-restaurants-private-dining-rooms-six-options",
+        "https://www.thepittsburghwire.com/news/pittsburgh-airport-pickup-free-wait-lot-guide",
+        "https://www.thepittsburghwire.com/news/pinball-pa-november-2026-gift-card-offer"
+      ],
+      "confirmation": "Success. Thank you for your submission.",
+      "confirmations": [
+        {
+          "url": "https://www.thepittsburghwire.com/news/pittsburgh-puzzle-swaps-january-2027-penn-hills-gibsonia-plum",
+          "confirmed_at": "2026-12-29T08:23:06.324Z",
+          "confirmation": "Success. Thank you for your submission."
+        },
+        {
+          "url": "https://www.thepittsburghwire.com/news/pittsburgh-restaurants-private-dining-rooms-six-options",
+          "confirmed_at": "2026-12-29T08:23:09.503Z",
+          "confirmation": "Success. Thank you for your submission."
+        },
+        {
+          "url": "https://www.thepittsburghwire.com/news/pittsburgh-airport-pickup-free-wait-lot-guide",
+          "confirmed_at": "2026-12-29T08:23:12.758Z",
+          "confirmation": "Success. Thank you for your submission."
+        },
+        {
+          "url": "https://www.thepittsburghwire.com/news/pinball-pa-november-2026-gift-card-offer",
+          "confirmed_at": "2026-12-29T08:23:15.058Z",
+          "confirmation": "Success. Thank you for your submission."
+        }
+      ]
+    },
+    "follow_up_batches": [
+      {
+        "date": "2026-12-29",
+        "urls": [
+          "https://www.thepittsburghwire.com/",
+          "https://www.thepittsburghwire.com/news/",
+          "https://www.thepittsburghwire.com/news/arts-culture/",
+          "https://www.thepittsburghwire.com/news/neighborhoods/",
+          "https://www.thepittsburghwire.com/news/business/"
+        ],
+        "indexnow_http_status": 200,
+        "brave_direct_confirmed": true,
+        "receipts": [
+          {
+            "url": "https://www.thepittsburghwire.com/",
+            "confirmed_at": "2026-12-29T08:23:18.324Z",
+            "confirmation": "Success. Thank you for your submission."
+          },
+          {
+            "url": "https://www.thepittsburghwire.com/news/",
+            "confirmed_at": "2026-12-29T08:23:21.559Z",
+            "confirmation": "Success. Thank you for your submission."
+          },
+          {
+            "url": "https://www.thepittsburghwire.com/news/arts-culture/",
+            "confirmed_at": "2026-12-29T08:23:24.857Z",
+            "confirmation": "Success. Thank you for your submission."
+          },
+          {
+            "url": "https://www.thepittsburghwire.com/news/neighborhoods/",
+            "confirmed_at": "2026-12-29T08:23:28.125Z",
+            "confirmation": "Success. Thank you for your submission."
+          },
+          {
+            "url": "https://www.thepittsburghwire.com/news/business/",
+            "confirmed_at": "2026-12-29T08:23:31.391Z",
+            "confirmation": "Success. Thank you for your submission."
+          }
+        ]
+      }
+    ]
+  },
+  "direct_brave_remaining": 0,
+  "updated_navigation": {
+    "verification": [
+      {
+        "url": "https://www.thepittsburghwire.com/",
+        "status": 200,
+        "canonical": "https://www.thepittsburghwire.com/",
+        "verified": "2026-12-29T08:22:49.523781+00:00",
+        "linked": [
+          "https://www.thepittsburghwire.com/news/business/",
+          "https://www.thepittsburghwire.com/news/real-estate/",
+          "https://www.thepittsburghwire.com/news/development/",
+          "https://www.thepittsburghwire.com/news/people/",
+          "https://www.thepittsburghwire.com/news/pittsburgh-science-workshop-penn-hills-library-january-february-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-puzzle-swaps-january-2027-penn-hills-gibsonia-plum",
+          "https://www.thepittsburghwire.com/news/pittsburgh-electronics-recycling-tv-computer-drop-off-january-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-crate-coffee-cooking-class-january-16-2027-greentree",
+          "https://www.thepittsburghwire.com/news/garfield-out-of-body-irma-freeman-center-sarver-january-16-2027",
+          "https://www.thepittsburghwire.com/news/boyce-park-snow-tubing-skiing-hours-prices-winter-2026-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-first-time-homebuyer-down-payment-assistance",
+          "https://www.thepittsburghwire.com/news/station-square-pittsburgh-redevelopment-tif-plan-december-2026",
+          "https://www.thepittsburghwire.com/news/mellon-square-smithfield-street-restaurant-grant-pittsburgh",
+          "https://www.thepittsburghwire.com/news/westmoreland-museum-mlk-day-open-house-january-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-zoo-teen-docent-volunteer-application-january-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-united-way-january-grants-2027-food-falk-allegheny-county",
+          "https://www.thepittsburghwire.com/news/pittsburgh-symphony-schooltime-free-heinz-hall-bus-funding-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-zoo-kamin-gift-orangutans-2026",
+          "https://www.thepittsburghwire.com/news/pittsburgh-school-break-january-18-20-camps-frick-scholarship-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-polar-plunge-2027-special-olympics-spring-sports",
+          "https://www.thepittsburghwire.com/news/pittsburgh-per-scholas-free-tech-training-january-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-pennsylvania-outdoor-corps-park-crew-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-opera-partenope-capa-tickets-january-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-marathon-free-kickoff-training-run-walk-january-9-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-library-yarn-swaps-knitting-crochet-january-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-home-child-care-course-trying-together-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-governors-school-sciences-carnegie-mellon-january-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-glass-center-scholarships-january-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-free-job-prep-school-oakland-january-2027-pcsi-incentive",
+          "https://www.thepittsburghwire.com/news/pittsburgh-foundation-trade-school-scholarship-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-foundation-fall-grants-food-access-arts-december-2026",
+          "https://www.thepittsburghwire.com/news/pittsburgh-flag-football-schenley-park-2027-registration-deadlines",
+          "https://www.thepittsburghwire.com/news/pittsburgh-ellies-pet-pantry-stuff-a-doghouse-january-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-csa-pickup-days-who-cooks-for-you-farm-january-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-concert-society-young-artist-auditions-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-clo-academy-summer-camps-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-chess-club-january-open-house-beginner-classes-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-center-for-creative-reuse-january-donations-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-botanic-garden-january-family-programs-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-allegheny-county-dog-license-2027-prices-renewal-january",
+          "https://www.thepittsburghwire.com/news/pitt-young-writers-institute-2027-pittsburgh-registration-extended-day",
+          "https://www.thepittsburghwire.com/news/phipps-winter-lights-orchids-pittsburgh-january-2027",
+          "https://www.thepittsburghwire.com/news/phipps-native-plant-conference-pittsburgh-2027",
+          "https://www.thepittsburghwire.com/news/old-allegheny-county-jail-museum-pittsburgh-visits-january-2027",
+          "https://www.thepittsburghwire.com/news/north-park-south-park-ice-skating-holiday-hours-prices-2026-2027",
+          "https://www.thepittsburghwire.com/news/transit/",
+          "https://www.thepittsburghwire.com/news/neighborhoods/",
+          "https://www.thepittsburghwire.com/news/arts-culture/",
+          "https://www.thepittsburghwire.com/news/parks/",
+          "https://www.thepittsburghwire.com/news/resident-resources/"
+        ],
+        "links_match": true
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/news/",
+        "status": 200,
+        "canonical": "https://www.thepittsburghwire.com/news/",
+        "verified": "2026-12-29T08:22:49.614383+00:00",
+        "linked": [
+          "https://www.thepittsburghwire.com/news/pittsburgh-puzzle-swaps-january-2027-penn-hills-gibsonia-plum",
+          "https://www.thepittsburghwire.com/news/pittsburgh-restaurants-private-dining-rooms-six-options",
+          "https://www.thepittsburghwire.com/news/pittsburgh-airport-pickup-free-wait-lot-guide",
+          "https://www.thepittsburghwire.com/news/pinball-pa-november-2026-gift-card-offer"
+        ],
+        "links_match": true
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/news/arts-culture/",
+        "status": 200,
+        "canonical": "https://www.thepittsburghwire.com/news/arts-culture/",
+        "verified": "2026-12-29T08:22:49.557445+00:00",
+        "linked": [
+          "https://www.thepittsburghwire.com/news/pittsburgh-puzzle-swaps-january-2027-penn-hills-gibsonia-plum"
+        ],
+        "links_match": true
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/news/neighborhoods/",
+        "status": 200,
+        "canonical": "https://www.thepittsburghwire.com/news/neighborhoods/",
+        "verified": "2026-12-29T08:22:49.556695+00:00",
+        "linked": [
+          "https://www.thepittsburghwire.com/news/pittsburgh-airport-pickup-free-wait-lot-guide"
+        ],
+        "links_match": true
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/news/business/",
+        "status": 200,
+        "canonical": "https://www.thepittsburghwire.com/news/business/",
+        "verified": "2026-12-29T08:22:49.583184+00:00",
+        "linked": [
+          "https://www.thepittsburghwire.com/news/pittsburgh-puzzle-swaps-january-2027-penn-hills-gibsonia-plum",
+          "https://www.thepittsburghwire.com/news/pittsburgh-restaurants-private-dining-rooms-six-options",
+          "https://www.thepittsburghwire.com/news/pinball-pa-november-2026-gift-card-offer"
+        ],
+        "links_match": true
+      }
+    ],
+    "indexnow_http": 200,
+    "brave_direct_confirmed": true,
+    "submitted": "2026-12-29T08:22:50.348753+00:00",
+    "receipt": {
+      "urls": [
+        "https://www.thepittsburghwire.com/",
+        "https://www.thepittsburghwire.com/news/",
+        "https://www.thepittsburghwire.com/news/arts-culture/",
+        "https://www.thepittsburghwire.com/news/neighborhoods/",
+        "https://www.thepittsburghwire.com/news/business/"
+      ],
+      "submitted": "2026-12-29T08:22:50.348753+00:00",
+      "key_checked": true,
+      "http": 200,
+      "response": ""
+    },
+    "scope": "Verified all changed listings and links to the four stories from the main news page."
+  },
+  "reader_routes": [],
+  "preflight": {
+    "repeatable_search_benchmarks": {
+      "measurement": "Chrome Google Web. Record exact story and first Wire host separately. Record the three highest linked results by publisher, location and date. Benchmark only when linked results are readable.",
+      "entries": [
+        {
+          "slug": "pittsburgh-puzzle-swaps-january-2027-penn-hills-gibsonia-plum",
+          "section": "news",
+          "query": "Pittsburgh puzzle swaps January 2027 library puzzle exchange",
+          "canonical_url": "https://www.thepittsburghwire.com/news/pittsburgh-puzzle-swaps-january-2027-penn-hills-gibsonia-plum",
+          "next_check": "2027-01-05",
+          "capture": "Compare the same search in Chrome. Record date and actual Google location, at most ten readable page links and first competing operator, Wire site and target URL separately. Keep any location change visible and repeat January 29.",
+          "baseline": {
+            "captured_utc": "2026-12-29T08:17:02.199Z",
+            "wire_web_result_position": null,
+            "wire_article_position": null,
+            "wire_article_on_first_page": false,
+            "footer_location": "Zelienople, Pennsylvania -",
+            "linked_web_headings_seen": 10,
+            "top_three_hosts": [
+              "www.facebook.com",
+              "21stcenturysound.com",
+              "northerntier.librarycalendar.com"
+            ],
+            "display_heading": "",
+            "scope": "Direct Google in Chrome Web pws=0. Near publication on Tuesday. No gain attributed to these edits. Include original dates and changed seasonal nature at comparison.",
+            "links": [
+              {
+                "text": "Puzzle Swap - Kick off the new year!",
+                "url": "https://www.facebook.com/events/northern-tier-regional-library/puzzle-swap-kick-off-the-new-year/1496762995654704/",
+                "host": "www.facebook.com"
+              },
+              {
+                "text": "Northland Puzzle and Board Game Swap: January 7, 2027",
+                "url": "https://21stcenturysound.com/blog/northlands-january-7-puzzle-and-board-game-swap-how-the-exchange-works",
+                "host": "21stcenturysound.com"
+              },
+              {
+                "text": "Puzzle Swap",
+                "url": "https://northerntier.librarycalendar.com/event/puzzle-swap-19954",
+                "host": "northerntier.librarycalendar.com"
+              },
+              {
+                "text": "Puzzle Exchange – Sat, Jan 2 · Pittsburgh",
+                "url": "https://venunite.com/events/puzzle-exchange-48",
+                "host": "venunite.com"
+              },
+              {
+                "text": "Puzzle swap",
+                "url": "https://www.facebook.com/events/northern-tier-regional-library/puzzle-swap/2117306042380233/",
+                "host": "www.facebook.com"
+              },
+              {
+                "text": "Pittsburgh Puzzle Exchange",
+                "url": "https://www.facebook.com/groups/354066758989405/posts/1745279079868159/",
+                "host": "www.facebook.com"
+              },
+              {
+                "text": "Library Lounge: Puzzles and Games",
+                "url": "https://carnegielibrary.org/event/library-lounge-puzzles-and-games/",
+                "host": "carnegielibrary.org"
+              },
+              {
+                "text": "Puzzle & Board Game Swap – Thu, Jan 7 · Pittsburgh",
+                "url": "https://venunite.com/events/puzzle-board-game-swap-5",
+                "host": "venunite.com"
+              },
+              {
+                "text": "Puzzle Exchange - Events in Oakdale",
+                "url": "https://allevents.in/oakdale/puzzle-exchange/200031375913549",
+                "host": "allevents.in"
+              },
+              {
+                "text": "Peters Township Public Library: Month Calendar",
+                "url": "https://events.ptlibrary.org/",
+                "host": "events.ptlibrary.org"
+              }
+            ]
+          }
+        },
+        {
+          "slug": "pittsburgh-restaurants-private-dining-rooms-six-options",
+          "section": "news",
+          "query": "Pittsburgh private dining rooms 40 guests restaurant minimums",
+          "canonical_url": "https://www.thepittsburghwire.com/news/pittsburgh-restaurants-private-dining-rooms-six-options",
+          "next_check": "2027-01-05",
+          "capture": "Compare the same search in Chrome. Record date and actual Google location, at most ten readable page links and first competing operator, Wire site and target URL separately. Keep any location change visible and repeat January 29.",
+          "baseline": {
+            "captured_utc": "2026-12-29T08:17:45.053Z",
+            "wire_web_result_position": null,
+            "wire_article_position": null,
+            "wire_article_on_first_page": false,
+            "footer_location": "Zelienople, Pennsylvania -",
+            "linked_web_headings_seen": 10,
+            "top_three_hosts": [
+              "spotprivate.com",
+              "walterspgh.com",
+              "www.eatatcoughlinslaw.com"
+            ],
+            "display_heading": "",
+            "scope": "Direct Google in Chrome Web pws=0. Near publication on Tuesday. No gain attributed to these edits. Include original dates and changed seasonal nature at comparison.",
+            "links": [
+              {
+                "text": "Private Dining Prices in Pittsburgh - SpotPrivate",
+                "url": "https://spotprivate.com/restaurants-with-private-rooms/pittsburgh/pricing",
+                "host": "spotprivate.com"
+              },
+              {
+                "text": "Which Restaurants in Pittsburgh Offer Private Party Rooms?",
+                "url": "https://walterspgh.com/blog/restaurants-with-private-rooms-pittsburgh/",
+                "host": "walterspgh.com"
+              },
+              {
+                "text": "Catering / Events INFO",
+                "url": "https://www.eatatcoughlinslaw.com/party-information",
+                "host": "www.eatatcoughlinslaw.com"
+              },
+              {
+                "text": "Private Parties and Group Events in Pittsburgh, PA",
+                "url": "https://cafenottepgh.com/party",
+                "host": "cafenottepgh.com"
+              },
+              {
+                "text": "TOP 10 BEST Restaurants With Private Party Rooms ...",
+                "url": "https://www.yelp.com/search?find_desc=Restaurants+With+Private+Party+Rooms&find_loc=Pittsburgh%2C+PA",
+                "host": "www.yelp.com"
+              },
+              {
+                "text": "7 Great Rehearsal Dinner Locations in Pittsburgh",
+                "url": "https://www.pittsburghmagazine.com/7-great-rehearsal-dinner-locations-in-pittsburgh/",
+                "host": "www.pittsburghmagazine.com"
+              },
+              {
+                "text": "Pittsburgh / Western PA Private Dining and Banquet Rooms",
+                "url": "https://www.opentable.com/private-dining/metro/pittsburgh-western-pa",
+                "host": "www.opentable.com"
+              },
+              {
+                "text": "Large Party Dining",
+                "url": "https://www.piccolo-forno.com/large-party-dining/",
+                "host": "www.piccolo-forno.com"
+              },
+              {
+                "text": "Fully private dining rooms in Pittsburgh - SpotPrivate",
+                "url": "https://spotprivate.com/restaurants-with-private-rooms/pittsburgh/fully-private-rooms",
+                "host": "spotprivate.com"
+              },
+              {
+                "text": "Private Dining in Pittsburgh, PA | Eddie Merlot's Steakhouse",
+                "url": "https://www.eddiemerlots.com/pittsburgh-private-dining/",
+                "host": "www.eddiemerlots.com"
+              }
+            ]
+          }
+        },
+        {
+          "slug": "pittsburgh-airport-pickup-free-wait-lot-guide",
+          "section": "news",
+          "query": "Pittsburgh airport free wait lot",
+          "canonical_url": "https://www.thepittsburghwire.com/news/pittsburgh-airport-pickup-free-wait-lot-guide",
+          "next_check": "2027-01-05",
+          "capture": "Compare the same search in Chrome. Record date and actual Google location, at most ten readable page links and first competing operator, Wire site and target URL separately. Keep any location change visible and repeat January 29.",
+          "baseline": {
+            "captured_utc": "2026-12-29T08:18:01.833Z",
+            "wire_web_result_position": 4,
+            "wire_article_position": 4,
+            "wire_article_on_first_page": true,
+            "footer_location": "Zelienople, Pennsylvania -",
+            "linked_web_headings_seen": 10,
+            "top_three_hosts": [
+              "flypittsburgh.com",
+              "flypittsburgh.com",
+              "www.reddit.com"
+            ],
+            "display_heading": "Pittsburgh Airport Pickup: Free Wait Lot and Arrival Levels",
+            "scope": "Direct Google in Chrome Web pws=0. Near publication on Tuesday. No gain attributed to these edits. Include original dates and changed seasonal nature at comparison.",
+            "links": [
+              {
+                "text": "Parking",
+                "url": "https://flypittsburgh.com/pittsburgh-international-airport/parking/",
+                "host": "flypittsburgh.com"
+              },
+              {
+                "text": "FAQs - Fly Pittsburgh",
+                "url": "https://flypittsburgh.com/pittsburgh-international-airport/contact-us/pit-faqs/",
+                "host": "flypittsburgh.com"
+              },
+              {
+                "text": "Free Wait lot at the Airport... : r/pittsburgh",
+                "url": "https://www.reddit.com/r/pittsburgh/comments/1p3bjlx/free_wait_lot_at_the_airport/",
+                "host": "www.reddit.com"
+              },
+              {
+                "text": "Pittsburgh Airport Pickup: Free Wait Lot and Arrival Levels",
+                "url": "https://www.thepittsburghwire.com/news/pittsburgh-airport-pickup-free-wait-lot-guide",
+                "host": "www.thepittsburghwire.com"
+              },
+              {
+                "text": "Pittsburgh International Airport",
+                "url": "https://flypittsburgh.com/",
+                "host": "flypittsburgh.com"
+              },
+              {
+                "text": "🚗 Picking someone up at the new PIT terminal? Skip ...",
+                "url": "https://www.facebook.com/PITairport/posts/-picking-someone-up-at-the-new-pit-terminal-skip-circling-the-airport-or-parking/1269712561869755/",
+                "host": "www.facebook.com"
+              },
+              {
+                "text": "Where to find parking, pick-up, and more at the new ...",
+                "url": "https://www.cbsnews.com/pittsburgh/news/frequently-asked-questions-pittsburgh-international-airport/",
+                "host": "www.cbsnews.com"
+              },
+              {
+                "text": "Pittsburgh International Airport on ...",
+                "url": "https://x.com/PITairport/status/1998015172070302122",
+                "host": "x.com"
+              },
+              {
+                "text": "What You Need to Know About Parking at the New ...",
+                "url": "https://www.pittsburghmagazine.com/what-you-need-to-know-about-parking-at-the-new-pittsburgh-airport-terminal/",
+                "host": "www.pittsburghmagazine.com"
+              },
+              {
+                "text": "Pittsburgh Airport Free Wait Lot Map and Parking Guide",
+                "url": "https://www.facebook.com/fb-answers/pittsburgh-airport-free-wait-lot-map/",
+                "host": "www.facebook.com"
+              }
+            ]
+          }
+        },
+        {
+          "slug": "pinball-pa-november-2026-gift-card-offer",
+          "section": "news",
+          "query": "Pinball PA New Years Eve hours Aliquippa 2026",
+          "canonical_url": "https://www.thepittsburghwire.com/news/pinball-pa-november-2026-gift-card-offer",
+          "next_check": "2027-01-05",
+          "capture": "Compare the same search in Chrome. Record date and actual Google location, at most ten readable page links and first competing operator, Wire site and target URL separately. Keep any location change visible and repeat January 29.",
+          "baseline": {
+            "captured_utc": "2026-12-29T08:18:10.421Z",
+            "wire_web_result_position": null,
+            "wire_article_position": null,
+            "wire_article_on_first_page": false,
+            "footer_location": "Zelienople, Pennsylvania -",
+            "linked_web_headings_seen": 10,
+            "top_three_hosts": [
+              "www.pinballpa.com",
+              "www.facebook.com",
+              "visitbeavercounty.com"
+            ],
+            "display_heading": "",
+            "scope": "Direct Google in Chrome Web pws=0. Near publication on Tuesday. No gain attributed to these edits. Include original dates and changed seasonal nature at comparison.",
+            "links": [
+              {
+                "text": "Happy New Year 1987 NYE Party | Pinball PA Aliquippa",
+                "url": "https://www.pinballpa.com/new-years-eve/",
+                "host": "www.pinballpa.com"
+              },
+              {
+                "text": "New Year's Eve party at Pinball PA in Aliquippa",
+                "url": "https://www.facebook.com/groups/2502915029924950/posts/4598961410320291/",
+                "host": "www.facebook.com"
+              },
+              {
+                "text": "Happy New Year 1987 — NYE Party at Pinball PA",
+                "url": "https://visitbeavercounty.com/calendar/entry/24892/",
+                "host": "visitbeavercounty.com"
+              },
+              {
+                "text": "Pinball PA | Pinball & Arcade Near Pittsburgh in Aliquippa, PA",
+                "url": "https://www.pinballpa.com/",
+                "host": "www.pinballpa.com"
+              },
+              {
+                "text": "Happy New Year 1987 — NYE Party at Pinball PA",
+                "url": "https://allevents.in/aliquippa/happy-new-year-1987-nye-party-at-pinball-pa/200031192671459",
+                "host": "allevents.in"
+              },
+              {
+                "text": "Pinball PA Arcade and Museum",
+                "url": "https://www.facebook.com/pinballpaofficial/posts/new-years-eve-retro-style-thursday-december-31-at-pinball-pa-full-party-2pm2am-a/1154623630664217/",
+                "host": "www.facebook.com"
+              },
+              {
+                "text": "5 Christmas Day 4 - 10? New Years Eve 12noon",
+                "url": "https://www.instagram.com/p/CX2QCEXMkvk/",
+                "host": "www.instagram.com"
+              },
+              {
+                "text": "pinballpa",
+                "url": "https://x.com/pinballpa",
+                "host": "x.com"
+              },
+              {
+                "text": "Tickets now available in a small amount for our yearly NEW ...",
+                "url": "https://www.instagram.com/p/Dg_VZ0yiEMX/",
+                "host": "www.instagram.com"
+              },
+              {
+                "text": "Pinball PA Aliquippa: hours & deals",
+                "url": "https://daysout.com/attractions/pinball-pa",
+                "host": "daysout.com"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "publication_snapshot": [
+      {
+        "term": "Pittsburgh puzzle swaps January 2027 library puzzle exchange",
+        "checked": "2026-12-29T08:17:02.199Z",
+        "footer_location": "Zelienople, Pennsylvania -",
+        "target": "https://www.thepittsburghwire.com/news/pittsburgh-puzzle-swaps-january-2027-penn-hills-gibsonia-plum",
+        "wire_article": null,
+        "headings_seen": 10,
+        "top_three_hosts": [
+          "www.facebook.com",
+          "21stcenturysound.com",
+          "northerntier.librarycalendar.com"
+        ]
+      },
+      {
+        "term": "Pittsburgh private dining rooms 40 guests restaurant minimums",
+        "checked": "2026-12-29T08:17:45.053Z",
+        "footer_location": "Zelienople, Pennsylvania -",
+        "target": "https://www.thepittsburghwire.com/news/pittsburgh-restaurants-private-dining-rooms-six-options",
+        "wire_article": null,
+        "headings_seen": 10,
+        "top_three_hosts": [
+          "spotprivate.com",
+          "walterspgh.com",
+          "www.eatatcoughlinslaw.com"
+        ]
+      },
+      {
+        "term": "Pittsburgh airport free wait lot",
+        "checked": "2026-12-29T08:18:01.833Z",
+        "footer_location": "Zelienople, Pennsylvania -",
+        "target": "https://www.thepittsburghwire.com/news/pittsburgh-airport-pickup-free-wait-lot-guide",
+        "wire_article": 4,
+        "headings_seen": 10,
+        "top_three_hosts": [
+          "flypittsburgh.com",
+          "flypittsburgh.com",
+          "www.reddit.com"
+        ]
+      },
+      {
+        "term": "Pinball PA New Years Eve hours Aliquippa 2026",
+        "checked": "2026-12-29T08:18:10.421Z",
+        "footer_location": "Zelienople, Pennsylvania -",
+        "target": "https://www.thepittsburghwire.com/news/pinball-pa-november-2026-gift-card-offer",
+        "wire_article": null,
+        "headings_seen": 10,
+        "top_three_hosts": [
+          "www.pinballpa.com",
+          "www.facebook.com",
+          "visitbeavercounty.com"
+        ]
+      }
+    ]
+  },
+  "newsroom_evidence": {
+    "clock": "Dec. 29 early morning Pittsburgh time. Official exchange policies and event calendars, branch sessions, restaurant booking packets, current parking tariffs and map links, arcade gift products and public holiday hours. No orders or reservations.",
+    "sources": [
+      "Matched four library event calendars and a YMCA roster. Identified the Penn Hills intake ambiguity, Jan. 9 one-for-one terms, Sampson’s two-box limit, a filled contest in Shaler and a repeat Mt. Lebanon morning. Included library borrowing and the Feb. 6 notice.",
+      "Rechecked six operator room listings, DiAnoia’s menu arithmetic and beverage minimums, confirmation windows, seating, access and buyout differences. Backed weekend comparison with a 40-person example.",
+      "Matched PIT maps, public FAQ prices and the free waiting hour to actual locations. Compared the garage and lot after 45, 75, 90 and 125 minutes. Included baggage, indoor greeting, shuttle, holiday 28X and transfer options.",
+      "Marked the Nov. 1 through 26 bonus as historical. Matched Dec. 31 and Jan. 1 hours, prices for a trio and four gift products, reentry rules, game history and the current destination of the party URL."
+    ]
+  },
+  "search_console_baselines": {
+    "service": "Direct verified Search Console in Chrome",
+    "initial_clicks": 126,
+    "initial_impressions": 4277,
+    "filter": "Verified Wire property, November 30 to December 27, web. All three established pages returned rows. The puzzle swap report postdates this period.",
+    "pages": {
+      "https://www.thepittsburghwire.com/news/pittsburgh-airport-pickup-free-wait-lot-guide": {
+        "clicks": 116,
+        "impressions": 3424,
+        "ctr_percent": 3.4,
+        "average_position": 6.8
+      },
+      "https://www.thepittsburghwire.com/news/pittsburgh-restaurants-private-dining-rooms-six-options": {
+        "clicks": 10,
+        "impressions": 838,
+        "ctr_percent": 1.2,
+        "average_position": 18.6
+      },
+      "https://www.thepittsburghwire.com/news/pinball-pa-november-2026-gift-card-offer": {
+        "clicks": 0,
+        "impressions": 15,
+        "ctr_percent": 0.0,
+        "average_position": 6.3
+      }
+    }
+  },
+  "airport_comparison_before_revision": {
+    "page": "https://www.thepittsburghwire.com/news/pittsburgh-airport-pickup-free-wait-lot-guide",
+    "source": "Verified Google Search Console property. Exact PIT guide, Web. Measurements are from before publication. Query rows are partial. Recheck on January 29, 2027.",
+    "periods": [
+      {
+        "start": "2026-11-02",
+        "end": "2026-11-29",
+        "clicks": 137,
+        "impressions": 3581,
+        "ctr_percent": 3.8,
+        "average_position": 6.0
+      },
+      {
+        "start": "2026-11-30",
+        "end": "2026-12-27",
+        "clicks": 116,
+        "impressions": 3424,
+        "ctr_percent": 3.4,
+        "average_position": 6.8
+      }
+    ],
+    "term": "pittsburgh airport free wait lot",
+    "query_rows_in_same_order": [
+      {
+        "clicks": 1,
+        "impressions": 47,
+        "position": 6.4
+      },
+      {
+        "clicks": 1,
+        "impressions": 70,
+        "position": 6.9
+      }
+    ]
+  }
+}
