@@ -1,0 +1,796 @@
+{
+  "date": "2026-12-29",
+  "status": "published_verified",
+  "production_commit": "2d76327019106fb742086c29464e4148ee912299",
+  "quality_check": "Production body, sitemap, canonical and mobile Chrome paragraph checks. Each article exceeded 2000 words after excluding the first four paragraphs.",
+  "entries": [
+    {
+      "section": "news",
+      "slug": "pittsburgh-hot-pot-three-dining-options",
+      "url": "https://www.thepittsburghwire.com/news/pittsburgh-hot-pot-three-dining-options",
+      "status": "updated_verified",
+      "production_commit": "2d76327019106fb742086c29464e4148ee912299",
+      "content_review": "Matched three menus against operators and the Oakland pickup selector, Kiku page four and the Station Square garage. Recalculated two to six people, separated branch terms and compared the two Wednesday notices.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/pittsburgh-hot-pot-three-dining-options",
+        "verified_at": "2026-12-29T15:30:38.410904+00:00",
+        "http": 200,
+        "words": 2608,
+        "body_sha256": "bca6a7d5fac7ce6703a70d4392ccd9c6bdf41142d841ed2d1fd530eb64984d0d",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-29"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_after_four_lead_paragraphs": 2412,
+        "rendered_html_paragraph_count_with_jumps": 2608,
+        "visible_paragraph_words_chrome": 2608,
+        "count_note": "Counted visible main paragraphs. Excluded headings, related links and surrounding layout.",
+        "horizontal_overflow_px": 0,
+        "broken_fragment_targets": 0,
+        "main_sitemap_occurrences": 1,
+        "news_sitemap_occurrences": 0,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission.",
+        "brave_at": "2026-12-29T15:30:41.952Z",
+        "date_modified": "2026-12-29"
+      },
+      "follow_up_check_from": "2026-12-30",
+      "follow_up": "Check the Wednesday discrepancy at P.F., Hong local per-person rate and child rule, Kiku’s dated New Year’s service and PDF. Remove holiday copy January 2 and update group totals.",
+      "follow_up_sources": [
+        "https://www.pfbbqhouse.com/",
+        "https://honghotpot.com/menu/",
+        "https://honghotpot.com/pittsburgh/",
+        "https://www.pfbbqhouse.com/contact-us/",
+        "https://www.kikupittsburgh.net/",
+        "https://www.kikupittsburgh.net/_files/ugd/2cab0e_68f651dbf333467dba14514d045611fd.pdf",
+        "https://www.stationsquare.com/parking/",
+        "https://honghotpot.com/faqs/",
+        "https://honghotpot.com/wp-content/uploads/2026/12/%E9%B8%BF%E7%81%AB%E9%94%85%E5%A0%82%E5%90%832%E9%A1%B5-1_pages-to-jpg-0002.jpg",
+        "https://honghotpot.com/wp-content/uploads/2024/05/%E9%B8%BFHongBBQ%E5%A0%82%E5%90%83-PDF-10.jpg",
+        "https://honghotpot.com/wp-content/uploads/2026/12/%E9%B8%BF%E7%81%AB%E9%94%85%E5%A0%82%E5%90%832%E9%A1%B5-1_pages-to-jpg-0001.jpg",
+        "https://order.mealkeyway.com/customer/release/index?mid=6b7a4676773962545a48466b39576350516d474137413d3d"
+      ],
+      "related_links": [
+        "/news/highmark-first-night-pittsburgh-new-years-eve-2027"
+      ],
+      "source_check": {
+        "date": "2026-12-29",
+        "summary": "Matched three menus against operators and the Oakland pickup selector, Kiku page four and the Station Square garage. Recalculated two to six people, separated branch terms and compared the two Wednesday notices."
+      },
+      "original_publication_date": "2026-10-13",
+      "previous_version": "Existing local article or service guide updated at its original address.",
+      "follow_up_due_review": {
+        "performed": "2026-12-29",
+        "observation": "Matched three menus against operators and the Oakland pickup selector, Kiku page four and the Station Square garage. Recalculated two to six people, separated branch terms and compared the two Wednesday notices.",
+        "next_check": "2026-12-30"
+      },
+      "follow_up_completed_on": "2026-12-29",
+      "search_console": {
+        "status": "Awaiting direct inspection",
+        "next_check": "2027-01-02",
+        "performance_baseline": {
+          "source": "Google Search Console Web in Chrome. Exact URL in one exact group of four pages.",
+          "start": "2026-11-30",
+          "end": "2026-12-27",
+          "clicks": 4,
+          "impressions": 422,
+          "ctr_percent": 0.9,
+          "average_position": 10.6,
+          "next_check": "2027-01-29"
+        }
+      }
+    },
+    {
+      "section": "news",
+      "slug": "cork-crust-oaklander-pittsburgh-menu-visit-guide",
+      "url": "https://www.thepittsburghwire.com/news/cork-crust-oaklander-pittsburgh-menu-visit-guide",
+      "status": "updated_verified",
+      "production_commit": "2d76327019106fb742086c29464e4148ee912299",
+      "content_review": "Compared four current menu tabs with Marriott and the dining room. Checked two museums, New Year’s Day closure and January 3 final exhibition timing. Removed the room’s old weekday lunch hours.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/cork-crust-oaklander-pittsburgh-menu-visit-guide",
+        "verified_at": "2026-12-29T15:30:38.420038+00:00",
+        "http": 200,
+        "words": 2540,
+        "body_sha256": "44a69876bab7d66d221990d4970aefb1d6752345c2a045fc9df3fe873b635851",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-29"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_after_four_lead_paragraphs": 2383,
+        "rendered_html_paragraph_count_with_jumps": 2540,
+        "visible_paragraph_words_chrome": 2586,
+        "count_note": "Counted visible main paragraphs. Excluded headings, related links and surrounding layout.",
+        "horizontal_overflow_px": 0,
+        "broken_fragment_targets": 0,
+        "main_sitemap_occurrences": 1,
+        "news_sitemap_occurrences": 0,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission.",
+        "brave_at": "2026-12-29T15:30:43.470Z",
+        "date_modified": "2026-12-29"
+      },
+      "follow_up_check_from": "2026-12-31",
+      "follow_up": "Verify the December 31 dining room schedule, Jan 1 closure and WinterTide’s early close. Retire holiday exceptions by January 2. Rewrite the museum itinerary after January 3 at 8 p.m.",
+      "follow_up_sources": [
+        "https://www.corkandcrustpittsburgh.com/",
+        "https://www.marriott.com/en-us/hotels/pitak-the-oaklander-hotel-autograph-collection/dining/",
+        "https://theoaklanderhotel.com/dining-pittsburgh",
+        "https://www.corkandcrustpittsburgh.com/contact",
+        "https://order.toasttab.com/online/pitak-cork-crust-the-oaklander-hotel-3rd-party",
+        "https://www.spiritsandtales.com/",
+        "https://www.corkandcrustpittsburgh.com/events",
+        "https://www.pittsburghmagazine.com/the-25-best-restaurants-in-pittsburgh-for-2026/",
+        "https://www.corkandcrustpittsburgh.com/meet-the-team",
+        "https://www.corkandcrustpittsburgh.com/menus",
+        "https://carnegiemnh.org/event/wintertide-2026-2026-12-31/",
+        "https://carnegieart.org/exhibition/59th-carnegie-international/",
+        "https://carnegiemnh.org/visitor-information/",
+        "https://carnegieart.org/visit/come-visit/",
+        "https://www.opentable.com/r/cork-and-crust-reservations-pittsburgh?restref=1490953&lang=en-US&ot_source=Restaurant%20website",
+        "https://theoaklanderhotel.com/accessibility"
+      ],
+      "related_links": [
+        "/news/highmark-first-night-pittsburgh-new-years-eve-2027"
+      ],
+      "source_check": {
+        "date": "2026-12-29",
+        "summary": "Compared four current menu tabs with Marriott and the dining room. Checked two museums, New Year’s Day closure and January 3 final exhibition timing. Removed the room’s old weekday lunch hours."
+      },
+      "original_publication_date": "2026-10-13",
+      "previous_version": "Existing local article or service guide updated at its original address.",
+      "follow_up_due_review": {
+        "performed": "2026-12-29",
+        "observation": "Compared four current menu tabs with Marriott and the dining room. Checked two museums, New Year’s Day closure and January 3 final exhibition timing. Removed the room’s old weekday lunch hours.",
+        "next_check": "2026-12-31"
+      },
+      "follow_up_completed_on": "2026-12-29",
+      "search_console": {
+        "status": "Awaiting direct inspection",
+        "next_check": "2027-01-02",
+        "performance_baseline": {
+          "source": "Google Search Console Web in Chrome. Exact URL in one exact group of four pages.",
+          "start": "2026-11-30",
+          "end": "2026-12-27",
+          "clicks": 0,
+          "impressions": 413,
+          "ctr_percent": 0.0,
+          "average_position": 13.6,
+          "next_check": "2027-01-29"
+        }
+      }
+    },
+    {
+      "section": "news",
+      "slug": "pittsburgh-sichuan-restaurants-two-menu-options",
+      "url": "https://www.thepittsburghwire.com/news/pittsburgh-sichuan-restaurants-two-menu-options",
+      "status": "updated_verified",
+      "production_commit": "2d76327019106fb742086c29464e4148ee912299",
+      "content_review": "Opened the McKnight and Sheraton ordering systems, changed menu tabs and compared ingredients, regular and lunch options and the $35.96 and $47.96 four-item examples. Checked 12/29 times in a public browser.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/pittsburgh-sichuan-restaurants-two-menu-options",
+        "verified_at": "2026-12-29T15:30:38.427311+00:00",
+        "http": 200,
+        "words": 2519,
+        "body_sha256": "f7ef66097e5fc4f58ae0f7ccb67e997918064bfd6f46358f065d280fb1961933",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-29"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_after_four_lead_paragraphs": 2332,
+        "rendered_html_paragraph_count_with_jumps": 2519,
+        "visible_paragraph_words_chrome": 2560,
+        "count_note": "Counted visible main paragraphs. Excluded headings, related links and surrounding layout.",
+        "horizontal_overflow_px": 0,
+        "broken_fragment_targets": 0,
+        "main_sitemap_occurrences": 1,
+        "news_sitemap_occurrences": 0,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission.",
+        "brave_at": "2026-12-29T15:30:44.967Z",
+        "date_modified": "2026-12-29"
+      },
+      "follow_up_check_from": "2026-12-31",
+      "follow_up": "Verify both operator calendars for the holiday, the lunch cutoff and pickup windows. Reprice the lunch and regular tofu listings, compare half and whole duck options and remove holiday instructions by January 2.",
+      "follow_up_sources": [
+        "https://www.chengdugourmet2.com/",
+        "https://www.laoszechuanpgh.com/",
+        "https://pos.chowbus.com/online-ordering/store/Chengdu-Gourmet/14870",
+        "https://pos.chowbus.com/online-ordering/store/Lao-Sze-Chuan-Pittsburgh/22755"
+      ],
+      "related_links": [
+        "/directory/lao-sze-chuan-sheraton-drive/"
+      ],
+      "source_check": {
+        "date": "2026-12-29",
+        "summary": "Opened the McKnight and Sheraton ordering systems, changed menu tabs and compared ingredients, regular and lunch options and the $35.96 and $47.96 four-item examples. Checked 12/29 times in a public browser."
+      },
+      "original_publication_date": "2026-10-13",
+      "previous_version": "Existing local article or service guide updated at its original address.",
+      "follow_up_due_review": {
+        "performed": "2026-12-29",
+        "observation": "Opened the McKnight and Sheraton ordering systems, changed menu tabs and compared ingredients, regular and lunch options and the $35.96 and $47.96 four-item examples. Checked 12/29 times in a public browser.",
+        "next_check": "2026-12-31"
+      },
+      "follow_up_completed_on": "2026-12-29",
+      "search_console": {
+        "status": "Awaiting direct inspection",
+        "next_check": "2027-01-02",
+        "performance_baseline": {
+          "source": "Google Search Console Web in Chrome. Exact URL in one exact group of four pages.",
+          "start": "2026-11-30",
+          "end": "2026-12-27",
+          "clicks": 2,
+          "impressions": 408,
+          "ctr_percent": 0.5,
+          "average_position": 11.3,
+          "next_check": "2027-01-29"
+        }
+      }
+    },
+    {
+      "section": "news",
+      "slug": "pittsburgh-chimney-services-three-scope-options",
+      "url": "https://www.thepittsburghwire.com/news/pittsburgh-chimney-services-three-scope-options",
+      "status": "updated_verified",
+      "production_commit": "2d76327019106fb742086c29464e4148ee912299",
+      "content_review": "Compared the service language, two public appointment forms, inspection levels, scope differences, time preference controls, state lookup and Pittsburgh permit contact. Both sample dollar comparisons are hypothetical. No current market average claimed.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/pittsburgh-chimney-services-three-scope-options",
+        "verified_at": "2026-12-29T15:30:38.433949+00:00",
+        "http": 200,
+        "words": 3096,
+        "body_sha256": "ce03442f2160158a16d3e585aa2c42973084ef02dea07d7345fbf1b6f3821e70",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-29"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_after_four_lead_paragraphs": 2912,
+        "rendered_html_paragraph_count_with_jumps": 3096,
+        "visible_paragraph_words_chrome": 3137,
+        "count_note": "Counted visible main paragraphs. Excluded headings, related links and surrounding layout.",
+        "horizontal_overflow_px": 0,
+        "broken_fragment_targets": 0,
+        "main_sitemap_occurrences": 1,
+        "news_sitemap_occurrences": 0,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission.",
+        "brave_at": "2026-12-29T15:30:46.431Z",
+        "date_modified": "2026-12-29"
+      },
+      "follow_up_check_from": "2027-01-12",
+      "follow_up": "Check all three operators’ contacts, access to the top and the scope of both camera visits. Confirm the city and contractor portals, group examples, written report options and membership links.",
+      "follow_up_sources": [
+        "https://chimneycricketpgh.com/",
+        "https://www.advancechimney.com/pittsburgh-pa/",
+        "https://www.dandgchimneysweeps.com/",
+        "https://www.pa.gov/agencies/ready/get-prepared/contact-911",
+        "https://www.csia.org/after-chimney-fire",
+        "https://www.csia.org/latest-news/levels-of-inspection",
+        "https://chimneycricketpgh.com/what-is-a-visual-chimney-inspection/",
+        "https://chimneycricketpgh.com/chimney-fireplace-services/fireplace-chimney-cleaning/",
+        "https://chimneycricketpgh.com/contact-chimney-cricket/request-an-appointment/",
+        "https://www.advancechimney.com/services/chimney-inspections-level-1-2-and-real-estate/",
+        "https://www.advancechimney.com/chimney-inspections-pittsburgh/",
+        "https://www.dandgchimneysweeps.com/services/chimney-cleaning",
+        "https://www.dandgchimneysweeps.com/services/flue-cleaning",
+        "https://www.dandgchimneysweeps.com/services/fire-safety-inspections",
+        "https://www.attorneygeneral.gov/for-the-public/home-improvement/",
+        "https://hicsearch.attorneygeneral.gov/",
+        "https://cdn.attorneygeneral.gov/wp-content/uploads/HIC-Act-132.pdf",
+        "https://www.csia.org/",
+        "https://www.pittsburghpa.gov/Business-Development/Permits-Licenses-and-Inspections/Permitting/Mechanical-Permit",
+        "https://www.usfa.fema.gov/prevention/home-fires/prevent-fires/heating/"
+      ],
+      "related_links": [
+        "/news/pittsburgh-fireplace-showrooms-product-installation-quotes"
+      ],
+      "source_check": {
+        "date": "2026-12-29",
+        "summary": "Compared the service language, two public appointment forms, inspection levels, scope differences, time preference controls, state lookup and Pittsburgh permit contact. Both sample dollar comparisons are hypothetical. No current market average claimed."
+      },
+      "original_publication_date": "2026-10-13",
+      "previous_version": "Existing local article or service guide updated at its original address.",
+      "follow_up_due_review": {
+        "performed": "2026-12-29",
+        "observation": "Compared the service language, two public appointment forms, inspection levels, scope differences, time preference controls, state lookup and Pittsburgh permit contact. Both sample dollar comparisons are hypothetical. No current market average claimed.",
+        "next_check": "2027-01-12"
+      },
+      "follow_up_completed_on": "2026-12-29",
+      "search_console": {
+        "status": "Awaiting direct inspection",
+        "next_check": "2027-01-02",
+        "performance_baseline": {
+          "source": "Google Search Console Web in Chrome. Exact URL in one exact group of four pages.",
+          "start": "2026-11-30",
+          "end": "2026-12-27",
+          "clicks": 0,
+          "impressions": 404,
+          "ctr_percent": 0.0,
+          "average_position": 11.2,
+          "next_check": "2027-01-29"
+        }
+      }
+    }
+  ],
+  "search_submission_receipts": {
+    "date": "2026-12-29",
+    "indexnow": {
+      "http_status": 200,
+      "canonical_urls": [
+        "https://www.thepittsburghwire.com/news/pittsburgh-hot-pot-three-dining-options",
+        "https://www.thepittsburghwire.com/news/cork-crust-oaklander-pittsburgh-menu-visit-guide",
+        "https://www.thepittsburghwire.com/news/pittsburgh-sichuan-restaurants-two-menu-options",
+        "https://www.thepittsburghwire.com/news/pittsburgh-chimney-services-three-scope-options"
+      ],
+      "receipts": [
+        {
+          "urls": [
+            "https://www.thepittsburghwire.com/news/pittsburgh-hot-pot-three-dining-options",
+            "https://www.thepittsburghwire.com/news/cork-crust-oaklander-pittsburgh-menu-visit-guide",
+            "https://www.thepittsburghwire.com/news/pittsburgh-sichuan-restaurants-two-menu-options",
+            "https://www.thepittsburghwire.com/news/pittsburgh-chimney-services-three-scope-options"
+          ],
+          "submitted": "2026-12-29T15:30:39.245726+00:00",
+          "key_checked": true,
+          "http": 200,
+          "response": ""
+        }
+      ]
+    },
+    "brave": {
+      "directly_accepted_urls": [
+        "https://www.thepittsburghwire.com/news/pittsburgh-hot-pot-three-dining-options",
+        "https://www.thepittsburghwire.com/news/cork-crust-oaklander-pittsburgh-menu-visit-guide",
+        "https://www.thepittsburghwire.com/news/pittsburgh-sichuan-restaurants-two-menu-options",
+        "https://www.thepittsburghwire.com/news/pittsburgh-chimney-services-three-scope-options"
+      ],
+      "confirmation": "Success. Thank you for your submission.",
+      "confirmations": [
+        {
+          "url": "https://www.thepittsburghwire.com/news/pittsburgh-hot-pot-three-dining-options",
+          "confirmed_at": "2026-12-29T15:30:41.952Z",
+          "confirmation": "Success. Thank you for your submission."
+        },
+        {
+          "url": "https://www.thepittsburghwire.com/news/cork-crust-oaklander-pittsburgh-menu-visit-guide",
+          "confirmed_at": "2026-12-29T15:30:43.470Z",
+          "confirmation": "Success. Thank you for your submission."
+        },
+        {
+          "url": "https://www.thepittsburghwire.com/news/pittsburgh-sichuan-restaurants-two-menu-options",
+          "confirmed_at": "2026-12-29T15:30:44.967Z",
+          "confirmation": "Success. Thank you for your submission."
+        },
+        {
+          "url": "https://www.thepittsburghwire.com/news/pittsburgh-chimney-services-three-scope-options",
+          "confirmed_at": "2026-12-29T15:30:46.431Z",
+          "confirmation": "Success. Thank you for your submission."
+        }
+      ]
+    },
+    "follow_up_batches": [
+      {
+        "date": "2026-12-29",
+        "urls": [
+          "https://www.thepittsburghwire.com/news/",
+          "https://www.thepittsburghwire.com/news/business/"
+        ],
+        "indexnow_http_status": 200,
+        "brave_direct_confirmed": true,
+        "receipts": [
+          {
+            "url": "https://www.thepittsburghwire.com/news/",
+            "confirmed_at": "2026-12-29T15:30:47.920Z",
+            "confirmation": "Success. Thank you for your submission."
+          },
+          {
+            "url": "https://www.thepittsburghwire.com/news/business/",
+            "confirmed_at": "2026-12-29T15:30:49.403Z",
+            "confirmation": "Success. Thank you for your submission."
+          }
+        ]
+      }
+    ]
+  },
+  "direct_brave_remaining": 0,
+  "updated_navigation": {
+    "verification": [
+      {
+        "url": "https://www.thepittsburghwire.com/news/",
+        "status": 200,
+        "canonical": "https://www.thepittsburghwire.com/news/",
+        "verified": "2026-12-29T15:30:38.200555+00:00",
+        "linked": [
+          "https://www.thepittsburghwire.com/news/pittsburgh-hot-pot-three-dining-options",
+          "https://www.thepittsburghwire.com/news/cork-crust-oaklander-pittsburgh-menu-visit-guide",
+          "https://www.thepittsburghwire.com/news/pittsburgh-sichuan-restaurants-two-menu-options",
+          "https://www.thepittsburghwire.com/news/pittsburgh-chimney-services-three-scope-options"
+        ],
+        "links_match": true
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/news/business/",
+        "status": 200,
+        "canonical": "https://www.thepittsburghwire.com/news/business/",
+        "verified": "2026-12-29T15:30:38.163586+00:00",
+        "linked": [
+          "https://www.thepittsburghwire.com/news/pittsburgh-hot-pot-three-dining-options",
+          "https://www.thepittsburghwire.com/news/cork-crust-oaklander-pittsburgh-menu-visit-guide",
+          "https://www.thepittsburghwire.com/news/pittsburgh-sichuan-restaurants-two-menu-options",
+          "https://www.thepittsburghwire.com/news/pittsburgh-chimney-services-three-scope-options"
+        ],
+        "links_match": true
+      }
+    ],
+    "indexnow_http": 200,
+    "brave_direct_confirmed": true,
+    "submitted": "2026-12-29T15:30:39.038346+00:00",
+    "receipt": {
+      "urls": [
+        "https://www.thepittsburghwire.com/news/",
+        "https://www.thepittsburghwire.com/news/business/"
+      ],
+      "submitted": "2026-12-29T15:30:39.038346+00:00",
+      "key_checked": true,
+      "http": 200,
+      "response": ""
+    },
+    "scope": "Verified all four updated headlines, excerpts and live destinations on the news index and the Business archive."
+  },
+  "performance_windows": {
+    "method": "Google Search Console Web in Chrome, verified property, exact page filters. Empty rows excluded, never inferred as zeros. Both periods precede this release.",
+    "previous": "2026-11-02 to 2026-11-29",
+    "latest": "2026-11-30 to 2026-12-27",
+    "previous_rows": {
+      "https://www.thepittsburghwire.com/news/pittsburgh-sichuan-restaurants-two-menu-options": {
+        "clicks": 3,
+        "impressions": 625,
+        "ctr_percent": 0.5,
+        "average_position": 10.2
+      },
+      "https://www.thepittsburghwire.com/news/pittsburgh-hot-pot-three-dining-options": {
+        "clicks": 3,
+        "impressions": 305,
+        "ctr_percent": 1.0,
+        "average_position": 9.7
+      },
+      "https://www.thepittsburghwire.com/news/cork-crust-oaklander-pittsburgh-menu-visit-guide": {
+        "clicks": 0,
+        "impressions": 442,
+        "ctr_percent": 0.0,
+        "average_position": 12.9
+      },
+      "https://www.thepittsburghwire.com/news/pittsburgh-chimney-services-three-scope-options": {
+        "clicks": 0,
+        "impressions": 238,
+        "ctr_percent": 0.0,
+        "average_position": 11.4
+      }
+    },
+    "latest_rows": {
+      "https://www.thepittsburghwire.com/news/pittsburgh-hot-pot-three-dining-options": {
+        "clicks": 4,
+        "impressions": 422,
+        "ctr_percent": 0.9,
+        "average_position": 10.6
+      },
+      "https://www.thepittsburghwire.com/news/pittsburgh-sichuan-restaurants-two-menu-options": {
+        "clicks": 2,
+        "impressions": 408,
+        "ctr_percent": 0.5,
+        "average_position": 11.3
+      },
+      "https://www.thepittsburghwire.com/news/cork-crust-oaklander-pittsburgh-menu-visit-guide": {
+        "clicks": 0,
+        "impressions": 413,
+        "ctr_percent": 0.0,
+        "average_position": 13.6
+      },
+      "https://www.thepittsburghwire.com/news/pittsburgh-chimney-services-three-scope-options": {
+        "clicks": 0,
+        "impressions": 404,
+        "ctr_percent": 0.0,
+        "average_position": 11.2
+      }
+    }
+  },
+  "preflight": {
+    "repeatable_search_benchmarks": {
+      "measurement": "Google Web in Chrome, ten linked results near Zelienople in Butler County. Baselines collected before deployment. Recheck Jan. 5 and 29.",
+      "entries": [
+        {
+          "slug": "pittsburgh-chimney-services-three-scope-options",
+          "section": "news",
+          "canonical_url": "https://www.thepittsburghwire.com/news/pittsburgh-chimney-services-three-scope-options",
+          "query": "Pittsburgh chimney sweep",
+          "next_check": "2027-01-05",
+          "baseline": {
+            "captured_utc": "2026-12-29T15:15:24.977Z",
+            "wire_web_result_position": null,
+            "wire_article_position": null,
+            "footer_location": "Zelienople, Pennsylvania - From your IP address",
+            "links": [
+              {
+                "text": "Greater Pittsburgh Chimney Sweep",
+                "url": "https://www.greaterpittsburghchimneysweep.com/",
+                "host": "www.greaterpittsburghchimneysweep.com"
+              },
+              {
+                "text": "THE BEST 10 CHIMNEY SWEEPS IN PITTSBURGH, PA",
+                "url": "https://www.yelp.com/search?cflt=chimneysweeps&find_loc=Pittsburgh%2C+PA",
+                "host": "www.yelp.com"
+              },
+              {
+                "text": "Pittsburgh Chimney Sweep",
+                "url": "https://www.pittsburghchimneysweeps.com/",
+                "host": "www.pittsburghchimneysweeps.com"
+              },
+              {
+                "text": "Chimney Sweep & Repair in Pittsburgh, PA | Advance ...",
+                "url": "https://www.advancechimney.com/",
+                "host": "www.advancechimney.com"
+              },
+              {
+                "text": "chimney sweeps? : r/pittsburgh",
+                "url": "https://www.reddit.com/r/pittsburgh/comments/1pbdvhb/chimney_sweeps/",
+                "host": "www.reddit.com"
+              },
+              {
+                "text": "Chimney Sweeping and Repair Services in Pittsburgh ...",
+                "url": "https://chimneycricketpgh.com/",
+                "host": "chimneycricketpgh.com"
+              },
+              {
+                "text": "Fireplace Maintenance & Chimney Sweeping in Pittsburgh, PA",
+                "url": "https://www.bkchimney.com/",
+                "host": "www.bkchimney.com"
+              },
+              {
+                "text": "Greater Pittsburgh Chimney Sweep",
+                "url": "https://www.facebook.com/GreaterPittsburghChimneySweep/",
+                "host": "www.facebook.com"
+              },
+              {
+                "text": "Chimney Fixers: Chimney Sweeping and Chimney Repair in ...",
+                "url": "https://www.chimneyfixers.com/",
+                "host": "www.chimneyfixers.com"
+              },
+              {
+                "text": "Find a Chimney Sweep in Pennsylvania",
+                "url": "https://paguild.org/homeowners/find-a-sweep/",
+                "host": "paguild.org"
+              }
+            ]
+          }
+        },
+        {
+          "slug": "pittsburgh-hot-pot-three-dining-options",
+          "section": "news",
+          "canonical_url": "https://www.thepittsburghwire.com/news/pittsburgh-hot-pot-three-dining-options",
+          "query": "Pittsburgh hot pot",
+          "next_check": "2027-01-05",
+          "baseline": {
+            "captured_utc": "2026-12-29T15:15:34.562Z",
+            "wire_web_result_position": null,
+            "wire_article_position": null,
+            "footer_location": "Zelienople, Pennsylvania - From your IP address",
+            "links": [
+              {
+                "text": "Pittsburgh",
+                "url": "https://honghotpot.com/pittsburgh/",
+                "host": "honghotpot.com"
+              },
+              {
+                "text": "Shabu Shabu - Pittsburgh, PA",
+                "url": "https://shabushabupitt.com/",
+                "host": "shabushabupitt.com"
+              },
+              {
+                "text": "TOP 10 BEST Hot Pot in Pittsburgh, PA - (2026 Guide)",
+                "url": "https://www.yelp.com/search?find_desc=Hot+Pot&find_loc=Pittsburgh%2C+PA",
+                "host": "www.yelp.com"
+              },
+              {
+                "text": "SHABU SHABU HOT POT & GRILL",
+                "url": "https://shabushabupa.com/",
+                "host": "shabushabupa.com"
+              },
+              {
+                "text": "Good Hot Pot? : r/pittsburgh",
+                "url": "https://www.reddit.com/r/pittsburgh/comments/zlwik4/good_hot_pot/",
+                "host": "www.reddit.com"
+              },
+              {
+                "text": "Hong BBQ & Hot Pot Pittsburgh (@honghotpotpittsburgh)",
+                "url": "https://www.facebook.com/honghotpotpittsburgh/mentions/",
+                "host": "www.facebook.com"
+              },
+              {
+                "text": "Bombing Pot PGH (@bombingpot) · Homestead, PA",
+                "url": "https://www.instagram.com/bombingpot/?hl=en",
+                "host": "www.instagram.com"
+              },
+              {
+                "text": "Pittsburgh, PA (Coming Soon)",
+                "url": "https://thekpot.com/location/pittsburgh-murray-ave/",
+                "host": "thekpot.com"
+              },
+              {
+                "text": "P.F BBQ House 匹夫小馆 - Asian Fusion Restaurant | Online ...",
+                "url": "https://www.pfbbqhouse.com/",
+                "host": "www.pfbbqhouse.com"
+              },
+              {
+                "text": "THE BEST Hot Pot in Pittsburgh (Updated December 2026)",
+                "url": "https://www.tripadvisor.com/Restaurants-g53449-zfd10909-Pittsburgh_Pennsylvania-Hot_Pot.html",
+                "host": "www.tripadvisor.com"
+              }
+            ]
+          }
+        },
+        {
+          "slug": "cork-crust-oaklander-pittsburgh-menu-visit-guide",
+          "section": "news",
+          "canonical_url": "https://www.thepittsburghwire.com/news/cork-crust-oaklander-pittsburgh-menu-visit-guide",
+          "query": "Cork and Crust Oakland Pittsburgh",
+          "next_check": "2027-01-05",
+          "baseline": {
+            "captured_utc": "2026-12-29T15:15:44.141Z",
+            "wire_web_result_position": null,
+            "wire_article_position": null,
+            "footer_location": "Zelienople, Pennsylvania - From your IP address",
+            "links": [
+              {
+                "text": "Cork and Crust | The Oaklander Hotel | Official Site",
+                "url": "https://www.corkandcrustpittsburgh.com/",
+                "host": "www.corkandcrustpittsburgh.com"
+              },
+              {
+                "text": "Cork and Crust Restaurant - Pittsburgh, PA",
+                "url": "https://www.opentable.com/r/cork-and-crust-pittsburgh",
+                "host": "www.opentable.com"
+              },
+              {
+                "text": "Cork and Crust Pittsburgh (@corkandcrustpgh)",
+                "url": "https://www.instagram.com/corkandcrustpgh/?hl=en",
+                "host": "www.instagram.com"
+              },
+              {
+                "text": "CORK AND CRUST - Updated December 2026 - 33 Reviews",
+                "url": "https://www.yelp.com/biz/cork-and-crust-pittsburgh",
+                "host": "www.yelp.com"
+              },
+              {
+                "text": "Cork & Crust | Pittsburgh Restaurant | Marriott Bonvoy",
+                "url": "https://www.marriott.com/en-us/dining/restaurant-bar/pitak-the-oaklander-hotel-autograph-collection/7283608-cork-crust.mi",
+                "host": "www.marriott.com"
+              },
+              {
+                "text": "Pittsburgh Restaurants With a View of The City",
+                "url": "https://theoaklanderhotel.com/dining-pittsburgh",
+                "host": "theoaklanderhotel.com"
+              },
+              {
+                "text": "Cork & Crust",
+                "url": "https://www.visitpittsburgh.com/directory/cork-crust/",
+                "host": "www.visitpittsburgh.com"
+              },
+              {
+                "text": "Cork and Crust Review - Premium Italian in Oakland",
+                "url": "https://www.discovertheburgh.com/cork-and-crust-review/",
+                "host": "www.discovertheburgh.com"
+              },
+              {
+                "text": "First look: Cork & Crust arrives in Oakland with a lauded ...",
+                "url": "https://www.post-gazette.com/life/dining/2026/02/12/cork-crust-oakland-pittsburgh-pizza/stories/202602040065/",
+                "host": "www.post-gazette.com"
+              },
+              {
+                "text": "CORK AND CRUST PITTSBURGH - Restaurant Reviews, ...",
+                "url": "https://www.tripadvisor.com/Restaurant_Review-g53449-d33726916-Reviews-Cork_and_Crust_Pittsburgh-Pittsburgh_Pennsylvania.html",
+                "host": "www.tripadvisor.com"
+              }
+            ]
+          }
+        },
+        {
+          "slug": "pittsburgh-sichuan-restaurants-two-menu-options",
+          "section": "news",
+          "canonical_url": "https://www.thepittsburghwire.com/news/pittsburgh-sichuan-restaurants-two-menu-options",
+          "query": "Pittsburgh Sichuan restaurants",
+          "next_check": "2027-01-05",
+          "baseline": {
+            "captured_utc": "2026-12-29T15:15:53.696Z",
+            "wire_web_result_position": null,
+            "wire_article_position": null,
+            "footer_location": "Zelienople, Pennsylvania - From your IP address",
+            "links": [
+              {
+                "text": "THE BEST 10 SZECHUAN RESTAURANTS IN ... - Yelp",
+                "url": "https://www.yelp.com/search?cflt=szechuan&find_loc=Pittsburgh%2C+PA",
+                "host": "www.yelp.com"
+              },
+              {
+                "text": "Sichuan Spice | Authentic Sichuan Food | Pittsburgh",
+                "url": "https://www.sspice.net/",
+                "host": "www.sspice.net"
+              },
+              {
+                "text": "Si Chuan Gourmet",
+                "url": "https://www.sichuan-gourmet.com/",
+                "host": "www.sichuan-gourmet.com"
+              },
+              {
+                "text": "What's the best Sichuan restaurant in Pittsburgh?",
+                "url": "https://www.reddit.com/r/pittsburgh/comments/aodnla/whats_the_best_sichuan_restaurant_in_pittsburgh/",
+                "host": "www.reddit.com"
+              },
+              {
+                "text": "Lao Sze Chuan Pittsburgh",
+                "url": "https://www.laoszechuanpgh.com/",
+                "host": "www.laoszechuanpgh.com"
+              },
+              {
+                "text": "Chengdu Gourmet | Order Now for Authentic Sichuan Cuisine ...",
+                "url": "https://www.chengdugourmet2.com/",
+                "host": "www.chengdugourmet2.com"
+              },
+              {
+                "text": "Szechuan Express",
+                "url": "https://szechuanexpresspgh.com/",
+                "host": "szechuanexpresspgh.com"
+              },
+              {
+                "text": "SICHUAN GOURMET, Pittsburgh - Squirrel Hill South",
+                "url": "https://www.tripadvisor.com/Restaurant_Review-g53449-d3392994-Reviews-Sichuan_Gourmet-Pittsburgh_Pennsylvania.html",
+                "host": "www.tripadvisor.com"
+              },
+              {
+                "text": "Mala House",
+                "url": "https://malahousepgh.com/",
+                "host": "malahousepgh.com"
+              },
+              {
+                "text": "Sichuan Spice 蜀香园 | Pittsburgh PA",
+                "url": "https://www.facebook.com/SichuanSpicePGH/",
+                "host": "www.facebook.com"
+              }
+            ]
+          }
+        }
+      ]
+    }
+  },
+  "rank_sampling_limits": "One regional desktop search per question. The first ten organic links can differ by time and location. Separate brand matches from citywide publisher coverage.",
+  "query_baseline": [
+    {
+      "observed": "2026-12-29T15:15:25.508Z",
+      "rows": [
+        "hot pot pittsburgh\t1\t12\t8.3%\t10.6",
+        "pittsburgh hot pot\t1\t1\t100%\t11.0",
+        "lao sze chuan pittsburgh menu\t0\t242\t0%\t12.1",
+        "cork and crust\t0\t189\t0%\t16.7",
+        "hot pot\t0\t108\t0%\t11.1",
+        "cork and crust menu\t0\t64\t0%\t9.8",
+        "best hot pot in pittsburgh\t0\t57\t0%\t11.3",
+        "hotpot\t0\t35\t0%\t12.0",
+        "best chimney sweep in pittsburgh pa?\t0\t30\t0%\t8.5",
+        "lao sze chuan pittsburgh reviews\t0\t30\t0%\t8.6"
+      ],
+      "dates": "20261130&end_date=20261227"
+    }
+  ]
+}
