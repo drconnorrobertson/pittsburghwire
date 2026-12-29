@@ -1,0 +1,817 @@
+{
+  "date": "2026-12-29",
+  "status": "published_verified",
+  "production_commit": "bbf4f4585d2738261bfbd0df303cc4c65264a7c4",
+  "quality_check": "Production body, sitemap, canonical and mobile Chrome paragraph checks. Each article exceeded 2000 words after excluding the first four paragraphs.",
+  "entries": [
+    {
+      "section": "news",
+      "slug": "pittsburgh-billionaires-forbes-richest-list-2026",
+      "url": "https://www.thepittsburghwire.com/news/pittsburgh-billionaires-forbes-richest-list-2026/",
+      "status": "updated_verified",
+      "production_commit": "bbf4f4585d2738261bfbd0df303cc4c65264a7c4",
+      "content_review": "Checked March ranking and family attribution, corrected the founder, compared nine grants against their total and verified local participation rules.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/pittsburgh-billionaires-forbes-richest-list-2026/",
+        "verified_at": "2026-12-29T14:16:08.569777+00:00",
+        "http": 200,
+        "words": 2286,
+        "body_sha256": "5853912d30358cf2d96a3dde9d754f19bf2b5d7b41d93c918fa3caf71cc0a0f4",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-29"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_after_four_lead_paragraphs": 2144,
+        "rendered_html_paragraph_count_with_jumps": 2286,
+        "visible_paragraph_words_chrome": 2327,
+        "count_note": "Counted visible main paragraphs. Excluded headings, related links and surrounding layout.",
+        "horizontal_overflow_px": 0,
+        "broken_fragment_targets": 0,
+        "main_sitemap_occurrences": 1,
+        "news_sitemap_occurrences": 0,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission.",
+        "brave_at": "2026-12-29T14:16:16.077Z",
+        "date_modified": "2026-12-29"
+      },
+      "follow_up_check_from": "2027-01-04",
+      "follow_up": "Check Steel City Squash rates against the winter calendar and look for district sports spending updates.",
+      "follow_up_sources": [
+        "https://www.cbsnews.com/pittsburgh/news/forbes-list-richest-people-billionaires-2026/",
+        "https://investors.dicks.com/why-invest/default.aspx",
+        "https://investors.dicks.com/governance/board-of-directors/default.aspx",
+        "https://investors.dicks.com/news/press-releases/news-details/2025/The-DICKS-Sporting-Goods-Foundation-Launches-Multi-Year-Partnership-Program-to-Drive-Long-Term-Community-Impact/default.aspx",
+        "https://www.steelcitysquash.org/",
+        "https://www.steelcitysquash.org/junior-squash-league",
+        "https://www.steelcitysquash.org/join-clinic",
+        "https://www.steelcitysquash.org/contact",
+        "https://www.steelers.com/news/investor-profile-thomas-tull-2214056",
+        "https://resources.finalsite.net/images/v1763751285/pghschoolsorg/ngjie5lxbumyam44knup/FINALTullFamilyFoundationAnnouncesTeamUPInitiative.pdf",
+        "https://www.eawildcats.net/p/~board/district-news-announcements-east-allegheny-school-district-1052/post/east-allegheny-awarded-tull-foundation-grant-to-strengthen-high-school-athletics",
+        "https://84lumber.com/about/press-room/84-press-releases/84-lumber-celebrates-70-years-of-growth-innovation-and-commitment-to-customers/",
+        "https://www.84lumber.com/about/history/",
+        "https://84lumber.com/about/press-room/84-press-releases/84-lumber-recognized-as-one-of-pennsylvanias-greatest-places-to-intern-in-2026/",
+        "https://donations.84lumber.com/en"
+      ],
+      "related_links": [
+        "/news/girls-rock-hockey-free-clinics-north-south-park-january-2027"
+      ],
+      "source_check": {
+        "date": "2026-12-29",
+        "summary": "Checked March ranking and family attribution, corrected the founder, compared nine grants against their total and verified local participation rules."
+      },
+      "original_publication_date": "2026-04-19",
+      "previous_version": "Existing local article or service guide updated at its original address.",
+      "follow_up_due_review": {
+        "performed": "2026-12-29",
+        "observation": "Checked March ranking and family attribution, corrected the founder, compared nine grants against their total and verified local participation rules.",
+        "next_check": "2027-01-04"
+      },
+      "follow_up_completed_on": "2026-12-29",
+      "search_console": {
+        "status": "Awaiting direct inspection",
+        "next_check": "2027-01-02",
+        "performance_baseline": {
+          "source": "Google Search Console Web in Chrome. Exact URL in one exact group of four pages.",
+          "start": "2026-11-30",
+          "end": "2026-12-27",
+          "clicks": 9,
+          "impressions": 2308,
+          "ctr_percent": 0.4,
+          "average_position": 6.0,
+          "next_check": "2027-01-29"
+        }
+      }
+    },
+    {
+      "section": "news",
+      "slug": "abridge-pittsburgh-ai-healthcare-300-million",
+      "url": "https://www.thepittsburghwire.com/news/abridge-pittsburgh-ai-healthcare-300-million/",
+      "status": "updated_verified",
+      "production_commit": "bbf4f4585d2738261bfbd0df303cc4c65264a7c4",
+      "content_review": "Compared three jobs across 36 listings. Checked geographic pay and work conditions, course timing and the 2025 financing date. Distinguished reported deployments from planned use.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/abridge-pittsburgh-ai-healthcare-300-million/",
+        "verified_at": "2026-12-29T14:16:08.578127+00:00",
+        "http": 200,
+        "words": 2810,
+        "body_sha256": "b624a21ef979312be3bb28b41b22127528aa3ed703ffe9b6ae84aedf59e42ea3",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-29"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_after_four_lead_paragraphs": 2603,
+        "rendered_html_paragraph_count_with_jumps": 2810,
+        "visible_paragraph_words_chrome": 2810,
+        "count_note": "Counted visible main paragraphs. Excluded headings, related links and surrounding layout.",
+        "horizontal_overflow_px": 0,
+        "broken_fragment_targets": 0,
+        "main_sitemap_occurrences": 1,
+        "news_sitemap_occurrences": 0,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission.",
+        "brave_at": "2026-12-29T14:16:17.603Z",
+        "date_modified": "2026-12-29"
+      },
+      "follow_up_check_from": "2026-12-30",
+      "follow_up": "Check which jobs still list Pittsburgh. Verify course availability after the UPMC expiration date and update the Wednesday reference.",
+      "follow_up_sources": [
+        "https://jobs.ashbyhq.com/abridge",
+        "https://www.bizjournals.com/pittsburgh/news/2026/11/09/abridge-cuts-undisclosed-amount-of-staff.html",
+        "https://www.aol.com/articles/5-billion-ai-healthcare-company-190358000.html",
+        "https://jobs.ashbyhq.com/abridge/1fe05984-e1cf-41d7-bd4f-571064daf361",
+        "https://jobs.ashbyhq.com/abridge/1bff8d14-d779-4e7b-9e11-01a57e0979c4",
+        "https://jobs.ashbyhq.com/abridge/3bcf99c2-2196-43e4-a596-15305b34ef0b",
+        "https://www.upmc.com/media/news/052020-upmc-abridge",
+        "https://www.abridge.com/press-release/upmc-scales-abridge",
+        "https://enterprises.upmc.com/resources/insights/health-care-innovation-in-2026-from-ai-buzz-to-measurable-impact/",
+        "https://www.abridge.com/blog/upmc-scales-abridge",
+        "https://www.abridge.com/blog/series-e",
+        "https://techcrunch.com/2025/06/24/in-just-4-months-ai-medical-scribe-abridge-doubles-valuation-to-5-3b/",
+        "https://cce.upmc.com/content/abridge-training-2026",
+        "https://www.highmarkhealth.org/hmk/newsroom/pr/2025/2025-08-12-Highmark-Health-Abridge-announce-unique-collaboration-to-scale-and-deploy-AI-technologies.shtml",
+        "https://www.abridge.com/blog/real-time-prior-authorization-point-of-conversation"
+      ],
+      "related_links": [
+        "/news/gray-swan-ai-security-40m-series-a-shadyside"
+      ],
+      "source_check": {
+        "date": "2026-12-29",
+        "summary": "Compared three jobs across 36 listings. Checked geographic pay and work conditions, course timing and the 2025 financing date. Distinguished reported deployments from planned use."
+      },
+      "original_publication_date": "2026-04-17",
+      "previous_version": "Existing local article or service guide updated at its original address.",
+      "follow_up_due_review": {
+        "performed": "2026-12-29",
+        "observation": "Compared three jobs across 36 listings. Checked geographic pay and work conditions, course timing and the 2025 financing date. Distinguished reported deployments from planned use.",
+        "next_check": "2026-12-30"
+      },
+      "follow_up_completed_on": "2026-12-29",
+      "search_console": {
+        "status": "Awaiting direct inspection",
+        "next_check": "2027-01-02",
+        "performance_baseline": {
+          "source": "Google Search Console Web in Chrome. Exact URL in one exact group of four pages.",
+          "start": "2026-11-30",
+          "end": "2026-12-27",
+          "clicks": 1,
+          "impressions": 567,
+          "ctr_percent": 0.2,
+          "average_position": 11.3,
+          "next_check": "2027-01-29"
+        }
+      }
+    },
+    {
+      "section": "news",
+      "slug": "bar-marco-strip-district-menu-reservation-guide",
+      "url": "https://www.thepittsburghwire.com/news/bar-marco-strip-district-menu-reservation-guide",
+      "status": "updated_verified",
+      "production_commit": "bbf4f4585d2738261bfbd0df303cc4c65264a7c4",
+      "content_review": "Repriced December meals against the restaurant PDF. Compared seating, events, parking, holiday street closures and the older reservation listing with the posted cellar price.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/bar-marco-strip-district-menu-reservation-guide",
+        "verified_at": "2026-12-29T14:16:08.584636+00:00",
+        "http": 200,
+        "words": 2968,
+        "body_sha256": "660bcc2e59e9aaf99cf242aa96ba7fe8b93c3ceb37261bd1c0839efda84c8fca",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-29"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_after_four_lead_paragraphs": 2826,
+        "rendered_html_paragraph_count_with_jumps": 2968,
+        "visible_paragraph_words_chrome": 3009,
+        "count_note": "Counted visible main paragraphs. Excluded headings, related links and surrounding layout.",
+        "horizontal_overflow_px": 0,
+        "broken_fragment_targets": 0,
+        "main_sitemap_occurrences": 1,
+        "news_sitemap_occurrences": 0,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission.",
+        "brave_at": "2026-12-29T14:16:19.082Z",
+        "date_modified": "2026-12-29"
+      },
+      "follow_up_check_from": "2027-01-02",
+      "follow_up": "Retire New Year’s travel details, check for a January PDF and reconfirm prices for the Wine Room.",
+      "follow_up_sources": [
+        "https://www.barmarcopgh.com/",
+        "https://www.barmarcopgh.com/reservations-1",
+        "https://www.exploretock.com/barmarcopgh/",
+        "https://www.exploretock.com/barmarcopgh/experience/354598/dining-reservation",
+        "https://www.exploretock.com/barmarcopgh/experience/359133/bar-reservation",
+        "https://www.barmarcopgh.com/menu-1",
+        "https://www.barmarcopgh.com/s/Current-Menu-120926.pdf",
+        "https://www.barmarcopgh.com/wine-room",
+        "https://www.barmarcopgh.com/s/wineroom20240719.pdf",
+        "https://www.barmarcopgh.com/events",
+        "https://trustarts.org/pct_home/first-night/plan-your-visit",
+        "https://trustarts.org/event/32875-2026/visit-pa-countdown-to-midnight-and-future-of-pittsburgh-grand-finale",
+        "https://trustarts.org/event/32874-2026/citizens-new-years-eve-bash",
+        "https://alcoparking.com/lot-garage/strip-district-terminal-lot/",
+        "https://www.stripdistrictterminal.com/visit",
+        "https://alcoparking.com/lot-garage/1600-smallman-garage/",
+        "https://www.heinzhistorycenter.org/visit/heinz-history-center/"
+      ],
+      "related_links": [
+        "/news/highmark-first-night-pittsburgh-new-years-eve-2027"
+      ],
+      "source_check": {
+        "date": "2026-12-29",
+        "summary": "Repriced December meals against the restaurant PDF. Compared seating, events, parking, holiday street closures and the older reservation listing with the posted cellar price."
+      },
+      "original_publication_date": "2026-10-13",
+      "previous_version": "Existing local article or service guide updated at its original address.",
+      "follow_up_due_review": {
+        "performed": "2026-12-29",
+        "observation": "Repriced December meals against the restaurant PDF. Compared seating, events, parking, holiday street closures and the older reservation listing with the posted cellar price.",
+        "next_check": "2027-01-02"
+      },
+      "follow_up_completed_on": "2026-12-29",
+      "search_console": {
+        "status": "Awaiting direct inspection",
+        "next_check": "2027-01-02",
+        "performance_baseline": {
+          "source": "Google Search Console Web in Chrome. Exact URL in one exact group of four pages.",
+          "start": "2026-11-30",
+          "end": "2026-12-27",
+          "clicks": 1,
+          "impressions": 502,
+          "ctr_percent": 0.2,
+          "average_position": 9.6,
+          "next_check": "2027-01-29"
+        }
+      }
+    },
+    {
+      "section": "news",
+      "slug": "butterfat-gelato-east-ohio-street-north-side-pittsburgh",
+      "url": "https://www.thepittsburghwire.com/news/butterfat-gelato-east-ohio-street-north-side-pittsburgh",
+      "status": "updated_verified",
+      "production_commit": "bbf4f4585d2738261bfbd0df303cc4c65264a7c4",
+      "content_review": "Checked the winter break, dates, availability and ingredients. Compared a staffed event with pickup, plus gift card terms, class scheduling and nearby dining.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/butterfat-gelato-east-ohio-street-north-side-pittsburgh",
+        "verified_at": "2026-12-29T14:16:08.590340+00:00",
+        "http": 200,
+        "words": 2751,
+        "body_sha256": "b212012f0cd94d26aef0d9985b3d6c9f61aa1f1986f3ea76e5495e9b9d112372",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-29"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_after_four_lead_paragraphs": 2589,
+        "rendered_html_paragraph_count_with_jumps": 2751,
+        "visible_paragraph_words_chrome": 2792,
+        "count_note": "Counted visible main paragraphs. Excluded headings, related links and surrounding layout.",
+        "horizontal_overflow_px": 0,
+        "broken_fragment_targets": 0,
+        "main_sitemap_occurrences": 1,
+        "news_sitemap_occurrences": 0,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission.",
+        "brave_at": "2026-12-29T14:16:20.563Z",
+        "date_modified": "2026-12-29"
+      },
+      "follow_up_check_from": "2026-12-29",
+      "follow_up": "Verify the four Butterfat sessions in the public selector. Keep time-specific inventory separate from booking availability.",
+      "follow_up_sources": [
+        "https://www.instagram.com/butterfatpgh/",
+        "https://butterfatgelato.com/visit",
+        "https://butterfatgelato.com/store/p/make-gelato-with-butterfat",
+        "https://butterfatgelato.com/butterfat",
+        "https://www.post-gazette.com/life/food/2026/08/03/butterfat-hand-crafted-gelato-sorbetto-pittsburgh-east-allegheny/stories/202607290064/",
+        "https://www.axios.com/local/pittsburgh/2026/08/03/butterfat-scoops-into-north-side",
+        "https://butterfatgelato.com/faq",
+        "https://butterfatgelato.com/giftcard",
+        "https://butterfatgelato.com/catering",
+        "https://figandashpgh.com/",
+        "https://figandashpgh.com/menu",
+        "https://butterfatgelato.com/contact-us"
+      ],
+      "related_links": [
+        "/news/amboy-filipino-restaurant-deutschtown-pittsburgh-rafael-vencio"
+      ],
+      "source_check": {
+        "date": "2026-12-29",
+        "summary": "Checked the winter break, dates, availability and ingredients. Compared a staffed event with pickup, plus gift card terms, class scheduling and nearby dining."
+      },
+      "original_publication_date": "2026-08-12",
+      "previous_version": "Existing local article or service guide updated at its original address.",
+      "follow_up_due_review": {
+        "performed": "2026-12-29",
+        "observation": "Checked the winter break, dates, availability and ingredients. Compared a staffed event with pickup, plus gift card terms, class scheduling and nearby dining.",
+        "next_check": "2026-12-29"
+      },
+      "search_console": {
+        "status": "Awaiting direct inspection",
+        "next_check": "2027-01-02",
+        "performance_baseline": {
+          "source": "Google Search Console Web in Chrome. Exact URL in one exact group of four pages.",
+          "start": "2026-11-30",
+          "end": "2026-12-27",
+          "clicks": 0,
+          "impressions": 411,
+          "ctr_percent": 0.0,
+          "average_position": 8.7,
+          "next_check": "2027-01-29"
+        }
+      }
+    }
+  ],
+  "search_submission_receipts": {
+    "date": "2026-12-29",
+    "indexnow": {
+      "http_status": 200,
+      "canonical_urls": [
+        "https://www.thepittsburghwire.com/news/pittsburgh-billionaires-forbes-richest-list-2026/",
+        "https://www.thepittsburghwire.com/news/abridge-pittsburgh-ai-healthcare-300-million/",
+        "https://www.thepittsburghwire.com/news/bar-marco-strip-district-menu-reservation-guide",
+        "https://www.thepittsburghwire.com/news/butterfat-gelato-east-ohio-street-north-side-pittsburgh"
+      ],
+      "receipts": [
+        {
+          "urls": [
+            "https://www.thepittsburghwire.com/news/pittsburgh-billionaires-forbes-richest-list-2026/",
+            "https://www.thepittsburghwire.com/news/abridge-pittsburgh-ai-healthcare-300-million/",
+            "https://www.thepittsburghwire.com/news/bar-marco-strip-district-menu-reservation-guide",
+            "https://www.thepittsburghwire.com/news/butterfat-gelato-east-ohio-street-north-side-pittsburgh"
+          ],
+          "submitted": "2026-12-29T14:16:09.130013+00:00",
+          "key_checked": true,
+          "http": 200,
+          "response": ""
+        }
+      ]
+    },
+    "brave": {
+      "directly_accepted_urls": [
+        "https://www.thepittsburghwire.com/news/pittsburgh-billionaires-forbes-richest-list-2026/",
+        "https://www.thepittsburghwire.com/news/abridge-pittsburgh-ai-healthcare-300-million/",
+        "https://www.thepittsburghwire.com/news/bar-marco-strip-district-menu-reservation-guide",
+        "https://www.thepittsburghwire.com/news/butterfat-gelato-east-ohio-street-north-side-pittsburgh"
+      ],
+      "confirmation": "Success. Thank you for your submission.",
+      "confirmations": [
+        {
+          "url": "https://www.thepittsburghwire.com/news/pittsburgh-billionaires-forbes-richest-list-2026/",
+          "confirmed_at": "2026-12-29T14:16:16.077Z",
+          "confirmation": "Success. Thank you for your submission."
+        },
+        {
+          "url": "https://www.thepittsburghwire.com/news/abridge-pittsburgh-ai-healthcare-300-million/",
+          "confirmed_at": "2026-12-29T14:16:17.603Z",
+          "confirmation": "Success. Thank you for your submission."
+        },
+        {
+          "url": "https://www.thepittsburghwire.com/news/bar-marco-strip-district-menu-reservation-guide",
+          "confirmed_at": "2026-12-29T14:16:19.082Z",
+          "confirmation": "Success. Thank you for your submission."
+        },
+        {
+          "url": "https://www.thepittsburghwire.com/news/butterfat-gelato-east-ohio-street-north-side-pittsburgh",
+          "confirmed_at": "2026-12-29T14:16:20.563Z",
+          "confirmation": "Success. Thank you for your submission."
+        }
+      ]
+    },
+    "follow_up_batches": [
+      {
+        "date": "2026-12-29",
+        "urls": [
+          "https://www.thepittsburghwire.com/news/",
+          "https://www.thepittsburghwire.com/news/business/",
+          "https://www.thepittsburghwire.com/news/people/"
+        ],
+        "indexnow_http_status": 200,
+        "brave_direct_confirmed": true,
+        "receipts": [
+          {
+            "url": "https://www.thepittsburghwire.com/news/",
+            "confirmed_at": "2026-12-29T14:16:22.068Z",
+            "confirmation": "Success. Thank you for your submission."
+          },
+          {
+            "url": "https://www.thepittsburghwire.com/news/business/",
+            "confirmed_at": "2026-12-29T14:16:23.567Z",
+            "confirmation": "Success. Thank you for your submission."
+          },
+          {
+            "url": "https://www.thepittsburghwire.com/news/people/",
+            "confirmed_at": "2026-12-29T14:16:25.027Z",
+            "confirmation": "Success. Thank you for your submission."
+          }
+        ]
+      }
+    ]
+  },
+  "direct_brave_remaining": 0,
+  "updated_navigation": {
+    "verification": [
+      {
+        "url": "https://www.thepittsburghwire.com/news/",
+        "status": 200,
+        "canonical": "https://www.thepittsburghwire.com/news/",
+        "verified": "2026-12-29T14:16:08.365090+00:00",
+        "linked": [
+          "https://www.thepittsburghwire.com/news/pittsburgh-billionaires-forbes-richest-list-2026/",
+          "https://www.thepittsburghwire.com/news/abridge-pittsburgh-ai-healthcare-300-million/",
+          "https://www.thepittsburghwire.com/news/bar-marco-strip-district-menu-reservation-guide",
+          "https://www.thepittsburghwire.com/news/butterfat-gelato-east-ohio-street-north-side-pittsburgh"
+        ],
+        "links_match": true
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/news/business/",
+        "status": 200,
+        "canonical": "https://www.thepittsburghwire.com/news/business/",
+        "verified": "2026-12-29T14:16:08.301213+00:00",
+        "linked": [
+          "https://www.thepittsburghwire.com/news/abridge-pittsburgh-ai-healthcare-300-million/",
+          "https://www.thepittsburghwire.com/news/bar-marco-strip-district-menu-reservation-guide",
+          "https://www.thepittsburghwire.com/news/butterfat-gelato-east-ohio-street-north-side-pittsburgh"
+        ],
+        "links_match": true
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/news/people/",
+        "status": 200,
+        "canonical": "https://www.thepittsburghwire.com/news/people/",
+        "verified": "2026-12-29T14:16:08.264682+00:00",
+        "linked": [
+          "https://www.thepittsburghwire.com/news/pittsburgh-billionaires-forbes-richest-list-2026/"
+        ],
+        "links_match": true
+      }
+    ],
+    "indexnow_http": 200,
+    "brave_direct_confirmed": true,
+    "submitted": "2026-12-29T14:16:09.045919+00:00",
+    "receipt": {
+      "urls": [
+        "https://www.thepittsburghwire.com/news/",
+        "https://www.thepittsburghwire.com/news/business/",
+        "https://www.thepittsburghwire.com/news/people/"
+      ],
+      "submitted": "2026-12-29T14:16:09.045919+00:00",
+      "key_checked": true,
+      "http": 200,
+      "response": ""
+    },
+    "scope": "Verified all four story headlines on the main news archive, plus their Business and People section pages."
+  },
+  "performance_windows": {
+    "method": "Google Search Console Web in Chrome, verified property, exact page filters. Empty rows excluded, never inferred as zeros. Both periods precede this release.",
+    "previous": "2026-11-02 to 2026-11-29",
+    "latest": "2026-11-30 to 2026-12-27",
+    "previous_rows": {
+      "https://www.thepittsburghwire.com/news/pittsburgh-billionaires-forbes-richest-list-2026/": {
+        "clicks": 13,
+        "impressions": 2099,
+        "ctr_percent": 0.6,
+        "average_position": 5.6
+      },
+      "https://www.thepittsburghwire.com/news/abridge-pittsburgh-ai-healthcare-300-million/": {
+        "clicks": 6,
+        "impressions": 664,
+        "ctr_percent": 0.9,
+        "average_position": 8.7
+      },
+      "https://www.thepittsburghwire.com/news/bar-marco-strip-district-menu-reservation-guide": {
+        "clicks": 2,
+        "impressions": 816,
+        "ctr_percent": 0.2,
+        "average_position": 9.1
+      },
+      "https://www.thepittsburghwire.com/news/butterfat-gelato-east-ohio-street-north-side-pittsburgh": {
+        "clicks": 1,
+        "impressions": 314,
+        "ctr_percent": 0.3,
+        "average_position": 8.2
+      }
+    },
+    "latest_rows": {
+      "https://www.thepittsburghwire.com/news/pittsburgh-billionaires-forbes-richest-list-2026/": {
+        "clicks": 9,
+        "impressions": 2308,
+        "ctr_percent": 0.4,
+        "average_position": 6.0
+      },
+      "https://www.thepittsburghwire.com/news/abridge-pittsburgh-ai-healthcare-300-million/": {
+        "clicks": 1,
+        "impressions": 567,
+        "ctr_percent": 0.2,
+        "average_position": 11.3
+      },
+      "https://www.thepittsburghwire.com/news/bar-marco-strip-district-menu-reservation-guide": {
+        "clicks": 1,
+        "impressions": 502,
+        "ctr_percent": 0.2,
+        "average_position": 9.6
+      },
+      "https://www.thepittsburghwire.com/news/butterfat-gelato-east-ohio-street-north-side-pittsburgh": {
+        "clicks": 0,
+        "impressions": 411,
+        "ctr_percent": 0.0,
+        "average_position": 8.7
+      }
+    }
+  },
+  "preflight": {
+    "repeatable_search_benchmarks": {
+      "measurement": "Google Web in Chrome, ten linked results near Zelienople, PA. Location and nearby competitors retained. Repeat January 5 and 29.",
+      "entries": [
+        {
+          "slug": "pittsburgh-billionaires-forbes-richest-list-2026",
+          "section": "news",
+          "canonical_url": "https://www.thepittsburghwire.com/news/pittsburgh-billionaires-forbes-richest-list-2026/",
+          "query": "Pittsburgh billionaires",
+          "next_check": "2027-01-05",
+          "baseline": {
+            "captured_utc": "2026-12-29T13:59:40.713Z",
+            "wire_web_result_position": null,
+            "wire_article_position": null,
+            "footer_location": "Zelienople, Pennsylvania -",
+            "links": [
+              {
+                "text": "Here are the Pittsburgh billionaires on Forbes' world's ...",
+                "url": "https://www.cbsnews.com/pittsburgh/news/forbes-list-richest-people-billionaires-2026/",
+                "host": "www.cbsnews.com"
+              },
+              {
+                "text": "Thomas Tull",
+                "url": "https://en.wikipedia.org/wiki/Thomas_Tull",
+                "host": "en.wikipedia.org"
+              },
+              {
+                "text": "Art Rooney never appears on Pittsburgh billionaire lists",
+                "url": "https://www.reddit.com/r/pittsburgh/comments/1ysm7qt/art_rooney_never_appears_on_pittsburgh/",
+                "host": "www.reddit.com"
+              },
+              {
+                "text": "Richest Billionaires in Pennsylvania",
+                "url": "https://stacker.com/stories/pennsylvania/richest-billionaires-pennsylvania",
+                "host": "stacker.com"
+              },
+              {
+                "text": "The 8 RICHEST Families Who QUIETLY Own ...",
+                "url": "https://www.youtube.com/watch?v=xG_pzMEBLtw",
+                "host": "www.youtube.com"
+              },
+              {
+                "text": "Three billionaires from Pittsburgh are among those on the ...",
+                "url": "https://beavercountyradio.com/news/three-billionaires-from-pittsburgh-are-among-those-on-the-forbes-worlds-richest-people-list-for-2026/",
+                "host": "beavercountyradio.com"
+              },
+              {
+                "text": "5 Richest People in Pittsburgh, PA: The Full List & Net Worth",
+                "url": "https://www.tiktok.com/@jj.clips61/video/7587461766347607327",
+                "host": "www.tiktok.com"
+              },
+              {
+                "text": "Four Pittsburghers rank among Forbes' 2025 list of the ...",
+                "url": "https://www.wpxi.com/news/local/four-pittsburghers-rank-among-forbes-2025-list-worlds-billionaires/2FAZL7OWQNBTVN4CFZJOUHEJJA/",
+                "host": "www.wpxi.com"
+              },
+              {
+                "text": "6 with Pittsburgh ties make Forbes' 2024 billionaires list",
+                "url": "https://archive.triblive.com/local/regional/5-with-pittsburgh-ties-make-forbes-2024-billionaires-list/",
+                "host": "archive.triblive.com"
+              },
+              {
+                "text": "3 Pittsburgh billionaires on annual Forbes 400, ranking the ...",
+                "url": "https://www.yahoo.com/news/articles/3-pittsburgh-billionaires-annual-forbes-154529823.html",
+                "host": "www.yahoo.com"
+              }
+            ]
+          }
+        },
+        {
+          "slug": "abridge-pittsburgh-ai-healthcare-300-million",
+          "section": "news",
+          "canonical_url": "https://www.thepittsburghwire.com/news/abridge-pittsburgh-ai-healthcare-300-million/",
+          "query": "Abridge Pittsburgh jobs",
+          "next_check": "2027-01-05",
+          "baseline": {
+            "captured_utc": "2026-12-29T13:59:51.878Z",
+            "wire_web_result_position": null,
+            "wire_article_position": null,
+            "footer_location": "Zelienople, Pennsylvania -",
+            "links": [
+              {
+                "text": "Abridge",
+                "url": "https://jobs.ashbyhq.com/abridge",
+                "host": "jobs.ashbyhq.com"
+              },
+              {
+                "text": "Abridge: Jobs",
+                "url": "https://www.linkedin.com/company/abridgehq/jobs",
+                "host": "www.linkedin.com"
+              },
+              {
+                "text": "Abridge careers in Pittsburgh, PA",
+                "url": "https://www.indeed.com/cmp/Abridge/locations/PA/Pittsburgh",
+                "host": "www.indeed.com"
+              },
+              {
+                "text": "Enterprise-Grade Clinical AI for Healthcare | Abridge — Abridge",
+                "url": "https://www.abridge.com/",
+                "host": "www.abridge.com"
+              },
+              {
+                "text": "ABRIDGE Jobs in Pittsburgh, PA (Now Hiring) Dec 2026",
+                "url": "https://www.ziprecruiter.com/co/Abridge/Jobs/-in-Pittsburgh,PA",
+                "host": "www.ziprecruiter.com"
+              },
+              {
+                "text": "Jobs at Abridge - Lightspeed Venture Partners",
+                "url": "https://jobs.lsvp.com/jobs/abridge",
+                "host": "jobs.lsvp.com"
+              },
+              {
+                "text": "Early Career Builder Program",
+                "url": "https://www.abridge.com/early-career-program",
+                "host": "www.abridge.com"
+              },
+              {
+                "text": "Executive Operations Partner (Pittsburgh) @ Abridge",
+                "url": "https://www.purpose.jobs/discover/companies/abridge/jobs/47640935-executive-operations-partner-pittsburgh",
+                "host": "www.purpose.jobs"
+              },
+              {
+                "text": "Jobs at Abridge",
+                "url": "https://careers.ivp.com/jobs/abridge",
+                "host": "careers.ivp.com"
+              },
+              {
+                "text": "Jobs at Abridge",
+                "url": "https://careers.capitalg.com/jobs/abridge",
+                "host": "careers.capitalg.com"
+              }
+            ]
+          }
+        },
+        {
+          "slug": "bar-marco-strip-district-menu-reservation-guide",
+          "section": "news",
+          "canonical_url": "https://www.thepittsburghwire.com/news/bar-marco-strip-district-menu-reservation-guide",
+          "query": "Bar Marco reservations",
+          "next_check": "2027-01-05",
+          "baseline": {
+            "captured_utc": "2026-12-29T14:00:03.129Z",
+            "wire_web_result_position": 9,
+            "wire_article_position": 9,
+            "footer_location": "Zelienople, Pennsylvania -",
+            "links": [
+              {
+                "text": "Reservations",
+                "url": "https://www.barmarcopgh.com/reservations",
+                "host": "www.barmarcopgh.com"
+              },
+              {
+                "text": "BAR MARCO",
+                "url": "https://www.barmarcopgh.com/",
+                "host": "www.barmarcopgh.com"
+              },
+              {
+                "text": "Bar Marco - Bar Reservation - Pittsburgh, PA",
+                "url": "https://www.exploretock.com/barmarcopgh/experience/359133/bar-reservation",
+                "host": "www.exploretock.com"
+              },
+              {
+                "text": "Bar Marco - Reservations - Pittsburgh, PA",
+                "url": "https://www.exploretock.com/barmarcopgh/search/",
+                "host": "www.exploretock.com"
+              },
+              {
+                "text": "WINE ROOM",
+                "url": "https://www.barmarcopgh.com/wine-room",
+                "host": "www.barmarcopgh.com"
+              },
+              {
+                "text": "EVENTS",
+                "url": "https://www.barmarcopgh.com/events",
+                "host": "www.barmarcopgh.com"
+              },
+              {
+                "text": "Bar Marco - Restaurant Reviews",
+                "url": "https://www.yelp.com/biz/bar-marco-pittsburgh",
+                "host": "www.yelp.com"
+              },
+              {
+                "text": "bar marco (@barmarcopgh) • Instagram photos and videos",
+                "url": "https://www.instagram.com/barmarcopgh/?hl=en",
+                "host": "www.instagram.com"
+              },
+              {
+                "text": "Bar Marco in the Strip District: Menu, Bar Seats and Wine ...",
+                "url": "https://www.thepittsburghwire.com/news/bar-marco-strip-district-menu-reservation-guide",
+                "host": "www.thepittsburghwire.com"
+              },
+              {
+                "text": "BAR MARCO, Pittsburgh - Strip District",
+                "url": "https://www.tripadvisor.com/Restaurant_Review-g53449-d3972643-Reviews-Bar_Marco-Pittsburgh_Pennsylvania.html",
+                "host": "www.tripadvisor.com"
+              }
+            ]
+          }
+        },
+        {
+          "slug": "butterfat-gelato-east-ohio-street-north-side-pittsburgh",
+          "section": "news",
+          "canonical_url": "https://www.thepittsburghwire.com/news/butterfat-gelato-east-ohio-street-north-side-pittsburgh",
+          "query": "Butterfat Gelato Pittsburgh",
+          "next_check": "2027-01-05",
+          "baseline": {
+            "captured_utc": "2026-12-29T14:00:14.326Z",
+            "wire_web_result_position": 6,
+            "wire_article_position": 6,
+            "footer_location": "Zelienople, Pennsylvania -",
+            "links": [
+              {
+                "text": "Butterfat Gelato | Discover Artisan Gelato Today",
+                "url": "https://butterfatgelato.com/",
+                "host": "butterfatgelato.com"
+              },
+              {
+                "text": "Butterfat Gelato (@butterfatpgh) · Pittsburgh, PA",
+                "url": "https://www.instagram.com/butterfatpgh/?hl=en",
+                "host": "www.instagram.com"
+              },
+              {
+                "text": "Butterfat brings small-batch gelato and science to ...",
+                "url": "https://community.triblive.com/news/4094170",
+                "host": "community.triblive.com"
+              },
+              {
+                "text": "Butterfat Gelato Pittsburgh - Location, Flavors & Opening Info",
+                "url": "https://www.facebook.com/fb-answers/butterfat-gelato-pittsburgh/",
+                "host": "www.facebook.com"
+              },
+              {
+                "text": "BUTTERFAT - Updated December 2026 - 19 Reviews",
+                "url": "https://www.yelp.com/biz/butterfat-pittsburgh",
+                "host": "www.yelp.com"
+              },
+              {
+                "text": "Butterfat Gelato Opens on the North Side's East Ohio Street",
+                "url": "https://www.thepittsburghwire.com/news/butterfat-gelato-east-ohio-street-north-side-pittsburgh",
+                "host": "www.thepittsburghwire.com"
+              },
+              {
+                "text": "Butterfat Gelato to open in Pittsburgh",
+                "url": "https://www.youtube.com/watch?v=joH1gLsJ22M",
+                "host": "www.youtube.com"
+              },
+              {
+                "text": "Butterfat, 404 E Ohio St, Pittsburgh, PA 15212, US",
+                "url": "https://www.mapquest.com/us/pennsylvania/butterfat-814755314",
+                "host": "www.mapquest.com"
+              },
+              {
+                "text": "Butterfat Gelato opens in Pittsburgh's East Allegheny",
+                "url": "https://www.post-gazette.com/life/food/2026/08/03/butterfat-hand-crafted-gelato-sorbetto-pittsburgh-east-allegheny/stories/202607290064/",
+                "host": "www.post-gazette.com"
+              },
+              {
+                "text": "A New Deshantz Restaurant, Butterfat Gelato, Great Lakes ...",
+                "url": "https://www.pittsburghmagazine.com/deshantz-bakery-square/",
+                "host": "www.pittsburghmagazine.com"
+              }
+            ]
+          }
+        }
+      ]
+    }
+  },
+  "rank_sampling_limits": "Recorded only positions in the ten linked headings returned at one location. Benchmarks are pre-edit measurements. Recheck Jan. 5 and 29 including location and competing publishers.",
+  "query_baseline": {
+    "stamp": "2026-12-29T13:57:23.059Z",
+    "filter": "es-forbes-richest-list-2026%2F%29%24&breakdown=query&metrics=CLICKS%2CIMPRESSIONS%2CCTR%2CPOSITION",
+    "rows": [
+      "thomas tull net worth\t2\t262\t0.8%\t7.4",
+      "richest people in pittsburgh\t1\t47\t2.1%\t8.2",
+      "pittsburgh\t0\t124\t0%\t3.8",
+      "richest person in pittsburgh\t0\t34\t0%\t6.6",
+      "thomas tull net worth 2026\t0\t29\t0%\t6.9",
+      "pittsburgh billionaires\t0\t25\t0%\t6.5",
+      "maggie hardy net worth\t0\t23\t0%\t8.2",
+      "wealthiest people in pittsburgh\t0\t15\t0%\t8.0",
+      "who is the richest person in pittsburgh\t0\t14\t0%\t7.9",
+      "things to do in pittsburgh this weekend\t0\t12\t0%\t4.4"
+    ]
+  },
+  "related_searches": "Compare on January 5 and January 29 against exact names, local job terms and reservation searches. Both measurement periods precede the revisions."
+}
