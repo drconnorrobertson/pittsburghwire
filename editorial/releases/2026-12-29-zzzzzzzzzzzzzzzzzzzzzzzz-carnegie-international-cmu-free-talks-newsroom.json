@@ -1,0 +1,309 @@
+{
+  "date": "2026-12-29",
+  "status": "published_verified",
+  "production_commit": "cf9d5f988de98c5bf99f2129d8797e3f6e8aba06",
+  "quality_check": "Production body, sitemap, canonical and mobile Chrome paragraph checks. Each article exceeded 2000 words after excluding the first four paragraphs.",
+  "entries": [
+    {
+      "section": "news",
+      "slug": "jonathan-gonzalez-free-cmu-lecture-pittsburgh-carnegie-international-january-2027",
+      "url": "https://www.thepittsburghwire.com/news/jonathan-gonzalez-free-cmu-lecture-pittsburgh-carnegie-international-january-2027",
+      "status": "published_verified",
+      "production_commit": "cf9d5f988de98c5bf99f2129d8797e3f6e8aba06",
+      "content_review": "Original Oakland calendar reconciled six organizer listings with the exhibition close, accessible entrances, paid and free parking and service lead times. Reviewed artist interview, CMU essay and its Rivers of Steel reference, publisher description and installation review. Public form access blocked, so no seats or walk-ins promised.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/jonathan-gonzalez-free-cmu-lecture-pittsburgh-carnegie-international-january-2027",
+        "verified_at": "2026-12-29T18:52:42.238103+00:00",
+        "http": 200,
+        "words": 2723,
+        "body_sha256": "03dd7589291ace23b98cb88a598df4f3e463fb41a2a80b2d1135d3688c47eaa4",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-29"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_after_four_lead_paragraphs": 2548,
+        "rendered_html_paragraph_count_with_jumps": 2884,
+        "visible_paragraph_words_chrome": 2723,
+        "count_note": "Counted visible main paragraphs. Excluded headings, related links and surrounding layout.",
+        "horizontal_overflow_px": 0,
+        "broken_fragment_targets": 0,
+        "main_sitemap_occurrences": 1,
+        "news_sitemap_occurrences": 1,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission.",
+        "brave_at": "2026-12-29T18:52:45.755Z",
+        "date_modified": "2026-12-29"
+      },
+      "follow_up_check_from": "2027-01-02",
+      "follow_up": "Verify final exhibition admission by January 2 and retire closing-weekend advice after January 3. Recheck public registration and guest access before January 12, January 26, March 2, March 16, March 23 and April 6, including Tuesday museum entry and current garage pricing. Mark each program past after 7 p.m. on its date.",
+      "follow_up_sources": [
+        "https://art.cmu.edu/event/jonathan-gonzalez-visiting-artist-lecture/",
+        "https://carnegieart.org/event/jonathan-gonzalez/",
+        "https://culturedmag.com/article/2026/12/01/art-jonathan-gonzalez-artist-dance-whitney/",
+        "https://art.cmu.edu/news/school/artist-primer-becoming-ground-by-jonathan-gonzalez/",
+        "https://riversofsteel.com/black-workers-at-carrie/",
+        "https://art.cmu.edu/event/walter-scott-visiting-artist-lecture/",
+        "https://carnegieart.org/event/walter-scott/",
+        "https://drawnandquarterly.com/books/the-wendy-award/",
+        "https://art.cmu.edu/event/jason-hirata-visiting-artist-lecture/",
+        "https://carnegieart.org/event/jason-hirata/",
+        "https://artreview.com/jason-hirata-park-mcarthur-lot-c-incurva-trapani-review-alexandra-symons-sutcliffe/",
+        "https://carnegieart.org/exhibition/59th-carnegie-international/",
+        "https://carnegieart.org/visit/come-visit/",
+        "https://www.cmu.edu/transportation/park/visitor.html",
+        "https://www.cmu.edu/disability-resources/guests/index.html",
+        "https://carnegieart.org/visit/access-and-accommodations/"
+      ],
+      "related_links": [
+        "/news/59th-carnegie-international-pittsburgh-art-2026/",
+        "/news/free-art-galleries-pittsburgh-cultural-district-winter-2026-2027"
+      ],
+      "source_check": {
+        "date": "2026-12-29",
+        "summary": "Original Oakland calendar reconciled six organizer listings with the exhibition close, accessible entrances, paid and free parking and service lead times. Reviewed artist interview, CMU essay and its Rivers of Steel reference, publisher description and installation review. Public form access blocked, so no seats or walk-ins promised."
+      },
+      "previous_version": null,
+      "follow_up_due_review": {
+        "performed": "2026-12-29",
+        "observation": "Original Oakland calendar reconciled six organizer listings with the exhibition close, accessible entrances, paid and free parking and service lead times. Reviewed artist interview, CMU essay and its Rivers of Steel reference, publisher description and installation review. Public form access blocked, so no seats or walk-ins promised.",
+        "next_check": "2027-01-02"
+      },
+      "follow_up_completed_on": "2026-12-29",
+      "search_console": {
+        "status": "Awaiting direct inspection",
+        "next_check": "2027-01-02"
+      }
+    }
+  ],
+  "search_submission_receipts": {
+    "date": "2026-12-29",
+    "indexnow": {
+      "http_status": 200,
+      "canonical_urls": [
+        "https://www.thepittsburghwire.com/news/jonathan-gonzalez-free-cmu-lecture-pittsburgh-carnegie-international-january-2027"
+      ],
+      "receipts": [
+        {
+          "urls": [
+            "https://www.thepittsburghwire.com/news/jonathan-gonzalez-free-cmu-lecture-pittsburgh-carnegie-international-january-2027"
+          ],
+          "submitted": "2026-12-29T18:52:42.797411+00:00",
+          "key_checked": true,
+          "http": 200,
+          "response": ""
+        }
+      ]
+    },
+    "brave": {
+      "directly_accepted_urls": [
+        "https://www.thepittsburghwire.com/news/jonathan-gonzalez-free-cmu-lecture-pittsburgh-carnegie-international-january-2027"
+      ],
+      "confirmation": "Success. Thank you for your submission.",
+      "confirmations": [
+        {
+          "url": "https://www.thepittsburghwire.com/news/jonathan-gonzalez-free-cmu-lecture-pittsburgh-carnegie-international-january-2027",
+          "confirmed_at": "2026-12-29T18:52:45.755Z",
+          "confirmation": "Success. Thank you for your submission."
+        }
+      ]
+    },
+    "follow_up_batches": [
+      {
+        "date": "2026-12-29",
+        "urls": [
+          "https://www.thepittsburghwire.com/",
+          "https://www.thepittsburghwire.com/news/",
+          "https://www.thepittsburghwire.com/news/people/"
+        ],
+        "indexnow_http_status": 200,
+        "brave_direct_confirmed": true,
+        "receipts": [
+          {
+            "url": "https://www.thepittsburghwire.com/",
+            "confirmed_at": "2026-12-29T18:52:47.862Z",
+            "confirmation": "Success. Thank you for your submission."
+          },
+          {
+            "url": "https://www.thepittsburghwire.com/news/",
+            "confirmed_at": "2026-12-29T18:52:49.327Z",
+            "confirmation": "Success. Thank you for your submission."
+          },
+          {
+            "url": "https://www.thepittsburghwire.com/news/people/",
+            "confirmed_at": "2026-12-29T18:52:50.792Z",
+            "confirmation": "Success. Thank you for your submission."
+          }
+        ]
+      }
+    ]
+  },
+  "direct_brave_remaining": 0,
+  "updated_navigation": {
+    "verification": [
+      {
+        "url": "https://www.thepittsburghwire.com/",
+        "status": 200,
+        "canonical": "https://www.thepittsburghwire.com/",
+        "verified": "2026-12-29T18:52:42.053033+00:00",
+        "linked": [
+          "https://www.thepittsburghwire.com/news/business/",
+          "https://www.thepittsburghwire.com/news/real-estate/",
+          "https://www.thepittsburghwire.com/news/development/",
+          "https://www.thepittsburghwire.com/news/people/",
+          "https://www.thepittsburghwire.com/news/pizza-with-a-purpose-cranberry-ticket-price-food-boxes-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-science-workshop-penn-hills-library-january-february-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-puzzle-swaps-january-2027-penn-hills-gibsonia-plum",
+          "https://www.thepittsburghwire.com/news/pittsburgh-fiber-sunday-andrea-finch-structural-quilting-lawrenceville-january-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-electronics-recycling-tv-computer-drop-off-january-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-crate-coffee-cooking-class-january-16-2027-greentree",
+          "https://www.thepittsburghwire.com/news/pittsburgh-first-time-homebuyer-down-payment-assistance",
+          "https://www.thepittsburghwire.com/news/station-square-pittsburgh-redevelopment-tif-plan-december-2026",
+          "https://www.thepittsburghwire.com/news/mellon-square-smithfield-street-restaurant-grant-pittsburgh",
+          "https://www.thepittsburghwire.com/news/westmoreland-museum-mlk-day-open-house-january-2027",
+          "https://www.thepittsburghwire.com/news/mcg-youth-pittsburgh-jazz-winter-classes-january-2027",
+          "https://www.thepittsburghwire.com/news/girls-rock-hockey-free-clinics-north-south-park-january-2027",
+          "https://www.thepittsburghwire.com/news/garfield-out-of-body-irma-freeman-center-sarver-january-16-2027",
+          "https://www.thepittsburghwire.com/news/enrico-biscotti-bread-pizza-classes-strip-district-january-2027",
+          "https://www.thepittsburghwire.com/news/duquesne-small-business-workshops-pittsburgh-january-2027",
+          "https://www.thepittsburghwire.com/news/carnegie-library-pongal-kolam-january-9-family-events-2027",
+          "https://www.thepittsburghwire.com/news/boyce-park-snow-tubing-skiing-hours-prices-winter-2026-2027",
+          "https://www.thepittsburghwire.com/news/union-project-pittsburgh-pottery-sale-application-january-2027",
+          "https://www.thepittsburghwire.com/news/rivers-of-steel-museum-archives-fellowship-pittsburgh-december-2026",
+          "https://www.thepittsburghwire.com/news/prt-readyfare-connectcard-pittsburgh-december-31-switch-2026",
+          "https://www.thepittsburghwire.com/news/pittsburgh-zoo-teen-docent-volunteer-application-january-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-zoo-kamin-gift-orangutans-2026",
+          "https://www.thepittsburghwire.com/news/pittsburgh-united-way-january-grants-2027-food-falk-allegheny-county",
+          "https://www.thepittsburghwire.com/news/pittsburgh-symphony-schooltime-free-heinz-hall-bus-funding-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-school-break-january-18-20-camps-frick-scholarship-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-polar-plunge-2027-special-olympics-spring-sports",
+          "https://www.thepittsburghwire.com/news/pittsburgh-per-scholas-free-tech-training-january-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-pennsylvania-outdoor-corps-park-crew-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-opera-partenope-capa-tickets-january-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-marathon-free-kickoff-training-run-walk-january-9-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-library-yarn-swaps-knitting-crochet-january-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-home-child-care-course-trying-together-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-governors-school-sciences-carnegie-mellon-january-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-glass-center-scholarships-january-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-free-job-prep-school-oakland-january-2027-pcsi-incentive",
+          "https://www.thepittsburghwire.com/news/pittsburgh-foundation-trade-school-scholarship-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-foundation-fall-grants-food-access-arts-december-2026",
+          "https://www.thepittsburghwire.com/news/pittsburgh-flag-football-schenley-park-2027-registration-deadlines",
+          "https://www.thepittsburghwire.com/news/pittsburgh-ellies-pet-pantry-stuff-a-doghouse-january-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-csa-pickup-days-who-cooks-for-you-farm-january-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-concert-society-young-artist-auditions-2027",
+          "https://www.thepittsburghwire.com/news/transit/",
+          "https://www.thepittsburghwire.com/news/neighborhoods/",
+          "https://www.thepittsburghwire.com/news/arts-culture/",
+          "https://www.thepittsburghwire.com/news/parks/",
+          "https://www.thepittsburghwire.com/news/resident-resources/"
+        ],
+        "links_match": true
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/news/",
+        "status": 200,
+        "canonical": "https://www.thepittsburghwire.com/news/",
+        "verified": "2026-12-29T18:52:42.071487+00:00",
+        "linked": [
+          "https://www.thepittsburghwire.com/news/jonathan-gonzalez-free-cmu-lecture-pittsburgh-carnegie-international-january-2027"
+        ],
+        "links_match": true
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/news/people/",
+        "status": 200,
+        "canonical": "https://www.thepittsburghwire.com/news/people/",
+        "verified": "2026-12-29T18:52:42.085984+00:00",
+        "linked": [
+          "https://www.thepittsburghwire.com/news/jonathan-gonzalez-free-cmu-lecture-pittsburgh-carnegie-international-january-2027"
+        ],
+        "links_match": true
+      }
+    ],
+    "indexnow_http": 200,
+    "brave_direct_confirmed": true,
+    "submitted": "2026-12-29T18:52:42.813275+00:00",
+    "receipt": {
+      "urls": [
+        "https://www.thepittsburghwire.com/",
+        "https://www.thepittsburghwire.com/news/",
+        "https://www.thepittsburghwire.com/news/people/"
+      ],
+      "submitted": "2026-12-29T18:52:42.813275+00:00",
+      "key_checked": true,
+      "http": 200,
+      "response": ""
+    },
+    "scope": "Verified the story link and headline in the refreshed homepage, News and People lists. No booking link or ticket promise."
+  },
+  "new_story_baseline": {
+    "method": "Pre-publication regional Google web check. Ten linked results in desktop Chrome from the location displayed on the results page. New reporting at a new URL has no earlier page-performance window.",
+    "entries": [
+      {
+        "term": "Pittsburgh visiting artist lectures 2027",
+        "collected": "2026-12-29T18:18:50.631Z",
+        "location": "Zelienople, Pennsylvania - From your IP address",
+        "headings": [
+          {
+            "text": "Carnegie Mellon University School of Art Visiting Artist ...",
+            "url": "https://carnegieart.org/series/carnegie-mellon-university-school-of-art-visiting-artist-lecture-series/",
+            "host": "carnegieart.org"
+          },
+          {
+            "text": "Walter Scott: Visiting Artist Lecture - School of Art",
+            "url": "https://art.cmu.edu/event/walter-scott-visiting-artist-lecture/",
+            "host": "art.cmu.edu"
+          },
+          {
+            "text": "Talks and Lectures",
+            "url": "https://carnegieart.org/events/format/talks-and-lectures/",
+            "host": "carnegieart.org"
+          },
+          {
+            "text": "Carnegie Mellon University School of Art Visiting Artist ...",
+            "url": "https://www.wqed.org/event/jonathan-gonzalez-carnegie-mellon-university-school-of-art-visiting-artist-lecture-series/",
+            "host": "www.wqed.org"
+          },
+          {
+            "text": "Pittsburgh Arts & Lectures: Home",
+            "url": "https://pittsburghlectures.org/",
+            "host": "pittsburghlectures.org"
+          },
+          {
+            "text": "Jonathan González: Visiting Artist Lecture - School of Art",
+            "url": "https://art.cmu.edu/event/jonathan-gonzalez-visiting-artist-lecture/",
+            "host": "art.cmu.edu"
+          },
+          {
+            "text": "Jonathan González: Visiting Artist Lecture",
+            "url": "https://www.givecampus.com/schools/CarnegieMellonUniversity/events/jonathan-gonzalez-visiting-artist-lecture",
+            "host": "www.givecampus.com"
+          },
+          {
+            "text": "Cultural Calendar - Pittsburgh",
+            "url": "https://www.wqed.org/events/category/cultural-calendar/cultural-calendar-community-event/arts/week/2027-01-24/",
+            "host": "www.wqed.org"
+          },
+          {
+            "text": "Events - Talks & Tours",
+            "url": "https://carnegiemuseums.org/events/category/talks-tours/",
+            "host": "carnegiemuseums.org"
+          },
+          {
+            "text": "Pittsburgh-based artist to give lecture at WVU School of Art ...",
+            "url": "https://creativeartsandmedia.wvu.edu/news/articles/2026/09/11/pittsburgh-based-artist-to-give-lecture-at-wvu-school-of-art-and-design",
+            "host": "creativeartsandmedia.wvu.edu"
+          }
+        ],
+        "host_rank": 0,
+        "url_rank": 0,
+        "target": "https://www.thepittsburghwire.com/news/jonathan-gonzalez-free-cmu-lecture-pittsburgh-carnegie-international-january-2027"
+      }
+    ],
+    "next_check": "2027-01-05",
+    "full_window_check": "2027-01-29"
+  }
+}
