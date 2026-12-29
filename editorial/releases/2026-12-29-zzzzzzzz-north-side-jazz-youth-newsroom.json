@@ -1,0 +1,441 @@
+{
+  "date": "2026-12-29",
+  "status": "published_verified",
+  "production_commit": "aeea8825e0685e23ef4af911d3fa3de123c09814",
+  "quality_check": "Production body, sitemap, canonical and mobile Chrome paragraph checks. Each article exceeded 2000 words after excluding the first four paragraphs.",
+  "entries": [
+    {
+      "section": "news",
+      "slug": "mcg-youth-pittsburgh-jazz-winter-classes-january-2027",
+      "url": "https://www.thepittsburghwire.com/news/mcg-youth-pittsburgh-jazz-winter-classes-january-2027",
+      "status": "published_verified",
+      "production_commit": "aeea8825e0685e23ef4af911d3fa3de123c09814",
+      "content_review": "Compared 13 winter course cards and five public registration screens. Eight courses displayed Full, four Enroll links gave a December 8–10 closed-window notice, and only the jazz link showed student fields and a limited availability notice. Confirmed grades 9–12, cost, January 4 cutoff, individual Jan 5 and Mar 4 dates, twice-weekly 3–5:30 p.m. sessions, required March 5 Family Night, transit and school pickup qualifications. Flagged the Thursday studio date mismatch. Used Pitt’s digital archive to distinguish composition from performance and checked the district calendar.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/mcg-youth-pittsburgh-jazz-winter-classes-january-2027",
+        "verified_at": "2026-12-29T13:39:20.507901+00:00",
+        "http": 200,
+        "words": 2421,
+        "body_sha256": "f719a02ad014bb9eb61f0c584cbfbbd13d93c9bb488f5592d8b94632ca7cc6e4",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-29"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_after_four_lead_paragraphs": 2243,
+        "rendered_html_paragraph_count_with_jumps": 2438,
+        "visible_paragraph_words_chrome": 2421,
+        "count_note": "Counted visible main paragraphs. Excluded headings, related links and surrounding layout.",
+        "horizontal_overflow_px": 0,
+        "broken_fragment_targets": 0,
+        "main_sitemap_occurrences": 1,
+        "news_sitemap_occurrences": 1,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission.",
+        "brave_at": "2026-12-29T13:39:38.672Z",
+        "date_modified": "2026-12-29"
+      },
+      "follow_up_check_from": "2026-12-29",
+      "follow_up": "Before the December 29 afternoon check and every day through January 4, inspect all 13 course details and proceed past each currently displayed Enroll link to its first public screen. Never enter student information, reserve or pay. Change the headline promptly if the jazz form closes. Recheck January 4 in the morning and before staff closing, then remove prospective signup language January 5 and check January 21, March 4, 5 and 11 schedules. Ask the program to clarify its Tuesday and Thursday dates if it posts a revision.",
+      "follow_up_sources": [
+        "https://mcgyouthandarts.corsizio.com/event/6af46f7b732983ad81087e70",
+        "https://mcgyouthandarts.corsizio.com/register/6af46f7b732983ad81087e70",
+        "https://www.mcgyouth.org/winter-2027",
+        "https://www.mcgyouth.org/programs",
+        "https://www.mcgjazz.org/afterschoolprogramming",
+        "https://resources.finalsite.net/images/v1784221690/pghschoolsorg/rgkcjoroklzdfk98ojeq/PPS-2026-27-Calendar-11x17.pdf",
+        "https://americanmusic.library.pitt.edu/islandora/object/pitt%3Acollection.340",
+        "https://www.mcgyouth.org/about",
+        "https://www.mcgjazz.org/aboutmcgjazz",
+        "https://mcgyouthandarts.corsizio.com/",
+        "https://mcgyouthandarts.corsizio.com/event/6af47102732983ad81091bdc",
+        "https://mcgyouthandarts.corsizio.com/event/6af4702b732983ad8108cab2",
+        "https://mcgyouthandarts.corsizio.com/event/6af4732d732983ad810969b7",
+        "https://mcgyouthandarts.corsizio.com/event/6af4738f732983ad81097569"
+      ],
+      "related_links": [
+        "/news/pittsburgh-public-schools-winter-break-2026-2027",
+        "/news/pittsburgh-symphony-library-concerts-2027-hill-district"
+      ],
+      "source_check": {
+        "date": "2026-12-29",
+        "summary": "Compared 13 winter course cards and five public registration screens. Eight courses displayed Full, four Enroll links gave a December 8–10 closed-window notice, and only the jazz link showed student fields and a limited availability notice. Confirmed grades 9–12, cost, January 4 cutoff, individual Jan 5 and Mar 4 dates, twice-weekly 3–5:30 p.m. sessions, required March 5 Family Night, transit and school pickup qualifications. Flagged the Thursday studio date mismatch. Used Pitt’s digital archive to distinguish composition from performance and checked the district calendar."
+      },
+      "original_publication_date": "2026-12-29",
+      "search_console": {
+        "status": "Awaiting direct inspection",
+        "next_check": "2027-01-02",
+        "coverage_note": "First published December 29 after both direct Google Web reporting periods. Measure through January 26 and check settled figures January 30."
+      }
+    }
+  ],
+  "search_submission_receipts": {
+    "date": "2026-12-29",
+    "indexnow": {
+      "http_status": 200,
+      "canonical_urls": [
+        "https://www.thepittsburghwire.com/news/mcg-youth-pittsburgh-jazz-winter-classes-january-2027"
+      ],
+      "receipts": [
+        {
+          "urls": [
+            "https://www.thepittsburghwire.com/news/mcg-youth-pittsburgh-jazz-winter-classes-january-2027"
+          ],
+          "submitted": "2026-12-29T13:39:21.170598+00:00",
+          "key_checked": true,
+          "http": 200,
+          "response": ""
+        }
+      ]
+    },
+    "brave": {
+      "directly_accepted_urls": [
+        "https://www.thepittsburghwire.com/news/mcg-youth-pittsburgh-jazz-winter-classes-january-2027"
+      ],
+      "confirmation": "Success. Thank you for your submission.",
+      "confirmations": [
+        {
+          "url": "https://www.thepittsburghwire.com/news/mcg-youth-pittsburgh-jazz-winter-classes-january-2027",
+          "confirmed_at": "2026-12-29T13:39:38.672Z",
+          "confirmation": "Success. Thank you for your submission."
+        }
+      ]
+    },
+    "follow_up_batches": [
+      {
+        "date": "2026-12-29",
+        "urls": [
+          "https://www.thepittsburghwire.com/",
+          "https://www.thepittsburghwire.com/news/",
+          "https://www.thepittsburghwire.com/news/people/"
+        ],
+        "indexnow_http_status": 200,
+        "brave_direct_confirmed": true,
+        "receipts": [
+          {
+            "url": "https://www.thepittsburghwire.com/",
+            "confirmed_at": "2026-12-29T13:39:40.191Z",
+            "confirmation": "Success. Thank you for your submission."
+          },
+          {
+            "url": "https://www.thepittsburghwire.com/news/",
+            "confirmed_at": "2026-12-29T13:39:41.674Z",
+            "confirmation": "Success. Thank you for your submission."
+          },
+          {
+            "url": "https://www.thepittsburghwire.com/news/people/",
+            "confirmed_at": "2026-12-29T13:39:43.159Z",
+            "confirmation": "Success. Thank you for your submission."
+          }
+        ]
+      }
+    ]
+  },
+  "direct_brave_remaining": 0,
+  "updated_navigation": {
+    "verification": [
+      {
+        "url": "https://www.thepittsburghwire.com/",
+        "status": 200,
+        "canonical": "https://www.thepittsburghwire.com/",
+        "verified": "2026-12-29T13:39:20.346038+00:00",
+        "linked": [
+          "https://www.thepittsburghwire.com/news/business/",
+          "https://www.thepittsburghwire.com/news/real-estate/",
+          "https://www.thepittsburghwire.com/news/development/",
+          "https://www.thepittsburghwire.com/news/people/",
+          "https://www.thepittsburghwire.com/news/pittsburgh-science-workshop-penn-hills-library-january-february-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-puzzle-swaps-january-2027-penn-hills-gibsonia-plum",
+          "https://www.thepittsburghwire.com/news/pittsburgh-electronics-recycling-tv-computer-drop-off-january-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-crate-coffee-cooking-class-january-16-2027-greentree",
+          "https://www.thepittsburghwire.com/news/pittsburgh-airport-t-rex-door-8-carnegie-museum-january-2027",
+          "https://www.thepittsburghwire.com/news/mcg-youth-pittsburgh-jazz-winter-classes-january-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-first-time-homebuyer-down-payment-assistance",
+          "https://www.thepittsburghwire.com/news/station-square-pittsburgh-redevelopment-tif-plan-december-2026",
+          "https://www.thepittsburghwire.com/news/mellon-square-smithfield-street-restaurant-grant-pittsburgh",
+          "https://www.thepittsburghwire.com/news/westmoreland-museum-mlk-day-open-house-january-2027",
+          "https://www.thepittsburghwire.com/news/literacy-pittsburgh-free-computer-classes-january-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-zoo-teen-docent-volunteer-application-january-2027",
+          "https://www.thepittsburghwire.com/news/duquesne-small-business-workshops-pittsburgh-january-2027",
+          "https://www.thepittsburghwire.com/news/boyce-park-snow-tubing-skiing-hours-prices-winter-2026-2027",
+          "https://www.thepittsburghwire.com/news/union-project-pittsburgh-pottery-sale-application-january-2027",
+          "https://www.thepittsburghwire.com/news/rivers-of-steel-museum-archives-fellowship-pittsburgh-december-2026",
+          "https://www.thepittsburghwire.com/news/prt-readyfare-connectcard-pittsburgh-december-31-switch-2026",
+          "https://www.thepittsburghwire.com/news/pittsburgh-zoo-kamin-gift-orangutans-2026",
+          "https://www.thepittsburghwire.com/news/pittsburgh-united-way-january-grants-2027-food-falk-allegheny-county",
+          "https://www.thepittsburghwire.com/news/pittsburgh-symphony-schooltime-free-heinz-hall-bus-funding-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-school-break-january-18-20-camps-frick-scholarship-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-polar-plunge-2027-special-olympics-spring-sports",
+          "https://www.thepittsburghwire.com/news/pittsburgh-per-scholas-free-tech-training-january-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-pennsylvania-outdoor-corps-park-crew-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-opera-partenope-capa-tickets-january-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-marathon-free-kickoff-training-run-walk-january-9-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-library-yarn-swaps-knitting-crochet-january-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-home-child-care-course-trying-together-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-governors-school-sciences-carnegie-mellon-january-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-glass-center-scholarships-january-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-free-job-prep-school-oakland-january-2027-pcsi-incentive",
+          "https://www.thepittsburghwire.com/news/pittsburgh-foundation-trade-school-scholarship-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-foundation-fall-grants-food-access-arts-december-2026",
+          "https://www.thepittsburghwire.com/news/pittsburgh-flag-football-schenley-park-2027-registration-deadlines",
+          "https://www.thepittsburghwire.com/news/pittsburgh-ellies-pet-pantry-stuff-a-doghouse-january-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-csa-pickup-days-who-cooks-for-you-farm-january-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-concert-society-young-artist-auditions-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-clo-academy-summer-camps-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-chess-club-january-open-house-beginner-classes-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-center-for-creative-reuse-january-donations-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-botanic-garden-january-family-programs-2027",
+          "https://www.thepittsburghwire.com/news/transit/",
+          "https://www.thepittsburghwire.com/news/neighborhoods/",
+          "https://www.thepittsburghwire.com/news/arts-culture/",
+          "https://www.thepittsburghwire.com/news/parks/",
+          "https://www.thepittsburghwire.com/news/resident-resources/"
+        ],
+        "links_match": true
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/news/",
+        "status": 200,
+        "canonical": "https://www.thepittsburghwire.com/news/",
+        "verified": "2026-12-29T13:39:20.368050+00:00",
+        "linked": [
+          "https://www.thepittsburghwire.com/news/mcg-youth-pittsburgh-jazz-winter-classes-january-2027"
+        ],
+        "links_match": true
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/news/people/",
+        "status": 200,
+        "canonical": "https://www.thepittsburghwire.com/news/people/",
+        "verified": "2026-12-29T13:39:20.308066+00:00",
+        "linked": [
+          "https://www.thepittsburghwire.com/news/mcg-youth-pittsburgh-jazz-winter-classes-january-2027"
+        ],
+        "links_match": true
+      }
+    ],
+    "indexnow_http": 200,
+    "brave_direct_confirmed": true,
+    "submitted": "2026-12-29T13:39:21.046217+00:00",
+    "receipt": {
+      "urls": [
+        "https://www.thepittsburghwire.com/",
+        "https://www.thepittsburghwire.com/news/",
+        "https://www.thepittsburghwire.com/news/people/"
+      ],
+      "submitted": "2026-12-29T13:39:21.046217+00:00",
+      "key_checked": true,
+      "http": 200,
+      "response": ""
+    },
+    "scope": "Verified all changed listings and links to the new after-school story on the homepage, People page and news archive."
+  },
+  "preflight": {
+    "repeatable_search_benchmarks": {
+      "measurement": "Google Web in Chrome, ten linked results near Zelienople, PA. Location and nearby competitors retained. Repeat January 5 and 29.",
+      "entries": [
+        {
+          "slug": "mcg-youth-pittsburgh-jazz-winter-classes-january-2027",
+          "section": "news",
+          "canonical_url": "https://www.thepittsburghwire.com/news/mcg-youth-pittsburgh-jazz-winter-classes-january-2027",
+          "query": "free after school jazz classes Pittsburgh high school",
+          "next_check": "2027-01-05",
+          "baseline": {
+            "captured_utc": "2026-12-29T13:37:15.051Z",
+            "wire_web_result_position": null,
+            "wire_article_position": null,
+            "footer_location": "Zelienople, Pennsylvania -",
+            "links": [
+              {
+                "text": "After School Program",
+                "url": "https://www.mcgjazz.org/afterschoolprogramming",
+                "host": "www.mcgjazz.org"
+              },
+              {
+                "text": "COL Jazz: Pittsburgh Teen Instrumental Music Program",
+                "url": "https://www.centeroflife.org/coljazz",
+                "host": "www.centeroflife.org"
+              },
+              {
+                "text": "Calling All Young Musicians! 🎶 Pittsburgh Public Schools ...",
+                "url": "https://www.facebook.com/PittsburghPublicSchools/posts/calling-all-young-musicians-pittsburgh-public-schools-is-excited-to-welcome-stud/1302448208578295/",
+                "host": "www.facebook.com"
+              },
+              {
+                "text": "Summer Studios",
+                "url": "https://www.mcgyouth.org/summer-studios",
+                "host": "www.mcgyouth.org"
+              },
+              {
+                "text": "The Center of Life Youth Jazz Program ...",
+                "url": "https://www.facebook.com/centeroflifePGH/posts/the-center-of-life-youth-jazz-program-program-prepares-our-students-for-whats-ne/1491971329626695/",
+                "host": "www.facebook.com"
+              },
+              {
+                "text": "Summer Offerings at MCG Jazz | 2026",
+                "url": "https://www.mcgjazz.org/mcg-jazz-summer-2026-encore-experiences-classes-workshops-events-pittsburgh",
+                "host": "www.mcgjazz.org"
+              },
+              {
+                "text": "Singing Lessons",
+                "url": "https://highervoicestudio.com/",
+                "host": "highervoicestudio.com"
+              },
+              {
+                "text": "Jazz educator seeking school recommendations in ...",
+                "url": "https://www.facebook.com/groups/431950447365771/posts/2095374937689972/",
+                "host": "www.facebook.com"
+              },
+              {
+                "text": "Dance",
+                "url": "https://centerfortheaterarts.org/jazz/",
+                "host": "centerfortheaterarts.org"
+              },
+              {
+                "text": "Class Info",
+                "url": "https://pittsburgh.kidsoutandabout.com/koaa_ajax_view/classes-listings/128+175+365+178+176+177",
+                "host": "pittsburgh.kidsoutandabout.com"
+              }
+            ]
+          }
+        }
+      ]
+    }
+  },
+  "discovery_checks": [
+    {
+      "url": "https://www.thepittsburghwire.com/news-rss.xml",
+      "status": 200,
+      "checked": "2026-12-29T13:39:20.250156+00:00",
+      "address": "https://www.thepittsburghwire.com/news/mcg-youth-pittsburgh-jazz-winter-classes-january-2027",
+      "occurrences": 1,
+      "entry": 6
+    },
+    {
+      "url": "https://www.thepittsburghwire.com/sitemap.xml",
+      "status": 200,
+      "checked": "2026-12-29T13:39:20.536766+00:00",
+      "address": "https://www.thepittsburghwire.com/news/mcg-youth-pittsburgh-jazz-winter-classes-january-2027",
+      "occurrences": 1,
+      "entry": 3906
+    },
+    {
+      "url": "https://www.thepittsburghwire.com/news-sitemap.xml",
+      "status": 200,
+      "checked": "2026-12-29T13:39:20.684403+00:00",
+      "address": "https://www.thepittsburghwire.com/news/mcg-youth-pittsburgh-jazz-winter-classes-january-2027",
+      "occurrences": 1,
+      "entry": 6
+    }
+  ],
+  "winter_registration_audit": {
+    "cards": [
+      {
+        "title": "Creative Darkroom",
+        "operator_page": "https://mcgyouthandarts.corsizio.com/event/6af46e4b732983ad81084dfb",
+        "checked_utc": "2026-12-29T13:31:56.161Z",
+        "button": "Full",
+        "screen": "https://mcgyouthandarts.corsizio.com/register/6af46e4b732983ad81084dfb"
+      },
+      {
+        "title": "Fabric Art 101",
+        "operator_page": "https://mcgyouthandarts.corsizio.com/event/6af46c5b732983ad8107fdf6",
+        "checked_utc": "2026-12-29T13:31:56.184Z",
+        "button": "Full",
+        "screen": "https://mcgyouthandarts.corsizio.com/register/6af46c5b732983ad8107fdf6"
+      },
+      {
+        "title": "Jazz: Tell Your Story",
+        "operator_page": "https://mcgyouthandarts.corsizio.com/event/6af46f7b732983ad81087e70",
+        "checked_utc": "2026-12-29T13:31:56.185Z",
+        "button": "Enroll",
+        "screen": "https://mcgyouthandarts.corsizio.com/register/6af46f7b732983ad81087e70",
+        "screen_checked_utc": "2026-12-29T13:23:20.941Z",
+        "screen_outcome": "Public form accessible with limited-space notice. No submission."
+      },
+      {
+        "title": "Shelf Expressions",
+        "operator_page": "https://mcgyouthandarts.corsizio.com/event/6af46d1d732983ad81082159",
+        "checked_utc": "2026-12-29T13:31:59.463Z",
+        "button": "Full",
+        "screen": "https://mcgyouthandarts.corsizio.com/register/6af46d1d732983ad81082159"
+      },
+      {
+        "title": "Telling Your Story Through Comics",
+        "operator_page": "https://mcgyouthandarts.corsizio.com/event/6af46da0732983ad8108399e",
+        "checked_utc": "2026-12-29T13:31:59.380Z",
+        "button": "Full",
+        "screen": "https://mcgyouthandarts.corsizio.com/register/6af46da0732983ad8108399e"
+      },
+      {
+        "title": "Abstraction",
+        "operator_page": "https://mcgyouthandarts.corsizio.com/event/6af4716e732983ad81092f80",
+        "checked_utc": "2026-12-29T13:31:59.461Z",
+        "button": "Full",
+        "screen": "https://mcgyouthandarts.corsizio.com/register/6af4716e732983ad81092f80"
+      },
+      {
+        "title": "Lump to Cup",
+        "operator_page": "https://mcgyouthandarts.corsizio.com/event/6af47095732983ad8108fa4c",
+        "checked_utc": "2026-12-29T13:32:02.686Z",
+        "button": "Full",
+        "screen": "https://mcgyouthandarts.corsizio.com/register/6af47095732983ad8108fa4c"
+      },
+      {
+        "title": "Pixel Perfection",
+        "operator_page": "https://mcgyouthandarts.corsizio.com/event/6af47102732983ad81091bdc",
+        "checked_utc": "2026-12-29T13:32:02.691Z",
+        "button": "Enroll",
+        "screen": "https://mcgyouthandarts.corsizio.com/register/6af47102732983ad81091bdc",
+        "screen_checked_utc": "2026-12-29T13:23:20.896Z",
+        "screen_outcome": "Enrollment period ended December 10, 2026 at 11:59 p.m. EST."
+      },
+      {
+        "title": "Watercolor Wonderland",
+        "operator_page": "https://mcgyouthandarts.corsizio.com/event/6af4702b732983ad8108cab2",
+        "checked_utc": "2026-12-29T13:32:02.771Z",
+        "button": "Enroll",
+        "screen": "https://mcgyouthandarts.corsizio.com/register/6af4702b732983ad8108cab2",
+        "screen_checked_utc": "2026-12-29T13:23:20.940Z",
+        "screen_outcome": "Enrollment period ended December 10, 2026 at 11:59 p.m. EST."
+      },
+      {
+        "title": "Flora, Fauna, & Form",
+        "operator_page": "https://mcgyouthandarts.corsizio.com/event/6af4728e732983ad81094c7f",
+        "checked_utc": "2026-12-29T13:32:05.958Z",
+        "button": "Full",
+        "screen": "https://mcgyouthandarts.corsizio.com/register/6af4728e732983ad81094c7f"
+      },
+      {
+        "title": "Hooked on Crochet",
+        "operator_page": "https://mcgyouthandarts.corsizio.com/event/6af471df732983ad8109392a",
+        "checked_utc": "2026-12-29T13:32:06.005Z",
+        "button": "Full",
+        "screen": "https://mcgyouthandarts.corsizio.com/register/6af471df732983ad8109392a"
+      },
+      {
+        "title": "Mixed Media Mania",
+        "operator_page": "https://mcgyouthandarts.corsizio.com/event/6af4732d732983ad810969b7",
+        "checked_utc": "2026-12-29T13:32:05.998Z",
+        "button": "Enroll",
+        "screen": "https://mcgyouthandarts.corsizio.com/register/6af4732d732983ad810969b7",
+        "screen_checked_utc": "2026-12-29T13:23:24.119Z",
+        "screen_outcome": "Enrollment period ended December 10, 2026 at 11:59 p.m. EST."
+      },
+      {
+        "title": "Motion Picture",
+        "operator_page": "https://mcgyouthandarts.corsizio.com/event/6af4738f732983ad81097569",
+        "checked_utc": "2026-12-29T13:32:09.176Z",
+        "button": "Enroll",
+        "screen": "https://mcgyouthandarts.corsizio.com/register/6af4738f732983ad81097569",
+        "screen_checked_utc": "2026-12-29T13:23:24.160Z",
+        "screen_outcome": "Enrollment period ended December 10, 2026 at 11:59 p.m. EST."
+      }
+    ],
+    "verified": "2026-12-29",
+    "project": "Public enrollment pages only. No one registered and no private details were entered.",
+    "schedule_check": "January 5 through March 4 has 9 Tuesdays and 9 Thursdays. One Jan 21 exclusion leaves 17 potential rehearsals, plus March 5 mandatory family performance."
+  }
+}
