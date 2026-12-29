@@ -1,0 +1,829 @@
+{
+  "date": "2026-12-29",
+  "status": "published_verified",
+  "production_commit": "2f5b0d2e5baab1b33b3f08a20c7eef17327856cb",
+  "quality_check": "Production body, sitemap, canonical and mobile Chrome paragraph checks. Each article exceeded 2000 words after excluding the first four paragraphs.",
+  "entries": [
+    {
+      "section": "news",
+      "slug": "pittsburgh-bike-donations-diy-workspaces",
+      "url": "https://www.thepittsburghwire.com/news/pittsburgh-bike-donations-diy-workspaces",
+      "status": "updated_verified",
+      "production_commit": "2f5b0d2e5baab1b33b3f08a20c7eef17327856cb",
+      "content_review": "Checked which Free Ride classes a rider can book and when to bring a donation. Eventbrite displayed $1 and $1.91 in fees on February 14, sold out introductions and drivetrain dates. Construction Junction lists separate shop, drop-off and recycling schedules.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/pittsburgh-bike-donations-diy-workspaces",
+        "verified_at": "2026-12-29T06:24:03.324147+00:00",
+        "http": 200,
+        "words": 2829,
+        "body_sha256": "b9ff16e80b24edfd1c2fc946787200a9125b0b1ade81a12f70b1cb453dc14f37",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-29"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_after_four_lead_paragraphs": 2607,
+        "rendered_html_paragraph_count_with_jumps": 2852,
+        "visible_paragraph_words_chrome": 2829,
+        "count_note": "Counted visible main paragraphs. Excluded headings, related links and surrounding layout.",
+        "horizontal_overflow_px": 0,
+        "broken_fragment_targets": 0,
+        "main_sitemap_occurrences": 1,
+        "news_sitemap_occurrences": 1,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission.",
+        "brave_at": "2026-12-29T06:24:08.715Z",
+        "date_modified": "2026-12-29"
+      },
+      "follow_up_check_from": "2026-12-30",
+      "follow_up": "Check the brakes panel and donation dock hours before Dec 31, then move past inventory closures Jan 3.",
+      "follow_up_sources": [
+        "https://freeridepgh.org/events/",
+        "https://www.eventbrite.com/e/brakes-free-ride-repair-course-tickets-2006101615936",
+        "https://www.eventbrite.com/e/bearingshubs-free-ride-repair-course-tickets-2006101767389",
+        "https://www.eventbrite.com/e/intro-free-ride-repair-course-tickets-2006102523651",
+        "https://www.eventbrite.com/e/drive-train-free-ride-repair-course-tickets-2006101431384",
+        "https://www.eventbrite.com/cc/free-ride-repair-course-2026-4895232/",
+        "https://www.eventbrite.com/e/wheel-truingspoke-replacement-free-ride-repair-course-tickets-2006101845623",
+        "https://www.eventbrite.com/e/derailleur-free-ride-repair-course-tickets-2006102626960",
+        "https://freeridepgh.org/donate/",
+        "https://cjreuse.org/hours",
+        "https://cjreuse.org/event/early-closing-for-new-years-eve/",
+        "https://cjreuse.org/event/closed-for-new-years-day/",
+        "https://cjreuse.org/event/closed-for-inventory/",
+        "https://makeshiftbikes.com/",
+        "https://freeridepgh.org/f-a-q/",
+        "https://freeridepgh.org/volunteer/",
+        "https://freeridepgh.org/free-bikes/",
+        "https://freeridepgh.org/open-shop/",
+        "https://makeshiftbikes.com/other-events/",
+        "https://makeshiftbikes.com/winter-bike-storage/",
+        "https://makeshiftbikes.com/membership/",
+        "https://makeshiftbikes.com/classes/",
+        "https://kraynicksbikeshop.weebly.com/products--services.html",
+        "https://kraynicksbikeshop.weebly.com/"
+      ],
+      "related_links": [
+        "/news/pittsburgh-bicycle-repair-intake-guide"
+      ],
+      "source_check": {
+        "date": "2026-12-29",
+        "summary": "Checked which Free Ride classes a rider can book and when to bring a donation. Eventbrite displayed $1 and $1.91 in fees on February 14, sold out introductions and drivetrain dates. Construction Junction lists separate shop, drop-off and recycling schedules."
+      },
+      "original_publication_date": "2026-11-08",
+      "follow_up_completed_on": "2026-12-29",
+      "previous_version": "Existing editorial page. Persistent URL and actual reporting update date.",
+      "search_console": {
+        "status": "Pending direct inspection",
+        "next_check": "2026-12-31",
+        "performance_baseline": {
+          "source": "Verified property in Chrome. Google Search Console Web, seven exact pages via anchored expression. Two matched articles in this release. Individual page row.",
+          "start": "2026-11-30",
+          "end": "2026-12-27",
+          "clicks": 2,
+          "impressions": 142,
+          "ctr_percent": 1.4,
+          "average_position": 7.5,
+          "next_check": "2027-01-29",
+          "comparison_instruction": "Compare Dec 29 through Jan 25. Document which registration dates have elapsed."
+        }
+      },
+      "follow_up_due_review": {
+        "performed": "2026-12-29",
+        "observation": "Checked which Free Ride classes a rider can book and when to bring a donation. Eventbrite displayed $1 and $1.91 in fees on February 14, sold out introductions and drivetrain dates. Construction Junction lists separate shop, drop-off and recycling schedules.",
+        "next_check": "2026-12-30"
+      }
+    },
+    {
+      "section": "news",
+      "slug": "pittsburgh-winter-break-camps-december-2026",
+      "url": "https://www.thepittsburghwire.com/news/pittsburgh-winter-break-camps-december-2026",
+      "status": "updated_verified",
+      "production_commit": "2f5b0d2e5baab1b33b3f08a20c7eef17327856cb",
+      "content_review": "Compared the National Aviary program links with both zero-seat ticket screens and checked the Hill District booking controls. Separated registration from confirmed space, plus grade ranges, lunch and pickup scenarios.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/pittsburgh-winter-break-camps-december-2026",
+        "verified_at": "2026-12-29T06:24:03.333783+00:00",
+        "http": 200,
+        "words": 2733,
+        "body_sha256": "cfe32e8e388cdc749fe803c1c791427b764162953cea8fa75ed5f9d6e5a1e01d",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-29"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_after_four_lead_paragraphs": 2456,
+        "rendered_html_paragraph_count_with_jumps": 2756,
+        "visible_paragraph_words_chrome": 2733,
+        "count_note": "Counted visible main paragraphs. Excluded headings, related links and surrounding layout.",
+        "horizontal_overflow_px": 0,
+        "broken_fragment_targets": 0,
+        "main_sitemap_occurrences": 1,
+        "news_sitemap_occurrences": 0,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission.",
+        "brave_at": "2026-12-29T06:24:11.982Z",
+        "date_modified": "2026-12-29"
+      },
+      "follow_up_check_from": "2026-12-29",
+      "follow_up": "Before 9 a.m. check both age screens, Citizen Science Lab and Assemble. Retire Tuesday starts at 9, then recheck Wednesday and Thursday.",
+      "follow_up_sources": [
+        "https://www.pittsburghpa.gov/Recreation-Events/CitiParks/Recreation-Centers/Magee-Recreation-Center",
+        "https://www.pittsburghpa.gov/News-articles/Homepage/Mayor-Corey-O%E2%80%99Connor-Announces-CitiParks-Winter-Camps-to-Support-Pittsburgh-Families-During-Holiday-Break",
+        "https://assemblepgh.jumbula.com/day-camps",
+        "https://assemblepgh.jumbula.com/2026IHFall/CozyWinterWonderlandDayCamp3rd4th",
+        "https://assemblepgh.jumbula.com/2026IHFall/CozyWinterWonderlandDayCamp1st2nd",
+        "https://assemblepgh.jumbula.com/2026IHFall/CozyWinterWonderlandDayCamp5th8th",
+        "https://pittsburghkids.org/day-camps/",
+        "https://www.aviary.org/national-aviary-events/seasonal-events-at-the-national-aviary/",
+        "https://shop.aviary.org/#/Education/Programs?Event=OneDayCampWinter&Date=2026-12-29&Time=09:00%20AM",
+        "https://shop.aviary.org/#/Education/Programs?Event=OneDayCampWinter&Date=2026-12-30&Time=09:00%20AM",
+        "https://www.care.com/marketing/thecitizensciencelab/activities/8076963-winter-break-camp-hill-district",
+        "https://www.care.com/marketing/thecitizensciencelab/activities/8076964-winter-break-camp-hill-district",
+        "https://www.care.com/marketing/thecitizensciencelab/activities/8076962-winter-break-camp-hill-district",
+        "https://carnegiemnh.org/event/wintertide-2026-2026-12-29/",
+        "https://pennhills.librarycalendar.com/event/noon-years-eve-storytime-21039",
+        "https://pennhills.librarycalendar.com/event/maker-lab-party-props-21040",
+        "https://greentreepl.librarycalendar.com/event/noon-years-eve-party-5430"
+      ],
+      "related_links": [
+        "/news/pittsburgh-public-schools-winter-break-2026-2027",
+        "/neighborhoods/greenfield/",
+        "/news/pittsburgh-clo-academy-summer-camps-2027",
+        "/news/free-pittsburgh-teen-museum-events-wintertide-kamin-2027",
+        "/news/pittsburgh-rad-pass-library-card-tickets-guide",
+        "/news/noon-years-eve-pittsburgh-kids-free-parties-december-31-2026"
+      ],
+      "source_check": {
+        "date": "2026-12-29",
+        "summary": "Compared the National Aviary program links with both zero-seat ticket screens and checked the Hill District booking controls. Separated registration from confirmed space, plus grade ranges, lunch and pickup scenarios."
+      },
+      "original_publication_date": "2026-11-29",
+      "follow_up_completed_on": "2026-12-29",
+      "previous_version": "Existing editorial page. Persistent URL and actual reporting update date.",
+      "search_console": {
+        "status": "Pending direct inspection",
+        "next_check": "2026-12-31",
+        "performance_baseline": {
+          "source": "Verified property in Chrome. Google Search Console Web, seven exact pages via anchored expression. Two matched articles in this release. Individual page row.",
+          "start": "2026-11-30",
+          "end": "2026-12-27",
+          "clicks": 17,
+          "impressions": 205,
+          "ctr_percent": 8.3,
+          "average_position": 5.0,
+          "next_check": "2027-01-29",
+          "comparison_instruction": "Compare Dec 29 through Jan 25. Document which registration dates have elapsed."
+        }
+      },
+      "follow_up_due_review": {
+        "performed": "2026-12-29",
+        "observation": "Compared the National Aviary program links with both zero-seat ticket screens and checked the Hill District booking controls. Separated registration from confirmed space, plus grade ranges, lunch and pickup scenarios.",
+        "next_check": "2026-12-29"
+      }
+    },
+    {
+      "section": "news",
+      "slug": "pittsburgh-public-schools-winter-break-2026-2027",
+      "url": "https://www.thepittsburghwire.com/news/pittsburgh-public-schools-winter-break-2026-2027",
+      "status": "updated_verified",
+      "production_commit": "2f5b0d2e5baab1b33b3f08a20c7eef17327856cb",
+      "content_review": "Verified Pittsburgh Public Schools January 4 return, free city signup and closing times, sold-out Aviary sessions and the booking steps for Hill District. Compared the days a parent can still cover before classes resume.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/pittsburgh-public-schools-winter-break-2026-2027",
+        "verified_at": "2026-12-29T06:24:03.341511+00:00",
+        "http": 200,
+        "words": 2960,
+        "body_sha256": "0f056048bf5eede4f0392435909ca020d840d9e1cc8eb1fe13fecab3318bf093",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-29"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_after_four_lead_paragraphs": 2700,
+        "rendered_html_paragraph_count_with_jumps": 2960,
+        "visible_paragraph_words_chrome": 2960,
+        "count_note": "Counted visible main paragraphs. Excluded headings, related links and surrounding layout.",
+        "horizontal_overflow_px": 0,
+        "broken_fragment_targets": 0,
+        "main_sitemap_occurrences": 1,
+        "news_sitemap_occurrences": 0,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission.",
+        "brave_at": "2026-12-29T06:24:15.250Z",
+        "date_modified": "2026-12-29"
+      },
+      "follow_up_check_from": "2026-12-29",
+      "follow_up": "Recheck city signup and center hours before opening. Retire Tuesday starts after 9. Check evening and morning hours through Jan. 4.",
+      "follow_up_sources": [
+        "https://www.pghschools.org/calendar",
+        "https://resources.finalsite.net/images/v1784221690/pghschoolsorg/rgkcjoroklzdfk98ojeq/PPS-2026-27-Calendar-11x17.pdf",
+        "https://www.pittsburghpa.gov/News-articles/Homepage/Mayor-Corey-O%E2%80%99Connor-Announces-CitiParks-Winter-Camps-to-Support-Pittsburgh-Families-During-Holiday-Break",
+        "https://content.govdelivery.com/bulletins/gd/PAPITT-42a89c5",
+        "https://www.pittsburghpa.gov/Recreation-Events/Park-Facilities/Recreation-Centers",
+        "https://www.pittsburghpa.gov/Recreation-Events/CitiParks/Recreation-Centers/Magee-Recreation-Center",
+        "https://www.pittsburghpa.gov/Recreation-Events/CitiParks/Recreation-Centers/Ammon-Recreation-Center",
+        "https://www.pittsburghpa.gov/Recreation-Events/CitiParks/Recreation-Centers/Jefferson-Recreation-Center",
+        "https://www.pittsburghpa.gov/Recreation-Events/CitiParks/Recreation-Centers/West-Penn-Recreation-Center",
+        "https://assemblepgh.jumbula.com/2026IHFall/CozyWinterWonderlandDayCamp3rd4th",
+        "https://assemblepgh.jumbula.com/2026IHFall/CozyWinterWonderlandDayCamp1st2nd",
+        "https://carnegiemnh.org/event/wintertide-teen-lounge/",
+        "https://my.carnegiemuseums.org/440/179022?site=MNH",
+        "https://www.alleghenycounty.us/Government/Elections/I-Voted-Sticker-Contest",
+        "https://carnegielibrary.libcal.com/hours/",
+        "https://acla.overdrive.com/",
+        "https://pittsburghfoodbank.org/find-food/get-help/",
+        "https://rideprt.org/newsroom/news-releases/holiday-service-information--pittsburgh-regional-transit/",
+        "https://kaminsciencecenter.org/holiday/",
+        "https://www.pghschools.org/",
+        "https://www.pghschools.org/about/delays-and-closures",
+        "https://www.pghschools.org/departments/transportation/faq"
+      ],
+      "related_links": [
+        "/news/pittsburgh-governors-school-sciences-carnegie-mellon-january-2027",
+        "/news/pittsburgh-winter-break-camps-december-2026",
+        "/news/free-pittsburgh-teen-museum-events-wintertide-kamin-2027",
+        "/news/allegheny-county-student-i-voted-sticker-contest-2026",
+        "/guides/plan-carnegie-library-visit/",
+        "/news/pittsburgh-library-digital-reading-audiobooks",
+        "/news/highmark-winter-glow-arts-landing-pittsburgh-2026",
+        "/news/pittsburgh-public-schools-magnet-lottery-january-8-2027"
+      ],
+      "source_check": {
+        "date": "2026-12-29",
+        "summary": "Verified Pittsburgh Public Schools January 4 return, free city signup and closing times, sold-out Aviary sessions and the booking steps for Hill District. Compared the days a parent can still cover before classes resume."
+      },
+      "original_publication_date": "2026-11-28",
+      "follow_up_completed_on": "2026-12-29",
+      "previous_version": "Existing editorial page. Persistent URL and actual reporting update date.",
+      "search_console": {
+        "status": "Pending direct inspection",
+        "next_check": "2026-12-31",
+        "coverage_note": "This release has no matching individual row for this URL in the captured Nov 30 to Dec 27 table. Missing values are unmeasured."
+      },
+      "follow_up_due_review": {
+        "performed": "2026-12-29",
+        "observation": "Verified Pittsburgh Public Schools January 4 return, free city signup and closing times, sold-out Aviary sessions and the booking steps for Hill District. Compared the days a parent can still cover before classes resume.",
+        "next_check": "2026-12-29"
+      }
+    },
+    {
+      "section": "news",
+      "slug": "pittsburgh-pennsylvania-outdoor-corps-park-crew-2027",
+      "url": "https://www.thepittsburghwire.com/news/pittsburgh-pennsylvania-outdoor-corps-park-crew-2027",
+      "status": "updated_verified",
+      "production_commit": "2f5b0d2e5baab1b33b3f08a20c7eef17327856cb",
+      "content_review": "Verified the Pittsburgh crew listing, its Jan. 1 cutoff vs the university copy, and the separate leader training schedule. Explained what the application button can establish after interviews and compared two start dates.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/pittsburgh-pennsylvania-outdoor-corps-park-crew-2027",
+        "verified_at": "2026-12-29T06:24:03.348363+00:00",
+        "http": 200,
+        "words": 3384,
+        "body_sha256": "f94747d9f78d432398bdabb3138914c270db57c03339b73f5e59acd7254619a1",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-29"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_after_four_lead_paragraphs": 3151,
+        "rendered_html_paragraph_count_with_jumps": 3411,
+        "visible_paragraph_words_chrome": 3384,
+        "count_note": "Counted visible main paragraphs. Excluded headings, related links and surrounding layout.",
+        "horizontal_overflow_px": 0,
+        "broken_fragment_targets": 0,
+        "main_sitemap_occurrences": 1,
+        "news_sitemap_occurrences": 0,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission.",
+        "brave_at": "2026-12-29T06:24:17.549Z",
+        "date_modified": "2026-12-29"
+      },
+      "follow_up_check_from": "2026-12-30",
+      "follow_up": "Recheck both Pittsburgh job listings daily to Jan. 1. Remove current application advice at closure or Jan. 2 and retain instructions for applicants awaiting word.",
+      "follow_up_sources": [
+        "https://myjobs.adp.com/scacareers/cx/job-details?reqId=5001229973006",
+        "https://thesca.org/program/pennsylvania-outdoor-corps",
+        "https://career.ship.edu/jobs/the-student-conservation-association-po-00802480-mem-2027-pennsylvania-outdoor-corps-americorps-pittsburgh-adult-crew/",
+        "https://thesca.org/faq",
+        "https://www.pa.gov/agencies/dcnr/programs-and-services/pennsylvania-outdoor-corps/young-adult-program",
+        "https://thesca.org/sca-and-americorps",
+        "https://www.pa.gov/agencies/dcnr/recreation/where-to-go/state-parks/find-a-park/point-state-park",
+        "https://www.pa.gov/agencies/dcnr/recreation/where-to-go/state-parks/find-a-park/moraine-state-park/history",
+        "https://www.pa.gov/agencies/dcnr/recreation/where-to-go/state-parks/find-a-park/jennings-environmental-education-center/wildlife-watching",
+        "https://thesca.org/newsroom/a-decade-of-partnership-in-pennsylvania",
+        "https://www.pa.gov/agencies/dcnr/programs-and-services/pennsylvania-outdoor-corps",
+        "https://myjobs.adp.com/scacareers/cx/job-details?reqId=5001229972006"
+      ],
+      "related_links": [
+        "/news/pittsburgh-hillman-academy-high-school-internship-2027",
+        "/news/pittsburgh-foundation-trade-school-scholarship-2027"
+      ],
+      "source_check": {
+        "date": "2026-12-29",
+        "summary": "Verified the Pittsburgh crew listing, its Jan. 1 cutoff vs the university copy, and the separate leader training schedule. Explained what the application button can establish after interviews and compared two start dates."
+      },
+      "original_publication_date": "2026-12-28",
+      "follow_up_completed_on": "2026-12-29",
+      "previous_version": "Existing editorial page. Persistent URL and actual reporting update date.",
+      "search_console": {
+        "status": "Pending direct inspection",
+        "next_check": "2026-12-31",
+        "coverage_note": "This release has no matching individual row for this URL in the captured Nov 30 to Dec 27 table. Missing values are unmeasured."
+      },
+      "follow_up_due_review": {
+        "performed": "2026-12-29",
+        "observation": "Verified the Pittsburgh crew listing, its Jan. 1 cutoff vs the university copy, and the separate leader training schedule. Explained what the application button can establish after interviews and compared two start dates.",
+        "next_check": "2026-12-30"
+      }
+    },
+    {
+      "section": "news",
+      "slug": "pittsburgh-school-break-january-18-20-camps-frick-scholarship-2027",
+      "url": "https://www.thepittsburghwire.com/news/pittsburgh-school-break-january-18-20-camps-frick-scholarship-2027",
+      "status": "updated_verified",
+      "production_commit": "2f5b0d2e5baab1b33b3f08a20c7eef17327856cb",
+      "content_review": "Rechecked Frick’s three-week aid rule, January 20 workshop and separate ticket page. Verified Carnegie’s January 18 admission and scholarship selection. Compared two districts of the city, paperwork and pickup needs across the break.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/pittsburgh-school-break-january-18-20-camps-frick-scholarship-2027",
+        "verified_at": "2026-12-29T06:24:03.354804+00:00",
+        "http": 200,
+        "words": 3508,
+        "body_sha256": "507cdd0c94d55e887292c15d8fa58a1d2b2a6e7ff16866801117d7503c8918da",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-29"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_after_four_lead_paragraphs": 3263,
+        "rendered_html_paragraph_count_with_jumps": 3541,
+        "visible_paragraph_words_chrome": 3508,
+        "count_note": "Counted visible main paragraphs. Excluded headings, related links and surrounding layout.",
+        "horizontal_overflow_px": 0,
+        "broken_fragment_targets": 0,
+        "main_sitemap_occurrences": 1,
+        "news_sitemap_occurrences": 0,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission.",
+        "brave_at": "2026-12-29T06:24:20.849Z",
+        "date_modified": "2026-12-29"
+      },
+      "follow_up_check_from": "2026-12-30",
+      "follow_up": "Recheck Frick aid instructions Wednesday morning. Retire the deadline after Dec. 30 and revisit admissions and Carnegie aid before Jan. 18.",
+      "follow_up_sources": [
+        "https://www.thefrickpittsburgh.org/Event-In-Service-Day-Youth-Art-Workshop-Jan-20",
+        "https://mycart.thefrickpittsburgh.org/program-2027/yaw-in-service-jan-20",
+        "https://resources.finalsite.net/images/v1784221690/pghschoolsorg/rgkcjoroklzdfk98ojeq/PPS-2026-27-Calendar-11x17.pdf",
+        "https://content.govdelivery.com/bulletins/gd/PAPITT-42a89c5",
+        "https://www.pghschools.org/calendar",
+        "https://assemblepgh.jumbula.com/2027IHSpring/YOUtopia",
+        "https://assemblepgh.jumbula.com/day-camps",
+        "https://assemblepgh.org/program-type/day-camps/",
+        "https://www.pittsburghpa.gov/News-articles/Homepage/Mayor-Corey-O%E2%80%99Connor-Announces-CitiParks-Winter-Camps-to-Support-Pittsburgh-Families-During-Holiday-Break",
+        "https://www.pittsburghpa.gov/Recreation-Events/Park-Facilities/Recreation-Centers",
+        "https://www.pittsburghpa.gov/Recreation-Events/CitiParks/Recreation-Centers/Ammon-Recreation-Center",
+        "https://www.pittsburghpa.gov/Recreation-Events/CitiParks/Recreation-Centers/Jefferson-Recreation-Center",
+        "https://www.pittsburghpa.gov/Recreation-Events/CitiParks/Recreation-Centers/Magee-Recreation-Center",
+        "https://www.pittsburghpa.gov/Recreation-Events/CitiParks/Recreation-Centers/West-Penn-Recreation-Center",
+        "https://carnegieart.org/event/day-off-at-the-museum-2/",
+        "https://my.carnegiemuseums.org/177985/178055?site=CMA",
+        "https://carnegieart.org/registration-forms/day-off-at-the-museum-scholarship/",
+        "https://cmoa.wufoo.com/forms/q1bux7r60hs90pn",
+        "https://www.thefrickpittsburgh.org/plan-your-visit",
+        "https://kelly-strayhorn.org/events/toward-the-mountaintop-mlk/"
+      ],
+      "related_links": [
+        "/news/pittsburgh-public-schools-winter-break-2026-2027",
+        "/news/assemble-six-inch-art-show-garfield-pittsburgh-2027",
+        "/news/let-freedom-sing-pittsburgh-mlk-day-kelly-strayhorn-january-2027",
+        "/news/pittsburgh-public-schools-magnet-lottery-january-8-2027"
+      ],
+      "source_check": {
+        "date": "2026-12-29",
+        "summary": "Rechecked Frick’s three-week aid rule, January 20 workshop and separate ticket page. Verified Carnegie’s January 18 admission and scholarship selection. Compared two districts of the city, paperwork and pickup needs across the break."
+      },
+      "original_publication_date": "2026-12-28",
+      "follow_up_completed_on": "2026-12-29",
+      "previous_version": "Existing editorial page. Persistent URL and actual reporting update date.",
+      "search_console": {
+        "status": "Pending direct inspection",
+        "next_check": "2026-12-31",
+        "coverage_note": "This release has no matching individual row for this URL in the captured Nov 30 to Dec 27 table. Missing values are unmeasured."
+      },
+      "follow_up_due_review": {
+        "performed": "2026-12-29",
+        "observation": "Rechecked Frick’s three-week aid rule, January 20 workshop and separate ticket page. Verified Carnegie’s January 18 admission and scholarship selection. Compared two districts of the city, paperwork and pickup needs across the break.",
+        "next_check": "2026-12-30"
+      }
+    },
+    {
+      "section": "news",
+      "slug": "pittsburgh-flag-football-schenley-park-2027-registration-deadlines",
+      "url": "https://www.thepittsburghwire.com/news/pittsburgh-flag-football-schenley-park-2027-registration-deadlines",
+      "status": "updated_verified",
+      "production_commit": "2f5b0d2e5baab1b33b3f08a20c7eef17327856cb",
+      "content_review": "Rechecked Race Roster’s three $18.04 clinic listings and the operator’s detailed program against two conflicting calendar starts. Compared sibling totals and separate league discounts.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/pittsburgh-flag-football-schenley-park-2027-registration-deadlines",
+        "verified_at": "2026-12-29T06:24:03.360399+00:00",
+        "http": 200,
+        "words": 3417,
+        "body_sha256": "671db8bd51a039b68b51245df018872a07f4dbd4aa0b43a83d0b478fe6b0c81e",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-29"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_after_four_lead_paragraphs": 3144,
+        "rendered_html_paragraph_count_with_jumps": 3445,
+        "visible_paragraph_words_chrome": 3417,
+        "count_note": "Counted visible main paragraphs. Excluded headings, related links and surrounding layout.",
+        "horizontal_overflow_px": 0,
+        "broken_fragment_targets": 0,
+        "main_sitemap_occurrences": 1,
+        "news_sitemap_occurrences": 0,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission.",
+        "brave_at": "2026-12-29T06:24:24.116Z",
+        "date_modified": "2026-12-29"
+      },
+      "follow_up_check_from": "2026-12-30",
+      "follow_up": "Verify clinic times and fees and Jan. 1 discount. Retire promotion at cutoff and follow Brentwood dates and age-specific sessions.",
+      "follow_up_sources": [
+        "https://www.pghflagfootball.com/sign-up/nfl-flag-signup",
+        "https://www.pghflagfootball.com/contact",
+        "https://www.pghflagfootball.com/youth/schenley-park",
+        "https://www.pghflagfootball.com/youth/youth-league",
+        "https://p3r.org/races/youth-flag-football-clinic-1",
+        "https://raceroster.com/events/2027/166536/youth-flag-football-clinic",
+        "https://raceroster.com/events/2027/166536/youth-flag-football-clinic/register",
+        "https://www.heinzhistorycenter.org/event/sports-matter-day-of-play/",
+        "https://www.heinzhistorycenter.org/families/frequently-asked-questions/",
+        "https://my.heinzhistorycenter.org/orders/558/tickets?cdEventIds=64babd55351d6b414477592b&date=2027-02-06T10%3A00%3A00-05%3A00&eventId=64babd55351d6b414477592b ; rewritten summary of https://my.heinzhistorycenter.org/orders/558/tickets?cdEventIds=64babd55351d6b414477592b&date=2027-02-06T10:00:00-05:00&eventId=64babd55351d6b414477592b",
+        "https://www.heinzhistorycenter.org/visit/sports-museum/",
+        "https://www.pghflagfootball.com/steelers-youth-flag",
+        "https://pghflagfootball.formstack.com/forms/pfff_grant"
+      ],
+      "related_links": [
+        "/news/pittsburgh-school-break-january-18-20-camps-frick-scholarship-2027",
+        "/news/pittsburgh-polar-plunge-2027-special-olympics-spring-sports",
+        "/news/heinz-history-center-third-thursdays-hours-rad-pass-pittsburgh-2027",
+        "/news/us-steel-community-field-hazelwood-green-pittsburgh-2026",
+        "/news/pittsburgh-free-youth-volleyball-west-penn-winter-2027",
+        "/news/pittsburgh-youth-hockey-beginners-winter-2027"
+      ],
+      "source_check": {
+        "date": "2026-12-29",
+        "summary": "Rechecked Race Roster’s three $18.04 clinic listings and the operator’s detailed program against two conflicting calendar starts. Compared sibling totals and separate league discounts."
+      },
+      "original_publication_date": "2026-12-28",
+      "follow_up_completed_on": "2026-12-29",
+      "previous_version": "Existing editorial page. Persistent URL and actual reporting update date.",
+      "search_console": {
+        "status": "Pending direct inspection",
+        "next_check": "2026-12-31",
+        "coverage_note": "This release has no matching individual row for this URL in the captured Nov 30 to Dec 27 table. Missing values are unmeasured."
+      },
+      "follow_up_due_review": {
+        "performed": "2026-12-29",
+        "observation": "Rechecked Race Roster’s three $18.04 clinic listings and the operator’s detailed program against two conflicting calendar starts. Compared sibling totals and separate league discounts.",
+        "next_check": "2026-12-30"
+      }
+    },
+    {
+      "section": "news",
+      "slug": "grow-pittsburgh-garden-primer-phipps-homegrown-winter-2027",
+      "url": "https://www.thepittsburghwire.com/news/grow-pittsburgh-garden-primer-phipps-homegrown-winter-2027",
+      "status": "updated_verified",
+      "production_commit": "2f5b0d2e5baab1b33b3f08a20c7eef17327856cb",
+      "content_review": "Checked Grow Pittsburgh’s conflicting course and sales dates, Homegrown eligibility and the Phipps screens. Explained which weeks to hold, class costs and how long a City Farms proposal can take.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/grow-pittsburgh-garden-primer-phipps-homegrown-winter-2027",
+        "verified_at": "2026-12-29T06:24:03.365540+00:00",
+        "http": 200,
+        "words": 3117,
+        "body_sha256": "a69e25162e36e5b098501e81eb841fc451c0722f86344489ee0fcd17fcac60fd",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-29"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_after_four_lead_paragraphs": 2886,
+        "rendered_html_paragraph_count_with_jumps": 3117,
+        "visible_paragraph_words_chrome": 3117,
+        "count_note": "Counted visible main paragraphs. Excluded headings, related links and surrounding layout.",
+        "horizontal_overflow_px": 0,
+        "broken_fragment_targets": 0,
+        "main_sitemap_occurrences": 1,
+        "news_sitemap_occurrences": 0,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission.",
+        "brave_at": "2026-12-29T06:24:26.429Z",
+        "date_modified": "2026-12-29"
+      },
+      "follow_up_check_from": "2027-01-04",
+      "follow_up": "Compare Grow Pittsburgh calendar, ticket cutoff and Phipps enrollment before the first Homegrown workshop. Update any resolved February dates.",
+      "follow_up_sources": [
+        "https://www.growpittsburgh.org/grower-education-training/garden-primer/",
+        "https://www.eventbrite.com/e/garden-primer-tickets-2004398775695",
+        "https://www.growpittsburgh.org/grower-education-training/scholarships/",
+        "https://www.growpittsburgh.org/locations/garden-dreams/",
+        "https://www.phipps.conservatory.org/classes-and-programs/for-communities/homegrown/homegrown-online-classes/",
+        "https://my.conservatory.org/10958/homegrown-glasshousebehindthescenestour",
+        "https://my.conservatory.org/10960/homegrown-microgreens",
+        "https://www.phipps.conservatory.org/classes-and-programs/for-adults",
+        "https://www.phipps.conservatory.org/incorporating-sites-across-the-conservatory/exhibit-staging-center/",
+        "https://www.phipps.conservatory.org/visit-and-explore/visit/directions-and-parking/",
+        "https://www.phipps.conservatory.org/visit-and-explore/visit/guidelines-and-accessibility/",
+        "https://extension.psu.edu/a-step-by-step-guide-for-growing-microgreens-at-home",
+        "https://carnegielibrary.org/location/hazelwood/",
+        "https://www.growpittsburgh.org/wp-content/uploads/How-To-Crop-Rotation.pdf",
+        "https://www.phipps.conservatory.org/classes-and-programs/for-communities/homegrown",
+        "https://www.phipps.conservatory.org/classes-and-programs/for-communities/homegrown/apply/",
+        "https://www.growpittsburgh.org/community-gardens/new-garden-support/",
+        "https://www.growpittsburgh.org/growers-library/",
+        "https://www.growpittsburgh.org/wp-content/uploads/How-To-Testing-Garden-Soil1.pdf",
+        "https://www.phipps.conservatory.org/green-innovation/at-home/ask-dr-phipps/"
+      ],
+      "related_links": [
+        "/news/pittsburgh-greenways-volunteer-stewardship-garden-program",
+        "/neighborhoods/hazelwood/",
+        "/neighborhoods/garfield/#gf-farm"
+      ],
+      "source_check": {
+        "date": "2026-12-29",
+        "summary": "Checked Grow Pittsburgh’s conflicting course and sales dates, Homegrown eligibility and the Phipps screens. Explained which weeks to hold, class costs and how long a City Farms proposal can take."
+      },
+      "original_publication_date": "2026-12-28",
+      "follow_up_completed_on": "2026-12-29",
+      "previous_version": "Existing editorial page. Persistent URL and actual reporting update date.",
+      "search_console": {
+        "status": "Pending direct inspection",
+        "next_check": "2027-01-02",
+        "coverage_note": "This release has no matching individual row for this URL in the captured Nov 30 to Dec 27 table. Missing values are unmeasured."
+      },
+      "follow_up_due_review": {
+        "performed": "2026-12-29",
+        "observation": "Checked Grow Pittsburgh’s conflicting course and sales dates, Homegrown eligibility and the Phipps screens. Explained which weeks to hold, class costs and how long a City Farms proposal can take.",
+        "next_check": "2027-01-04"
+      }
+    }
+  ],
+  "search_submission_receipts": {
+    "date": "2026-12-29",
+    "indexnow": {
+      "http_status": 200,
+      "canonical_urls": [
+        "https://www.thepittsburghwire.com/news/pittsburgh-bike-donations-diy-workspaces",
+        "https://www.thepittsburghwire.com/news/pittsburgh-winter-break-camps-december-2026",
+        "https://www.thepittsburghwire.com/news/pittsburgh-public-schools-winter-break-2026-2027",
+        "https://www.thepittsburghwire.com/news/pittsburgh-pennsylvania-outdoor-corps-park-crew-2027",
+        "https://www.thepittsburghwire.com/news/pittsburgh-school-break-january-18-20-camps-frick-scholarship-2027",
+        "https://www.thepittsburghwire.com/news/pittsburgh-flag-football-schenley-park-2027-registration-deadlines",
+        "https://www.thepittsburghwire.com/news/grow-pittsburgh-garden-primer-phipps-homegrown-winter-2027"
+      ],
+      "receipts": [
+        {
+          "urls": [
+            "https://www.thepittsburghwire.com/news/pittsburgh-bike-donations-diy-workspaces",
+            "https://www.thepittsburghwire.com/news/pittsburgh-winter-break-camps-december-2026",
+            "https://www.thepittsburghwire.com/news/pittsburgh-public-schools-winter-break-2026-2027",
+            "https://www.thepittsburghwire.com/news/pittsburgh-pennsylvania-outdoor-corps-park-crew-2027",
+            "https://www.thepittsburghwire.com/news/pittsburgh-school-break-january-18-20-camps-frick-scholarship-2027",
+            "https://www.thepittsburghwire.com/news/pittsburgh-flag-football-schenley-park-2027-registration-deadlines",
+            "https://www.thepittsburghwire.com/news/grow-pittsburgh-garden-primer-phipps-homegrown-winter-2027"
+          ],
+          "submitted": "2026-12-29T06:24:03.942650+00:00",
+          "key_checked": true,
+          "http": 200,
+          "response": ""
+        }
+      ]
+    },
+    "brave": {
+      "directly_accepted_urls": [
+        "https://www.thepittsburghwire.com/news/pittsburgh-bike-donations-diy-workspaces",
+        "https://www.thepittsburghwire.com/news/pittsburgh-winter-break-camps-december-2026",
+        "https://www.thepittsburghwire.com/news/pittsburgh-public-schools-winter-break-2026-2027",
+        "https://www.thepittsburghwire.com/news/pittsburgh-pennsylvania-outdoor-corps-park-crew-2027",
+        "https://www.thepittsburghwire.com/news/pittsburgh-school-break-january-18-20-camps-frick-scholarship-2027",
+        "https://www.thepittsburghwire.com/news/pittsburgh-flag-football-schenley-park-2027-registration-deadlines",
+        "https://www.thepittsburghwire.com/news/grow-pittsburgh-garden-primer-phipps-homegrown-winter-2027"
+      ],
+      "confirmation": "Success. Thank you for your submission.",
+      "confirmations": [
+        {
+          "url": "https://www.thepittsburghwire.com/news/pittsburgh-bike-donations-diy-workspaces",
+          "confirmed_at": "2026-12-29T06:24:08.715Z",
+          "confirmation": "Success. Thank you for your submission."
+        },
+        {
+          "url": "https://www.thepittsburghwire.com/news/pittsburgh-winter-break-camps-december-2026",
+          "confirmed_at": "2026-12-29T06:24:11.982Z",
+          "confirmation": "Success. Thank you for your submission."
+        },
+        {
+          "url": "https://www.thepittsburghwire.com/news/pittsburgh-public-schools-winter-break-2026-2027",
+          "confirmed_at": "2026-12-29T06:24:15.250Z",
+          "confirmation": "Success. Thank you for your submission."
+        },
+        {
+          "url": "https://www.thepittsburghwire.com/news/pittsburgh-pennsylvania-outdoor-corps-park-crew-2027",
+          "confirmed_at": "2026-12-29T06:24:17.549Z",
+          "confirmation": "Success. Thank you for your submission."
+        },
+        {
+          "url": "https://www.thepittsburghwire.com/news/pittsburgh-school-break-january-18-20-camps-frick-scholarship-2027",
+          "confirmed_at": "2026-12-29T06:24:20.849Z",
+          "confirmation": "Success. Thank you for your submission."
+        },
+        {
+          "url": "https://www.thepittsburghwire.com/news/pittsburgh-flag-football-schenley-park-2027-registration-deadlines",
+          "confirmed_at": "2026-12-29T06:24:24.116Z",
+          "confirmation": "Success. Thank you for your submission."
+        },
+        {
+          "url": "https://www.thepittsburghwire.com/news/grow-pittsburgh-garden-primer-phipps-homegrown-winter-2027",
+          "confirmed_at": "2026-12-29T06:24:26.429Z",
+          "confirmation": "Success. Thank you for your submission."
+        }
+      ]
+    },
+    "follow_up_batches": [
+      {
+        "date": "2026-12-29",
+        "urls": [
+          "https://www.thepittsburghwire.com/news/",
+          "https://www.thepittsburghwire.com/news/neighborhoods/",
+          "https://www.thepittsburghwire.com/news/people/",
+          "https://www.thepittsburghwire.com/news/schools/",
+          "https://www.thepittsburghwire.com/news/parks/"
+        ],
+        "indexnow_http_status": 200,
+        "brave_direct_confirmed": true,
+        "receipts": [
+          {
+            "url": "https://www.thepittsburghwire.com/news/",
+            "confirmed_at": "2026-12-29T06:24:29.693Z",
+            "confirmation": "Success. Thank you for your submission."
+          },
+          {
+            "url": "https://www.thepittsburghwire.com/news/neighborhoods/",
+            "confirmed_at": "2026-12-29T06:24:32.916Z",
+            "confirmation": "Success. Thank you for your submission."
+          },
+          {
+            "url": "https://www.thepittsburghwire.com/news/people/",
+            "confirmed_at": "2026-12-29T06:24:35.215Z",
+            "confirmation": "Success. Thank you for your submission."
+          },
+          {
+            "url": "https://www.thepittsburghwire.com/news/schools/",
+            "confirmed_at": "2026-12-29T06:24:37.415Z",
+            "confirmation": "Success. Thank you for your submission."
+          },
+          {
+            "url": "https://www.thepittsburghwire.com/news/parks/",
+            "confirmed_at": "2026-12-29T06:24:40.681Z",
+            "confirmation": "Success. Thank you for your submission."
+          }
+        ]
+      }
+    ]
+  },
+  "direct_brave_remaining": 0,
+  "updated_navigation": {
+    "verification": [
+      {
+        "url": "https://www.thepittsburghwire.com/news/",
+        "status": 200,
+        "canonical": "https://www.thepittsburghwire.com/news/",
+        "verified": "2026-12-29T06:24:03.044297+00:00",
+        "linked": [
+          "https://www.thepittsburghwire.com/news/pittsburgh-bike-donations-diy-workspaces",
+          "https://www.thepittsburghwire.com/news/pittsburgh-winter-break-camps-december-2026",
+          "https://www.thepittsburghwire.com/news/pittsburgh-public-schools-winter-break-2026-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-pennsylvania-outdoor-corps-park-crew-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-school-break-january-18-20-camps-frick-scholarship-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-flag-football-schenley-park-2027-registration-deadlines",
+          "https://www.thepittsburghwire.com/news/grow-pittsburgh-garden-primer-phipps-homegrown-winter-2027"
+        ],
+        "links_match": true
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/news/neighborhoods/",
+        "status": 200,
+        "canonical": "https://www.thepittsburghwire.com/news/neighborhoods/",
+        "verified": "2026-12-29T06:24:03.062641+00:00",
+        "linked": [
+          "https://www.thepittsburghwire.com/news/pittsburgh-bike-donations-diy-workspaces",
+          "https://www.thepittsburghwire.com/news/pittsburgh-winter-break-camps-december-2026",
+          "https://www.thepittsburghwire.com/news/pittsburgh-public-schools-winter-break-2026-2027",
+          "https://www.thepittsburghwire.com/news/grow-pittsburgh-garden-primer-phipps-homegrown-winter-2027"
+        ],
+        "links_match": true
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/news/people/",
+        "status": 200,
+        "canonical": "https://www.thepittsburghwire.com/news/people/",
+        "verified": "2026-12-29T06:24:03.046017+00:00",
+        "linked": [
+          "https://www.thepittsburghwire.com/news/pittsburgh-pennsylvania-outdoor-corps-park-crew-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-school-break-january-18-20-camps-frick-scholarship-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-flag-football-schenley-park-2027-registration-deadlines"
+        ],
+        "links_match": true
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/news/schools/",
+        "status": 200,
+        "canonical": "https://www.thepittsburghwire.com/news/schools/",
+        "verified": "2026-12-29T06:24:03.046568+00:00",
+        "linked": [
+          "https://www.thepittsburghwire.com/news/pittsburgh-public-schools-winter-break-2026-2027"
+        ],
+        "links_match": true
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/news/parks/",
+        "status": 200,
+        "canonical": "https://www.thepittsburghwire.com/news/parks/",
+        "verified": "2026-12-29T06:24:03.005619+00:00",
+        "linked": [
+          "https://www.thepittsburghwire.com/news/grow-pittsburgh-garden-primer-phipps-homegrown-winter-2027"
+        ],
+        "links_match": true
+      }
+    ],
+    "indexnow_http": 200,
+    "brave_direct_confirmed": true,
+    "submitted": "2026-12-29T06:24:03.597157+00:00",
+    "receipt": {
+      "urls": [
+        "https://www.thepittsburghwire.com/news/",
+        "https://www.thepittsburghwire.com/news/neighborhoods/",
+        "https://www.thepittsburghwire.com/news/people/",
+        "https://www.thepittsburghwire.com/news/schools/",
+        "https://www.thepittsburghwire.com/news/parks/"
+      ],
+      "submitted": "2026-12-29T06:24:03.597157+00:00",
+      "key_checked": true,
+      "http": 200,
+      "response": ""
+    },
+    "scope": "Newsroom, neighborhoods, people, schools and parks listings. Verified the newsroom links to all seven articles and every changed card."
+  },
+  "reader_routes": [],
+  "preflight": {
+    "repeatable_search_benchmarks": {
+      "measurement": "Chrome Google Web. Record exact story and first Wire host separately. Record the three highest linked results by publisher, location and date. Benchmark only when linked results are readable.",
+      "entries": []
+    }
+  },
+  "newsroom_evidence": {
+    "clock": "Early Tuesday, December 29, 2026 in Pittsburgh. Direct public ticket and registration checks. Availability can change between checks.",
+    "sources": [
+      "Checked which Free Ride classes a rider can book and when to bring a donation. Eventbrite displayed $1 and $1.91 in fees on February 14, sold out introductions and drivetrain dates. Construction Junction lists separate shop, drop-off and recycling schedules.",
+      "Compared the National Aviary program links with both zero-seat ticket screens and checked the Hill District booking controls. Separated registration from confirmed space, plus grade ranges, lunch and pickup scenarios.",
+      "Verified Pittsburgh Public Schools January 4 return, free city signup and closing times, sold-out Aviary sessions and the booking steps for Hill District. Compared the days a parent can still cover before classes resume.",
+      "Verified the Pittsburgh crew listing, its Jan. 1 cutoff vs the university copy, and the separate leader training schedule. Explained what the application button can establish after interviews and compared two start dates.",
+      "Rechecked Frick’s three-week aid rule, January 20 workshop and separate ticket page. Verified Carnegie’s January 18 admission and scholarship selection. Compared two districts of the city, paperwork and pickup needs across the break.",
+      "Rechecked Race Roster’s three $18.04 clinic listings and the operator’s detailed program against two conflicting calendar starts. Compared sibling totals and separate league discounts.",
+      "Checked Grow Pittsburgh’s conflicting course and sales dates, Homegrown eligibility and the Phipps screens. Explained which weeks to hold, class costs and how long a City Farms proposal can take."
+    ]
+  },
+  "search_console_baselines": {
+    "service": "Direct Google Search Console in Chrome.",
+    "initial_clicks": 19,
+    "initial_impressions": 347,
+    "filter": "Web, two matching canonical rows of seven in this batch, November 30 to December 27. Four articles postdate the period. Three other URLs returned in the seven-page search belong to separate coverage.",
+    "pages": {
+      "https://www.thepittsburghwire.com/news/pittsburgh-winter-break-camps-december-2026": {
+        "clicks": 17,
+        "impressions": 205,
+        "ctr_percent": 8.3,
+        "average_position": 5.0
+      },
+      "https://www.thepittsburghwire.com/news/pittsburgh-bike-donations-diy-workspaces": {
+        "clicks": 2,
+        "impressions": 142,
+        "ctr_percent": 1.4,
+        "average_position": 7.5
+      }
+    }
+  }
+}
