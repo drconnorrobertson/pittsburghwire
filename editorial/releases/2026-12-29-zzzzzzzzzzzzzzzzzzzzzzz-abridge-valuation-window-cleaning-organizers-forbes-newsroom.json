@@ -1,0 +1,871 @@
+{
+  "date": "2026-12-29",
+  "status": "published_verified",
+  "production_commit": "b6370cc2234883f13b823bd06668937ff9021701",
+  "quality_check": "Production body, sitemap, canonical and mobile Chrome paragraph checks. Each article exceeded 2000 words after excluding the first four paragraphs.",
+  "entries": [
+    {
+      "section": "news",
+      "slug": "abridge-pittsburgh-ai-300-million-series-e-valuation",
+      "url": "https://www.thepittsburghwire.com/news/abridge-pittsburgh-ai-300-million-series-e-valuation/",
+      "status": "updated_verified",
+      "production_commit": "b6370cc2234883f13b823bd06668937ff9021701",
+      "content_review": "Corrections and update to the original Series E article. Matched the June 2025 announcement with SEC filing date, first sale, reported offering, amount sold, funds still available, and investor count. Confirmed the lead in company materials. Qualified the later extension report and separated clinical rollout goals from reported use. SEC evidence opened in the web browser. Chrome also verified UPMC, Fortune and KRON4 materials.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/abridge-pittsburgh-ai-300-million-series-e-valuation/",
+        "verified_at": "2026-12-29T18:37:08.983579+00:00",
+        "http": 200,
+        "words": 3212,
+        "body_sha256": "864e72cc6f9d33de62b9c7191394b2a2adfa2e94dab6d2f303e6cef55f7ad3cf",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-29"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_after_four_lead_paragraphs": 3027,
+        "rendered_html_paragraph_count_with_jumps": 3403,
+        "visible_paragraph_words_chrome": 3212,
+        "count_note": "Counted visible main paragraphs. Excluded headings, related links and surrounding layout.",
+        "horizontal_overflow_px": 0,
+        "broken_fragment_targets": 0,
+        "main_sitemap_occurrences": 1,
+        "news_sitemap_occurrences": 0,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission.",
+        "brave_at": "2026-12-29T18:37:12.131Z",
+        "date_modified": "2026-12-29"
+      },
+      "follow_up_check_from": "2027-01-05",
+      "follow_up": "Check EDGAR under the company CIK for amendments or separate notices, company press, investor disclosures and UPMC notes for a new valuation or measured local adoption. Revisit Jan. 5 and 29. Do not combine extension coverage with the June Form D without reconciliation.",
+      "follow_up_sources": [
+        "https://www.abridge.com/blog/series-e",
+        "https://www.abridge.com/blog/series-e-media-recap",
+        "https://fortune.com/2026/06/11/abridge-operating-system-medicine-nvidia-eli-lilly-artsight/",
+        "https://www.sec.gov/Archives/edgar/data/1737537/000173753725000003/0001737537-25-000003-index.html",
+        "https://www.sec.gov/Archives/edgar/data/1737537/000173753725000003/xslFormDX01/primary_doc.xml",
+        "https://www.investor.gov/introduction-investing/investing-basics/glossary/form-d",
+        "https://enterprises.upmc.com/resources/insights/abridge-patient-friendly/",
+        "https://enterprises.upmc.com/resources/insights/abridge-announces-15-million-in-funding/",
+        "https://pittmed.pitt.edu/news/shiv-rao-abridge-generative-artificial-intelligence-doctor-patient-synthesized-note-app-epic-nvidia",
+        "https://www.abridge.com/press-release/upmc-scales-abridge",
+        "https://enterprises.upmc.com/resources/insights/poised-to-revolutionize-the-care-delivery-experience-through-ai-abridge-secures-12-5m-in-funding/",
+        "https://enterprises.upmc.com/resources/insights/clinical-ai-leader-abridge-raises-150m-in-series-c-investment/",
+        "https://www.abridge.com/press-release/series-d",
+        "https://fortune.com/2025/02/17/exclusive-abridge-raises-250-million-series-d-led-by-elad-gil-and-ivp/",
+        "https://inside.upmc.com/how-upmc-is-bringing-ai-into-patient-care/",
+        "https://inside.upmc.com/upmc-in-central-pa-uses-ai-based-solution-to-reduce-physician-burnout-improve-patient-care/",
+        "https://www.abridge.com/blog/upmc-scales-abridge",
+        "https://enterprises.upmc.com/resources/insights/health-care-innovation-in-2026-from-ai-buzz-to-measurable-impact/",
+        "https://cce.upmc.com/content/abridge-training-2026",
+        "https://www.abridge.com/press-release/abridge-dictation-assistant-desktop",
+        "https://tech.abridge.com/what-makes-a-great-clinical-note",
+        "https://www.abridge.com/press-release/va-enterprise-contract",
+        "https://www.abridge.com/press-release/abridge-national-association-community-health-centers",
+        "https://www.aol.com/articles/5-billion-ai-healthcare-company-190358000.html"
+      ],
+      "related_links": [
+        "/news/abridge-pittsburgh-ai-healthcare-300-million/"
+      ],
+      "source_check": {
+        "date": "2026-12-29",
+        "summary": "Corrections and update to the original Series E article. Matched the June 2025 announcement with SEC filing date, first sale, reported offering, amount sold, funds still available, and investor count. Confirmed the lead in company materials. Qualified the later extension report and separated clinical rollout goals from reported use. SEC evidence opened in the web browser. Chrome also verified UPMC, Fortune and KRON4 materials."
+      },
+      "original_publication_date": "2026-04-30",
+      "previous_version": "Existing local article or service guide updated at its original address.",
+      "follow_up_due_review": {
+        "performed": "2026-12-29",
+        "observation": "Corrections and update to the original Series E article. Matched the June 2025 announcement with SEC filing date, first sale, reported offering, amount sold, funds still available, and investor count. Confirmed the lead in company materials. Qualified the later extension report and separated clinical rollout goals from reported use. SEC evidence opened in the web browser. Chrome also verified UPMC, Fortune and KRON4 materials.",
+        "next_check": "2027-01-05"
+      },
+      "follow_up_completed_on": "2026-12-29",
+      "search_console": {
+        "status": "Awaiting direct inspection",
+        "next_check": "2027-01-02",
+        "performance_baseline": {
+          "source": "Google Search Console Web in Chrome. Exact URL in one exact group of four pages.",
+          "start": "2026-11-30",
+          "end": "2026-12-27",
+          "clicks": 0,
+          "impressions": 297,
+          "ctr_percent": 0.0,
+          "average_position": 10.3,
+          "next_check": "2027-01-29"
+        }
+      }
+    },
+    {
+      "section": "news",
+      "slug": "pittsburgh-window-cleaners-three-service-options",
+      "url": "https://www.thepittsburghwire.com/news/pittsburgh-window-cleaners-three-service-options",
+      "status": "updated_verified",
+      "production_commit": "b6370cc2234883f13b823bd06668937ff9021701",
+      "content_review": "Checked five window service providers with rate examples by pane, winter policies, access, timing and screens. Attributed conflicting service claims. No promised openings. Separate coverage of residential interiors and storefront work.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/pittsburgh-window-cleaners-three-service-options",
+        "verified_at": "2026-12-29T18:37:08.991196+00:00",
+        "http": 200,
+        "words": 2776,
+        "body_sha256": "fcb281ce3660c3eac914709c678da273db1132b69a9fcca8fe8e2f478f057374",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-29"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_after_four_lead_paragraphs": 2641,
+        "rendered_html_paragraph_count_with_jumps": 2854,
+        "visible_paragraph_words_chrome": 2776,
+        "count_note": "Counted visible main paragraphs. Excluded headings, related links and surrounding layout.",
+        "horizontal_overflow_px": 0,
+        "broken_fragment_targets": 0,
+        "main_sitemap_occurrences": 1,
+        "news_sitemap_occurrences": 0,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission.",
+        "brave_at": "2026-12-29T18:37:13.650Z",
+        "date_modified": "2026-12-29"
+      },
+      "follow_up_check_from": "2027-01-04",
+      "follow_up": "Check operator weather policies and Jan. 4 and Jan. 6 planning dates. Recheck household and retail glass charges January 15. Retire Feb. 6 example on Feb. 7 and update seasonal weather policies by March 1.",
+      "follow_up_sources": [
+        "https://www.pittsburgh-window-cleaners.com/company-info/",
+        "https://pittsburghexteriorcleaning.com/window-cleaning",
+        "https://cdwindowcleaning.net/faq/",
+        "https://cdwindowcleaning.net/pricing/",
+        "https://cdwindowcleaning.net/window-cleaning/",
+        "https://pittsburghexteriorcleaning.com/service-areas",
+        "https://www.expertwindowcleaningpgh.com/window-cleaning",
+        "https://www.expertwindowcleaningpgh.com/contact-us",
+        "https://www.pittsburgh-window-cleaners.com/residential-window-cleaning/",
+        "https://www.mrsqueegyco.com/services",
+        "https://www.mrsqueegyco.com/service-areas",
+        "https://www.mrsqueegyco.com/estimate-request",
+        "https://www.pittsburgh-window-cleaners.com/commercial-window-cleaning/",
+        "https://www.pittsburgh-window-cleaners.com/about-us/"
+      ],
+      "related_links": [
+        "/news/pittsburgh-gutter-cleaning-two-service-options",
+        "/news/best-commercial-cleaners-pittsburgh-editorial-picks",
+        "/best/home-services/"
+      ],
+      "source_check": {
+        "date": "2026-12-29",
+        "summary": "Checked five window service providers with rate examples by pane, winter policies, access, timing and screens. Attributed conflicting service claims. No promised openings. Separate coverage of residential interiors and storefront work."
+      },
+      "original_publication_date": "2026-10-13",
+      "previous_version": "Existing local article or service guide updated at its original address.",
+      "follow_up_due_review": {
+        "performed": "2026-12-29",
+        "observation": "Checked five window service providers with rate examples by pane, winter policies, access, timing and screens. Attributed conflicting service claims. No promised openings. Separate coverage of residential interiors and storefront work.",
+        "next_check": "2027-01-04"
+      },
+      "follow_up_completed_on": "2026-12-29",
+      "search_console": {
+        "status": "Awaiting direct inspection",
+        "next_check": "2027-01-02",
+        "performance_baseline": {
+          "source": "Google Search Console Web in Chrome. Exact URL in one exact group of four pages.",
+          "start": "2026-11-30",
+          "end": "2026-12-27",
+          "clicks": 0,
+          "impressions": 275,
+          "ctr_percent": 0.0,
+          "average_position": 8.7,
+          "next_check": "2027-01-29"
+        }
+      }
+    },
+    {
+      "section": "news",
+      "slug": "best-home-organizers-pittsburgh-editorial-picks",
+      "url": "https://www.thepittsburghwire.com/news/best-home-organizers-pittsburgh-editorial-picks",
+      "status": "updated_verified",
+      "production_commit": "b6370cc2234883f13b823bd06668937ff9021701",
+      "content_review": "Checked six organizers and three posted price schedules, team hours versus individual hours, term lengths, after-holiday donations and pickup restrictions. Included Pittsburgh delivery contacts and distinctions between organizing and removal.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/best-home-organizers-pittsburgh-editorial-picks",
+        "verified_at": "2026-12-29T18:37:08.997733+00:00",
+        "http": 200,
+        "words": 3041,
+        "body_sha256": "06012dd4b1a753882c08b26b72759fbbdb8ca1a1c92ed369e02f16572e2f1498",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-29"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_after_four_lead_paragraphs": 2881,
+        "rendered_html_paragraph_count_with_jumps": 3149,
+        "visible_paragraph_words_chrome": 3041,
+        "count_note": "Counted visible main paragraphs. Excluded headings, related links and surrounding layout.",
+        "horizontal_overflow_px": 0,
+        "broken_fragment_targets": 0,
+        "main_sitemap_occurrences": 1,
+        "news_sitemap_occurrences": 0,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission.",
+        "brave_at": "2026-12-29T18:37:15.145Z",
+        "date_modified": "2026-12-29"
+      },
+      "follow_up_check_from": "2026-12-31",
+      "follow_up": "Review holiday closures Dec. 31, January 2 reuse center card acceptance, January 4 provider minimums/deposits and January 15 pickup alternatives. Refresh rate cards April 1.",
+      "follow_up_sources": [
+        "https://twosistersorganizing.com/pricing",
+        "https://twosistersorganizing.com/service-areas",
+        "https://twosistersorganizing.com/services",
+        "https://twosistersorganizing.com/decluttering-services-pittsburgh",
+        "https://www.sosimpleorganization.com/pricing",
+        "https://www.sosimpleorganization.com/budget-guide",
+        "https://www.sosimpleorganization.com/",
+        "https://www.alliborganizing.com/services",
+        "https://www.alliborganizing.com/faq",
+        "https://www.pghtoys.org/support-us",
+        "https://pccr.org/material-donations/donation-guide/",
+        "https://pccr.org/material-donations/material-donations-2/",
+        "https://www.simplyorganizedpgh.com/",
+        "https://www.simplyorganizedpgh.com/areas-served/",
+        "https://www.simplyorganizedpgh.com/consulting-services/",
+        "https://www.simplyorganizedpgh.com/faq/",
+        "https://neatmethod.com/locations/pa/pittsburgh",
+        "https://www.livingwellservicespgh.com/services",
+        "https://www.sosimpleorganization.com/decluttering",
+        "https://www.habitatpittsburghrestore.org/donate",
+        "https://www.habitatpittsburgh.org/restore"
+      ],
+      "related_links": [
+        "/news/pittsburgh-center-for-creative-reuse-january-donations-2027",
+        "/news/pittsburgh-junk-removal-three-companies-compare",
+        "/best/home-services/"
+      ],
+      "source_check": {
+        "date": "2026-12-29",
+        "summary": "Checked six organizers and three posted price schedules, team hours versus individual hours, term lengths, after-holiday donations and pickup restrictions. Included Pittsburgh delivery contacts and distinctions between organizing and removal."
+      },
+      "original_publication_date": "2026-10-10",
+      "previous_version": "Existing local article or service guide updated at its original address.",
+      "follow_up_due_review": {
+        "performed": "2026-12-29",
+        "observation": "Checked six organizers and three posted price schedules, team hours versus individual hours, term lengths, after-holiday donations and pickup restrictions. Included Pittsburgh delivery contacts and distinctions between organizing and removal.",
+        "next_check": "2026-12-31"
+      },
+      "follow_up_completed_on": "2026-12-29",
+      "search_console": {
+        "status": "Awaiting direct inspection",
+        "next_check": "2027-01-02",
+        "performance_baseline": {
+          "source": "Google Search Console Web in Chrome. Exact URL in one exact group of four pages.",
+          "start": "2026-11-30",
+          "end": "2026-12-27",
+          "clicks": 0,
+          "impressions": 234,
+          "ctr_percent": 0.0,
+          "average_position": 21.4,
+          "next_check": "2027-01-29"
+        }
+      }
+    },
+    {
+      "section": "news",
+      "slug": "rally-house-forbes-avenue-oakland-shopping-guide",
+      "url": "https://www.thepittsburghwire.com/news/rally-house-forbes-avenue-oakland-shopping-guide",
+      "status": "updated_verified",
+      "production_commit": "b6370cc2234883f13b823bd06668937ff9021701",
+      "content_review": "Compared the official Pitt title report with store announcements, official holiday season products, December 31 and January game calendars, Oakland pickup and returns. Verified sources through operator announcements in Chrome plus public web operator pages when the store showed its verification screen. No order placed or live shelf inventory inferred.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/rally-house-forbes-avenue-oakland-shopping-guide",
+        "verified_at": "2026-12-29T18:37:09.003266+00:00",
+        "http": 200,
+        "words": 2512,
+        "body_sha256": "5731c41e0f9d873a534602d3885d9f60b22277c4db06fa31ec5111c0b633092f",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-29"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_after_four_lead_paragraphs": 2359,
+        "rendered_html_paragraph_count_with_jumps": 2657,
+        "visible_paragraph_words_chrome": 2512,
+        "count_note": "Counted visible main paragraphs. Excluded headings, related links and surrounding layout.",
+        "horizontal_overflow_px": 0,
+        "broken_fragment_targets": 0,
+        "main_sitemap_occurrences": 1,
+        "news_sitemap_occurrences": 0,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission.",
+        "brave_at": "2026-12-29T18:37:16.626Z",
+        "date_modified": "2026-12-29"
+      },
+      "follow_up_check_from": "2026-12-31",
+      "follow_up": "Check championships, holiday notices, shirt and pickup terms earlier on Dec. 31. Retire the Virginia Tech example after the afternoon game, review January 2, 10 and 12 dates, parking, policies and return conditions. Check operator product pages for in-store options without adding anything to a cart.",
+      "follow_up_sources": [
+        "https://www.rallyhouse.com/stores/pittsburgh/3700-forbes-ave",
+        "https://blog.rallyhouse.com/2026/03/new-rally-house-location-on-forbes-avenue-opening/",
+        "https://pittsburghpanthers.com/news/2026/12/20/pitt-volleyball-claims-first-national-championship-in-program-history",
+        "https://blog.rallyhouse.com/2026/12/rally-house-stores-to-open-tonight-with-a-pitt-volleyball-national-championship-victory/",
+        "https://www.rallyhouse.com/Pitt-Panthers-Grey-2026-NCAA-Volleyball-National-Champions-Locker-Room-Short-Sleeve-T-Shirt-29054044",
+        "https://www.rallyhouse.com/Champion-Pitt-Panthers-Blue-2026-Volleyball-National-Champions-Jersey-Short-Sleeve-T-Shirt-1969387",
+        "https://www.rallyhouse.com/Pitt-Panthers-White-2026-Volleyball-National-Champions-Crest-Short-Sleeve-T-Shirt-945207277",
+        "https://www.rallyhouse.com/in-store-pickup",
+        "https://www.rallyhouse.com/faq2",
+        "https://pittsburghpanthers.com/sports/womens-basketball/schedule/2026-27",
+        "https://pittsburghpanthers.com/sports/mens-basketball/schedule/2026-27",
+        "https://www.rallyhouse.com/Pitt-Panthers-Blue-Univ-of-Pittsburg-Short-Sleeve-T-Shirt-51540367?variant_id=14207065",
+        "https://www.rallyhouse.com/returns",
+        "https://www.peterseneventscenter.com/center-information/rally-house-panthers-team-store",
+        "https://www.rallyhouse.com/stores/pittsburgh/3719-terrace-street",
+        "https://www.pitt.edu/gear",
+        "https://www.rallyhouse.com/stores/homestead/155-east-bridge-street",
+        "https://www.peterseneventscenter.com/plan-your-visit/security-policies",
+        "https://www.peterseneventscenter.com/plan-your-visit/entrance-gates",
+        "https://www.pittsburghparking.com/Facilities/Forbes-Semple-Garage",
+        "https://www.peterseneventscenter.com/plan-your-visit/directions-parking"
+      ],
+      "related_links": [
+        "/directory/rally-house-forbes-avenue/",
+        "/news/yinzers-in-the-burgh-strip-district-store-guide"
+      ],
+      "source_check": {
+        "date": "2026-12-29",
+        "summary": "Compared the official Pitt title report with store announcements, official holiday season products, December 31 and January game calendars, Oakland pickup and returns. Verified sources through operator announcements in Chrome plus public web operator pages when the store showed its verification screen. No order placed or live shelf inventory inferred."
+      },
+      "original_publication_date": "2026-10-13",
+      "previous_version": "Existing local article or service guide updated at its original address.",
+      "follow_up_due_review": {
+        "performed": "2026-12-29",
+        "observation": "Compared the official Pitt title report with store announcements, official holiday season products, December 31 and January game calendars, Oakland pickup and returns. Verified sources through operator announcements in Chrome plus public web operator pages when the store showed its verification screen. No order placed or live shelf inventory inferred.",
+        "next_check": "2026-12-31"
+      },
+      "follow_up_completed_on": "2026-12-29",
+      "search_console": {
+        "status": "Awaiting direct inspection",
+        "next_check": "2027-01-02",
+        "performance_baseline": {
+          "source": "Google Search Console Web in Chrome. Exact URL in one exact group of four pages.",
+          "start": "2026-11-30",
+          "end": "2026-12-27",
+          "clicks": 0,
+          "impressions": 228,
+          "ctr_percent": 0.0,
+          "average_position": 9.6,
+          "next_check": "2027-01-29"
+        }
+      }
+    }
+  ],
+  "search_submission_receipts": {
+    "date": "2026-12-29",
+    "indexnow": {
+      "http_status": 200,
+      "canonical_urls": [
+        "https://www.thepittsburghwire.com/news/abridge-pittsburgh-ai-300-million-series-e-valuation/",
+        "https://www.thepittsburghwire.com/news/pittsburgh-window-cleaners-three-service-options",
+        "https://www.thepittsburghwire.com/news/best-home-organizers-pittsburgh-editorial-picks",
+        "https://www.thepittsburghwire.com/news/rally-house-forbes-avenue-oakland-shopping-guide"
+      ],
+      "receipts": [
+        {
+          "urls": [
+            "https://www.thepittsburghwire.com/news/abridge-pittsburgh-ai-300-million-series-e-valuation/",
+            "https://www.thepittsburghwire.com/news/pittsburgh-window-cleaners-three-service-options",
+            "https://www.thepittsburghwire.com/news/best-home-organizers-pittsburgh-editorial-picks",
+            "https://www.thepittsburghwire.com/news/rally-house-forbes-avenue-oakland-shopping-guide"
+          ],
+          "submitted": "2026-12-29T18:37:09.612335+00:00",
+          "key_checked": true,
+          "http": 200,
+          "response": ""
+        }
+      ]
+    },
+    "brave": {
+      "directly_accepted_urls": [
+        "https://www.thepittsburghwire.com/news/abridge-pittsburgh-ai-300-million-series-e-valuation/",
+        "https://www.thepittsburghwire.com/news/pittsburgh-window-cleaners-three-service-options",
+        "https://www.thepittsburghwire.com/news/best-home-organizers-pittsburgh-editorial-picks",
+        "https://www.thepittsburghwire.com/news/rally-house-forbes-avenue-oakland-shopping-guide"
+      ],
+      "confirmation": "Success. Thank you for your submission.",
+      "confirmations": [
+        {
+          "url": "https://www.thepittsburghwire.com/news/abridge-pittsburgh-ai-300-million-series-e-valuation/",
+          "confirmed_at": "2026-12-29T18:37:12.131Z",
+          "confirmation": "Success. Thank you for your submission."
+        },
+        {
+          "url": "https://www.thepittsburghwire.com/news/pittsburgh-window-cleaners-three-service-options",
+          "confirmed_at": "2026-12-29T18:37:13.650Z",
+          "confirmation": "Success. Thank you for your submission."
+        },
+        {
+          "url": "https://www.thepittsburghwire.com/news/best-home-organizers-pittsburgh-editorial-picks",
+          "confirmed_at": "2026-12-29T18:37:15.145Z",
+          "confirmation": "Success. Thank you for your submission."
+        },
+        {
+          "url": "https://www.thepittsburghwire.com/news/rally-house-forbes-avenue-oakland-shopping-guide",
+          "confirmed_at": "2026-12-29T18:37:16.626Z",
+          "confirmation": "Success. Thank you for your submission."
+        }
+      ]
+    },
+    "follow_up_batches": [
+      {
+        "date": "2026-12-29",
+        "urls": [
+          "https://www.thepittsburghwire.com/news/",
+          "https://www.thepittsburghwire.com/news/business/"
+        ],
+        "indexnow_http_status": 200,
+        "brave_direct_confirmed": true,
+        "receipts": [
+          {
+            "url": "https://www.thepittsburghwire.com/news/",
+            "confirmed_at": "2026-12-29T18:37:18.093Z",
+            "confirmation": "Success. Thank you for your submission."
+          },
+          {
+            "url": "https://www.thepittsburghwire.com/news/business/",
+            "confirmed_at": "2026-12-29T18:37:19.577Z",
+            "confirmation": "Success. Thank you for your submission."
+          }
+        ]
+      }
+    ]
+  },
+  "direct_brave_remaining": 0,
+  "updated_navigation": {
+    "verification": [
+      {
+        "url": "https://www.thepittsburghwire.com/news/",
+        "status": 200,
+        "canonical": "https://www.thepittsburghwire.com/news/",
+        "verified": "2026-12-29T18:37:08.793856+00:00",
+        "linked": [
+          "https://www.thepittsburghwire.com/news/abridge-pittsburgh-ai-300-million-series-e-valuation/",
+          "https://www.thepittsburghwire.com/news/pittsburgh-window-cleaners-three-service-options",
+          "https://www.thepittsburghwire.com/news/best-home-organizers-pittsburgh-editorial-picks",
+          "https://www.thepittsburghwire.com/news/rally-house-forbes-avenue-oakland-shopping-guide"
+        ],
+        "links_match": true
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/news/business/",
+        "status": 200,
+        "canonical": "https://www.thepittsburghwire.com/news/business/",
+        "verified": "2026-12-29T18:37:08.803087+00:00",
+        "linked": [
+          "https://www.thepittsburghwire.com/news/abridge-pittsburgh-ai-300-million-series-e-valuation/",
+          "https://www.thepittsburghwire.com/news/pittsburgh-window-cleaners-three-service-options",
+          "https://www.thepittsburghwire.com/news/best-home-organizers-pittsburgh-editorial-picks",
+          "https://www.thepittsburghwire.com/news/rally-house-forbes-avenue-oakland-shopping-guide"
+        ],
+        "links_match": true
+      }
+    ],
+    "indexnow_http": 200,
+    "brave_direct_confirmed": true,
+    "submitted": "2026-12-29T18:37:09.584197+00:00",
+    "receipt": {
+      "urls": [
+        "https://www.thepittsburghwire.com/news/",
+        "https://www.thepittsburghwire.com/news/business/"
+      ],
+      "submitted": "2026-12-29T18:37:09.584197+00:00",
+      "key_checked": true,
+      "http": 200,
+      "response": ""
+    },
+    "scope": "Verified all four headlines and decks and every live destination link on News and Business."
+  },
+  "performance_windows": {
+    "method": "Google Search Console Web in Chrome, verified property, exact page filters. Empty rows excluded, never inferred as zeros. Both periods precede this release.",
+    "previous": "2026-11-02 to 2026-11-29",
+    "latest": "2026-11-30 to 2026-12-27",
+    "previous_rows": {
+      "https://www.thepittsburghwire.com/news/pittsburgh-window-cleaners-three-service-options": {
+        "clicks": 2,
+        "impressions": 295,
+        "ctr_percent": 0.7,
+        "average_position": 11.9
+      },
+      "https://www.thepittsburghwire.com/news/best-home-organizers-pittsburgh-editorial-picks": {
+        "clicks": 1,
+        "impressions": 219,
+        "ctr_percent": 0.5,
+        "average_position": 26.8
+      },
+      "https://www.thepittsburghwire.com/news/abridge-pittsburgh-ai-300-million-series-e-valuation/": {
+        "clicks": 1,
+        "impressions": 141,
+        "ctr_percent": 0.7,
+        "average_position": 9.4
+      },
+      "https://www.thepittsburghwire.com/news/rally-house-forbes-avenue-oakland-shopping-guide": {
+        "clicks": 1,
+        "impressions": 138,
+        "ctr_percent": 0.7,
+        "average_position": 9.2
+      }
+    },
+    "latest_rows": {
+      "https://www.thepittsburghwire.com/news/abridge-pittsburgh-ai-300-million-series-e-valuation/": {
+        "clicks": 0,
+        "impressions": 297,
+        "ctr_percent": 0.0,
+        "average_position": 10.3
+      },
+      "https://www.thepittsburghwire.com/news/pittsburgh-window-cleaners-three-service-options": {
+        "clicks": 0,
+        "impressions": 275,
+        "ctr_percent": 0.0,
+        "average_position": 8.7
+      },
+      "https://www.thepittsburghwire.com/news/best-home-organizers-pittsburgh-editorial-picks": {
+        "clicks": 0,
+        "impressions": 234,
+        "ctr_percent": 0.0,
+        "average_position": 21.4
+      },
+      "https://www.thepittsburghwire.com/news/rally-house-forbes-avenue-oakland-shopping-guide": {
+        "clicks": 0,
+        "impressions": 228,
+        "ctr_percent": 0.0,
+        "average_position": 9.6
+      }
+    }
+  },
+  "preflight": {
+    "repeatable_search_benchmarks": {
+      "measurement": "Google Web in Chrome, ten linked results in one user-visible regional browser session. Three service queries showed Zelienople, Butler County. The Abridge result did not show a location. See per-search row for location. Baselines collected before deployment. Recheck Jan. 5 and 29.",
+      "entries": [
+        {
+          "slug": "abridge-pittsburgh-ai-300-million-series-e-valuation",
+          "section": "news",
+          "canonical_url": "https://www.thepittsburghwire.com/news/abridge-pittsburgh-ai-300-million-series-e-valuation/",
+          "query": "abridge valuation",
+          "next_check": "2027-01-05",
+          "baseline": {
+            "captured_utc": "2026-12-29T18:18:25.091Z",
+            "wire_web_result_position": null,
+            "wire_article_position": null,
+            "footer_location": "Location unavailable",
+            "links": [
+              {
+                "text": "Abridge scores $300M series E, boosting valuation to $5.3B",
+                "url": "https://www.fiercehealthcare.com/ai-and-machine-learning/ambient-ai-startup-abridge-scores-300m-series-e-backed-a16z-and-khosla",
+                "host": "www.fiercehealthcare.com"
+              },
+              {
+                "text": "In just 4 months, AI medical scribe Abridge doubles ...",
+                "url": "https://techcrunch.com/2025/06/24/in-just-4-months-ai-medical-scribe-abridge-doubles-valuation-to-5-3b/",
+                "host": "techcrunch.com"
+              },
+              {
+                "text": "Abridge Revenue & Valuation (Dec 2026): $135M–$370M",
+                "url": "https://www.tryspecter.com/revenue-valuation/abridge",
+                "host": "www.tryspecter.com"
+              },
+              {
+                "text": "Abridge, Whose AI App Takes Notes for Doctors, Valued at ...",
+                "url": "https://www.wsj.com/articles/abridge-whose-ai-app-takes-notes-for-doctors-valued-at-5-3-billion-at-funding-801825f3",
+                "host": "www.wsj.com"
+              },
+              {
+                "text": "Healthcare startup Abridge tops $5 billion valuation in ...",
+                "url": "https://www.reuters.com/business/healthcare-pharmaceuticals/healthcare-startup-abridge-raises-300-million-led-by-vc-firm-andreessen-horowitz-2025-06-24/",
+                "host": "www.reuters.com"
+              },
+              {
+                "text": "Abridge Series E Announcement and More",
+                "url": "https://www.abridge.com/blog/series-e",
+                "host": "www.abridge.com"
+              },
+              {
+                "text": "Abridge revenue, valuation & funding | Sacra",
+                "url": "https://sacra.com/c/abridge/",
+                "host": "sacra.com"
+              },
+              {
+                "text": "Abridge secures $300M, boosts valuation to $5.3B",
+                "url": "https://www.mobihealthnews.com/news/abridge-secures-300m-boosts-valuation-53b",
+                "host": "www.mobihealthnews.com"
+              },
+              {
+                "text": "Abridge Revenue, Valuation, Funding & Investors",
+                "url": "https://multiples.vc/private-comps/abridge",
+                "host": "multiples.vc"
+              },
+              {
+                "text": "Abridge (ABRI.PVT) company profile and facts",
+                "url": "https://finance.yahoo.com/quote/ABRI.PVT/profile/",
+                "host": "finance.yahoo.com"
+              }
+            ]
+          }
+        },
+        {
+          "slug": "pittsburgh-window-cleaners-three-service-options",
+          "section": "news",
+          "canonical_url": "https://www.thepittsburghwire.com/news/pittsburgh-window-cleaners-three-service-options",
+          "query": "window cleaning pittsburgh",
+          "next_check": "2027-01-05",
+          "baseline": {
+            "captured_utc": "2026-12-29T18:18:31.448Z",
+            "wire_web_result_position": null,
+            "wire_article_position": null,
+            "footer_location": "Zelienople, Pennsylvania - From your IP address",
+            "links": [
+              {
+                "text": "Local Window Cleaning | Pittsburgh, PA",
+                "url": "https://pinkswindows.com/pittsburgh/",
+                "host": "pinkswindows.com"
+              },
+              {
+                "text": "THE BEST 10 WINDOW WASHING IN PITTSBURGH, PA",
+                "url": "https://www.yelp.com/search?cflt=windowwashing&find_loc=Pittsburgh%2C+PA",
+                "host": "www.yelp.com"
+              },
+              {
+                "text": "Joe George Window Cleaning - Pittsburgh, PA - Home",
+                "url": "https://www.joegeorgewindowcleaning.com/",
+                "host": "www.joegeorgewindowcleaning.com"
+              },
+              {
+                "text": "Expert Window Cleaning",
+                "url": "https://www.expertwindowcleaningpgh.com/",
+                "host": "www.expertwindowcleaningpgh.com"
+              },
+              {
+                "text": "B&B Window Cleaning & Services - Pittsburgh",
+                "url": "https://www.bbwindowspgh.com/",
+                "host": "www.bbwindowspgh.com"
+              },
+              {
+                "text": "Trusted Commercial Window Cleaning in Pittsburgh | ANSI",
+                "url": "https://ansi.com/pittsburgh/",
+                "host": "ansi.com"
+              },
+              {
+                "text": "Allegheny Window Cleaning",
+                "url": "https://alleghenywindowcleaning.com/",
+                "host": "alleghenywindowcleaning.com"
+              },
+              {
+                "text": "Top window cleaners in Pittsburgh, PA",
+                "url": "https://fieldd.co/score/window-cleaning/pittsburgh-pa",
+                "host": "fieldd.co"
+              },
+              {
+                "text": "Window Cleaning near Pittsburgh, PA",
+                "url": "https://www.bbb.org/us/pa/pittsburgh/category/window-cleaning",
+                "host": "www.bbb.org"
+              },
+              {
+                "text": "Jerry Schwickrath Window Cleaning & Maintenance | Exterior ...",
+                "url": "https://www.jerryschwickrathwindowcleaning.com/",
+                "host": "www.jerryschwickrathwindowcleaning.com"
+              }
+            ]
+          }
+        },
+        {
+          "slug": "best-home-organizers-pittsburgh-editorial-picks",
+          "section": "news",
+          "canonical_url": "https://www.thepittsburghwire.com/news/best-home-organizers-pittsburgh-editorial-picks",
+          "query": "professional home organizing service in pittsburgh, pa",
+          "next_check": "2027-01-05",
+          "baseline": {
+            "captured_utc": "2026-12-29T18:18:37.819Z",
+            "wire_web_result_position": null,
+            "wire_article_position": null,
+            "footer_location": "Zelienople, Pennsylvania - From your IP address",
+            "links": [
+              {
+                "text": "Pittsburgh Professional Organizer | Professional Organizer PGH",
+                "url": "https://www.simplifiedpgh.com/",
+                "host": "www.simplifiedpgh.com"
+              },
+              {
+                "text": "Alli B Organizing | Pittsburgh Professional Organizer ...",
+                "url": "https://www.alliborganizing.com/",
+                "host": "www.alliborganizing.com"
+              },
+              {
+                "text": "NEAT Method | Professional Organizer | PA | Pittsburgh",
+                "url": "https://neatmethod.com/locations/pa/pittsburgh",
+                "host": "neatmethod.com"
+              },
+              {
+                "text": "Happy Lark Home Organizing | Pittsburgh Professional ...",
+                "url": "https://www.happylarkhomeorganizing.com/",
+                "host": "www.happylarkhomeorganizing.com"
+              },
+              {
+                "text": "Recommendation for professional organizer - Pittsburgh",
+                "url": "https://www.reddit.com/r/pittsburgh/comments/ahbex7/recommendation_for_professional_organizer/",
+                "host": "www.reddit.com"
+              },
+              {
+                "text": "TOP 10 BEST Professional Organizer in Pittsburgh, PA",
+                "url": "https://www.yelp.com/search?find_desc=Professional+Organizer&find_loc=Pittsburgh%2C+PA",
+                "host": "www.yelp.com"
+              },
+              {
+                "text": "Professional Organizing Services in North Pittsburgh",
+                "url": "https://beeorganized.com/pages/north-pittsburgh",
+                "host": "beeorganized.com"
+              },
+              {
+                "text": "Pittsburgh Professional Organizer (@alliborganizing)",
+                "url": "https://www.instagram.com/alliborganizing/?hl=en",
+                "host": "www.instagram.com"
+              },
+              {
+                "text": "Professional Home Organizers in Pittsburgh | Sunny Spaces",
+                "url": "https://www.livingsunny.com/",
+                "host": "www.livingsunny.com"
+              },
+              {
+                "text": "Simply Organized: Professional Home Organizing ...",
+                "url": "https://www.simplyorganizedpgh.com/",
+                "host": "www.simplyorganizedpgh.com"
+              }
+            ]
+          }
+        },
+        {
+          "slug": "rally-house-forbes-avenue-oakland-shopping-guide",
+          "section": "news",
+          "canonical_url": "https://www.thepittsburghwire.com/news/rally-house-forbes-avenue-oakland-shopping-guide",
+          "query": "rally house oakland",
+          "next_check": "2027-01-05",
+          "baseline": {
+            "captured_utc": "2026-12-29T18:18:44.230Z",
+            "wire_web_result_position": 9,
+            "wire_article_position": 9,
+            "footer_location": "Zelienople, Pennsylvania - From your IP address",
+            "links": [
+              {
+                "text": "Rally House Forbes Ave | Pittsburgh Sports Store",
+                "url": "https://www.rallyhouse.com/stores/pittsburgh/3700-forbes-ave?srsltid=AY6E960iubw_qevVcf_A_E1rwjamKvL-eCQxpPIBDTEy0ERi88qjl94e",
+                "host": "www.rallyhouse.com"
+              },
+              {
+                "text": "Rally House Store Locator",
+                "url": "https://www.rallyhouse.com/stores?srsltid=AY6E961ZT4LYjOGgeKqlbKSQsCOeL2alLlJmugJbFjrMxEuUChvpb-0E",
+                "host": "www.rallyhouse.com"
+              },
+              {
+                "text": "Shop Oakland Athletics Gear",
+                "url": "https://www.rallyhouse.com/mlb/oakland-athletics?srsltid=AY6E962KcbKXJZNR7Daj4A8Brrv6z4EVrhoyyCY6CABbtMh6MaSuw3AE",
+                "host": "www.rallyhouse.com"
+              },
+              {
+                "text": "RALLY HOUSE FORBES AVE - Updated December 2026",
+                "url": "https://m.yelp.com/biz/rally-house-forbes-ave-pittsburgh",
+                "host": "m.yelp.com"
+              },
+              {
+                "text": "Rally House: Sports Apparel & Fan Gear for Every Team",
+                "url": "https://www.rallyhouse.com/?srsltid=AY6E963U0FcaNhdLlE5-nzrdN6ZjtjMn67eiKEAfeESVsqa-otXoG2ED",
+                "host": "www.rallyhouse.com"
+              },
+              {
+                "text": "Rally House The Pete | Pitt Panthers Store in Pittsburgh",
+                "url": "https://www.rallyhouse.com/stores/pittsburgh/3719-terrace-street?srsltid=AY6E963HY-sjmQdK1i_b1Jqc2lUzMIyWraqLJGfV4lb4ovIyjPUKXgge",
+                "host": "www.rallyhouse.com"
+              },
+              {
+                "text": "Shop Oakland University Golden Grizzlies Gear",
+                "url": "https://www.rallyhouse.com/college/oakland-university-golden-grizzlies?srsltid=AY6E963gRF3t-KFexFzlR4ws8G49qT_DXtObJa7skz4ehBT8tMJ6Ekpo",
+                "host": "www.rallyhouse.com"
+              },
+              {
+                "text": "Rally House | Pittsburgh PA",
+                "url": "https://www.facebook.com/rallyhousenorthshore/",
+                "host": "www.facebook.com"
+              },
+              {
+                "text": "Rally House on Forbes Avenue: Oakland Store, Pickup and ...",
+                "url": "https://www.thepittsburghwire.com/news/rally-house-forbes-avenue-oakland-shopping-guide",
+                "host": "www.thepittsburghwire.com"
+              },
+              {
+                "text": "Rally House Opens New Store in Pittsburgh Ahead of NFL ...",
+                "url": "https://sgbonline.com/rally-house-opens-new-store-in-oakland-neighborhood-of-pittsburgh-pennsylvania/",
+                "host": "sgbonline.com"
+              }
+            ]
+          }
+        }
+      ]
+    }
+  },
+  "rank_sampling_limits": "One regional desktop search per question. The first ten organic links can differ by time and location. Separate brand matches from citywide publisher coverage.",
+  "query_baseline": [
+    {
+      "observed": "2026-12-29T18:15:49.249Z",
+      "rows": [
+        "abridge raises\t0\t4\t0%\t8.0",
+        "abridge valuation\t0\t4\t0%\t47.0",
+        "abridge series f\t0\t1\t0%\t2.0",
+        "abridge funding round 2025 techcrunch\t0\t1\t0%\t6.0",
+        "abridge funding rounds\t0\t1\t0%\t18.0",
+        "abridge pittsburgh\t0\t1\t0%\t49.0",
+        "abridge ai valuation\t0\t1\t0%\t66.0",
+        "abridge ai funding\t0\t1\t0%\t77.0"
+      ],
+      "dates": "20261130&end_date=20261227"
+    },
+    {
+      "observed": "2026-12-29T18:15:49.261Z",
+      "rows": [
+        "window cleaning pittsburgh\t0\t29\t0%\t13.3",
+        "window cleaning service pittsburgh\t0\t12\t0%\t9.4",
+        "window cleaning services pittsburgh pa\t0\t9\t0%\t11.4",
+        "window cleaning pittsburgh pa\t0\t5\t0%\t6.0",
+        "window cleaners pittsburgh\t0\t3\t0%\t11.3",
+        "window cleaning comparison\t0\t1\t0%\t8.0",
+        "window washing pittsburgh pa\t0\t1\t0%\t9.0",
+        "what should i compare when choosing window cleaners?\t0\t1\t0%\t11.0",
+        "commercial window cleaning pittsburgh\t0\t1\t0%\t16.0"
+      ],
+      "dates": "20261130&end_date=20261227"
+    },
+    {
+      "observed": "2026-12-29T18:15:49.286Z",
+      "rows": [
+        "professional home organizing service in pittsburgh, pa\t0\t50\t0%\t26.3",
+        "professional new home organization in pittsburgh, pa\t0\t47\t0%\t27.7",
+        "home office organization services in pittsburgh, pa\t0\t12\t0%\t12.7",
+        "professional organizer pittsburgh\t0\t12\t0%\t14.8",
+        "home organization management in pittsburgh pa\t0\t9\t0%\t11.8",
+        "professional home organizer pittsburgh\t0\t8\t0%\t14.6",
+        "professional organizer pittsburgh pa\t0\t7\t0%\t15.3",
+        "home clutter management in pittsburgh pa\t0\t7\t0%\t16.0",
+        "home organizer pittsburgh\t0\t6\t0%\t35.3",
+        "professional decluttering service pittsburgh\t0\t5\t0%\t16.0"
+      ],
+      "dates": "20261130&end_date=20261227"
+    },
+    {
+      "observed": "2026-12-29T18:15:49.296Z",
+      "rows": [
+        "rally house oakland\t0\t52\t0%\t8.2",
+        "rally house forbes ave\t0\t21\t0%\t21.5",
+        "rally house oakland pittsburgh\t0\t11\t0%\t8.2",
+        "how long will rally house hold a pickup order\t0\t2\t0%\t18.0",
+        "rally house\t0\t1\t0%\t2.0",
+        "how long does rally house hold pickup orders\t0\t1\t0%\t11.0",
+        "rally house pittsburgh\t0\t1\t0%\t12.0"
+      ],
+      "dates": "20261130&end_date=20261227"
+    }
+  ]
+}
