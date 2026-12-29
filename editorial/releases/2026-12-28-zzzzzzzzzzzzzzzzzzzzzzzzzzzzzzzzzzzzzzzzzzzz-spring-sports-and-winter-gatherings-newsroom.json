@@ -1,0 +1,562 @@
+{
+  "date": "2026-12-28",
+  "status": "published_verified",
+  "production_commit": "c68a25c642f59f6ab2222acff7809bb131c68b61",
+  "quality_check": "Production body, sitemap, canonical and mobile Chrome paragraph checks. Each article exceeded 2000 words after excluding the first three paragraphs.",
+  "entries": [
+    {
+      "section": "news",
+      "slug": "pittsburgh-polar-plunge-2027-special-olympics-spring-sports",
+      "url": "https://www.thepittsburghwire.com/news/pittsburgh-polar-plunge-2027-special-olympics-spring-sports",
+      "status": "published_verified",
+      "production_commit": "c68a25c642f59f6ab2222acff7809bb131c68b61",
+      "content_review": "Verified 2027 spring enrollment dates and setup, free athletics in Avalon and Bethel Park and swimming at Pathfinder. Compared public Pittsburgh waterfront events, dates and ticket forms in Chrome. Calculated $250 family cost and team-average examples. Both workplace deadlines displayed alongside organizer contact. Linked local opportunities, calendar and eligibility rules.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/pittsburgh-polar-plunge-2027-special-olympics-spring-sports",
+        "verified_at": "2026-12-29T01:11:19.393744+00:00",
+        "http": 200,
+        "words": 3106,
+        "body_sha256": "378ff248c14a3f51bb56943fe8414982b090bd09d3a494738e428e52d166cc17",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-28"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_after_three_lead_paragraphs": 2945,
+        "rendered_html_paragraph_count_with_jumps": 3133,
+        "visible_paragraph_words_chrome": 3106,
+        "count_note": "Counted visible main paragraphs. Excluded headings, related links and surrounding layout.",
+        "horizontal_overflow_px": 0,
+        "broken_fragment_targets": 0,
+        "main_sitemap_occurrences": 1,
+        "news_sitemap_occurrences": 1,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission.",
+        "brave_at": "2026-12-29T01:11:36.074Z",
+        "date_modified": "2026-12-28"
+      },
+      "follow_up_check_from": "2027-01-07",
+      "follow_up": "Check Jan 7–10 snowshoe competition and retire invitation. Recheck spring fees, sites, team pages and both Happy Hour dates weekly Jan 11 through Feb 14. Retire enrollment Feb 15. Recheck Feb 19 and Feb 24–27 daily for venue, bridge, parking, code, shirt and sponsor terms. Update Feb 28–Mar 1, 6–8, and June 6–7 after commitments and sports season.",
+      "follow_up_sources": [
+        "https://specialolympicspa.org/sports/11296021221",
+        "https://specialolympicspa.org/sports/11296032924",
+        "https://specialolympicspa.org/sports/11296021037",
+        "https://specialolympicspa.org/wp-content/uploads/2026/04/2027-Sports-Season-at-a-Glance.pdf",
+        "https://specialolympicspa.org/requirements/",
+        "https://specialolympicspa.org/unified-champion-schools/bocce/",
+        "https://specialolympicspa.org/sports/?region=three+rivers+region",
+        "https://specialolympicspa.org/meet-our-team",
+        "https://plungepa.org/plunge/pittsburgh/",
+        "https://plungepa.org/faqs/",
+        "https://give.specialolympicspa.org/event/2027-pittsburgh-polar-plunge/e812215",
+        "https://plungepa.org/plunge/pittsburgh-cool-schools/",
+        "https://give.specialolympicspa.org/event/2027-three-rivers-region-cool-schools/e812210",
+        "https://plungepa.org/plunge/pittsburgh-happy-hour/",
+        "https://give.specialolympicspa.org/event/2027-pittsburgh-happy-hour-plunge/e812214",
+        "https://plungepa.org/fundraising-toolkit/",
+        "https://specialolympicspa.org/events/13465219410",
+        "https://specialolympicspa.org/volunteer-sports/",
+        "https://specialolympicspa.org/sports/?season=spring"
+      ],
+      "related_links": [
+        "/news/pittsburgh-free-youth-volleyball-west-penn-winter-2027",
+        "/news/pittsburgh-youth-hockey-beginners-winter-2027",
+        "/news/best-things-to-do-north-shore-pittsburgh/"
+      ],
+      "source_check": {
+        "date": "2026-12-28",
+        "summary": "Verified 2027 spring enrollment dates and setup, free athletics in Avalon and Bethel Park and swimming at Pathfinder. Compared public Pittsburgh waterfront events, dates and ticket forms in Chrome. Calculated $250 family cost and team-average examples. Both workplace deadlines displayed alongside organizer contact. Linked local opportunities, calendar and eligibility rules."
+      },
+      "original_publication_date": "2026-12-28",
+      "search_console": {
+        "status": "Pending direct inspection",
+        "next_check": "2026-12-31"
+      }
+    },
+    {
+      "section": "news",
+      "slug": "pittsburgh-arcade-party-booking-guide",
+      "url": "https://www.thepittsburghwire.com/news/pittsburgh-arcade-party-booking-guide",
+      "status": "updated_verified",
+      "production_commit": "c68a25c642f59f6ab2222acff7809bb131c68b61",
+      "content_review": "Reconciled three Pittsburgh arcade operators and two branches against party pages and booking forms. Compared Jan 1 lead time to office reopening Jan 5, available days and game charges, deposit and refund examples and inconsistent North Shore ages. Separated reserved games from public tables.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/pittsburgh-arcade-party-booking-guide",
+        "verified_at": "2026-12-29T01:11:19.400613+00:00",
+        "http": 200,
+        "words": 2862,
+        "body_sha256": "96dcf8ba2aa7b933e89c2d90e7228b808e2b6469de1dded381dea1a7ec0247d6",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-28"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_after_three_lead_paragraphs": 2658,
+        "rendered_html_paragraph_count_with_jumps": 2889,
+        "visible_paragraph_words_chrome": 2862,
+        "count_note": "Counted visible main paragraphs. Excluded headings, related links and surrounding layout.",
+        "horizontal_overflow_px": 0,
+        "broken_fragment_targets": 0,
+        "main_sitemap_occurrences": 1,
+        "news_sitemap_occurrences": 0,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission.",
+        "brave_at": "2026-12-29T01:11:37.061Z",
+        "date_modified": "2026-12-28"
+      },
+      "follow_up_check_from": "2026-12-30",
+      "follow_up": "Confirm Coop dates on Dec 30, Jan 1, Jan 5 and Jan 8. Remove expired deadlines Jan 2 and 6. Recheck Shorty’s branch terms with age questions and Pinball PA prices, deposit and 14-day cancellation. Refresh January calendar daily as deadlines roll and switch Feb 1.",
+      "follow_up_sources": [
+        "https://richarddeshantzrestaurantgroup.tripleseat.com/party_request/36624",
+        "https://coopdevillepgh.com/catering-private-events/",
+        "https://coopdevillepgh.com/",
+        "https://coopdevillepgh.com/activities/duckpin-bowling/",
+        "https://coopdevillepgh.com/activities/arcades/",
+        "https://coopdevillepgh.com/activities/pin-ball/",
+        "https://coopdevillepgh.com/food-menu/",
+        "https://www.pinballpa.com/pacman-parties/",
+        "https://www.pinballpa.com/party-estimator/",
+        "https://www.pinballpa.com/holiday-parties/",
+        "https://www.shortysx.com/book-an-event/",
+        "https://legacyhospitalitypartners.tripleseat.com/dynamic_party_request/139",
+        "https://legacyhospitalitypartners.tripleseat.com/dynamic_party_request/146",
+        "https://www.shortysx.com/faq1/",
+        "https://www.shortysx.com/",
+        "https://www.shortysx.com/menu/",
+        "https://media-cdn.getbento.com/accounts/5de5a1f623db9247f4daf6015a790c1c/media/uO8JAQ2SRJSovM9WrrBz_Shortys-Social-Kitchen-Kids-Menu.pdf"
+      ],
+      "related_links": [
+        "/news/pittsburgh-area-pinball-arcade-games-three-venues",
+        "/news/pittsburgh-bowling-three-centers-hours-booking"
+      ],
+      "source_check": {
+        "date": "2026-12-28",
+        "summary": "Reconciled three Pittsburgh arcade operators and two branches against party pages and booking forms. Compared Jan 1 lead time to office reopening Jan 5, available days and game charges, deposit and refund examples and inconsistent North Shore ages. Separated reserved games from public tables."
+      },
+      "original_publication_date": "2026-11-08",
+      "follow_up_completed_on": "2026-12-28",
+      "previous_version": "Existing editorial page. Persistent URL and actual reporting update date.",
+      "search_console": {
+        "status": "Pending direct inspection",
+        "next_check": "2026-12-31"
+      }
+    },
+    {
+      "section": "news",
+      "slug": "pittsburgh-area-chocolate-shops-five-gift-stops",
+      "url": "https://www.thepittsburghwire.com/news/pittsburgh-area-chocolate-shops-five-gift-stops",
+      "status": "updated_verified",
+      "production_commit": "c68a25c642f59f6ab2222acff7809bb131c68b61",
+      "content_review": "Checked five chocolate shop locations, list prices, pickup, holiday hours and gift quantities against shop ordering and booking sources. Compared the two Sarris locations and public tour limits, flagging both caps pending operator clarification.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/pittsburgh-area-chocolate-shops-five-gift-stops",
+        "verified_at": "2026-12-29T01:11:19.406403+00:00",
+        "http": 200,
+        "words": 2536,
+        "body_sha256": "7d85aa0cf2f1bfcb7609c3e32bf6d315f5f548a6aff55843f3c1e262b2a31b12",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-28"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_after_three_lead_paragraphs": 2375,
+        "rendered_html_paragraph_count_with_jumps": 2560,
+        "visible_paragraph_words_chrome": 2536,
+        "count_note": "Counted visible main paragraphs. Excluded headings, related links and surrounding layout.",
+        "horizontal_overflow_px": 0,
+        "broken_fragment_targets": 0,
+        "main_sitemap_occurrences": 1,
+        "news_sitemap_occurrences": 0,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission.",
+        "brave_at": "2026-12-29T01:11:38.683Z",
+        "date_modified": "2026-12-28"
+      },
+      "follow_up_check_from": "2026-12-31",
+      "follow_up": "Recheck Dec 31 and Jan 1–2 holiday closures and shop hours and prices. Verify Canonsburg tour limit and availability Jan 4, then weekly through Jan 31. Recheck before Valentine’s week and remove expired deadlines.",
+      "follow_up_sources": [
+        "https://pollakscandies.com/",
+        "https://pollakscandies.com/product/small-truffle-assortment/",
+        "https://pollakscandies.com/product/medium-truffle-assortment/",
+        "https://pollakscandies.com/product/milk-chocolate-pretzel-rods/",
+        "https://www.thechocolatemoosepgh.com/collections/gift-boxes/products/12-piece-truffle-assortment",
+        "https://www.thechocolatemoosepgh.com/products/gift-box-of-truffles-ast",
+        "https://www.thechocolatemoosepgh.com/pages/contact",
+        "https://www.monaimeechocolat.com/about",
+        "https://www.monaimeechocolat.com/drinking-chocolate",
+        "https://www.monaimeechocolat.com/bean-to-bar-international/p/amedei-toscano-white",
+        "https://www.monaimeechocolat.com/bean-to-bar/p/castronovo-white-chocolate-with-lemon-oil-amp-lemon-sea-salt",
+        "https://www.monaimeechocolat.com/bars",
+        "https://betsyann.com/contact-us/",
+        "https://shop.betsyann.com/parfait--mousse-truffles-4pc-p182.aspx",
+        "https://shop.betsyann.com/american-original-chocolate-truffles-18pc-p3.aspx",
+        "https://shop.betsyann.com/truffles-c5.aspx",
+        "https://sarriscandies.com/pages/our-store",
+        "https://sarriscandies.com/pages/old-fashioned-ice-cream-parlour",
+        "https://sarriscandies.com/pages/factory-store",
+        "https://sarriscandies.com/pages/factory-tours",
+        "https://sarriscandies.com/products/public-group-tour",
+        "https://www.thechocolatemoosepgh.com/collections/chocolate-bars"
+      ],
+      "related_links": [
+        "/news/highmark-first-night-pittsburgh-new-years-eve-2027",
+        "/news/strip-district-food-guide-pittsburgh"
+      ],
+      "source_check": {
+        "date": "2026-12-28",
+        "summary": "Checked five chocolate shop locations, list prices, pickup, holiday hours and gift quantities against shop ordering and booking sources. Compared the two Sarris locations and public tour limits, flagging both caps pending operator clarification."
+      },
+      "original_publication_date": "2026-10-09",
+      "follow_up_completed_on": "2026-12-28",
+      "previous_version": "Existing editorial page. Persistent URL and actual reporting update date.",
+      "search_console": {
+        "status": "Pending direct inspection",
+        "next_check": "2026-12-31"
+      }
+    },
+    {
+      "section": "news",
+      "slug": "pittsburgh-bike-donations-diy-workspaces",
+      "url": "https://www.thepittsburghwire.com/news/pittsburgh-bike-donations-diy-workspaces",
+      "status": "updated_verified",
+      "production_commit": "c68a25c642f59f6ab2222acff7809bb131c68b61",
+      "content_review": "Checked winter Free Ride public class releases, availability, dated ticket prices and bicycle credits. Verified Makeshift storage and drop-off rules and Kraynick’s shop procedures, practical transport, workstand and volunteer options across neighborhoods.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/pittsburgh-bike-donations-diy-workspaces",
+        "verified_at": "2026-12-29T01:11:19.411684+00:00",
+        "http": 200,
+        "words": 2623,
+        "body_sha256": "69a5afb5e7a86cade37ae543204936cd21e90447bc0354055a3b95be4ebd122d",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-28"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_after_three_lead_paragraphs": 2477,
+        "rendered_html_paragraph_count_with_jumps": 2646,
+        "visible_paragraph_words_chrome": 2623,
+        "count_note": "Counted visible main paragraphs. Excluded headings, related links and surrounding layout.",
+        "horizontal_overflow_px": 0,
+        "broken_fragment_targets": 0,
+        "main_sitemap_occurrences": 1,
+        "news_sitemap_occurrences": 0,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission.",
+        "brave_at": "2026-12-29T01:11:40.166Z",
+        "date_modified": "2026-12-28"
+      },
+      "follow_up_check_from": "2026-12-29",
+      "follow_up": "Check brake class Dec 29 just after local midnight for seats and fee change. Recheck Jan 1–2 Construction Junction holiday banner. Confirm Jan open shop, drop-offs and storage weekly. Recheck Jan 26, Feb 14, Feb 28 listings. Retire prior openings, change availability calls.",
+      "follow_up_sources": [
+        "https://freeridepgh.org/events/",
+        "https://www.eventbrite.com/e/brakes-free-ride-repair-course-tickets-2006101615936",
+        "https://www.eventbrite.com/e/bearingshubs-free-ride-repair-course-tickets-2006101767389",
+        "https://www.eventbrite.com/e/intro-free-ride-repair-course-tickets-2006102523651",
+        "https://www.eventbrite.com/e/drive-train-free-ride-repair-course-tickets-2006101431384",
+        "https://www.eventbrite.com/cc/free-ride-repair-course-2026-4895232/",
+        "https://freeridepgh.org/donate/",
+        "https://cjreuse.org/hours",
+        "https://makeshiftbikes.com/",
+        "https://freeridepgh.org/f-a-q/",
+        "https://freeridepgh.org/volunteer/",
+        "https://freeridepgh.org/free-bikes/",
+        "https://freeridepgh.org/open-shop/",
+        "https://makeshiftbikes.com/other-events/",
+        "https://makeshiftbikes.com/winter-bike-storage/",
+        "https://makeshiftbikes.com/membership/",
+        "https://makeshiftbikes.com/classes/",
+        "https://kraynicksbikeshop.weebly.com/products--services.html",
+        "https://kraynicksbikeshop.weebly.com/"
+      ],
+      "related_links": [
+        "/news/pittsburgh-bicycle-repair-intake-guide"
+      ],
+      "source_check": {
+        "date": "2026-12-28",
+        "summary": "Checked winter Free Ride public class releases, availability, dated ticket prices and bicycle credits. Verified Makeshift storage and drop-off rules and Kraynick’s shop procedures, practical transport, workstand and volunteer options across neighborhoods."
+      },
+      "original_publication_date": "2026-11-08",
+      "follow_up_completed_on": "2026-12-28",
+      "previous_version": "Existing editorial page. Persistent URL and actual reporting update date.",
+      "search_console": {
+        "status": "Pending direct inspection",
+        "next_check": "2026-12-31"
+      }
+    }
+  ],
+  "search_submission_receipts": {
+    "date": "2026-12-28",
+    "indexnow": {
+      "http_status": 200,
+      "canonical_urls": [
+        "https://www.thepittsburghwire.com/news/pittsburgh-polar-plunge-2027-special-olympics-spring-sports",
+        "https://www.thepittsburghwire.com/news/pittsburgh-arcade-party-booking-guide",
+        "https://www.thepittsburghwire.com/news/pittsburgh-area-chocolate-shops-five-gift-stops",
+        "https://www.thepittsburghwire.com/news/pittsburgh-bike-donations-diy-workspaces"
+      ],
+      "receipts": [
+        {
+          "urls": [
+            "https://www.thepittsburghwire.com/news/pittsburgh-polar-plunge-2027-special-olympics-spring-sports",
+            "https://www.thepittsburghwire.com/news/pittsburgh-arcade-party-booking-guide",
+            "https://www.thepittsburghwire.com/news/pittsburgh-area-chocolate-shops-five-gift-stops",
+            "https://www.thepittsburghwire.com/news/pittsburgh-bike-donations-diy-workspaces"
+          ],
+          "submitted": "2026-12-29T01:11:20.160468+00:00",
+          "key_checked": true,
+          "http": 200,
+          "response": ""
+        }
+      ]
+    },
+    "brave": {
+      "directly_accepted_urls": [
+        "https://www.thepittsburghwire.com/news/pittsburgh-polar-plunge-2027-special-olympics-spring-sports",
+        "https://www.thepittsburghwire.com/news/pittsburgh-arcade-party-booking-guide",
+        "https://www.thepittsburghwire.com/news/pittsburgh-area-chocolate-shops-five-gift-stops",
+        "https://www.thepittsburghwire.com/news/pittsburgh-bike-donations-diy-workspaces"
+      ],
+      "confirmation": "Success. Thank you for your submission.",
+      "confirmations": [
+        {
+          "url": "https://www.thepittsburghwire.com/news/pittsburgh-polar-plunge-2027-special-olympics-spring-sports",
+          "confirmed_at": "2026-12-29T01:11:36.074Z",
+          "confirmation": "Success. Thank you for your submission."
+        },
+        {
+          "url": "https://www.thepittsburghwire.com/news/pittsburgh-arcade-party-booking-guide",
+          "confirmed_at": "2026-12-29T01:11:37.061Z",
+          "confirmation": "Success. Thank you for your submission."
+        },
+        {
+          "url": "https://www.thepittsburghwire.com/news/pittsburgh-area-chocolate-shops-five-gift-stops",
+          "confirmed_at": "2026-12-29T01:11:38.683Z",
+          "confirmation": "Success. Thank you for your submission."
+        },
+        {
+          "url": "https://www.thepittsburghwire.com/news/pittsburgh-bike-donations-diy-workspaces",
+          "confirmed_at": "2026-12-29T01:11:40.166Z",
+          "confirmation": "Success. Thank you for your submission."
+        }
+      ]
+    },
+    "follow_up_batches": [
+      {
+        "date": "2026-12-28",
+        "urls": [
+          "https://www.thepittsburghwire.com/",
+          "https://www.thepittsburghwire.com/news/",
+          "https://www.thepittsburghwire.com/news/neighborhoods/",
+          "https://www.thepittsburghwire.com/news/business/",
+          "https://www.thepittsburghwire.com/news/people/"
+        ],
+        "indexnow_http_status": 200,
+        "brave_direct_confirmed": true,
+        "receipts": [
+          {
+            "url": "https://www.thepittsburghwire.com/",
+            "confirmed_at": "2026-12-29T01:11:41.635Z",
+            "confirmation": "Success. Thank you for your submission."
+          },
+          {
+            "url": "https://www.thepittsburghwire.com/news/",
+            "confirmed_at": "2026-12-29T01:11:43.138Z",
+            "confirmation": "Success. Thank you for your submission."
+          },
+          {
+            "url": "https://www.thepittsburghwire.com/news/neighborhoods/",
+            "confirmed_at": "2026-12-29T01:11:44.650Z",
+            "confirmation": "Success. Thank you for your submission."
+          },
+          {
+            "url": "https://www.thepittsburghwire.com/news/business/",
+            "confirmed_at": "2026-12-29T01:11:46.150Z",
+            "confirmation": "Success. Thank you for your submission."
+          },
+          {
+            "url": "https://www.thepittsburghwire.com/news/people/",
+            "confirmed_at": "2026-12-29T01:11:47.682Z",
+            "confirmation": "Success. Thank you for your submission."
+          }
+        ]
+      }
+    ]
+  },
+  "direct_brave_remaining": 0,
+  "updated_navigation": {
+    "verification": [
+      {
+        "url": "https://www.thepittsburghwire.com/",
+        "status": 200,
+        "canonical": "https://www.thepittsburghwire.com/",
+        "verified": "2026-12-29T01:11:19.211433+00:00",
+        "linked": [
+          "https://www.thepittsburghwire.com/news/business/",
+          "https://www.thepittsburghwire.com/news/real-estate/",
+          "https://www.thepittsburghwire.com/news/development/",
+          "https://www.thepittsburghwire.com/news/people/",
+          "https://www.thepittsburghwire.com/news/union-project-pittsburgh-pottery-sale-application-january-2027",
+          "https://www.thepittsburghwire.com/news/rivers-of-steel-museum-archives-fellowship-pittsburgh-december-2026",
+          "https://www.thepittsburghwire.com/news/prt-readyfare-connectcard-pittsburgh-december-31-switch-2026",
+          "https://www.thepittsburghwire.com/news/pittsburgh-zoo-teen-docent-volunteer-application-january-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-zoo-kamin-gift-orangutans-2026",
+          "https://www.thepittsburghwire.com/news/pittsburgh-school-break-january-18-20-camps-frick-scholarship-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-first-time-homebuyer-down-payment-assistance",
+          "https://www.thepittsburghwire.com/news/station-square-pittsburgh-redevelopment-tif-plan-december-2026",
+          "https://www.thepittsburghwire.com/news/mellon-square-smithfield-street-restaurant-grant-pittsburgh",
+          "https://www.thepittsburghwire.com/news/westmoreland-museum-mlk-day-open-house-january-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-polar-plunge-2027-special-olympics-spring-sports",
+          "https://www.thepittsburghwire.com/news/pittsburgh-library-yarn-swaps-knitting-crochet-january-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-home-child-care-course-trying-together-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-governors-school-sciences-carnegie-mellon-january-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-glass-center-scholarships-january-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-foundation-trade-school-scholarship-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-foundation-fall-grants-food-access-arts-december-2026",
+          "https://www.thepittsburghwire.com/news/pittsburgh-ellies-pet-pantry-stuff-a-doghouse-january-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-csa-pickup-days-who-cooks-for-you-farm-january-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-concert-society-young-artist-auditions-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-clo-academy-summer-camps-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-chess-club-january-open-house-beginner-classes-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-center-for-creative-reuse-january-donations-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-botanic-garden-january-family-programs-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-allegheny-county-dog-license-2027-prices-renewal-january",
+          "https://www.thepittsburghwire.com/news/phipps-winter-lights-orchids-pittsburgh-january-2027",
+          "https://www.thepittsburghwire.com/news/phipps-native-plant-conference-pittsburgh-2027",
+          "https://www.thepittsburghwire.com/news/old-allegheny-county-jail-museum-pittsburgh-visits-january-2027",
+          "https://www.thepittsburghwire.com/news/north-park-south-park-ice-skating-holiday-hours-prices-2026-2027",
+          "https://www.thepittsburghwire.com/news/north-hills-community-outreach-pantry-dates-allison-park-millvale-january-2027",
+          "https://www.thepittsburghwire.com/news/noon-years-eve-pittsburgh-kids-free-parties-december-31-2026",
+          "https://www.thepittsburghwire.com/news/national-aviary-internship-open-house-pittsburgh-january-2027",
+          "https://www.thepittsburghwire.com/news/millvale-free-guitar-classes-etna-ukulele-january-2027",
+          "https://www.thepittsburghwire.com/news/literacy-pittsburgh-tutor-training-beechview-shaler-oakland-2027",
+          "https://www.thepittsburghwire.com/news/let-freedom-sing-pittsburgh-mlk-day-kelly-strayhorn-january-2027",
+          "https://www.thepittsburghwire.com/news/grow-pittsburgh-garden-primer-phipps-homegrown-winter-2027",
+          "https://www.thepittsburghwire.com/news/community-kitchen-pittsburgh-hazelwood-cooking-essentials-winter-2027",
+          "https://www.thepittsburghwire.com/news/carnegie-museum-free-science-seminars-pittsburgh-2027",
+          "https://www.thepittsburghwire.com/news/assemble-six-inch-art-show-garfield-pittsburgh-2027",
+          "https://www.thepittsburghwire.com/news/andy-warhol-museum-teen-dj-academy-pittsburgh-2027",
+          "https://www.thepittsburghwire.com/news/three-rivers-arts-festival-juried-visual-art-exhibition-2027",
+          "https://www.thepittsburghwire.com/news/transit/",
+          "https://www.thepittsburghwire.com/news/neighborhoods/",
+          "https://www.thepittsburghwire.com/news/arts-culture/",
+          "https://www.thepittsburghwire.com/news/parks/",
+          "https://www.thepittsburghwire.com/news/resident-resources/"
+        ],
+        "links_match": true
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/news/",
+        "status": 200,
+        "canonical": "https://www.thepittsburghwire.com/news/",
+        "verified": "2026-12-29T01:11:19.333276+00:00",
+        "linked": [
+          "https://www.thepittsburghwire.com/news/pittsburgh-polar-plunge-2027-special-olympics-spring-sports",
+          "https://www.thepittsburghwire.com/news/pittsburgh-arcade-party-booking-guide",
+          "https://www.thepittsburghwire.com/news/pittsburgh-area-chocolate-shops-five-gift-stops",
+          "https://www.thepittsburghwire.com/news/pittsburgh-bike-donations-diy-workspaces"
+        ],
+        "links_match": true
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/news/neighborhoods/",
+        "status": 200,
+        "canonical": "https://www.thepittsburghwire.com/news/neighborhoods/",
+        "verified": "2026-12-29T01:11:19.275618+00:00",
+        "linked": [
+          "https://www.thepittsburghwire.com/news/pittsburgh-bike-donations-diy-workspaces"
+        ],
+        "links_match": true
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/news/business/",
+        "status": 200,
+        "canonical": "https://www.thepittsburghwire.com/news/business/",
+        "verified": "2026-12-29T01:11:19.282577+00:00",
+        "linked": [
+          "https://www.thepittsburghwire.com/news/pittsburgh-arcade-party-booking-guide",
+          "https://www.thepittsburghwire.com/news/pittsburgh-area-chocolate-shops-five-gift-stops"
+        ],
+        "links_match": true
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/news/people/",
+        "status": 200,
+        "canonical": "https://www.thepittsburghwire.com/news/people/",
+        "verified": "2026-12-29T01:11:19.217361+00:00",
+        "linked": [
+          "https://www.thepittsburghwire.com/news/pittsburgh-polar-plunge-2027-special-olympics-spring-sports"
+        ],
+        "links_match": true
+      }
+    ],
+    "indexnow_http": 200,
+    "brave_direct_confirmed": true,
+    "submitted": "2026-12-29T01:11:20.094189+00:00",
+    "receipt": {
+      "urls": [
+        "https://www.thepittsburghwire.com/",
+        "https://www.thepittsburghwire.com/news/",
+        "https://www.thepittsburghwire.com/news/neighborhoods/",
+        "https://www.thepittsburghwire.com/news/business/",
+        "https://www.thepittsburghwire.com/news/people/"
+      ],
+      "submitted": "2026-12-29T01:11:20.094189+00:00",
+      "key_checked": true,
+      "http": 200,
+      "response": ""
+    },
+    "scope": "Directory cards and links verified live."
+  },
+  "preflight": {
+    "repeatable_search_benchmarks": {
+      "measurement": "Chrome Google Web. Record exact story and first Wire host separately. Compare the three highest linked web results by publisher, location and date. Benchmark only when linked results are readable.",
+      "entries": [
+        {
+          "slug": "pittsburgh-polar-plunge-2027-special-olympics-spring-sports",
+          "section": "news",
+          "query": "Pittsburgh Polar Plunge 2027 dates Acrisure Stadium what is the fundraising minimum",
+          "canonical_url": "https://www.thepittsburghwire.com/news/pittsburgh-polar-plunge-2027-special-olympics-spring-sports",
+          "next_check": "2027-01-04",
+          "capture": "Collect the first public Google Web heading list in Chrome. Retain the Pittsburgh location and local program or event date. No result position claimed at publication."
+        },
+        {
+          "slug": "pittsburgh-arcade-party-booking-guide",
+          "section": "news",
+          "query": "Pittsburgh arcade birthday party prices Pinball PA Coop De Ville Shortys January 2027",
+          "canonical_url": "https://www.thepittsburghwire.com/news/pittsburgh-arcade-party-booking-guide",
+          "next_check": "2027-01-04",
+          "capture": "Collect the first public Google Web heading list in Chrome. Retain the Pittsburgh location and local program or event date. No result position claimed at publication."
+        },
+        {
+          "slug": "pittsburgh-area-chocolate-shops-five-gift-stops",
+          "section": "news",
+          "query": "Pittsburgh chocolate shops gifts Sarris tour January 2027",
+          "canonical_url": "https://www.thepittsburghwire.com/news/pittsburgh-area-chocolate-shops-five-gift-stops",
+          "next_check": "2027-01-04",
+          "capture": "Collect the first public Google Web heading list in Chrome. Retain the Pittsburgh location and local program or event date. No result position claimed at publication."
+        },
+        {
+          "slug": "pittsburgh-bike-donations-diy-workspaces",
+          "section": "news",
+          "query": "where to donate bikes Pittsburgh open shop winter repair classes",
+          "canonical_url": "https://www.thepittsburghwire.com/news/pittsburgh-bike-donations-diy-workspaces",
+          "next_check": "2027-01-04",
+          "capture": "Collect the first public Google Web heading list in Chrome. Retain the Pittsburgh location and local program or event date. No result position claimed at publication."
+        }
+      ]
+    }
+  },
+  "newsroom_evidence": {
+    "clock": "Mon December 28 Pittsburgh local time",
+    "sources": "Checked three separate registration ticket pages and three local spring program details in Chrome with public operator pages. Compared venue calendars, shop pages, linked class and event forms. Sources appear in the articles. No ticket, enrollment, donation or reservation submitted.",
+    "dating": "One original on Dec 28 and three updates retaining October and November publication dates."
+  }
+}
