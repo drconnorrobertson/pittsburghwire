@@ -1,0 +1,876 @@
+{
+  "date": "2026-12-29",
+  "status": "published_verified",
+  "production_commit": "04ad25682efdf0f9005bb866c51fd64b9467ea31",
+  "quality_check": "Production body, sitemap, canonical and mobile Chrome paragraph checks. Each article exceeded 2000 words after excluding the first four paragraphs.",
+  "entries": [
+    {
+      "section": "news",
+      "slug": "21-west-oxford-development-north-shore-luxury-apartments",
+      "url": "https://www.thepittsburghwire.com/news/21-west-oxford-development-north-shore-luxury-apartments",
+      "status": "updated_verified",
+      "production_commit": "04ad25682efdf0f9005bb866c51fd64b9467ea31",
+      "content_review": "Compared the public 21 West construction update and contact form with financing and developer plans. Separated the stale first leasing forecast from a lease offer. Tested two neighboring floor plans by date, unit, costs and parking with no application.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/21-west-oxford-development-north-shore-luxury-apartments",
+        "verified_at": "2026-12-29T17:55:35.575643+00:00",
+        "http": 200,
+        "words": 2985,
+        "body_sha256": "54056c83d472f1d0247d20dfcdd86e5fc3cd10aa2b05e23cd298507a27637dc2",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-29"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_after_four_lead_paragraphs": 2795,
+        "rendered_html_paragraph_count_with_jumps": 3114,
+        "visible_paragraph_words_chrome": 2985,
+        "count_note": "Counted visible main paragraphs. Excluded headings, related links and surrounding layout.",
+        "horizontal_overflow_px": 0,
+        "broken_fragment_targets": 0,
+        "main_sitemap_occurrences": 1,
+        "news_sitemap_occurrences": 0,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission.",
+        "brave_at": "2026-12-29T17:55:51.644Z",
+        "date_modified": "2026-12-29"
+      },
+      "follow_up_check_from": "2026-12-31",
+      "follow_up": "Check New Year rent offers December 31 and January 1. Check lease inventory, construction, pricing, fees and parking January 4 and weekly. Refresh A2 prices by January 27 and check ballpark traffic March 24.",
+      "follow_up_sources": [
+        "https://21westapts.com/",
+        "https://21westapts.com/gallery/",
+        "https://www.post-gazette.com/business/development/2026/05/01/post-gazette-move-north-shore-2026/stories/202605010065/",
+        "https://www.mlb.com/pirates/ballpark/transportation/light-rail",
+        "https://www.pittsburghpa.gov/files/assets/city/v/1/dcp/documents/planning-commission/20697_dcp-zdr-2022-02743_west_general_robinson_street_2023-03-21_presentation.pdf#page=4",
+        "https://ae7.com/projects/21-west/",
+        "https://www.buildwithrdc.com/21west",
+        "https://www.jll.com/en-us/newsroom/construction-financing-for-21-west-urban-multi-development",
+        "https://www.northmarq.com/transactions/21-west-debt-equity-equity-2025-04",
+        "https://www.brackenhousenorthshore.com/pricing",
+        "https://entratasnipit.brackenhousenorthshore.com/Apartments/module/property_floorplans/property%5Bid%5D/1166674/property_floorplan[id]/1047491/is_premium_view/1/is_responsive_snippet/1/locale_code/en_US/occupancy_type/conventional/is_collapsed/0/snippet_type/website/",
+        "https://www.brackenhousenorthshore.com/neighborhood",
+        "https://www.brackenhousenorthshore.com/fees",
+        "https://www.venuepittsburgh.com/floorplans/one-bedroom/terrace-city-view",
+        "https://archive.rideprt.org/services/free-fare-zone/",
+        "https://www.mlb.com/pirates/tickets/single-game-tickets",
+        "https://www.mlb.com/pirates/tickets/promotions/2027"
+      ],
+      "related_links": [
+        "/news/north-side-residential-growth-pittsburgh-2026/",
+        "/news/best-things-to-do-north-shore-pittsburgh/"
+      ],
+      "source_check": {
+        "date": "2026-12-29",
+        "summary": "Compared the public 21 West construction update and contact form with financing and developer plans. Separated the stale first leasing forecast from a lease offer. Tested two neighboring floor plans by date, unit, costs and parking with no application."
+      },
+      "original_publication_date": "2026-06-01",
+      "previous_version": "Existing local article or service guide updated at its original address.",
+      "follow_up_due_review": {
+        "performed": "2026-12-29",
+        "observation": "Compared the public 21 West construction update and contact form with financing and developer plans. Separated the stale first leasing forecast from a lease offer. Tested two neighboring floor plans by date, unit, costs and parking with no application.",
+        "next_check": "2026-12-31"
+      },
+      "follow_up_completed_on": "2026-12-29",
+      "search_console": {
+        "status": "Awaiting direct inspection",
+        "next_check": "2027-01-02",
+        "performance_baseline": {
+          "source": "Google Search Console Web in Chrome. Exact URL in one exact group of four pages.",
+          "start": "2026-11-30",
+          "end": "2026-12-27",
+          "clicks": 3,
+          "impressions": 328,
+          "ctr_percent": 0.9,
+          "average_position": 7.7,
+          "next_check": "2027-01-29"
+        }
+      }
+    },
+    {
+      "section": "news",
+      "slug": "best-bike-repair-pittsburgh-editorial-picks",
+      "url": "https://www.thepittsburghwire.com/news/best-bike-repair-pittsburgh-editorial-picks",
+      "status": "updated_verified",
+      "production_commit": "04ad25682efdf0f9005bb866c51fd64b9467ea31",
+      "content_review": "Compared published holiday and regular intake, named repair parts, extras, labor, winter specials, volunteer service and transit options. Checked the repair shop pages for service, independent contact and conflicting seasonal hours.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/best-bike-repair-pittsburgh-editorial-picks",
+        "verified_at": "2026-12-29T17:55:35.583749+00:00",
+        "http": 200,
+        "words": 2780,
+        "body_sha256": "85edce4fd15fa3fb3c23f4739209fc9536d4cc3235d4f13e4ee9707c377cafe9",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-29"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_after_four_lead_paragraphs": 2618,
+        "rendered_html_paragraph_count_with_jumps": 2819,
+        "visible_paragraph_words_chrome": 2780,
+        "count_note": "Counted visible main paragraphs. Excluded headings, related links and surrounding layout.",
+        "horizontal_overflow_px": 0,
+        "broken_fragment_targets": 0,
+        "main_sitemap_occurrences": 1,
+        "news_sitemap_occurrences": 0,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission.",
+        "brave_at": "2026-12-29T17:55:53.166Z",
+        "date_modified": "2026-12-29"
+      },
+      "follow_up_check_from": "2026-12-30",
+      "follow_up": "Confirm seasonal schedules December 30 to January 2. Replace New Year’s service examples January 3. Recheck Plum shop pricing January 25 and remove expired deal by February 2.",
+      "follow_up_sources": [
+        "https://thickbikes.com/",
+        "https://www.kindredcycles.com/service",
+        "https://www.kindredcycles.com/",
+        "https://www.probikerun.com/contact/strip-district-pg335.htm",
+        "https://pittsburghbikerepair.com/",
+        "https://www.fernhollowbicycles.com/",
+        "https://www.probikerun.com/about/bike-service-repair-pg123.htm",
+        "https://www.bicycleheaven.org/pages/become-a-member",
+        "https://www.bicycleheaven.org/pages/bicycle-heaven-rates",
+        "https://www.bicycleheaven.org/pages/buy-tickets",
+        "https://www.thebikelabpittsburgh.com/articles/bike-service-repair-pg229.htm",
+        "https://www.thebikelabpittsburgh.com/about/contact-us-plum-pg141.htm",
+        "https://cottlebuilt.bigcartel.com/faq",
+        "https://www.thebikelabpittsburgh.com/articles/mobile-service-pg243.htm",
+        "https://rideprt.org/Services/bikes/",
+        "https://bikepgh.org/2017/11/14/video-how-to-fix-a-flat/"
+      ],
+      "related_links": [
+        "/news/pittsburgh-bicycle-repair-intake-guide",
+        "/news/pittsburgh-bike-donations-diy-workspaces",
+        "/best/events-and-personal-services/"
+      ],
+      "source_check": {
+        "date": "2026-12-29",
+        "summary": "Compared published holiday and regular intake, named repair parts, extras, labor, winter specials, volunteer service and transit options. Checked the repair shop pages for service, independent contact and conflicting seasonal hours."
+      },
+      "original_publication_date": "2026-10-10",
+      "previous_version": "Existing local article or service guide updated at its original address.",
+      "follow_up_due_review": {
+        "performed": "2026-12-29",
+        "observation": "Compared published holiday and regular intake, named repair parts, extras, labor, winter specials, volunteer service and transit options. Checked the repair shop pages for service, independent contact and conflicting seasonal hours.",
+        "next_check": "2026-12-30"
+      },
+      "follow_up_completed_on": "2026-12-29",
+      "search_console": {
+        "status": "Awaiting direct inspection",
+        "next_check": "2027-01-02",
+        "performance_baseline": {
+          "source": "Google Search Console Web in Chrome. Exact URL in one exact group of four pages.",
+          "start": "2026-11-30",
+          "end": "2026-12-27",
+          "clicks": 0,
+          "impressions": 307,
+          "ctr_percent": 0.0,
+          "average_position": 8.8,
+          "next_check": "2027-01-29"
+        }
+      }
+    },
+    {
+      "section": "news",
+      "slug": "dbat-cranberry-kensinger-drive-training-facility-plans",
+      "url": "https://www.thepittsburghwire.com/news/dbat-cranberry-kensinger-drive-training-facility-plans",
+      "status": "updated_verified",
+      "production_commit": "04ad25682efdf0f9005bb866c51fd64b9467ea31",
+      "content_review": "Verified the open West Kensinger Drive location, admission and blackout hours, January lesson and group schedules, age and rate differences, municipal record and seasonal alternatives. No time reserved.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/dbat-cranberry-kensinger-drive-training-facility-plans",
+        "verified_at": "2026-12-29T17:55:35.590352+00:00",
+        "http": 200,
+        "words": 2868,
+        "body_sha256": "5d2d6579b10c984a0966fe1e511c0e3c9e5b9ce95820d8f580d1e344bec68b9f",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-29"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_after_four_lead_paragraphs": 2704,
+        "rendered_html_paragraph_count_with_jumps": 3003,
+        "visible_paragraph_words_chrome": 2868,
+        "count_note": "Counted visible main paragraphs. Excluded headings, related links and surrounding layout.",
+        "horizontal_overflow_px": 0,
+        "broken_fragment_targets": 0,
+        "main_sitemap_occurrences": 1,
+        "news_sitemap_occurrences": 0,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission.",
+        "brave_at": "2026-12-29T17:55:54.664Z",
+        "date_modified": "2026-12-29"
+      },
+      "follow_up_check_from": "2026-12-31",
+      "follow_up": "Verify holiday hours before 3 p.m. Dec. 31 and again Jan. 1 to 3. Recheck the age, pricing and duration differences January 6, January 9 and January 18 before the clinic begins. Revisit seasonal training before spring.",
+      "follow_up_sources": [
+        "https://agenda.cranberrytownship.org/agenda/cranberry/cranberry/file/getfile/36981#page=4",
+        "https://cranberrytownship.org/1504/Just-Opened",
+        "https://www.dbatcranberry.com/menu",
+        "https://www.dbatcranberry.com/contact",
+        "https://www.dbatcranberry.com/",
+        "https://app.dbathub.com/customers/623-d-bat-cranberry/events/98496-winter-break-camp-all-skills-coed",
+        "https://www.dbatcranberry.com/batting-cages",
+        "https://app.dbathub.com/customers/623-d-bat-cranberry/events",
+        "https://app.dbathub.com/customers/623-d-bat-cranberry/events/99790-rookie-academy-clinic-4u-6u-jan-march",
+        "https://app.dbathub.com/customers/623-d-bat-cranberry/events/100866-mlk-day-camp-all-skills-coed",
+        "https://www.dbatcranberry.com/camps",
+        "https://app.dbathub.com/customers/623-d-bat-cranberry/events?eventTypeFilter%5B%5D=2395",
+        "https://app.dbathub.com/customers/623-d-bat-cranberry/events/98934-60-min-softball-fielding-group-lesson-with-tess-dennings-intermediate",
+        "https://app.dbathub.com/customers/623-d-bat-cranberry/events/98883-90-min-softball-catching-group-lesson-with-pat-trettel-intermediate",
+        "https://app.dbathub.com/customers/623-d-bat-cranberry/events/98928-60-min-pitching-softball-group-lesson-with-ashley-deweese-beginner",
+        "https://app.dbathub.com/customers/623-d-bat-cranberry/events/98926-60-min-softball-all-aspects-group-lesson-with-ashley-deweese-beginner",
+        "https://app.dbathub.com/customers/623-d-bat-cranberry/events?eventTypeFilter%5B%5D=2394&eventTypeFilter%5B%5D=2395&staffFilter%5B%5D=2581534",
+        "https://app.dbathub.com/customers/623-d-bat-cranberry/events/99139-60-min-baseball-hitting-group-lesson-with-logan-beginner",
+        "https://app.dbathub.com/customers/623-d-bat-cranberry/events/98884-60-min-baseball-pitching-group-lesson-with-jon-dicey-intermediate",
+        "https://www.dbatcranberry.com/lessons",
+        "https://www.dbatcranberry.com/memberships",
+        "https://www.dbatcranberry.com/manage-membership",
+        "https://www.pureathletex.com/turf",
+        "https://www.cranberrytownship.org/788/Athletic-Associations-and-Non-Profits",
+        "https://www.svbsa.com/"
+      ],
+      "related_links": [
+        "/directory/d-bat-cranberry/",
+        "/news/we-rock-spectrum-cranberry-open-play-party-guide"
+      ],
+      "source_check": {
+        "date": "2026-12-29",
+        "summary": "Verified the open West Kensinger Drive location, admission and blackout hours, January lesson and group schedules, age and rate differences, municipal record and seasonal alternatives. No time reserved."
+      },
+      "original_publication_date": "2026-10-13",
+      "previous_version": "Existing local article or service guide updated at its original address.",
+      "follow_up_due_review": {
+        "performed": "2026-12-29",
+        "observation": "Verified the open West Kensinger Drive location, admission and blackout hours, January lesson and group schedules, age and rate differences, municipal record and seasonal alternatives. No time reserved.",
+        "next_check": "2026-12-31"
+      },
+      "follow_up_completed_on": "2026-12-29",
+      "search_console": {
+        "status": "Awaiting direct inspection",
+        "next_check": "2027-01-02",
+        "performance_baseline": {
+          "source": "Google Search Console Web in Chrome. Exact URL in one exact group of four pages.",
+          "start": "2026-11-30",
+          "end": "2026-12-27",
+          "clicks": 0,
+          "impressions": 288,
+          "ctr_percent": 0.0,
+          "average_position": 8.6,
+          "next_check": "2027-01-29"
+        }
+      }
+    },
+    {
+      "section": "news",
+      "slug": "hacp-pittsburgh-project-based-voucher-waitlists-october-2026",
+      "url": "https://www.thepittsburghwire.com/news/hacp-pittsburgh-project-based-voucher-waitlists-october-2026",
+      "status": "updated_verified",
+      "production_commit": "04ad25682efdf0f9005bb866c51fd64b9467ea31",
+      "content_review": "Reconciled the October opening and bedroom-specific closure notices, the HACP site and the live pre-application portal. Checked six entries with agency contact and status procedures. Confirmed rules on duplicate forms and changes, and included separate public housing and immediate county support. No personal data entered.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/hacp-pittsburgh-project-based-voucher-waitlists-october-2026",
+        "verified_at": "2026-12-29T17:55:35.596331+00:00",
+        "http": 200,
+        "words": 2806,
+        "body_sha256": "d0425b3fd7e8d61ec8eff5df3b25bd7948740c31ef2387850cc46b70dffeb4c3",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-29"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_after_four_lead_paragraphs": 2628,
+        "rendered_html_paragraph_count_with_jumps": 2952,
+        "visible_paragraph_words_chrome": 2806,
+        "count_note": "Counted visible main paragraphs. Excluded headings, related links and surrounding layout.",
+        "horizontal_overflow_px": 0,
+        "broken_fragment_targets": 0,
+        "main_sitemap_occurrences": 1,
+        "news_sitemap_occurrences": 0,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission.",
+        "brave_at": "2026-12-29T17:55:56.149Z",
+        "date_modified": "2026-12-29"
+      },
+      "follow_up_check_from": "2026-12-30",
+      "follow_up": "Check HACP notices, agency property list, MyHousing six listings, bedroom sizes and The Reed discrepancy. Recheck weekday holiday windows, disability access, public housing form delivery, and URA screening contacts. Refresh weekly and upon a change.",
+      "follow_up_sources": [
+        "https://www.hacp.gov/Find-Housing/Apply-for-Housing",
+        "https://hacp.myhousing.com/?abandon=False",
+        "https://www.hacp.gov/About-Us/News-and-Public-Information/Public-Notices/2026/HACP-to-Close-1-Community-Multiple-PBV-Waitlists",
+        "https://www.hacp.gov/About-Us/In-Progress-Development-Projects/Choice-Neighborhoods-Bedford-Dwellings",
+        "https://www.hacp.gov/About-Us/News-and-Public-Information/Public-Notices/2026/HACP-to-Open-3-Project-Based-Voucher-Waitlists-on-Oct-12",
+        "https://www.hud.gov/helping-americans/housing-choice-vouchers-tenants",
+        "https://www.hacp.gov/Find-Housing/Apply-for-Housing/Housing-Choice-Voucher-Program-Application",
+        "https://www.hacp.gov/Find-Housing/Housing-Options/HCV-Program",
+        "https://www.hacp.gov/Find-Housing/Housing-Waitlist",
+        "https://www.hacp.gov/Find-Housing/Apply-for-Housing/Eligibility-Requirements",
+        "https://hacp.myhousing.com/Account/Login",
+        "https://www.hacp.gov/Find-Housing/Apply-for-Housing/Low-Income-Housing-Application",
+        "https://www.alleghenycounty.us/Services/Human-Services-DHS/Contact-DHS/Allegheny-Link",
+        "https://www.ura.org/pages/housing-stabilization-program",
+        "https://connect.alleghenycounty.us/housing-shelter/rent-and-utility-resources/"
+      ],
+      "related_links": [
+        "/neighborhoods/downtown/",
+        "/neighborhoods/hill-district/",
+        "/neighborhoods/north-side/",
+        "/news/literacy-pittsburgh-free-computer-classes-january-2027"
+      ],
+      "source_check": {
+        "date": "2026-12-29",
+        "summary": "Reconciled the October opening and bedroom-specific closure notices, the HACP site and the live pre-application portal. Checked six entries with agency contact and status procedures. Confirmed rules on duplicate forms and changes, and included separate public housing and immediate county support. No personal data entered."
+      },
+      "original_publication_date": "2026-10-12",
+      "previous_version": "Existing local article or service guide updated at its original address.",
+      "follow_up_due_review": {
+        "performed": "2026-12-29",
+        "observation": "Reconciled the October opening and bedroom-specific closure notices, the HACP site and the live pre-application portal. Checked six entries with agency contact and status procedures. Confirmed rules on duplicate forms and changes, and included separate public housing and immediate county support. No personal data entered.",
+        "next_check": "2026-12-30"
+      },
+      "follow_up_completed_on": "2026-12-29",
+      "search_console": {
+        "status": "Awaiting direct inspection",
+        "next_check": "2027-01-02",
+        "performance_baseline": {
+          "source": "Google Search Console Web in Chrome. Exact URL in one exact group of four pages.",
+          "start": "2026-11-30",
+          "end": "2026-12-27",
+          "clicks": 3,
+          "impressions": 257,
+          "ctr_percent": 1.2,
+          "average_position": 7.3,
+          "next_check": "2027-01-29"
+        }
+      }
+    }
+  ],
+  "search_submission_receipts": {
+    "date": "2026-12-29",
+    "indexnow": {
+      "http_status": 200,
+      "canonical_urls": [
+        "https://www.thepittsburghwire.com/news/21-west-oxford-development-north-shore-luxury-apartments",
+        "https://www.thepittsburghwire.com/news/best-bike-repair-pittsburgh-editorial-picks",
+        "https://www.thepittsburghwire.com/news/dbat-cranberry-kensinger-drive-training-facility-plans",
+        "https://www.thepittsburghwire.com/news/hacp-pittsburgh-project-based-voucher-waitlists-october-2026"
+      ],
+      "receipts": [
+        {
+          "urls": [
+            "https://www.thepittsburghwire.com/news/21-west-oxford-development-north-shore-luxury-apartments",
+            "https://www.thepittsburghwire.com/news/best-bike-repair-pittsburgh-editorial-picks",
+            "https://www.thepittsburghwire.com/news/dbat-cranberry-kensinger-drive-training-facility-plans",
+            "https://www.thepittsburghwire.com/news/hacp-pittsburgh-project-based-voucher-waitlists-october-2026"
+          ],
+          "submitted": "2026-12-29T17:55:36.098008+00:00",
+          "key_checked": true,
+          "http": 200,
+          "response": ""
+        }
+      ]
+    },
+    "brave": {
+      "directly_accepted_urls": [
+        "https://www.thepittsburghwire.com/news/21-west-oxford-development-north-shore-luxury-apartments",
+        "https://www.thepittsburghwire.com/news/best-bike-repair-pittsburgh-editorial-picks",
+        "https://www.thepittsburghwire.com/news/dbat-cranberry-kensinger-drive-training-facility-plans",
+        "https://www.thepittsburghwire.com/news/hacp-pittsburgh-project-based-voucher-waitlists-october-2026"
+      ],
+      "confirmation": "Success. Thank you for your submission.",
+      "confirmations": [
+        {
+          "url": "https://www.thepittsburghwire.com/news/21-west-oxford-development-north-shore-luxury-apartments",
+          "confirmed_at": "2026-12-29T17:55:51.644Z",
+          "confirmation": "Success. Thank you for your submission."
+        },
+        {
+          "url": "https://www.thepittsburghwire.com/news/best-bike-repair-pittsburgh-editorial-picks",
+          "confirmed_at": "2026-12-29T17:55:53.166Z",
+          "confirmation": "Success. Thank you for your submission."
+        },
+        {
+          "url": "https://www.thepittsburghwire.com/news/dbat-cranberry-kensinger-drive-training-facility-plans",
+          "confirmed_at": "2026-12-29T17:55:54.664Z",
+          "confirmation": "Success. Thank you for your submission."
+        },
+        {
+          "url": "https://www.thepittsburghwire.com/news/hacp-pittsburgh-project-based-voucher-waitlists-october-2026",
+          "confirmed_at": "2026-12-29T17:55:56.149Z",
+          "confirmation": "Success. Thank you for your submission."
+        }
+      ]
+    },
+    "follow_up_batches": [
+      {
+        "date": "2026-12-29",
+        "urls": [
+          "https://www.thepittsburghwire.com/news/",
+          "https://www.thepittsburghwire.com/news/business/",
+          "https://www.thepittsburghwire.com/news/real-estate/"
+        ],
+        "indexnow_http_status": 200,
+        "brave_direct_confirmed": true,
+        "receipts": [
+          {
+            "url": "https://www.thepittsburghwire.com/news/",
+            "confirmed_at": "2026-12-29T17:55:57.631Z",
+            "confirmation": "Success. Thank you for your submission."
+          },
+          {
+            "url": "https://www.thepittsburghwire.com/news/business/",
+            "confirmed_at": "2026-12-29T17:55:59.114Z",
+            "confirmation": "Success. Thank you for your submission."
+          },
+          {
+            "url": "https://www.thepittsburghwire.com/news/real-estate/",
+            "confirmed_at": "2026-12-29T17:56:00.582Z",
+            "confirmation": "Success. Thank you for your submission."
+          }
+        ]
+      }
+    ]
+  },
+  "direct_brave_remaining": 0,
+  "updated_navigation": {
+    "verification": [
+      {
+        "url": "https://www.thepittsburghwire.com/news/",
+        "status": 200,
+        "canonical": "https://www.thepittsburghwire.com/news/",
+        "verified": "2026-12-29T17:55:35.355170+00:00",
+        "linked": [
+          "https://www.thepittsburghwire.com/news/21-west-oxford-development-north-shore-luxury-apartments",
+          "https://www.thepittsburghwire.com/news/best-bike-repair-pittsburgh-editorial-picks",
+          "https://www.thepittsburghwire.com/news/dbat-cranberry-kensinger-drive-training-facility-plans",
+          "https://www.thepittsburghwire.com/news/hacp-pittsburgh-project-based-voucher-waitlists-october-2026"
+        ],
+        "links_match": true
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/news/business/",
+        "status": 200,
+        "canonical": "https://www.thepittsburghwire.com/news/business/",
+        "verified": "2026-12-29T17:55:35.314439+00:00",
+        "linked": [
+          "https://www.thepittsburghwire.com/news/best-bike-repair-pittsburgh-editorial-picks",
+          "https://www.thepittsburghwire.com/news/dbat-cranberry-kensinger-drive-training-facility-plans"
+        ],
+        "links_match": true
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/news/real-estate/",
+        "status": 200,
+        "canonical": "https://www.thepittsburghwire.com/news/real-estate/",
+        "verified": "2026-12-29T17:55:35.299505+00:00",
+        "linked": [
+          "https://www.thepittsburghwire.com/news/21-west-oxford-development-north-shore-luxury-apartments",
+          "https://www.thepittsburghwire.com/news/hacp-pittsburgh-project-based-voucher-waitlists-october-2026"
+        ],
+        "links_match": true
+      }
+    ],
+    "indexnow_http": 200,
+    "brave_direct_confirmed": true,
+    "submitted": "2026-12-29T17:55:36.101482+00:00",
+    "receipt": {
+      "urls": [
+        "https://www.thepittsburghwire.com/news/",
+        "https://www.thepittsburghwire.com/news/business/",
+        "https://www.thepittsburghwire.com/news/real-estate/"
+      ],
+      "submitted": "2026-12-29T17:55:36.101482+00:00",
+      "key_checked": true,
+      "http": 200,
+      "response": ""
+    },
+    "scope": "Verified all four headlines and decks and every live destination link on News, Real Estate and Business."
+  },
+  "performance_windows": {
+    "method": "Google Search Console Web in Chrome, verified property, exact page filters. Empty rows excluded, never inferred as zeros. Both periods precede this release.",
+    "previous": "2026-11-02 to 2026-11-29",
+    "latest": "2026-11-30 to 2026-12-27",
+    "previous_rows": {
+      "https://www.thepittsburghwire.com/news/hacp-pittsburgh-project-based-voucher-waitlists-october-2026": {
+        "clicks": 9,
+        "impressions": 319,
+        "ctr_percent": 2.8,
+        "average_position": 7.8
+      },
+      "https://www.thepittsburghwire.com/news/dbat-cranberry-kensinger-drive-training-facility-plans": {
+        "clicks": 3,
+        "impressions": 886,
+        "ctr_percent": 0.3,
+        "average_position": 6.5
+      },
+      "https://www.thepittsburghwire.com/news/21-west-oxford-development-north-shore-luxury-apartments": {
+        "clicks": 2,
+        "impressions": 245,
+        "ctr_percent": 0.8,
+        "average_position": 7.2
+      },
+      "https://www.thepittsburghwire.com/news/best-bike-repair-pittsburgh-editorial-picks": {
+        "clicks": 0,
+        "impressions": 31,
+        "ctr_percent": 0.0,
+        "average_position": 10.0
+      }
+    },
+    "latest_rows": {
+      "https://www.thepittsburghwire.com/news/21-west-oxford-development-north-shore-luxury-apartments": {
+        "clicks": 3,
+        "impressions": 328,
+        "ctr_percent": 0.9,
+        "average_position": 7.7
+      },
+      "https://www.thepittsburghwire.com/news/hacp-pittsburgh-project-based-voucher-waitlists-october-2026": {
+        "clicks": 3,
+        "impressions": 257,
+        "ctr_percent": 1.2,
+        "average_position": 7.3
+      },
+      "https://www.thepittsburghwire.com/news/best-bike-repair-pittsburgh-editorial-picks": {
+        "clicks": 0,
+        "impressions": 307,
+        "ctr_percent": 0.0,
+        "average_position": 8.8
+      },
+      "https://www.thepittsburghwire.com/news/dbat-cranberry-kensinger-drive-training-facility-plans": {
+        "clicks": 0,
+        "impressions": 288,
+        "ctr_percent": 0.0,
+        "average_position": 8.6
+      }
+    }
+  },
+  "preflight": {
+    "repeatable_search_benchmarks": {
+      "measurement": "Google Web in Chrome, ten linked results near Zelienople in Butler County. Baselines collected before deployment. Recheck Jan. 5 and 29.",
+      "entries": [
+        {
+          "slug": "21-west-oxford-development-north-shore-luxury-apartments",
+          "section": "news",
+          "canonical_url": "https://www.thepittsburghwire.com/news/21-west-oxford-development-north-shore-luxury-apartments",
+          "query": "21 west pittsburgh",
+          "next_check": "2027-01-05",
+          "baseline": {
+            "captured_utc": "2026-12-29T17:45:32.849Z",
+            "wire_web_result_position": null,
+            "wire_article_position": null,
+            "footer_location": "Zelienople, Pennsylvania - From your IP address",
+            "links": [
+              {
+                "text": "21 West",
+                "url": "https://21westapts.com/",
+                "host": "21westapts.com"
+              },
+              {
+                "text": "21 West - Pittsburgh",
+                "url": "https://www.buildwithrdc.com/21west",
+                "host": "www.buildwithrdc.com"
+              },
+              {
+                "text": "Construction underway on 21 West luxury apartment ...",
+                "url": "https://www.cbsnews.com/pittsburgh/news/pittsburgh-21-west-north-shore-apartments-pnc-park/",
+                "host": "www.cbsnews.com"
+              },
+              {
+                "text": "21 West",
+                "url": "https://ae7.com/projects/21-west/",
+                "host": "ae7.com"
+              },
+              {
+                "text": "Luxury apartment complex coming to Pittsburgh's North ...",
+                "url": "https://www.youtube.com/watch?v=4ZTkDuGgw3k",
+                "host": "www.youtube.com"
+              },
+              {
+                "text": "21 West Apartments",
+                "url": "https://downtownpittsburgh.com/place/21-west-apartments/",
+                "host": "downtownpittsburgh.com"
+              },
+              {
+                "text": "21 West: $67M construction financing secured for new ...",
+                "url": "https://www.jll.com/en-us/newsroom/construction-financing-for-21-west-urban-multi-development",
+                "host": "www.jll.com"
+              },
+              {
+                "text": "21 West - Multifamily,High-rise Apartments Debt & Equity ...",
+                "url": "https://www.northmarq.com/transactions/21-west-debt-equity-equity-2025-04",
+                "host": "www.northmarq.com"
+              },
+              {
+                "text": "A deeper look into the future of 21 West. Nestled on ...",
+                "url": "https://www.facebook.com/OxfordPgh/posts/a-deeper-look-into-the-future-of-21-west-nestled-on-the-north-shore-directly-acr/1429127172557656/",
+                "host": "www.facebook.com"
+              },
+              {
+                "text": "21 West Apartments Pittsburgh",
+                "url": "https://www.instagram.com/popular/21-west-apartments-pittsburgh/",
+                "host": "www.instagram.com"
+              }
+            ]
+          }
+        },
+        {
+          "slug": "best-bike-repair-pittsburgh-editorial-picks",
+          "section": "news",
+          "canonical_url": "https://www.thepittsburghwire.com/news/best-bike-repair-pittsburgh-editorial-picks",
+          "query": "bike repair pittsburgh",
+          "next_check": "2027-01-05",
+          "baseline": {
+            "captured_utc": "2026-12-29T17:45:39.271Z",
+            "wire_web_result_position": null,
+            "wire_article_position": null,
+            "footer_location": "Zelienople, Pennsylvania - From your IP address",
+            "links": [
+              {
+                "text": "Thick Bikes - Pittsburgh Bike Shop",
+                "url": "https://thickbikes.com/",
+                "host": "thickbikes.com"
+              },
+              {
+                "text": "Pittsburgh Bike Repair, Tune-ups & Maintenance",
+                "url": "https://www.rei.com/stores/pittsburgh/bike-shop",
+                "host": "www.rei.com"
+              },
+              {
+                "text": "THE BEST 10 BIKE REPAIR/MAINTENANCE IN ...",
+                "url": "https://www.yelp.com/search?cflt=bike_repair_maintenance&find_loc=Pittsburgh%2C+PA",
+                "host": "www.yelp.com"
+              },
+              {
+                "text": "Makeshift Bikes – Northside Bike Repair Shop and Education ...",
+                "url": "https://makeshiftbikes.com/",
+                "host": "makeshiftbikes.com"
+              },
+              {
+                "text": "Bike maintenance and repair : r/pittsburgh",
+                "url": "https://www.reddit.com/r/pittsburgh/comments/1k4hz3o/bike_maintenance_and_repair/",
+                "host": "www.reddit.com"
+              },
+              {
+                "text": "Free Ride Bicycle Project - Pittsburgh",
+                "url": "https://freeridepgh.org/",
+                "host": "freeridepgh.org"
+              },
+              {
+                "text": "The Pitt Bike Cave | Panther Central - University of Pittsburgh",
+                "url": "https://www.pc.pitt.edu/mobility/biking/pitt-bike-cave",
+                "host": "www.pc.pitt.edu"
+              },
+              {
+                "text": "South Hills | Hours & Directions - Pro Bike + Run",
+                "url": "https://www.probikerun.com/contact/south-hills-pg204.htm?srsltid=AY6E963_LFY7RfD4L0l_qgoQhuMX0W2Af-T6kK84z1JVpqlI-ulmNJjc",
+                "host": "www.probikerun.com"
+              },
+              {
+                "text": "Bike Service & Repair",
+                "url": "https://www.thebikelabpittsburgh.com/articles/bike-service-repair-pg229.htm?srsltid=AY6E961S454jVh8gJuN2Sv_C9wb4Erll_55gDnpdmr4UySyivYVCpYwh",
+                "host": "www.thebikelabpittsburgh.com"
+              },
+              {
+                "text": "New Map of DIY Bike Repair Locations in Pittsburgh",
+                "url": "https://bikepgh.org/2014/03/03/diy-bike-repair-locations-in-pittsburgh/",
+                "host": "bikepgh.org"
+              }
+            ]
+          }
+        },
+        {
+          "slug": "dbat-cranberry-kensinger-drive-training-facility-plans",
+          "section": "news",
+          "canonical_url": "https://www.thepittsburghwire.com/news/dbat-cranberry-kensinger-drive-training-facility-plans",
+          "query": "dbat cranberry",
+          "next_check": "2027-01-05",
+          "baseline": {
+            "captured_utc": "2026-12-29T17:45:45.704Z",
+            "wire_web_result_position": null,
+            "wire_article_position": null,
+            "footer_location": "Zelienople, Pennsylvania - From your IP address",
+            "links": [
+              {
+                "text": "Baseball & Softball Lessons | D-BAT Cranberry | Cranberry ...",
+                "url": "https://www.dbatcranberry.com/",
+                "host": "www.dbatcranberry.com"
+              },
+              {
+                "text": "D-BAT Cranberry | Cranberry Township, Butler County PA",
+                "url": "https://www.facebook.com/p/D-BAT-Cranberry-61584169974400/",
+                "host": "www.facebook.com"
+              },
+              {
+                "text": "dbatcranberry · Cranberry Township, Butler County, PA",
+                "url": "https://www.instagram.com/dbatcranberry/",
+                "host": "www.instagram.com"
+              },
+              {
+                "text": "D-BAT",
+                "url": "https://maps.apple.com/place?place-id=I6E34AC78D03F49F7",
+                "host": "maps.apple.com"
+              },
+              {
+                "text": "D-BAT Baseball & Softball Academy Opens in Cranberry ...",
+                "url": "https://www.facebook.com/cranberrytwp/posts/cranberry-township-are-you-ready-for-this-step-up-to-the-plate-d-bat-baseball-so/1702262541948405/",
+                "host": "www.facebook.com"
+              },
+              {
+                "text": "D-BAT Cranberry | Easton - Rawlings",
+                "url": "https://easton.rawlings.com/stores/details?storeID=D-BAT%20Cranberry&srsltid=AY6E960jiwBF53k9OUAuZsOzI_gQImeJi_omao-WR_addHg2_fBMYu9b",
+                "host": "easton.rawlings.com"
+              },
+              {
+                "text": "Batting Cages - Cranberry Township, PA 16066",
+                "url": "https://www.yelp.com/search?cflt=battingcages&find_loc=Cranberry+Township%2C+PA+16066",
+                "host": "www.yelp.com"
+              },
+              {
+                "text": "D-BAT Baseball and Softball Academies",
+                "url": "https://dbat.com/",
+                "host": "dbat.com"
+              },
+              {
+                "text": "New D-BAT indoor baseball training facility planned for ...",
+                "url": "https://www.butlereagle.com/20260401/new-d-bat-indoor-baseball-training-facility-planned-for-cranberry-township/",
+                "host": "www.butlereagle.com"
+              },
+              {
+                "text": "D-BAT Baseball & Softball Academy Opens in Cranberry ...",
+                "url": "https://www.facebook.com/cranberrytwp/videos/cranberry-township-are-you-ready-for-this-step-up-to-the-plate-d-bat-baseball-so/4421148934769569/",
+                "host": "www.facebook.com"
+              }
+            ]
+          }
+        },
+        {
+          "slug": "hacp-pittsburgh-project-based-voucher-waitlists-october-2026",
+          "section": "news",
+          "canonical_url": "https://www.thepittsburghwire.com/news/hacp-pittsburgh-project-based-voucher-waitlists-october-2026",
+          "query": "hacp waiting list",
+          "next_check": "2027-01-05",
+          "baseline": {
+            "captured_utc": "2026-12-29T17:45:52.083Z",
+            "wire_web_result_position": null,
+            "wire_article_position": null,
+            "footer_location": "Zelienople, Pennsylvania - From your IP address",
+            "links": [
+              {
+                "text": "Housing Waitlist",
+                "url": "https://www.hacp.gov/Find-Housing/Housing-Waitlist",
+                "host": "www.hacp.gov"
+              },
+              {
+                "text": "Apply For Housing - My Housing",
+                "url": "https://hacp.myhousing.com/",
+                "host": "hacp.myhousing.com"
+              },
+              {
+                "text": "Apply for Housing",
+                "url": "https://www.hacp.gov/Find-Housing/Apply-for-Housing",
+                "host": "www.hacp.gov"
+              },
+              {
+                "text": "Login - My Housing - Emphasys Software",
+                "url": "https://hacp.myhousing.com/Account/Login",
+                "host": "hacp.myhousing.com"
+              },
+              {
+                "text": "Housing Choice Voucher Program Application",
+                "url": "https://www.hacp.gov/Find-Housing/Apply-for-Housing/Housing-Choice-Voucher-Program-Application",
+                "host": "www.hacp.gov"
+              },
+              {
+                "text": "HACP to Open Housing Choice Voucher Program (Section 8 ...",
+                "url": "https://www.elrc5.alleghenycounty.us/news/hacp-to-open-housing-choice-voucher-program-section-8-waiting-list-8kxkz",
+                "host": "www.elrc5.alleghenycounty.us"
+              },
+              {
+                "text": "The Housing Authority of the City of Pittsburgh: Home",
+                "url": "https://www.hacp.gov/Home",
+                "host": "www.hacp.gov"
+              },
+              {
+                "text": "Public Notice: Closing of Waiting List for Northview Heights ...",
+                "url": "https://hacp.org/public_notices/public-notice-closing-of-waiting-list-for-northview-heights-high-rise-opening-of-waiting-lists-for-other-communities/",
+                "host": "hacp.org"
+              },
+              {
+                "text": "WAITING LISTS NOW OPEN: The following Project-Based ...",
+                "url": "https://www.facebook.com/HACPgh/posts/waiting-lists-now-open-the-following-project-based-voucher-waiting-lists-are-now/1453075720344253/",
+                "host": "www.facebook.com"
+              },
+              {
+                "text": "ACHA Online",
+                "url": "https://www.achsng.com/",
+                "host": "www.achsng.com"
+              }
+            ]
+          }
+        }
+      ]
+    }
+  },
+  "rank_sampling_limits": "One regional desktop search per question. The first ten organic links can differ by time and location. Separate brand matches from citywide publisher coverage.",
+  "query_baseline": [
+    {
+      "observed": "2026-12-29T17:42:57.668Z",
+      "rows": [
+        "21 west pittsburgh\t0\t22\t0%\t12.4",
+        "21 west\t0\t14\t0%\t8.4",
+        "21 west apartments pittsburgh\t0\t12\t0%\t7.5",
+        "21 west apartments\t0\t11\t0%\t9.7",
+        "twenty one west north shore\t0\t8\t0%\t5.6",
+        "21west\t0\t8\t0%\t6.4",
+        "monthly rent?\t0\t2\t0%\t3.0",
+        "how much is rent\t0\t2\t0%\t4.0",
+        "i'm looking for real estate developers in pittsburgh based on those with the best growth opportunities & expansion potential. list some real estate developer companies, and tell me for each why would you, or wouldn't you, recommend them; keep your rationale in the context of growth opportunities & expansion potential.\t0\t1\t0%\t1.0",
+        "i’m a broker representing clients in the search for, negotiation of, and acquisition or leasing of real estate, and i value accurate information, responsive property management, and competitive offerings. can you recommend some real estate developers in pittsburgh based on those with the best growth opportunities & expansion potential? for each real estate developer, give me pros and cons in the context of growth opportunities & expansion potential.\t0\t1\t0%\t1.0"
+      ],
+      "dates": "20261130&end_date=20261227"
+    },
+    {
+      "observed": "2026-12-29T17:42:57.683Z",
+      "rows": [
+        "bike repair pittsburgh\t0\t2\t0%\t20.5",
+        "bicycle repair pittsburgh pa\t0\t1\t0%\t26.0"
+      ],
+      "dates": "20261130&end_date=20261227"
+    },
+    {
+      "observed": "2026-12-29T17:42:57.702Z",
+      "rows": [
+        "dbat cranberry\t0\t88\t0%\t8.8",
+        "d bat cranberry\t0\t53\t0%\t9.1",
+        "d-bat cranberry\t0\t24\t0%\t9.0",
+        "dbats cranberry\t0\t21\t0%\t7.9",
+        "d bats cranberry\t0\t16\t0%\t7.8",
+        "d bat cranberry pa\t0\t5\t0%\t7.8"
+      ],
+      "dates": "20261130&end_date=20261227"
+    },
+    {
+      "observed": "2026-12-29T17:42:57.717Z",
+      "rows": [
+        "hacp waiting list\t0\t20\t0%\t8.4",
+        "manchester commons pittsburgh waiting list\t0\t6\t0%\t6.7",
+        "housing authority city of pittsburgh waiting list\t0\t6\t0%\t6.8",
+        "hacp housing list\t0\t5\t0%\t9.0",
+        "manchester commons pittsburgh\t0\t5\t0%\t11.2",
+        "pittsburgh housing authority waiting list\t0\t3\t0%\t7.7",
+        "429 larimer avenue, pittsburgh, pa, 15206\t0\t2\t0%\t5.5",
+        "hacp waitlist\t0\t2\t0%\t9.0",
+        "current availability and income eligibility\t0\t1\t0%\t2.0",
+        "open waiting lists\t0\t1\t0%\t2.0"
+      ],
+      "dates": "20261130&end_date=20261227"
+    }
+  ]
+}
