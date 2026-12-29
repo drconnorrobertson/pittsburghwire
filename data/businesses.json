@@ -5282,14 +5282,14 @@
     "address": "120 Fifth Ave., Fifth Avenue Place Pittsburgh, Pennsylvania 15222",
     "phone": "+1-412-866-3542",
     "source_category": "Dining & Nightlife",
-    "checked": "2026-11-08",
+    "checked": "2026-12-29",
     "category": "food-and-drink",
     "city": "Pittsburgh",
     "source_excerpt": "",
-    "description": "ELIA estiatorio in Downtown Pittsburgh: Fifth Avenue Place address, official menu and reservations, and contact details checked November 8, 2026.",
+    "description": "Elia Estiatorio at 120 Fifth Avenue in Downtown Pittsburgh. Compare lunch and dinner prices, check Saturday hours and plan parking for a show.",
     "official_research": {
       "status": "corroborated",
-      "checked": "2026-11-08",
+      "checked": "2026-12-29",
       "url": "https://eliaestiatoriopgh.com/",
       "title": "Elia Estiatorio - Pittsburgh, PA",
       "description_excerpt": "",
@@ -5297,6 +5297,10 @@
         "menu": {
           "url": "https://eliaestiatoriopgh.com/food-menu",
           "label": "menu"
+        },
+        "locations": {
+          "url": "https://eliaestiatoriopgh.com/locations",
+          "label": "Pittsburgh and Warrendale branch information"
         }
       },
       "topics": [],
@@ -5307,7 +5311,8 @@
       ]
     },
     "published": "2026-10-07",
-    "title": "ELIA estiatorio Downtown Pittsburgh: Menu & Location | The Pittsburgh Wire"
+    "title": "Elia Estiatorio Downtown Pittsburgh: Lunch, Dinner Menu & Hours | The Pittsburgh Wire",
+    "editorial_author": true
   },
   "elite-coach-transportation-inc": {
     "name": "Elite Coach Transportation, Inc.",
@@ -8620,14 +8625,14 @@
     "address": "4338 Bigelow Blvd. Pittsburgh, Pennsylvania 15213",
     "phone": "+1-412-648-7929",
     "source_category": "Visual Arts and Museums",
-    "checked": "2026-10-07",
+    "checked": "2026-12-29",
     "category": "arts-and-culture",
     "city": "Pittsburgh",
-    "source_excerpt": "Experience the arts, history and culture of Latin America. Featuring beautiful and informative museum displays, as well as live programming…",
-    "description": "Latin American Cultural Center (LACC): Visual Arts and Museums in the Pittsburgh area. Find the listed address, contact details, website, and related businesses.",
+    "source_excerpt": "",
+    "description": "January 2027 dates at 4338 Bigelow Boulevard in Oakland, a route through the mural and museum, free admission options and room rates for Pittsburgh groups.",
     "official_research": {
       "status": "corroborated",
-      "checked": "2026-10-07",
+      "checked": "2026-12-29",
       "url": "https://lacc.lasaweb.org",
       "title": "Home - Latin American Cultural Center (LACC)",
       "description_excerpt": "",
@@ -8656,7 +8661,10 @@
         "latin",
         "lacc"
       ]
-    }
+    },
+    "published": "2026-10-07",
+    "editorial_author": true,
+    "title": "Latin American Cultural Center in Pittsburgh: Exhibits, admission and event spaces | The Pittsburgh Wire"
   },
   "lemont-restaurant": {
     "name": "LeMont Restaurant",
@@ -78001,36 +78009,24 @@
     "address": "386 State Route 217, Latrobe, PA 15650",
     "city": "Latrobe",
     "phone": "7245392544",
-    "website": "http://www.afashelter.org/",
+    "website": "https://www.afashelter.org/",
     "source": "https://business.westmorelandchamber.com/directory/Details/action-for-animals-humane-society-2587170",
     "source_name": "Westmoreland County Chamber of Commerce",
     "source_category": "Not for Profit, Animal Rescue",
-    "checked": "2026-10-07",
+    "checked": "2026-12-29",
     "category": "professional-services",
     "source_excerpt": "",
-    "description": "Action For Animals Humane Society: Not for Profit, Animal Rescue in the Pittsburgh area. Find the listed address, contact details, website, and related businesses.",
+    "description": "Lobby hours for dropping off pet supplies in Latrobe, open event roles, the $10 Angels program and how to find Action For Animals Humane Society on Petfinder.",
     "official_research": {
       "status": "corroborated",
-      "checked": "2026-10-07",
+      "checked": "2026-12-29",
       "url": "https://www.afashelter.org/",
       "title": "Action For Animals Humane Society",
       "description_excerpt": "",
       "links": {
-        "about": {
-          "url": "https://www.afashelter.org/about-us/",
-          "label": "about"
-        },
-        "events": {
-          "url": "https://www.afashelter.org/events/",
-          "label": "events"
-        },
-        "careers": {
-          "url": "https://www.afashelter.org/careers/",
-          "label": "careers"
-        },
         "contact": {
           "url": "https://www.afashelter.org/contact/",
-          "label": "contact"
+          "label": "Shelter hours and contact information"
         }
       },
       "topics": [],
@@ -78040,7 +78036,10 @@
         "action",
         "humane"
       ]
-    }
+    },
+    "published": "2026-10-07",
+    "editorial_author": true,
+    "title": "Action For Animals Humane Society in Latrobe: Donations, volunteering and pet care | The Pittsburgh Wire"
   },
   "lifespan-family-services-new-stanton": {
     "name": "Lifespan Family Services-New Stanton",
@@ -95498,27 +95497,27 @@
     "source": "https://www.fnfpizzeria.com/location/pittsburgh",
     "source_name": "Official local business and service information",
     "address": "307 Beverly Road, Pittsburgh, PA 15216",
-    "phone": "878-879-4194",
+    "phone": "412-483-1525",
     "source_category": "Pizzeria",
-    "checked": "2026-10-13",
+    "checked": "2026-12-29",
     "category": "food-and-drink",
     "city": "Pittsburgh",
     "source_excerpt": "",
-    "description": "Use the Beverly Road address and Pittsburgh-specific menus. Confirm the applicable lunch or dinner selection, reservation or counter-ordering arrangement and current delivery availability.",
+    "description": "Find the local F&F phone and email, see how to order at 307 Beverly Road and compare lunch boxes, shared plates and a nine-person dinner using the restaurant’s own prices.",
     "official_research": {
       "status": "corroborated",
-      "checked": "2026-10-13",
+      "checked": "2026-12-29",
       "url": "https://www.fnfpizzeria.com/location/pittsburgh",
       "title": "F&F Pizzeria Mt. Lebanon",
       "description_excerpt": "",
       "links": {
         "services": {
-          "url": "https://fandfpizzeria.blob.core.windows.net/fandfmenus/Food_Front_Lunch_Pittsburgh.pdf",
-          "label": "Official menu or service information"
+          "url": "https://www.fnfpizzeria.com/location/pittsburgh",
+          "label": "Dining hours and local menus"
         },
         "contact": {
-          "url": "https://www.fnfpizzeria.com/location/pittsburgh",
-          "label": "Official local contact information"
+          "url": "https://www.fnfpizzeria.com/contact/pittsburgh",
+          "label": "Beverly Road phone and event inquiries"
         }
       },
       "topics": [],
@@ -95526,7 +95525,10 @@
         "fnf",
         "pizzeria"
       ]
-    }
+    },
+    "published": "2026-10-13",
+    "editorial_author": true,
+    "title": "F&F Pizzeria Mt. Lebanon: Beverly Road pickup, tables and group orders | The Pittsburgh Wire"
   },
   "northwood-tree-care": {
     "name": "Northwood Tree Care",
