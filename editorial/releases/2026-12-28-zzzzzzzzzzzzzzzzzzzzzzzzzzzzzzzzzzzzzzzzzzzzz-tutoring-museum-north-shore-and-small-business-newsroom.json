@@ -1,0 +1,597 @@
+{
+  "date": "2026-12-28",
+  "status": "published_verified",
+  "production_commit": "bd631cda13392f5b51e13755280c5ef378f61095",
+  "quality_check": "Production body, sitemap, canonical and mobile Chrome paragraph checks. Each article exceeded 2000 words after excluding the first three paragraphs.",
+  "entries": [
+    {
+      "section": "news",
+      "slug": "free-homework-help-pittsburgh-wilkinsburg-library-tutoring-january-2027",
+      "url": "https://www.thepittsburghwire.com/news/free-homework-help-pittsburgh-wilkinsburg-library-tutoring-january-2027",
+      "status": "published_verified",
+      "production_commit": "bd631cda13392f5b51e13755280c5ef378f61095",
+      "content_review": "Cross-checked 11 individual January tutor notices against the 34 public start times on six dates in the operator appointment form, including Monday gaps and the Jan 4–15 district window. Confirmed third floor, age and caregiver rules, four-session limit, county card entry and nightly tutoring hours. Distinguished the dated 2025–26 alternative. No reservation or account entry.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/free-homework-help-pittsburgh-wilkinsburg-library-tutoring-january-2027",
+        "verified_at": "2026-12-29T01:29:18.619216+00:00",
+        "http": 200,
+        "words": 2815,
+        "body_sha256": "3b075ee668381a57fa7a6b6118818afa0bd026c9b8499011455b21956cdaee44",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-28"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_after_three_lead_paragraphs": 2642,
+        "rendered_html_paragraph_count_with_jumps": 2839,
+        "visible_paragraph_words_chrome": 2815,
+        "count_note": "Counted visible main paragraphs. Excluded headings, related links and surrounding layout.",
+        "horizontal_overflow_px": 0,
+        "broken_fragment_targets": 0,
+        "main_sitemap_occurrences": 1,
+        "news_sitemap_occurrences": 1,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission.",
+        "brave_at": "2026-12-29T01:29:29.381Z",
+        "date_modified": "2026-12-28"
+      },
+      "follow_up_check_from": "2026-12-29",
+      "follow_up": "Refresh Wilkinsburg form first Dec 29 and every library day to Jan 28. Match calendar to actual menu and timestamp count. Retire elapsed afternoons. Check Jan 4–7, 9, 11–15 semester lead, 18–21 break, 25–28. Replace January calendar Jan 29 using fresh source pages. Refresh library sign-in, hours and program-year discrepancy.",
+      "follow_up_sources": [
+        "https://wilkinsburg.librarycalendar.com/event/tutoring-ms-steph-2758",
+        "https://docs.google.com/forms/d/e/1FAIpQLSeaz9UXbFYdp2XJijTVaRX--STHI9nTejeM4QFSrSepcwJ7Tg/viewform",
+        "https://wilkinsburg.librarycalendar.com/event/tutoring-ms-steph-2759",
+        "https://wilkinsburg.librarycalendar.com/event/tutoring-ms-steph-2760",
+        "https://wilkinsburg.librarycalendar.com/event/tutoring-ms-steph-2761",
+        "https://wilkinsburg.librarycalendar.com/event/tutoring-ms-steph-2762",
+        "https://wilkinsburg.librarycalendar.com/event/tutoring-ms-steph-2763",
+        "https://wilkinsburg.librarycalendar.com/event/tutoring-ms-steph-2764",
+        "https://wilkinsburg.librarycalendar.com/event/tutoring-ms-steph-2765",
+        "https://wilkinsburg.librarycalendar.com/event/tutoring-ms-steph-2766",
+        "https://wilkinsburg.librarycalendar.com/event/tutoring-ms-steph-2767",
+        "https://wilkinsburg.librarycalendar.com/event/tutoring-ms-steph-2768",
+        "https://resources.finalsite.net/images/v1784221690/pghschoolsorg/rgkcjoroklzdfk98ojeq/PPS-2026-27-Calendar-11x17.pdf",
+        "https://wilkinsburglibrary.org/childrens-teens-library/",
+        "https://wilkinsburglibrary.org/hours-location/",
+        "https://wilkinsburglibrary.org/wp-content/uploads/2024/05/Policy-108-Childrens-room-policy.pdf",
+        "https://carnegielibrary.libanswers.com/info/faq/296208",
+        "https://lhh.tutor.com/?ProgramGUID=ceab9bcb-53a5-4ce1-9189-2924c9810eb1",
+        "https://www.mtlebanonlibrary.org/161/Learning-Resources",
+        "https://elibrary.einetwork.net/tutor-com-live-homework-help/",
+        "https://sewickleylibrary.org/kids/homework-help/",
+        "https://www.pghschools.org/departments/library-services/homepage",
+        "https://selfreg.einetwork.net/",
+        "https://wilkinsburglibrary.org/get-a-library-card/",
+        "https://wilkinsburg.librarycalendar.com/event/snow-dough-2825",
+        "https://wilkinsburg.librarycalendar.com/event/lego-challenge-winter-2824",
+        "https://www.gwensgirls.org/academic-support-initiative/",
+        "https://gwensgirls.org/contact-us/"
+      ],
+      "related_links": [
+        "/news/pittsburgh-school-break-january-18-20-camps-frick-scholarship-2027",
+        "/news/pittsburgh-library-biblio-plus-comics-plus-hoopla-january-2027"
+      ],
+      "source_check": {
+        "date": "2026-12-28",
+        "summary": "Cross-checked 11 individual January tutor notices against the 34 public start times on six dates in the operator appointment form, including Monday gaps and the Jan 4–15 district window. Confirmed third floor, age and caregiver rules, four-session limit, county card entry and nightly tutoring hours. Distinguished the dated 2025–26 alternative. No reservation or account entry."
+      },
+      "original_publication_date": "2026-12-28",
+      "search_console": {
+        "status": "Pending direct inspection",
+        "next_check": "2026-12-31"
+      }
+    },
+    {
+      "section": "news",
+      "slug": "pittsburgh-childrens-museum-fred-rogers-exhibit-2026",
+      "url": "https://www.thepittsburghwire.com/news/pittsburgh-childrens-museum-fred-rogers-exhibit-2026",
+      "status": "updated_verified",
+      "production_commit": "bd631cda13392f5b51e13755280c5ef378f61095",
+      "content_review": "Compared the Fred Rogers exhibit’s Jan 3 closing, holiday calendar, museum map, afternoon discounts, access and January activities with operator pages. Checked Rochester dates separately. Dec 31 special price and capacity remain unconfirmed at the ticket operator screen.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/pittsburgh-childrens-museum-fred-rogers-exhibit-2026",
+        "verified_at": "2026-12-29T01:29:18.627127+00:00",
+        "http": 200,
+        "words": 2897,
+        "body_sha256": "73657fc216011ae23387eef61098cbe744e8bddc9d972ccdbaf46132d8a1fa2f",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-28"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_after_three_lead_paragraphs": 2734,
+        "rendered_html_paragraph_count_with_jumps": 2926,
+        "visible_paragraph_words_chrome": 2897,
+        "count_note": "Counted visible main paragraphs. Excluded headings, related links and surrounding layout.",
+        "horizontal_overflow_px": 0,
+        "broken_fragment_targets": 0,
+        "main_sitemap_occurrences": 1,
+        "news_sitemap_occurrences": 0,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission.",
+        "brave_at": "2026-12-29T01:29:30.857Z",
+        "date_modified": "2026-12-28"
+      },
+      "follow_up_check_from": "2026-12-29",
+      "follow_up": "Recheck Dec 29–30 hands-on activities and public price terms. Refresh hours Dec 31 and Jan 1 closure, Jan 2 and 3 last visits and dated passes. Replace opening and archive ticket prompts Jan 4. Update Jan 6–7 paper activity and Jan 23, May 9–10 at The Strong.",
+      "follow_up_sources": [
+        "https://pittsburghkids.org/exhibit/beautifulday/",
+        "https://pittsburghkids.org/privatecal/art-making-in-dec/",
+        "https://pittsburghkids.org/visit/plan-your-visit/",
+        "https://pittsburghkids.org/",
+        "https://pittsburghkids.org/privatecal/2026-12-31/",
+        "https://pittsburghkids.org/privatecal/museum-closed-6/2027-01-01/",
+        "https://pittsburghkids.org/privatecal/month/2027-01/",
+        "https://pittsburghkidsdesign.org/exhibit/its-a-beautiful-day-to-be-you/",
+        "https://www.fredrogers.org/2026/07/24/new-exhibit-childrens-museum-pittsburgh/",
+        "https://pittsburghkids.org/wp-content/smush-webp/2026/10/CMP-Evergreen-Map-IABDTBY-Copy.png.webp",
+        "https://pittsburghkids.org/exhibit/garage/",
+        "https://pittsburghkids.org/exhibit/nursery/",
+        "https://pittsburghkids.org/exhibit/waterplay/",
+        "https://pittsburghkids.org/tickets/",
+        "https://pittsburghkids.org/privatecal/list/",
+        "https://pittsburghkids.org/year-of-kindness/",
+        "https://pittsburghkids.org/visit/plan-your-visit/admission-discounts/",
+        "https://pittsburghkids.org/visit/plan-your-visit/accessibility/",
+        "https://museumlab.org/",
+        "https://pittsburghkids.org/exhibit/puttapalooza/",
+        "https://pittsburghkids.org/visit/plan-your-visit/directions-and-parking/",
+        "https://pittsburghkids.org/about/rules-policies/",
+        "https://pittsburghkids.org/exhibit/the-kindness-gallery/",
+        "https://pittsburghkids.org/exhibits_type/permanent-exhibits/",
+        "https://pittsburghkids.org/exhibit/pigeon-comes-to-pittsburgh/",
+        "https://www.museumofplay.org/exhibit/its-a-beautiful-day/",
+        "https://www.museumofplay.org/event/its-a-beautiful-day-to-be-you-exhibit-opening/2027-01-23/"
+      ],
+      "related_links": [
+        "/news/noon-years-eve-pittsburgh-kids-free-parties-december-31-2026",
+        "/news/mister-rogers-sweater-drive-pittsburgh-november-2026",
+        "/news/pittsburgh-rad-pass-library-card-tickets-guide"
+      ],
+      "source_check": {
+        "date": "2026-12-28",
+        "summary": "Compared the Fred Rogers exhibit’s Jan 3 closing, holiday calendar, museum map, afternoon discounts, access and January activities with operator pages. Checked Rochester dates separately. Dec 31 special price and capacity remain unconfirmed at the ticket operator screen."
+      },
+      "original_publication_date": "2026-10-11",
+      "follow_up_completed_on": "2026-12-28",
+      "previous_version": "Existing editorial page. Persistent URL and actual reporting update date.",
+      "search_console": {
+        "status": "Pending direct inspection",
+        "next_check": "2026-12-31"
+      }
+    },
+    {
+      "section": "news",
+      "slug": "best-things-to-do-north-shore-pittsburgh",
+      "url": "https://www.thepittsburghwire.com/news/best-things-to-do-north-shore-pittsburgh/",
+      "status": "updated_verified",
+      "production_commit": "bd631cda13392f5b51e13755280c5ef378f61095",
+      "content_review": "Rechecked the North Shore river walk, monuments, memorials, access points, free terminal connection and dated holiday transit example against route and operator publications. Compared both football dates with road status and holiday plans.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/best-things-to-do-north-shore-pittsburgh/",
+        "verified_at": "2026-12-29T01:29:18.633551+00:00",
+        "http": 200,
+        "words": 2794,
+        "body_sha256": "c8514c48fe34eb5a45fbad7e3e465665cd83448c6d141be508f02e84e943f5fe",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-28"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_after_three_lead_paragraphs": 2630,
+        "rendered_html_paragraph_count_with_jumps": 2822,
+        "visible_paragraph_words_chrome": 2794,
+        "count_note": "Counted visible main paragraphs. Excluded headings, related links and surrounding layout.",
+        "horizontal_overflow_px": 0,
+        "broken_fragment_targets": 0,
+        "main_sitemap_occurrences": 1,
+        "news_sitemap_occurrences": 0,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission.",
+        "brave_at": "2026-12-29T01:29:32.373Z",
+        "date_modified": "2026-12-28"
+      },
+      "follow_up_check_from": "2026-12-31",
+      "follow_up": "Verify holiday transit PDF, pedestrian route, river conditions and bridge access on Dec 31, Jan 1 and 2. Retire holiday train example Jan 2. Recheck Jan 3–4, Jan 9–11 road game dates then refresh on game weekends and before Riverwalk changes.",
+      "follow_up_sources": [
+        "https://www.steelers.com/schedule/",
+        "https://acrisurestadium.com/guest-services/a-z-guide/",
+        "https://www.rideprt.org/Services/riding-the-t/",
+        "https://www.rideprt.org/globalassets/active-schedules/rail/2026-holiday-schedule/red_silver-holiday-eff-10.18.26-thxxmasnyd.pdf",
+        "https://www.rideprt.org/Detours",
+        "https://www.mlb.com/pirates/history/features-videos/roberto-clemente",
+        "https://www.mlb.com/pirates/ballpark/history",
+        "https://www.pgh-sea.com/index.php?path=park-rf-park",
+        "https://www.pgh-sea.com/index.php?path=art-ns",
+        "https://www.worldwar2pgh.org/pages/about.html",
+        "https://tributetochildren.org/index.php?path=media-unveiling",
+        "https://tributetochildren.org/index.php?path=visit-know",
+        "https://www.pgh-sea.com/userfiles/07_11_22_NSRFP_Rules_Regulations.pdf"
+      ],
+      "related_links": [
+        "/news/highmark-first-night-pittsburgh-new-years-eve-2027",
+        "/news/prt-readyfare-connectcard-pittsburgh-december-31-switch-2026",
+        "/news/andy-warhol-bridge-centennial-pittsburgh-2026",
+        "/news/rachel-carson-bridge-pittsburgh-100th-anniversary"
+      ],
+      "source_check": {
+        "date": "2026-12-28",
+        "summary": "Rechecked the North Shore river walk, monuments, memorials, access points, free terminal connection and dated holiday transit example against route and operator publications. Compared both football dates with road status and holiday plans."
+      },
+      "original_publication_date": "2026-05-05",
+      "follow_up_completed_on": "2026-12-28",
+      "previous_version": "Existing editorial page. Persistent URL and actual reporting update date.",
+      "search_console": {
+        "status": "Pending direct inspection",
+        "next_check": "2026-12-31"
+      }
+    },
+    {
+      "section": "news",
+      "slug": "pittsburgh-small-business-resources-guide",
+      "url": "https://www.thepittsburghwire.com/news/pittsburgh-small-business-resources-guide",
+      "status": "updated_verified",
+      "production_commit": "bd631cda13392f5b51e13755280c5ef378f61095",
+      "content_review": "Reviewed local services and updated nine sections on free advising, creative work, shop trials, learning and assistance. Checked city boundaries on ACRE, Catalyst X closing date, child-care application window, Hill District, market data and January sessions using program links.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/pittsburgh-small-business-resources-guide",
+        "verified_at": "2026-12-29T01:29:18.639542+00:00",
+        "http": 200,
+        "words": 2986,
+        "body_sha256": "1d739f99c6a62fc0c3beb90306001c6f1de85b51c0935c47f6084f3dd80bc7b3",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-28"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_after_three_lead_paragraphs": 2869,
+        "rendered_html_paragraph_count_with_jumps": 3011,
+        "visible_paragraph_words_chrome": 2986,
+        "count_note": "Counted visible main paragraphs. Excluded headings, related links and surrounding layout.",
+        "horizontal_overflow_px": 0,
+        "broken_fragment_targets": 0,
+        "main_sitemap_occurrences": 1,
+        "news_sitemap_occurrences": 0,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission.",
+        "brave_at": "2026-12-29T01:29:33.839Z",
+        "date_modified": "2026-12-28"
+      },
+      "follow_up_check_from": "2026-12-30",
+      "follow_up": "Confirm Dec 30–31 outside-city ACRE restriction and deadline. Retire first deadline Jan 1. Check Jan 4 and 12–15 for childcare, advising, open house and Catalyst X deadline. Update Jan 21, 26–28 workshops, Feb 1 and 5, then weekly through intake.",
+      "follow_up_sources": [
+        "https://www.acrepartners.org/acre-swpa-cohort/",
+        "https://www.bridgewaycapital.org/catalyst-x-fellowship/",
+        "https://www.cwe.chatham.edu/events/cwe-open-house-spring-2027",
+        "https://www.sbdc.duq.edu/Event-Introduction-to-US-Dept-Labor-Wage-Hour-Division",
+        "https://www.cwe.chatham.edu/events/tax2027",
+        "https://www.sbdc.duq.edu/Event-Get-Your-Website-Reviewed-January-2027",
+        "https://www.cwe.chatham.edu/events/cwe-boc-spring2027-application-g8mjd",
+        "https://www.cwe.chatham.edu/events/event-one-4yyt6-6x92c-9wkyj-arhkt",
+        "https://www.entrepreneur.pitt.edu/centers/small-business-development-center-sbdc/faqs/",
+        "https://www.sbdc.duq.edu/FAQs",
+        "https://www.sbdc.duq.edu/Event-First-Step-Business-Essentials-Pittsburgh-January-2027",
+        "https://www.sba.gov/local-assistance/resource-partners/score-business-mentoring",
+        "https://elibrary.einetwork.net/https-help-ebsco-com-interfaces-business-searching/",
+        "https://www.hilldistrict.org/programs/hillworks/",
+        "https://downtownpittsburgh.com/project-pop-up/",
+        "https://www.alleghenycounty.us/Projects-and-Initiatives/Economic-Development/Businesses/Main-Streets-Allegheny",
+        "https://www.paramountpursuits.com/ofb",
+        "https://business.pa.gov/register/registering-with-pennsylvania/basic-business-registration-overview/",
+        "https://www.ura.org/pages/access-to-capital",
+        "https://www.ascenderpgh.com/office-hours/",
+        "https://www.innovationworks.org/founders/",
+        "https://www.innovationworks.org/about/news/alphalab-opens-application-window-for-2027-cohort/"
+      ],
+      "related_links": [
+        "/news/main-streets-allegheny-technical-assistance-16-communities-2026",
+        "/news/pittsburgh-ez-permits-small-business-owners-2026",
+        "/news/best-coworking-spaces-pittsburgh-2026/"
+      ],
+      "source_check": {
+        "date": "2026-12-28",
+        "summary": "Reviewed local services and updated nine sections on free advising, creative work, shop trials, learning and assistance. Checked city boundaries on ACRE, Catalyst X closing date, child-care application window, Hill District, market data and January sessions using program links."
+      },
+      "original_publication_date": "2026-09-24",
+      "follow_up_completed_on": "2026-12-28",
+      "previous_version": "Existing editorial page. Persistent URL and actual reporting update date.",
+      "search_console": {
+        "status": "Pending direct inspection",
+        "next_check": "2026-12-31"
+      }
+    }
+  ],
+  "search_submission_receipts": {
+    "date": "2026-12-28",
+    "indexnow": {
+      "http_status": 200,
+      "canonical_urls": [
+        "https://www.thepittsburghwire.com/news/free-homework-help-pittsburgh-wilkinsburg-library-tutoring-january-2027",
+        "https://www.thepittsburghwire.com/news/pittsburgh-childrens-museum-fred-rogers-exhibit-2026",
+        "https://www.thepittsburghwire.com/news/best-things-to-do-north-shore-pittsburgh/",
+        "https://www.thepittsburghwire.com/news/pittsburgh-small-business-resources-guide"
+      ],
+      "receipts": [
+        {
+          "urls": [
+            "https://www.thepittsburghwire.com/news/free-homework-help-pittsburgh-wilkinsburg-library-tutoring-january-2027",
+            "https://www.thepittsburghwire.com/news/pittsburgh-childrens-museum-fred-rogers-exhibit-2026",
+            "https://www.thepittsburghwire.com/news/best-things-to-do-north-shore-pittsburgh/",
+            "https://www.thepittsburghwire.com/news/pittsburgh-small-business-resources-guide"
+          ],
+          "submitted": "2026-12-29T01:29:19.280027+00:00",
+          "key_checked": true,
+          "http": 200,
+          "response": ""
+        }
+      ]
+    },
+    "brave": {
+      "directly_accepted_urls": [
+        "https://www.thepittsburghwire.com/news/free-homework-help-pittsburgh-wilkinsburg-library-tutoring-january-2027",
+        "https://www.thepittsburghwire.com/news/pittsburgh-childrens-museum-fred-rogers-exhibit-2026",
+        "https://www.thepittsburghwire.com/news/best-things-to-do-north-shore-pittsburgh/",
+        "https://www.thepittsburghwire.com/news/pittsburgh-small-business-resources-guide"
+      ],
+      "confirmation": "Success. Thank you for your submission.",
+      "confirmations": [
+        {
+          "url": "https://www.thepittsburghwire.com/news/free-homework-help-pittsburgh-wilkinsburg-library-tutoring-january-2027",
+          "confirmed_at": "2026-12-29T01:29:29.381Z",
+          "confirmation": "Success. Thank you for your submission."
+        },
+        {
+          "url": "https://www.thepittsburghwire.com/news/pittsburgh-childrens-museum-fred-rogers-exhibit-2026",
+          "confirmed_at": "2026-12-29T01:29:30.857Z",
+          "confirmation": "Success. Thank you for your submission."
+        },
+        {
+          "url": "https://www.thepittsburghwire.com/news/best-things-to-do-north-shore-pittsburgh/",
+          "confirmed_at": "2026-12-29T01:29:32.373Z",
+          "confirmation": "Success. Thank you for your submission."
+        },
+        {
+          "url": "https://www.thepittsburghwire.com/news/pittsburgh-small-business-resources-guide",
+          "confirmed_at": "2026-12-29T01:29:33.839Z",
+          "confirmation": "Success. Thank you for your submission."
+        }
+      ]
+    },
+    "follow_up_batches": [
+      {
+        "date": "2026-12-28",
+        "urls": [
+          "https://www.thepittsburghwire.com/",
+          "https://www.thepittsburghwire.com/news/",
+          "https://www.thepittsburghwire.com/news/arts-culture/",
+          "https://www.thepittsburghwire.com/news/neighborhoods/",
+          "https://www.thepittsburghwire.com/news/business/",
+          "https://www.thepittsburghwire.com/news/people/"
+        ],
+        "indexnow_http_status": 200,
+        "brave_direct_confirmed": true,
+        "receipts": [
+          {
+            "url": "https://www.thepittsburghwire.com/",
+            "confirmed_at": "2026-12-29T01:29:35.324Z",
+            "confirmation": "Success. Thank you for your submission."
+          },
+          {
+            "url": "https://www.thepittsburghwire.com/news/",
+            "confirmed_at": "2026-12-29T01:29:36.807Z",
+            "confirmation": "Success. Thank you for your submission."
+          },
+          {
+            "url": "https://www.thepittsburghwire.com/news/arts-culture/",
+            "confirmed_at": "2026-12-29T01:29:38.291Z",
+            "confirmation": "Success. Thank you for your submission."
+          },
+          {
+            "url": "https://www.thepittsburghwire.com/news/neighborhoods/",
+            "confirmed_at": "2026-12-29T01:29:39.777Z",
+            "confirmation": "Success. Thank you for your submission."
+          },
+          {
+            "url": "https://www.thepittsburghwire.com/news/business/",
+            "confirmed_at": "2026-12-29T01:29:41.254Z",
+            "confirmation": "Success. Thank you for your submission."
+          },
+          {
+            "url": "https://www.thepittsburghwire.com/news/people/",
+            "confirmed_at": "2026-12-29T01:29:44.362Z",
+            "confirmation": "Success. Thank you for your submission."
+          }
+        ]
+      }
+    ]
+  },
+  "direct_brave_remaining": 0,
+  "updated_navigation": {
+    "verification": [
+      {
+        "url": "https://www.thepittsburghwire.com/",
+        "status": 200,
+        "canonical": "https://www.thepittsburghwire.com/",
+        "verified": "2026-12-29T01:29:18.426158+00:00",
+        "linked": [
+          "https://www.thepittsburghwire.com/news/business/",
+          "https://www.thepittsburghwire.com/news/real-estate/",
+          "https://www.thepittsburghwire.com/news/development/",
+          "https://www.thepittsburghwire.com/news/people/",
+          "https://www.thepittsburghwire.com/news/union-project-pittsburgh-pottery-sale-application-january-2027",
+          "https://www.thepittsburghwire.com/news/rivers-of-steel-museum-archives-fellowship-pittsburgh-december-2026",
+          "https://www.thepittsburghwire.com/news/prt-readyfare-connectcard-pittsburgh-december-31-switch-2026",
+          "https://www.thepittsburghwire.com/news/pittsburgh-zoo-teen-docent-volunteer-application-january-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-zoo-kamin-gift-orangutans-2026",
+          "https://www.thepittsburghwire.com/news/pittsburgh-school-break-january-18-20-camps-frick-scholarship-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-first-time-homebuyer-down-payment-assistance",
+          "https://www.thepittsburghwire.com/news/station-square-pittsburgh-redevelopment-tif-plan-december-2026",
+          "https://www.thepittsburghwire.com/news/mellon-square-smithfield-street-restaurant-grant-pittsburgh",
+          "https://www.thepittsburghwire.com/news/westmoreland-museum-mlk-day-open-house-january-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-polar-plunge-2027-special-olympics-spring-sports",
+          "https://www.thepittsburghwire.com/news/pittsburgh-library-yarn-swaps-knitting-crochet-january-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-home-child-care-course-trying-together-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-governors-school-sciences-carnegie-mellon-january-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-glass-center-scholarships-january-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-foundation-trade-school-scholarship-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-foundation-fall-grants-food-access-arts-december-2026",
+          "https://www.thepittsburghwire.com/news/pittsburgh-ellies-pet-pantry-stuff-a-doghouse-january-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-csa-pickup-days-who-cooks-for-you-farm-january-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-concert-society-young-artist-auditions-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-clo-academy-summer-camps-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-chess-club-january-open-house-beginner-classes-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-center-for-creative-reuse-january-donations-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-botanic-garden-january-family-programs-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-allegheny-county-dog-license-2027-prices-renewal-january",
+          "https://www.thepittsburghwire.com/news/phipps-winter-lights-orchids-pittsburgh-january-2027",
+          "https://www.thepittsburghwire.com/news/phipps-native-plant-conference-pittsburgh-2027",
+          "https://www.thepittsburghwire.com/news/old-allegheny-county-jail-museum-pittsburgh-visits-january-2027",
+          "https://www.thepittsburghwire.com/news/north-park-south-park-ice-skating-holiday-hours-prices-2026-2027",
+          "https://www.thepittsburghwire.com/news/north-hills-community-outreach-pantry-dates-allison-park-millvale-january-2027",
+          "https://www.thepittsburghwire.com/news/noon-years-eve-pittsburgh-kids-free-parties-december-31-2026",
+          "https://www.thepittsburghwire.com/news/national-aviary-internship-open-house-pittsburgh-january-2027",
+          "https://www.thepittsburghwire.com/news/millvale-free-guitar-classes-etna-ukulele-january-2027",
+          "https://www.thepittsburghwire.com/news/literacy-pittsburgh-tutor-training-beechview-shaler-oakland-2027",
+          "https://www.thepittsburghwire.com/news/let-freedom-sing-pittsburgh-mlk-day-kelly-strayhorn-january-2027",
+          "https://www.thepittsburghwire.com/news/grow-pittsburgh-garden-primer-phipps-homegrown-winter-2027",
+          "https://www.thepittsburghwire.com/news/free-homework-help-pittsburgh-wilkinsburg-library-tutoring-january-2027",
+          "https://www.thepittsburghwire.com/news/community-kitchen-pittsburgh-hazelwood-cooking-essentials-winter-2027",
+          "https://www.thepittsburghwire.com/news/carnegie-museum-free-science-seminars-pittsburgh-2027",
+          "https://www.thepittsburghwire.com/news/assemble-six-inch-art-show-garfield-pittsburgh-2027",
+          "https://www.thepittsburghwire.com/news/andy-warhol-museum-teen-dj-academy-pittsburgh-2027",
+          "https://www.thepittsburghwire.com/news/transit/",
+          "https://www.thepittsburghwire.com/news/neighborhoods/",
+          "https://www.thepittsburghwire.com/news/arts-culture/",
+          "https://www.thepittsburghwire.com/news/parks/",
+          "https://www.thepittsburghwire.com/news/resident-resources/"
+        ],
+        "links_match": true
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/news/",
+        "status": 200,
+        "canonical": "https://www.thepittsburghwire.com/news/",
+        "verified": "2026-12-29T01:29:18.478028+00:00",
+        "linked": [
+          "https://www.thepittsburghwire.com/news/free-homework-help-pittsburgh-wilkinsburg-library-tutoring-january-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-childrens-museum-fred-rogers-exhibit-2026",
+          "https://www.thepittsburghwire.com/news/best-things-to-do-north-shore-pittsburgh/",
+          "https://www.thepittsburghwire.com/news/pittsburgh-small-business-resources-guide"
+        ],
+        "links_match": true
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/news/arts-culture/",
+        "status": 200,
+        "canonical": "https://www.thepittsburghwire.com/news/arts-culture/",
+        "verified": "2026-12-29T01:29:18.416565+00:00",
+        "linked": [
+          "https://www.thepittsburghwire.com/news/free-homework-help-pittsburgh-wilkinsburg-library-tutoring-january-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-childrens-museum-fred-rogers-exhibit-2026"
+        ],
+        "links_match": true
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/news/neighborhoods/",
+        "status": 200,
+        "canonical": "https://www.thepittsburghwire.com/news/neighborhoods/",
+        "verified": "2026-12-29T01:29:18.411724+00:00",
+        "linked": [
+          "https://www.thepittsburghwire.com/news/pittsburgh-childrens-museum-fred-rogers-exhibit-2026",
+          "https://www.thepittsburghwire.com/news/best-things-to-do-north-shore-pittsburgh/"
+        ],
+        "links_match": true
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/news/business/",
+        "status": 200,
+        "canonical": "https://www.thepittsburghwire.com/news/business/",
+        "verified": "2026-12-29T01:29:18.458872+00:00",
+        "linked": [
+          "https://www.thepittsburghwire.com/news/pittsburgh-small-business-resources-guide"
+        ],
+        "links_match": true
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/news/people/",
+        "status": 200,
+        "canonical": "https://www.thepittsburghwire.com/news/people/",
+        "verified": "2026-12-29T01:29:18.567231+00:00",
+        "linked": [
+          "https://www.thepittsburghwire.com/news/free-homework-help-pittsburgh-wilkinsburg-library-tutoring-january-2027"
+        ],
+        "links_match": true
+      }
+    ],
+    "indexnow_http": 200,
+    "brave_direct_confirmed": true,
+    "submitted": "2026-12-29T01:29:19.257323+00:00",
+    "receipt": {
+      "urls": [
+        "https://www.thepittsburghwire.com/",
+        "https://www.thepittsburghwire.com/news/",
+        "https://www.thepittsburghwire.com/news/arts-culture/",
+        "https://www.thepittsburghwire.com/news/neighborhoods/",
+        "https://www.thepittsburghwire.com/news/business/",
+        "https://www.thepittsburghwire.com/news/people/"
+      ],
+      "submitted": "2026-12-29T01:29:19.257323+00:00",
+      "key_checked": true,
+      "http": 200,
+      "response": ""
+    },
+    "scope": "Directory cards and links verified live."
+  },
+  "preflight": {
+    "repeatable_search_benchmarks": {
+      "measurement": "Chrome Google Web. Record exact story and first Wire host separately. Compare the three highest linked web results by publisher, location and date. Benchmark only when linked results are readable.",
+      "entries": [
+        {
+          "slug": "free-homework-help-pittsburgh-wilkinsburg-library-tutoring-january-2027",
+          "section": "news",
+          "query": "free homework help Pittsburgh Wilkinsburg Library tutoring January 2027",
+          "canonical_url": "https://www.thepittsburghwire.com/news/free-homework-help-pittsburgh-wilkinsburg-library-tutoring-january-2027",
+          "next_check": "2027-01-04",
+          "capture": "Collect the first public Google Web heading list in Chrome. Retain the Pittsburgh location and local program or event date. No result position claimed at publication."
+        },
+        {
+          "slug": "pittsburgh-childrens-museum-fred-rogers-exhibit-2026",
+          "section": "news",
+          "query": "Pittsburgh Children’s Museum Fred Rogers exhibit last day January tickets",
+          "canonical_url": "https://www.thepittsburghwire.com/news/pittsburgh-childrens-museum-fred-rogers-exhibit-2026",
+          "next_check": "2027-01-04",
+          "capture": "Collect the first public Google Web heading list in Chrome. Retain the Pittsburgh location and local program or event date. No result position claimed at publication."
+        },
+        {
+          "slug": "best-things-to-do-north-shore-pittsburgh",
+          "section": "news",
+          "query": "free things to do North Shore Pittsburgh winter walk T PNC Park",
+          "canonical_url": "https://www.thepittsburghwire.com/news/best-things-to-do-north-shore-pittsburgh/",
+          "next_check": "2027-01-04",
+          "capture": "Collect the first public Google Web heading list in Chrome. Retain the Pittsburgh location and local program or event date. No result position claimed at publication."
+        },
+        {
+          "slug": "pittsburgh-small-business-resources-guide",
+          "section": "news",
+          "query": "Pittsburgh small business resources January 2027 free classes grants",
+          "canonical_url": "https://www.thepittsburghwire.com/news/pittsburgh-small-business-resources-guide",
+          "next_check": "2027-01-04",
+          "capture": "Collect the first public Google Web heading list in Chrome. Retain the Pittsburgh location and local program or event date. No result position claimed at publication."
+        }
+      ]
+    }
+  },
+  "newsroom_evidence": {
+    "clock": "Dec 28 evening in Pittsburgh.",
+    "sources": "Opened school calendar, library operators, January signup menu and Tutor.com public sign-in. Compared school and nonprofit program descriptions. Checked museum hours, floor map, official transit holiday timetables and entrepreneurship forms. No accounts created, sessions reserved, card numbers entered, tickets purchased or applications submitted.",
+    "dating": "One new Pittsburgh report and three revisions with original May, September and October dates. Kept the original North Shore directory-style address, including its trailing slash."
+  }
+}
