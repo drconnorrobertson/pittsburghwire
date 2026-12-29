@@ -100,6 +100,11 @@ for route in ["/", "/news/"] + [f"/news/{slug}/" for slug in (*CATEGORIES.values
     if latest:
         modified_dates[SITE + route] = latest
 
+# These archive pages received new descriptions and links after the original publication days.
+for route in ("/news/business/", "/news/real-estate/", "/news/neighborhoods/"):
+    url = SITE + route
+    modified_dates[url] = max(modified_dates.get(url, ""), "2026-12-29")
+
 # Neighborhood guide edits carry their own reviewed date in page metadata.
 for page in (ROOT / "neighborhoods").glob("*/index.html"):
     html = page.read_text(encoding="utf-8")
