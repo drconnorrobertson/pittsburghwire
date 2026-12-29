@@ -1,0 +1,976 @@
+{
+  "date": "2026-12-29",
+  "status": "published_verified",
+  "production_commit": "a5d8daacf7bd6cfcad7577275091722d901695f9",
+  "quality_check": "Production body, sitemap, canonical and mobile Chrome paragraph checks. Each article exceeded 2000 words after excluding the first four paragraphs.",
+  "entries": [
+    {
+      "section": "news",
+      "slug": "pizza-with-a-purpose-cranberry-ticket-price-food-boxes-2027",
+      "url": "https://www.thepittsburghwire.com/news/pizza-with-a-purpose-cranberry-ticket-price-food-boxes-2027",
+      "status": "published_verified",
+      "production_commit": "a5d8daacf7bd6cfcad7577275091722d901695f9",
+      "content_review": "Checked the time, address, titleholder, public registration and optional gift choices in Chrome at 9:36 a.m. Eastern. Compared the gross box limit with the goal and volunteer packing, plus the volunteer portal and local reporting. No purchase or reservation.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/pizza-with-a-purpose-cranberry-ticket-price-food-boxes-2027",
+        "verified_at": "2026-12-29T14:52:56.656718+00:00",
+        "http": 200,
+        "words": 2429,
+        "body_sha256": "049b7915e2bf2982a3cfa53b2bf7755694842764d9af47b7e3c36efb5287de49",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-29"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_after_four_lead_paragraphs": 2236,
+        "rendered_html_paragraph_count_with_jumps": 2429,
+        "visible_paragraph_words_chrome": 2429,
+        "count_note": "Counted visible main paragraphs. Excluded headings, related links and surrounding layout.",
+        "horizontal_overflow_px": 0,
+        "broken_fragment_targets": 0,
+        "main_sitemap_occurrences": 1,
+        "news_sitemap_occurrences": 1,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission.",
+        "brave_at": "2026-12-29T14:53:10.018Z",
+        "date_modified": "2026-12-29"
+      },
+      "follow_up_check_from": "2027-01-05",
+      "follow_up": "Check organizer roster, fee and quantity selector, beneficiary and volunteer routes. Refresh weekly through the 6–8 p.m. Feb. 24 event, then retire sales instructions and report the organizer’s verified total.",
+      "follow_up_sources": [
+        "https://www.ticketsignup.io/ticketevent/pizzawithapurpose2027",
+        "https://www.228times.com/how-an-empty-pizza-box-at-christmas-can-help-feed-a-family-at-easter/",
+        "https://www.ticketsignup.io/TicketEvent/PizzawithaPurpose2027/Register",
+        "https://www.ticketsignup.io/TicketEvent/PizzawithaPurpose2027/Donate",
+        "https://inspiredheartsandhands.com/our-mission/",
+        "https://inspiredheartsandhands.com/shortcode-ih2-programs/",
+        "https://inspiredheartsandhands.com/2026holiday/",
+        "https://inspiredheartsandhands.com/volunteer/",
+        "https://app.betterimpact.com/PublicOrganization/fbf04c6a-a367-468b-9467-f65afe2a5315/Activity/17d2c4a1-2f88-4618-89ba-1a8b885a5383/1",
+        "https://www.visitbutlercounty.com/directory/upmc-lemieux-sports-complex/",
+        "https://www.upmclemieuxsportscomplex.com/directions",
+        "https://pittsburghfoodbank.org/find-food/get-help/",
+        "https://pittsburghfoodbank.org/find-food/faqs/"
+      ],
+      "related_links": [
+        "/news/pittsburgh-mlk-day-of-service-volunteer-january-2027"
+      ],
+      "source_check": {
+        "date": "2026-12-29",
+        "summary": "Checked the time, address, titleholder, public registration and optional gift choices in Chrome at 9:36 a.m. Eastern. Compared the gross box limit with the goal and volunteer packing, plus the volunteer portal and local reporting. No purchase or reservation."
+      },
+      "previous_version": null,
+      "follow_up_due_review": {
+        "performed": "2026-12-29",
+        "observation": "Checked the time, address, titleholder, public registration and optional gift choices in Chrome at 9:36 a.m. Eastern. Compared the gross box limit with the goal and volunteer packing, plus the volunteer portal and local reporting. No purchase or reservation.",
+        "next_check": "2027-01-05"
+      },
+      "follow_up_completed_on": "2026-12-29",
+      "search_console": {
+        "status": "Awaiting direct inspection",
+        "next_check": "2027-01-02",
+        "coverage_note": "December 29 publication after both windows. Empty baseline excluded."
+      }
+    },
+    {
+      "section": "news",
+      "slug": "pittsburgh-ai-consulting-firms-options-small-business",
+      "url": "https://www.thepittsburghwire.com/news/pittsburgh-ai-consulting-firms-options-small-business",
+      "status": "updated_verified",
+      "production_commit": "a5d8daacf7bd6cfcad7577275091722d901695f9",
+      "content_review": "Compared scope and written prices on three firm websites with city bid rules, FTC and county guidance. Preserved disclosure and compared a hypothetical proposal and sources for practical assistance.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/pittsburgh-ai-consulting-firms-options-small-business",
+        "verified_at": "2026-12-29T14:52:56.664354+00:00",
+        "http": 200,
+        "words": 2429,
+        "body_sha256": "20bfc8fa856108de4e30a2184d774ea3c6d37fa52c5d6b12e7380a34bc25b447",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-29"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_after_four_lead_paragraphs": 2287,
+        "rendered_html_paragraph_count_with_jumps": 2429,
+        "visible_paragraph_words_chrome": 2475,
+        "count_note": "Counted visible main paragraphs. Excluded headings, related links and surrounding layout.",
+        "horizontal_overflow_px": 0,
+        "broken_fragment_targets": 0,
+        "main_sitemap_occurrences": 1,
+        "news_sitemap_occurrences": 0,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission.",
+        "brave_at": "2026-12-29T14:53:11.531Z",
+        "date_modified": "2026-12-29"
+      },
+      "follow_up_check_from": "2027-01-12",
+      "follow_up": "Check the three vendor service terms, costs, city procurement route, Pitt list of offices and author disclosure.",
+      "follow_up_sources": [
+        "https://www.pittsburghpa.gov/Business-Development/Procurement/Beacon",
+        "https://www.ceeva.com/ai-integration-services",
+        "https://learn.microsoft.com/en-us/microsoft-365/copilot/architecture-data-protection-auditing",
+        "https://www.elixirconsultinggroup.com/services/ai-consulting/",
+        "https://www.elixirconsultinggroup.com/process/",
+        "https://www.elixirconsultinggroup.com/pricing/",
+        "https://pghnetworks.com/solutions/ai-consulting-service/",
+        "https://pghnetworks.com/services/ai-advisory",
+        "https://pghnetworks.com/services/ai-workflows/",
+        "https://www.alleghenycounty.us/files/assets/county/v/2/projects-and-initiatives/bids-and-solicitations/documents/suppliers-guide.pdf",
+        "https://www.ftc.gov/business-guidance/resources/start-security-guide-business",
+        "https://www.entrepreneur.pitt.edu/centers/small-business-development-center-sbdc/faqs/",
+        "https://www.entrepreneur.pitt.edu/centers/small-business-development-center-sbdc/locations/"
+      ],
+      "related_links": [
+        "/author",
+        "/news/pittsburgh-small-business-resources-guide"
+      ],
+      "source_check": {
+        "date": "2026-12-29",
+        "summary": "Compared scope and written prices on three firm websites with city bid rules, FTC and county guidance. Preserved disclosure and compared a hypothetical proposal and sources for practical assistance."
+      },
+      "original_publication_date": "2026-10-11",
+      "previous_version": "Existing local article or service guide updated at its original address.",
+      "follow_up_due_review": {
+        "performed": "2026-12-29",
+        "observation": "Compared scope and written prices on three firm websites with city bid rules, FTC and county guidance. Preserved disclosure and compared a hypothetical proposal and sources for practical assistance.",
+        "next_check": "2027-01-12"
+      },
+      "follow_up_completed_on": "2026-12-29",
+      "search_console": {
+        "status": "Awaiting direct inspection",
+        "next_check": "2027-01-02",
+        "performance_baseline": {
+          "source": "Google Search Console Web in Chrome. Exact URL in one exact group of four pages.",
+          "start": "2026-11-30",
+          "end": "2026-12-27",
+          "clicks": 1,
+          "impressions": 516,
+          "ctr_percent": 0.2,
+          "average_position": 9.5,
+          "next_check": "2027-01-29"
+        }
+      }
+    },
+    {
+      "section": "news",
+      "slug": "cranberry-ebisu-life-saba-origin-announced-plans",
+      "url": "https://www.thepittsburghwire.com/news/cranberry-ebisu-life-saba-origin-announced-plans",
+      "status": "updated_verified",
+      "production_commit": "a5d8daacf7bd6cfcad7577275091722d901695f9",
+      "content_review": "Matched opening records and store details at both addresses with current directories. Compared 20 township listings, two shop formats and three local coffee options.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/cranberry-ebisu-life-saba-origin-announced-plans",
+        "verified_at": "2026-12-29T14:52:56.670711+00:00",
+        "http": 200,
+        "words": 2430,
+        "body_sha256": "a4441073a5c08bea0596f3048a24dd9e39692f5ae6df4aa365ecc932e31fa574",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-29"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_after_four_lead_paragraphs": 2287,
+        "rendered_html_paragraph_count_with_jumps": 2430,
+        "visible_paragraph_words_chrome": 2471,
+        "count_note": "Counted visible main paragraphs. Excluded headings, related links and surrounding layout.",
+        "horizontal_overflow_px": 0,
+        "broken_fragment_targets": 0,
+        "main_sitemap_occurrences": 1,
+        "news_sitemap_occurrences": 0,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission.",
+        "brave_at": "2026-12-29T14:53:13.046Z",
+        "date_modified": "2026-12-29"
+      },
+      "follow_up_check_from": "2026-12-31",
+      "follow_up": "Revisit posted holiday hours and the two township lists. Confirm the operator’s Saba date separately. Repeat weekly starting January 2.",
+      "follow_up_sources": [
+        "https://www.cranberrytownship.org/1504/Just-Opened",
+        "https://www.cranberrytownship.org/1580/Opening-Soon",
+        "https://ebisu.us/stores",
+        "https://www.colliers.com/en/news/pittsburgh/cranberry-shoppes-lease",
+        "https://www.pittsburghmagazine.com/ebisu-life-japanese-store-cranberry-2026/",
+        "https://happeningnext.com/event/ebisu-life-store-grand-opening-eid3a0e8qv9mm",
+        "https://www.pennsylvasia.com/2026/11/ebisu-life-store-grand-opening-in.html",
+        "https://ebisu.us/contact",
+        "https://www.instagram.com/ebisupgh/",
+        "https://www.ebisulifestorepgh.com/",
+        "https://www.sabaorigincoffee.com/locations",
+        "https://www.sabaorigincoffee.com/order",
+        "https://www.sabaorigincoffee.com/contact",
+        "https://www.sabaorigincoffee.com/our-story",
+        "https://www.sabaorigincoffee.com/menu",
+        "https://www.cafeconmigo.com/contact-us",
+        "https://www.cafeconmigo.com/",
+        "https://1659cranberry.com/"
+      ],
+      "related_links": [
+        "/news/1659-cranberry-cafe-boutique-florist-visit-guide"
+      ],
+      "source_check": {
+        "date": "2026-12-29",
+        "summary": "Matched opening records and store details at both addresses with current directories. Compared 20 township listings, two shop formats and three local coffee options."
+      },
+      "original_publication_date": "2026-10-13",
+      "previous_version": "Existing local article or service guide updated at its original address.",
+      "follow_up_due_review": {
+        "performed": "2026-12-29",
+        "observation": "Matched opening records and store details at both addresses with current directories. Compared 20 township listings, two shop formats and three local coffee options.",
+        "next_check": "2026-12-31"
+      },
+      "follow_up_completed_on": "2026-12-29",
+      "search_console": {
+        "status": "Awaiting direct inspection",
+        "next_check": "2027-01-02",
+        "performance_baseline": {
+          "source": "Google Search Console Web in Chrome. Exact URL in one exact group of four pages.",
+          "start": "2026-11-30",
+          "end": "2026-12-27",
+          "clicks": 10,
+          "impressions": 457,
+          "ctr_percent": 2.2,
+          "average_position": 7.1,
+          "next_check": "2027-01-29"
+        }
+      }
+    },
+    {
+      "section": "news",
+      "slug": "sooth-labs-lawrenceville-headquarters-ai-forecasting",
+      "url": "https://www.thepittsburghwire.com/news/sooth-labs-lawrenceville-headquarters-ai-forecasting",
+      "status": "updated_verified",
+      "production_commit": "a5d8daacf7bd6cfcad7577275091722d901695f9",
+      "content_review": "Compared corporate history against CMU and Lawrenceville records. Tested an investor question against CPI data with explicit time frames. Preserved publication date and avoided extrapolating performance.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/sooth-labs-lawrenceville-headquarters-ai-forecasting",
+        "verified_at": "2026-12-29T14:52:56.676613+00:00",
+        "http": 200,
+        "words": 2653,
+        "body_sha256": "e7dad026b6c380be564b30723099347094c1d220ba9ee7aece771daf0d977a35",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-29"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_after_four_lead_paragraphs": 2479,
+        "rendered_html_paragraph_count_with_jumps": 2653,
+        "visible_paragraph_words_chrome": 2694,
+        "count_note": "Counted visible main paragraphs. Excluded headings, related links and surrounding layout.",
+        "horizontal_overflow_px": 0,
+        "broken_fragment_targets": 0,
+        "main_sitemap_occurrences": 1,
+        "news_sitemap_occurrences": 0,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission.",
+        "brave_at": "2026-12-29T14:53:14.533Z",
+        "date_modified": "2026-12-29"
+      },
+      "follow_up_check_from": "2027-01-13",
+      "follow_up": "Check the 8:30 a.m. Eastern December CPI release and any operator or investor follow-up. Revisit peak examples with final winter data.",
+      "follow_up_sources": [
+        "https://www.bizjournals.com/pittsburgh/news/2026/10/09/lawrenceville-ai-sooth-labs-govini-office-desmone.html",
+        "https://www.cmu.edu/swartz-center-for-entrepreneurship/community-and-news/news/index.html",
+        "https://desmone.com/work/2-doughboy-square-2/",
+        "https://desmone.com/iconic-doughboy-square-building-earns-international-distinction/",
+        "https://www.felicis.com/blog/our-seed-investment-in-sooth",
+        "https://ardent.vc/blog-posts/why-we-invested-sooth-labs",
+        "https://www.cmu.edu/swartz-center-for-entrepreneurship/resources-funding-and-talent/venturebridge/venturebridge-2026-cohort-and-fellows-launch.html",
+        "https://www.ri.cmu.edu/panoptic-studio-combines-hundreds-of-videos-to-reconstruct-3d-motion/",
+        "https://www.cs.cmu.edu/~rsalakhu/",
+        "https://soothlabs.com/",
+        "https://www.bls.gov/news.release/archives/cpi_06102026.htm",
+        "https://www.bls.gov/news.release/archives/cpi_11102026.htm",
+        "https://www.bls.gov/news.release/archives/cpi_12102026.htm",
+        "https://www.bls.gov/regions/mid-atlantic/news-release/consumerpriceindex_pittsburgh.htm",
+        "https://www.pjm.com/-/media/DotCom/about-pjm/newsroom/2026-releases/20261105-pjm-winter-outlook.pdf",
+        "https://insidelines.pjm.com/pjm-winter-outlook-power-supplies-available-to-serve-expected-cold-weather-conditions/",
+        "https://www.duquesnelight.com/service-reliability/customer-choice/selecting-dlc",
+        "https://www.weather.gov/media/owp/oh/rfcdev/docs/Glossary_Forecast_Verification_Metrics.pdf"
+      ],
+      "related_links": [
+        "/news/innovate-in-pa-125-million-pittsburgh-lawrenceville-robotics"
+      ],
+      "source_check": {
+        "date": "2026-12-29",
+        "summary": "Compared corporate history against CMU and Lawrenceville records. Tested an investor question against CPI data with explicit time frames. Preserved publication date and avoided extrapolating performance."
+      },
+      "original_publication_date": "2026-10-11",
+      "previous_version": "Existing local article or service guide updated at its original address.",
+      "follow_up_due_review": {
+        "performed": "2026-12-29",
+        "observation": "Compared corporate history against CMU and Lawrenceville records. Tested an investor question against CPI data with explicit time frames. Preserved publication date and avoided extrapolating performance.",
+        "next_check": "2027-01-13"
+      },
+      "follow_up_completed_on": "2026-12-29",
+      "search_console": {
+        "status": "Awaiting direct inspection",
+        "next_check": "2027-01-02",
+        "performance_baseline": {
+          "source": "Google Search Console Web in Chrome. Exact URL in one exact group of four pages.",
+          "start": "2026-11-30",
+          "end": "2026-12-27",
+          "clicks": 2,
+          "impressions": 440,
+          "ctr_percent": 0.5,
+          "average_position": 8.1,
+          "next_check": "2027-01-29"
+        }
+      }
+    },
+    {
+      "section": "news",
+      "slug": "bobs-discount-furniture-cranberry-store-opening-november-2026",
+      "url": "https://www.thepittsburghwire.com/news/bobs-discount-furniture-cranberry-store-opening-november-2026",
+      "status": "updated_verified",
+      "production_commit": "a5d8daacf7bd6cfcad7577275091722d901695f9",
+      "content_review": "Verified opening grants through Bob’s and both recipient profiles. Compared the three address cards, flagged conflicting holiday schedules, noted difference in pickup status, and recalculated service fee changes.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/bobs-discount-furniture-cranberry-store-opening-november-2026",
+        "verified_at": "2026-12-29T14:52:56.681979+00:00",
+        "http": 200,
+        "words": 2585,
+        "body_sha256": "cf8e3fb37362f0c24c838523cf10cc8d232b56a3e3c7413feb84095b43b0722b",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-29"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_after_four_lead_paragraphs": 2427,
+        "rendered_html_paragraph_count_with_jumps": 2585,
+        "visible_paragraph_words_chrome": 2626,
+        "count_note": "Counted visible main paragraphs. Excluded headings, related links and surrounding layout.",
+        "horizontal_overflow_px": 0,
+        "broken_fragment_targets": 0,
+        "main_sitemap_occurrences": 1,
+        "news_sitemap_occurrences": 0,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission.",
+        "brave_at": "2026-12-29T14:53:16.012Z",
+        "date_modified": "2026-12-29"
+      },
+      "follow_up_check_from": "2026-12-31",
+      "follow_up": "Recheck dated holiday hours, pickup sites and delivery charges. Confirm the volunteer page and the two recipient descriptions. Retire the holiday comparison January 2.",
+      "follow_up_sources": [
+        "https://www.mybobs.com/store/pennsylvania/cranberry-twp/",
+        "https://www.cranberryeagle.com/2026/10/08/bobs-discount-furniture-to-open-cranberry-township-store/",
+        "https://www.mybobs.com/blog/article/community/celebrating-our-2026-random-acts-of-kindness",
+        "https://sn.linkedin.com/company/bobs-discount-furniture",
+        "https://hes.svsd.net/",
+        "https://hainepto.membershiptoolkit.com/about",
+        "https://hainepto.membershiptoolkit.com/",
+        "https://inspiredheartsandhands.com/our-mission/",
+        "https://inspiredheartsandhands.com/shortcode-ih2-programs/",
+        "https://inspiredheartsandhands.com/2026holiday/",
+        "https://inspiredheartsandhands.com/volunteer/",
+        "https://app.betterimpact.com/PublicOrganization/fbf04c6a-a367-468b-9467-f65afe2a5315/Activity/17d2c4a1-2f88-4618-89ba-1a8b885a5383/1",
+        "https://www.mybobs.com/store/pennsylvania/north-hills",
+        "https://www.mybobs.com/store/pennsylvania/monroeville",
+        "https://help.mybobs.com/docs/bobtastic-pickup",
+        "https://www.mybobs.com/delivery-information",
+        "https://help.mybobs.com/docs/delivery-shipping-options",
+        "https://www.mybobs.com/blog/article/ideas-and-inspiration/how-to/how-to-measure-for-delivery"
+      ],
+      "related_links": [
+        "/news/pizza-with-a-purpose-cranberry-ticket-price-food-boxes-2027",
+        "/news/pittsburgh-furniture-repair-upholstery-three-options"
+      ],
+      "source_check": {
+        "date": "2026-12-29",
+        "summary": "Verified opening grants through Bob’s and both recipient profiles. Compared the three address cards, flagged conflicting holiday schedules, noted difference in pickup status, and recalculated service fee changes."
+      },
+      "original_publication_date": "2026-10-11",
+      "previous_version": "Existing local article or service guide updated at its original address.",
+      "follow_up_due_review": {
+        "performed": "2026-12-29",
+        "observation": "Verified opening grants through Bob’s and both recipient profiles. Compared the three address cards, flagged conflicting holiday schedules, noted difference in pickup status, and recalculated service fee changes.",
+        "next_check": "2026-12-31"
+      },
+      "follow_up_completed_on": "2026-12-29",
+      "search_console": {
+        "status": "Awaiting direct inspection",
+        "next_check": "2027-01-02",
+        "performance_baseline": {
+          "source": "Google Search Console Web in Chrome. Exact URL in one exact group of four pages.",
+          "start": "2026-11-30",
+          "end": "2026-12-27",
+          "clicks": 1,
+          "impressions": 431,
+          "ctr_percent": 0.2,
+          "average_position": 9.2,
+          "next_check": "2027-01-29"
+        }
+      }
+    }
+  ],
+  "search_submission_receipts": {
+    "date": "2026-12-29",
+    "indexnow": {
+      "http_status": 200,
+      "canonical_urls": [
+        "https://www.thepittsburghwire.com/news/pizza-with-a-purpose-cranberry-ticket-price-food-boxes-2027",
+        "https://www.thepittsburghwire.com/news/pittsburgh-ai-consulting-firms-options-small-business",
+        "https://www.thepittsburghwire.com/news/cranberry-ebisu-life-saba-origin-announced-plans",
+        "https://www.thepittsburghwire.com/news/sooth-labs-lawrenceville-headquarters-ai-forecasting",
+        "https://www.thepittsburghwire.com/news/bobs-discount-furniture-cranberry-store-opening-november-2026"
+      ],
+      "receipts": [
+        {
+          "urls": [
+            "https://www.thepittsburghwire.com/news/pizza-with-a-purpose-cranberry-ticket-price-food-boxes-2027",
+            "https://www.thepittsburghwire.com/news/pittsburgh-ai-consulting-firms-options-small-business",
+            "https://www.thepittsburghwire.com/news/cranberry-ebisu-life-saba-origin-announced-plans",
+            "https://www.thepittsburghwire.com/news/sooth-labs-lawrenceville-headquarters-ai-forecasting",
+            "https://www.thepittsburghwire.com/news/bobs-discount-furniture-cranberry-store-opening-november-2026"
+          ],
+          "submitted": "2026-12-29T14:52:57.154680+00:00",
+          "key_checked": true,
+          "http": 200,
+          "response": ""
+        }
+      ]
+    },
+    "brave": {
+      "directly_accepted_urls": [
+        "https://www.thepittsburghwire.com/news/pizza-with-a-purpose-cranberry-ticket-price-food-boxes-2027",
+        "https://www.thepittsburghwire.com/news/pittsburgh-ai-consulting-firms-options-small-business",
+        "https://www.thepittsburghwire.com/news/cranberry-ebisu-life-saba-origin-announced-plans",
+        "https://www.thepittsburghwire.com/news/sooth-labs-lawrenceville-headquarters-ai-forecasting",
+        "https://www.thepittsburghwire.com/news/bobs-discount-furniture-cranberry-store-opening-november-2026"
+      ],
+      "confirmation": "Success. Thank you for your submission.",
+      "confirmations": [
+        {
+          "url": "https://www.thepittsburghwire.com/news/pizza-with-a-purpose-cranberry-ticket-price-food-boxes-2027",
+          "confirmed_at": "2026-12-29T14:53:10.018Z",
+          "confirmation": "Success. Thank you for your submission."
+        },
+        {
+          "url": "https://www.thepittsburghwire.com/news/pittsburgh-ai-consulting-firms-options-small-business",
+          "confirmed_at": "2026-12-29T14:53:11.531Z",
+          "confirmation": "Success. Thank you for your submission."
+        },
+        {
+          "url": "https://www.thepittsburghwire.com/news/cranberry-ebisu-life-saba-origin-announced-plans",
+          "confirmed_at": "2026-12-29T14:53:13.046Z",
+          "confirmation": "Success. Thank you for your submission."
+        },
+        {
+          "url": "https://www.thepittsburghwire.com/news/sooth-labs-lawrenceville-headquarters-ai-forecasting",
+          "confirmed_at": "2026-12-29T14:53:14.533Z",
+          "confirmation": "Success. Thank you for your submission."
+        },
+        {
+          "url": "https://www.thepittsburghwire.com/news/bobs-discount-furniture-cranberry-store-opening-november-2026",
+          "confirmed_at": "2026-12-29T14:53:16.012Z",
+          "confirmation": "Success. Thank you for your submission."
+        }
+      ]
+    },
+    "follow_up_batches": [
+      {
+        "date": "2026-12-29",
+        "urls": [
+          "https://www.thepittsburghwire.com/",
+          "https://www.thepittsburghwire.com/news/",
+          "https://www.thepittsburghwire.com/news/business/",
+          "https://www.thepittsburghwire.com/news/people/"
+        ],
+        "indexnow_http_status": 200,
+        "brave_direct_confirmed": true,
+        "receipts": [
+          {
+            "url": "https://www.thepittsburghwire.com/",
+            "confirmed_at": "2026-12-29T14:53:18.081Z",
+            "confirmation": "Success. Thank you for your submission."
+          },
+          {
+            "url": "https://www.thepittsburghwire.com/news/",
+            "confirmed_at": "2026-12-29T14:53:19.567Z",
+            "confirmation": "Success. Thank you for your submission."
+          },
+          {
+            "url": "https://www.thepittsburghwire.com/news/business/",
+            "confirmed_at": "2026-12-29T14:53:21.048Z",
+            "confirmation": "Success. Thank you for your submission."
+          },
+          {
+            "url": "https://www.thepittsburghwire.com/news/people/",
+            "confirmed_at": "2026-12-29T14:53:23.052Z",
+            "confirmation": "Success. Thank you for your submission."
+          }
+        ]
+      }
+    ]
+  },
+  "direct_brave_remaining": 0,
+  "updated_navigation": {
+    "verification": [
+      {
+        "url": "https://www.thepittsburghwire.com/",
+        "status": 200,
+        "canonical": "https://www.thepittsburghwire.com/",
+        "verified": "2026-12-29T14:52:56.249156+00:00",
+        "linked": [
+          "https://www.thepittsburghwire.com/news/business/",
+          "https://www.thepittsburghwire.com/news/real-estate/",
+          "https://www.thepittsburghwire.com/news/development/",
+          "https://www.thepittsburghwire.com/news/people/",
+          "https://www.thepittsburghwire.com/news/pizza-with-a-purpose-cranberry-ticket-price-food-boxes-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-science-workshop-penn-hills-library-january-february-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-puzzle-swaps-january-2027-penn-hills-gibsonia-plum",
+          "https://www.thepittsburghwire.com/news/pittsburgh-electronics-recycling-tv-computer-drop-off-january-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-crate-coffee-cooking-class-january-16-2027-greentree",
+          "https://www.thepittsburghwire.com/news/pittsburgh-airport-t-rex-door-8-carnegie-museum-january-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-first-time-homebuyer-down-payment-assistance",
+          "https://www.thepittsburghwire.com/news/station-square-pittsburgh-redevelopment-tif-plan-december-2026",
+          "https://www.thepittsburghwire.com/news/mellon-square-smithfield-street-restaurant-grant-pittsburgh",
+          "https://www.thepittsburghwire.com/news/westmoreland-museum-mlk-day-open-house-january-2027",
+          "https://www.thepittsburghwire.com/news/mcg-youth-pittsburgh-jazz-winter-classes-january-2027",
+          "https://www.thepittsburghwire.com/news/literacy-pittsburgh-free-computer-classes-january-2027",
+          "https://www.thepittsburghwire.com/news/enrico-biscotti-bread-pizza-classes-strip-district-january-2027",
+          "https://www.thepittsburghwire.com/news/duquesne-small-business-workshops-pittsburgh-january-2027",
+          "https://www.thepittsburghwire.com/news/boyce-park-snow-tubing-skiing-hours-prices-winter-2026-2027",
+          "https://www.thepittsburghwire.com/news/union-project-pittsburgh-pottery-sale-application-january-2027",
+          "https://www.thepittsburghwire.com/news/rivers-of-steel-museum-archives-fellowship-pittsburgh-december-2026",
+          "https://www.thepittsburghwire.com/news/prt-readyfare-connectcard-pittsburgh-december-31-switch-2026",
+          "https://www.thepittsburghwire.com/news/pittsburgh-zoo-teen-docent-volunteer-application-january-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-zoo-kamin-gift-orangutans-2026",
+          "https://www.thepittsburghwire.com/news/pittsburgh-united-way-january-grants-2027-food-falk-allegheny-county",
+          "https://www.thepittsburghwire.com/news/pittsburgh-symphony-schooltime-free-heinz-hall-bus-funding-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-school-break-january-18-20-camps-frick-scholarship-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-polar-plunge-2027-special-olympics-spring-sports",
+          "https://www.thepittsburghwire.com/news/pittsburgh-per-scholas-free-tech-training-january-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-pennsylvania-outdoor-corps-park-crew-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-opera-partenope-capa-tickets-january-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-marathon-free-kickoff-training-run-walk-january-9-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-library-yarn-swaps-knitting-crochet-january-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-home-child-care-course-trying-together-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-governors-school-sciences-carnegie-mellon-january-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-glass-center-scholarships-january-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-free-job-prep-school-oakland-january-2027-pcsi-incentive",
+          "https://www.thepittsburghwire.com/news/pittsburgh-foundation-trade-school-scholarship-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-foundation-fall-grants-food-access-arts-december-2026",
+          "https://www.thepittsburghwire.com/news/pittsburgh-flag-football-schenley-park-2027-registration-deadlines",
+          "https://www.thepittsburghwire.com/news/pittsburgh-ellies-pet-pantry-stuff-a-doghouse-january-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-csa-pickup-days-who-cooks-for-you-farm-january-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-concert-society-young-artist-auditions-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-clo-academy-summer-camps-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-chess-club-january-open-house-beginner-classes-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-center-for-creative-reuse-january-donations-2027",
+          "https://www.thepittsburghwire.com/news/transit/",
+          "https://www.thepittsburghwire.com/news/neighborhoods/",
+          "https://www.thepittsburghwire.com/news/arts-culture/",
+          "https://www.thepittsburghwire.com/news/parks/",
+          "https://www.thepittsburghwire.com/news/resident-resources/"
+        ],
+        "links_match": true
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/news/",
+        "status": 200,
+        "canonical": "https://www.thepittsburghwire.com/news/",
+        "verified": "2026-12-29T14:52:56.277678+00:00",
+        "linked": [
+          "https://www.thepittsburghwire.com/news/pizza-with-a-purpose-cranberry-ticket-price-food-boxes-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-ai-consulting-firms-options-small-business",
+          "https://www.thepittsburghwire.com/news/cranberry-ebisu-life-saba-origin-announced-plans",
+          "https://www.thepittsburghwire.com/news/sooth-labs-lawrenceville-headquarters-ai-forecasting",
+          "https://www.thepittsburghwire.com/news/bobs-discount-furniture-cranberry-store-opening-november-2026"
+        ],
+        "links_match": true
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/news/business/",
+        "status": 200,
+        "canonical": "https://www.thepittsburghwire.com/news/business/",
+        "verified": "2026-12-29T14:52:56.227061+00:00",
+        "linked": [
+          "https://www.thepittsburghwire.com/news/pittsburgh-ai-consulting-firms-options-small-business",
+          "https://www.thepittsburghwire.com/news/cranberry-ebisu-life-saba-origin-announced-plans",
+          "https://www.thepittsburghwire.com/news/sooth-labs-lawrenceville-headquarters-ai-forecasting",
+          "https://www.thepittsburghwire.com/news/bobs-discount-furniture-cranberry-store-opening-november-2026"
+        ],
+        "links_match": true
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/news/people/",
+        "status": 200,
+        "canonical": "https://www.thepittsburghwire.com/news/people/",
+        "verified": "2026-12-29T14:52:56.235433+00:00",
+        "linked": [
+          "https://www.thepittsburghwire.com/news/pizza-with-a-purpose-cranberry-ticket-price-food-boxes-2027"
+        ],
+        "links_match": true
+      }
+    ],
+    "indexnow_http": 200,
+    "brave_direct_confirmed": true,
+    "submitted": "2026-12-29T14:52:56.972182+00:00",
+    "receipt": {
+      "urls": [
+        "https://www.thepittsburghwire.com/",
+        "https://www.thepittsburghwire.com/news/",
+        "https://www.thepittsburghwire.com/news/business/",
+        "https://www.thepittsburghwire.com/news/people/"
+      ],
+      "submitted": "2026-12-29T14:52:56.972182+00:00",
+      "key_checked": true,
+      "http": 200,
+      "response": ""
+    },
+    "scope": "Verified all five stories on the news index, four in Business and the new giving feature in People. Checked home page story order."
+  },
+  "performance_windows": {
+    "method": "Google Search Console Web in Chrome, verified property, exact page filters. Empty rows excluded, never inferred as zeros. Both periods precede this release.",
+    "previous": "2026-11-02 to 2026-11-29",
+    "latest": "2026-11-30 to 2026-12-27",
+    "previous_rows": {
+      "https://www.thepittsburghwire.com/news/cranberry-ebisu-life-saba-origin-announced-plans": {
+        "clicks": 17,
+        "impressions": 2539,
+        "ctr_percent": 0.7,
+        "average_position": 8.7
+      },
+      "https://www.thepittsburghwire.com/news/bobs-discount-furniture-cranberry-store-opening-november-2026": {
+        "clicks": 7,
+        "impressions": 1090,
+        "ctr_percent": 0.6,
+        "average_position": 7.9
+      },
+      "https://www.thepittsburghwire.com/news/sooth-labs-lawrenceville-headquarters-ai-forecasting": {
+        "clicks": 3,
+        "impressions": 340,
+        "ctr_percent": 0.9,
+        "average_position": 7.4
+      },
+      "https://www.thepittsburghwire.com/news/pittsburgh-ai-consulting-firms-options-small-business": {
+        "clicks": 0,
+        "impressions": 295,
+        "ctr_percent": 0.0,
+        "average_position": 11.1
+      }
+    },
+    "latest_rows": {
+      "https://www.thepittsburghwire.com/news/cranberry-ebisu-life-saba-origin-announced-plans": {
+        "clicks": 10,
+        "impressions": 457,
+        "ctr_percent": 2.2,
+        "average_position": 7.1
+      },
+      "https://www.thepittsburghwire.com/news/sooth-labs-lawrenceville-headquarters-ai-forecasting": {
+        "clicks": 2,
+        "impressions": 440,
+        "ctr_percent": 0.5,
+        "average_position": 8.1
+      },
+      "https://www.thepittsburghwire.com/news/pittsburgh-ai-consulting-firms-options-small-business": {
+        "clicks": 1,
+        "impressions": 516,
+        "ctr_percent": 0.2,
+        "average_position": 9.5
+      },
+      "https://www.thepittsburghwire.com/news/bobs-discount-furniture-cranberry-store-opening-november-2026": {
+        "clicks": 1,
+        "impressions": 431,
+        "ctr_percent": 0.2,
+        "average_position": 9.2
+      }
+    }
+  },
+  "preflight": {
+    "repeatable_search_benchmarks": {
+      "measurement": "Google Web in Chrome, ten linked results near Zelienople in Butler County. Baselines collected before deployment. Recheck Jan. 5 and 29.",
+      "entries": [
+        {
+          "slug": "bobs-discount-furniture-cranberry-store-opening-november-2026",
+          "section": "news",
+          "canonical_url": "https://www.thepittsburghwire.com/news/bobs-discount-furniture-cranberry-store-opening-november-2026",
+          "query": "Bob’s Discount Furniture Cranberry",
+          "next_check": "2027-01-05",
+          "baseline": {
+            "captured_utc": "2026-12-29T14:50:28.079Z",
+            "wire_web_result_position": 6,
+            "wire_article_position": 6,
+            "footer_location": "Zelienople, Pennsylvania - From your IP address",
+            "links": [
+              {
+                "text": "Furniture Store in Cranberry Township, PA",
+                "url": "https://www.mybobs.com/store/pennsylvania/cranberry-twp?srsltid=AY6E960_TlgtALTa7MuNwhQPp3nMGy3xGD9mO4g2AUwnpCr-n05jS6uS",
+                "host": "www.mybobs.com"
+              },
+              {
+                "text": "Bob's Discount Furniture & Mattress Store",
+                "url": "https://www.mybobs.com/?srsltid=AY6E96395uANJj3_i71NZx-WU3EoMfWP3EcjBiQfeZZU8KYpLux576Jb",
+                "host": "www.mybobs.com"
+              },
+              {
+                "text": "Bob's Discount Furniture | Grand Opening! in Cranberry ...",
+                "url": "https://www.facebook.com/events/20111-route-19-cranberry-twp-pa-16066-6207-united-states/bobs-discount-furniture-grand-opening/29267926822803014/",
+                "host": "www.facebook.com"
+              },
+              {
+                "text": "BOB'S DISCOUNT FURNITURE - Updated December 2026",
+                "url": "https://m.yelp.com/biz/bobs-discount-furniture-cranberry-township",
+                "host": "m.yelp.com"
+              },
+              {
+                "text": "Bob's Discount Furniture to open Cranberry Township store",
+                "url": "https://www.butlereagle.com/20261008/bobs-discount-furniture-to-open-cranberry-township-store/",
+                "host": "www.butlereagle.com"
+              },
+              {
+                "text": "Bob's Discount Furniture Sets Cranberry Store Opening",
+                "url": "https://www.thepittsburghwire.com/news/bobs-discount-furniture-cranberry-store-opening-november-2026",
+                "host": "www.thepittsburghwire.com"
+              },
+              {
+                "text": "Bob's Discount Furniture and Mattress Store",
+                "url": "https://www.mapquest.com/us/pennsylvania/bobs-discount-furniture-and-mattress-store-835664243",
+                "host": "www.mapquest.com"
+              },
+              {
+                "text": "Bob's Discount Furniture",
+                "url": "https://maps.apple.com/place?place-id=I95A5BA029ACAD5A9",
+                "host": "maps.apple.com"
+              },
+              {
+                "text": "Bob's Discount Furniture Cranberry Township, PA",
+                "url": "https://www.ldiline.com/projects/12807/details/bobs-discount-furniture-cranberry-township-pa",
+                "host": "www.ldiline.com"
+              },
+              {
+                "text": "Bob's Discount Furniture is coming to Cranberry Township, ...",
+                "url": "https://www.facebook.com/412onthemove/posts/bobs-discount-furniture-is-coming-to-cranberry-township-pennsylvania-located-in/122145010773353144/",
+                "host": "www.facebook.com"
+              }
+            ]
+          }
+        },
+        {
+          "slug": "pittsburgh-ai-consulting-firms-options-small-business",
+          "section": "news",
+          "canonical_url": "https://www.thepittsburghwire.com/news/pittsburgh-ai-consulting-firms-options-small-business",
+          "query": "Pittsburgh AI consulting firms",
+          "next_check": "2027-01-05",
+          "baseline": {
+            "captured_utc": "2026-12-29T14:50:37.551Z",
+            "wire_web_result_position": 3,
+            "wire_article_position": 3,
+            "footer_location": "Zelienople, Pennsylvania - From your IP address",
+            "links": [
+              {
+                "text": "Pittsburgh AI Consulting",
+                "url": "https://pghnetworks.com/solutions/ai-consulting-service/",
+                "host": "pghnetworks.com"
+              },
+              {
+                "text": "AI Consulting Services in Pittsburgh",
+                "url": "https://www.perceptive-analytics.com/ai-consulting-pittsburgh-pa/",
+                "host": "www.perceptive-analytics.com"
+              },
+              {
+                "text": "3 Pittsburgh AI Consulting Firms and What Each Offers",
+                "url": "https://www.thepittsburghwire.com/news/pittsburgh-ai-consulting-firms-options-small-business",
+                "host": "www.thepittsburghwire.com"
+              },
+              {
+                "text": "Top AI Companies in Pittsburgh, PA 2026",
+                "url": "https://builtin.com/companies/location/pittsburgh/type/artificial-intelligence-companies",
+                "host": "builtin.com"
+              },
+              {
+                "text": "Pittsburgh Based AI Integration Services from Ceeva",
+                "url": "https://www.ceeva.com/ai-integration-services",
+                "host": "www.ceeva.com"
+              },
+              {
+                "text": "Top 20 AI and machine learning consulting firms based in ...",
+                "url": "https://revenuebase.ai/companies/ai-and-machine-learning-consulting-firms/united-states/pittsburgh",
+                "host": "revenuebase.ai"
+              },
+              {
+                "text": "Top AI Companies in Pittsburgh - 2026 Reviews",
+                "url": "https://www.goodfirms.co/artificial-intelligence/pittsburgh",
+                "host": "www.goodfirms.co"
+              },
+              {
+                "text": "AI Governance & AI Consulting in Pittsburgh",
+                "url": "https://jenlor.com/ai-solutions",
+                "host": "jenlor.com"
+              },
+              {
+                "text": "AI Strategy and Consulting in Pittsburgh - Proxigee Services",
+                "url": "https://www.proxigeeservices.com/ai-consulting-pittsburgh",
+                "host": "www.proxigeeservices.com"
+              },
+              {
+                "text": "Pittsburgh Data Consultants",
+                "url": "https://www.dataideology.com/about/pittsburgh-data-consultants/",
+                "host": "www.dataideology.com"
+              }
+            ]
+          }
+        },
+        {
+          "slug": "cranberry-ebisu-life-saba-origin-announced-plans",
+          "section": "news",
+          "canonical_url": "https://www.thepittsburghwire.com/news/cranberry-ebisu-life-saba-origin-announced-plans",
+          "query": "saba origin coffee cranberry",
+          "next_check": "2027-01-05",
+          "baseline": {
+            "captured_utc": "2026-12-29T14:50:47.019Z",
+            "wire_web_result_position": 6,
+            "wire_article_position": 6,
+            "footer_location": "Zelienople, Pennsylvania - From your IP address",
+            "links": [
+              {
+                "text": "Saba Origin Coffee",
+                "url": "https://www.sabaorigincoffee.com/",
+                "host": "www.sabaorigincoffee.com"
+              },
+              {
+                "text": "Locations",
+                "url": "https://www.sabaorigincoffee.com/locations",
+                "host": "www.sabaorigincoffee.com"
+              },
+              {
+                "text": "Saba Origin Coffee opening soon in Cranberry Township",
+                "url": "https://www.facebook.com/61590935129191/posts/the-wait-is-almost-over-cranberry-stay-tuned-sabacoffee-comingsoon-cranberrytown/122134689207364504/",
+                "host": "www.facebook.com"
+              },
+              {
+                "text": "📍 Cranberry Twp, PA👀☕️ - Saba Coffee (@sabacoffeeco)",
+                "url": "https://www.instagram.com/p/DXlIX4ajXEr/",
+                "host": "www.instagram.com"
+              },
+              {
+                "text": "Cranberry Township, PA… Saba Coffee is Coming Soon! ...",
+                "url": "https://www.instagram.com/reel/DZNpzuGRfCX/",
+                "host": "www.instagram.com"
+              },
+              {
+                "text": "Ebisu Life and Saba Origin Coffee: Two Announced Cranberry ...",
+                "url": "https://www.thepittsburghwire.com/news/cranberry-ebisu-life-saba-origin-announced-plans",
+                "host": "www.thepittsburghwire.com"
+              },
+              {
+                "text": "Saba Coffee (@sabacoffeeco) • Instagram photos and videos",
+                "url": "https://www.instagram.com/sabacoffeeco/?hl=en",
+                "host": "www.instagram.com"
+              },
+              {
+                "text": "Cranberry Township, PA… Saba Coffee is Coming Soon ...",
+                "url": "https://www.facebook.com/61590935129191/videos/-cranberry-township-pa-saba-coffee-is-coming-soonthe-wait-is-almost-over-get-rea/1003902092706902/",
+                "host": "www.facebook.com"
+              },
+              {
+                "text": "Menu",
+                "url": "https://www.sabaorigincoffee.com/menu",
+                "host": "www.sabaorigincoffee.com"
+              },
+              {
+                "text": "Opening Soon | Cranberry Township - Official Website",
+                "url": "https://www.cranberrytownship.org/1580/Opening-Soon",
+                "host": "www.cranberrytownship.org"
+              }
+            ]
+          }
+        },
+        {
+          "slug": "sooth-labs-lawrenceville-headquarters-ai-forecasting",
+          "section": "news",
+          "canonical_url": "https://www.thepittsburghwire.com/news/sooth-labs-lawrenceville-headquarters-ai-forecasting",
+          "query": "Sooth Labs Pittsburgh",
+          "next_check": "2027-01-05",
+          "baseline": {
+            "captured_utc": "2026-12-29T14:50:56.483Z",
+            "wire_web_result_position": 3,
+            "wire_article_position": 3,
+            "footer_location": "Zelienople, Pennsylvania - From your IP address",
+            "links": [
+              {
+                "text": "Sooth Labs — World Model for Global Foresight",
+                "url": "https://soothlabs.com/",
+                "host": "soothlabs.com"
+              },
+              {
+                "text": "Sooth Labs",
+                "url": "https://www.linkedin.com/company/soothlabs",
+                "host": "www.linkedin.com"
+              },
+              {
+                "text": "Sooth Labs Opens First Headquarters in Lawrenceville",
+                "url": "https://www.thepittsburghwire.com/news/sooth-labs-lawrenceville-headquarters-ai-forecasting",
+                "host": "www.thepittsburghwire.com"
+              },
+              {
+                "text": "Sooth Labs Asset Profile",
+                "url": "https://www.preqin.com/data/profile/asset/sooth-labs/798251",
+                "host": "www.preqin.com"
+              },
+              {
+                "text": "Sooth Labs",
+                "url": "https://www.alphaxiv.org/organizations/sooth-labs",
+                "host": "www.alphaxiv.org"
+              },
+              {
+                "text": "Sooth Labs | Magarac Venture Partners Portfolio",
+                "url": "https://www.magarac.vc/portfolio/sooth-labs",
+                "host": "www.magarac.vc"
+              },
+              {
+                "text": "Sooth Labs established first headquarters office in ...",
+                "url": "https://www.bizjournals.com/pittsburgh/news/2026/10/09/lawrenceville-ai-sooth-labs-govini-office-desmone.html",
+                "host": "www.bizjournals.com"
+              },
+              {
+                "text": "Sooth Labs - Valuation, Funding & Investors",
+                "url": "https://pitchbook.com/profiles/company/1167420-25",
+                "host": "pitchbook.com"
+              },
+              {
+                "text": "Sooth Labs | nextomoro",
+                "url": "https://nextomoro.com/sooth-labs/",
+                "host": "nextomoro.com"
+              },
+              {
+                "text": "Why We Invested: Sooth Labs",
+                "url": "https://ardent.vc/blog-posts/why-we-invested-sooth-labs",
+                "host": "ardent.vc"
+              }
+            ]
+          }
+        }
+      ]
+    }
+  },
+  "rank_sampling_limits": "One regional desktop search per question. The first ten organic links can differ by time and location. Separate brand matches from citywide publisher coverage.",
+  "query_baseline": [
+    {
+      "observed": "2026-12-29T14:37:48.762Z",
+      "rows": [
+        "saba origin coffee cranberry\t3\t35\t8.6%\t6.2",
+        "saba cranberry\t1\t12\t8.3%\t6.1",
+        "bobs discount furniture cranberry\t0\t74\t0%\t9.1",
+        "saba coffee cranberry\t0\t71\t0%\t7.5",
+        "saba coffee cranberry pa\t0\t54\t0%\t7.7",
+        "ai consulting pittsburgh\t0\t52\t0%\t9.7",
+        "bobs furniture cranberry\t0\t52\t0%\t10.0",
+        "bob's discount furniture cranberry\t0\t35\t0%\t10.1",
+        "bobs discount furniture cranberry township pa\t0\t33\t0%\t11.1",
+        "ai consulting for small business pittsburgh\t0\t27\t0%\t5.2"
+      ],
+      "dates": "20261130&end_date=20261227"
+    }
+  ]
+}
