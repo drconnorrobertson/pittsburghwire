@@ -1,0 +1,659 @@
+{
+  "date": "2026-12-28",
+  "status": "published_verified",
+  "production_commit": "6d146af389b4760c762c1259063f8113c40f4647",
+  "quality_check": "Production body, sitemap, canonical and mobile Chrome paragraph checks. Each article exceeded 2000 words after excluding the first three paragraphs.",
+  "entries": [
+    {
+      "section": "news",
+      "slug": "pittsburgh-symphony-schooltime-free-heinz-hall-bus-funding-2027",
+      "url": "https://www.thepittsburghwire.com/news/pittsburgh-symphony-schooltime-free-heinz-hall-bus-funding-2027",
+      "status": "published_verified",
+      "production_commit": "6d146af389b4760c762c1259063f8113c40f4647",
+      "content_review": "Cross-checked Jan 20 closure and Jan 21 ASL on the season schedule against general page and forms, PPS semester start and grant terms. Confirmed school versus district income test, public and homeschool scope, invoice deadline and Downtown logistics.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/pittsburgh-symphony-schooltime-free-heinz-hall-bus-funding-2027",
+        "verified_at": "2026-12-29T02:28:19.939273+00:00",
+        "http": 200,
+        "words": 3247,
+        "body_sha256": "7afccab8834f58abc6f3d151cdcf619642b8f934fc6add13a0708c38f7e463bb",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-28"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_after_three_lead_paragraphs": 3051,
+        "rendered_html_paragraph_count_with_jumps": 3277,
+        "visible_paragraph_words_chrome": 3247,
+        "count_note": "Counted visible main paragraphs. Excluded headings, related links and surrounding layout.",
+        "horizontal_overflow_px": 0,
+        "broken_fragment_targets": 0,
+        "main_sitemap_occurrences": 1,
+        "news_sitemap_occurrences": 1,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission.",
+        "brave_at": "2026-12-29T02:28:30.296Z",
+        "date_modified": "2026-12-28"
+      },
+      "follow_up_check_from": "2026-12-30",
+      "follow_up": "Check January capacity, interpretation and bus language Dec 30 and Jan 4–8. Replace application lead Jan 9. Verify Jan 20–22 arrival then retire dates. Recheck March status Feb 19 and March 9–12. Check elementary forms weekly and Apr 8–10, Apr 29–30 and May 4–7. Keep invoice instructions through June 30.",
+      "follow_up_sources": [
+        "https://pittsburghsymphony.org/pso_home/web/community-landing/learning-programs/schooltime-concerts",
+        "https://pittsburghsymphony.formstack.com/forms/26_27_st2_registration",
+        "https://www.pittsburghsymphony.org/pso_home/web/community-landing/learning-programs/schooltime-concerts/schooltime-know-before-you-go",
+        "https://resources.finalsite.net/images/v1784221690/pghschoolsorg/rgkcjoroklzdfk98ojeq/PPS-2026-27-Calendar-11x17.pdf",
+        "https://assets.culturaldistrict.org/culturaldistrict/system/assets/20260730/2627_schooltime_bus_fund_sheet-5c288cb2.pdf",
+        "https://assets.culturaldistrict.org/culturaldistrict/system/assets/20260515/policies-and-procedures-7492833c.pdf",
+        "https://assets.culturaldistrict.org/culturaldistrict/system/assets/20260928/2627_schooltime_romeo%26juliet_concert-pro-08da1a5d.pdf",
+        "https://pittsburghsymphony.org/pso_home/web/community-landing/learning-programs/schooltime-programs/schooltime-romeo-and-juliet",
+        "https://assets.culturaldistrict.org/culturaldistrict/system/assets/20260928/2627_schooltime_r%26j_verona-times_v5-032d0b18.pdf",
+        "https://pittsburghsymphony.org/pso_home/web/community-landing/learning-programs/schooltime-programs/schooltime-myths-and-legends",
+        "https://pittsburghsymphony.formstack.com/forms/26_27_st4_registration",
+        "https://pittsburghsymphony.org/pso_home/web/community-landing/learning-programs/schooltime-programs/schooltime-meet-the-orchestra",
+        "https://www.pittsburghparking.com/Home",
+        "https://assets.culturaldistrict.org/culturaldistrict/system/assets/20260730/2627_schooltime_concert_tips_sheet_r2-f701f7d7.pdf"
+      ],
+      "related_links": [
+        "/news/pittsburgh-school-break-january-18-20-camps-frick-scholarship-2027",
+        "/news/pittsburgh-symphony-library-concerts-2027-hill-district",
+        "/news/pittsburgh-concert-society-young-artist-auditions-2027",
+        "/news/pittsburgh-school-instrument-rentals-three-programs"
+      ],
+      "source_check": {
+        "date": "2026-12-28",
+        "summary": "Cross-checked Jan 20 closure and Jan 21 ASL on the season schedule against general page and forms, PPS semester start and grant terms. Confirmed school versus district income test, public and homeschool scope, invoice deadline and Downtown logistics."
+      },
+      "original_publication_date": "2026-12-28",
+      "search_console": {
+        "status": "Pending direct inspection",
+        "next_check": "2026-12-31"
+      }
+    },
+    {
+      "section": "news",
+      "slug": "best-things-to-do-strip-district-pittsburgh",
+      "url": "https://www.thepittsburghwire.com/news/best-things-to-do-strip-district-pittsburgh/",
+      "status": "updated_verified",
+      "production_commit": "6d146af389b4760c762c1259063f8113c40f4647",
+      "content_review": "Matched archival photo locations to freight route, free library policy and holiday hours. Checked February concert and March family dates, fares, costs and age limits.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/best-things-to-do-strip-district-pittsburgh/",
+        "verified_at": "2026-12-29T02:28:19.946968+00:00",
+        "http": 200,
+        "words": 2913,
+        "body_sha256": "231a86a1891d85887f933e8a1e2cab032159be0ee47d6419a571b4f8d5c26d34",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-28"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_after_three_lead_paragraphs": 2742,
+        "rendered_html_paragraph_count_with_jumps": 2943,
+        "visible_paragraph_words_chrome": 2913,
+        "count_note": "Counted visible main paragraphs. Excluded headings, related links and surrounding layout.",
+        "horizontal_overflow_px": 0,
+        "broken_fragment_targets": 0,
+        "main_sitemap_occurrences": 1,
+        "news_sitemap_occurrences": 0,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission.",
+        "brave_at": "2026-12-29T02:28:31.786Z",
+        "date_modified": "2026-12-28"
+      },
+      "follow_up_check_from": "2026-12-31",
+      "follow_up": "Check archive and shop holidays Dec 31–Jan 2, retire Jan 6. Confirm concert Feb 1, 5, 6, then refresh March 19–20 Family Day.",
+      "follow_up_sources": [
+        "https://www.heinzhistorycenter.org/blog/western-pennsylvania-history-oh-strip-district-where-art-thou/",
+        "https://www.heinzhistorycenter.org/research/detre-library-archives/",
+        "https://www.heinzhistorycenter.org/research/detre-library-archives/application-for-use-of-materials/",
+        "https://www.stripdistrictterminal.com/about/history",
+        "https://www.stripdistrictterminal.com/about/transformation",
+        "https://pghshrines.org/st-stanislaus",
+        "https://grandpajoescandyshop.com/about-us/",
+        "https://grandpajoescandyshop.com/location/pittsburghs-strip-district/",
+        "https://alcoparking.com/lot-garage/strip-district-terminal-lot/",
+        "https://www.rideprt.org/globalassets/active-schedules/91.pdf",
+        "https://www.rideprt.org/fares-and-passes/fare-information/",
+        "https://pittsburghopera.org/facilities/pittsburgh-opera-headquarters/",
+        "https://pittsburghopera.org/events/february-song-shop-concert/",
+        "https://pittsburghopera.org/season/free-low-cost-events/songshop/",
+        "https://www.heinzhistorycenter.org/event/sports-matter-day-of-play/",
+        "https://pittsburghopera.org/events/march-song-shop27/"
+      ],
+      "related_links": [
+        "/news/best-things-to-do-lawrenceville-pittsburgh/",
+        "/news/pittsburgh-flag-football-schenley-park-2027-registration-deadlines"
+      ],
+      "source_check": {
+        "date": "2026-12-28",
+        "summary": "Matched archival photo locations to freight route, free library policy and holiday hours. Checked February concert and March family dates, fares, costs and age limits."
+      },
+      "original_publication_date": "2026-05-05",
+      "follow_up_completed_on": "2026-12-28",
+      "previous_version": "Existing editorial page. Persistent URL and actual reporting update date.",
+      "search_console": {
+        "status": "Pending direct inspection",
+        "next_check": "2026-12-31"
+      }
+    },
+    {
+      "section": "news",
+      "slug": "best-things-to-do-mount-washington-pittsburgh",
+      "url": "https://www.thepittsburghwire.com/news/best-things-to-do-mount-washington-pittsburgh/",
+      "status": "updated_verified",
+      "production_commit": "6d146af389b4760c762c1259063f8113c40f4647",
+      "content_review": "Verified branch opening history, January tech appointments, public forum and donation calendar. Checked park loop, transit, library exceptions and February bird count.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/best-things-to-do-mount-washington-pittsburgh/",
+        "verified_at": "2026-12-29T02:28:19.953312+00:00",
+        "http": 200,
+        "words": 2878,
+        "body_sha256": "97983e8579abbe398d899b1275dccfff1bdd7c61a4b9f61ff0b8207a942f698a",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-28"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_after_three_lead_paragraphs": 2762,
+        "rendered_html_paragraph_count_with_jumps": 2906,
+        "visible_paragraph_words_chrome": 2878,
+        "count_note": "Counted visible main paragraphs. Excluded headings, related links and surrounding layout.",
+        "horizontal_overflow_px": 0,
+        "broken_fragment_targets": 0,
+        "main_sitemap_occurrences": 1,
+        "news_sitemap_occurrences": 0,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission.",
+        "brave_at": "2026-12-29T02:28:33.267Z",
+        "date_modified": "2026-12-28"
+      },
+      "follow_up_check_from": "2026-12-30",
+      "follow_up": "Check library hours Dec 30 and Jan 2, board Jan 6–8 and MLK break, forum Jan 20–22, donation hours Jan 25–26, Jan 29 club. Refresh Feb 1 and bird count Feb 12–16.",
+      "follow_up_sources": [
+        "https://www.ura.org/news/biz-district-spotlight-shiloh-street-virginia-avenue",
+        "https://www.carnegielibrary.org/clp_location/mt-washington/",
+        "https://phlf.org/city-council-approves-historic-status-for-five-carnegie-library-buildings/",
+        "https://aclalibraries.org/clp-mt-washington/",
+        "https://lovepittsburghshop.com/",
+        "https://lovepittsburghshop.com/pages/about",
+        "https://lovepittsburghshop.com/pages/shop-by-maker",
+        "https://www.grandviewbakery.com/",
+        "https://lovepittsburghshop.com/collections/steel-city-salt-company-1",
+        "https://www.pittsburghpa.gov/Recreation-Events/CitiParks/For-Seniors/Senior-Community-Centers/Mt.-Washington-Senior-Healthy-Active-Living-Center",
+        "https://www.pittsburghpa.gov/files/assets/city/v/1/parks/documents/hal-january-2026/mtwash-final-january-26.pdf",
+        "https://mwcdc.org/community-forums/",
+        "https://mwcdc.org/board-meetings/",
+        "https://mwcdc.org/join/",
+        "https://mtwashingtonfoodbank.org/event/whefb-food-distribution-12/",
+        "https://mtwashingtonfoodbank.org/about/",
+        "https://mtwashingtonfoodbank.org/contact-us/",
+        "https://mtwashingtonfoodbank.org/",
+        "https://mwcdc.org/points-of-interest/parks/emerald-view-park/",
+        "https://mwcdc.org/points-of-interest/parks/suggested-hikes/",
+        "https://www.birdcount.org/participate/",
+        "https://www.rideprt.org/globalassets/active-schedules/40.pdf",
+        "https://www.rideprt.org/Detours",
+        "https://www.pittsburghpa.gov/Resident-Services/311/Contacting-311",
+        "https://www.pittsburghpa.gov/Resident-Services/Community-Programming/Snow-Angels"
+      ],
+      "related_links": [
+        "/directory/grandview-bakery/",
+        "/news/pittsburgh-snow-angels-sidewalk-help-2026-2027"
+      ],
+      "source_check": {
+        "date": "2026-12-28",
+        "summary": "Verified branch opening history, January tech appointments, public forum and donation calendar. Checked park loop, transit, library exceptions and February bird count."
+      },
+      "original_publication_date": "2026-05-05",
+      "follow_up_completed_on": "2026-12-28",
+      "previous_version": "Existing editorial page. Persistent URL and actual reporting update date.",
+      "search_console": {
+        "status": "Pending direct inspection",
+        "next_check": "2026-12-31"
+      }
+    },
+    {
+      "section": "news",
+      "slug": "best-things-to-do-east-liberty-pittsburgh",
+      "url": "https://www.thepittsburghwire.com/news/best-things-to-do-east-liberty-pittsburgh/",
+      "status": "updated_verified",
+      "production_commit": "6d146af389b4760c762c1259063f8113c40f4647",
+      "content_review": "Reviewed 12 East Liberty options. Confirmed the Jan 10 two-class cost and schedule. Distinguished the Jan 24 $50 pair from single-child prices and alerted parents to the 4–9 vs 6–9 age conflict. Confirmed published menu and internal destinations.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/best-things-to-do-east-liberty-pittsburgh/",
+        "verified_at": "2026-12-29T02:28:19.959501+00:00",
+        "http": 200,
+        "words": 3405,
+        "body_sha256": "f1d242eec1a6120f95f1b7005f7d8f7e79d2b88c2ae24117a741c7700c4f9d1d",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-28"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_after_three_lead_paragraphs": 3223,
+        "rendered_html_paragraph_count_with_jumps": 3442,
+        "visible_paragraph_words_chrome": 3405,
+        "count_note": "Counted visible main paragraphs. Excluded headings, related links and surrounding layout.",
+        "horizontal_overflow_px": 0,
+        "broken_fragment_targets": 0,
+        "main_sitemap_occurrences": 1,
+        "news_sitemap_occurrences": 0,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission.",
+        "brave_at": "2026-12-29T02:28:34.751Z",
+        "date_modified": "2026-12-28"
+      },
+      "follow_up_check_from": "2026-12-30",
+      "follow_up": "Confirm age minimum with Union Project listings before Jan 24. Check each operator December 30 and January 2–3, remove elapsed programs promptly. Reconfirm January 10, 13–16 and 24 age bands, reservation and cost in advance. Replace calendar Feb 1.",
+      "follow_up_sources": [
+        "https://cathedralofhope.org/event/open-gym-for-families-2/2027-01-03/",
+        "https://cathedralofhope.org/ministries-programs/children-youth-ministries/",
+        "https://cathedralofhope.org/visit-us/your-visit/",
+        "https://www.bakery-square.com/events",
+        "https://www.steelers.com/news/steelers-release-2026-schedule",
+        "https://www.bakery-square.com/blog/steelers-sundays-are-always-better-at-bakery-square",
+        "https://www.citykitchenpgh.com/faqs",
+        "https://www.bakery-square.com/parking-directions",
+        "https://www.bakery-square.com/portal-art-gallery",
+        "https://www.bakery-square.com/art",
+        "https://www.bakery-square.com/blog/larimer-caryatids",
+        "https://www.bakery-square.com/our-story",
+        "https://www.bakery-square.com/events/the-butterfly-room-a-tribute-to-the-queen-of-country?edid=2222",
+        "https://heydooboo.com/pages/about-us",
+        "https://heydooboo.com/collections/2027-planners",
+        "https://heydooboo.com/products/kokuyo-campus-2027-diary-monthly-a5-grid",
+        "https://heydooboo.com/",
+        "https://www.brewberrypgh.com/",
+        "https://www.brewberrypgh.com/menu.pdf",
+        "https://www.brewberrypgh.com/order-guide",
+        "https://belapgh.com/",
+        "https://belapgh.com/food-menu",
+        "https://cathedralofhope.org/event/the-chapel-market-2/2027-01-05/",
+        "https://cathedralofhope.org/event/cathedral-yoga/2026-12-30/",
+        "https://unionproject.org/visit/",
+        "https://unionproject.org/events/vision-boarding-workshop/",
+        "https://unionproject.org/events/teen-wheel-101-3/",
+        "https://unionproject.org/ceramic-classes-camps/#policies",
+        "https://unionproject.org/events/monday-open-studio/",
+        "https://unionproject.org/open-studio/",
+        "https://unionproject.org/events/wheel-101-morning-edition/",
+        "https://unionproject.org/events/january-clay-play-snow-pal-dish/"
+      ],
+      "related_links": [
+        "/news/dooboo-east-liberty-stationery-pickup-guide",
+        "/news/brewberry-east-liberty-coffee-milk-tea-menu-guide",
+        "/news/bela-east-liberty-vietnamese-menu-visit-guide"
+      ],
+      "source_check": {
+        "date": "2026-12-28",
+        "summary": "Reviewed 12 East Liberty options. Confirmed the Jan 10 two-class cost and schedule. Distinguished the Jan 24 $50 pair from single-child prices and alerted parents to the 4–9 vs 6–9 age conflict. Confirmed published menu and internal destinations."
+      },
+      "original_publication_date": "2026-05-05",
+      "follow_up_completed_on": "2026-12-28",
+      "previous_version": "Existing editorial page. Persistent URL and actual reporting update date.",
+      "search_console": {
+        "status": "Pending direct inspection",
+        "next_check": "2026-12-31"
+      }
+    }
+  ],
+  "search_submission_receipts": {
+    "date": "2026-12-28",
+    "indexnow": {
+      "http_status": 200,
+      "canonical_urls": [
+        "https://www.thepittsburghwire.com/news/pittsburgh-symphony-schooltime-free-heinz-hall-bus-funding-2027",
+        "https://www.thepittsburghwire.com/news/best-things-to-do-strip-district-pittsburgh/",
+        "https://www.thepittsburghwire.com/news/best-things-to-do-mount-washington-pittsburgh/",
+        "https://www.thepittsburghwire.com/news/best-things-to-do-east-liberty-pittsburgh/"
+      ],
+      "receipts": [
+        {
+          "urls": [
+            "https://www.thepittsburghwire.com/news/pittsburgh-symphony-schooltime-free-heinz-hall-bus-funding-2027",
+            "https://www.thepittsburghwire.com/news/best-things-to-do-strip-district-pittsburgh/",
+            "https://www.thepittsburghwire.com/news/best-things-to-do-mount-washington-pittsburgh/",
+            "https://www.thepittsburghwire.com/news/best-things-to-do-east-liberty-pittsburgh/"
+          ],
+          "submitted": "2026-12-29T02:28:20.718017+00:00",
+          "key_checked": true,
+          "http": 200,
+          "response": ""
+        }
+      ]
+    },
+    "brave": {
+      "directly_accepted_urls": [
+        "https://www.thepittsburghwire.com/news/pittsburgh-symphony-schooltime-free-heinz-hall-bus-funding-2027",
+        "https://www.thepittsburghwire.com/news/best-things-to-do-strip-district-pittsburgh/",
+        "https://www.thepittsburghwire.com/news/best-things-to-do-mount-washington-pittsburgh/",
+        "https://www.thepittsburghwire.com/news/best-things-to-do-east-liberty-pittsburgh/"
+      ],
+      "confirmation": "Success. Thank you for your submission.",
+      "confirmations": [
+        {
+          "url": "https://www.thepittsburghwire.com/news/pittsburgh-symphony-schooltime-free-heinz-hall-bus-funding-2027",
+          "confirmed_at": "2026-12-29T02:28:30.296Z",
+          "confirmation": "Success. Thank you for your submission."
+        },
+        {
+          "url": "https://www.thepittsburghwire.com/news/best-things-to-do-strip-district-pittsburgh/",
+          "confirmed_at": "2026-12-29T02:28:31.786Z",
+          "confirmation": "Success. Thank you for your submission."
+        },
+        {
+          "url": "https://www.thepittsburghwire.com/news/best-things-to-do-mount-washington-pittsburgh/",
+          "confirmed_at": "2026-12-29T02:28:33.267Z",
+          "confirmation": "Success. Thank you for your submission."
+        },
+        {
+          "url": "https://www.thepittsburghwire.com/news/best-things-to-do-east-liberty-pittsburgh/",
+          "confirmed_at": "2026-12-29T02:28:34.751Z",
+          "confirmation": "Success. Thank you for your submission."
+        }
+      ]
+    },
+    "follow_up_batches": [
+      {
+        "date": "2026-12-28",
+        "urls": [
+          "https://www.thepittsburghwire.com/",
+          "https://www.thepittsburghwire.com/neighborhoods/strip-district/",
+          "https://www.thepittsburghwire.com/neighborhoods/east-liberty/",
+          "https://www.thepittsburghwire.com/neighborhoods/mt-washington/",
+          "https://www.thepittsburghwire.com/news/",
+          "https://www.thepittsburghwire.com/news/arts-culture/",
+          "https://www.thepittsburghwire.com/news/neighborhoods/",
+          "https://www.thepittsburghwire.com/news/people/"
+        ],
+        "indexnow_http_status": 200,
+        "brave_direct_confirmed": true,
+        "receipts": [
+          {
+            "url": "https://www.thepittsburghwire.com/",
+            "confirmed_at": "2026-12-29T02:28:36.250Z",
+            "confirmation": "Success. Thank you for your submission."
+          },
+          {
+            "url": "https://www.thepittsburghwire.com/neighborhoods/strip-district/",
+            "confirmed_at": "2026-12-29T02:28:37.733Z",
+            "confirmation": "Success. Thank you for your submission."
+          },
+          {
+            "url": "https://www.thepittsburghwire.com/neighborhoods/east-liberty/",
+            "confirmed_at": "2026-12-29T02:28:39.236Z",
+            "confirmation": "Success. Thank you for your submission."
+          },
+          {
+            "url": "https://www.thepittsburghwire.com/neighborhoods/mt-washington/",
+            "confirmed_at": "2026-12-29T02:28:40.723Z",
+            "confirmation": "Success. Thank you for your submission."
+          },
+          {
+            "url": "https://www.thepittsburghwire.com/news/",
+            "confirmed_at": "2026-12-29T02:28:42.218Z",
+            "confirmation": "Success. Thank you for your submission."
+          },
+          {
+            "url": "https://www.thepittsburghwire.com/news/arts-culture/",
+            "confirmed_at": "2026-12-29T02:28:43.723Z",
+            "confirmation": "Success. Thank you for your submission."
+          },
+          {
+            "url": "https://www.thepittsburghwire.com/news/neighborhoods/",
+            "confirmed_at": "2026-12-29T02:28:45.212Z",
+            "confirmation": "Success. Thank you for your submission."
+          },
+          {
+            "url": "https://www.thepittsburghwire.com/news/people/",
+            "confirmed_at": "2026-12-29T02:28:46.685Z",
+            "confirmation": "Success. Thank you for your submission."
+          }
+        ]
+      }
+    ]
+  },
+  "direct_brave_remaining": 0,
+  "updated_navigation": {
+    "verification": [
+      {
+        "url": "https://www.thepittsburghwire.com/",
+        "status": 200,
+        "canonical": "https://www.thepittsburghwire.com/",
+        "verified": "2026-12-29T02:28:19.652874+00:00",
+        "linked": [
+          "https://www.thepittsburghwire.com/news/business/",
+          "https://www.thepittsburghwire.com/news/real-estate/",
+          "https://www.thepittsburghwire.com/news/development/",
+          "https://www.thepittsburghwire.com/news/people/",
+          "https://www.thepittsburghwire.com/news/union-project-pittsburgh-pottery-sale-application-january-2027",
+          "https://www.thepittsburghwire.com/news/rivers-of-steel-museum-archives-fellowship-pittsburgh-december-2026",
+          "https://www.thepittsburghwire.com/news/prt-readyfare-connectcard-pittsburgh-december-31-switch-2026",
+          "https://www.thepittsburghwire.com/news/pittsburgh-zoo-teen-docent-volunteer-application-january-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-zoo-kamin-gift-orangutans-2026",
+          "https://www.thepittsburghwire.com/news/pittsburgh-symphony-schooltime-free-heinz-hall-bus-funding-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-first-time-homebuyer-down-payment-assistance",
+          "https://www.thepittsburghwire.com/news/station-square-pittsburgh-redevelopment-tif-plan-december-2026",
+          "https://www.thepittsburghwire.com/news/mellon-square-smithfield-street-restaurant-grant-pittsburgh",
+          "https://www.thepittsburghwire.com/news/westmoreland-museum-mlk-day-open-house-january-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-school-break-january-18-20-camps-frick-scholarship-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-marathon-free-kickoff-training-run-walk-january-9-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-library-yarn-swaps-knitting-crochet-january-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-home-child-care-course-trying-together-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-governors-school-sciences-carnegie-mellon-january-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-glass-center-scholarships-january-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-foundation-trade-school-scholarship-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-foundation-fall-grants-food-access-arts-december-2026",
+          "https://www.thepittsburghwire.com/news/pittsburgh-flag-football-schenley-park-2027-registration-deadlines",
+          "https://www.thepittsburghwire.com/news/pittsburgh-ellies-pet-pantry-stuff-a-doghouse-january-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-csa-pickup-days-who-cooks-for-you-farm-january-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-concert-society-young-artist-auditions-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-clo-academy-summer-camps-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-chess-club-january-open-house-beginner-classes-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-center-for-creative-reuse-january-donations-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-botanic-garden-january-family-programs-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-allegheny-county-dog-license-2027-prices-renewal-january",
+          "https://www.thepittsburghwire.com/news/phipps-winter-lights-orchids-pittsburgh-january-2027",
+          "https://www.thepittsburghwire.com/news/phipps-native-plant-conference-pittsburgh-2027",
+          "https://www.thepittsburghwire.com/news/old-allegheny-county-jail-museum-pittsburgh-visits-january-2027",
+          "https://www.thepittsburghwire.com/news/north-park-south-park-ice-skating-holiday-hours-prices-2026-2027",
+          "https://www.thepittsburghwire.com/news/north-hills-community-outreach-pantry-dates-allison-park-millvale-january-2027",
+          "https://www.thepittsburghwire.com/news/noon-years-eve-pittsburgh-kids-free-parties-december-31-2026",
+          "https://www.thepittsburghwire.com/news/national-aviary-internship-open-house-pittsburgh-january-2027",
+          "https://www.thepittsburghwire.com/news/millvale-free-guitar-classes-etna-ukulele-january-2027",
+          "https://www.thepittsburghwire.com/news/literacy-pittsburgh-tutor-training-beechview-shaler-oakland-2027",
+          "https://www.thepittsburghwire.com/news/let-freedom-sing-pittsburgh-mlk-day-kelly-strayhorn-january-2027",
+          "https://www.thepittsburghwire.com/news/grow-pittsburgh-garden-primer-phipps-homegrown-winter-2027",
+          "https://www.thepittsburghwire.com/news/free-homework-help-pittsburgh-wilkinsburg-library-tutoring-january-2027",
+          "https://www.thepittsburghwire.com/news/community-kitchen-pittsburgh-hazelwood-cooking-essentials-winter-2027",
+          "https://www.thepittsburghwire.com/news/carnegie-museum-free-science-seminars-pittsburgh-2027",
+          "https://www.thepittsburghwire.com/news/transit/",
+          "https://www.thepittsburghwire.com/news/neighborhoods/",
+          "https://www.thepittsburghwire.com/news/arts-culture/",
+          "https://www.thepittsburghwire.com/news/parks/",
+          "https://www.thepittsburghwire.com/news/resident-resources/"
+        ],
+        "links_match": true
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/neighborhoods/strip-district/",
+        "status": 200,
+        "canonical": "https://www.thepittsburghwire.com/neighborhoods/strip-district/",
+        "verified": "2026-12-29T02:28:19.742029+00:00",
+        "linked": [
+          "https://www.thepittsburghwire.com/news/best-things-to-do-strip-district-pittsburgh/"
+        ],
+        "links_match": true,
+        "body_matches": true,
+        "paragraph_words": 2570,
+        "purpose": "Compare a photograph from around 1940 with Smallman Street today on a walk through the Strip’s produce district. Friends working different shifts can choose just one block of freight doors for a short visit."
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/neighborhoods/east-liberty/",
+        "status": 200,
+        "canonical": "https://www.thepittsburghwire.com/neighborhoods/east-liberty/",
+        "verified": "2026-12-29T02:28:19.612759+00:00",
+        "linked": [
+          "https://www.thepittsburghwire.com/news/best-things-to-do-east-liberty-pittsburgh/"
+        ],
+        "links_match": true,
+        "body_matches": true,
+        "paragraph_words": 2445,
+        "purpose": "Families looking for an indoor winter outing can compare family gym time with January art sessions near East Liberty by age and registration requirements."
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/neighborhoods/mt-washington/",
+        "status": 200,
+        "canonical": "https://www.thepittsburghwire.com/neighborhoods/mt-washington/",
+        "verified": "2026-12-29T02:28:19.655872+00:00",
+        "linked": [
+          "https://www.thepittsburghwire.com/news/best-things-to-do-mount-washington-pittsburgh/"
+        ],
+        "links_match": true,
+        "body_matches": true,
+        "paragraph_words": 2639,
+        "purpose": "On the way from the overlooks, follow Shiloh Street to a library built in 1900 and check the January dates for a neighborhood forum and technology help."
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/news/",
+        "status": 200,
+        "canonical": "https://www.thepittsburghwire.com/news/",
+        "verified": "2026-12-29T02:28:19.766191+00:00",
+        "linked": [
+          "https://www.thepittsburghwire.com/news/pittsburgh-symphony-schooltime-free-heinz-hall-bus-funding-2027",
+          "https://www.thepittsburghwire.com/news/best-things-to-do-strip-district-pittsburgh/",
+          "https://www.thepittsburghwire.com/news/best-things-to-do-mount-washington-pittsburgh/",
+          "https://www.thepittsburghwire.com/news/best-things-to-do-east-liberty-pittsburgh/"
+        ],
+        "links_match": true
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/news/arts-culture/",
+        "status": 200,
+        "canonical": "https://www.thepittsburghwire.com/news/arts-culture/",
+        "verified": "2026-12-29T02:28:19.799701+00:00",
+        "linked": [
+          "https://www.thepittsburghwire.com/news/pittsburgh-symphony-schooltime-free-heinz-hall-bus-funding-2027"
+        ],
+        "links_match": true
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/news/neighborhoods/",
+        "status": 200,
+        "canonical": "https://www.thepittsburghwire.com/news/neighborhoods/",
+        "verified": "2026-12-29T02:28:19.865942+00:00",
+        "linked": [
+          "https://www.thepittsburghwire.com/news/best-things-to-do-strip-district-pittsburgh/",
+          "https://www.thepittsburghwire.com/news/best-things-to-do-mount-washington-pittsburgh/",
+          "https://www.thepittsburghwire.com/news/best-things-to-do-east-liberty-pittsburgh/"
+        ],
+        "links_match": true
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/news/people/",
+        "status": 200,
+        "canonical": "https://www.thepittsburghwire.com/news/people/",
+        "verified": "2026-12-29T02:28:19.836962+00:00",
+        "linked": [
+          "https://www.thepittsburghwire.com/news/pittsburgh-symphony-schooltime-free-heinz-hall-bus-funding-2027"
+        ],
+        "links_match": true
+      }
+    ],
+    "indexnow_http": 200,
+    "brave_direct_confirmed": true,
+    "submitted": "2026-12-29T02:28:20.708256+00:00",
+    "receipt": {
+      "urls": [
+        "https://www.thepittsburghwire.com/",
+        "https://www.thepittsburghwire.com/neighborhoods/strip-district/",
+        "https://www.thepittsburghwire.com/neighborhoods/east-liberty/",
+        "https://www.thepittsburghwire.com/neighborhoods/mt-washington/",
+        "https://www.thepittsburghwire.com/news/",
+        "https://www.thepittsburghwire.com/news/arts-culture/",
+        "https://www.thepittsburghwire.com/news/neighborhoods/",
+        "https://www.thepittsburghwire.com/news/people/"
+      ],
+      "submitted": "2026-12-29T02:28:20.708256+00:00",
+      "key_checked": true,
+      "http": 200,
+      "response": ""
+    },
+    "scope": "Verified story cards and direct links from the three matching neighborhood pages with production and mobile text checks."
+  },
+  "reader_routes": [
+    {
+      "page": "/neighborhoods/strip-district/",
+      "links": [
+        "/news/best-things-to-do-strip-district-pittsburgh/"
+      ],
+      "reason": "Compare a photograph from around 1940 with Smallman Street today on a walk through the Strip’s produce district. Friends working different shifts can choose just one block of freight doors for a short visit."
+    },
+    {
+      "page": "/neighborhoods/mt-washington/",
+      "links": [
+        "/news/best-things-to-do-mount-washington-pittsburgh/"
+      ],
+      "reason": "On the way from the overlooks, follow Shiloh Street to a library built in 1900 and check the January dates for a neighborhood forum and technology help."
+    },
+    {
+      "page": "/neighborhoods/east-liberty/",
+      "links": [
+        "/news/best-things-to-do-east-liberty-pittsburgh/"
+      ],
+      "reason": "Families looking for an indoor winter outing can compare family gym time with January art sessions near East Liberty by age and registration requirements."
+    }
+  ],
+  "preflight": {
+    "repeatable_search_benchmarks": {
+      "measurement": "Chrome Google Web. Record exact story and first Wire host separately. Compare the three highest linked web results by publisher, location and date. Benchmark only when linked results are readable.",
+      "entries": [
+        {
+          "slug": "pittsburgh-symphony-schooltime-free-heinz-hall-bus-funding-2027",
+          "section": "news",
+          "query": "Pittsburgh Symphony Schooltime bus funding Heinz Hall January 2027",
+          "canonical_url": "https://www.thepittsburghwire.com/news/pittsburgh-symphony-schooltime-free-heinz-hall-bus-funding-2027",
+          "next_check": "2027-01-04",
+          "capture": "Collect the first public Google Web heading list in Chrome. Retain the Pittsburgh location and local program or event date. No result position claimed at publication."
+        },
+        {
+          "slug": "best-things-to-do-strip-district-pittsburgh",
+          "section": "news",
+          "query": "free things to do Strip District Pittsburgh winter kids",
+          "canonical_url": "https://www.thepittsburghwire.com/news/best-things-to-do-strip-district-pittsburgh/",
+          "next_check": "2027-01-04",
+          "capture": "Collect the first public Google Web heading list in Chrome. Retain the Pittsburgh location and local program or event date. No result position claimed at publication."
+        },
+        {
+          "slug": "best-things-to-do-mount-washington-pittsburgh",
+          "section": "news",
+          "query": "things to do Mount Washington Pittsburgh winter January",
+          "canonical_url": "https://www.thepittsburghwire.com/news/best-things-to-do-mount-washington-pittsburgh/",
+          "next_check": "2027-01-04",
+          "capture": "Collect the first public Google Web heading list in Chrome. Retain the Pittsburgh location and local program or event date. No result position claimed at publication."
+        },
+        {
+          "slug": "best-things-to-do-east-liberty-pittsburgh",
+          "section": "news",
+          "query": "things to do East Liberty Pittsburgh January families",
+          "canonical_url": "https://www.thepittsburghwire.com/news/best-things-to-do-east-liberty-pittsburgh/",
+          "next_check": "2027-01-04",
+          "capture": "Collect the first public Google Web heading list in Chrome. Retain the Pittsburgh location and local program or event date. No result position claimed at publication."
+        }
+      ]
+    }
+  },
+  "newsroom_evidence": {
+    "clock": "Monday evening Dec 28 Pittsburgh time",
+    "sources": "Checked orchestra season dates, public registration forms, school calendar, season bus terms, individual lesson plans and arrival procedures. Compared archival photos, neighborhood programs and event dates at the branch or organizer level.",
+    "dates": "One new Dec 28 local report. Three previously published May 5 guides retain their addresses, bylines and publication dates. Dated changes appear on page and in schema."
+  }
+}
