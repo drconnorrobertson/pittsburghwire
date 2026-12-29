@@ -1,0 +1,587 @@
+{
+  "date": "2026-12-28",
+  "status": "published_verified",
+  "production_commit": "f4c7eb2e8b61e6b3a5e2dc96aba709932a45d70a",
+  "quality_check": "Production body, sitemap, canonical and mobile Chrome paragraph checks. Each article exceeded 2000 words after excluding the first three paragraphs.",
+  "entries": [
+    {
+      "section": "news",
+      "slug": "pittsburgh-csa-pickup-days-who-cooks-for-you-farm-january-2027",
+      "url": "https://www.thepittsburghwire.com/news/pittsburgh-csa-pickup-days-who-cooks-for-you-farm-january-2027",
+      "status": "published_verified",
+      "production_commit": "f4c7eb2e8b61e6b3a5e2dc96aba709932a45d70a",
+      "content_review": "Read the farm’s 2027 enrollment notice, New Bethlehem seasonal schedule, dated price list, signup flow, Dec 18 bulletin, host list, policies and collection instructions. Two independent calendar parses counted 59 public listings with one explicitly unavailable. Reconciled 30, 57 and 39 entries, flagged both market weekends versus weekday fall plans, three stairs warnings, two historical notes and the large-box size difference. Calculated per-trip, seasonal and annual costs without publishing host house numbers or placing an order.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/pittsburgh-csa-pickup-days-who-cooks-for-you-farm-january-2027",
+        "verified_at": "2026-12-29T00:21:37.404322+00:00",
+        "http": 200,
+        "words": 3870,
+        "body_sha256": "cd64f4b766f22a44f78e7004892f5cf73ecc380f515ad937d3a81fda9056daab",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-28"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_after_three_lead_paragraphs": 3720,
+        "rendered_html_paragraph_count_with_jumps": 3903,
+        "visible_paragraph_words_chrome": 3870,
+        "count_note": "Counted visible main paragraphs. Excluded headings, related links and surrounding layout.",
+        "horizontal_overflow_px": 0,
+        "broken_fragment_targets": 0,
+        "main_sitemap_occurrences": 1,
+        "news_sitemap_occurrences": 1,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission.",
+        "brave_at": "2026-12-29T00:21:47.910Z",
+        "date_modified": "2026-12-28"
+      },
+      "follow_up_check_from": "2026-12-30",
+      "follow_up": "Confirm Jan 4 spring, summer and fall opening date on Dec 30, Jan 3 and at registration Jan 4. Recheck table against the 2027 form and update verb tense. Verify K, CL, MV, H, HP and both market listings against the registration menu, pickup exceptions, farmer choice and customization prices. Re-run counts before April 20, May 22, Nov 9 and Nov 23. Refresh annual calendar after Dec 16.",
+      "follow_up_sources": [
+        "https://www.whocooksforyoufarm.com/pickup-locations",
+        "https://whocooksforyoufarm.localfoodmarketplace.com/subscriptions",
+        "https://www.whocooksforyoufarm.com/news/2026/fall-2026-week-6-newsletter-happy-holidays-from-the-who-crew-and-we-look-forward-to-new-beginnings-in-2027",
+        "https://www.whocooksforyoufarm.com/farmers",
+        "https://www.whocooksforyoufarm.com/how-to-view-a-subscription-schedule",
+        "https://www.whocooksforyoufarm.com/csa-season-schedule",
+        "https://www.whocooksforyoufarm.com/csafrequentlyaskedquestions",
+        "https://www.whocooksforyoufarm.com/vegetable-csa-prices-plans",
+        "https://www.whocooksforyoufarm.com/how-to-pick-up-your-traditional-csa",
+        "https://www.whocooksforyoufarm.com/how-to-customize-your-csa-box",
+        "https://www.whocooksforyoufarm.com/addon-shares",
+        "https://www.whocooksforyoufarm.com/how-to-create-a-subscription-hold",
+        "https://www.whocooksforyoufarm.com/csa"
+      ],
+      "related_links": [
+        "/neighborhoods/point-breeze/",
+        "/neighborhoods/regent-square/",
+        "/neighborhoods/mt-washington/",
+        "/neighborhoods/lawrenceville/",
+        "/news/squirrel-hill-farmers-market-december-2026",
+        "/news/pittsburgh-farmers-markets-fall-four-shopping-options",
+        "/news/grow-pittsburgh-garden-primer-phipps-homegrown-winter-2027"
+      ],
+      "source_check": {
+        "date": "2026-12-28",
+        "summary": "Read the farm’s 2027 enrollment notice, New Bethlehem seasonal schedule, dated price list, signup flow, Dec 18 bulletin, host list, policies and collection instructions. Two independent calendar parses counted 59 public listings with one explicitly unavailable. Reconciled 30, 57 and 39 entries, flagged both market weekends versus weekday fall plans, three stairs warnings, two historical notes and the large-box size difference. Calculated per-trip, seasonal and annual costs without publishing host house numbers or placing an order."
+      },
+      "original_publication_date": "2026-12-28",
+      "search_console": {
+        "status": "Pending direct inspection",
+        "next_check": "2026-12-31"
+      }
+    },
+    {
+      "section": "news",
+      "slug": "pittsburgh-private-escape-rooms-three-group-options",
+      "url": "https://www.thepittsburghwire.com/news/pittsburgh-private-escape-rooms-three-group-options",
+      "status": "updated_verified",
+      "production_commit": "f4c7eb2e8b61e6b3a5e2dc96aba709932a45d70a",
+      "content_review": "Compared named operators’ current public offerings, group minimums and schedule differences for a date in early January. Recomputed two-person admission examples, separated seasonal booking inventory from capacity and checked the operator view only. No transaction.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/pittsburgh-private-escape-rooms-three-group-options",
+        "verified_at": "2026-12-29T00:21:37.412266+00:00",
+        "http": 200,
+        "words": 2723,
+        "body_sha256": "ff5f5d1c9316f9649585c06c19c3034fd3ff7715499d4263ce8a474cb7f7ec86",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-28"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_after_three_lead_paragraphs": 2583,
+        "rendered_html_paragraph_count_with_jumps": 2753,
+        "visible_paragraph_words_chrome": 2723,
+        "count_note": "Counted visible main paragraphs. Excluded headings, related links and surrounding layout.",
+        "horizontal_overflow_px": 0,
+        "broken_fragment_targets": 0,
+        "main_sitemap_occurrences": 1,
+        "news_sitemap_occurrences": 0,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission.",
+        "brave_at": "2026-12-29T00:21:49.416Z",
+        "date_modified": "2026-12-28"
+      },
+      "follow_up_check_from": "2026-12-29",
+      "follow_up": "Recheck regular rates and New Year holiday exceptions Dec 29–31. Validate Jan 9 calendars Jan 2 and Jan 8, remove after Jan 9 and verify cancellation and age terms.",
+      "follow_up_sources": [
+        "https://www.escaperoompgh.com/booking/",
+        "https://www.escaperoompgh.com/faq/",
+        "https://www.escaperoompgh.com/rooms/",
+        "https://puzzleroompittsburgh.com/escape-rooms/christmas-countdown/",
+        "https://puzzleroompittsburgh.com/faq/",
+        "https://puzzleroompittsburgh.com/contact/",
+        "https://puzzleroompittsburgh.com/escape-rooms/escape-the-undead/",
+        "https://puzzleroompittsburgh.com/birthday-party/",
+        "https://puzzleroompittsburgh.com/escape-rooms/",
+        "https://puzzleroompittsburgh.com/escape-rooms/fumble-in-the-yard/",
+        "https://breakoutgames.com/pittsburgh/celebrate",
+        "https://breakoutgames.com/blog/how-much-does-an-escape-room-cost-for-a-group",
+        "https://breakoutgames.com/pittsburgh/escape",
+        "https://breakoutgames.com/pittsburgh/bookings",
+        "https://breakoutgames.com/pittsburgh/directions",
+        "https://breakoutgames.com/pittsburgh/waivers",
+        "https://breakoutgames.com/pittsburgh/team-building"
+      ],
+      "related_links": [
+        "/news/pittsburgh-restaurants-private-dining-rooms-six-options",
+        "/news/pittsburgh-bowling-three-centers-hours-booking",
+        "/news/pittsburgh-indoor-climbing-two-first-visit-options"
+      ],
+      "source_check": {
+        "date": "2026-12-28",
+        "summary": "Compared named operators’ current public offerings, group minimums and schedule differences for a date in early January. Recomputed two-person admission examples, separated seasonal booking inventory from capacity and checked the operator view only. No transaction."
+      },
+      "original_publication_date": "2026-10-10",
+      "follow_up_completed_on": "2026-12-28",
+      "previous_version": "Existing editorial page. Persistent URL and actual reporting update date.",
+      "search_console": {
+        "status": "Pending direct inspection",
+        "next_check": "2026-12-31"
+      }
+    },
+    {
+      "section": "news",
+      "slug": "pittsburgh-bakeries-bread-pastries-cake-five-stops",
+      "url": "https://www.thepittsburghwire.com/news/pittsburgh-bakeries-bread-pastries-cake-five-stops",
+      "status": "updated_verified",
+      "production_commit": "f4c7eb2e8b61e6b3a5e2dc96aba709932a45d70a",
+      "content_review": "Operator pricing, lead times, January king cake, holiday hours and sold-out order exceptions across six local bakeries, including a $15 small-group pastry calculation, quantities and cake sizing. Original URL, headline coverage and October 9 publication retained where applicable.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/pittsburgh-bakeries-bread-pastries-cake-five-stops",
+        "verified_at": "2026-12-29T00:21:37.418627+00:00",
+        "http": 200,
+        "words": 2944,
+        "body_sha256": "5b53a8700c7435df2ddbb1c2497469e7027ff8c9ccd3170cb7b653688a12160a",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-28"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_after_three_lead_paragraphs": 2754,
+        "rendered_html_paragraph_count_with_jumps": 2973,
+        "visible_paragraph_words_chrome": 2944,
+        "count_note": "Counted visible main paragraphs. Excluded headings, related links and surrounding layout.",
+        "horizontal_overflow_px": 0,
+        "broken_fragment_targets": 0,
+        "main_sitemap_occurrences": 1,
+        "news_sitemap_occurrences": 0,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission.",
+        "brave_at": "2026-12-29T00:21:50.915Z",
+        "date_modified": "2026-12-28"
+      },
+      "follow_up_check_from": "2026-12-29",
+      "follow_up": "Review Dec 29 and Dec 31 hours, Jan 1 through 6 order limits, Jan 9 and 10, Jan 16 and Jan 30 to Feb 1. Retire elapsed New Year and January pickup examples, check king cake and order intake.",
+      "follow_up_sources": [
+        "https://lagourmandinebakery.com/limited-time-offerings",
+        "https://lagourmandinebakery.com/special-orders/cakes",
+        "https://lagourmandinebakery.com/#locations",
+        "https://www.thebutterwoodbakeconsortium.com/product-page/cake-slice",
+        "https://www.thebutterwoodbakeconsortium.com/shop",
+        "https://www.thebutterwoodbakeconsortium.com/product-page/tea-cakes",
+        "https://www.thebutterwoodbakeconsortium.com/about",
+        "https://www.thebutterwoodbakeconsortium.com/product-page/9-whole-cake",
+        "https://www.thebutterwoodbakeconsortium.com/custom-orders",
+        "https://fivepointsartisanbakeshop.com/",
+        "https://www.gabyetjules.com/locations/squirrel-hill/",
+        "https://gabyetjules.com/local-pickup-delivery/",
+        "https://www.madeleinepgh.com/catering",
+        "https://www.madeleinepgh.com/menus",
+        "https://www.madeleinepgh.com/hours-location",
+        "https://paddycakebakery.com/decorated-cakes/",
+        "https://paddycakebakery.com/",
+        "https://paddycakebakery.com/contact-us/",
+        "https://lagourmandinebakery.com/same-day-pick-up"
+      ],
+      "related_links": [
+        "/news/highmark-first-night-pittsburgh-new-years-eve-2027",
+        "/news/pittsburgh-christmas-new-years-holiday-services-2026-2027",
+        "/news/lawrenceville-romance-bookstores-two-shopping-options",
+        "/news/pittsburgh-free-winter-bird-walks-january-2027",
+        "/news/pittsburgh-library-yarn-swaps-knitting-crochet-january-2027"
+      ],
+      "source_check": {
+        "date": "2026-12-28",
+        "summary": "Operator pricing, lead times, January king cake, holiday hours and sold-out order exceptions across six local bakeries, including a $15 small-group pastry calculation, quantities and cake sizing. Original URL, headline coverage and October 9 publication retained where applicable."
+      },
+      "original_publication_date": "2026-10-09",
+      "follow_up_completed_on": "2026-12-28",
+      "previous_version": "Existing editorial page. Persistent URL and actual reporting update date.",
+      "search_console": {
+        "status": "Pending direct inspection",
+        "next_check": "2026-12-31"
+      }
+    },
+    {
+      "section": "news",
+      "slug": "pittsburgh-pho-three-menu-options",
+      "url": "https://www.thepittsburghwire.com/news/pittsburgh-pho-three-menu-options",
+      "status": "updated_verified",
+      "production_commit": "f4c7eb2e8b61e6b3a5e2dc96aba709932a45d70a",
+      "content_review": "Read public pickup calendars, store menus and independent venue schedules. Compared traditional pho and egg noodle dishes and price totals for two, distinguished calendar slots from room hours and identified the exact start and finish for a January recreation day and museum evening. No purchase or call.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/pittsburgh-pho-three-menu-options",
+        "verified_at": "2026-12-29T00:21:37.424320+00:00",
+        "http": 200,
+        "words": 2975,
+        "body_sha256": "768bac82367c69bdaee64704a64bbc87d17a005c06618ac38783fcd0566d23b5",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-28"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_after_three_lead_paragraphs": 2834,
+        "rendered_html_paragraph_count_with_jumps": 3004,
+        "visible_paragraph_words_chrome": 2975,
+        "count_note": "Counted visible main paragraphs. Excluded headings, related links and surrounding layout.",
+        "horizontal_overflow_px": 0,
+        "broken_fragment_targets": 0,
+        "main_sitemap_occurrences": 1,
+        "news_sitemap_occurrences": 0,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission.",
+        "brave_at": "2026-12-29T00:21:57.483Z",
+        "date_modified": "2026-12-28"
+      },
+      "follow_up_check_from": "2026-12-29",
+      "follow_up": "Check menus and holiday service Dec 29 to Jan 1; retire New Year hours and recheck county skating Jan 2–3. Refresh Jan 5, Jan 20–22 and after the History Center event. Confirm updated prices and pickup terms.",
+      "follow_up_sources": [
+        "https://pos.chowbus.com/online-ordering/store/Pho-Van/23991",
+        "https://pos.chowbus.com/online-ordering/store/YOYO-Panda/22261",
+        "https://ordermaikuvietnamesepho.com/menu",
+        "https://ordermaikuvietnamesepho.com/",
+        "https://order.simplemenu.com/store/2540",
+        "https://ordermaikuvietnamesepho.com/contact",
+        "https://www.phopittsburgh.com/",
+        "https://www.yoyopandapgh.com/",
+        "https://www.alleghenycounty.us/Parks-and-Events/Activities/Ice-Skating-and-Hockey",
+        "https://www.heinzhistorycenter.org/event/third-thursdays-01212027/",
+        "https://www.heinzhistorycenter.org/visit/heinz-history-center/",
+        "https://www.heinzhistorycenter.org/visit/heinz-history-center/directions-parking/"
+      ],
+      "related_links": [
+        "/news/highmark-first-night-pittsburgh-new-years-eve-2027",
+        "/news/north-park-south-park-ice-skating-holiday-hours-prices-2026-2027",
+        "/news/heinz-history-center-third-thursdays-hours-rad-pass-pittsburgh-2027",
+        "/news/pittsburgh-ramen-nanban-fujiya-menu-comparison"
+      ],
+      "source_check": {
+        "date": "2026-12-28",
+        "summary": "Read public pickup calendars, store menus and independent venue schedules. Compared traditional pho and egg noodle dishes and price totals for two, distinguished calendar slots from room hours and identified the exact start and finish for a January recreation day and museum evening. No purchase or call."
+      },
+      "original_publication_date": "2026-10-13",
+      "follow_up_completed_on": "2026-12-28",
+      "previous_version": "Existing editorial page. Persistent URL and actual reporting update date.",
+      "search_console": {
+        "status": "Pending direct inspection",
+        "next_check": "2026-12-31"
+      }
+    }
+  ],
+  "search_submission_receipts": {
+    "date": "2026-12-28",
+    "indexnow": {
+      "http_status": 200,
+      "canonical_urls": [
+        "https://www.thepittsburghwire.com/news/pittsburgh-csa-pickup-days-who-cooks-for-you-farm-january-2027",
+        "https://www.thepittsburghwire.com/news/pittsburgh-private-escape-rooms-three-group-options",
+        "https://www.thepittsburghwire.com/news/pittsburgh-bakeries-bread-pastries-cake-five-stops",
+        "https://www.thepittsburghwire.com/news/pittsburgh-pho-three-menu-options"
+      ],
+      "receipts": [
+        {
+          "urls": [
+            "https://www.thepittsburghwire.com/news/pittsburgh-csa-pickup-days-who-cooks-for-you-farm-january-2027",
+            "https://www.thepittsburghwire.com/news/pittsburgh-private-escape-rooms-three-group-options",
+            "https://www.thepittsburghwire.com/news/pittsburgh-bakeries-bread-pastries-cake-five-stops",
+            "https://www.thepittsburghwire.com/news/pittsburgh-pho-three-menu-options"
+          ],
+          "submitted": "2026-12-29T00:21:38.691860+00:00",
+          "key_checked": true,
+          "http": 200,
+          "response": ""
+        }
+      ]
+    },
+    "brave": {
+      "directly_accepted_urls": [
+        "https://www.thepittsburghwire.com/news/pittsburgh-csa-pickup-days-who-cooks-for-you-farm-january-2027",
+        "https://www.thepittsburghwire.com/news/pittsburgh-private-escape-rooms-three-group-options",
+        "https://www.thepittsburghwire.com/news/pittsburgh-bakeries-bread-pastries-cake-five-stops",
+        "https://www.thepittsburghwire.com/news/pittsburgh-pho-three-menu-options"
+      ],
+      "confirmation": "Success. Thank you for your submission.",
+      "confirmations": [
+        {
+          "url": "https://www.thepittsburghwire.com/news/pittsburgh-csa-pickup-days-who-cooks-for-you-farm-january-2027",
+          "confirmed_at": "2026-12-29T00:21:47.910Z",
+          "confirmation": "Success. Thank you for your submission."
+        },
+        {
+          "url": "https://www.thepittsburghwire.com/news/pittsburgh-private-escape-rooms-three-group-options",
+          "confirmed_at": "2026-12-29T00:21:49.416Z",
+          "confirmation": "Success. Thank you for your submission."
+        },
+        {
+          "url": "https://www.thepittsburghwire.com/news/pittsburgh-bakeries-bread-pastries-cake-five-stops",
+          "confirmed_at": "2026-12-29T00:21:50.915Z",
+          "confirmation": "Success. Thank you for your submission."
+        },
+        {
+          "url": "https://www.thepittsburghwire.com/news/pittsburgh-pho-three-menu-options",
+          "confirmed_at": "2026-12-29T00:21:57.483Z",
+          "confirmation": "Success. Thank you for your submission."
+        }
+      ]
+    },
+    "follow_up_batches": [
+      {
+        "date": "2026-12-28",
+        "urls": [
+          "https://www.thepittsburghwire.com/",
+          "https://www.thepittsburghwire.com/news/",
+          "https://www.thepittsburghwire.com/news/arts-culture/",
+          "https://www.thepittsburghwire.com/news/neighborhoods/",
+          "https://www.thepittsburghwire.com/news/business/",
+          "https://www.thepittsburghwire.com/news/people/"
+        ],
+        "indexnow_http_status": 200,
+        "brave_direct_confirmed": true,
+        "receipts": [
+          {
+            "url": "https://www.thepittsburghwire.com/",
+            "confirmed_at": "2026-12-29T00:21:58.966Z",
+            "confirmation": "Success. Thank you for your submission."
+          },
+          {
+            "url": "https://www.thepittsburghwire.com/news/",
+            "confirmed_at": "2026-12-29T00:22:00.451Z",
+            "confirmation": "Success. Thank you for your submission."
+          },
+          {
+            "url": "https://www.thepittsburghwire.com/news/arts-culture/",
+            "confirmed_at": "2026-12-29T00:22:01.935Z",
+            "confirmation": "Success. Thank you for your submission."
+          },
+          {
+            "url": "https://www.thepittsburghwire.com/news/neighborhoods/",
+            "confirmed_at": "2026-12-29T00:22:03.415Z",
+            "confirmation": "Success. Thank you for your submission."
+          },
+          {
+            "url": "https://www.thepittsburghwire.com/news/business/",
+            "confirmed_at": "2026-12-29T00:22:04.917Z",
+            "confirmation": "Success. Thank you for your submission."
+          },
+          {
+            "url": "https://www.thepittsburghwire.com/news/people/",
+            "confirmed_at": "2026-12-29T00:22:06.580Z",
+            "confirmation": "Success. Thank you for your submission."
+          }
+        ]
+      }
+    ]
+  },
+  "direct_brave_remaining": 0,
+  "updated_navigation": {
+    "verification": [
+      {
+        "url": "https://www.thepittsburghwire.com/",
+        "status": 200,
+        "canonical": "https://www.thepittsburghwire.com/",
+        "verified": "2026-12-29T00:21:37.220746+00:00",
+        "linked": [
+          "https://www.thepittsburghwire.com/news/business/",
+          "https://www.thepittsburghwire.com/news/real-estate/",
+          "https://www.thepittsburghwire.com/news/development/",
+          "https://www.thepittsburghwire.com/news/people/",
+          "https://www.thepittsburghwire.com/news/union-project-pittsburgh-pottery-sale-application-january-2027",
+          "https://www.thepittsburghwire.com/news/rivers-of-steel-museum-archives-fellowship-pittsburgh-december-2026",
+          "https://www.thepittsburghwire.com/news/prt-readyfare-connectcard-pittsburgh-december-31-switch-2026",
+          "https://www.thepittsburghwire.com/news/pittsburgh-zoo-teen-docent-volunteer-application-january-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-zoo-kamin-gift-orangutans-2026",
+          "https://www.thepittsburghwire.com/news/pittsburgh-per-scholas-free-tech-training-january-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-first-time-homebuyer-down-payment-assistance",
+          "https://www.thepittsburghwire.com/news/station-square-pittsburgh-redevelopment-tif-plan-december-2026",
+          "https://www.thepittsburghwire.com/news/mellon-square-smithfield-street-restaurant-grant-pittsburgh",
+          "https://www.thepittsburghwire.com/news/westmoreland-museum-mlk-day-open-house-january-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-opera-partenope-capa-tickets-january-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-library-yarn-swaps-knitting-crochet-january-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-governors-school-sciences-carnegie-mellon-january-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-glass-center-scholarships-january-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-foundation-trade-school-scholarship-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-foundation-fall-grants-food-access-arts-december-2026",
+          "https://www.thepittsburghwire.com/news/pittsburgh-ellies-pet-pantry-stuff-a-doghouse-january-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-csa-pickup-days-who-cooks-for-you-farm-january-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-clo-academy-summer-camps-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-chess-club-january-open-house-beginner-classes-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-center-for-creative-reuse-january-donations-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-botanic-garden-january-family-programs-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-allegheny-county-dog-license-2027-prices-renewal-january",
+          "https://www.thepittsburghwire.com/news/phipps-winter-lights-orchids-pittsburgh-january-2027",
+          "https://www.thepittsburghwire.com/news/phipps-native-plant-conference-pittsburgh-2027",
+          "https://www.thepittsburghwire.com/news/old-allegheny-county-jail-museum-pittsburgh-visits-january-2027",
+          "https://www.thepittsburghwire.com/news/north-park-south-park-ice-skating-holiday-hours-prices-2026-2027",
+          "https://www.thepittsburghwire.com/news/north-hills-community-outreach-pantry-dates-allison-park-millvale-january-2027",
+          "https://www.thepittsburghwire.com/news/noon-years-eve-pittsburgh-kids-free-parties-december-31-2026",
+          "https://www.thepittsburghwire.com/news/national-aviary-internship-open-house-pittsburgh-january-2027",
+          "https://www.thepittsburghwire.com/news/millvale-free-guitar-classes-etna-ukulele-january-2027",
+          "https://www.thepittsburghwire.com/news/literacy-pittsburgh-tutor-training-beechview-shaler-oakland-2027",
+          "https://www.thepittsburghwire.com/news/let-freedom-sing-pittsburgh-mlk-day-kelly-strayhorn-january-2027",
+          "https://www.thepittsburghwire.com/news/grow-pittsburgh-garden-primer-phipps-homegrown-winter-2027",
+          "https://www.thepittsburghwire.com/news/community-kitchen-pittsburgh-hazelwood-cooking-essentials-winter-2027",
+          "https://www.thepittsburghwire.com/news/carnegie-museum-free-science-seminars-pittsburgh-2027",
+          "https://www.thepittsburghwire.com/news/assemble-six-inch-art-show-garfield-pittsburgh-2027",
+          "https://www.thepittsburghwire.com/news/andy-warhol-museum-teen-dj-academy-pittsburgh-2027",
+          "https://www.thepittsburghwire.com/news/three-rivers-arts-festival-juried-visual-art-exhibition-2027",
+          "https://www.thepittsburghwire.com/news/story-club-pittsburgh-free-story-slam-city-of-asylum-january-2027",
+          "https://www.thepittsburghwire.com/news/silver-eye-sistermoon-siri-kaur-pittsburgh-january-2027",
+          "https://www.thepittsburghwire.com/news/sewickley-public-library-winter-reading-2027",
+          "https://www.thepittsburghwire.com/news/transit/",
+          "https://www.thepittsburghwire.com/news/neighborhoods/",
+          "https://www.thepittsburghwire.com/news/arts-culture/",
+          "https://www.thepittsburghwire.com/news/parks/",
+          "https://www.thepittsburghwire.com/news/resident-resources/"
+        ],
+        "links_match": true
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/news/",
+        "status": 200,
+        "canonical": "https://www.thepittsburghwire.com/news/",
+        "verified": "2026-12-29T00:21:37.269829+00:00",
+        "linked": [
+          "https://www.thepittsburghwire.com/news/pittsburgh-csa-pickup-days-who-cooks-for-you-farm-january-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-private-escape-rooms-three-group-options",
+          "https://www.thepittsburghwire.com/news/pittsburgh-bakeries-bread-pastries-cake-five-stops",
+          "https://www.thepittsburghwire.com/news/pittsburgh-pho-three-menu-options"
+        ],
+        "links_match": true
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/news/arts-culture/",
+        "status": 200,
+        "canonical": "https://www.thepittsburghwire.com/news/arts-culture/",
+        "verified": "2026-12-29T00:21:37.190631+00:00",
+        "linked": [
+          "https://www.thepittsburghwire.com/news/pittsburgh-csa-pickup-days-who-cooks-for-you-farm-january-2027"
+        ],
+        "links_match": true
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/news/neighborhoods/",
+        "status": 200,
+        "canonical": "https://www.thepittsburghwire.com/news/neighborhoods/",
+        "verified": "2026-12-29T00:21:37.219745+00:00",
+        "linked": [
+          "https://www.thepittsburghwire.com/news/pittsburgh-private-escape-rooms-three-group-options"
+        ],
+        "links_match": true
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/news/business/",
+        "status": 200,
+        "canonical": "https://www.thepittsburghwire.com/news/business/",
+        "verified": "2026-12-29T00:21:37.113133+00:00",
+        "linked": [
+          "https://www.thepittsburghwire.com/news/pittsburgh-bakeries-bread-pastries-cake-five-stops",
+          "https://www.thepittsburghwire.com/news/pittsburgh-pho-three-menu-options"
+        ],
+        "links_match": true
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/news/people/",
+        "status": 200,
+        "canonical": "https://www.thepittsburghwire.com/news/people/",
+        "verified": "2026-12-29T00:21:37.271631+00:00",
+        "linked": [
+          "https://www.thepittsburghwire.com/news/pittsburgh-csa-pickup-days-who-cooks-for-you-farm-january-2027"
+        ],
+        "links_match": true
+      }
+    ],
+    "indexnow_http": 200,
+    "brave_direct_confirmed": true,
+    "submitted": "2026-12-29T00:21:38.704300+00:00",
+    "receipt": {
+      "urls": [
+        "https://www.thepittsburghwire.com/",
+        "https://www.thepittsburghwire.com/news/",
+        "https://www.thepittsburghwire.com/news/arts-culture/",
+        "https://www.thepittsburghwire.com/news/neighborhoods/",
+        "https://www.thepittsburghwire.com/news/business/",
+        "https://www.thepittsburghwire.com/news/people/"
+      ],
+      "submitted": "2026-12-29T00:21:38.704300+00:00",
+      "key_checked": true,
+      "http": 200,
+      "response": ""
+    },
+    "scope": "Directory cards and links verified live."
+  },
+  "preflight": {
+    "repeatable_search_benchmarks": {
+      "measurement": "Chrome Google Web. Record exact story and first Wire host separately. Compare the three highest linked web results by publisher, location and date. Benchmark only when linked results are readable.",
+      "entries": [
+        {
+          "slug": "pittsburgh-csa-pickup-days-who-cooks-for-you-farm-january-2027",
+          "section": "news",
+          "query": "Pittsburgh CSA 2027 pickup days and prices Who Cooks For You Farm enrollment",
+          "canonical_url": "https://www.thepittsburghwire.com/news/pittsburgh-csa-pickup-days-who-cooks-for-you-farm-january-2027",
+          "next_check": "2027-01-04",
+          "capture": "Collect the first public Google Web heading list in Chrome. Retain the Pittsburgh location and local program or event date. No result position claimed at publication."
+        },
+        {
+          "slug": "pittsburgh-private-escape-rooms-three-group-options",
+          "section": "news",
+          "query": "Pittsburgh escape rooms private for two minimum cost Saturday January 2027",
+          "canonical_url": "https://www.thepittsburghwire.com/news/pittsburgh-private-escape-rooms-three-group-options",
+          "next_check": "2027-01-04",
+          "capture": "Collect the first public Google Web heading list in Chrome. Retain the Pittsburgh location and local program or event date. No result position claimed at publication."
+        },
+        {
+          "slug": "pittsburgh-bakeries-bread-pastries-cake-five-stops",
+          "section": "news",
+          "query": "galette des rois Pittsburgh bakery January order hours",
+          "canonical_url": "https://www.thepittsburghwire.com/news/pittsburgh-bakeries-bread-pastries-cake-five-stops",
+          "next_check": "2027-01-04",
+          "capture": "Collect the first public Google Web heading list in Chrome. Retain the Pittsburgh location and local program or event date. No result position claimed at publication."
+        },
+        {
+          "slug": "pittsburgh-pho-three-menu-options",
+          "section": "news",
+          "query": "Pittsburgh pho for two Strip District pickup prices January",
+          "canonical_url": "https://www.thepittsburghwire.com/news/pittsburgh-pho-three-menu-options",
+          "next_check": "2027-01-04",
+          "capture": "Collect the first public Google Web heading list in Chrome. Retain the Pittsburgh location and local program or event date. No result position claimed at publication."
+        }
+      ]
+    }
+  },
+  "newsroom_evidence": {
+    "clock": "Mon Dec 28, Pittsburgh local time. Mobile Chrome public price sheet and pickup directory, holiday menus and bookings checked without contacting customers, creating accounts, making reservations or buying anything.",
+    "research": "New coverage of Jan 4 seasonal registration analyzed public directory listings as separate pickup schedules grouped into one day all year, multiple weekdays and short seasons. No private host information. Compared groups and seasonal distribution counts with an independent parse and reviewed phone rendering at four widths. Three existing comparison stories newly reported and checked on site.",
+    "schedule_check": {
+      "directory_rows": 59,
+      "included": 58,
+      "rejected_unavailable": 1,
+      "all_season": 28,
+      "consistent_days": 10,
+      "changing_days": 18,
+      "single_or_two_seasons": 30,
+      "spring": 30,
+      "summer": 57,
+      "fall": 39,
+      "method": "Count by stop and season, no capacity inferred. Standard pricing before extras. Verified 35 weekly visits across combined seasons."
+    }
+  }
+}
