@@ -1,0 +1,638 @@
+{
+  "date": "2026-12-28",
+  "status": "published_verified",
+  "production_commit": "08bf16ebafe9421744c43173f0a80c35571ceb7e",
+  "quality_check": "Production body, sitemap, canonical and mobile Chrome paragraph checks. Each article exceeded 2000 words after excluding the first three paragraphs.",
+  "entries": [
+    {
+      "section": "news",
+      "slug": "pittsburgh-concert-society-young-artist-auditions-2027",
+      "url": "https://www.thepittsburghwire.com/news/pittsburgh-concert-society-young-artist-auditions-2027",
+      "status": "published_verified",
+      "production_commit": "08bf16ebafe9421744c43173f0a80c35571ceb7e",
+      "content_review": "Compared two levels of classical auditions with the Pittsburgh piano teachers’ four levels and their filing rules. Matched a 2026 winners bill with SLB’s Dec 12 recording. Read the actual applications, fee tables and conflicting Young Artist limits, distinguished ensemble caps and the dates when fees, applications and performances occur.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/pittsburgh-concert-society-young-artist-auditions-2027",
+        "verified_at": "2026-12-29T00:57:40.996219+00:00",
+        "http": 200,
+        "words": 2894,
+        "body_sha256": "25d6e982936c54ababc9727a0bc178b651657b9d64e69c3af0ff17ccd681446c",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-28"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_after_three_lead_paragraphs": 2730,
+        "rendered_html_paragraph_count_with_jumps": 2919,
+        "visible_paragraph_words_chrome": 2894,
+        "count_note": "Counted visible main paragraphs. Excluded headings, related links and surrounding layout.",
+        "horizontal_overflow_px": 0,
+        "broken_fragment_targets": 0,
+        "main_sitemap_occurrences": 1,
+        "news_sitemap_occurrences": 1,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission.",
+        "brave_at": "2026-12-29T00:57:48.214Z",
+        "date_modified": "2026-12-28"
+      },
+      "follow_up_check_from": "2027-01-22",
+      "follow_up": "Compare PCS age, residency and capacity pages Jan 22–25, verify the application link on Jan 25. Monitor waitlist weekly, close Feb 22–23. Check March 6–7 and 15, 21 and April 4, 10, 16–17 and 24 for concert changes, fee updates and retirement. Confirm April piano levels, membership and deadlines before recirculating.",
+      "follow_up_sources": [
+        "https://pittsburghconcertsociety.org/young-artist-application/",
+        "https://slbradio.org/events/event/pittsburgh-concert-society-xudong-zhou/",
+        "https://pittsburghconcertsociety.org/event/ywc-3-29-26/",
+        "https://pittsburghconcertsociety.org/pcs-2026-young-artists-winners-at-slb-radio/",
+        "https://pittsburghconcertsociety.org/pcs-2026-2027-season/",
+        "https://pittsburghconcertsociety.org/about/",
+        "https://pittsburghconcertsociety.org/auditions/",
+        "https://pittsburghconcertsociety.org/",
+        "https://pittsburghconcertsociety.org/wp-content/uploads/2016/06/style_sheet_1.pdf",
+        "https://pittsburghconcertsociety.org/wp-content/uploads/2016/06/cram_guide_0.pdf",
+        "https://pittsburghconcertsociety.org/major-artist-application/",
+        "https://www.pittsburghpianoteachers.org/solo-performance",
+        "https://pittsburghconcertsociety.org/concerts/"
+      ],
+      "related_links": [
+        "/news/pittsburgh-symphony-library-concerts-2027-hill-district",
+        "/news/pittsburgh-opera-partenope-capa-tickets-january-2027"
+      ],
+      "source_check": {
+        "date": "2026-12-28",
+        "summary": "Compared two levels of classical auditions with the Pittsburgh piano teachers’ four levels and their filing rules. Matched a 2026 winners bill with SLB’s Dec 12 recording. Read the actual applications, fee tables and conflicting Young Artist limits, distinguished ensemble caps and the dates when fees, applications and performances occur."
+      },
+      "original_publication_date": "2026-12-28",
+      "search_console": {
+        "status": "Pending direct inspection",
+        "next_check": "2026-12-31"
+      }
+    },
+    {
+      "section": "news",
+      "slug": "pittsburgh-museums-rainy-day-five-options",
+      "url": "https://www.thepittsburghwire.com/news/pittsburgh-museums-rainy-day-five-options",
+      "status": "updated_verified",
+      "production_commit": "08bf16ebafe9421744c43173f0a80c35571ceb7e",
+      "content_review": "Cross-checked Carnegie International and The Hidden Shift closing Jan 3, Oakland Dec 29 and New Year hours, Frick tour status and History Center child admission. Compared visitor costs and travel. Left Warhol Jan 1 unconfirmed because year did not match.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/pittsburgh-museums-rainy-day-five-options",
+        "verified_at": "2026-12-29T00:57:41.005373+00:00",
+        "http": 200,
+        "words": 3034,
+        "body_sha256": "0378223fc815f31c236f086f22916656fb7c04af1faf2440efd5dfbf18c41a41",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-28"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_after_three_lead_paragraphs": 2843,
+        "rendered_html_paragraph_count_with_jumps": 3062,
+        "visible_paragraph_words_chrome": 3034,
+        "count_note": "Counted visible main paragraphs. Excluded headings, related links and surrounding layout.",
+        "horizontal_overflow_px": 0,
+        "broken_fragment_targets": 0,
+        "main_sitemap_occurrences": 1,
+        "news_sitemap_occurrences": 0,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission.",
+        "brave_at": "2026-12-29T00:57:49.677Z",
+        "date_modified": "2026-12-28"
+      },
+      "follow_up_check_from": "2026-12-29",
+      "follow_up": "Check Warhol Jan 1 hours Dec 29–31. Retire Jan 3 exhibitions on Jan 4, Carnegie Trees Jan 11. Recheck Frick tours Jan 12 and Dandy Andy Jan 30. Verify public hours and family offers weekly.",
+      "follow_up_sources": [
+        "https://www.warhol.org/museum-admission/",
+        "https://carnegiemnh.org/visitor-information/",
+        "https://radpass.org/faq/",
+        "https://www.heinzhistorycenter.org/families/frequently-asked-questions/",
+        "https://www.heinzhistorycenter.org/whats-on/history-center/exhibits/mister-rogers-neighborhood/",
+        "https://www.heinzhistorycenter.org/visit/sports-museum/",
+        "https://www.heinzhistorycenter.org/visit/heinz-history-center/",
+        "https://press.warhol.org/press/museum-press-kit/",
+        "https://www.warhol.org/tips-for-visiting/",
+        "https://www.warhol.org/calendar/list/?tribe-bar-date=2027-01-01",
+        "https://carnegieart.org/visit/come-visit/",
+        "https://carnegiemnh.org/event/wintertide-2026-2026-12-29/",
+        "https://carnegieart.org/winter/winter-wonder/",
+        "https://www.thefrickpittsburgh.org/general-site-admission-ticket-faq",
+        "https://www.thefrickpittsburgh.org/Exhibition-Tapun-Sa-Win",
+        "https://www.thefrickpittsburgh.org/plan-your-visit",
+        "https://www.thefrickpittsburgh.org/Event-Signature-Clayton-Tour-Experience-Gilded-Not-Golden",
+        "https://mattress.org/art/on-view-mattress-factory-contemporary-art-in-pittsburgh/",
+        "https://mattress.org/exhibition/9016/",
+        "https://mattress.org/visit/"
+      ],
+      "related_links": [
+        "/news/pittsburgh-rad-pass-library-card-tickets-guide",
+        "/news/heinz-history-center-third-thursdays-hours-rad-pass-pittsburgh-2027",
+        "/news/59th-carnegie-international-pittsburgh-art-2026/",
+        "/news/jerry-pinkney-watercolors-frick-pittsburgh-2027",
+        "/news/strip-district-food-guide-pittsburgh"
+      ],
+      "source_check": {
+        "date": "2026-12-28",
+        "summary": "Cross-checked Carnegie International and The Hidden Shift closing Jan 3, Oakland Dec 29 and New Year hours, Frick tour status and History Center child admission. Compared visitor costs and travel. Left Warhol Jan 1 unconfirmed because year did not match."
+      },
+      "original_publication_date": "2026-10-09",
+      "follow_up_completed_on": "2026-12-28",
+      "previous_version": "Existing editorial page. Persistent URL and actual reporting update date.",
+      "search_console": {
+        "status": "Pending direct inspection",
+        "next_check": "2026-12-31"
+      }
+    },
+    {
+      "section": "news",
+      "slug": "pittsburgh-record-shops-concert-visit-guide",
+      "url": "https://www.thepittsburghwire.com/news/pittsburgh-record-shops-concert-visit-guide",
+      "status": "updated_verified",
+      "production_commit": "08bf16ebafe9421744c43173f0a80c35571ceb7e",
+      "content_review": "Compared Pittsburgh record shopping to specific winter concert dates. Checked admission, door times, dated performer information, store access and neighborhood travel against operator sources. Identified a conflicting pair of show listings.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/pittsburgh-record-shops-concert-visit-guide",
+        "verified_at": "2026-12-29T00:57:41.012900+00:00",
+        "http": 200,
+        "words": 2947,
+        "body_sha256": "e40879517f6f8f1232527f533b8a3d56e0b19171dc00bd36f33c50b15e783ec3",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-28"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_after_three_lead_paragraphs": 2764,
+        "rendered_html_paragraph_count_with_jumps": 2978,
+        "visible_paragraph_words_chrome": 2947,
+        "count_note": "Counted visible main paragraphs. Excluded headings, related links and surrounding layout.",
+        "horizontal_overflow_px": 0,
+        "broken_fragment_targets": 0,
+        "main_sitemap_occurrences": 1,
+        "news_sitemap_occurrences": 0,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission.",
+        "brave_at": "2026-12-29T00:57:51.177Z",
+        "date_modified": "2026-12-28"
+      },
+      "follow_up_check_from": "2026-12-29",
+      "follow_up": "Confirm promoter and ticket links Dec 29–31. Retire New Year’s Eve Jan 1. Refresh store hours Jan 3, 10, 17 and 24. Recheck Eliza Edens date with both calendars and seller, January 17 show and Jan 18 record before and after release. Update Jan 20–21 and Feb 17–18 concert details.",
+      "follow_up_sources": [
+        "https://www.thegovernmentcenter.com/",
+        "https://www.thegovernmentcenter.com/events/john-davis-the-cicadas-peter-peter-hughes",
+        "https://events.humanitix.com/john-davis-and-the-cicadas-peter-peter-hughes",
+        "https://events.humanitix.com/john-davis-and-the-cicadas-peter-peter-hughes/tickets",
+        "https://peterpeterhughes.bandcamp.com/album/half-staff-blues",
+        "https://hellbendervinyl.com/pages/pittsburgh",
+        "https://hellbendervinyl.com/pages/about",
+        "https://johnhdavis.com/2026/11/14/tour-announcement/",
+        "https://jdsoundbite.bandcamp.com/album/i-saw-sonora-hypnotized",
+        "https://www.thegovernmentcenter.com/event/list",
+        "https://www.thegovernmentcenter.com/events/eliza-edens-julianna-warner-vireo",
+        "https://events.humanitix.com/eliza-edens-julianna-warner-vireo",
+        "https://www.thegovernmentcenter.com/contact",
+        "https://www.thegovernmentcenter.com/about",
+        "https://www.preservingconcerts.com/about-1",
+        "https://www.preservingconcerts.com/services-7",
+        "https://druskyentertainment.com/event/divorced-dad-rock-new-years-eve/preserving/",
+        "https://www.preservingconcerts.com/events/divorced-dad-rock-night",
+        "https://www.preservingconcerts.com/contact",
+        "https://www.instagram.com/preservingrecordshop/",
+        "https://druskyentertainment.com/venue/preserving/",
+        "https://druskyentertainment.com/event/annisokay/preserving/",
+        "https://www.preservingconcerts.com/shows"
+      ],
+      "related_links": [
+        "/directory/the-government-center/",
+        "/news/highmark-first-night-pittsburgh-new-years-eve-2027",
+        "/directory/preserving-record-shop/",
+        "/news/pittsburgh-record-stores-three-vinyl-shopping-stops",
+        "/news/pittsburgh-record-collection-selling-guide"
+      ],
+      "source_check": {
+        "date": "2026-12-28",
+        "summary": "Compared Pittsburgh record shopping to specific winter concert dates. Checked admission, door times, dated performer information, store access and neighborhood travel against operator sources. Identified a conflicting pair of show listings."
+      },
+      "original_publication_date": "2026-11-08",
+      "follow_up_completed_on": "2026-12-28",
+      "previous_version": "Existing editorial page. Persistent URL and actual reporting update date.",
+      "search_console": {
+        "status": "Pending direct inspection",
+        "next_check": "2026-12-31"
+      }
+    },
+    {
+      "section": "news",
+      "slug": "pittsburgh-piano-showrooms-used-instruments-event-rentals",
+      "url": "https://www.thepittsburghwire.com/news/pittsburgh-piano-showrooms-used-instruments-event-rentals",
+      "status": "updated_verified",
+      "production_commit": "08bf16ebafe9421744c43173f0a80c35571ceb7e",
+      "content_review": "Checked Strip District inventory versus network-wide Wexford pricing, December clearance and Jan 4 Yamaha deadlines, first-tuning exclusions and performance delivery. Reconciled teacher, venue and piano needs with Young Artist deadlines.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/pittsburgh-piano-showrooms-used-instruments-event-rentals",
+        "verified_at": "2026-12-29T00:57:41.019441+00:00",
+        "http": 200,
+        "words": 2556,
+        "body_sha256": "fde260322a5a2b8c3ff11d3afecca602c6dd6ab05a9b4633f57f44c9db39aea4",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-28"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_after_three_lead_paragraphs": 2423,
+        "rendered_html_paragraph_count_with_jumps": 2583,
+        "visible_paragraph_words_chrome": 2556,
+        "count_note": "Counted visible main paragraphs. Excluded headings, related links and surrounding layout.",
+        "horizontal_overflow_px": 0,
+        "broken_fragment_targets": 0,
+        "main_sitemap_occurrences": 1,
+        "news_sitemap_occurrences": 0,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission.",
+        "brave_at": "2026-12-29T00:57:52.631Z",
+        "date_modified": "2026-12-28"
+      },
+      "follow_up_check_from": "2026-12-30",
+      "follow_up": "Recheck showroom inventory and promotion terms Dec 30–31 and Jan 4–5, remove expired incentives. Verify Jan 11 store hours, Jan 25 auditions, Feb 22 and March 6. Date all used listing examples and replace sold inventory.",
+      "follow_up_sources": [
+        "https://solichmusic.com/",
+        "https://www.fortpittpianoco.com/",
+        "https://solichmusic.com/yamaha-holiday-piano-sale/",
+        "https://www.fortpittpianoco.com/preowned-pianos",
+        "https://solichmusic.com/solich-piano-pittsburgh/",
+        "https://www.ptg.org/ptgmain/piano/care/care-faqs",
+        "https://www.fortpittpianoco.com/contact",
+        "https://solichmusic.com/return-policy/",
+        "https://www.fortpittpianoco.com/rentals",
+        "https://pittsburghconcertsociety.org/young-artist-application/"
+      ],
+      "related_links": [
+        "/directory/fort-pitt-piano-company/",
+        "/news/pittsburgh-piano-tuning-three-service-options",
+        "/news/pittsburgh-event-audio-backline-rental-guide",
+        "/news/pittsburgh-concert-society-young-artist-auditions-2027"
+      ],
+      "source_check": {
+        "date": "2026-12-28",
+        "summary": "Checked Strip District inventory versus network-wide Wexford pricing, December clearance and Jan 4 Yamaha deadlines, first-tuning exclusions and performance delivery. Reconciled teacher, venue and piano needs with Young Artist deadlines."
+      },
+      "original_publication_date": "2026-10-13",
+      "follow_up_completed_on": "2026-12-28",
+      "previous_version": "Existing editorial page. Persistent URL and actual reporting update date.",
+      "search_console": {
+        "status": "Pending direct inspection",
+        "next_check": "2026-12-31"
+      }
+    }
+  ],
+  "search_submission_receipts": {
+    "date": "2026-12-28",
+    "indexnow": {
+      "http_status": 200,
+      "canonical_urls": [
+        "https://www.thepittsburghwire.com/news/pittsburgh-concert-society-young-artist-auditions-2027",
+        "https://www.thepittsburghwire.com/news/pittsburgh-museums-rainy-day-five-options",
+        "https://www.thepittsburghwire.com/news/pittsburgh-record-shops-concert-visit-guide",
+        "https://www.thepittsburghwire.com/news/pittsburgh-piano-showrooms-used-instruments-event-rentals"
+      ],
+      "receipts": [
+        {
+          "urls": [
+            "https://www.thepittsburghwire.com/news/pittsburgh-concert-society-young-artist-auditions-2027",
+            "https://www.thepittsburghwire.com/news/pittsburgh-museums-rainy-day-five-options",
+            "https://www.thepittsburghwire.com/news/pittsburgh-record-shops-concert-visit-guide",
+            "https://www.thepittsburghwire.com/news/pittsburgh-piano-showrooms-used-instruments-event-rentals"
+          ],
+          "submitted": "2026-12-29T00:57:41.691142+00:00",
+          "key_checked": true,
+          "http": 200,
+          "response": ""
+        }
+      ]
+    },
+    "brave": {
+      "directly_accepted_urls": [
+        "https://www.thepittsburghwire.com/news/pittsburgh-concert-society-young-artist-auditions-2027",
+        "https://www.thepittsburghwire.com/news/pittsburgh-museums-rainy-day-five-options",
+        "https://www.thepittsburghwire.com/news/pittsburgh-record-shops-concert-visit-guide",
+        "https://www.thepittsburghwire.com/news/pittsburgh-piano-showrooms-used-instruments-event-rentals"
+      ],
+      "confirmation": "Success. Thank you for your submission.",
+      "confirmations": [
+        {
+          "url": "https://www.thepittsburghwire.com/news/pittsburgh-concert-society-young-artist-auditions-2027",
+          "confirmed_at": "2026-12-29T00:57:48.214Z",
+          "confirmation": "Success. Thank you for your submission."
+        },
+        {
+          "url": "https://www.thepittsburghwire.com/news/pittsburgh-museums-rainy-day-five-options",
+          "confirmed_at": "2026-12-29T00:57:49.677Z",
+          "confirmation": "Success. Thank you for your submission."
+        },
+        {
+          "url": "https://www.thepittsburghwire.com/news/pittsburgh-record-shops-concert-visit-guide",
+          "confirmed_at": "2026-12-29T00:57:51.177Z",
+          "confirmation": "Success. Thank you for your submission."
+        },
+        {
+          "url": "https://www.thepittsburghwire.com/news/pittsburgh-piano-showrooms-used-instruments-event-rentals",
+          "confirmed_at": "2026-12-29T00:57:52.631Z",
+          "confirmation": "Success. Thank you for your submission."
+        }
+      ]
+    },
+    "follow_up_batches": [
+      {
+        "date": "2026-12-28",
+        "urls": [
+          "https://www.thepittsburghwire.com/",
+          "https://www.thepittsburghwire.com/news/",
+          "https://www.thepittsburghwire.com/news/arts-culture/",
+          "https://www.thepittsburghwire.com/news/pittsburgh-citisports-winter-futsal-registration-2027",
+          "https://www.thepittsburghwire.com/news/neighborhoods/",
+          "https://www.thepittsburghwire.com/news/north-south-park-holiday-skating-december-2026",
+          "https://www.thepittsburghwire.com/news/business/",
+          "https://www.thepittsburghwire.com/news/people/"
+        ],
+        "indexnow_http_status": 200,
+        "brave_direct_confirmed": true,
+        "receipts": [
+          {
+            "url": "https://www.thepittsburghwire.com/",
+            "confirmed_at": "2026-12-29T00:57:54.111Z",
+            "confirmation": "Success. Thank you for your submission."
+          },
+          {
+            "url": "https://www.thepittsburghwire.com/news/",
+            "confirmed_at": "2026-12-29T00:57:55.601Z",
+            "confirmation": "Success. Thank you for your submission."
+          },
+          {
+            "url": "https://www.thepittsburghwire.com/news/arts-culture/",
+            "confirmed_at": "2026-12-29T00:57:57.535Z",
+            "confirmation": "Success. Thank you for your submission."
+          },
+          {
+            "url": "https://www.thepittsburghwire.com/news/pittsburgh-citisports-winter-futsal-registration-2027",
+            "confirmed_at": "2026-12-29T00:57:59.032Z",
+            "confirmation": "Success. Thank you for your submission."
+          },
+          {
+            "url": "https://www.thepittsburghwire.com/news/neighborhoods/",
+            "confirmed_at": "2026-12-29T00:58:00.532Z",
+            "confirmation": "Success. Thank you for your submission."
+          },
+          {
+            "url": "https://www.thepittsburghwire.com/news/north-south-park-holiday-skating-december-2026",
+            "confirmed_at": "2026-12-29T00:58:02.013Z",
+            "confirmation": "Success. Thank you for your submission."
+          },
+          {
+            "url": "https://www.thepittsburghwire.com/news/business/",
+            "confirmed_at": "2026-12-29T00:58:03.513Z",
+            "confirmation": "Success. Thank you for your submission."
+          },
+          {
+            "url": "https://www.thepittsburghwire.com/news/people/",
+            "confirmed_at": "2026-12-29T00:58:04.978Z",
+            "confirmation": "Success. Thank you for your submission."
+          }
+        ]
+      }
+    ]
+  },
+  "direct_brave_remaining": 0,
+  "updated_navigation": {
+    "verification": [
+      {
+        "url": "https://www.thepittsburghwire.com/",
+        "status": 200,
+        "canonical": "https://www.thepittsburghwire.com/",
+        "verified": "2026-12-29T00:57:40.719603+00:00",
+        "linked": [
+          "https://www.thepittsburghwire.com/news/business/",
+          "https://www.thepittsburghwire.com/news/real-estate/",
+          "https://www.thepittsburghwire.com/news/development/",
+          "https://www.thepittsburghwire.com/news/people/",
+          "https://www.thepittsburghwire.com/news/union-project-pittsburgh-pottery-sale-application-january-2027",
+          "https://www.thepittsburghwire.com/news/rivers-of-steel-museum-archives-fellowship-pittsburgh-december-2026",
+          "https://www.thepittsburghwire.com/news/prt-readyfare-connectcard-pittsburgh-december-31-switch-2026",
+          "https://www.thepittsburghwire.com/news/pittsburgh-zoo-teen-docent-volunteer-application-january-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-zoo-kamin-gift-orangutans-2026",
+          "https://www.thepittsburghwire.com/news/pittsburgh-school-break-january-18-20-camps-frick-scholarship-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-first-time-homebuyer-down-payment-assistance",
+          "https://www.thepittsburghwire.com/news/station-square-pittsburgh-redevelopment-tif-plan-december-2026",
+          "https://www.thepittsburghwire.com/news/mellon-square-smithfield-street-restaurant-grant-pittsburgh",
+          "https://www.thepittsburghwire.com/news/westmoreland-museum-mlk-day-open-house-january-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-opera-partenope-capa-tickets-january-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-home-child-care-course-trying-together-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-governors-school-sciences-carnegie-mellon-january-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-glass-center-scholarships-january-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-foundation-trade-school-scholarship-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-foundation-fall-grants-food-access-arts-december-2026",
+          "https://www.thepittsburghwire.com/news/pittsburgh-ellies-pet-pantry-stuff-a-doghouse-january-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-csa-pickup-days-who-cooks-for-you-farm-january-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-concert-society-young-artist-auditions-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-clo-academy-summer-camps-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-chess-club-january-open-house-beginner-classes-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-center-for-creative-reuse-january-donations-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-botanic-garden-january-family-programs-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-allegheny-county-dog-license-2027-prices-renewal-january",
+          "https://www.thepittsburghwire.com/news/phipps-winter-lights-orchids-pittsburgh-january-2027",
+          "https://www.thepittsburghwire.com/news/phipps-native-plant-conference-pittsburgh-2027",
+          "https://www.thepittsburghwire.com/news/old-allegheny-county-jail-museum-pittsburgh-visits-january-2027",
+          "https://www.thepittsburghwire.com/news/north-park-south-park-ice-skating-holiday-hours-prices-2026-2027",
+          "https://www.thepittsburghwire.com/news/north-hills-community-outreach-pantry-dates-allison-park-millvale-january-2027",
+          "https://www.thepittsburghwire.com/news/noon-years-eve-pittsburgh-kids-free-parties-december-31-2026",
+          "https://www.thepittsburghwire.com/news/national-aviary-internship-open-house-pittsburgh-january-2027",
+          "https://www.thepittsburghwire.com/news/millvale-free-guitar-classes-etna-ukulele-january-2027",
+          "https://www.thepittsburghwire.com/news/literacy-pittsburgh-tutor-training-beechview-shaler-oakland-2027",
+          "https://www.thepittsburghwire.com/news/let-freedom-sing-pittsburgh-mlk-day-kelly-strayhorn-january-2027",
+          "https://www.thepittsburghwire.com/news/grow-pittsburgh-garden-primer-phipps-homegrown-winter-2027",
+          "https://www.thepittsburghwire.com/news/community-kitchen-pittsburgh-hazelwood-cooking-essentials-winter-2027",
+          "https://www.thepittsburghwire.com/news/carnegie-museum-free-science-seminars-pittsburgh-2027",
+          "https://www.thepittsburghwire.com/news/assemble-six-inch-art-show-garfield-pittsburgh-2027",
+          "https://www.thepittsburghwire.com/news/andy-warhol-museum-teen-dj-academy-pittsburgh-2027",
+          "https://www.thepittsburghwire.com/news/three-rivers-arts-festival-juried-visual-art-exhibition-2027",
+          "https://www.thepittsburghwire.com/news/story-club-pittsburgh-free-story-slam-city-of-asylum-january-2027",
+          "https://www.thepittsburghwire.com/news/transit/",
+          "https://www.thepittsburghwire.com/news/neighborhoods/",
+          "https://www.thepittsburghwire.com/news/arts-culture/",
+          "https://www.thepittsburghwire.com/news/parks/",
+          "https://www.thepittsburghwire.com/news/resident-resources/"
+        ],
+        "links_match": true
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/news/",
+        "status": 200,
+        "canonical": "https://www.thepittsburghwire.com/news/",
+        "verified": "2026-12-29T00:57:40.782516+00:00",
+        "linked": [
+          "https://www.thepittsburghwire.com/news/pittsburgh-concert-society-young-artist-auditions-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-museums-rainy-day-five-options",
+          "https://www.thepittsburghwire.com/news/pittsburgh-record-shops-concert-visit-guide",
+          "https://www.thepittsburghwire.com/news/pittsburgh-piano-showrooms-used-instruments-event-rentals"
+        ],
+        "links_match": true
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/news/arts-culture/",
+        "status": 200,
+        "canonical": "https://www.thepittsburghwire.com/news/arts-culture/",
+        "verified": "2026-12-29T00:57:40.786493+00:00",
+        "linked": [
+          "https://www.thepittsburghwire.com/news/pittsburgh-concert-society-young-artist-auditions-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-museums-rainy-day-five-options",
+          "https://www.thepittsburghwire.com/news/pittsburgh-record-shops-concert-visit-guide"
+        ],
+        "links_match": true
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/news/pittsburgh-citisports-winter-futsal-registration-2027",
+        "status": 200,
+        "canonical": "https://www.thepittsburghwire.com/news/pittsburgh-citisports-winter-futsal-registration-2027",
+        "verified": "2026-12-29T00:57:40.788593+00:00",
+        "linked": [],
+        "links_match": true,
+        "original_date": "2026-11-29",
+        "modified": "2026-12-28",
+        "purpose": "Mirror the existing visible and schema modification date in social metadata"
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/news/neighborhoods/",
+        "status": 200,
+        "canonical": "https://www.thepittsburghwire.com/news/neighborhoods/",
+        "verified": "2026-12-29T00:57:40.771682+00:00",
+        "linked": [
+          "https://www.thepittsburghwire.com/news/pittsburgh-museums-rainy-day-five-options"
+        ],
+        "links_match": true
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/news/north-south-park-holiday-skating-december-2026",
+        "status": 200,
+        "canonical": "https://www.thepittsburghwire.com/news/north-south-park-holiday-skating-december-2026",
+        "verified": "2026-12-29T00:57:40.908267+00:00",
+        "linked": [],
+        "links_match": true,
+        "original_date": "2026-11-28",
+        "modified": "2026-12-28",
+        "purpose": "Mirror the existing visible and schema modification date in social metadata"
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/news/business/",
+        "status": 200,
+        "canonical": "https://www.thepittsburghwire.com/news/business/",
+        "verified": "2026-12-29T00:57:40.993789+00:00",
+        "linked": [
+          "https://www.thepittsburghwire.com/news/pittsburgh-record-shops-concert-visit-guide",
+          "https://www.thepittsburghwire.com/news/pittsburgh-piano-showrooms-used-instruments-event-rentals"
+        ],
+        "links_match": true
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/news/people/",
+        "status": 200,
+        "canonical": "https://www.thepittsburghwire.com/news/people/",
+        "verified": "2026-12-29T00:57:40.968732+00:00",
+        "linked": [
+          "https://www.thepittsburghwire.com/news/pittsburgh-concert-society-young-artist-auditions-2027"
+        ],
+        "links_match": true
+      }
+    ],
+    "indexnow_http": 200,
+    "brave_direct_confirmed": true,
+    "submitted": "2026-12-29T00:57:41.774062+00:00",
+    "receipt": {
+      "urls": [
+        "https://www.thepittsburghwire.com/",
+        "https://www.thepittsburghwire.com/news/",
+        "https://www.thepittsburghwire.com/news/arts-culture/",
+        "https://www.thepittsburghwire.com/news/pittsburgh-citisports-winter-futsal-registration-2027",
+        "https://www.thepittsburghwire.com/news/neighborhoods/",
+        "https://www.thepittsburghwire.com/news/north-south-park-holiday-skating-december-2026",
+        "https://www.thepittsburghwire.com/news/business/",
+        "https://www.thepittsburghwire.com/news/people/"
+      ],
+      "submitted": "2026-12-29T00:57:41.774062+00:00",
+      "key_checked": true,
+      "http": 200,
+      "response": ""
+    },
+    "scope": "Directory cards and links verified live."
+  },
+  "preflight": {
+    "repeatable_search_benchmarks": {
+      "measurement": "Chrome Google Web. Record exact story and first Wire host separately. Compare the three highest linked web results by publisher, location and date. Benchmark only when linked results are readable.",
+      "entries": [
+        {
+          "slug": "pittsburgh-concert-society-young-artist-auditions-2027",
+          "section": "news",
+          "query": "Pittsburgh Concert Society Young Artist applications 2027 March auditions",
+          "canonical_url": "https://www.thepittsburghwire.com/news/pittsburgh-concert-society-young-artist-auditions-2027",
+          "next_check": "2027-01-04",
+          "capture": "Collect the first public Google Web heading list in Chrome. Retain the Pittsburgh location and local program or event date. No result position claimed at publication."
+        },
+        {
+          "slug": "pittsburgh-museums-rainy-day-five-options",
+          "section": "news",
+          "query": "Pittsburgh rainy day museums hours winter kids admission",
+          "canonical_url": "https://www.thepittsburghwire.com/news/pittsburgh-museums-rainy-day-five-options",
+          "next_check": "2027-01-04",
+          "capture": "Collect the first public Google Web heading list in Chrome. Retain the Pittsburgh location and local program or event date. No result position claimed at publication."
+        },
+        {
+          "slug": "pittsburgh-record-shops-concert-visit-guide",
+          "section": "news",
+          "query": "Pittsburgh record shops live music vinyl concerts January 2027",
+          "canonical_url": "https://www.thepittsburghwire.com/news/pittsburgh-record-shops-concert-visit-guide",
+          "next_check": "2027-01-04",
+          "capture": "Collect the first public Google Web heading list in Chrome. Retain the Pittsburgh location and local program or event date. No result position claimed at publication."
+        },
+        {
+          "slug": "pittsburgh-piano-showrooms-used-instruments-event-rentals",
+          "section": "news",
+          "query": "Pittsburgh used pianos showrooms event piano rentals Wexford",
+          "canonical_url": "https://www.thepittsburghwire.com/news/pittsburgh-piano-showrooms-used-instruments-event-rentals",
+          "next_check": "2027-01-04",
+          "capture": "Collect the first public Google Web heading list in Chrome. Retain the Pittsburgh location and local program or event date. No result position claimed at publication."
+        }
+      ]
+    }
+  },
+  "publication_date_fields": [
+    {
+      "url": "https://www.thepittsburghwire.com/news/pittsburgh-citisports-winter-futsal-registration-2027",
+      "status": 200,
+      "canonical": "https://www.thepittsburghwire.com/news/pittsburgh-citisports-winter-futsal-registration-2027",
+      "verified": "2026-12-29T00:57:40.788593+00:00",
+      "linked": [],
+      "links_match": true,
+      "original_date": "2026-11-29",
+      "modified": "2026-12-28",
+      "purpose": "Mirror the existing visible and schema modification date in social metadata"
+    },
+    {
+      "url": "https://www.thepittsburghwire.com/news/north-south-park-holiday-skating-december-2026",
+      "status": 200,
+      "canonical": "https://www.thepittsburghwire.com/news/north-south-park-holiday-skating-december-2026",
+      "verified": "2026-12-29T00:57:40.908267+00:00",
+      "linked": [],
+      "links_match": true,
+      "original_date": "2026-11-28",
+      "modified": "2026-12-28",
+      "purpose": "Mirror the existing visible and schema modification date in social metadata"
+    }
+  ],
+  "newsroom_evidence": {
+    "clock": "Dec 28, Pittsburgh local time.",
+    "sources": "Official public pages linked within each article. Compared Young and Major rules with season dates and a prior concert bill, plus operator prices, museum visits and concert details. Public viewing only.",
+    "date_basis": "One new Dec 28 article. Existing URLs keep October and November days and visible and structured updates on Dec 28."
+  }
+}
