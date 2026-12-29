@@ -622,11 +622,11 @@ def build_category_pages(repo, articles, today=None):
       <ul>
         <li><strong>Highland Park.</strong> The Pittsburgh Zoo received a $22.5 million gift. See <a href="/news/pittsburgh-zoo-kamin-gift-orangutans-2026">which habitats and outdoor theater the Kamins are helping to build</a>.</li>
         <li><strong>Mount Washington.</strong> Two inclines take you to different ends of Grandview Avenue. <a href="/news/best-pittsburgh-overlooks-scenic-views">Compare Pittsburgh overlooks</a> by the view you want, how you’ll get there and when the park closes.</li>
-        <li><strong>Bakery Square.</strong> <a href="/news/gray-swan-ai-security-40m-series-a-shadyside">Gray Swan’s new Bakery Square office</a> has room for a growing team. We checked which jobs let candidates work in Pittsburgh.</li>
+        <li><strong>Bakery Square.</strong> <a href="/news/gray-swan-ai-security-40m-series-a-shadyside">Gray Swan’s new office</a> has room for a growing team. We checked which jobs let candidates work in Pittsburgh.</li>
         <li><strong>Strip District.</strong> <a href="/news/pittsburgh-electronics-recycling-tv-computer-drop-off-january-2027">Check electronics drop-off times on Railroad Street</a> and see which items the city program accepts for free.</li>
         <li><strong>Hill District.</strong> See <a href="/news/pittsburgh-symphony-library-concerts-2027-hill-district">where Pittsburgh Symphony musicians play at local libraries in 2027</a>, starting with a string quartet in the Hill District.</li>
       </ul>
-      <p><a href="/neighborhoods/">Find your neighborhood</a> for city services, recreation centers and local contacts.</p>
+      <p><a href="/neighborhoods">Find your neighborhood</a> for city services, recreation centers and local contacts.</p>
     </section>
     <section aria-labelledby="neighborhood-resources">
       <h2 id="neighborhood-resources">Volunteer in Pittsburgh</h2>
