@@ -1,0 +1,856 @@
+{
+  "date": "2026-12-29",
+  "status": "published_verified",
+  "production_commit": "9525ac86a4c8d1dc19a18da977223bdf08853de8",
+  "quality_check": "Production body, sitemap, canonical and mobile Chrome paragraph checks. Each article exceeded 2000 words after excluding the first four paragraphs.",
+  "entries": [
+    {
+      "section": "news",
+      "slug": "pittsburgh-free-job-prep-school-oakland-january-2027-pcsi-incentive",
+      "url": "https://www.thepittsburghwire.com/news/pittsburgh-free-job-prep-school-oakland-january-2027-pcsi-incentive",
+      "status": "updated_verified",
+      "production_commit": "9525ac86a4c8d1dc19a18da977223bdf08853de8",
+      "content_review": "Compared the PCSI office and pantry holiday entries with general hours and the five dated school sessions. Reopened the contact form without sending a request. Found two shorter 10–4 planning windows.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/pittsburgh-free-job-prep-school-oakland-january-2027-pcsi-incentive",
+        "verified_at": "2026-12-29T05:23:07.306175+00:00",
+        "http": 200,
+        "words": 3120,
+        "body_sha256": "c01b40375d27a92c5770aefebe789004ad4425998b78e704dc6ee07a522f22f7",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-29"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_after_four_lead_paragraphs": 2884,
+        "rendered_html_paragraph_count_with_jumps": 3144,
+        "visible_paragraph_words_chrome": 3120,
+        "count_note": "Counted visible main paragraphs. Excluded headings, related links and surrounding layout.",
+        "horizontal_overflow_px": 0,
+        "broken_fragment_targets": 0,
+        "main_sitemap_occurrences": 1,
+        "news_sitemap_occurrences": 1,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission.",
+        "brave_at": "2026-12-29T05:23:21.871Z",
+        "date_modified": "2026-12-29"
+      },
+      "follow_up_check_from": "2026-12-30",
+      "follow_up": "Call window and class form check before 10 a.m. Dec 30, retire special hours at 4 p.m. Check closure dates, Jan 2–4 application availability and benefits.",
+      "follow_up_sources": [
+        "https://pghcsi.jotform.com/262154258904055",
+        "https://pghcsi.org/wp-content/uploads/2027-Prep-School-flyer-no-dates.pdf",
+        "https://pghcsi.org/events/month/2027-01/",
+        "https://pghcsi.org/event/pre-employment-preparation-prep-school-3/2027-01-04/",
+        "https://pghcsi.org/event/pre-employment-preparation-prep-school-3/2027-01-05/",
+        "https://pghcsi.org/event/pre-employment-preparation-prep-school-3/2027-01-06/",
+        "https://pghcsi.org/event/pre-employment-preparation-prep-school-3/2027-01-07/",
+        "https://pghcsi.org/event/pre-employment-preparation-prep-school-3/2027-01-08/",
+        "https://pghcsi.org/pcsi-office-and-food-pantry-winter-holiday-schedule/",
+        "https://pghcsi.org/event/pcsi-office-food-pantry-open-4/2026-12-29/",
+        "https://pghcsi.org/event/pcsi-office-food-pantry-open-4/2026-12-30/",
+        "https://pghcsi.org/contact-us/",
+        "https://pghcsi.org/enroll-in-prep-school/",
+        "https://pghcsi.org/services/",
+        "https://pghcsi.org/services/employment-prep-career-services/",
+        "https://www.rideprt.org/fares-and-passes/fare-information?agency_id=PRT&intent=info",
+        "https://www.rideprt.org/fares-and-payment/readyfare-card/",
+        "https://discountedfares.alleghenycounty.us/",
+        "https://discountedfares.alleghenycounty.us/faqs/",
+        "https://pghcsi.org/contact-us/getting-to-our-office/",
+        "https://www.rideprt.org/Services/view-all-schedules/",
+        "https://www.rideprt.org/Services/plan-your-trip/",
+        "https://www.rideprt.org/service-alerts-and-updates/",
+        "https://pghcsi.org/interview-prep-resume-building-clinics/",
+        "https://pghcsi.org/interview-prep-resume-building-clinics-now-available-by-appointment/",
+        "https://pghcsi.org/employment-training-resources/",
+        "https://www.pittsburghpa.gov/City-Government/Jobs/Human-Resources-and-Civil-Service/Neighborhood-Employment-Centers-NEC%E2%80%99s",
+        "https://pghcsi.org/pcsi-named-neighborhood-employment-center-through-city-of-pittsburgh-partnership/"
+      ],
+      "related_links": [
+        "/news/bikepgh-pittsburgh-outreach-jobs-2027-pay-january-4-application",
+        "/news/pittsburgh-per-scholas-free-tech-training-january-2027",
+        "/news/pittsburgh-foundation-trade-school-scholarship-2027"
+      ],
+      "source_check": {
+        "date": "2026-12-29",
+        "summary": "Compared the PCSI office and pantry holiday entries with general hours and the five dated school sessions. Reopened the contact form without sending a request. Found two shorter 10–4 planning windows."
+      },
+      "original_publication_date": "2026-12-28",
+      "follow_up_completed_on": "2026-12-29",
+      "previous_version": "Existing editorial page. Persistent URL and actual reporting update date.",
+      "search_console": {
+        "status": "Pending direct inspection",
+        "next_check": "2026-12-31",
+        "coverage_note": "New article first published Dec 28. Outside Nov 30 to Dec 27 scope, excluded from historical page metrics."
+      },
+      "follow_up_due_review": {
+        "performed": "2026-12-29",
+        "observation": "Compared the PCSI office and pantry holiday entries with general hours and the five dated school sessions. Reopened the contact form without sending a request. Found two shorter 10–4 planning windows.",
+        "next_check": "2026-12-30"
+      }
+    },
+    {
+      "section": "news",
+      "slug": "prt-readyfare-connectcard-pittsburgh-december-31-switch-2026",
+      "url": "https://www.thepittsburghwire.com/news/prt-readyfare-connectcard-pittsburgh-december-31-switch-2026",
+      "status": "updated_verified",
+      "production_commit": "9525ac86a4c8d1dc19a18da977223bdf08853de8",
+      "content_review": "Confirmed the two public PRT forms, deadline language and senior exception in Chrome. Worked a new Dec. 29 example and checked January 1 phone, chat and counter coverage.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/prt-readyfare-connectcard-pittsburgh-december-31-switch-2026",
+        "verified_at": "2026-12-29T05:23:07.315989+00:00",
+        "http": 200,
+        "words": 3691,
+        "body_sha256": "316dec6dddbea86ce17d5ff80407ba59bdcc3f2c136c6f2c95961bdc7f22b655",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-29"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_after_four_lead_paragraphs": 3417,
+        "rendered_html_paragraph_count_with_jumps": 3691,
+        "visible_paragraph_words_chrome": 3691,
+        "count_note": "Counted visible main paragraphs. Excluded headings, related links and surrounding layout.",
+        "horizontal_overflow_px": 0,
+        "broken_fragment_targets": 0,
+        "main_sitemap_occurrences": 1,
+        "news_sitemap_occurrences": 0,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission.",
+        "brave_at": "2026-12-29T05:23:24.971Z",
+        "date_modified": "2026-12-29"
+      },
+      "follow_up_check_from": "2026-12-30",
+      "follow_up": "Reopen both official forms Dec 30 and Dec 31. Recheck Jan 1 desk and phone schedule. Remove closed offer and confirm last regular use and transfer processing Jan 2 and Jan 4.",
+      "follow_up_sources": [
+        "https://www.rideprt.org/fares-and-payment/readyfare-card/ReadyFare-Request-Form/",
+        "https://forms.monday.com/forms/19fdc44c12cc105f7a30692dcc200a4a?r=use1",
+        "https://www.rideprt.org/fares-and-payment/readyfare-card/",
+        "https://www.rideprt.org/contact-us/",
+        "https://www.rideprt.org/fares-and-payment/reduced-fare-programs/seniors/",
+        "https://www.rideprt.org/Services/accessibility-services/access/",
+        "https://www.rideprt.org/fares-and-payment/reduced-fare-programs/children/",
+        "https://www.rideprt.org/contact-us/downtown-service-center/",
+        "https://www.rideprt.org/fares-and-payment/readyfare-card/readyfare-retail-locations/",
+        "https://www.rideprt.org/newsroom/news-releases/holiday-service-information--pittsburgh-regional-transit/",
+        "https://www.rideprt.org/fares-and-payment/readyfare-card/readyfare-faqs/",
+        "https://www.rideprt.org/fares-and-payment/ready2ride/",
+        "https://www.rideprt.org/fares-and-payment/ready2ride/ready2ride-faqs/",
+        "https://www.rideprt.org/fares-and-payment/",
+        "https://www.rideprt.org/fares-and-payment/reduced-fare-programs/"
+      ],
+      "related_links": [
+        "/news/badamos-dormont-sandwich-shop-italian-market",
+        "/news/pittsbirds-university-line-public-art-installation",
+        "/news/pittsburgh-prt-bus-line-refresh-2027"
+      ],
+      "source_check": {
+        "date": "2026-12-29",
+        "summary": "Confirmed the two public PRT forms, deadline language and senior exception in Chrome. Worked a new Dec. 29 example and checked January 1 phone, chat and counter coverage."
+      },
+      "original_publication_date": "2026-12-28",
+      "follow_up_completed_on": "2026-12-29",
+      "previous_version": "Existing editorial page. Persistent URL and actual reporting update date.",
+      "search_console": {
+        "status": "Pending direct inspection",
+        "next_check": "2026-12-31",
+        "coverage_note": "New article first published Dec 28. Outside Nov 30 to Dec 27 scope, excluded from historical page metrics."
+      },
+      "follow_up_due_review": {
+        "performed": "2026-12-29",
+        "observation": "Confirmed the two public PRT forms, deadline language and senior exception in Chrome. Worked a new Dec. 29 example and checked January 1 phone, chat and counter coverage.",
+        "next_check": "2026-12-30"
+      }
+    },
+    {
+      "section": "news",
+      "slug": "pittsburgh-bakeries-bread-pastries-cake-five-stops",
+      "url": "https://www.thepittsburghwire.com/news/pittsburgh-bakeries-bread-pastries-cake-five-stops",
+      "status": "updated_verified",
+      "production_commit": "9525ac86a4c8d1dc19a18da977223bdf08853de8",
+      "content_review": "Checked 19 operator links and a special order page in Chrome. Reworked Jan 9 and 10 birthday choices around the publicly posted Bloomfield closure through Jan 10. Updated Butterwood pickup and later January combination.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/pittsburgh-bakeries-bread-pastries-cake-five-stops",
+        "verified_at": "2026-12-29T05:23:07.323797+00:00",
+        "http": 200,
+        "words": 3069,
+        "body_sha256": "29d0eeaef16e47ba9edd8fb7a0321a679248bb26c476049c4bd16d14d62d6b96",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-29"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_after_four_lead_paragraphs": 2849,
+        "rendered_html_paragraph_count_with_jumps": 3098,
+        "visible_paragraph_words_chrome": 3069,
+        "count_note": "Counted visible main paragraphs. Excluded headings, related links and surrounding layout.",
+        "horizontal_overflow_px": 0,
+        "broken_fragment_targets": 0,
+        "main_sitemap_occurrences": 1,
+        "news_sitemap_occurrences": 0,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission.",
+        "brave_at": "2026-12-29T05:23:28.021Z",
+        "date_modified": "2026-12-29"
+      },
+      "follow_up_check_from": "2026-12-31",
+      "follow_up": "Confirm Dec 31 collection, Jan 1–11 operator holidays, Jan 16 and 30 pastry calendars through Feb 1. Watch January 11 reopening.",
+      "follow_up_sources": [
+        "https://paddycakebakery.com/",
+        "https://lagourmandinebakery.com/limited-time-offerings",
+        "https://lagourmandinebakery.com/special-orders/cakes",
+        "https://lagourmandinebakery.com/#locations",
+        "https://www.thebutterwoodbakeconsortium.com/product-page/tea-cakes",
+        "https://www.thebutterwoodbakeconsortium.com/shop",
+        "https://www.thebutterwoodbakeconsortium.com/product-page/cake-slice",
+        "https://www.thebutterwoodbakeconsortium.com/about",
+        "https://www.thebutterwoodbakeconsortium.com/product-page/9-whole-cake",
+        "https://www.thebutterwoodbakeconsortium.com/custom-orders",
+        "https://fivepointsartisanbakeshop.com/",
+        "https://www.gabyetjules.com/locations/squirrel-hill/",
+        "https://gabyetjules.com/local-pickup-delivery/",
+        "https://www.madeleinepgh.com/catering",
+        "https://www.madeleinepgh.com/menus",
+        "https://www.madeleinepgh.com/hours-location",
+        "https://paddycakebakery.com/decorated-cakes/",
+        "https://paddycakebakery.com/contact-us/",
+        "https://lagourmandinebakery.com/same-day-pick-up"
+      ],
+      "related_links": [
+        "/news/highmark-first-night-pittsburgh-new-years-eve-2027",
+        "/news/pittsburgh-christmas-new-years-holiday-services-2026-2027",
+        "/news/lawrenceville-romance-bookstores-two-shopping-options",
+        "/news/pittsburgh-free-winter-bird-walks-january-2027",
+        "/news/pittsburgh-library-yarn-swaps-knitting-crochet-january-2027"
+      ],
+      "source_check": {
+        "date": "2026-12-29",
+        "summary": "Checked 19 operator links and a special order page in Chrome. Reworked Jan 9 and 10 birthday choices around the publicly posted Bloomfield closure through Jan 10. Updated Butterwood pickup and later January combination."
+      },
+      "original_publication_date": "2026-10-09",
+      "follow_up_completed_on": "2026-12-29",
+      "previous_version": "Existing editorial page. Persistent URL and actual reporting update date.",
+      "search_console": {
+        "status": "Pending direct inspection",
+        "next_check": "2026-12-31",
+        "performance_baseline": {
+          "source": "Verified property in Chrome. Google Search Console Web, seven exact canonical pages via anchored expression. Individual page row.",
+          "start": "2026-11-30",
+          "end": "2026-12-27",
+          "clicks": 2,
+          "impressions": 157,
+          "ctr_percent": 1.3,
+          "average_position": 10.5,
+          "next_check": "2027-01-29",
+          "comparison_instruction": "Compare Dec 29 through Jan 25. Document which time-sensitive road notices and bakery calendars changed."
+        }
+      },
+      "follow_up_due_review": {
+        "performed": "2026-12-29",
+        "observation": "Checked 19 operator links and a special order page in Chrome. Reworked Jan 9 and 10 birthday choices around the publicly posted Bloomfield closure through Jan 10. Updated Butterwood pickup and later January combination.",
+        "next_check": "2026-12-31"
+      }
+    },
+    {
+      "section": "news",
+      "slug": "north-hills-community-outreach-pantry-dates-allison-park-millvale-january-2027",
+      "url": "https://www.thepittsburghwire.com/news/north-hills-community-outreach-pantry-dates-allison-park-millvale-january-2027",
+      "status": "updated_verified",
+      "production_commit": "9525ac86a4c8d1dc19a18da977223bdf08853de8",
+      "content_review": "Compared seven NHCO sessions, emergency contact options and alternate food access with the Duquesne Market calendar. The January 7 closure matters for Greenstone. Checked dates through January 18.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/north-hills-community-outreach-pantry-dates-allison-park-millvale-january-2027",
+        "verified_at": "2026-12-29T05:23:07.330413+00:00",
+        "http": 200,
+        "words": 3089,
+        "body_sha256": "4e1dad77ab9517c7ce6eeaeee036d599d32f09f03861a2f2775e81113dfdb636",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-29"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_after_four_lead_paragraphs": 2855,
+        "rendered_html_paragraph_count_with_jumps": 3117,
+        "visible_paragraph_words_chrome": 3089,
+        "count_note": "Counted visible main paragraphs. Excluded headings, related links and surrounding layout.",
+        "horizontal_overflow_px": 0,
+        "broken_fragment_targets": 0,
+        "main_sitemap_occurrences": 1,
+        "news_sitemap_occurrences": 0,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission.",
+        "brave_at": "2026-12-29T05:23:31.142Z",
+        "date_modified": "2026-12-29"
+      },
+      "follow_up_check_from": "2026-12-31",
+      "follow_up": "Check emergency food line and reopen date Dec 31, replace lead Jan 1 and refresh Jan 4, 5, 7, 12, 14, 15 and 18. Verify Duquesne Market backup.",
+      "follow_up_sources": [
+        "https://www.nhco.org/food-pantry",
+        "https://www.nhco.org/get-help",
+        "https://pittsburghfoodbank.org/find-food/get-help/",
+        "https://www.nhco.org/offices-and-service-area",
+        "https://www.nhco.org/services-for-older-adults",
+        "https://pittsburghfoodbank.org/find-food/the-market/",
+        "https://pittsburghfoodbank.org/what-we-do/individuals-families/distributions/",
+        "https://www.nhco.org/garden",
+        "https://www.nhco.org/impact-report",
+        "https://www.nhco.org/faq",
+        "https://www.nhco.org/hold-a-collection",
+        "https://www.nhco.org/volunteer"
+      ],
+      "related_links": [
+        "/news/pittsburgh-food-bank-distributions-december-12-2026",
+        "/news/grow-pittsburgh-garden-primer-phipps-homegrown-winter-2027"
+      ],
+      "source_check": {
+        "date": "2026-12-29",
+        "summary": "Compared seven NHCO sessions, emergency contact options and alternate food access with the Duquesne Market calendar. The January 7 closure matters for Greenstone. Checked dates through January 18."
+      },
+      "original_publication_date": "2026-12-28",
+      "follow_up_completed_on": "2026-12-29",
+      "previous_version": "Existing editorial page. Persistent URL and actual reporting update date.",
+      "search_console": {
+        "status": "Pending direct inspection",
+        "next_check": "2026-12-31",
+        "coverage_note": "New article first published Dec 28. Outside Nov 30 to Dec 27 scope, excluded from historical page metrics."
+      },
+      "follow_up_due_review": {
+        "performed": "2026-12-29",
+        "observation": "Compared seven NHCO sessions, emergency contact options and alternate food access with the Duquesne Market calendar. The January 7 closure matters for Greenstone. Checked dates through January 18.",
+        "next_check": "2026-12-31"
+      }
+    },
+    {
+      "section": "news",
+      "slug": "rivers-of-steel-museum-archives-fellowship-pittsburgh-december-2026",
+      "url": "https://www.thepittsburghwire.com/news/rivers-of-steel-museum-archives-fellowship-pittsburgh-december-2026",
+      "status": "updated_verified",
+      "production_commit": "9525ac86a4c8d1dc19a18da977223bdf08853de8",
+      "content_review": "Opened Rivers of Steel’s dated notice and the current DOCX again in Chrome. Recovered all four pairs of prompts. Added Tuesday and Wednesday preparation steps before December 31 with no unsupported deadline hour.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/rivers-of-steel-museum-archives-fellowship-pittsburgh-december-2026",
+        "verified_at": "2026-12-29T05:23:07.336682+00:00",
+        "http": 200,
+        "words": 3700,
+        "body_sha256": "4bbf50f0fd5687a01e2c70d66da3d2ccf63f07baaa0df4f765ff06b930cdc30d",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-29"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_after_four_lead_paragraphs": 3416,
+        "rendered_html_paragraph_count_with_jumps": 3735,
+        "visible_paragraph_words_chrome": 3700,
+        "count_note": "Counted visible main paragraphs. Excluded headings, related links and surrounding layout.",
+        "horizontal_overflow_px": 0,
+        "broken_fragment_targets": 0,
+        "main_sitemap_occurrences": 1,
+        "news_sitemap_occurrences": 0,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission.",
+        "brave_at": "2026-12-29T05:23:34.238Z",
+        "date_modified": "2026-12-29"
+      },
+      "follow_up_check_from": "2026-12-30",
+      "follow_up": "Confirm application URL, announcement and published deadline twice before December 31. Replace submission guidance if the date passes. Check interviews, Feb 1 start and later access.",
+      "follow_up_sources": [
+        "https://riversofsteel.com/wp-content/uploads/2026/11/MuseumandArchivesApplication-1.docx",
+        "https://riversofsteel.com/fellowship-opportunity-museum-archives/",
+        "https://www.registrar.pitt.edu/sites/default/files/assets/PDF/Academic%20Calendar%202026-2027_Apple.pdf",
+        "https://www.ccac.edu/academics/_resources/_documents/calendar/academic-calendar-card-future-2027.pdf",
+        "https://riversofsteel.com/experiences/exhibitions/exhibitions-at-the-bost-building/",
+        "https://riversofsteel.com/programs/education/virtual-education-programs/virtual-heritage-programs/",
+        "https://riversofsteel.com/wp-content/uploads/2020/10/Steelworker-Oral-History-Project.pdf",
+        "https://riversofsteel.com/directions/",
+        "https://www.rideprt.org/developerresources/",
+        "https://www.rideprt.org/Services/plan-your-trip/",
+        "https://www.rideprt.org/developerresources/GTFS.zip",
+        "https://riversofsteel.com/support/volunteering/"
+      ],
+      "related_links": [
+        "/news/heinz-history-center-third-thursdays-hours-rad-pass-pittsburgh-2027",
+        "/news/pittsburgh-rad-pass-library-card-tickets-guide",
+        "/news/pittsburgh-foundation-scholarships-2027-applications",
+        "/news/national-aviary-internship-open-house-pittsburgh-january-2027"
+      ],
+      "source_check": {
+        "date": "2026-12-29",
+        "summary": "Opened Rivers of Steel’s dated notice and the current DOCX again in Chrome. Recovered all four pairs of prompts. Added Tuesday and Wednesday preparation steps before December 31 with no unsupported deadline hour."
+      },
+      "original_publication_date": "2026-12-28",
+      "follow_up_completed_on": "2026-12-29",
+      "previous_version": "Existing editorial page. Persistent URL and actual reporting update date.",
+      "search_console": {
+        "status": "Pending direct inspection",
+        "next_check": "2026-12-31",
+        "coverage_note": "New article first published Dec 28. Outside Nov 30 to Dec 27 scope, excluded from historical page metrics."
+      },
+      "follow_up_due_review": {
+        "performed": "2026-12-29",
+        "observation": "Opened Rivers of Steel’s dated notice and the current DOCX again in Chrome. Recovered all four pairs of prompts. Added Tuesday and Wednesday preparation steps before December 31 with no unsupported deadline hour.",
+        "next_check": "2026-12-30"
+      }
+    },
+    {
+      "section": "news",
+      "slug": "pittsburgh-i279-i579-lane-restrictions-november-30-december-4-2026",
+      "url": "https://www.thepittsburghwire.com/news/pittsburgh-i279-i579-lane-restrictions-november-30-december-4-2026",
+      "status": "updated_verified",
+      "production_commit": "9525ac86a4c8d1dc19a18da977223bdf08853de8",
+      "content_review": "Read District 11 maintenance notices and regular HOV directions, compared the Tuesday Verona shift with Monday work windows. Checked 511PA for five distinct terms before dawn. No inference that a scheduled job ended or will start on time.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/pittsburgh-i279-i579-lane-restrictions-november-30-december-4-2026",
+        "verified_at": "2026-12-29T05:23:07.341776+00:00",
+        "http": 200,
+        "words": 2478,
+        "body_sha256": "be11f2290c92c35ee1e1e79af8918e06c3b889416c03f9da4e1ff189b9b01b98",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-29"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_after_four_lead_paragraphs": 2188,
+        "rendered_html_paragraph_count_with_jumps": 2478,
+        "visible_paragraph_words_chrome": 2478,
+        "count_note": "Counted visible main paragraphs. Excluded headings, related links and surrounding layout.",
+        "horizontal_overflow_px": 0,
+        "broken_fragment_targets": 0,
+        "main_sitemap_occurrences": 1,
+        "news_sitemap_occurrences": 0,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission.",
+        "brave_at": "2026-12-29T05:23:37.338Z",
+        "date_modified": "2026-12-29"
+      },
+      "follow_up_check_from": "2026-12-29",
+      "follow_up": "Recheck PennDOT and 511PA after 3 p.m. Dec 29 and retire completed Verona window. Check Jan 2 holiday schedule.",
+      "follow_up_sources": [
+        "https://www.511pa.com/list/events/traffic",
+        "https://www.pa.gov/agencies/penndot/news-and-media/newsroom/district-11/2026/i-279-anti-icing-system-maintenance-work-continues-monday-in-all",
+        "https://www.pa.gov/agencies/penndot/regional-offices/district-11/hov",
+        "https://www.pa.gov/agencies/penndot/news-and-media/newsroom/district-11/2026/i-279--i-579--high-occupancy-vehicle--hov--lane-inspection-activ",
+        "https://engagement.alleghenycounty.us/jacks-run-bridge-no-3-replacement-project",
+        "https://www.pa.gov/agencies/penndot/news-and-media/newsroom/district-11/2026/route-2073-allegheny-river-boulevard-vegetation-maintenance-work",
+        "https://www.pa.gov/agencies/penndot/news-and-media/newsroom/district-11/2026/edgewood-avenue-lane-closures-begin-monday-in-edgewood",
+        "https://www.pa.gov/agencies/penndot/news-and-media/newsroom/district-11/2026/i-376-parkway-east-ramp-restrictions-begin-friday-night-in-alleg",
+        "https://www.pa.gov/agencies/penndot/news-and-media/newsroom/district-11/2026/i-376-parkway-east-ramp-closures-next-week-in-churchill",
+        "https://www.511pa.com/",
+        "https://www.pa.gov/agencies/penndot/news-and-media/media-resources/511pa"
+      ],
+      "related_links": [
+        "/news/jacks-run-bridge-ross-replacement-detour-november-2026",
+        "/guides/read-street-closure-notice/"
+      ],
+      "source_check": {
+        "date": "2026-12-29",
+        "summary": "Read District 11 maintenance notices and regular HOV directions, compared the Tuesday Verona shift with Monday work windows. Checked 511PA for five distinct terms before dawn. No inference that a scheduled job ended or will start on time."
+      },
+      "original_publication_date": "2026-11-28",
+      "follow_up_completed_on": "2026-12-29",
+      "previous_version": "Existing editorial page. Persistent URL and actual reporting update date.",
+      "search_console": {
+        "status": "Check the latest reporting date on next inspection",
+        "next_check": "2026-12-31",
+        "performance_baseline": {
+          "source": "Verified property in Chrome. Google Search Console Web, seven exact canonical pages via anchored expression. Individual page row.",
+          "start": "2026-11-30",
+          "end": "2026-12-27",
+          "clicks": 7,
+          "impressions": 248,
+          "ctr_percent": 2.8,
+          "average_position": 6.6,
+          "next_check": "2027-01-29",
+          "comparison_instruction": "Compare Dec 29 through Jan 25. Document which time-sensitive road notices and bakery calendars changed."
+        }
+      },
+      "follow_up_due_review": {
+        "performed": "2026-12-29",
+        "observation": "Read District 11 maintenance notices and regular HOV directions, compared the Tuesday Verona shift with Monday work windows. Checked 511PA for five distinct terms before dawn. No inference that a scheduled job ended or will start on time.",
+        "next_check": "2026-12-29"
+      }
+    },
+    {
+      "section": "news",
+      "slug": "poketa-road-closure-penn-hills-detour-december-2026",
+      "url": "https://www.thepittsburghwire.com/news/poketa-road-closure-penn-hills-detour-december-2026",
+      "status": "updated_verified",
+      "production_commit": "9525ac86a4c8d1dc19a18da977223bdf08853de8",
+      "content_review": "Read Penn Hills and PennDOT work announcements, reviewed state and municipality releases and checked 511PA separately by Poketa and 2074 at 12:17 a.m. Zero matches of 301 cannot establish through travel. Retired school pickup and linked Verona notice.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/poketa-road-closure-penn-hills-detour-december-2026",
+        "verified_at": "2026-12-29T05:23:07.346693+00:00",
+        "http": 200,
+        "words": 2309,
+        "body_sha256": "aeb70a7a996342a51ac111c8a6dc8b60cfb7c0b45e6f6ee5ca939fc5546e2408",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-29"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_after_four_lead_paragraphs": 2043,
+        "rendered_html_paragraph_count_with_jumps": 2309,
+        "visible_paragraph_words_chrome": 2309,
+        "count_note": "Counted visible main paragraphs. Excluded headings, related links and surrounding layout.",
+        "horizontal_overflow_px": 0,
+        "broken_fragment_targets": 0,
+        "main_sitemap_occurrences": 1,
+        "news_sitemap_occurrences": 0,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission.",
+        "brave_at": "2026-12-29T05:23:40.438Z",
+        "date_modified": "2026-12-29"
+      },
+      "follow_up_check_from": "2026-12-30",
+      "follow_up": "Recheck the state and municipal releases and both route searches until the affected road segment has a dated status. Recheck on Dec 30 and before the first January school trip.",
+      "follow_up_sources": [
+        "https://www.511pa.com/list/events/traffic",
+        "https://www.pa.gov/agencies/penndot/regional-offices/district-11",
+        "https://pennhillspa.gov/penndot-road-closure-notice-poketa-road-sr-2074/",
+        "https://www.pa.gov/agencies/penndot/news-and-media/newsroom/district-11/2026/route-2074-poketa-road-emergency-repair-project-begins-tuesday-i",
+        "https://www.pa.gov/agencies/penndot/news-and-media/newsroom/district-11/2026/reminder--route-2074-poketa-road-emergency-repair-project-begins",
+        "https://pennhillspa.gov/bulletin-board/",
+        "https://www.511pa.com/",
+        "https://www.511pa.com/about/faq",
+        "https://www.511pa.com/about/help",
+        "https://www.phsd.org/departments/transportation",
+        "https://www.phsd.org/departments/transportation/bus-status",
+        "https://lms.phsd.org/about-us/newsroomlms/news-detailslms/~board/superintendent/post/phamily-holiday-food-drive-distribution-set-for-dec-28",
+        "https://www.pa.gov/agencies/penndot/news-and-media/newsroom/district-11/2026/shannon-road--poketa-road-improvement-project-begins-tuesday-in-",
+        "https://www.pa.gov/services/penndot/report-a-roadway-concern",
+        "https://pennhillspa.gov/public-works/"
+      ],
+      "related_links": [
+        "/municipalities/penn-hills-municipality/",
+        "/guides/read-street-closure-notice/",
+        "/news/pittsburgh-i279-i579-lane-restrictions-november-30-december-4-2026"
+      ],
+      "source_check": {
+        "date": "2026-12-29",
+        "summary": "Read Penn Hills and PennDOT work announcements, reviewed state and municipality releases and checked 511PA separately by Poketa and 2074 at 12:17 a.m. Zero matches of 301 cannot establish through travel. Retired school pickup and linked Verona notice."
+      },
+      "original_publication_date": "2026-11-28",
+      "follow_up_completed_on": "2026-12-29",
+      "previous_version": "Existing editorial page. Persistent URL and actual reporting update date.",
+      "search_console": {
+        "status": "Pending direct inspection",
+        "next_check": "2026-12-31",
+        "performance_baseline": {
+          "source": "Verified property in Chrome. Google Search Console Web, seven exact canonical pages via anchored expression. Individual page row.",
+          "start": "2026-11-30",
+          "end": "2026-12-27",
+          "clicks": 4,
+          "impressions": 45,
+          "ctr_percent": 8.9,
+          "average_position": 2.9,
+          "next_check": "2027-01-29",
+          "comparison_instruction": "Compare Dec 29 through Jan 25. Document which time-sensitive road notices and bakery calendars changed."
+        }
+      },
+      "follow_up_due_review": {
+        "performed": "2026-12-29",
+        "observation": "Read Penn Hills and PennDOT work announcements, reviewed state and municipality releases and checked 511PA separately by Poketa and 2074 at 12:17 a.m. Zero matches of 301 cannot establish through travel. Retired school pickup and linked Verona notice.",
+        "next_check": "2026-12-30"
+      }
+    }
+  ],
+  "search_submission_receipts": {
+    "date": "2026-12-29",
+    "indexnow": {
+      "http_status": 200,
+      "canonical_urls": [
+        "https://www.thepittsburghwire.com/news/pittsburgh-free-job-prep-school-oakland-january-2027-pcsi-incentive",
+        "https://www.thepittsburghwire.com/news/prt-readyfare-connectcard-pittsburgh-december-31-switch-2026",
+        "https://www.thepittsburghwire.com/news/pittsburgh-bakeries-bread-pastries-cake-five-stops",
+        "https://www.thepittsburghwire.com/news/north-hills-community-outreach-pantry-dates-allison-park-millvale-january-2027",
+        "https://www.thepittsburghwire.com/news/rivers-of-steel-museum-archives-fellowship-pittsburgh-december-2026",
+        "https://www.thepittsburghwire.com/news/pittsburgh-i279-i579-lane-restrictions-november-30-december-4-2026",
+        "https://www.thepittsburghwire.com/news/poketa-road-closure-penn-hills-detour-december-2026"
+      ],
+      "receipts": [
+        {
+          "urls": [
+            "https://www.thepittsburghwire.com/news/pittsburgh-free-job-prep-school-oakland-january-2027-pcsi-incentive",
+            "https://www.thepittsburghwire.com/news/prt-readyfare-connectcard-pittsburgh-december-31-switch-2026",
+            "https://www.thepittsburghwire.com/news/pittsburgh-bakeries-bread-pastries-cake-five-stops",
+            "https://www.thepittsburghwire.com/news/north-hills-community-outreach-pantry-dates-allison-park-millvale-january-2027",
+            "https://www.thepittsburghwire.com/news/rivers-of-steel-museum-archives-fellowship-pittsburgh-december-2026",
+            "https://www.thepittsburghwire.com/news/pittsburgh-i279-i579-lane-restrictions-november-30-december-4-2026",
+            "https://www.thepittsburghwire.com/news/poketa-road-closure-penn-hills-detour-december-2026"
+          ],
+          "submitted": "2026-12-29T05:23:07.845623+00:00",
+          "key_checked": true,
+          "http": 200,
+          "response": ""
+        }
+      ]
+    },
+    "brave": {
+      "directly_accepted_urls": [
+        "https://www.thepittsburghwire.com/news/pittsburgh-free-job-prep-school-oakland-january-2027-pcsi-incentive",
+        "https://www.thepittsburghwire.com/news/prt-readyfare-connectcard-pittsburgh-december-31-switch-2026",
+        "https://www.thepittsburghwire.com/news/pittsburgh-bakeries-bread-pastries-cake-five-stops",
+        "https://www.thepittsburghwire.com/news/north-hills-community-outreach-pantry-dates-allison-park-millvale-january-2027",
+        "https://www.thepittsburghwire.com/news/rivers-of-steel-museum-archives-fellowship-pittsburgh-december-2026",
+        "https://www.thepittsburghwire.com/news/pittsburgh-i279-i579-lane-restrictions-november-30-december-4-2026",
+        "https://www.thepittsburghwire.com/news/poketa-road-closure-penn-hills-detour-december-2026"
+      ],
+      "confirmation": "Success. Thank you for your submission.",
+      "confirmations": [
+        {
+          "url": "https://www.thepittsburghwire.com/news/pittsburgh-free-job-prep-school-oakland-january-2027-pcsi-incentive",
+          "confirmed_at": "2026-12-29T05:23:21.871Z",
+          "confirmation": "Success. Thank you for your submission."
+        },
+        {
+          "url": "https://www.thepittsburghwire.com/news/prt-readyfare-connectcard-pittsburgh-december-31-switch-2026",
+          "confirmed_at": "2026-12-29T05:23:24.971Z",
+          "confirmation": "Success. Thank you for your submission."
+        },
+        {
+          "url": "https://www.thepittsburghwire.com/news/pittsburgh-bakeries-bread-pastries-cake-five-stops",
+          "confirmed_at": "2026-12-29T05:23:28.021Z",
+          "confirmation": "Success. Thank you for your submission."
+        },
+        {
+          "url": "https://www.thepittsburghwire.com/news/north-hills-community-outreach-pantry-dates-allison-park-millvale-january-2027",
+          "confirmed_at": "2026-12-29T05:23:31.142Z",
+          "confirmation": "Success. Thank you for your submission."
+        },
+        {
+          "url": "https://www.thepittsburghwire.com/news/rivers-of-steel-museum-archives-fellowship-pittsburgh-december-2026",
+          "confirmed_at": "2026-12-29T05:23:34.238Z",
+          "confirmation": "Success. Thank you for your submission."
+        },
+        {
+          "url": "https://www.thepittsburghwire.com/news/pittsburgh-i279-i579-lane-restrictions-november-30-december-4-2026",
+          "confirmed_at": "2026-12-29T05:23:37.338Z",
+          "confirmation": "Success. Thank you for your submission."
+        },
+        {
+          "url": "https://www.thepittsburghwire.com/news/poketa-road-closure-penn-hills-detour-december-2026",
+          "confirmed_at": "2026-12-29T05:23:40.438Z",
+          "confirmation": "Success. Thank you for your submission."
+        }
+      ]
+    },
+    "follow_up_batches": [
+      {
+        "date": "2026-12-29",
+        "urls": [
+          "https://www.thepittsburghwire.com/news/",
+          "https://www.thepittsburghwire.com/news/people/"
+        ],
+        "indexnow_http_status": 200,
+        "brave_direct_confirmed": true,
+        "receipts": [
+          {
+            "url": "https://www.thepittsburghwire.com/news/",
+            "confirmed_at": "2026-12-29T05:23:43.538Z",
+            "confirmation": "Success. Thank you for your submission."
+          },
+          {
+            "url": "https://www.thepittsburghwire.com/news/people/",
+            "confirmed_at": "2026-12-29T05:23:46.625Z",
+            "confirmation": "Success. Thank you for your submission."
+          }
+        ]
+      }
+    ]
+  },
+  "direct_brave_remaining": 0,
+  "updated_navigation": {
+    "verification": [
+      {
+        "url": "https://www.thepittsburghwire.com/news/",
+        "status": 200,
+        "canonical": "https://www.thepittsburghwire.com/news/",
+        "verified": "2026-12-29T05:23:08.148794+00:00",
+        "linked": [
+          "https://www.thepittsburghwire.com/news/pittsburgh-free-job-prep-school-oakland-january-2027-pcsi-incentive",
+          "https://www.thepittsburghwire.com/news/prt-readyfare-connectcard-pittsburgh-december-31-switch-2026",
+          "https://www.thepittsburghwire.com/news/pittsburgh-bakeries-bread-pastries-cake-five-stops",
+          "https://www.thepittsburghwire.com/news/north-hills-community-outreach-pantry-dates-allison-park-millvale-january-2027",
+          "https://www.thepittsburghwire.com/news/rivers-of-steel-museum-archives-fellowship-pittsburgh-december-2026",
+          "https://www.thepittsburghwire.com/news/pittsburgh-i279-i579-lane-restrictions-november-30-december-4-2026",
+          "https://www.thepittsburghwire.com/news/poketa-road-closure-penn-hills-detour-december-2026"
+        ],
+        "links_match": true
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/news/people/",
+        "status": 200,
+        "canonical": "https://www.thepittsburghwire.com/news/people/",
+        "verified": "2026-12-29T05:23:08.102221+00:00",
+        "linked": [
+          "https://www.thepittsburghwire.com/news/pittsburgh-free-job-prep-school-oakland-january-2027-pcsi-incentive",
+          "https://www.thepittsburghwire.com/news/north-hills-community-outreach-pantry-dates-allison-park-millvale-january-2027"
+        ],
+        "links_match": true
+      }
+    ],
+    "indexnow_http": 200,
+    "brave_direct_confirmed": true,
+    "submitted": "2026-12-29T05:23:08.584102+00:00",
+    "receipt": {
+      "urls": [
+        "https://www.thepittsburghwire.com/news/",
+        "https://www.thepittsburghwire.com/news/people/"
+      ],
+      "submitted": "2026-12-29T05:23:08.584102+00:00",
+      "key_checked": true,
+      "http": 200,
+      "response": ""
+    },
+    "scope": "Newsroom and People listings. Verified the newsroom links to all seven articles and every changed card."
+  },
+  "reader_routes": [],
+  "preflight": {
+    "repeatable_search_benchmarks": {
+      "measurement": "Chrome Google Web. Record exact story and first Wire host separately. Record the three highest linked results by publisher, location and date. Benchmark only when linked results are readable.",
+      "entries": []
+    }
+  },
+  "newsroom_evidence": {
+    "clock": "Early Tuesday, December 29, 2026 in Pittsburgh. Checked public forms without submitting. Road snapshot precedes morning work. No assertion of through travel.",
+    "sources": [
+      "Compared the PCSI office and pantry holiday entries with general hours and the five dated school sessions. Reopened the contact form without sending a request. Found two shorter 10–4 planning windows.",
+      "Confirmed the two public PRT forms, deadline language and senior exception in Chrome. Worked a new Dec. 29 example and checked January 1 phone, chat and counter coverage.",
+      "Checked 19 operator links and a special order page in Chrome. Reworked Jan 9 and 10 birthday choices around the publicly posted Bloomfield closure through Jan 10. Updated Butterwood pickup and later January combination.",
+      "Compared seven NHCO sessions, emergency contact options and alternate food access with the Duquesne Market calendar. The January 7 closure matters for Greenstone. Checked dates through January 18.",
+      "Opened Rivers of Steel’s dated notice and the current DOCX again in Chrome. Recovered all four pairs of prompts. Added Tuesday and Wednesday preparation steps before December 31 with no unsupported deadline hour.",
+      "Read District 11 maintenance notices and regular HOV directions, compared the Tuesday Verona shift with Monday work windows. Checked 511PA for five distinct terms before dawn. No inference that a scheduled job ended or will start on time.",
+      "Read Penn Hills and PennDOT work announcements, reviewed state and municipality releases and checked 511PA separately by Poketa and 2074 at 12:17 a.m. Zero matches of 301 cannot establish through travel. Retired school pickup and linked Verona notice."
+    ],
+    "field_checks": {
+      "pages": [
+        "https://riversofsteel.com/fellowship-opportunity-museum-archives/",
+        "https://pennhillspa.gov/bulletin-board/",
+        "https://pennhillspa.gov/penndot-road-closure-notice-poketa-road-sr-2074/",
+        "https://pennhillspa.gov/public-works/",
+        "https://www.511pa.com/list/events/traffic",
+        "https://www.pa.gov/agencies/penndot/news-and-media/media-resources/511pa",
+        "https://www.pa.gov/agencies/penndot/news-and-media/newsroom/district-11/2026/i-279--i-579--high-occupancy-vehicle--hov--lane-inspection-activ",
+        "https://www.pa.gov/agencies/penndot/news-and-media/newsroom/district-11/2026/i-279-anti-icing-system-maintenance-work-continues-monday-in-all",
+        "https://www.pa.gov/agencies/penndot/news-and-media/newsroom/district-11/2026/reminder--route-2074-poketa-road-emergency-repair-project-begins",
+        "https://www.pa.gov/agencies/penndot/news-and-media/newsroom/district-11/2026/route-2073-allegheny-river-boulevard-vegetation-maintenance-work",
+        "https://www.pa.gov/agencies/penndot/news-and-media/newsroom/district-11/2026/route-2074-poketa-road-emergency-repair-project-begins-tuesday-i",
+        "https://www.pa.gov/agencies/penndot/regional-offices/district-11/hov"
+      ],
+      "word_form": {
+        "href": "https://riversofsteel.com/wp-content/uploads/2026/11/MuseumandArchivesApplication-1.docx",
+        "status": 200,
+        "sha256": "00f269d220da40ff616b1df2167309b1229e024aec735702951757157f76fc4a",
+        "size": 20367,
+        "verification": "Retrieved by Chrome with linked official document from the opportunity page. Parsed Word XML. Four pairs of questions. No cutoff hour on the posting."
+      },
+      "searches": [
+        [
+          "Poketa",
+          [
+            "No matching records found",
+            "Showing 0 to 0 of 0 entries (filtered from 301 total entries)"
+          ],
+          "2026-12-29T05:17:53.632Z",
+          "No matching records found"
+        ],
+        [
+          "2074",
+          [
+            "No matching records found",
+            "Showing 0 to 0 of 0 entries (filtered from 301 total entries)"
+          ],
+          "2026-12-29T05:18:03.203Z",
+          "No matching records found"
+        ],
+        [
+          "I-279",
+          [
+            "No matching records found",
+            "Showing 0 to 0 of 0 entries (filtered from 301 total entries)"
+          ],
+          "2026-12-29T05:18:15.901Z",
+          "No matching records found"
+        ],
+        [
+          "Allegheny River Blvd",
+          [
+            "No matching records found",
+            "Showing 0 to 0 of 0 entries (filtered from 301 total entries)"
+          ],
+          "2026-12-29T05:18:24.353Z",
+          "No matching records found"
+        ],
+        [
+          "Verona",
+          [
+            "No matching records found",
+            "Showing 0 to 0 of 0 entries (filtered from 301 total entries)"
+          ],
+          "2026-12-29T05:18:33.820Z",
+          "No matching records found"
+        ],
+        [
+          "2073",
+          [
+            "No matching records found",
+            "Showing 0 to 0 of 0 entries (filtered from 301 total entries)"
+          ],
+          "2026-12-29T05:18:41.733Z",
+          "No matching records found"
+        ],
+        [
+          "McKnight",
+          [
+            "No matching records found",
+            "Showing 0 to 0 of 0 entries (filtered from 301 total entries)"
+          ],
+          "2026-12-29T05:18:49.666Z",
+          "No matching records found"
+        ]
+      ],
+      "scope": "Statewide list, all regions. Separate filters do not confirm local access. No report of an open or closed gate inferred."
+    }
+  },
+  "search_console_baselines": {
+    "service": "Direct Google Search Console in Chrome.",
+    "initial_clicks": 13,
+    "initial_impressions": 450,
+    "average_position": 7.6,
+    "filter": "Web, canonical URL table, November 30 to December 27. Four news URLs postdate the period.",
+    "pages": {
+      "https://www.thepittsburghwire.com/news/pittsburgh-i279-i579-lane-restrictions-november-30-december-4-2026": {
+        "clicks": 7,
+        "impressions": 248,
+        "ctr_percent": 2.8,
+        "average_position": 6.6
+      },
+      "https://www.thepittsburghwire.com/news/poketa-road-closure-penn-hills-detour-december-2026": {
+        "clicks": 4,
+        "impressions": 45,
+        "ctr_percent": 8.9,
+        "average_position": 2.9
+      },
+      "https://www.thepittsburghwire.com/news/pittsburgh-bakeries-bread-pastries-cake-five-stops": {
+        "clicks": 2,
+        "impressions": 157,
+        "ctr_percent": 1.3,
+        "average_position": 10.5
+      }
+    }
+  }
+}
