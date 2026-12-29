@@ -1,0 +1,1038 @@
+{
+  "date": "2026-12-29",
+  "status": "published_verified",
+  "production_commit": "c27a778ad53750915e898de611a0a9f506c88312",
+  "quality_check": "Production body, sitemap, canonical and mobile Chrome paragraph checks. Each article exceeded 2000 words after excluding the first four paragraphs.",
+  "entries": [
+    {
+      "section": "news",
+      "slug": "pittsburgh-airport-t-rex-door-8-carnegie-museum-january-2027",
+      "url": "https://www.thepittsburghwire.com/news/pittsburgh-airport-t-rex-door-8-carnegie-museum-january-2027",
+      "status": "published_verified",
+      "production_commit": "c27a778ad53750915e898de611a0a9f506c88312",
+      "content_review": "Matched the airport authority announcement for pre-security Door 8 to the December 18 opening report. Compared both fossil records with Pitt and Carnegie sources. Calculated the six extra hours and $32 admission difference with the actual Dec. 29–Jan. 3 calendar and garage rates. Included pickup, bags and access.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/pittsburgh-airport-t-rex-door-8-carnegie-museum-january-2027",
+        "verified_at": "2026-12-29T08:48:01.068276+00:00",
+        "http": 200,
+        "words": 3430,
+        "body_sha256": "97ab759e1742739336f1f89cb1c2c4f92d6de227f898a8e8339d52f45e6b64e5",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-29"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_after_four_lead_paragraphs": 3219,
+        "rendered_html_paragraph_count_with_jumps": 3461,
+        "visible_paragraph_words_chrome": 3430,
+        "count_note": "Counted visible main paragraphs. Excluded headings, related links and surrounding layout.",
+        "horizontal_overflow_px": 0,
+        "broken_fragment_targets": 0,
+        "main_sitemap_occurrences": 1,
+        "news_sitemap_occurrences": 1,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission.",
+        "brave_at": "2026-12-29T08:48:11.529Z",
+        "date_modified": "2026-12-29"
+      },
+      "follow_up_check_from": "2026-12-30",
+      "follow_up": "Check extended Oakland hours, prices and the Door 8 exhibit Dec. 30, before 3 p.m. Dec. 31, then Jan. 1, 2 and 3. Retire expired hours and replace the launch headline Jan. 4. Verify the weekly schedule again on Jan. 5.",
+      "follow_up_sources": [
+        "https://blueskypit.com/iconic-t-rex-to-return-at-pittsburgh-international-airport/",
+        "https://www.axios.com/local/pittsburgh/2026/12/18/airport-t-rex-dinosaur-comeback",
+        "https://flypittsburgh.com/pittsburgh-international-airport/parking/",
+        "https://www.rideprt.org/services/airport-service/",
+        "https://flypittsburgh.com/pittsburgh-international-airport/contact-us/pit-faqs/",
+        "https://carnegiemnh.org/fedexia-striegeli-was-a-member-of-an/",
+        "https://www.as.pitt.edu/news/fossil-day-pitt-why-you-shouldnt-take-rocks-granite",
+        "https://carnegiemnh.org/visitor-information/",
+        "https://carnegieart.org/exhibition/59th-carnegie-international/",
+        "https://carnegiemnh.org/",
+        "https://carnegiemuseums.org/membership/free-teen-membership/",
+        "https://radpass.org/",
+        "https://carnegiemnh.org/tyrannosaurus-rex/",
+        "https://carnegiemnh.org/explore/dinosaurs-in-their-time/",
+        "https://flypittsburgh.com/pittsburgh-international-airport/accessibility/"
+      ],
+      "related_links": [
+        "/news/pittsburgh-airport-28x-bus-new-terminal",
+        "/news/pittsburgh-airport-pickup-free-wait-lot-guide",
+        "/news/highmark-first-night-pittsburgh-new-years-eve-2027",
+        "/news/59th-carnegie-international-pittsburgh-art-2026/",
+        "/news/pittsburgh-rad-pass-library-card-tickets-guide",
+        "/news/pittsburgh-museums-rainy-day-five-options"
+      ],
+      "source_check": {
+        "date": "2026-12-29",
+        "summary": "Matched the airport authority announcement for pre-security Door 8 to the December 18 opening report. Compared both fossil records with Pitt and Carnegie sources. Calculated the six extra hours and $32 admission difference with the actual Dec. 29–Jan. 3 calendar and garage rates. Included pickup, bags and access."
+      },
+      "original_publication_date": "2026-12-29",
+      "search_console": {
+        "status": "Pending direct inspection",
+        "next_check": "2027-01-02",
+        "coverage_note": "The new airport family story appeared December 29, after the baseline window."
+      },
+      "follow_up_due_review": {
+        "performed": "2026-12-29",
+        "observation": "Matched the airport authority announcement for pre-security Door 8 to the December 18 opening report. Compared both fossil records with Pitt and Carnegie sources. Calculated the six extra hours and $32 admission difference with the actual Dec. 29–Jan. 3 calendar and garage rates. Included pickup, bags and access.",
+        "next_check": "2026-12-30"
+      }
+    },
+    {
+      "section": "news",
+      "slug": "pittsburgh-airport-28x-bus-new-terminal",
+      "url": "https://www.thepittsburghwire.com/news/pittsburgh-airport-28x-bus-new-terminal",
+      "status": "updated_verified",
+      "production_commit": "c27a778ad53750915e898de611a0a9f506c88312",
+      "content_review": "Moved fares and payment to the lead. Checked 28X public schedules, fare readers, pre-holiday ReadyFare cutoff, four relocated shelters and Downtown/Oakland directions. Compared final service over the two holiday nights with scheduled late arrivals.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/pittsburgh-airport-28x-bus-new-terminal",
+        "verified_at": "2026-12-29T08:48:01.076764+00:00",
+        "http": 200,
+        "words": 3507,
+        "body_sha256": "c9eee7bf2c1168b4cd9457e3c9d613acff8b3395aa979386348201627c97bc1a",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-29"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_after_four_lead_paragraphs": 3291,
+        "rendered_html_paragraph_count_with_jumps": 3530,
+        "visible_paragraph_words_chrome": 3507,
+        "count_note": "Counted visible main paragraphs. Excluded headings, related links and surrounding layout.",
+        "horizontal_overflow_px": 0,
+        "broken_fragment_targets": 0,
+        "main_sitemap_occurrences": 1,
+        "news_sitemap_occurrences": 0,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission.",
+        "brave_at": "2026-12-29T08:48:14.784Z",
+        "date_modified": "2026-12-29"
+      },
+      "follow_up_check_from": "2026-12-30",
+      "follow_up": "Review 28X service alerts and fare locations Dec. 30. Check Dec. 31 before 3 p.m., then late evening Dec. 31 and Jan. 1. Retire expired timetables Jan. 2 and recheck Jan. 4 and after any published conversion date.",
+      "follow_up_sources": [
+        "https://www.rideprt.org/globalassets/active-schedules/28x.pdf",
+        "https://www.rideprt.org/fares-and-payment/readyfare-card/",
+        "https://www.rideprt.org/fares-and-payment/ready2ride/ready2ride-user-guide/",
+        "https://www.rideprt.org/fares-and-payment",
+        "https://www.rideprt.org/service-alerts-and-updates/holiday-schedules/",
+        "https://flypittsburgh.com/pittsburgh-international-airport/contact-us/pit-faqs/",
+        "https://www.rideprt.org/schedule-finder/",
+        "https://www.rideprt.org/service-alerts-and-updates/detours/route/28X-Airport%20Flyer/",
+        "https://truetime.rideprt.org/",
+        "https://www.rideprt.org/services/airport-service/",
+        "https://flypittsburgh.com/pittsburgh-international-airport/ground-transport/",
+        "https://archive.rideprt.org/siteassets/inside-the-pa/media-center/press-releases/2025/11172025airportflyer.pdf",
+        "https://flypittsburgh.com/pittsburgh-international-airport/accessibility/",
+        "https://www.rideprt.org/fares-and-payment/reduced-fare-programs/children/",
+        "https://www.rideprt.org/fares-and-payment/ready2ride/ready2ride-faqs/",
+        "https://engage.rideprt.org/buslineredesign",
+        "https://engage.rideprt.org/buslineredesign/BLR-route-28X"
+      ],
+      "related_links": [
+        "/news/prt-readyfare-connectcard-pittsburgh-december-31-switch-2026",
+        "/news/pittsburgh-inclines-guide-monongahela-duquesne",
+        "/news/highmark-first-night-pittsburgh-new-years-eve-2027",
+        "/news/pittsburgh-airport-pickup-free-wait-lot-guide",
+        "/guides/read-transit-service-alert/",
+        "/news/pittsburgh-prt-bus-line-refresh-2027"
+      ],
+      "source_check": {
+        "date": "2026-12-29",
+        "summary": "Moved fares and payment to the lead. Checked 28X public schedules, fare readers, pre-holiday ReadyFare cutoff, four relocated shelters and Downtown/Oakland directions. Compared final service over the two holiday nights with scheduled late arrivals."
+      },
+      "original_publication_date": "2026-11-28",
+      "follow_up_completed_on": "2026-12-29",
+      "previous_version": "Existing editorial page. Persistent URL and actual reporting update date.",
+      "search_console": {
+        "status": "Pending direct inspection",
+        "next_check": "2027-01-02",
+        "performance_baseline": {
+          "source": "Verified property in Chrome. Google Search Console Web, PIT articles from a page expression, plus a separate exact page filter for the Dublin URL with trailing slash. Three matched articles. Individual page row.",
+          "start": "2026-11-30",
+          "end": "2026-12-27",
+          "clicks": 2,
+          "impressions": 327,
+          "ctr_percent": 0.6,
+          "average_position": 7.9,
+          "next_check": "2027-01-29",
+          "comparison_instruction": "Compare Dec 29 through Jan 25. Document which deadlines and program dates passed."
+        }
+      },
+      "follow_up_due_review": {
+        "performed": "2026-12-29",
+        "observation": "Moved fares and payment to the lead. Checked 28X public schedules, fare readers, pre-holiday ReadyFare cutoff, four relocated shelters and Downtown/Oakland directions. Compared final service over the two holiday nights with scheduled late arrivals.",
+        "next_check": "2026-12-30"
+      }
+    },
+    {
+      "section": "news",
+      "slug": "pit-upmc-terrace-outdoor-space-airport",
+      "url": "https://www.thepittsburghwire.com/news/pit-upmc-terrace-outdoor-space-airport",
+      "status": "updated_verified",
+      "production_commit": "c27a778ad53750915e898de611a0a9f506c88312",
+      "content_review": "Distinguished UPMC Terrace on the public side from the North Airside garden. Compared operator location pins, weather and access conditions, seven works and accessible routes. Linked the new dinosaur meeting spot and local passenger directions.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/pit-upmc-terrace-outdoor-space-airport",
+        "verified_at": "2026-12-29T08:48:01.083431+00:00",
+        "http": 200,
+        "words": 3195,
+        "body_sha256": "b9bf2089333a1d6aa4b95f7754774948756cdc9ff2ef10f2823889a51a59519b",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-29"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_after_four_lead_paragraphs": 2973,
+        "rendered_html_paragraph_count_with_jumps": 3222,
+        "visible_paragraph_words_chrome": 3195,
+        "count_note": "Counted visible main paragraphs. Excluded headings, related links and surrounding layout.",
+        "horizontal_overflow_px": 0,
+        "broken_fragment_targets": 0,
+        "main_sitemap_occurrences": 1,
+        "news_sitemap_occurrences": 0,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission.",
+        "brave_at": "2026-12-29T08:48:18.030Z",
+        "date_modified": "2026-12-29"
+      },
+      "follow_up_check_from": "2026-12-31",
+      "follow_up": "Reopen both terrace listings and map targets Dec. 31 and Jan. 1. Note weather closures and update holiday recommendations Jan. 2. Check 2027 plans against actual openings.",
+      "follow_up_sources": [
+        "https://flypittsburgh.com/pittsburgh-international-airport/terminal-info/transformed-pit/transformed-pit-terraces/",
+        "https://flypittsburgh.com/pittsburgh-international-airport/map/#/profile?location=LOC-A3TW4N4F&node=n_68a715bff9e9bc2a2b5f1be5",
+        "https://flypittsburgh.com/pittsburgh-international-airport/map/#/profile?location=LOC-XX1F248N",
+        "https://flypittsburgh.com/pittsburgh-international-airport/map/#/profile?location=LOC-00P8RW7B",
+        "https://blueskypit.com/pittsburgh-international-airport-opens-airside-terrace/",
+        "https://blueskypit.com/the-transformed-pit-has-arrived-live-updates-from-opening-day-milestones-farewell-to-the-old-terminal/",
+        "https://blueskypit.com/pittsburgh-international-airport-opens-unique-terrace-available-to-public/",
+        "https://blueskypit.com/one-year-in-pits-new-terminal-delivers-on-passenger-improvements/",
+        "https://blueskypit.com/pit-celebrates-one-year-of-the-new-terminals-impact/",
+        "https://flypittsburgh.com/artist/njaimeh-njie/",
+        "https://flypittsburgh.com/artist/narduli-studio/",
+        "https://flypittsburgh.com/artist/clayton-merrell-forest-floor/",
+        "https://blueskypit.com/upmc-terrace-plants/",
+        "https://flypittsburgh.com/artist/clayton-merrell-sky-beneath-our-feet/",
+        "https://flypittsburgh.com/artist/talley-fisher/",
+        "https://flypittsburgh.com/pittsburgh-international-airport/map/",
+        "https://flypittsburgh.com/artist/scott-garner/",
+        "https://flypittsburgh.com/pittsburgh-international-airport/terminal-info/traveling-with-kids/",
+        "https://flypittsburgh.com/pittsburgh-international-airport/accessibility/",
+        "https://flypittsburgh.com/pittsburgh-international-airport/map/#/profile?location=Accessible%20Restroom%20with%20Universal%20Changing%20Table",
+        "https://flypittsburgh.com/pittsburgh-international-airport/contact-us/pit-faqs/",
+        "https://blueskypit.com/best-stories-of-2026-a-year-of-growth-innovation-and-recognition-at-pit/"
+      ],
+      "related_links": [
+        "/news/pittsburgh-airport-t-rex-door-8-carnegie-museum-january-2027",
+        "/news/pittsburgh-airport-pickup-free-wait-lot-guide",
+        "/news/pittsburgh-airport-28x-bus-new-terminal",
+        "/news/pittsburgh-airport-prix-versailles-worlds-most-beautiful-2026"
+      ],
+      "source_check": {
+        "date": "2026-12-29",
+        "summary": "Distinguished UPMC Terrace on the public side from the North Airside garden. Compared operator location pins, weather and access conditions, seven works and accessible routes. Linked the new dinosaur meeting spot and local passenger directions."
+      },
+      "original_publication_date": "2026-09-02",
+      "follow_up_completed_on": "2026-12-29",
+      "previous_version": "Existing editorial page. Persistent URL and actual reporting update date.",
+      "search_console": {
+        "status": "Pending direct inspection",
+        "next_check": "2027-01-02",
+        "performance_baseline": {
+          "source": "Verified property in Chrome. Google Search Console Web, PIT articles from a page expression, plus a separate exact page filter for the Dublin URL with trailing slash. Three matched articles. Individual page row.",
+          "start": "2026-11-30",
+          "end": "2026-12-27",
+          "clicks": 0,
+          "impressions": 54,
+          "ctr_percent": 0.0,
+          "average_position": 8.3,
+          "next_check": "2027-01-29",
+          "comparison_instruction": "Compare Dec 29 through Jan 25. Document which deadlines and program dates passed."
+        }
+      },
+      "follow_up_due_review": {
+        "performed": "2026-12-29",
+        "observation": "Distinguished UPMC Terrace on the public side from the North Airside garden. Compared operator location pins, weather and access conditions, seven works and accessible routes. Linked the new dinosaur meeting spot and local passenger directions.",
+        "next_check": "2026-12-31"
+      }
+    },
+    {
+      "section": "news",
+      "slug": "aer-lingus-pittsburgh-dublin-nonstop-flights-launch",
+      "url": "https://www.thepittsburghwire.com/news/aer-lingus-pittsburgh-dublin-nonstop-flights-launch/",
+      "status": "updated_verified",
+      "production_commit": "c27a778ad53750915e898de611a0a9f506c88312",
+      "content_review": "Rebuilt a return calendar from the Dublin operator’s OAG service. Confirmed the 53 blank dates, March arrival shift and Aug. 25 and 30 additions around Pitt vs. Wisconsin. Separated dated round-trip offers from direction-specific schedules and checked the launch history.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/aer-lingus-pittsburgh-dublin-nonstop-flights-launch/",
+        "verified_at": "2026-12-29T08:48:01.089451+00:00",
+        "http": 200,
+        "words": 3203,
+        "body_sha256": "9d4b366f292f25a98a52da8333ac6cff799aa775292d27756eb9c545ec619e89",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-29"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_after_four_lead_paragraphs": 3033,
+        "rendered_html_paragraph_count_with_jumps": 3203,
+        "visible_paragraph_words_chrome": 3217,
+        "count_note": "Counted visible main paragraphs. Excluded headings, related links and surrounding layout.",
+        "horizontal_overflow_px": 0,
+        "broken_fragment_targets": 0,
+        "main_sitemap_occurrences": 1,
+        "news_sitemap_occurrences": 0,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission.",
+        "brave_at": "2026-12-29T08:48:21.279Z",
+        "date_modified": "2026-12-29"
+      },
+      "follow_up_check_from": "2026-12-30",
+      "follow_up": "Before 2 p.m. Dec. 30 reopen Aer Lingus and Dublin calendar and remove expired samples. Recheck Jan. 5, 6 and Feb. 27, 28, March 9 and 16. Before Aug. 25 and Aug. 30 verify the extra flights and kickoff plan.",
+      "follow_up_sources": [
+        "https://www.dublinairport.com/flight-information/flight-schedules-and-map",
+        "https://www.aerlingus.com/en-us/flights-from-pittsburgh-to-dublin",
+        "https://www.nist.gov/pml/time-and-frequency-division/popular-links/daylight-saving-time-dst",
+        "https://pittsburghpanthers.com/news/2025/11/5/official-travel-and-hospitality-packages-available-for-2027-aer-lingus-college-football-classic",
+        "https://dublinairport.wherewefly.com/",
+        "https://flypittsburgh.com/pittsburgh-international-airport/flights/destinations/",
+        "https://www.dublinairport.com/flight-information/travelling-to-usa",
+        "https://www.aerlingus.com/en-us/wave-hello-pittsburgh",
+        "https://flypittsburgh.com/pittsburgh-international-airport/contact-us/pit-faqs/",
+        "https://blueskypit.com/welcome-shamrock-aer-lingus-touches-down-in-pittsburgh/",
+        "https://mediacentre.aerlingus.com/news/25052026/bridge-to-ireland-new-aer-lingus-route-from-dublin-to-pittsburgh-takes-off",
+        "https://www.dublinairport.com/how-to-use-the-flight-schedules-and-map",
+        "https://www.dublinairport.com/flight-information/live-departures"
+      ],
+      "related_links": [
+        "/news/pittsburgh-airport-pickup-free-wait-lot-guide",
+        "/news/pittsburgh-airport-28x-bus-new-terminal",
+        "/news/pit-upmc-terrace-outdoor-space-airport",
+        "/news/aer-lingus-pittsburgh-dublin-nonstop-flights-may-2026"
+      ],
+      "source_check": {
+        "date": "2026-12-29",
+        "summary": "Rebuilt a return calendar from the Dublin operator’s OAG service. Confirmed the 53 blank dates, March arrival shift and Aug. 25 and 30 additions around Pitt vs. Wisconsin. Separated dated round-trip offers from direction-specific schedules and checked the launch history."
+      },
+      "original_publication_date": "2026-05-10",
+      "follow_up_completed_on": "2026-12-29",
+      "previous_version": "Existing editorial page. Persistent URL and actual reporting update date.",
+      "search_console": {
+        "status": "Pending direct inspection",
+        "next_check": "2027-01-02",
+        "performance_baseline": {
+          "source": "Verified property in Chrome. Google Search Console Web, PIT articles from a page expression, plus a separate exact page filter for the Dublin URL with trailing slash. Three matched articles. Individual page row.",
+          "start": "2026-11-30",
+          "end": "2026-12-27",
+          "clicks": 0,
+          "impressions": 5,
+          "ctr_percent": 0.0,
+          "average_position": 10.2,
+          "next_check": "2027-01-29",
+          "comparison_instruction": "Compare Dec 29 through Jan 25. Document which deadlines and program dates passed."
+        }
+      },
+      "follow_up_due_review": {
+        "performed": "2026-12-29",
+        "observation": "Rebuilt a return calendar from the Dublin operator’s OAG service. Confirmed the 53 blank dates, March arrival shift and Aug. 25 and 30 additions around Pitt vs. Wisconsin. Separated dated round-trip offers from direction-specific schedules and checked the launch history.",
+        "next_check": "2026-12-30"
+      }
+    }
+  ],
+  "search_submission_receipts": {
+    "date": "2026-12-29",
+    "indexnow": {
+      "http_status": 200,
+      "canonical_urls": [
+        "https://www.thepittsburghwire.com/news/pittsburgh-airport-t-rex-door-8-carnegie-museum-january-2027",
+        "https://www.thepittsburghwire.com/news/pittsburgh-airport-28x-bus-new-terminal",
+        "https://www.thepittsburghwire.com/news/pit-upmc-terrace-outdoor-space-airport",
+        "https://www.thepittsburghwire.com/news/aer-lingus-pittsburgh-dublin-nonstop-flights-launch/"
+      ],
+      "receipts": [
+        {
+          "urls": [
+            "https://www.thepittsburghwire.com/news/pittsburgh-airport-t-rex-door-8-carnegie-museum-january-2027",
+            "https://www.thepittsburghwire.com/news/pittsburgh-airport-28x-bus-new-terminal",
+            "https://www.thepittsburghwire.com/news/pit-upmc-terrace-outdoor-space-airport",
+            "https://www.thepittsburghwire.com/news/aer-lingus-pittsburgh-dublin-nonstop-flights-launch/"
+          ],
+          "submitted": "2026-12-29T08:48:01.630030+00:00",
+          "key_checked": true,
+          "http": 200,
+          "response": ""
+        }
+      ]
+    },
+    "brave": {
+      "directly_accepted_urls": [
+        "https://www.thepittsburghwire.com/news/pittsburgh-airport-t-rex-door-8-carnegie-museum-january-2027",
+        "https://www.thepittsburghwire.com/news/pittsburgh-airport-28x-bus-new-terminal",
+        "https://www.thepittsburghwire.com/news/pit-upmc-terrace-outdoor-space-airport",
+        "https://www.thepittsburghwire.com/news/aer-lingus-pittsburgh-dublin-nonstop-flights-launch/"
+      ],
+      "confirmation": "Success. Thank you for your submission.",
+      "confirmations": [
+        {
+          "url": "https://www.thepittsburghwire.com/news/pittsburgh-airport-t-rex-door-8-carnegie-museum-january-2027",
+          "confirmed_at": "2026-12-29T08:48:11.529Z",
+          "confirmation": "Success. Thank you for your submission."
+        },
+        {
+          "url": "https://www.thepittsburghwire.com/news/pittsburgh-airport-28x-bus-new-terminal",
+          "confirmed_at": "2026-12-29T08:48:14.784Z",
+          "confirmation": "Success. Thank you for your submission."
+        },
+        {
+          "url": "https://www.thepittsburghwire.com/news/pit-upmc-terrace-outdoor-space-airport",
+          "confirmed_at": "2026-12-29T08:48:18.030Z",
+          "confirmation": "Success. Thank you for your submission."
+        },
+        {
+          "url": "https://www.thepittsburghwire.com/news/aer-lingus-pittsburgh-dublin-nonstop-flights-launch/",
+          "confirmed_at": "2026-12-29T08:48:21.279Z",
+          "confirmation": "Success. Thank you for your submission."
+        }
+      ]
+    },
+    "follow_up_batches": [
+      {
+        "date": "2026-12-29",
+        "urls": [
+          "https://www.thepittsburghwire.com/",
+          "https://www.thepittsburghwire.com/news/",
+          "https://www.thepittsburghwire.com/news/arts-culture/",
+          "https://www.thepittsburghwire.com/news/development/",
+          "https://www.thepittsburghwire.com/news/business/",
+          "https://www.thepittsburghwire.com/news/transit/"
+        ],
+        "indexnow_http_status": 200,
+        "brave_direct_confirmed": true,
+        "receipts": [
+          {
+            "url": "https://www.thepittsburghwire.com/",
+            "confirmed_at": "2026-12-29T08:48:25.485Z",
+            "confirmation": "Success. Thank you for your submission."
+          },
+          {
+            "url": "https://www.thepittsburghwire.com/news/",
+            "confirmed_at": "2026-12-29T08:48:28.785Z",
+            "confirmation": "Success. Thank you for your submission."
+          },
+          {
+            "url": "https://www.thepittsburghwire.com/news/arts-culture/",
+            "confirmed_at": "2026-12-29T08:48:32.019Z",
+            "confirmation": "Success. Thank you for your submission."
+          },
+          {
+            "url": "https://www.thepittsburghwire.com/news/development/",
+            "confirmed_at": "2026-12-29T08:48:35.284Z",
+            "confirmation": "Success. Thank you for your submission."
+          },
+          {
+            "url": "https://www.thepittsburghwire.com/news/business/",
+            "confirmed_at": "2026-12-29T08:48:38.529Z",
+            "confirmation": "Success. Thank you for your submission."
+          },
+          {
+            "url": "https://www.thepittsburghwire.com/news/transit/",
+            "confirmed_at": "2026-12-29T08:48:41.785Z",
+            "confirmation": "Success. Thank you for your submission."
+          }
+        ]
+      }
+    ]
+  },
+  "direct_brave_remaining": 0,
+  "updated_navigation": {
+    "verification": [
+      {
+        "url": "https://www.thepittsburghwire.com/",
+        "status": 200,
+        "canonical": "https://www.thepittsburghwire.com/",
+        "verified": "2026-12-29T08:48:00.890057+00:00",
+        "linked": [
+          "https://www.thepittsburghwire.com/news/business/",
+          "https://www.thepittsburghwire.com/news/real-estate/",
+          "https://www.thepittsburghwire.com/news/development/",
+          "https://www.thepittsburghwire.com/news/people/",
+          "https://www.thepittsburghwire.com/news/pittsburgh-science-workshop-penn-hills-library-january-february-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-puzzle-swaps-january-2027-penn-hills-gibsonia-plum",
+          "https://www.thepittsburghwire.com/news/pittsburgh-electronics-recycling-tv-computer-drop-off-january-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-crate-coffee-cooking-class-january-16-2027-greentree",
+          "https://www.thepittsburghwire.com/news/pittsburgh-airport-t-rex-door-8-carnegie-museum-january-2027",
+          "https://www.thepittsburghwire.com/news/garfield-out-of-body-irma-freeman-center-sarver-january-16-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-first-time-homebuyer-down-payment-assistance",
+          "https://www.thepittsburghwire.com/news/station-square-pittsburgh-redevelopment-tif-plan-december-2026",
+          "https://www.thepittsburghwire.com/news/mellon-square-smithfield-street-restaurant-grant-pittsburgh",
+          "https://www.thepittsburghwire.com/news/westmoreland-museum-mlk-day-open-house-january-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-zoo-teen-docent-volunteer-application-january-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-united-way-january-grants-2027-food-falk-allegheny-county",
+          "https://www.thepittsburghwire.com/news/pittsburgh-symphony-schooltime-free-heinz-hall-bus-funding-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-zoo-kamin-gift-orangutans-2026",
+          "https://www.thepittsburghwire.com/news/pittsburgh-school-break-january-18-20-camps-frick-scholarship-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-polar-plunge-2027-special-olympics-spring-sports",
+          "https://www.thepittsburghwire.com/news/pittsburgh-per-scholas-free-tech-training-january-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-pennsylvania-outdoor-corps-park-crew-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-opera-partenope-capa-tickets-january-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-marathon-free-kickoff-training-run-walk-january-9-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-library-yarn-swaps-knitting-crochet-january-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-home-child-care-course-trying-together-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-governors-school-sciences-carnegie-mellon-january-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-glass-center-scholarships-january-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-free-job-prep-school-oakland-january-2027-pcsi-incentive",
+          "https://www.thepittsburghwire.com/news/pittsburgh-foundation-trade-school-scholarship-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-foundation-fall-grants-food-access-arts-december-2026",
+          "https://www.thepittsburghwire.com/news/pittsburgh-flag-football-schenley-park-2027-registration-deadlines",
+          "https://www.thepittsburghwire.com/news/pittsburgh-ellies-pet-pantry-stuff-a-doghouse-january-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-csa-pickup-days-who-cooks-for-you-farm-january-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-concert-society-young-artist-auditions-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-clo-academy-summer-camps-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-chess-club-january-open-house-beginner-classes-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-center-for-creative-reuse-january-donations-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-botanic-garden-january-family-programs-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-allegheny-county-dog-license-2027-prices-renewal-january",
+          "https://www.thepittsburghwire.com/news/pitt-young-writers-institute-2027-pittsburgh-registration-extended-day",
+          "https://www.thepittsburghwire.com/news/phipps-winter-lights-orchids-pittsburgh-january-2027",
+          "https://www.thepittsburghwire.com/news/phipps-native-plant-conference-pittsburgh-2027",
+          "https://www.thepittsburghwire.com/news/old-allegheny-county-jail-museum-pittsburgh-visits-january-2027",
+          "https://www.thepittsburghwire.com/news/transit/",
+          "https://www.thepittsburghwire.com/news/neighborhoods/",
+          "https://www.thepittsburghwire.com/news/arts-culture/",
+          "https://www.thepittsburghwire.com/news/parks/",
+          "https://www.thepittsburghwire.com/news/resident-resources/"
+        ],
+        "links_match": true
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/news/",
+        "status": 200,
+        "canonical": "https://www.thepittsburghwire.com/news/",
+        "verified": "2026-12-29T08:48:00.950301+00:00",
+        "linked": [
+          "https://www.thepittsburghwire.com/news/pittsburgh-airport-t-rex-door-8-carnegie-museum-january-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-airport-28x-bus-new-terminal",
+          "https://www.thepittsburghwire.com/news/pit-upmc-terrace-outdoor-space-airport",
+          "https://www.thepittsburghwire.com/news/aer-lingus-pittsburgh-dublin-nonstop-flights-launch/"
+        ],
+        "links_match": true
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/news/arts-culture/",
+        "status": 200,
+        "canonical": "https://www.thepittsburghwire.com/news/arts-culture/",
+        "verified": "2026-12-29T08:48:00.874747+00:00",
+        "linked": [
+          "https://www.thepittsburghwire.com/news/pittsburgh-airport-t-rex-door-8-carnegie-museum-january-2027"
+        ],
+        "links_match": true
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/news/development/",
+        "status": 200,
+        "canonical": "https://www.thepittsburghwire.com/news/development/",
+        "verified": "2026-12-29T08:48:00.880117+00:00",
+        "linked": [
+          "https://www.thepittsburghwire.com/news/pittsburgh-airport-28x-bus-new-terminal",
+          "https://www.thepittsburghwire.com/news/pit-upmc-terrace-outdoor-space-airport"
+        ],
+        "links_match": true
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/news/business/",
+        "status": 200,
+        "canonical": "https://www.thepittsburghwire.com/news/business/",
+        "verified": "2026-12-29T08:48:00.971049+00:00",
+        "linked": [
+          "https://www.thepittsburghwire.com/news/pittsburgh-airport-t-rex-door-8-carnegie-museum-january-2027",
+          "https://www.thepittsburghwire.com/news/aer-lingus-pittsburgh-dublin-nonstop-flights-launch/"
+        ],
+        "links_match": true
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/news/transit/",
+        "status": 200,
+        "canonical": "https://www.thepittsburghwire.com/news/transit/",
+        "verified": "2026-12-29T08:48:01.037615+00:00",
+        "linked": [
+          "https://www.thepittsburghwire.com/news/pittsburgh-airport-28x-bus-new-terminal"
+        ],
+        "links_match": true
+      }
+    ],
+    "indexnow_http": 200,
+    "brave_direct_confirmed": true,
+    "submitted": "2026-12-29T08:48:01.595847+00:00",
+    "receipt": {
+      "urls": [
+        "https://www.thepittsburghwire.com/",
+        "https://www.thepittsburghwire.com/news/",
+        "https://www.thepittsburghwire.com/news/arts-culture/",
+        "https://www.thepittsburghwire.com/news/development/",
+        "https://www.thepittsburghwire.com/news/business/",
+        "https://www.thepittsburghwire.com/news/transit/"
+      ],
+      "submitted": "2026-12-29T08:48:01.595847+00:00",
+      "key_checked": true,
+      "http": 200,
+      "response": ""
+    },
+    "scope": "Verified all changed listings and links to the four stories from the main news page."
+  },
+  "reader_routes": [],
+  "preflight": {
+    "repeatable_search_benchmarks": {
+      "measurement": "Chrome Google Web. Record exact story and first Wire host separately. Record the three highest linked results by publisher, location and date. Benchmark only when linked results are readable.",
+      "entries": [
+        {
+          "slug": "pittsburgh-airport-t-rex-door-8-carnegie-museum-january-2027",
+          "section": "news",
+          "query": "where is the dinosaur at Pittsburgh airport 2026",
+          "canonical_url": "https://www.thepittsburghwire.com/news/pittsburgh-airport-t-rex-door-8-carnegie-museum-january-2027",
+          "next_check": "2027-01-05",
+          "capture": "Compare the same search in Chrome. Record date and actual Google location, at most ten readable page links and first competing operator, Wire site and target URL separately. Keep any location change visible and repeat January 29.",
+          "baseline": {
+            "captured_utc": "2026-12-29T08:41:13.024Z",
+            "wire_web_result_position": null,
+            "wire_article_position": null,
+            "wire_article_on_first_page": false,
+            "footer_location": "Zelienople, Pennsylvania -",
+            "linked_web_headings_seen": 10,
+            "top_three_hosts": [
+              "www.pittsburghmagazine.com",
+              "www.cbsnews.com",
+              "www.facebook.com"
+            ],
+            "display_heading": "",
+            "scope": "Direct Google in Chrome Web pws=0. Near publication on Tuesday. No gain attributed to these edits. Include original dates and changed seasonal nature at comparison.",
+            "links": [
+              {
+                "text": "The Airport's T. Rex is Coming Back and Will Be Better ...",
+                "url": "https://www.pittsburghmagazine.com/t-rex-returns-to-pittsburgh-international-airport-2026/",
+                "host": "www.pittsburghmagazine.com"
+              },
+              {
+                "text": "Pittsburgh International Airport's infamous T-Rex returns to ...",
+                "url": "https://www.cbsnews.com/pittsburgh/news/t-rex-returns-to-pittsburgh-international-airport/",
+                "host": "www.cbsnews.com"
+              },
+              {
+                "text": "T. Rex Returns to Pittsburgh International Airport New ...",
+                "url": "https://www.facebook.com/PITairport/posts/guess-who-is-packing-their-bags-for-the-new-terminal-the-wait-is-officially-over/1593462599494748/",
+                "host": "www.facebook.com"
+              },
+              {
+                "text": "Beloved T. Rex has a new home at Pittsburgh International ...",
+                "url": "https://www.wpxi.com/news/local/beloved-t-rex-has-new-home-pittsburgh-international-airport/U4R5SQJXBVHEPHBCAF7FXNBETQ/",
+                "host": "www.wpxi.com"
+              },
+              {
+                "text": "T. rex returns to Pittsburgh International Airport. Where to ...",
+                "url": "https://www.usatoday.com/story/news/state/pennsylvania/pittsburgh/2026/12/01/t-rex-pittsburgh-international-airport-where-when/93032071007/",
+                "host": "www.usatoday.com"
+              },
+              {
+                "text": "Beloved T-Rex Back on Display at Pittsburgh International ...",
+                "url": "https://www.facebook.com/AlyssaRaymondTV/videos/the-t-rex-is-back-on-display-at-pittsburgh-international-airport-and-you-dont-ha/41406712038927030/",
+                "host": "www.facebook.com"
+              },
+              {
+                "text": "Beloved Tyrannosaurus Rex Finds New Home at ...",
+                "url": "https://www.fnb-online.com/about-us/newsroom/press-releases/2026/261201-beloved-tyrannosaurus-rex-finds-new",
+                "host": "www.fnb-online.com"
+              },
+              {
+                "text": "T Rex 🦖 is back at Pittsburgh airport! Hiding beside an ...",
+                "url": "https://www.instagram.com/reel/DhJuXmfzNwt/",
+                "host": "www.instagram.com"
+              },
+              {
+                "text": "Massive T. Rex makes a comeback at Pittsburgh airport in ...",
+                "url": "https://www.youtube.com/watch?v=f9v7u2ViTWA",
+                "host": "www.youtube.com"
+              },
+              {
+                "text": "Pittsburgh International Airport's T. rex skeleton makes ...",
+                "url": "https://triblive.com/local/pittsburgh-international-airports-t-rex-skeleton-makes-triumphant-return/",
+                "host": "triblive.com"
+              }
+            ]
+          }
+        },
+        {
+          "slug": "pittsburgh-airport-28x-bus-new-terminal",
+          "section": "news",
+          "query": "how to pay for 28x bus pittsburgh",
+          "canonical_url": "https://www.thepittsburghwire.com/news/pittsburgh-airport-28x-bus-new-terminal",
+          "next_check": "2027-01-05",
+          "capture": "Compare the same search in Chrome. Record date and actual Google location, at most ten readable page links and first competing operator, Wire site and target URL separately. Keep any location change visible and repeat January 29.",
+          "baseline": {
+            "captured_utc": "2026-12-29T08:41:28.125Z",
+            "wire_web_result_position": null,
+            "wire_article_position": null,
+            "wire_article_on_first_page": false,
+            "footer_location": "Zelienople, Pennsylvania -",
+            "linked_web_headings_seen": 10,
+            "top_three_hosts": [
+              "www.rideprt.org",
+              "flypittsburgh.com",
+              "www.rideprt.org"
+            ],
+            "display_heading": "",
+            "scope": "Direct Google in Chrome Web pws=0. Near publication on Tuesday. No gain attributed to these edits. Include original dates and changed seasonal nature at comparison.",
+            "links": [
+              {
+                "text": "Airport Service",
+                "url": "https://www.rideprt.org/Services/airport-service/",
+                "host": "www.rideprt.org"
+              },
+              {
+                "text": "Ground Transportation",
+                "url": "https://flypittsburgh.com/pittsburgh-international-airport/ground-transport/",
+                "host": "flypittsburgh.com"
+              },
+              {
+                "text": "Mobile Ticketing",
+                "url": "https://www.rideprt.org/fares-and-payment/ready2ride/",
+                "host": "www.rideprt.org"
+              },
+              {
+                "text": "X28 Route help : r/pittsburgh",
+                "url": "https://www.reddit.com/r/pittsburgh/comments/uayh20/x28_route_help/",
+                "host": "www.reddit.com"
+              },
+              {
+                "text": "Fares and Payment",
+                "url": "https://www.rideprt.org/fares-and-payment/",
+                "host": "www.rideprt.org"
+              },
+              {
+                "text": "Transportation Options | Office of Admissions & Financial Aid",
+                "url": "https://www.medadmissions.pitt.edu/admissions/how-apply/transportation-options",
+                "host": "www.medadmissions.pitt.edu"
+              },
+              {
+                "text": "Pittsburgh public transportation: how to ride - Public Rides",
+                "url": "https://public-rides.com/us/pa/pittsburgh",
+                "host": "public-rides.com"
+              },
+              {
+                "text": "Airport to City Transportation: Best Options for Easy ...",
+                "url": "https://blog.blade.com/airport-to-city-transportation-best-options-for-easy-commutes",
+                "host": "blog.blade.com"
+              },
+              {
+                "text": "- Traveling to Pittsburgh - PyCon US 2024",
+                "url": "https://us.pycon.org/2024/all-about-pitt/travel/index.html",
+                "host": "us.pycon.org"
+              },
+              {
+                "text": "28X AIRPOR T FL YER",
+                "url": "https://www.cs.cmu.edu/~colleen/images/OLD%20IMAGES/28X.pdf",
+                "host": "www.cs.cmu.edu"
+              }
+            ]
+          }
+        },
+        {
+          "slug": "pit-upmc-terrace-outdoor-space-airport",
+          "section": "news",
+          "query": "Pittsburgh airport new terminal observation deck before security",
+          "canonical_url": "https://www.thepittsburghwire.com/news/pit-upmc-terrace-outdoor-space-airport",
+          "next_check": "2027-01-05",
+          "capture": "Compare the same search in Chrome. Record date and actual Google location, at most ten readable page links and first competing operator, Wire site and target URL separately. Keep any location change visible and repeat January 29.",
+          "baseline": {
+            "captured_utc": "2026-12-29T08:41:36.025Z",
+            "wire_web_result_position": null,
+            "wire_article_position": null,
+            "wire_article_on_first_page": false,
+            "footer_location": "Zelienople, Pennsylvania -",
+            "linked_web_headings_seen": 10,
+            "top_three_hosts": [
+              "flypittsburgh.com",
+              "blueskypit.com",
+              "flypittsburgh.com"
+            ],
+            "display_heading": "",
+            "scope": "Direct Google in Chrome Web pws=0. Near publication on Tuesday. No gain attributed to these edits. Include original dates and changed seasonal nature at comparison.",
+            "links": [
+              {
+                "text": "The Transformed PIT | Terraces",
+                "url": "https://flypittsburgh.com/pittsburgh-international-airport/terminal-info/transformed-pit/transformed-pit-terraces/",
+                "host": "flypittsburgh.com"
+              },
+              {
+                "text": "Pittsburgh International Airport Opens Unique Terrace ...",
+                "url": "https://blueskypit.com/pittsburgh-international-airport-opens-unique-terrace-available-to-public/",
+                "host": "blueskypit.com"
+              },
+              {
+                "text": "The Transformed PIT",
+                "url": "https://flypittsburgh.com/pittsburgh-international-airport/terminal-info/transformed-pit/",
+                "host": "flypittsburgh.com"
+              },
+              {
+                "text": "PIT Is Reimagining What an Airport Can Be",
+                "url": "https://www.pittsburghmagazine.com/pittsburgh-international-airport-upmc-terrace-ribbon-cutting/",
+                "host": "www.pittsburghmagazine.com"
+              },
+              {
+                "text": "Pittsburgh International Airport's first post-security terrace ...",
+                "url": "https://www.facebook.com/pittsburghpostgazette/posts/pittsburgh-international-airports-first-post-security-terrace-is-openthe-newly-u/1525145976326925/",
+                "host": "www.facebook.com"
+              },
+              {
+                "text": "Pittsburgh International Airport Opens Post-Security ...",
+                "url": "https://www.aviationpros.com/airport-business/airport-infrastructure-operations/news/55413421/pittsburgh-international-airport-opens-post-security-outdoor-terrace",
+                "host": "www.aviationpros.com"
+              },
+              {
+                "text": "Pittsburgh International Airport opens first outside terrace",
+                "url": "https://www.youtube.com/watch?v=9bKB-6FBBpI",
+                "host": "www.youtube.com"
+              },
+              {
+                "text": "Pittsburgh International Airport debuts first outdoor terrace",
+                "url": "https://thepointsguy.com/news/pittsburgh-international-airport-debuts-first-outdoor-terrace",
+                "host": "thepointsguy.com"
+              },
+              {
+                "text": "NEW Pittsburgh Airport Outdoor Terminal Terrace Tour ...",
+                "url": "https://www.facebook.com/meganmovesfb/videos/new-pittsburgh-airport-outdoor-terminal-terrace-tour-dont-miss-this-the-pittsbur/903460889124345/",
+                "host": "www.facebook.com"
+              },
+              {
+                "text": "Pittsburgh International Airport opens post-security terrace",
+                "url": "https://www.post-gazette.com/news/transportation/2026/10/21/pittsburgh-airport-outdoor-terrace-terminal/stories/202610210053/",
+                "host": "www.post-gazette.com"
+              }
+            ]
+          }
+        },
+        {
+          "slug": "aer-lingus-pittsburgh-dublin-nonstop-flights-launch",
+          "section": "news",
+          "query": "Pittsburgh to Dublin nonstop flights 2027 schedule",
+          "canonical_url": "https://www.thepittsburghwire.com/news/aer-lingus-pittsburgh-dublin-nonstop-flights-launch/",
+          "next_check": "2027-01-05",
+          "capture": "Compare the same search in Chrome. Record date and actual Google location, at most ten readable page links and first competing operator, Wire site and target URL separately. Keep any location change visible and repeat January 29.",
+          "baseline": {
+            "captured_utc": "2026-12-29T08:41:43.958Z",
+            "wire_web_result_position": null,
+            "wire_article_position": null,
+            "wire_article_on_first_page": false,
+            "footer_location": "Zelienople, Pennsylvania -",
+            "linked_web_headings_seen": 10,
+            "top_three_hosts": [
+              "www.aerlingus.com",
+              "www.aerlingus.com",
+              "www.flightsfrom.com"
+            ],
+            "display_heading": "",
+            "scope": "Direct Google in Chrome Web pws=0. Near publication on Tuesday. No gain attributed to these edits. Include original dates and changed seasonal nature at comparison.",
+            "links": [
+              {
+                "text": "Flights from Pittsburgh (PIT) to Dublin (DUB)",
+                "url": "https://www.aerlingus.com/en-us/flights-from-pittsburgh-to-dublin",
+                "host": "www.aerlingus.com"
+              },
+              {
+                "text": "Flights from Pittsburgh to Dublin",
+                "url": "https://www.aerlingus.com/en-us/wave-hello-pittsburgh",
+                "host": "www.aerlingus.com"
+              },
+              {
+                "text": "Direct (non-stop) flights from Pittsburgh to Dublin - schedules",
+                "url": "https://www.flightsfrom.com/PIT-DUB",
+                "host": "www.flightsfrom.com"
+              },
+              {
+                "text": "Pittsburgh (PIT) to Dublin (DUB) November 2027 Flight ...",
+                "url": "https://flyteam.jp/en/airline_route/pit_dub/flight_schedule/2027/11",
+                "host": "flyteam.jp"
+              },
+              {
+                "text": "$288 Flights from Pittsburgh (PIT) to Dublin (DUB)",
+                "url": "https://www.skyscanner.com/routes/pit/dub/pittsburgh-international-to-dublin.html",
+                "host": "www.skyscanner.com"
+              },
+              {
+                "text": "Aer Lingus Flights from Pittsburgh to Ireland ...",
+                "url": "https://www.aerlingus.com/en-us/flights-from-pittsburgh-to-ireland",
+                "host": "www.aerlingus.com"
+              },
+              {
+                "text": "Flights from Pittsburgh (PIT) to Dublin (DUB) from USD ...",
+                "url": "https://www.icelandair.com/en-us/flights/flights-from-pittsburgh-to-dublin",
+                "host": "www.icelandair.com"
+              },
+              {
+                "text": "Pittsburgh - Dublin, Ireland direct flight starts in May",
+                "url": "https://www.wesanews.org/development-transportation/2025-12-11/pittsburgh-dublin-direct-flight-aer-lingus",
+                "host": "www.wesanews.org"
+              },
+              {
+                "text": "Flight Schedule From Pittsburgh To Dublin | PIT",
+                "url": "https://www.wego.com/schedules/pit/dub/flight-schedules-from-pittsburgh-to-dublin.amp",
+                "host": "www.wego.com"
+              },
+              {
+                "text": "Pittsburgh to Dublin Nonstop - Aer Lingus",
+                "url": "https://pghnonstop.com/nonstops/dublin",
+                "host": "pghnonstop.com"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "publication_snapshot": [
+      {
+        "term": "where is the dinosaur at Pittsburgh airport 2026",
+        "checked": "2026-12-29T08:41:13.024Z",
+        "footer_location": "Zelienople, Pennsylvania -",
+        "target": "https://www.thepittsburghwire.com/news/pittsburgh-airport-t-rex-door-8-carnegie-museum-january-2027",
+        "wire_article": null,
+        "headings_seen": 10,
+        "top_three_hosts": [
+          "www.pittsburghmagazine.com",
+          "www.cbsnews.com",
+          "www.facebook.com"
+        ]
+      },
+      {
+        "term": "how to pay for 28x bus pittsburgh",
+        "checked": "2026-12-29T08:41:28.125Z",
+        "footer_location": "Zelienople, Pennsylvania -",
+        "target": "https://www.thepittsburghwire.com/news/pittsburgh-airport-28x-bus-new-terminal",
+        "wire_article": null,
+        "headings_seen": 10,
+        "top_three_hosts": [
+          "www.rideprt.org",
+          "flypittsburgh.com",
+          "www.rideprt.org"
+        ]
+      },
+      {
+        "term": "Pittsburgh airport new terminal observation deck before security",
+        "checked": "2026-12-29T08:41:36.025Z",
+        "footer_location": "Zelienople, Pennsylvania -",
+        "target": "https://www.thepittsburghwire.com/news/pit-upmc-terrace-outdoor-space-airport",
+        "wire_article": null,
+        "headings_seen": 10,
+        "top_three_hosts": [
+          "flypittsburgh.com",
+          "blueskypit.com",
+          "flypittsburgh.com"
+        ]
+      },
+      {
+        "term": "Pittsburgh to Dublin nonstop flights 2027 schedule",
+        "checked": "2026-12-29T08:41:43.958Z",
+        "footer_location": "Zelienople, Pennsylvania -",
+        "target": "https://www.thepittsburghwire.com/news/aer-lingus-pittsburgh-dublin-nonstop-flights-launch",
+        "wire_article": null,
+        "headings_seen": 10,
+        "top_three_hosts": [
+          "www.aerlingus.com",
+          "www.aerlingus.com",
+          "www.flightsfrom.com"
+        ]
+      }
+    ]
+  },
+  "newsroom_evidence": {
+    "clock": "Dec. 29 Pittsburgh local time before publication. Primary museum dates checked in Chrome around 3:37 a.m. Airport maps, museum gallery, airport timetable, airline fare listings and transit stop details reviewed. No personal booking or checkout.",
+    "sources": [
+      "Matched the airport authority announcement for pre-security Door 8 to the December 18 opening report. Compared both fossil records with Pitt and Carnegie sources. Calculated the six extra hours and $32 admission difference with the actual Dec. 29–Jan. 3 calendar and garage rates. Included pickup, bags and access.",
+      "Moved fares and payment to the lead. Checked 28X public schedules, fare readers, pre-holiday ReadyFare cutoff, four relocated shelters and Downtown/Oakland directions. Compared final service over the two holiday nights with scheduled late arrivals.",
+      "Distinguished UPMC Terrace on the public side from the North Airside garden. Compared operator location pins, weather and access conditions, seven works and accessible routes. Linked the new dinosaur meeting spot and local passenger directions.",
+      "Rebuilt a return calendar from the Dublin operator’s OAG service. Confirmed the 53 blank dates, March arrival shift and Aug. 25 and 30 additions around Pitt vs. Wisconsin. Separated dated round-trip offers from direction-specific schedules and checked the launch history."
+    ]
+  },
+  "search_console_baselines": {
+    "service": "Direct verified Search Console in Chrome",
+    "initial_clicks": 2,
+    "initial_impressions": 386,
+    "filter": "Verified Wire property, November 30 to December 27, web. Existing stories had rows. Dublin used its exact trailing-slash URL in a separate check.",
+    "pages": {
+      "https://www.thepittsburghwire.com/news/pittsburgh-airport-28x-bus-new-terminal": {
+        "clicks": 2,
+        "impressions": 327,
+        "ctr_percent": 0.6,
+        "average_position": 7.9
+      },
+      "https://www.thepittsburghwire.com/news/pit-upmc-terrace-outdoor-space-airport": {
+        "clicks": 0,
+        "impressions": 54,
+        "ctr_percent": 0.0,
+        "average_position": 8.3
+      },
+      "https://www.thepittsburghwire.com/news/aer-lingus-pittsburgh-dublin-nonstop-flights-launch/": {
+        "clicks": 0,
+        "impressions": 5,
+        "ctr_percent": 0.0,
+        "average_position": 10.2
+      }
+    }
+  },
+  "airport_comparison_before_revision": {
+    "service": "Chrome Google Search Console. Two exact story rows with matching dates, before publication. Dublin and new dinosaur coverage excluded from paired measures.",
+    "before": "2026-11-02 to 2026-11-29",
+    "latest": "2026-11-30 to 2026-12-27",
+    "original": {
+      "https://www.thepittsburghwire.com/news/pit-upmc-terrace-outdoor-space-airport": {
+        "clicks": 1,
+        "impressions": 91,
+        "ctr_percent": 1.1,
+        "average_position": 9.0
+      },
+      "https://www.thepittsburghwire.com/news/pittsburgh-airport-28x-bus-new-terminal": {
+        "clicks": 1,
+        "impressions": 71,
+        "ctr_percent": 1.4,
+        "average_position": 6.4
+      }
+    },
+    "current": {
+      "https://www.thepittsburghwire.com/news/pit-upmc-terrace-outdoor-space-airport": {
+        "clicks": 0,
+        "impressions": 54,
+        "ctr_percent": 0.0,
+        "average_position": 8.3
+      },
+      "https://www.thepittsburghwire.com/news/pittsburgh-airport-28x-bus-new-terminal": {
+        "clicks": 2,
+        "impressions": 327,
+        "ctr_percent": 0.6,
+        "average_position": 7.9
+      }
+    },
+    "visible_queries": [
+      {
+        "property": "https://www.thepittsburghwire.com",
+        "resource": "https://www.thepittsburghwire.com/news/pittsburgh-airport-28x-bus-new-terminal",
+        "captured_utc": "2026-12-29T08:34:47.287Z",
+        "date_range": "Chart, containing counts of Total clicks, Total impressions, Average CTR, and Average position from November 2, 2026 to November 29, 2026",
+        "visible_query_rows": "Clicks\n\t\nImpressions\n\t\nCTR\n\t\nPosition\n\n28x airport flyer\t0\t11\t0%\t9.0\n28x pittsburgh\t0\t2\t0%\t8.0\nprt 28x\t0\t1\t0%\t4.0\n28x airport flyer bus\t0\t1\t0%\t7.0\nprt airport flyer\t0\t1\t0%\t9.0\n28x pittsburgh airport\t0\t1\t0%\t10.0\nbus 28x schedule\t0\t1\t0%\t11.0\n28x airport flyer schedule\t0\t1\t0%\t21.0"
+      },
+      {
+        "property": "https://www.thepittsburghwire.com",
+        "resource": "https://www.thepittsburghwire.com/news/pittsburgh-airport-28x-bus-new-terminal",
+        "captured_utc": "2026-12-29T08:34:47.287Z",
+        "date_range": "Chart, containing counts of Total clicks, Total impressions, Average CTR, and Average position from November 30, 2026 to December 27, 2026",
+        "visible_query_rows": "Clicks\n\t\nImpressions\n\t\nCTR\n\t\nPosition\n\nto the airport\t1\t1\t100%\t6.0\nprt 28x\t0\t6\t0%\t8.5\nprt airport flyer\t0\t5\t0%\t9.8\n28x pittsburgh\t0\t5\t0%\t11.4\n28x airport flyer\t0\t4\t0%\t15.2\n28x\t0\t3\t0%\t24.7\nhow to pay for 28x bus pittsburgh\t0\t2\t0%\t5.5\n28x airport flyer bus\t0\t2\t0%\t7.5\n28x prt\t0\t2\t0%\t9.5\n28x bus schedule\t0\t2\t0%\t11.5"
+      }
+    ],
+    "observation": "The 28X article added 256 impressions and one click. UPMC Terrace recorded 37 fewer impressions and one fewer click. Their combined clicks remained two. Compare after four weeks, preserving the holiday period and terminal anniversary context."
+  }
+}
