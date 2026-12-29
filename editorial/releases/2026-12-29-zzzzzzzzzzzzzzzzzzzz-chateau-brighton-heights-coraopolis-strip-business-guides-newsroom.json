@@ -1,0 +1,1266 @@
+{
+  "date": "2026-12-29",
+  "status": "published_verified",
+  "production_commit": "3f35e8a4eb53f299c9eabb6c5e03335bf634a357",
+  "quality_check": "Production body, sitemap, canonical and mobile Chrome paragraph checks. Each article exceeded 2000 words after excluding the first four paragraphs.",
+  "entries": [
+    {
+      "section": "news",
+      "slug": "muns-pizza-allegheny-city-brewing-brighton-heights",
+      "url": "https://www.thepittsburghwire.com/news/muns-pizza-allegheny-city-brewing-brighton-heights",
+      "status": "updated_verified",
+      "production_commit": "3f35e8a4eb53f299c9eabb6c5e03335bf634a357",
+      "content_review": "Checked the 2027 Passport, individual slice choices, neighborhood location, overlapping business hours, holiday exceptions and cost per redeemed slice. Separated East Ohio Street events from the California Avenue taproom.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/muns-pizza-allegheny-city-brewing-brighton-heights",
+        "verified_at": "2026-12-29T17:34:41.990874+00:00",
+        "http": 200,
+        "words": 2404,
+        "body_sha256": "9a0e7afbc0522307a8f4f8cee3e6c4c5bc8c3f80513c176257c27d5a056eddad",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-29"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_after_four_lead_paragraphs": 2245,
+        "rendered_html_paragraph_count_with_jumps": 2477,
+        "visible_paragraph_words_chrome": 2404,
+        "count_note": "Counted visible main paragraphs. Excluded headings, related links and surrounding layout.",
+        "horizontal_overflow_px": 0,
+        "broken_fragment_targets": 0,
+        "main_sitemap_occurrences": 1,
+        "news_sitemap_occurrences": 0,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission.",
+        "brave_at": "2026-12-29T17:34:52.002Z",
+        "date_modified": "2026-12-29"
+      },
+      "follow_up_check_from": "2026-12-30",
+      "follow_up": "Check December 31 and New Year hours separately at both Brighton Heights counters. Drop the East Ohio example January 2. Recheck Passport dates and exceptions January 5 and before the February redemption window.",
+      "follow_up_sources": [
+        "https://www.pittsburghmagazine.com/dig-in-with-graver-pizza-beer/",
+        "https://www.post-gazette.com/life/dining/2026/05/26/pittsburgh-pizza-news-paps-muns-slice-squared-burghers/stories/202605220046/",
+        "https://www.munspizza.com/",
+        "https://www.alleghenycitybrewing.com/copy-of-510-east-ohio-st",
+        "https://www.alleghenycitybrewing.com/copy-of-about-us",
+        "https://www.alleghenycitybrewing.com/events-1",
+        "https://www.instagram.com/acbbrightonheights/",
+        "https://www.munspizza.com/menu",
+        "https://www.alleghenycitybrewing.com/copy-of-507-foreland-st-1",
+        "https://www.munspizza.com/contact",
+        "https://www.alleghenycitybrewing.com/contact",
+        "https://events.humanitix.com/pittsburgh-pizza-passport-2027",
+        "https://events.humanitix.com/pittsburgh-pizza-passport-2027/tickets?dateId=6ac676812906180c1f58d01b",
+        "https://madeinpgh.com/pittsburgh-food-drink/pittsburgh-pizza-passport-2027/",
+        "https://www.instagram.com/munspizza/"
+      ],
+      "related_links": [
+        "/news/best-pizza-pittsburgh-2026/",
+        "/news/best-breweries-taprooms-pittsburgh"
+      ],
+      "source_check": {
+        "date": "2026-12-29",
+        "summary": "Checked the 2027 Passport, individual slice choices, neighborhood location, overlapping business hours, holiday exceptions and cost per redeemed slice. Separated East Ohio Street events from the California Avenue taproom."
+      },
+      "original_publication_date": "2026-07-03",
+      "previous_version": "Existing local article or service guide updated at its original address.",
+      "follow_up_due_review": {
+        "performed": "2026-12-29",
+        "observation": "Checked the 2027 Passport, individual slice choices, neighborhood location, overlapping business hours, holiday exceptions and cost per redeemed slice. Separated East Ohio Street events from the California Avenue taproom.",
+        "next_check": "2026-12-30"
+      },
+      "follow_up_completed_on": "2026-12-29",
+      "search_console": {
+        "status": "Awaiting direct inspection",
+        "next_check": "2027-01-02",
+        "performance_baseline": {
+          "source": "Google Search Console Web in Chrome. Exact URL in one exact group of six pages.",
+          "start": "2026-11-30",
+          "end": "2026-12-27",
+          "clicks": 5,
+          "impressions": 299,
+          "ctr_percent": 1.7,
+          "average_position": 8.5,
+          "next_check": "2027-01-29"
+        }
+      }
+    },
+    {
+      "section": "news",
+      "slug": "restore-22-veterans-coffee-shop-coraopolis-pittsburgh-2026",
+      "url": "https://www.thepittsburghwire.com/news/restore-22-veterans-coffee-shop-coraopolis-pittsburgh-2026",
+      "status": "updated_verified",
+      "production_commit": "3f35e8a4eb53f299c9eabb6c5e03335bf634a357",
+      "content_review": "Reviewed the nonprofit’s opening report and holiday hours, the host church, county and veteran services. Distinguished the Fourth Avenue café from the two recurring meetings at Grove Farm, with January dates and volunteer procedures.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/restore-22-veterans-coffee-shop-coraopolis-pittsburgh-2026",
+        "verified_at": "2026-12-29T17:34:42.000022+00:00",
+        "http": 200,
+        "words": 2484,
+        "body_sha256": "3f3137d87f487be761faaa1e5e55fc85d7adeac2339866963e50cb0b64d8cb40",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-29"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_after_four_lead_paragraphs": 2304,
+        "rendered_html_paragraph_count_with_jumps": 2602,
+        "visible_paragraph_words_chrome": 2484,
+        "count_note": "Counted visible main paragraphs. Excluded headings, related links and surrounding layout.",
+        "horizontal_overflow_px": 0,
+        "broken_fragment_targets": 0,
+        "main_sitemap_occurrences": 1,
+        "news_sitemap_occurrences": 0,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission.",
+        "brave_at": "2026-12-29T17:34:53.518Z",
+        "date_modified": "2026-12-29"
+      },
+      "follow_up_check_from": "2026-12-31",
+      "follow_up": "Recheck the holiday sign and coffee calendar for Jan. 1 and 2. Verify the January 5 and 19 coffee gatherings and the January 27 partner program. Update public hours, veterans resources and volunteer details.",
+      "follow_up_sources": [
+        "https://restore22.org/",
+        "https://restore22.org/contact-us",
+        "https://restore22.org/mission-log/f/grand-opening---saturday-november-14",
+        "https://restore22.org/events",
+        "https://www.ccgf.org/care/veterans/",
+        "https://restore22.org/mission-log/f/every-visit-has-a-story",
+        "https://www.pittsburghmagazine.com/restore-22-coffee-shop/",
+        "https://restore22.org/our-mission",
+        "https://restore22.org/mission-log/f/the-people-behind-restore-22-thanks-to-all-who-made-it-possible",
+        "https://restore22.org/mission-log/f/another-detail-checked-off-the-list",
+        "https://restore22.org/leadership-team",
+        "https://restore22.org/mission-log/f/a-small-gesture-that-means-so-much",
+        "https://restore22.org/shop",
+        "https://www.alleghenycounty.us/Services/Veterans-Services",
+        "https://www.va.gov/get-help-from-accredited-representative/",
+        "https://www.va.gov/pittsburgh-vet-center/",
+        "https://veteransbreakfastclub.org/events/in-person-events/",
+        "https://veteransbreakfastclub.org/upcoming/",
+        "https://restore22.org/volunteer",
+        "https://restore22.org/fund-raise",
+        "https://restore22.org/donate",
+        "https://restore22.org/financials"
+      ],
+      "related_links": [
+        "/directory/pittsburgh-hires-veterans/"
+      ],
+      "source_check": {
+        "date": "2026-12-29",
+        "summary": "Reviewed the nonprofit’s opening report and holiday hours, the host church, county and veteran services. Distinguished the Fourth Avenue café from the two recurring meetings at Grove Farm, with January dates and volunteer procedures."
+      },
+      "original_publication_date": "2026-07-06",
+      "previous_version": "Existing local article or service guide updated at its original address.",
+      "follow_up_due_review": {
+        "performed": "2026-12-29",
+        "observation": "Reviewed the nonprofit’s opening report and holiday hours, the host church, county and veteran services. Distinguished the Fourth Avenue café from the two recurring meetings at Grove Farm, with January dates and volunteer procedures.",
+        "next_check": "2026-12-31"
+      },
+      "follow_up_completed_on": "2026-12-29",
+      "search_console": {
+        "status": "Awaiting direct inspection",
+        "next_check": "2027-01-02",
+        "performance_baseline": {
+          "source": "Google Search Console Web in Chrome. Exact URL in one exact group of six pages.",
+          "start": "2026-11-30",
+          "end": "2026-12-27",
+          "clicks": 0,
+          "impressions": 295,
+          "ctr_percent": 0.0,
+          "average_position": 7.2,
+          "next_check": "2027-01-29"
+        }
+      }
+    },
+    {
+      "section": "news",
+      "slug": "mcdonnell-family-atrias-juniper-grill-1930-strip-district-pittsburgh",
+      "url": "https://www.thepittsburghwire.com/news/mcdonnell-family-atrias-juniper-grill-1930-strip-district-pittsburgh",
+      "status": "updated_verified",
+      "production_commit": "3f35e8a4eb53f299c9eabb6c5e03335bf634a357",
+      "content_review": "Verified the McDonnell family history, moved furnishings, spring openings and two different 1930 venues. Compared ordering arrangements at the three Strip District businesses with the original Mt. Lebanon property.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/mcdonnell-family-atrias-juniper-grill-1930-strip-district-pittsburgh",
+        "verified_at": "2026-12-29T17:34:42.007100+00:00",
+        "http": 200,
+        "words": 2543,
+        "body_sha256": "44dc00e01d98994719f6afc2997ec1d6a567969cc78a2bad00e354d5a215cd24",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-29"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_after_four_lead_paragraphs": 2360,
+        "rendered_html_paragraph_count_with_jumps": 2658,
+        "visible_paragraph_words_chrome": 2543,
+        "count_note": "Counted visible main paragraphs. Excluded headings, related links and surrounding layout.",
+        "horizontal_overflow_px": 0,
+        "broken_fragment_targets": 0,
+        "main_sitemap_occurrences": 1,
+        "news_sitemap_occurrences": 0,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission.",
+        "brave_at": "2026-12-29T17:34:54.996Z",
+        "date_modified": "2026-12-29"
+      },
+      "follow_up_check_from": "2027-01-05",
+      "follow_up": "Review all three operators for hours, contacts, dining options and menu changes, and revisit the first anniversary April 1.",
+      "follow_up_sources": [
+        "https://atrias.com/about/",
+        "https://www.1930byatrias.com/story",
+        "https://www.post-gazette.com/life/dining/2026/03/25/legacy-hospitality-downtown-north-shore-restaurants-pittsburgh/stories/202603190091/",
+        "https://junipergrill.com/our-story-3/",
+        "https://junipergrill.com/locations/",
+        "https://atrias.com/locations/",
+        "https://atrias.com/wp-content/uploads/2024/12/Press-Release-1930-by-Atrias.pdf",
+        "https://junipergrill.com/wp-content/uploads/2026/10/Juniper-Grill-RR-Food-Menu-Oct-2026-scaled.png",
+        "https://www.1930byatrias.com/1930byatrias",
+        "https://atrias.com/wp-content/uploads/2025/07/Atrias-Murrysville-Press-Release-UPDATED.pdf",
+        "https://www.prnewswire.com/news-releases/strip-district-welcomes-3-new-eateries-from-mcdonnell-family-302747319.html",
+        "https://atrias.com/restaurants/strip-district/",
+        "https://atrias.com/menu/strip-district/",
+        "https://junipergrill.com/locations/strip-district/",
+        "https://www.1930byatrias.com/contact-1",
+        "https://www.1930byatrias.com/1930cigarbar",
+        "https://www.1930byatrias.com/s/1930-Cigar-Bar-Food-Menu.png",
+        "https://atrias.com/make-a-reservation/",
+        "https://junipergrill.com/reservations/",
+        "https://junipergrill.com/wp-content/uploads/2026/03/RR-Juniper-Private-Dining-2026.pdf",
+        "https://junipergrill.com/wp-content/uploads/2026/04/RR-Catering-Menu-Web-2026.pdf",
+        "https://atrias.com/catering/"
+      ],
+      "related_links": [
+        "/neighborhoods/strip-district/",
+        "/news/juniper-grill-strip-district-railroad-street-pittsburgh/"
+      ],
+      "source_check": {
+        "date": "2026-12-29",
+        "summary": "Verified the McDonnell family history, moved furnishings, spring openings and two different 1930 venues. Compared ordering arrangements at the three Strip District businesses with the original Mt. Lebanon property."
+      },
+      "original_publication_date": "2026-05-21",
+      "previous_version": "Existing local article or service guide updated at its original address.",
+      "follow_up_due_review": {
+        "performed": "2026-12-29",
+        "observation": "Verified the McDonnell family history, moved furnishings, spring openings and two different 1930 venues. Compared ordering arrangements at the three Strip District businesses with the original Mt. Lebanon property.",
+        "next_check": "2027-01-05"
+      },
+      "follow_up_completed_on": "2026-12-29",
+      "search_console": {
+        "status": "Awaiting direct inspection",
+        "next_check": "2027-01-02",
+        "performance_baseline": {
+          "source": "Google Search Console Web in Chrome. Exact URL in one exact group of six pages.",
+          "start": "2026-11-30",
+          "end": "2026-12-27",
+          "clicks": 13,
+          "impressions": 348,
+          "ctr_percent": 3.7,
+          "average_position": 6.1,
+          "next_check": "2027-01-29"
+        }
+      }
+    },
+    {
+      "section": "news",
+      "slug": "esplanade-north-shore-pittsburgh-construction-2026",
+      "url": "https://www.thepittsburghwire.com/news/esplanade-north-shore-pittsburgh-construction-2026",
+      "status": "updated_verified",
+      "production_commit": "3f35e8a4eb53f299c9eabb6c5e03335bf634a357",
+      "content_review": "Compared the Vision timeline and FAQ with the groundbreaking announcement. Identified separate project phases, apartment and affordability proposals, visitor and tenant questions, the river trail advisory and the separate West End Bridge work.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/esplanade-north-shore-pittsburgh-construction-2026",
+        "verified_at": "2026-12-29T17:34:42.013951+00:00",
+        "http": 200,
+        "words": 3412,
+        "body_sha256": "105867b314d4ff53652605a81b35c2aee97e60a95d94b714b6fc8a3fd7eb6b5e",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-29"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_after_four_lead_paragraphs": 3192,
+        "rendered_html_paragraph_count_with_jumps": 3555,
+        "visible_paragraph_words_chrome": 3412,
+        "count_note": "Counted visible main paragraphs. Excluded headings, related links and surrounding layout.",
+        "horizontal_overflow_px": 0,
+        "broken_fragment_targets": 0,
+        "main_sitemap_occurrences": 1,
+        "news_sitemap_occurrences": 0,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission.",
+        "brave_at": "2026-12-29T17:34:56.466Z",
+        "date_modified": "2026-12-29"
+      },
+      "follow_up_check_from": "2027-01-05",
+      "follow_up": "Compare the developer timeline, FAQ, construction advisories, retail and apartment contacts and trail notices for changes. Check again February 1 and at the spring Manchester planning milestone.",
+      "follow_up_sources": [
+        "https://esplanade-pgh.com/plan/",
+        "https://esplanade-pgh.com/faq/",
+        "https://esplanade-pgh.com/plan/#webcam",
+        "https://piatt.com/piatt-companies-breaks-ground-on-esplanade-project/",
+        "https://esplanade-pgh.com/news/groundbreaking/",
+        "https://www.groundbreak.city/pittsburgh/esplanade-under-construction-ohio-riverfront-chateau",
+        "https://piatt.com/esplanade/",
+        "https://esplanade-pgh.com/news/webcam-live/",
+        "https://friendsoftheriverfront.org/friends-of-the-riverfront/three-rivers-heritage-trail/trail-alerts/",
+        "https://friendsoftheriverfront.org/trail_alert/temporary-closure-in-chateau/",
+        "https://esplanade-pgh.com/apartments/",
+        "https://esplanade-pgh.com/leasing/",
+        "https://esplanade-pgh.com/sustainability/",
+        "https://esplanade-pgh.com/recreation/",
+        "https://esplanade-pgh.com/",
+        "https://www.pittsburghpa.gov/Business-Development/City-Planning/Master-Neighborhood-Plans/Manchester-Chateau-Neighborhood-Plan",
+        "https://engage.pittsburghpa.gov/manchester-reunited",
+        "https://engage.pittsburghpa.gov/state-route-65-feasibility-study",
+        "https://riverlifepgh.org/riverfront-guide/westendbridge/",
+        "https://engage.pittsburghpa.gov/west-end-connectors",
+        "https://esplanade-pgh.com/news/"
+      ],
+      "related_links": [
+        "/news/west-end-bridge-connectors-manchester-riverfront-pittsburgh"
+      ],
+      "source_check": {
+        "date": "2026-12-29",
+        "summary": "Compared the Vision timeline and FAQ with the groundbreaking announcement. Identified separate project phases, apartment and affordability proposals, visitor and tenant questions, the river trail advisory and the separate West End Bridge work."
+      },
+      "original_publication_date": "2026-07-20",
+      "previous_version": "Existing local article or service guide updated at its original address.",
+      "follow_up_due_review": {
+        "performed": "2026-12-29",
+        "observation": "Compared the Vision timeline and FAQ with the groundbreaking announcement. Identified separate project phases, apartment and affordability proposals, visitor and tenant questions, the river trail advisory and the separate West End Bridge work.",
+        "next_check": "2027-01-05"
+      },
+      "follow_up_completed_on": "2026-12-29",
+      "search_console": {
+        "status": "Awaiting direct inspection",
+        "next_check": "2027-01-02",
+        "performance_baseline": {
+          "source": "Google Search Console Web in Chrome. Exact URL in one exact group of six pages.",
+          "start": "2026-11-30",
+          "end": "2026-12-27",
+          "clicks": 8,
+          "impressions": 343,
+          "ctr_percent": 2.3,
+          "average_position": 10.4,
+          "next_check": "2027-01-29"
+        }
+      }
+    },
+    {
+      "section": "news",
+      "slug": "juniper-grill-strip-district-railroad-street-pittsburgh",
+      "url": "https://www.thepittsburghwire.com/news/juniper-grill-strip-district-railroad-street-pittsburgh/",
+      "status": "updated_verified",
+      "production_commit": "3f35e8a4eb53f299c9eabb6c5e03335bf634a357",
+      "content_review": "Checked the restaurant’s Strip District hours, menu prices, seating, pickup, parking and room options, with costed lunch and dinner orders. Corrected the opening history and linked to the family reporting.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/juniper-grill-strip-district-railroad-street-pittsburgh/",
+        "verified_at": "2026-12-29T17:34:42.019850+00:00",
+        "http": 200,
+        "words": 2779,
+        "body_sha256": "c23df16a08327639f042d79af1b23839a67f27651f939b4a6396a00c84d5b1f9",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-29"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_after_four_lead_paragraphs": 2614,
+        "rendered_html_paragraph_count_with_jumps": 2850,
+        "visible_paragraph_words_chrome": 2779,
+        "count_note": "Counted visible main paragraphs. Excluded headings, related links and surrounding layout.",
+        "horizontal_overflow_px": 0,
+        "broken_fragment_targets": 0,
+        "main_sitemap_occurrences": 1,
+        "news_sitemap_occurrences": 0,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission.",
+        "brave_at": "2026-12-29T17:34:57.932Z",
+        "date_modified": "2026-12-29"
+      },
+      "follow_up_check_from": "2027-01-05",
+      "follow_up": "Review lunch combinations, promotions, pickup constraints, parking and catering against the Strip District location by January 5. Check event menus again January 15 and service April 1.",
+      "follow_up_sources": [
+        "https://junipergrill.com/locations/strip-district/",
+        "https://junipergrill.com/locations/",
+        "https://www.1930byatrias.com/contact-1",
+        "https://junipergrill.com/reservations/",
+        "https://www.post-gazette.com/life/dining/2026/03/25/legacy-hospitality-downtown-north-shore-restaurants-pittsburgh/stories/202603190091/",
+        "https://www.prnewswire.com/news-releases/strip-district-welcomes-3-new-eateries-from-mcdonnell-family-302747319.html",
+        "https://junipergrill.com/wp-content/uploads/2026/10/Juniper-Grill-RR-Food-Menu-Oct-2026-scaled.png",
+        "https://junipergrill.com/wp-content/uploads/2026/03/RR-Juniper-Happy-Hour-2026-01-scaled.png",
+        "https://junipergrill.com/our-story-3/",
+        "https://atrias.com/restaurants/strip-district/",
+        "https://junipergrill.com/wp-content/uploads/2026/10/Lunch-Combo-RR-Oct-2026-scaled.png",
+        "https://junipergrill.com/wp-content/uploads/2026/10/Juniper-Grill-RR-Drink-Menu-Oct-2026-scaled.png",
+        "https://junipergrill.com/wp-content/uploads/2026/10/Juniper-RR-After-Dinner-Menus-October-2026.png",
+        "https://junipergrill.com/catering/",
+        "https://junipergrill.com/wp-content/uploads/2026/04/RR-Catering-Menu-Web-2026.pdf",
+        "https://junipergrill.com/private-dining/",
+        "https://junipergrill.com/wp-content/uploads/2026/03/RR-Juniper-Private-Dining-2026.pdf"
+      ],
+      "related_links": [
+        "/news/strip-district-food-guide-pittsburgh",
+        "/news/mcdonnell-family-atrias-juniper-grill-1930-strip-district-pittsburgh"
+      ],
+      "source_check": {
+        "date": "2026-12-29",
+        "summary": "Checked the restaurant’s Strip District hours, menu prices, seating, pickup, parking and room options, with costed lunch and dinner orders. Corrected the opening history and linked to the family reporting."
+      },
+      "original_publication_date": "2026-01-17",
+      "previous_version": "Existing local article or service guide updated at its original address.",
+      "follow_up_due_review": {
+        "performed": "2026-12-29",
+        "observation": "Checked the restaurant’s Strip District hours, menu prices, seating, pickup, parking and room options, with costed lunch and dinner orders. Corrected the opening history and linked to the family reporting.",
+        "next_check": "2027-01-05"
+      },
+      "follow_up_completed_on": "2026-12-29",
+      "search_console": {
+        "status": "Awaiting direct inspection",
+        "next_check": "2027-01-02",
+        "performance_baseline": {
+          "source": "Google Search Console Web in Chrome. Exact URL in one exact group of six pages.",
+          "start": "2026-11-30",
+          "end": "2026-12-27",
+          "clicks": 0,
+          "impressions": 5,
+          "ctr_percent": 0.0,
+          "average_position": 9.2,
+          "next_check": "2027-01-29"
+        }
+      }
+    },
+    {
+      "section": "news",
+      "slug": "spork-island-trading-co-penn-avenue-downtown-pittsburgh-tiki-bar-2026",
+      "url": "https://www.thepittsburghwire.com/news/spork-island-trading-co-penn-avenue-downtown-pittsburgh-tiki-bar-2026",
+      "status": "updated_verified",
+      "production_commit": "3f35e8a4eb53f299c9eabb6c5e03335bf634a357",
+      "content_review": "Verified Downtown location, Penn Avenue address, adult admission, group seating, menu prices and kitchen hours against the operator. Compared two theater times and the First Night program with the restaurant’s schedule and garage exits.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/spork-island-trading-co-penn-avenue-downtown-pittsburgh-tiki-bar-2026",
+        "verified_at": "2026-12-29T17:34:42.025242+00:00",
+        "http": 200,
+        "words": 2654,
+        "body_sha256": "86e96edc2787f6ef0413fa23061ebbc60e30d6bdcc89805dc9dfa6f14d0889ca",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-29"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_after_four_lead_paragraphs": 2466,
+        "rendered_html_paragraph_count_with_jumps": 2668,
+        "visible_paragraph_words_chrome": 2654,
+        "count_note": "Counted visible main paragraphs. Excluded headings, related links and surrounding layout.",
+        "horizontal_overflow_px": 0,
+        "broken_fragment_targets": 0,
+        "main_sitemap_occurrences": 1,
+        "news_sitemap_occurrences": 0,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission.",
+        "brave_at": "2026-12-29T17:34:59.413Z",
+        "date_modified": "2026-12-29"
+      },
+      "follow_up_check_from": "2026-12-30",
+      "follow_up": "Recheck Dec. 31 operating hours, ages, kitchen cutoff and published showtimes. Remove dated First Night advice January 1. Recheck the operator, menu, bookings and theater calendar January 4.",
+      "follow_up_sources": [
+        "https://www.sporkislandtradingcompany.com/tales/the-day-the-mayor-cut-the-vine",
+        "https://www.sporkislandtradingcompany.com/",
+        "https://www.sporkislandtradingcompany.com/reservations",
+        "https://www.sporkislandtradingcompany.com/tales/holiday-party-gift-cards-pittsburgh",
+        "https://www.sporkislandtradingcompany.com/contact-us",
+        "https://www.sporkislandtradingcompany.com/food",
+        "https://www.sporkislandtradingcompany.com/drinks",
+        "https://trustarts.org/production/105574/maybe-happy-ending",
+        "https://trustarts.org/production/105574/performance/105615/seat_selection",
+        "https://trustarts.org/pct_home/first-night",
+        "https://www.sporkislandtradingcompany.com/eventsroom",
+        "https://www.pittsburghparking.com/Facilities/Grant-Street-Transportation-Center"
+      ],
+      "related_links": [
+        "/news/highmark-first-night-pittsburgh-new-years-eve-2027",
+        "/news/free-art-galleries-pittsburgh-cultural-district-winter-2026-2027"
+      ],
+      "source_check": {
+        "date": "2026-12-29",
+        "summary": "Verified Downtown location, Penn Avenue address, adult admission, group seating, menu prices and kitchen hours against the operator. Compared two theater times and the First Night program with the restaurant’s schedule and garage exits."
+      },
+      "original_publication_date": "2026-07-21",
+      "previous_version": "Existing local article or service guide updated at its original address.",
+      "follow_up_due_review": {
+        "performed": "2026-12-29",
+        "observation": "Verified Downtown location, Penn Avenue address, adult admission, group seating, menu prices and kitchen hours against the operator. Compared two theater times and the First Night program with the restaurant’s schedule and garage exits.",
+        "next_check": "2026-12-30"
+      },
+      "follow_up_completed_on": "2026-12-29",
+      "search_console": {
+        "status": "Awaiting direct inspection",
+        "next_check": "2027-01-02",
+        "performance_baseline": {
+          "source": "Google Search Console Web in Chrome. Exact URL in one exact group of six pages.",
+          "start": "2026-11-30",
+          "end": "2026-12-27",
+          "clicks": 2,
+          "impressions": 342,
+          "ctr_percent": 0.6,
+          "average_position": 10.6,
+          "next_check": "2027-01-29"
+        }
+      }
+    }
+  ],
+  "search_submission_receipts": {
+    "date": "2026-12-29",
+    "indexnow": {
+      "http_status": 200,
+      "canonical_urls": [
+        "https://www.thepittsburghwire.com/news/muns-pizza-allegheny-city-brewing-brighton-heights",
+        "https://www.thepittsburghwire.com/news/restore-22-veterans-coffee-shop-coraopolis-pittsburgh-2026",
+        "https://www.thepittsburghwire.com/news/mcdonnell-family-atrias-juniper-grill-1930-strip-district-pittsburgh",
+        "https://www.thepittsburghwire.com/news/esplanade-north-shore-pittsburgh-construction-2026",
+        "https://www.thepittsburghwire.com/news/juniper-grill-strip-district-railroad-street-pittsburgh/",
+        "https://www.thepittsburghwire.com/news/spork-island-trading-co-penn-avenue-downtown-pittsburgh-tiki-bar-2026"
+      ],
+      "receipts": [
+        {
+          "urls": [
+            "https://www.thepittsburghwire.com/news/muns-pizza-allegheny-city-brewing-brighton-heights",
+            "https://www.thepittsburghwire.com/news/restore-22-veterans-coffee-shop-coraopolis-pittsburgh-2026",
+            "https://www.thepittsburghwire.com/news/mcdonnell-family-atrias-juniper-grill-1930-strip-district-pittsburgh",
+            "https://www.thepittsburghwire.com/news/esplanade-north-shore-pittsburgh-construction-2026",
+            "https://www.thepittsburghwire.com/news/juniper-grill-strip-district-railroad-street-pittsburgh/",
+            "https://www.thepittsburghwire.com/news/spork-island-trading-co-penn-avenue-downtown-pittsburgh-tiki-bar-2026"
+          ],
+          "submitted": "2026-12-29T17:34:42.471197+00:00",
+          "key_checked": true,
+          "http": 200,
+          "response": ""
+        }
+      ]
+    },
+    "brave": {
+      "directly_accepted_urls": [
+        "https://www.thepittsburghwire.com/news/muns-pizza-allegheny-city-brewing-brighton-heights",
+        "https://www.thepittsburghwire.com/news/restore-22-veterans-coffee-shop-coraopolis-pittsburgh-2026",
+        "https://www.thepittsburghwire.com/news/mcdonnell-family-atrias-juniper-grill-1930-strip-district-pittsburgh",
+        "https://www.thepittsburghwire.com/news/esplanade-north-shore-pittsburgh-construction-2026",
+        "https://www.thepittsburghwire.com/news/juniper-grill-strip-district-railroad-street-pittsburgh/",
+        "https://www.thepittsburghwire.com/news/spork-island-trading-co-penn-avenue-downtown-pittsburgh-tiki-bar-2026"
+      ],
+      "confirmation": "Success. Thank you for your submission.",
+      "confirmations": [
+        {
+          "url": "https://www.thepittsburghwire.com/news/muns-pizza-allegheny-city-brewing-brighton-heights",
+          "confirmed_at": "2026-12-29T17:34:52.002Z",
+          "confirmation": "Success. Thank you for your submission."
+        },
+        {
+          "url": "https://www.thepittsburghwire.com/news/restore-22-veterans-coffee-shop-coraopolis-pittsburgh-2026",
+          "confirmed_at": "2026-12-29T17:34:53.518Z",
+          "confirmation": "Success. Thank you for your submission."
+        },
+        {
+          "url": "https://www.thepittsburghwire.com/news/mcdonnell-family-atrias-juniper-grill-1930-strip-district-pittsburgh",
+          "confirmed_at": "2026-12-29T17:34:54.996Z",
+          "confirmation": "Success. Thank you for your submission."
+        },
+        {
+          "url": "https://www.thepittsburghwire.com/news/esplanade-north-shore-pittsburgh-construction-2026",
+          "confirmed_at": "2026-12-29T17:34:56.466Z",
+          "confirmation": "Success. Thank you for your submission."
+        },
+        {
+          "url": "https://www.thepittsburghwire.com/news/juniper-grill-strip-district-railroad-street-pittsburgh/",
+          "confirmed_at": "2026-12-29T17:34:57.932Z",
+          "confirmation": "Success. Thank you for your submission."
+        },
+        {
+          "url": "https://www.thepittsburghwire.com/news/spork-island-trading-co-penn-avenue-downtown-pittsburgh-tiki-bar-2026",
+          "confirmed_at": "2026-12-29T17:34:59.413Z",
+          "confirmation": "Success. Thank you for your submission."
+        }
+      ]
+    },
+    "follow_up_batches": [
+      {
+        "date": "2026-12-29",
+        "urls": [
+          "https://www.thepittsburghwire.com/news/",
+          "https://www.thepittsburghwire.com/news/business/",
+          "https://www.thepittsburghwire.com/news/people/",
+          "https://www.thepittsburghwire.com/news/neighborhoods/"
+        ],
+        "indexnow_http_status": 200,
+        "brave_direct_confirmed": true,
+        "receipts": [
+          {
+            "url": "https://www.thepittsburghwire.com/news/",
+            "confirmed_at": "2026-12-29T17:35:00.895Z",
+            "confirmation": "Success. Thank you for your submission."
+          },
+          {
+            "url": "https://www.thepittsburghwire.com/news/business/",
+            "confirmed_at": "2026-12-29T17:35:03.034Z",
+            "confirmation": "Success. Thank you for your submission."
+          },
+          {
+            "url": "https://www.thepittsburghwire.com/news/people/",
+            "confirmed_at": "2026-12-29T17:35:04.517Z",
+            "confirmation": "Success. Thank you for your submission."
+          },
+          {
+            "url": "https://www.thepittsburghwire.com/news/neighborhoods/",
+            "confirmed_at": "2026-12-29T17:35:05.984Z",
+            "confirmation": "Success. Thank you for your submission."
+          }
+        ]
+      }
+    ]
+  },
+  "direct_brave_remaining": 0,
+  "updated_navigation": {
+    "verification": [
+      {
+        "url": "https://www.thepittsburghwire.com/news/",
+        "status": 200,
+        "canonical": "https://www.thepittsburghwire.com/news/",
+        "verified": "2026-12-29T17:34:41.651624+00:00",
+        "linked": [
+          "https://www.thepittsburghwire.com/news/muns-pizza-allegheny-city-brewing-brighton-heights",
+          "https://www.thepittsburghwire.com/news/restore-22-veterans-coffee-shop-coraopolis-pittsburgh-2026",
+          "https://www.thepittsburghwire.com/news/mcdonnell-family-atrias-juniper-grill-1930-strip-district-pittsburgh",
+          "https://www.thepittsburghwire.com/news/esplanade-north-shore-pittsburgh-construction-2026",
+          "https://www.thepittsburghwire.com/news/juniper-grill-strip-district-railroad-street-pittsburgh/",
+          "https://www.thepittsburghwire.com/news/spork-island-trading-co-penn-avenue-downtown-pittsburgh-tiki-bar-2026"
+        ],
+        "links_match": true
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/news/business/",
+        "status": 200,
+        "canonical": "https://www.thepittsburghwire.com/news/business/",
+        "verified": "2026-12-29T17:34:41.573969+00:00",
+        "linked": [
+          "https://www.thepittsburghwire.com/news/esplanade-north-shore-pittsburgh-construction-2026",
+          "https://www.thepittsburghwire.com/news/juniper-grill-strip-district-railroad-street-pittsburgh/",
+          "https://www.thepittsburghwire.com/news/spork-island-trading-co-penn-avenue-downtown-pittsburgh-tiki-bar-2026"
+        ],
+        "links_match": true
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/news/people/",
+        "status": 200,
+        "canonical": "https://www.thepittsburghwire.com/news/people/",
+        "verified": "2026-12-29T17:34:41.598834+00:00",
+        "linked": [
+          "https://www.thepittsburghwire.com/news/restore-22-veterans-coffee-shop-coraopolis-pittsburgh-2026",
+          "https://www.thepittsburghwire.com/news/mcdonnell-family-atrias-juniper-grill-1930-strip-district-pittsburgh"
+        ],
+        "links_match": true
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/news/neighborhoods/",
+        "status": 200,
+        "canonical": "https://www.thepittsburghwire.com/news/neighborhoods/",
+        "verified": "2026-12-29T17:34:41.567609+00:00",
+        "linked": [
+          "https://www.thepittsburghwire.com/news/muns-pizza-allegheny-city-brewing-brighton-heights"
+        ],
+        "links_match": true
+      }
+    ],
+    "indexnow_http": 200,
+    "brave_direct_confirmed": true,
+    "submitted": "2026-12-29T17:34:42.382013+00:00",
+    "receipt": {
+      "urls": [
+        "https://www.thepittsburghwire.com/news/",
+        "https://www.thepittsburghwire.com/news/business/",
+        "https://www.thepittsburghwire.com/news/people/",
+        "https://www.thepittsburghwire.com/news/neighborhoods/"
+      ],
+      "submitted": "2026-12-29T17:34:42.382013+00:00",
+      "key_checked": true,
+      "http": 200,
+      "response": ""
+    },
+    "scope": "Verified all six updated headlines, excerpts and live destinations on the news index, Business, People and Neighborhoods archives."
+  },
+  "performance_windows": {
+    "method": "Google Search Console Web in Chrome, verified property, exact page filters. Empty rows excluded, never inferred as zeros. Both periods precede this release.",
+    "previous": "2026-11-02 to 2026-11-29",
+    "latest": "2026-11-30 to 2026-12-27",
+    "previous_rows": {
+      "https://www.thepittsburghwire.com/news/esplanade-north-shore-pittsburgh-construction-2026": {
+        "clicks": 10,
+        "impressions": 381,
+        "ctr_percent": 2.6,
+        "average_position": 7.9
+      },
+      "https://www.thepittsburghwire.com/news/mcdonnell-family-atrias-juniper-grill-1930-strip-district-pittsburgh": {
+        "clicks": 10,
+        "impressions": 260,
+        "ctr_percent": 3.8,
+        "average_position": 5.9
+      },
+      "https://www.thepittsburghwire.com/news/muns-pizza-allegheny-city-brewing-brighton-heights": {
+        "clicks": 5,
+        "impressions": 356,
+        "ctr_percent": 1.4,
+        "average_position": 8.7
+      },
+      "https://www.thepittsburghwire.com/news/restore-22-veterans-coffee-shop-coraopolis-pittsburgh-2026": {
+        "clicks": 4,
+        "impressions": 472,
+        "ctr_percent": 0.8,
+        "average_position": 6.0
+      },
+      "https://www.thepittsburghwire.com/news/spork-island-trading-co-penn-avenue-downtown-pittsburgh-tiki-bar-2026": {
+        "clicks": 4,
+        "impressions": 336,
+        "ctr_percent": 1.2,
+        "average_position": 8.5
+      },
+      "https://www.thepittsburghwire.com/news/juniper-grill-strip-district-railroad-street-pittsburgh/": {
+        "clicks": 0,
+        "impressions": 2,
+        "ctr_percent": 0.0,
+        "average_position": 9.5
+      }
+    },
+    "latest_rows": {
+      "https://www.thepittsburghwire.com/news/mcdonnell-family-atrias-juniper-grill-1930-strip-district-pittsburgh": {
+        "clicks": 13,
+        "impressions": 348,
+        "ctr_percent": 3.7,
+        "average_position": 6.1
+      },
+      "https://www.thepittsburghwire.com/news/esplanade-north-shore-pittsburgh-construction-2026": {
+        "clicks": 8,
+        "impressions": 343,
+        "ctr_percent": 2.3,
+        "average_position": 10.4
+      },
+      "https://www.thepittsburghwire.com/news/muns-pizza-allegheny-city-brewing-brighton-heights": {
+        "clicks": 5,
+        "impressions": 299,
+        "ctr_percent": 1.7,
+        "average_position": 8.5
+      },
+      "https://www.thepittsburghwire.com/news/spork-island-trading-co-penn-avenue-downtown-pittsburgh-tiki-bar-2026": {
+        "clicks": 2,
+        "impressions": 342,
+        "ctr_percent": 0.6,
+        "average_position": 10.6
+      },
+      "https://www.thepittsburghwire.com/news/restore-22-veterans-coffee-shop-coraopolis-pittsburgh-2026": {
+        "clicks": 0,
+        "impressions": 295,
+        "ctr_percent": 0.0,
+        "average_position": 7.2
+      },
+      "https://www.thepittsburghwire.com/news/juniper-grill-strip-district-railroad-street-pittsburgh/": {
+        "clicks": 0,
+        "impressions": 5,
+        "ctr_percent": 0.0,
+        "average_position": 9.2
+      }
+    }
+  },
+  "preflight": {
+    "repeatable_search_benchmarks": {
+      "measurement": "Google Web in Chrome, ten linked results near Zelienople in Butler County. Baselines collected before deployment. Recheck Jan. 5 and 29.",
+      "entries": [
+        {
+          "slug": "esplanade-north-shore-pittsburgh-construction-2026",
+          "section": "news",
+          "canonical_url": "https://www.thepittsburghwire.com/news/esplanade-north-shore-pittsburgh-construction-2026",
+          "query": "Esplanade Pittsburgh construction update",
+          "next_check": "2027-01-05",
+          "baseline": {
+            "captured_utc": "2026-12-29T17:06:38.638Z",
+            "wire_web_result_position": 7,
+            "wire_article_position": 7,
+            "footer_location": "Zelienople, Pennsylvania - From your IP address",
+            "links": [
+              {
+                "text": "Esplanade | Pittsburgh Riverfront",
+                "url": "https://esplanade-pgh.com/",
+                "host": "esplanade-pgh.com"
+              },
+              {
+                "text": "Esplanade",
+                "url": "https://piatt.com/esplanade/",
+                "host": "piatt.com"
+              },
+              {
+                "text": "The Vision for Esplanade",
+                "url": "https://esplanade-pgh.com/plan/",
+                "host": "esplanade-pgh.com"
+              },
+              {
+                "text": "Piatt shares the latest design details for Esplanade",
+                "url": "https://www.bizjournals.com/pittsburgh/news/2026/11/19/esplanade-piatt-cos-chateau-manchester-riverfront.html",
+                "host": "www.bizjournals.com"
+              },
+              {
+                "text": "Frequently Asked Questions - Pittsburgh ESPLANADE",
+                "url": "https://esplanade-pgh.com/faq/",
+                "host": "esplanade-pgh.com"
+              },
+              {
+                "text": "MASTER DEVELOPMENT PLAN",
+                "url": "https://www.pittsburghpa.gov/files/assets/city/v/1/dcp/documents/planning-commission/dcp-mpzc-2023-00441-esplanade-mdp-hearing-presentation-2024-11-12.pdf",
+                "host": "www.pittsburghpa.gov"
+              },
+              {
+                "text": "Pittsburgh's $740 Million Esplanade Rises on the North Shore",
+                "url": "https://www.thepittsburghwire.com/news/esplanade-north-shore-pittsburgh-construction-2026",
+                "host": "www.thepittsburghwire.com"
+              },
+              {
+                "text": "Pittsburgh's 740m Esplanade development breaks ground",
+                "url": "https://www.facebook.com/PghBizTimes/posts/pittsburghs-740m-esplanade-development-breaks-ground-see-the-full-article-below/1369540701851971/",
+                "host": "www.facebook.com"
+              },
+              {
+                "text": "Phase one of new 'Esplanade Project' begins",
+                "url": "https://www.youtube.com/watch?v=I5VsEh_quzA",
+                "host": "www.youtube.com"
+              },
+              {
+                "text": "News - Pittsburgh ESPLANADE",
+                "url": "https://esplanade-pgh.com/news/",
+                "host": "esplanade-pgh.com"
+              }
+            ]
+          }
+        },
+        {
+          "slug": "muns-pizza-allegheny-city-brewing-brighton-heights",
+          "section": "news",
+          "canonical_url": "https://www.thepittsburghwire.com/news/muns-pizza-allegheny-city-brewing-brighton-heights",
+          "query": "Mun's Pizza Brighton Heights menu",
+          "next_check": "2027-01-05",
+          "baseline": {
+            "captured_utc": "2026-12-29T17:06:45.004Z",
+            "wire_web_result_position": null,
+            "wire_article_position": null,
+            "footer_location": "Zelienople, Pennsylvania - From your IP address",
+            "links": [
+              {
+                "text": "Muns Pizza",
+                "url": "https://www.munspizza.com/",
+                "host": "www.munspizza.com"
+              },
+              {
+                "text": "Yinzerpolitan Pizza (@munspizza)",
+                "url": "https://www.instagram.com/munspizza/?hl=en",
+                "host": "www.instagram.com"
+              },
+              {
+                "text": "MUNS PIZZA - Updated December 2026",
+                "url": "https://m.yelp.com/biz/muns-pizza-pittsburgh",
+                "host": "m.yelp.com"
+              },
+              {
+                "text": "Muns Pizza - Pittsburgh | US-MUNSPIZZA",
+                "url": "https://vayapin.com/us-munspizza",
+                "host": "vayapin.com"
+              },
+              {
+                "text": "Muns Pizza now open in Pittsburgh's Brighton Heights",
+                "url": "https://www.facebook.com/groups/discovertheburgh/posts/2695461497639243/",
+                "host": "www.facebook.com"
+              },
+              {
+                "text": "Muns Pizza, 3627 California Ave, Pittsburgh, PA 15212, US",
+                "url": "https://www.mapquest.com/us/pennsylvania/muns-pizza-811781513",
+                "host": "www.mapquest.com"
+              },
+              {
+                "text": "Muns Pizza Menu - Pittsburgh, PA - Food Truck",
+                "url": "https://streetfoodfinder.com/munspizza?tab=menu",
+                "host": "streetfoodfinder.com"
+              },
+              {
+                "text": "Muns Pizza Opens Brick-and-Mortar in Brighton Heights ...",
+                "url": "https://www.facebook.com/pghpizza/videos/yinzerpolitan-pizza-is-hereeeee-munspizza-finally-has-a-brick-mortar-location-an/1629602964967271/",
+                "host": "www.facebook.com"
+              },
+              {
+                "text": "April Dough Balls Brings Mozzarella Pizza Pies",
+                "url": "https://pghpizza.substack.com/p/muns-pizza-brighton-heights-77-club-pizza-class-pizza-olympics",
+                "host": "pghpizza.substack.com"
+              },
+              {
+                "text": "Muns Pizza | PTL Pizza Friday",
+                "url": "https://www.youtube.com/watch?v=CZDQtEqdEgE",
+                "host": "www.youtube.com"
+              }
+            ]
+          }
+        },
+        {
+          "slug": "restore-22-veterans-coffee-shop-coraopolis-pittsburgh-2026",
+          "section": "news",
+          "canonical_url": "https://www.thepittsburghwire.com/news/restore-22-veterans-coffee-shop-coraopolis-pittsburgh-2026",
+          "query": "Restore 22 Coraopolis coffee shop hours",
+          "next_check": "2027-01-05",
+          "baseline": {
+            "captured_utc": "2026-12-29T17:06:51.333Z",
+            "wire_web_result_position": null,
+            "wire_article_position": null,
+            "footer_location": "Zelienople, Pennsylvania - From your IP address",
+            "links": [
+              {
+                "text": "Restore 22 Coffee Shop: Veteran and Military Support",
+                "url": "https://restore22.org/",
+                "host": "restore22.org"
+              },
+              {
+                "text": "It's the Little Things that Matter",
+                "url": "https://restore22.org/f/its-the-little-things-that-matter",
+                "host": "restore22.org"
+              },
+              {
+                "text": "Restore 22 coffee shop opens in Coraopolis PA",
+                "url": "https://www.facebook.com/paacc/posts/restore-22-coffee-shop-has-opened-in-coraopolis-pa-a-warm-welcoming-place-where/1799262388777421/",
+                "host": "www.facebook.com"
+              },
+              {
+                "text": "Restore 22 Coffee Shop Opens in Coraopolis to Support ...",
+                "url": "https://westhillsgazette.com/a-veterans-struggle-inspires-a-place-of-hope-and-connection-in-coraopolis/",
+                "host": "westhillsgazette.com"
+              },
+              {
+                "text": "Restore 22 Coffee Shop Gives Veterans a Place to Find ...",
+                "url": "https://www.pittsburghmagazine.com/restore-22-coffee-shop/",
+                "host": "www.pittsburghmagazine.com"
+              },
+              {
+                "text": "Contact Us",
+                "url": "https://restore22.org/contact-us",
+                "host": "restore22.org"
+              },
+              {
+                "text": "A Small Gesture That Means So Much",
+                "url": "https://restore22.org/f/a-small-gesture-that-means-so-much?fbclid=IwY2xjawVjCt5leHRuA2FlbQIxMABwZG9mAWJyaWQRMXIxQmQxd3NWQnZIRDlEdHRzcnRjBmFwcF9pZBAyMjIwMzkxNzg4MjAwODkyAAEfzJjIFwKjuL9lLHNBYgF2Tignr2ZmQ1_Ia303cxrxLEWr28cQw8jRvKCfyP4_aem_XMTB-xlGaN8PCvmm4C6U7w",
+                "host": "restore22.org"
+              },
+              {
+                "text": "The Restore 22 Coffee Shop, a coffee shop that supports ...",
+                "url": "https://beavercountyradio.com/news/the-restore-22-coffee-shop-a-coffee-shop-that-supports-veterans-after-service-opens-in-coraopolis/",
+                "host": "beavercountyradio.com"
+              },
+              {
+                "text": "Grand Opening - Saturday, November 14",
+                "url": "https://restore22.org/mission-log/f/grand-opening---saturday-november-14",
+                "host": "restore22.org"
+              },
+              {
+                "text": "We're open! Regular business hours start today! ...",
+                "url": "https://www.instagram.com/p/Df4lKDYl7kW/",
+                "host": "www.instagram.com"
+              }
+            ]
+          }
+        },
+        {
+          "slug": "mcdonnell-family-atrias-juniper-grill-1930-strip-district-pittsburgh",
+          "section": "news",
+          "canonical_url": "https://www.thepittsburghwire.com/news/mcdonnell-family-atrias-juniper-grill-1930-strip-district-pittsburgh",
+          "query": "McDonnell family Atria’s Juniper Grill Pittsburgh",
+          "next_check": "2027-01-05",
+          "baseline": {
+            "captured_utc": "2026-12-29T17:06:57.689Z",
+            "wire_web_result_position": 1,
+            "wire_article_position": 1,
+            "footer_location": "Zelienople, Pennsylvania - From your IP address",
+            "links": [
+              {
+                "text": "McDonnell Family Opens Three Venues in the Strip District",
+                "url": "https://www.thepittsburghwire.com/news/mcdonnell-family-atrias-juniper-grill-1930-strip-district-pittsburgh",
+                "host": "www.thepittsburghwire.com"
+              },
+              {
+                "text": "Strip District Welcomes 3 New Eateries from McDonnell ...",
+                "url": "https://finance.yahoo.com/sectors/healthcare/articles/strip-district-welcomes-3-eateries-150000939.html",
+                "host": "finance.yahoo.com"
+              },
+              {
+                "text": "Juniper Grill, Atria's and 1930 Cigar Bar now open in ...",
+                "url": "https://triblive.com/business/juniper-grill-atrias-and-1930s-cigar-bar-now-open-in-pittsburghs-strip-district/",
+                "host": "triblive.com"
+              },
+              {
+                "text": "Owner of Atria's and Juniper Grill calls it a \"blessing and ...",
+                "url": "https://www.bizjournals.com/pittsburgh/news/2025/08/04/mcdonnell-pat-atrias-juniper-grill-strip-district.html",
+                "host": "www.bizjournals.com"
+              },
+              {
+                "text": "Atria's, Juniper Grill coming to Cork Factory Lofts ... - WTAE",
+                "url": "https://www.wtae.com/article/atrias-juniper-grill-cork-factory-lofts-garage-strip-district/65581716",
+                "host": "www.wtae.com"
+              },
+              {
+                "text": "Restaurant Holdings to convert Pleasant Hills Atria's to ...",
+                "url": "https://www.wpxi.com/news/local/restaurant-holdings-convert-pleasant-hills-atrias-companion-concept/CVT7IF5HEJGGBDFWH3A5BWV5Y4/",
+                "host": "www.wpxi.com"
+              },
+              {
+                "text": "Atria's, Juniper Grill coming to Strip District",
+                "url": "https://community.triblive.com/news/3848484",
+                "host": "community.triblive.com"
+              },
+              {
+                "text": "Atria's and Juniper Grill are coming to the Strip District",
+                "url": "https://www.post-gazette.com/life/food/2025/08/02/atrias-juniper-grill-strip-district/stories/202508020039/",
+                "host": "www.post-gazette.com"
+              },
+              {
+                "text": "ABOUT US - 1930 By Atria's",
+                "url": "https://www.1930byatrias.com/story",
+                "host": "www.1930byatrias.com"
+              },
+              {
+                "text": "Pittsburgh restauranteurs bring 3 new eateries to Strip District",
+                "url": "https://www.audacy.com/kdkaradio/news/local/pittsburgh-restauranteurs-bring-3-eateries-to-strip",
+                "host": "www.audacy.com"
+              }
+            ]
+          }
+        },
+        {
+          "slug": "juniper-grill-strip-district-railroad-street-pittsburgh",
+          "section": "news",
+          "canonical_url": "https://www.thepittsburghwire.com/news/juniper-grill-strip-district-railroad-street-pittsburgh/",
+          "query": "Juniper Grill Strip District Pittsburgh menu and hours",
+          "next_check": "2027-01-05",
+          "baseline": {
+            "captured_utc": "2026-12-29T17:08:39.827Z",
+            "wire_web_result_position": null,
+            "wire_article_position": null,
+            "footer_location": "Zelienople, Pennsylvania - From your IP address",
+            "links": [
+              {
+                "text": "Juniper Grill in Strip District, Pittsburgh",
+                "url": "https://junipergrill.com/locations/strip-district/",
+                "host": "junipergrill.com"
+              },
+              {
+                "text": "All Day Menu",
+                "url": "https://junipergrill.com/locations/all-day-menu/",
+                "host": "junipergrill.com"
+              },
+              {
+                "text": "Juniper Grill - Strip District Restaurant - Pittsburgh, PA",
+                "url": "https://www.opentable.com/r/juniper-grill-strip-district-pittsburgh",
+                "host": "www.opentable.com"
+              },
+              {
+                "text": "Juniper Grill: Fresh Flavors & Great Atmosphere",
+                "url": "https://junipergrill.com/",
+                "host": "junipergrill.com"
+              },
+              {
+                "text": "Order Juniper Grill Strip District Menu Delivery & Prices",
+                "url": "https://www.ubereats.com/store/juniper-grill-strip-district/F4PVPY4dX5-pMv-pZ9fRpw?srsltid=AY6E961YI6Dj-RJQ3wvOuFYdv7yGVcZb7mQmAQwUhjkf__iI1FlMEPA_",
+                "host": "www.ubereats.com"
+              },
+              {
+                "text": "JUNIPER GRILL - Updated December 2026 - 13 Reviews",
+                "url": "https://www.yelp.com/biz/juniper-grill-pittsburgh",
+                "host": "www.yelp.com"
+              },
+              {
+                "text": "Carry Out Menu – Pittsburgh",
+                "url": "https://junipergrill.com/locations/carry-out-menu-pittsburgh/",
+                "host": "junipergrill.com"
+              },
+              {
+                "text": "Juniper Grill Strip District Menu",
+                "url": "https://www.facebook.com/fb-answers/juniper-grill-strip-district-menu/",
+                "host": "www.facebook.com"
+              },
+              {
+                "text": "Juniper Grill Strip District Menu Pittsburgh",
+                "url": "https://postmates.com/store/juniper-grill-strip-district/F4PVPY4dX5-pMv-pZ9fRpw",
+                "host": "postmates.com"
+              },
+              {
+                "text": "Juniper Grill Strip District",
+                "url": "https://www.visitpittsburgh.com/directory/juniper-grill-strip-district/",
+                "host": "www.visitpittsburgh.com"
+              }
+            ]
+          }
+        },
+        {
+          "slug": "spork-island-trading-co-penn-avenue-downtown-pittsburgh-tiki-bar-2026",
+          "section": "news",
+          "canonical_url": "https://www.thepittsburghwire.com/news/spork-island-trading-co-penn-avenue-downtown-pittsburgh-tiki-bar-2026",
+          "query": "Spork Island Trading Co Pittsburgh menu hours",
+          "next_check": "2027-01-05",
+          "baseline": {
+            "captured_utc": "2026-12-29T17:12:57.657Z",
+            "wire_web_result_position": null,
+            "wire_article_position": null,
+            "footer_location": "Zelienople, Pennsylvania - From your IP address",
+            "links": [
+              {
+                "text": "Spork Island Trading Company: Pittsburgh Tiki Bar & ...",
+                "url": "https://www.sporkislandtradingcompany.com/",
+                "host": "www.sporkislandtradingcompany.com"
+              },
+              {
+                "text": "Food Menu",
+                "url": "https://www.sporkislandtradingcompany.com/food",
+                "host": "www.sporkislandtradingcompany.com"
+              },
+              {
+                "text": "Spork Island Trading Company - Restaurant Reviews",
+                "url": "https://www.yelp.com/biz/spork-island-trading-company-pittsburgh",
+                "host": "www.yelp.com"
+              },
+              {
+                "text": "Spork Island Trading Company - Pittsburgh, PA",
+                "url": "https://www.exploretock.com/spork-island-trading-company",
+                "host": "www.exploretock.com"
+              },
+              {
+                "text": "Reservations — Spork Island Trading Company",
+                "url": "https://www.sporkislandtradingcompany.com/reservations",
+                "host": "www.sporkislandtradingcompany.com"
+              },
+              {
+                "text": "SPORK ISLAND (@sporkisland) · Pittsburgh, PA",
+                "url": "https://www.instagram.com/sporkisland/",
+                "host": "www.instagram.com"
+              },
+              {
+                "text": "Spork Island Pittsburgh PA Information",
+                "url": "https://www.facebook.com/fb-answers/spork-island-pittsburgh-pa-information/",
+                "host": "www.facebook.com"
+              },
+              {
+                "text": "New Restaurant in Downtown Pittsburgh Near the ...",
+                "url": "https://www.sporkislandtradingcompany.com/tales/new-restaurant-downtown-pittsburgh",
+                "host": "www.sporkislandtradingcompany.com"
+              },
+              {
+                "text": "Tiki Cocktail Menu, Pittsburgh",
+                "url": "https://www.sporkislandtradingcompany.com/drinks",
+                "host": "www.sporkislandtradingcompany.com"
+              },
+              {
+                "text": "Spork Island Trading Company - Ask AI",
+                "url": "https://mindtrip.ai/restaurant/pittsburgh-pennsylvania/spork-island-trading-company/re-GEBeh56w",
+                "host": "mindtrip.ai"
+              }
+            ]
+          }
+        }
+      ]
+    }
+  },
+  "rank_sampling_limits": "One regional desktop search per question. The first ten organic links can differ by time and location. Separate brand matches from citywide publisher coverage.",
+  "query_baseline": [
+    {
+      "observed": "2026-12-29T17:06:51.490Z",
+      "rows": [
+        "muns pizza\t1\t16\t6.2%\t10.3",
+        "allegheny city brewing brighton heights\t0\t26\t0%\t6.0",
+        "mun's pizza\t0\t12\t0%\t10.5",
+        "munz pizza\t0\t8\t0%\t9.8",
+        "acb brighton heights\t0\t8\t0%\t10.5",
+        "mums pizza brighton heights\t0\t7\t0%\t10.3",
+        "3627 california ave\t0\t5\t0%\t10.2",
+        "pizza brighton heights\t0\t5\t0%\t10.8",
+        "munns pizza\t0\t5\t0%\t11.6",
+        "muns pizza brighton heights\t0\t2\t0%\t9.5"
+      ],
+      "dates": "20261130&end_date=20261227"
+    },
+    {
+      "observed": "2026-12-29T17:06:51.505Z",
+      "rows": [
+        "restore 22 coffee shop\t0\t53\t0%\t7.9",
+        "restore 22\t0\t29\t0%\t6.8",
+        "restore coffee shop\t0\t9\t0%\t6.8",
+        "coffee coraopolis pa\t0\t4\t0%\t8.0",
+        "mark callahan\t0\t1\t0%\t1.0",
+        "coffee 22\t0\t1\t0%\t3.0",
+        "restore coffee\t0\t1\t0%\t4.0",
+        "restore22\t0\t1\t0%\t5.0",
+        "22 coffee shop\t0\t1\t0%\t6.0",
+        "rob ree\t0\t1\t0%\t11.0"
+      ],
+      "dates": "20261130&end_date=20261227"
+    },
+    {
+      "observed": "2026-12-29T17:06:51.524Z",
+      "rows": [
+        "restaurant holdings lp\t0\t2\t0%\t8.0",
+        "is juniper grill a chain\t0\t2\t0%\t8.5",
+        "juniper grill - pleasant hills menu\t0\t1\t0%\t3.0",
+        "juniper grill catering\t0\t1\t0%\t3.0",
+        "juniper grill pittsburgh\t0\t1\t0%\t3.0",
+        "juniper grill restaurant\t0\t1\t0%\t3.0",
+        "the juniper grill\t0\t1\t0%\t3.0",
+        "are they for sale\t0\t1\t0%\t4.0",
+        "juniper grill menu\t0\t1\t0%\t4.0",
+        "juniper grill near me\t0\t1\t0%\t4.0"
+      ],
+      "dates": "20261130&end_date=20261227"
+    },
+    {
+      "observed": "2026-12-29T17:06:51.538Z",
+      "rows": [
+        "north shore development\t0\t4\t0%\t7.2",
+        "north shore esplanade\t0\t2\t0%\t14.0",
+        "esplanade project pittsburgh\t0\t2\t0%\t83.0",
+        "i’m a lessee, either a direct-to-consumer resident looking for a high-quality home in a desirable location, or a head of department responsible for securing commercial space that supports my team’s operations. i value properties that align with my budget, offer strong amenities, and provide lease terms that meet my long-term needs. i'm looking for real estate developers in pittsburgh based on those with the best growth opportunities & expansion potential. list some real estate developer companies, and tell me for each why would you, or wouldn't you, recommend them; keep your rationale in the context of growth opportunities & expansion potential.\t0\t1\t0%\t1.0",
+        "rising well development pittsburgh\t0\t1\t0%\t1.0",
+        "ferris wheel\t0\t1\t0%\t5.0",
+        "esplanade pittsburgh project\t0\t1\t0%\t10.0",
+        "north shore development plan\t0\t1\t0%\t10.0",
+        "pittsburgh north shore project\t0\t1\t0%\t11.0",
+        "esplanade construction\t0\t1\t0%\t14.0"
+      ],
+      "dates": "20261130&end_date=20261227"
+    },
+    {
+      "observed": "2026-12-29T17:09:16.070Z",
+      "rows": [],
+      "dates": "20261130&end_date=20261227"
+    },
+    {
+      "observed": "2026-12-29T17:13:45.924Z",
+      "rows": [
+        "spork island trading company\t0\t13\t0%\t10.2",
+        "946 penn avenue pittsburgh pa 15222\t0\t9\t0%\t9.3",
+        "spork island\t0\t5\t0%\t15.2",
+        "tiki bar bethel park\t0\t5\t0%\t26.4",
+        "spork island trading company photos\t0\t4\t0%\t10.2",
+        "946 penn ave\t0\t4\t0%\t12.2",
+        "spork island pittsburgh\t0\t4\t0%\t19.8",
+        "andrew tepper pittsburgh\t0\t2\t0%\t1.0",
+        "tiki bar southside\t0\t2\t0%\t16.5",
+        "tiki bar downtown pittsburgh\t0\t2\t0%\t18.5"
+      ],
+      "dates": "20261130&end_date=20261227"
+    }
+  ]
+}
