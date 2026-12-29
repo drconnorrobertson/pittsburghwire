@@ -1,0 +1,1031 @@
+{
+  "date": "2026-12-29",
+  "status": "published_verified",
+  "production_commit": "a972c82cdeb7f95959110ca34b6acbee9d7974d3",
+  "quality_check": "Production body, sitemap, canonical and mobile Chrome paragraph checks. Each article exceeded 2000 words after excluding the first four paragraphs.",
+  "entries": [
+    {
+      "section": "news",
+      "slug": "pittsburgh-crate-coffee-cooking-class-january-16-2027-greentree",
+      "url": "https://www.thepittsburghwire.com/news/pittsburgh-crate-coffee-cooking-class-january-16-2027-greentree",
+      "status": "published_verified",
+      "production_commit": "a972c82cdeb7f95959110ca34b6acbee9d7974d3",
+      "content_review": "Verified the dated CRATE workshop and separate $80 cart display. Read address, directions and transfer terms. Compared four independent recipes and Penn Avenue roaster settings. No cart action or seat count claimed.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/pittsburgh-crate-coffee-cooking-class-january-16-2027-greentree",
+        "verified_at": "2026-12-29T05:12:50.176619+00:00",
+        "http": 200,
+        "words": 2690,
+        "body_sha256": "fdbebf23c9e73a8b48de8fe1d46040c14c4353a8571649dbc61ddbbc34fcd75c",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-29"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_after_four_lead_paragraphs": 2486,
+        "rendered_html_paragraph_count_with_jumps": 2717,
+        "visible_paragraph_words_chrome": 2690,
+        "count_note": "Counted visible main paragraphs. Excluded headings, related links and surrounding layout.",
+        "horizontal_overflow_px": 0,
+        "broken_fragment_targets": 0,
+        "main_sitemap_occurrences": 1,
+        "news_sitemap_occurrences": 1,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission.",
+        "brave_at": "2026-12-29T05:13:06.419Z",
+        "date_modified": "2026-12-29"
+      },
+      "follow_up_check_from": "2027-01-05",
+      "follow_up": "Check dated Jan 16 workshop and checkout, instructor, cancellation rules. Recheck Jan 12, 15, 16 and retire signup after class. Check food links and store hours.",
+      "follow_up_sources": [
+        "https://www.cratecook.com/january26/2027/1/16/class",
+        "https://www.cratecook.com/new-products/cppbed2tbyl5g44-bcct8-87zzh-99bpa-t3ft3-x9yn7-jy8yy-p7c78-wr5a5-23bla-92ma6-glkwg-dr8xd-x8jpj-3p4p7-43c2y-kc2gm-hj954-7t2t6",
+        "https://www.cratecook.com/new-page",
+        "https://www.cratecook.com/directions",
+        "https://www.kingarthurbaking.com/recipes/bacon-jam-recipe",
+        "https://fixxcoffee.com/blogs/recipes/coffee-vinaigrette",
+        "https://www.beefitswhatsfordinner.com/recipes/recipe/3102/espresso-rub",
+        "https://www.kingarthurbaking.com/blog/2017/01/16/baking-with-espresso-powder",
+        "https://prestogeorge.com/flagship-store/",
+        "https://prestogeorge.com/faq/",
+        "https://prestogeorge.com/decaf-vanilla-almond-coffee/"
+      ],
+      "related_links": [
+        "/news/pittsburgh-cooking-classes-three-options-compare",
+        "/news/roaming-bean-strip-district-cafe-mobile-coffee-guide",
+        "/news/strip-district-food-guide-pittsburgh"
+      ],
+      "source_check": {
+        "date": "2026-12-29",
+        "summary": "Verified the dated CRATE workshop and separate $80 cart display. Read address, directions and transfer terms. Compared four independent recipes and Penn Avenue roaster settings. No cart action or seat count claimed."
+      },
+      "original_publication_date": "2026-12-29",
+      "search_console": {
+        "status": "Pending direct inspection",
+        "next_check": "2027-01-02"
+      }
+    },
+    {
+      "section": "news",
+      "slug": "brewberry-east-liberty-coffee-milk-tea-menu-guide",
+      "url": "https://www.thepittsburghwire.com/news/brewberry-east-liberty-coffee-milk-tea-menu-guide",
+      "status": "updated_verified",
+      "production_commit": "a972c82cdeb7f95959110ca34b6acbee9d7974d3",
+      "content_review": "Read the operator’s full holiday and pricing boards and current Toast catalog. Compared breakfast purchases, tea inclusions and Sunday concerts. Verified both event dates with East Liberty presenters.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/brewberry-east-liberty-coffee-milk-tea-menu-guide",
+        "verified_at": "2026-12-29T05:12:50.185410+00:00",
+        "http": 200,
+        "words": 2447,
+        "body_sha256": "a773e053d6b0330b7a71a53173574332f99dd545a748af999edb7cb795567e13",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-29"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_after_four_lead_paragraphs": 2243,
+        "rendered_html_paragraph_count_with_jumps": 2467,
+        "visible_paragraph_words_chrome": 2447,
+        "count_note": "Counted visible main paragraphs. Excluded headings, related links and surrounding layout.",
+        "horizontal_overflow_px": 0,
+        "broken_fragment_targets": 0,
+        "main_sitemap_occurrences": 1,
+        "news_sitemap_occurrences": 0,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission.",
+        "brave_at": "2026-12-29T05:13:11.465Z",
+        "date_modified": "2026-12-29"
+      },
+      "follow_up_check_from": "2026-12-31",
+      "follow_up": "Check holiday hours, Toast calendar and milk tea board Dec 31 and Jan 1. Remove the holiday lead Jan 2. Confirm Jan 10 and 31 concerts with the presenters.",
+      "follow_up_sources": [
+        "https://www.brewberrypgh.com/",
+        "https://www.brewberrypgh.com/our-story",
+        "https://www.brewberrypgh.com/flavor-recap",
+        "https://www.brewberrypgh.com/menu.pdf",
+        "https://order.toasttab.com/online/brewberry-coffee-shop-6119-penn-ave",
+        "https://www.brewberrypgh.com/order-guide",
+        "https://cathedralofhope.org/worship/cathedral-concerts/",
+        "https://cathedralofhope.org/event/cody-conley-and-friends/",
+        "https://www.pittsburghparking.com/Enforcement-and-Metered-Parking/Meter-Policies"
+      ],
+      "related_links": [
+        "/directory/brewberry-east-liberty/",
+        "/news/east-liberty-free-cathedral-concerts-pittsburgh-january-2027",
+        "/news/best-things-to-do-east-liberty-pittsburgh/"
+      ],
+      "source_check": {
+        "date": "2026-12-29",
+        "summary": "Read the operator’s full holiday and pricing boards and current Toast catalog. Compared breakfast purchases, tea inclusions and Sunday concerts. Verified both event dates with East Liberty presenters."
+      },
+      "original_publication_date": "2026-10-13",
+      "follow_up_completed_on": "2026-12-29",
+      "previous_version": "Existing editorial page. Persistent URL and actual reporting update date.",
+      "search_console": {
+        "status": "Pending direct inspection",
+        "next_check": "2027-01-02",
+        "performance_baseline": {
+          "source": "Chrome verified Google Search Console Web. Three exact canonical URLs via anchored filter. Individual page row.",
+          "start": "2026-11-30",
+          "end": "2026-12-27",
+          "next_check": "2027-01-29",
+          "clicks": 1,
+          "impressions": 174,
+          "ctr_percent": 0.6,
+          "average_position": 8.7,
+          "comparison_instruction": "Use December 29 through January 25 inclusive. Compare the same page in Chrome and read query rows. Record both periods."
+        }
+      }
+    },
+    {
+      "section": "news",
+      "slug": "ruckus-downtown-cafe-after-work-event-guide",
+      "url": "https://www.thepittsburghwire.com/news/ruckus-downtown-cafe-after-work-event-guide",
+      "status": "updated_verified",
+      "production_commit": "a972c82cdeb7f95959110ca34b6acbee9d7974d3",
+      "content_review": "Checked Downtown café and workday menu against the linked event package and floor. Compared two free exhibitions with January music at the distinct Shaler location. Distinguished the July sheet from currently confirmed items.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/ruckus-downtown-cafe-after-work-event-guide",
+        "verified_at": "2026-12-29T05:12:50.192989+00:00",
+        "http": 200,
+        "words": 2704,
+        "body_sha256": "98b562b9db854cb6d4b1ac7d2d96508ed5e785e99ef77920f69239d22fd9934f",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-29"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_after_four_lead_paragraphs": 2471,
+        "rendered_html_paragraph_count_with_jumps": 2723,
+        "visible_paragraph_words_chrome": 2704,
+        "count_note": "Counted visible main paragraphs. Excluded headings, related links and surrounding layout.",
+        "horizontal_overflow_px": 0,
+        "broken_fragment_targets": 0,
+        "main_sitemap_occurrences": 1,
+        "news_sitemap_occurrences": 0,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission.",
+        "brave_at": "2026-12-29T05:13:16.498Z",
+        "date_modified": "2026-12-29"
+      },
+      "follow_up_check_from": "2026-12-31",
+      "follow_up": "Check both calendars, weekday hours, January dated music, closures and events floor Dec 31, Jan 2 and 3. Remove elapsed listings Jan 4.",
+      "follow_up_sources": [
+        "https://www.ruckuscafe.com/downtownruckus",
+        "https://www.pittsburghmagazine.com/26-new-restaurants-for-2026/",
+        "https://www.ruckuscafe.com/downtown-cafe-menu",
+        "https://www.ruckuscafe.com/_files/ugd/12b536_7ac0445bb7e044079ab2114b2dc10b11.pdf",
+        "https://ruckus-downtown.square.site/",
+        "https://trustarts.org/exhibit/30963-2026/hprizm-sound-of-the-city",
+        "https://trustarts.org/exhibit/32224-2026/public-utility-commission",
+        "https://www.ruckuscafe.com/event-details/rock-in-the-ruckus-room-gramac-avenue-2",
+        "https://www.ruckuscafe.com/event-details/free-sunday-night-music-just-in-time-band",
+        "https://www.ruckuscafe.com/ruckusevents",
+        "https://www.ruckuscafe.com/afterwork",
+        "https://www.ruckuscafe.com/_files/ugd/12b536_0c344ff4abac43fb86fdd0843ecab234.pdf",
+        "https://www.ruckuscafe.com/downtown-catering"
+      ],
+      "related_links": [
+        "/directory/ruckus-cafe-downtown/",
+        "/news/best-things-to-do-downtown-pittsburgh/",
+        "/news/pgh-candle-downtown-studio-fall-visit-guide"
+      ],
+      "source_check": {
+        "date": "2026-12-29",
+        "summary": "Checked Downtown café and workday menu against the linked event package and floor. Compared two free exhibitions with January music at the distinct Shaler location. Distinguished the July sheet from currently confirmed items."
+      },
+      "original_publication_date": "2026-10-13",
+      "follow_up_completed_on": "2026-12-29",
+      "previous_version": "Existing editorial page. Persistent URL and actual reporting update date.",
+      "search_console": {
+        "status": "Pending direct inspection",
+        "next_check": "2027-01-02",
+        "performance_baseline": {
+          "source": "Chrome verified Google Search Console Web. Three exact canonical URLs via anchored filter. Individual page row.",
+          "start": "2026-11-30",
+          "end": "2026-12-27",
+          "next_check": "2027-01-29",
+          "clicks": 0,
+          "impressions": 66,
+          "ctr_percent": 0.0,
+          "average_position": 10.7,
+          "comparison_instruction": "Use December 29 through January 25 inclusive. Compare the same page in Chrome and read query rows. Record both periods."
+        }
+      }
+    },
+    {
+      "section": "news",
+      "slug": "roaming-bean-strip-district-cafe-mobile-coffee-guide",
+      "url": "https://www.thepittsburghwire.com/news/roaming-bean-strip-district-cafe-mobile-coffee-guide",
+      "status": "updated_verified",
+      "production_commit": "a972c82cdeb7f95959110ca34b6acbee9d7974d3",
+      "content_review": "Operator holiday image and mobile schedule checked across seven days. 46 visits less four café entries gives 42 mobile stops. Flagged the mall opening conflict. Reviewed the inquiry form without sending it.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/roaming-bean-strip-district-cafe-mobile-coffee-guide",
+        "verified_at": "2026-12-29T05:12:50.199493+00:00",
+        "http": 200,
+        "words": 2644,
+        "body_sha256": "17d03f06edda7c7b909608f113e97e5f48e3601f3537fee2ecb36d0ceb46be1e",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-29"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_after_four_lead_paragraphs": 2438,
+        "rendered_html_paragraph_count_with_jumps": 2667,
+        "visible_paragraph_words_chrome": 2644,
+        "count_note": "Counted visible main paragraphs. Excluded headings, related links and surrounding layout.",
+        "horizontal_overflow_px": 0,
+        "broken_fragment_targets": 0,
+        "main_sitemap_occurrences": 1,
+        "news_sitemap_occurrences": 0,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission.",
+        "brave_at": "2026-12-29T05:13:21.598Z",
+        "date_modified": "2026-12-29"
+      },
+      "follow_up_check_from": "2026-12-30",
+      "follow_up": "Read daily holiday location graphic, Robinson site and Strip hours Dec 30 through Jan 3. Remove Friday schedule after Jan 1 and refresh full week Jan 4.",
+      "follow_up_sources": [
+        "https://theroamingbean.coffee/venetia-the-roaming-bean-weekly-schedule",
+        "https://theroamingbean.coffee/venetia-the-roaming-bean-locations",
+        "https://www.heinzhistorycenter.org/visit/heinz-history-center/",
+        "https://www.heinzhistorycenter.org/visit/heinz-history-center/directions-parking/",
+        "https://www.shoprobinsonmall.com/store/the-roaming-bean",
+        "https://www.shoprobinsonmall.com/hours",
+        "https://static.spotapps.co/spots/9c/b34e8033d54c6cbaaf7ee7357e29ce/:original",
+        "https://theroamingbean.coffee/",
+        "https://theroamingbean.coffee/venetia-the-roaming-bean-services",
+        "https://theroamingbean.coffee/venetia-the-roaming-bean-about-us",
+        "https://www.pittsburghmagazine.com/roaming-bean-opens-in-pittsburgh-strip-district/",
+        "https://theroamingbean.coffee/venetia-the-roaming-bean-parties"
+      ],
+      "related_links": [
+        "/news/best-things-to-do-strip-district-pittsburgh/",
+        "/news/strip-district-food-guide-pittsburgh"
+      ],
+      "source_check": {
+        "date": "2026-12-29",
+        "summary": "Operator holiday image and mobile schedule checked across seven days. 46 visits less four café entries gives 42 mobile stops. Flagged the mall opening conflict. Reviewed the inquiry form without sending it."
+      },
+      "original_publication_date": "2026-10-13",
+      "follow_up_completed_on": "2026-12-29",
+      "previous_version": "Existing editorial page. Persistent URL and actual reporting update date.",
+      "search_console": {
+        "status": "Pending direct inspection",
+        "next_check": "2027-01-02",
+        "performance_baseline": {
+          "source": "Chrome verified Google Search Console Web. Three exact canonical URLs via anchored filter. Individual page row.",
+          "start": "2026-11-30",
+          "end": "2026-12-27",
+          "next_check": "2027-01-29",
+          "clicks": 1,
+          "impressions": 832,
+          "ctr_percent": 0.1,
+          "average_position": 8.8,
+          "comparison_instruction": "Use December 29 through January 25 inclusive. Compare the same page in Chrome and read query rows. Record both periods."
+        }
+      }
+    },
+    {
+      "section": "news",
+      "slug": "pittsburgh-rad-pass-library-card-tickets-guide",
+      "url": "https://www.thepittsburghwire.com/news/pittsburgh-rad-pass-library-card-tickets-guide",
+      "status": "updated_verified",
+      "production_commit": "a972c82cdeb7f95959110ca34b6acbee9d7974d3",
+      "content_review": "Rechecked North Side closings, Fort Pitt Thursday and Sunday admission, library calendar cutoff and two cancellation rules. Four day-by-day choices and January activities answer the main local question. Used Search Console exact page data in Chrome.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/pittsburgh-rad-pass-library-card-tickets-guide",
+        "verified_at": "2026-12-29T05:12:50.205718+00:00",
+        "http": 200,
+        "words": 3207,
+        "body_sha256": "feb44865f87184a6c7cd0a179cb2107296037ca208bea2a7f5e38599acfc4b31",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-29"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_after_four_lead_paragraphs": 2951,
+        "rendered_html_paragraph_count_with_jumps": 3228,
+        "visible_paragraph_words_chrome": 3207,
+        "count_note": "Counted visible main paragraphs. Excluded headings, related links and surrounding layout.",
+        "horizontal_overflow_px": 0,
+        "broken_fragment_targets": 0,
+        "main_sitemap_occurrences": 1,
+        "news_sitemap_occurrences": 0,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission.",
+        "brave_at": "2026-12-29T05:13:26.665Z",
+        "date_modified": "2026-12-29"
+      },
+      "follow_up_check_from": "2026-12-30",
+      "follow_up": "Recheck library and family calendar on December 30 and 31. Remove elapsed dates and confirm New Year hours and Jan 3 last exhibit date. Compare performance January 29.",
+      "follow_up_sources": [
+        "https://radpass.org/",
+        "https://museumlab.org/privatecal/museumlab-open-hours-6/",
+        "https://pittsburghkids.org/visit/",
+        "https://www.aviary.org/visit/hours-admissions/",
+        "https://www.heinzhistorycenter.org/visit/fort-pitt/",
+        "https://www.radworkshere.org/pages/RADPass",
+        "https://radpass.org/privacy-policy/",
+        "https://aclalibraries.org/rad-pass-adds-new-destinations-more-opportunities-to-explore-pittsburgh-arts-and-culture-than-ever-before-all-year-long/",
+        "https://selfreg.einetwork.net/",
+        "https://aclalibraries.org/discover-your-library/find-a-library/",
+        "https://epassacorn.quipugroup.net/?clientID=12&libraryID=1",
+        "https://acl.bibliocommons.com/user/forgot",
+        "https://radpass.org/faq/",
+        "https://radpass.org/participating-organizations/",
+        "https://pittsburghkids.org/tickets/",
+        "https://pittsburghkids.org/about/rules-policies/",
+        "https://www.heinzhistorycenter.org/families/frequently-asked-questions/",
+        "https://www.aviary.org/rad-asset/",
+        "https://radpass.org/contact-us/",
+        "https://www.radworkshere.org/events"
+      ],
+      "related_links": [
+        "/guides/plan-carnegie-library-visit/",
+        "/news/national-aviary-duck-days-pittsburgh-january-2027",
+        "/news/pittsburgh-childrens-museum-fred-rogers-exhibit-2026"
+      ],
+      "source_check": {
+        "date": "2026-12-29",
+        "summary": "Rechecked North Side closings, Fort Pitt Thursday and Sunday admission, library calendar cutoff and two cancellation rules. Four day-by-day choices and January activities answer the main local question. Used Search Console exact page data in Chrome."
+      },
+      "original_publication_date": "2026-10-13",
+      "follow_up_completed_on": "2026-12-29",
+      "previous_version": "Existing editorial page. Persistent URL and actual reporting update date.",
+      "search_console": {
+        "status": "Pending direct inspection",
+        "next_check": "2027-01-02",
+        "performance_baseline": {
+          "source": "Direct Search Console Performance in Chrome",
+          "checked_at_utc": "2026-11-29 13:15:08 UTC",
+          "search_type": "Web",
+          "filter": "Exact canonical URL",
+          "start": "2026-10-31",
+          "end": "2026-11-27",
+          "clicks": 2,
+          "impressions": 291,
+          "ctr_percent": 0.7,
+          "average_position": 13,
+          "queries": [
+            {
+              "query": "rad pass pittsburgh",
+              "clicks": 0,
+              "impressions": 17
+            },
+            {
+              "query": "rad pass",
+              "clicks": 0,
+              "impressions": 14
+            },
+            {
+              "query": "library card pittsburgh",
+              "clicks": 0,
+              "impressions": 6
+            }
+          ],
+          "next_check": "2027-01-29",
+          "comparison_instruction": "Repeat exact URL Dec 29 to Jan 25 and compare with Nov 29 to Dec 26 and Oct 31 to Nov 27. Look at head term and library intent separately."
+        },
+        "performance_comparison": {
+          "source": "Chrome verified Google Search Console Web. Exact canonical, all devices and locations.",
+          "checked_on": "2026-12-29",
+          "baseline_source": "2026-12-27-zzzzzzzzzzzzzzzzzzz-zzzz-neighborhood-maps-newsroom.json",
+          "comparison_start": "2026-11-29",
+          "comparison_end": "2026-12-26",
+          "baseline_queries": [
+            {
+              "query": "rad pass pittsburgh",
+              "clicks": 0,
+              "impressions": 17,
+              "ctr_percent": 0.0,
+              "average_position": 17.2
+            },
+            {
+              "query": "rad pass",
+              "clicks": 0,
+              "impressions": 14,
+              "ctr_percent": 0.0,
+              "average_position": 21.6
+            },
+            {
+              "query": "redpass",
+              "clicks": 0,
+              "impressions": 11,
+              "ctr_percent": 0.0,
+              "average_position": 10.3
+            },
+            {
+              "query": "red pass",
+              "clicks": 0,
+              "impressions": 10,
+              "ctr_percent": 0.0,
+              "average_position": 21.8
+            },
+            {
+              "query": "library card pittsburgh",
+              "clicks": 0,
+              "impressions": 6,
+              "ctr_percent": 0.0,
+              "average_position": 67.2
+            },
+            {
+              "query": "radpass",
+              "clicks": 0,
+              "impressions": 4,
+              "ctr_percent": 0.0,
+              "average_position": 20.2
+            },
+            {
+              "query": "pittsburgh library card",
+              "clicks": 0,
+              "impressions": 4,
+              "ctr_percent": 0.0,
+              "average_position": 68.8
+            },
+            {
+              "query": "rad pass pittsburgh 2026",
+              "clicks": 0,
+              "impressions": 3,
+              "ctr_percent": 0.0,
+              "average_position": 10.7
+            },
+            {
+              "query": "rad pass carnegie library",
+              "clicks": 0,
+              "impressions": 2,
+              "ctr_percent": 0.0,
+              "average_position": 21.5
+            },
+            {
+              "query": "rad tickets",
+              "clicks": 0,
+              "impressions": 2,
+              "ctr_percent": 0.0,
+              "average_position": 24.5
+            }
+          ],
+          "queries": [
+            {
+              "query": "red pass",
+              "clicks": 1,
+              "impressions": 32,
+              "ctr_percent": 3.1,
+              "average_position": 16.0
+            },
+            {
+              "query": "rad pass pittsburgh",
+              "clicks": 0,
+              "impressions": 26,
+              "ctr_percent": 0.0,
+              "average_position": 10.0
+            },
+            {
+              "query": "library card pittsburgh",
+              "clicks": 0,
+              "impressions": 17,
+              "ctr_percent": 0.0,
+              "average_position": 35.2
+            },
+            {
+              "query": "pittsburgh library card",
+              "clicks": 0,
+              "impressions": 17,
+              "ctr_percent": 0.0,
+              "average_position": 39.4
+            },
+            {
+              "query": "allegheny county library card",
+              "clicks": 0,
+              "impressions": 12,
+              "ctr_percent": 0.0,
+              "average_position": 42.1
+            },
+            {
+              "query": "rad pass",
+              "clicks": 0,
+              "impressions": 8,
+              "ctr_percent": 0.0,
+              "average_position": 12.0
+            },
+            {
+              "query": "culture pass",
+              "clicks": 0,
+              "impressions": 7,
+              "ctr_percent": 0.0,
+              "average_position": 10.3
+            },
+            {
+              "query": "redpass",
+              "clicks": 0,
+              "impressions": 7,
+              "ctr_percent": 0.0,
+              "average_position": 35.1
+            },
+            {
+              "query": "rd pass",
+              "clicks": 0,
+              "impressions": 5,
+              "ctr_percent": 0.0,
+              "average_position": 40.0
+            },
+            {
+              "query": "culture pass library card",
+              "clicks": 0,
+              "impressions": 4,
+              "ctr_percent": 0.0,
+              "average_position": 7.8
+            }
+          ],
+          "clicks": 2,
+          "impressions": 395,
+          "ctr_percent": 0.5,
+          "average_position": 14.5,
+          "delta": {
+            "clicks": 0,
+            "impressions": 104,
+            "impression_percent": 35.7,
+            "ctr_percentage_points": -0.2,
+            "average_position": 1.5
+          },
+          "interpretation": "The same two clicks reached the page in each 28-day period. The rad pass pittsburgh search moved from 17.2 to 10.0. Only one click was attributed within the ten visible query rows in the second window. This period ended before the Dec 27 and Dec 29 changes."
+        }
+      }
+    }
+  ],
+  "search_submission_receipts": {
+    "date": "2026-12-29",
+    "indexnow": {
+      "http_status": 200,
+      "canonical_urls": [
+        "https://www.thepittsburghwire.com/news/pittsburgh-crate-coffee-cooking-class-january-16-2027-greentree",
+        "https://www.thepittsburghwire.com/news/brewberry-east-liberty-coffee-milk-tea-menu-guide",
+        "https://www.thepittsburghwire.com/news/ruckus-downtown-cafe-after-work-event-guide",
+        "https://www.thepittsburghwire.com/news/roaming-bean-strip-district-cafe-mobile-coffee-guide",
+        "https://www.thepittsburghwire.com/news/pittsburgh-rad-pass-library-card-tickets-guide"
+      ],
+      "receipts": [
+        {
+          "urls": [
+            "https://www.thepittsburghwire.com/news/pittsburgh-crate-coffee-cooking-class-january-16-2027-greentree",
+            "https://www.thepittsburghwire.com/news/brewberry-east-liberty-coffee-milk-tea-menu-guide",
+            "https://www.thepittsburghwire.com/news/ruckus-downtown-cafe-after-work-event-guide",
+            "https://www.thepittsburghwire.com/news/roaming-bean-strip-district-cafe-mobile-coffee-guide",
+            "https://www.thepittsburghwire.com/news/pittsburgh-rad-pass-library-card-tickets-guide"
+          ],
+          "submitted": "2026-12-29T05:12:50.848498+00:00",
+          "key_checked": true,
+          "http": 200,
+          "response": ""
+        }
+      ]
+    },
+    "brave": {
+      "directly_accepted_urls": [
+        "https://www.thepittsburghwire.com/news/pittsburgh-crate-coffee-cooking-class-january-16-2027-greentree",
+        "https://www.thepittsburghwire.com/news/brewberry-east-liberty-coffee-milk-tea-menu-guide",
+        "https://www.thepittsburghwire.com/news/ruckus-downtown-cafe-after-work-event-guide",
+        "https://www.thepittsburghwire.com/news/roaming-bean-strip-district-cafe-mobile-coffee-guide",
+        "https://www.thepittsburghwire.com/news/pittsburgh-rad-pass-library-card-tickets-guide"
+      ],
+      "confirmation": "Success. Thank you for your submission.",
+      "confirmations": [
+        {
+          "url": "https://www.thepittsburghwire.com/news/pittsburgh-crate-coffee-cooking-class-january-16-2027-greentree",
+          "confirmed_at": "2026-12-29T05:13:06.419Z",
+          "confirmation": "Success. Thank you for your submission."
+        },
+        {
+          "url": "https://www.thepittsburghwire.com/news/brewberry-east-liberty-coffee-milk-tea-menu-guide",
+          "confirmed_at": "2026-12-29T05:13:11.465Z",
+          "confirmation": "Success. Thank you for your submission."
+        },
+        {
+          "url": "https://www.thepittsburghwire.com/news/ruckus-downtown-cafe-after-work-event-guide",
+          "confirmed_at": "2026-12-29T05:13:16.498Z",
+          "confirmation": "Success. Thank you for your submission."
+        },
+        {
+          "url": "https://www.thepittsburghwire.com/news/roaming-bean-strip-district-cafe-mobile-coffee-guide",
+          "confirmed_at": "2026-12-29T05:13:21.598Z",
+          "confirmation": "Success. Thank you for your submission."
+        },
+        {
+          "url": "https://www.thepittsburghwire.com/news/pittsburgh-rad-pass-library-card-tickets-guide",
+          "confirmed_at": "2026-12-29T05:13:26.665Z",
+          "confirmation": "Success. Thank you for your submission."
+        }
+      ]
+    },
+    "follow_up_batches": [
+      {
+        "date": "2026-12-29",
+        "urls": [
+          "https://www.thepittsburghwire.com/",
+          "https://www.thepittsburghwire.com/news/",
+          "https://www.thepittsburghwire.com/news/arts-culture/",
+          "https://www.thepittsburghwire.com/news/neighborhoods/",
+          "https://www.thepittsburghwire.com/news/business/"
+        ],
+        "indexnow_http_status": 200,
+        "brave_direct_confirmed": true,
+        "receipts": [
+          {
+            "url": "https://www.thepittsburghwire.com/",
+            "confirmed_at": "2026-12-29T05:13:31.737Z",
+            "confirmation": "Success. Thank you for your submission."
+          },
+          {
+            "url": "https://www.thepittsburghwire.com/news/",
+            "confirmed_at": "2026-12-29T05:13:36.799Z",
+            "confirmation": "Success. Thank you for your submission."
+          },
+          {
+            "url": "https://www.thepittsburghwire.com/news/arts-culture/",
+            "confirmed_at": "2026-12-29T05:13:40.899Z",
+            "confirmation": "Success. Thank you for your submission."
+          },
+          {
+            "url": "https://www.thepittsburghwire.com/news/neighborhoods/",
+            "confirmed_at": "2026-12-29T05:13:45.931Z",
+            "confirmation": "Success. Thank you for your submission."
+          },
+          {
+            "url": "https://www.thepittsburghwire.com/news/business/",
+            "confirmed_at": "2026-12-29T05:13:51.921Z",
+            "confirmation": "Success. Thank you for your submission."
+          }
+        ]
+      }
+    ]
+  },
+  "direct_brave_remaining": 0,
+  "updated_navigation": {
+    "verification": [
+      {
+        "url": "https://www.thepittsburghwire.com/",
+        "status": 200,
+        "canonical": "https://www.thepittsburghwire.com/",
+        "verified": "2026-12-29T05:12:51.113730+00:00",
+        "linked": [
+          "https://www.thepittsburghwire.com/news/business/",
+          "https://www.thepittsburghwire.com/news/real-estate/",
+          "https://www.thepittsburghwire.com/news/development/",
+          "https://www.thepittsburghwire.com/news/people/",
+          "https://www.thepittsburghwire.com/news/pittsburgh-crate-coffee-cooking-class-january-16-2027-greentree",
+          "https://www.thepittsburghwire.com/news/union-project-pittsburgh-pottery-sale-application-january-2027",
+          "https://www.thepittsburghwire.com/news/rivers-of-steel-museum-archives-fellowship-pittsburgh-december-2026",
+          "https://www.thepittsburghwire.com/news/prt-readyfare-connectcard-pittsburgh-december-31-switch-2026",
+          "https://www.thepittsburghwire.com/news/pittsburgh-zoo-teen-docent-volunteer-application-january-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-zoo-kamin-gift-orangutans-2026",
+          "https://www.thepittsburghwire.com/news/pittsburgh-first-time-homebuyer-down-payment-assistance",
+          "https://www.thepittsburghwire.com/news/station-square-pittsburgh-redevelopment-tif-plan-december-2026",
+          "https://www.thepittsburghwire.com/news/mellon-square-smithfield-street-restaurant-grant-pittsburgh",
+          "https://www.thepittsburghwire.com/news/westmoreland-museum-mlk-day-open-house-january-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-united-way-january-grants-2027-food-falk-allegheny-county",
+          "https://www.thepittsburghwire.com/news/pittsburgh-symphony-schooltime-free-heinz-hall-bus-funding-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-per-scholas-free-tech-training-january-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-pennsylvania-outdoor-corps-park-crew-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-opera-partenope-capa-tickets-january-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-marathon-free-kickoff-training-run-walk-january-9-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-library-yarn-swaps-knitting-crochet-january-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-home-child-care-course-trying-together-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-governors-school-sciences-carnegie-mellon-january-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-glass-center-scholarships-january-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-free-job-prep-school-oakland-january-2027-pcsi-incentive",
+          "https://www.thepittsburghwire.com/news/pittsburgh-foundation-trade-school-scholarship-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-foundation-fall-grants-food-access-arts-december-2026",
+          "https://www.thepittsburghwire.com/news/pittsburgh-flag-football-schenley-park-2027-registration-deadlines",
+          "https://www.thepittsburghwire.com/news/pittsburgh-ellies-pet-pantry-stuff-a-doghouse-january-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-csa-pickup-days-who-cooks-for-you-farm-january-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-concert-society-young-artist-auditions-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-clo-academy-summer-camps-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-chess-club-january-open-house-beginner-classes-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-center-for-creative-reuse-january-donations-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-botanic-garden-january-family-programs-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-allegheny-county-dog-license-2027-prices-renewal-january",
+          "https://www.thepittsburghwire.com/news/pitt-young-writers-institute-2027-pittsburgh-registration-extended-day",
+          "https://www.thepittsburghwire.com/news/phipps-winter-lights-orchids-pittsburgh-january-2027",
+          "https://www.thepittsburghwire.com/news/phipps-native-plant-conference-pittsburgh-2027",
+          "https://www.thepittsburghwire.com/news/old-allegheny-county-jail-museum-pittsburgh-visits-january-2027",
+          "https://www.thepittsburghwire.com/news/north-park-south-park-ice-skating-holiday-hours-prices-2026-2027",
+          "https://www.thepittsburghwire.com/news/north-hills-community-outreach-pantry-dates-allison-park-millvale-january-2027",
+          "https://www.thepittsburghwire.com/news/noon-years-eve-pittsburgh-kids-free-parties-december-31-2026",
+          "https://www.thepittsburghwire.com/news/national-aviary-internship-open-house-pittsburgh-january-2027",
+          "https://www.thepittsburghwire.com/news/millvale-free-guitar-classes-etna-ukulele-january-2027",
+          "https://www.thepittsburghwire.com/news/literacy-pittsburgh-tutor-training-beechview-shaler-oakland-2027",
+          "https://www.thepittsburghwire.com/news/transit/",
+          "https://www.thepittsburghwire.com/news/neighborhoods/",
+          "https://www.thepittsburghwire.com/news/arts-culture/",
+          "https://www.thepittsburghwire.com/news/parks/",
+          "https://www.thepittsburghwire.com/news/resident-resources/"
+        ],
+        "links_match": true
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/news/",
+        "status": 200,
+        "canonical": "https://www.thepittsburghwire.com/news/",
+        "verified": "2026-12-29T05:12:51.170916+00:00",
+        "linked": [
+          "https://www.thepittsburghwire.com/news/pittsburgh-crate-coffee-cooking-class-january-16-2027-greentree",
+          "https://www.thepittsburghwire.com/news/brewberry-east-liberty-coffee-milk-tea-menu-guide",
+          "https://www.thepittsburghwire.com/news/ruckus-downtown-cafe-after-work-event-guide",
+          "https://www.thepittsburghwire.com/news/roaming-bean-strip-district-cafe-mobile-coffee-guide",
+          "https://www.thepittsburghwire.com/news/pittsburgh-rad-pass-library-card-tickets-guide"
+        ],
+        "links_match": true
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/news/arts-culture/",
+        "status": 200,
+        "canonical": "https://www.thepittsburghwire.com/news/arts-culture/",
+        "verified": "2026-12-29T05:12:51.137177+00:00",
+        "linked": [
+          "https://www.thepittsburghwire.com/news/pittsburgh-rad-pass-library-card-tickets-guide"
+        ],
+        "links_match": true
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/news/neighborhoods/",
+        "status": 200,
+        "canonical": "https://www.thepittsburghwire.com/news/neighborhoods/",
+        "verified": "2026-12-29T05:12:51.173714+00:00",
+        "linked": [
+          "https://www.thepittsburghwire.com/news/pittsburgh-rad-pass-library-card-tickets-guide"
+        ],
+        "links_match": true
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/news/business/",
+        "status": 200,
+        "canonical": "https://www.thepittsburghwire.com/news/business/",
+        "verified": "2026-12-29T05:12:51.135840+00:00",
+        "linked": [
+          "https://www.thepittsburghwire.com/news/pittsburgh-crate-coffee-cooking-class-january-16-2027-greentree",
+          "https://www.thepittsburghwire.com/news/brewberry-east-liberty-coffee-milk-tea-menu-guide",
+          "https://www.thepittsburghwire.com/news/ruckus-downtown-cafe-after-work-event-guide",
+          "https://www.thepittsburghwire.com/news/roaming-bean-strip-district-cafe-mobile-coffee-guide"
+        ],
+        "links_match": true
+      }
+    ],
+    "indexnow_http": 200,
+    "brave_direct_confirmed": true,
+    "submitted": "2026-12-29T05:12:51.805783+00:00",
+    "receipt": {
+      "urls": [
+        "https://www.thepittsburghwire.com/",
+        "https://www.thepittsburghwire.com/news/",
+        "https://www.thepittsburghwire.com/news/arts-culture/",
+        "https://www.thepittsburghwire.com/news/neighborhoods/",
+        "https://www.thepittsburghwire.com/news/business/"
+      ],
+      "submitted": "2026-12-29T05:12:51.805783+00:00",
+      "key_checked": true,
+      "http": 200,
+      "response": ""
+    },
+    "scope": "Production story cards on the city home, newsroom and three section archives. Verified deployed links."
+  },
+  "reader_routes": [],
+  "preflight": {
+    "repeatable_search_benchmarks": {
+      "measurement": "Chrome Google Web. Record exact story and first Wire host separately. Record the three highest linked results by publisher, location and date. Benchmark only when linked results are readable.",
+      "entries": [
+        {
+          "slug": "pittsburgh-crate-coffee-cooking-class-january-16-2027-greentree",
+          "section": "news",
+          "query": "CRATE coffee cooking class Pittsburgh January 16 2027",
+          "canonical_url": "https://www.thepittsburghwire.com/news/pittsburgh-crate-coffee-cooking-class-january-16-2027-greentree",
+          "next_check": "2027-01-05",
+          "capture": "Compare the same search in Chrome. Record date and actual Google location, at most ten readable page links and first competing operator, Wire site and target URL separately. Keep any location change visible and repeat January 29.",
+          "baseline": {
+            "captured_utc": "2026-12-29T05:11:10.245Z",
+            "wire_web_result_position": null,
+            "wire_article_position": null,
+            "wire_article_on_first_page": false,
+            "footer_location": "Zelienople, Pennsylvania",
+            "linked_web_headings_seen": 8,
+            "top_three_hosts": [
+              "www.cratecook.com",
+              "www.cratecook.com",
+              "www.cratecook.com"
+            ],
+            "display_heading": "",
+            "scope": "Direct Google in Chrome Web pws=0. Some old titles observed. No gain attributed to new release. Include original dates and changed seasonal nature at comparison."
+          }
+        },
+        {
+          "slug": "brewberry-east-liberty-coffee-milk-tea-menu-guide",
+          "section": "news",
+          "query": "Brewberry Pittsburgh East Liberty boba menu hours",
+          "canonical_url": "https://www.thepittsburghwire.com/news/brewberry-east-liberty-coffee-milk-tea-menu-guide",
+          "next_check": "2027-01-05",
+          "capture": "Compare the same search in Chrome. Record date and actual Google location, at most ten readable page links and first competing operator, Wire site and target URL separately. Keep any location change visible and repeat January 29.",
+          "baseline": {
+            "captured_utc": "2026-12-29T05:11:20.001Z",
+            "wire_web_result_position": 4,
+            "wire_article_position": 4,
+            "wire_article_on_first_page": true,
+            "footer_location": "Zelienople, Pennsylvania",
+            "linked_web_headings_seen": 9,
+            "top_three_hosts": [
+              "www.brewberrypgh.com",
+              "www.mapquest.com",
+              "www.facebook.com"
+            ],
+            "display_heading": "Brewberry in East Liberty: Coffee, Milk Tea and Bakery Menu ...",
+            "scope": "Direct Google in Chrome Web pws=0. Some old titles observed. No gain attributed to new release. Include original dates and changed seasonal nature at comparison."
+          }
+        },
+        {
+          "slug": "ruckus-downtown-cafe-after-work-event-guide",
+          "section": "news",
+          "query": "Ruckus Cafe Downtown Pittsburgh private event cost",
+          "canonical_url": "https://www.thepittsburghwire.com/news/ruckus-downtown-cafe-after-work-event-guide",
+          "next_check": "2027-01-05",
+          "capture": "Compare the same search in Chrome. Record date and actual Google location, at most ten readable page links and first competing operator, Wire site and target URL separately. Keep any location change visible and repeat January 29.",
+          "baseline": {
+            "captured_utc": "2026-12-29T05:11:29.032Z",
+            "wire_web_result_position": 5,
+            "wire_article_position": 5,
+            "wire_article_on_first_page": true,
+            "footer_location": "Zelienople, Pennsylvania",
+            "linked_web_headings_seen": 9,
+            "top_three_hosts": [
+              "www.ruckuscafe.com",
+              "www.ruckuscafe.com",
+              "www.ruckuscafe.com"
+            ],
+            "display_heading": "Ruckus Downtown: Café Hours, After-Work Rentals and Food ...",
+            "scope": "Direct Google in Chrome Web pws=0. Some old titles observed. No gain attributed to new release. Include original dates and changed seasonal nature at comparison."
+          }
+        },
+        {
+          "slug": "roaming-bean-strip-district-cafe-mobile-coffee-guide",
+          "section": "news",
+          "query": "Roaming Bean Strip District coffee hours mobile trailer Pittsburgh",
+          "canonical_url": "https://www.thepittsburghwire.com/news/roaming-bean-strip-district-cafe-mobile-coffee-guide",
+          "next_check": "2027-01-05",
+          "capture": "Compare the same search in Chrome. Record date and actual Google location, at most ten readable page links and first competing operator, Wire site and target URL separately. Keep any location change visible and repeat January 29.",
+          "baseline": {
+            "captured_utc": "2026-12-29T05:11:41.933Z",
+            "wire_web_result_position": null,
+            "wire_article_position": null,
+            "wire_article_on_first_page": false,
+            "footer_location": "Zelienople, Pennsylvania",
+            "linked_web_headings_seen": 8,
+            "top_three_hosts": [
+              "theroamingbean.coffee",
+              "www.facebook.com",
+              "www.instagram.com"
+            ],
+            "display_heading": "",
+            "scope": "Direct Google in Chrome Web pws=0. Some old titles observed. No gain attributed to new release. Include original dates and changed seasonal nature at comparison."
+          }
+        },
+        {
+          "slug": "pittsburgh-rad-pass-library-card-tickets-guide",
+          "section": "news",
+          "query": "rad pass pittsburgh",
+          "canonical_url": "https://www.thepittsburghwire.com/news/pittsburgh-rad-pass-library-card-tickets-guide",
+          "next_check": "2027-01-05",
+          "capture": "Compare the same search in Chrome. Record date and actual Google location, at most ten readable page links and first competing operator, Wire site and target URL separately. Keep any location change visible and repeat January 29.",
+          "baseline": {
+            "captured_utc": "2026-12-29T05:11:49.512Z",
+            "wire_web_result_position": null,
+            "wire_article_position": null,
+            "wire_article_on_first_page": false,
+            "footer_location": "Zelienople, Pennsylvania",
+            "linked_web_headings_seen": 7,
+            "top_three_hosts": [
+              "radpass.org",
+              "radpass.quipugroup.net",
+              "carnegielibrary.org"
+            ],
+            "display_heading": "",
+            "scope": "Direct Google in Chrome Web pws=0. Some old titles observed. No gain attributed to new release. Include original dates and changed seasonal nature at comparison."
+          }
+        }
+      ]
+    },
+    "publication_snapshot": [
+      {
+        "term": "CRATE coffee cooking class Pittsburgh January 16 2027",
+        "checked": "2026-12-29T05:11:10.245Z",
+        "footer_location": "Zelienople, Pennsylvania",
+        "target": "https://www.thepittsburghwire.com/news/pittsburgh-crate-coffee-cooking-class-january-16-2027-greentree",
+        "wire_article": null,
+        "headings_seen": 8,
+        "top_three_hosts": [
+          "www.cratecook.com",
+          "www.cratecook.com",
+          "www.cratecook.com"
+        ]
+      },
+      {
+        "term": "Brewberry Pittsburgh East Liberty boba menu hours",
+        "checked": "2026-12-29T05:11:20.001Z",
+        "footer_location": "Zelienople, Pennsylvania",
+        "target": "https://www.thepittsburghwire.com/news/brewberry-east-liberty-coffee-milk-tea-menu-guide",
+        "wire_article": 4,
+        "headings_seen": 9,
+        "top_three_hosts": [
+          "www.brewberrypgh.com",
+          "www.mapquest.com",
+          "www.facebook.com"
+        ]
+      },
+      {
+        "term": "Ruckus Cafe Downtown Pittsburgh private event cost",
+        "checked": "2026-12-29T05:11:29.032Z",
+        "footer_location": "Zelienople, Pennsylvania",
+        "target": "https://www.thepittsburghwire.com/news/ruckus-downtown-cafe-after-work-event-guide",
+        "wire_article": 5,
+        "headings_seen": 9,
+        "top_three_hosts": [
+          "www.ruckuscafe.com",
+          "www.ruckuscafe.com",
+          "www.ruckuscafe.com"
+        ]
+      },
+      {
+        "term": "Roaming Bean Strip District coffee hours mobile trailer Pittsburgh",
+        "checked": "2026-12-29T05:11:41.933Z",
+        "footer_location": "Zelienople, Pennsylvania",
+        "target": "https://www.thepittsburghwire.com/news/roaming-bean-strip-district-cafe-mobile-coffee-guide",
+        "wire_article": null,
+        "headings_seen": 8,
+        "top_three_hosts": [
+          "theroamingbean.coffee",
+          "www.facebook.com",
+          "www.instagram.com"
+        ]
+      },
+      {
+        "term": "rad pass pittsburgh",
+        "checked": "2026-12-29T05:11:49.512Z",
+        "footer_location": "Zelienople, Pennsylvania",
+        "target": "https://www.thepittsburghwire.com/news/pittsburgh-rad-pass-library-card-tickets-guide",
+        "wire_article": null,
+        "headings_seen": 7,
+        "top_three_hosts": [
+          "radpass.org",
+          "radpass.quipugroup.net",
+          "carnegielibrary.org"
+        ]
+      }
+    ]
+  },
+  "newsroom_evidence": {
+    "clock": "Eastern time December 29, 2026. Checked after midnight on Tuesday.",
+    "sources": [
+      "Verified the dated CRATE workshop and separate $80 cart display. Read address, directions and transfer terms. Compared four independent recipes and Penn Avenue roaster settings. No cart action or seat count claimed.",
+      "Read the operator’s full holiday and pricing boards and current Toast catalog. Compared breakfast purchases, tea inclusions and Sunday concerts. Verified both event dates with East Liberty presenters.",
+      "Checked Downtown café and workday menu against the linked event package and floor. Compared two free exhibitions with January music at the distinct Shaler location. Distinguished the July sheet from currently confirmed items.",
+      "Operator holiday image and mobile schedule checked across seven days. 46 visits less four café entries gives 42 mobile stops. Flagged the mall opening conflict. Reviewed the inquiry form without sending it.",
+      "Rechecked North Side closings, Fort Pitt Thursday and Sunday admission, library calendar cutoff and two cancellation rules. Four day-by-day choices and January activities answer the main local question. Used Search Console exact page data in Chrome."
+    ],
+    "competition": "Chrome Google from Zelienople, linked headings only. The downtown cafe and milk tea reports appeared under earlier titles at fifth and fourth. New class, Roaming Bean and RAD Pass absent from their initial samples. No performance causation inferred. Recheck January 5."
+  },
+  "search_console_baselines": {
+    "service": "Verified Pittsburgh Wire property in Google Search Console, Web, Chrome",
+    "initial_impressions": 1072,
+    "initial_clicks": 2,
+    "start": "2026-11-30",
+    "end": "2026-12-27",
+    "pages": {
+      "https://www.thepittsburghwire.com/news/roaming-bean-strip-district-cafe-mobile-coffee-guide": {
+        "clicks": 1,
+        "impressions": 832,
+        "ctr_percent": 0.1,
+        "average_position": 8.8
+      },
+      "https://www.thepittsburghwire.com/news/brewberry-east-liberty-coffee-milk-tea-menu-guide": {
+        "clicks": 1,
+        "impressions": 174,
+        "ctr_percent": 0.6,
+        "average_position": 8.7
+      },
+      "https://www.thepittsburghwire.com/news/ruckus-downtown-cafe-after-work-event-guide": {
+        "clicks": 0,
+        "impressions": 66,
+        "ctr_percent": 0.0,
+        "average_position": 10.7
+      }
+    },
+    "dated_comparison_url": "https://www.thepittsburghwire.com/news/pittsburgh-rad-pass-library-card-tickets-guide"
+  }
+}
