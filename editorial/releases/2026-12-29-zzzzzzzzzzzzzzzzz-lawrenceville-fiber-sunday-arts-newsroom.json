@@ -1,0 +1,309 @@
+{
+  "date": "2026-12-29",
+  "status": "published_verified",
+  "production_commit": "95142b2d208e752418b9113b2f15af1da7eb49f5",
+  "quality_check": "Production body, sitemap, canonical and mobile Chrome paragraph checks. Each article exceeded 2000 words after excluding the first four paragraphs.",
+  "entries": [
+    {
+      "section": "news",
+      "slug": "pittsburgh-fiber-sunday-andrea-finch-structural-quilting-lawrenceville-january-2027",
+      "url": "https://www.thepittsburghwire.com/news/pittsburgh-fiber-sunday-andrea-finch-structural-quilting-lawrenceville-january-2027",
+      "status": "published_verified",
+      "production_commit": "95142b2d208e752418b9113b2f15af1da7eb49f5",
+      "content_review": "Original Pittsburgh arts reporting. Checked the dated FiberArts Guild program, calendar, visitor fee and separate membership options, venue entrance, community center address, portable craft schedule and critique time. Reviewed Andrea Finch’s own magnolias, oak leaf and echinacea records, Studio Art Quilt Associates record and Pittsburgh textile art projects. Opened all 15 sources independently. Confirmed January 10, 2027 is a Sunday. Linked local sewing and yarn programs.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/pittsburgh-fiber-sunday-andrea-finch-structural-quilting-lawrenceville-january-2027",
+        "verified_at": "2026-12-29T16:51:46.469969+00:00",
+        "http": 200,
+        "words": 2498,
+        "body_sha256": "23b629ef9e9cf8d33204680a6beeb545b4f3bf5d86a1a62552cb69f52184e47f",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-29"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_after_four_lead_paragraphs": 2311,
+        "rendered_html_paragraph_count_with_jumps": 2614,
+        "visible_paragraph_words_chrome": 2498,
+        "count_note": "Counted visible main paragraphs. Excluded headings, related links and surrounding layout.",
+        "horizontal_overflow_px": 0,
+        "broken_fragment_targets": 0,
+        "main_sitemap_occurrences": 1,
+        "news_sitemap_occurrences": 1,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission.",
+        "brave_at": "2026-12-29T16:51:50.600Z",
+        "date_modified": "2026-12-29"
+      },
+      "follow_up_check_from": "2027-01-07",
+      "follow_up": "Check the door, public fee, artist, meeting and critique arrangements January 7–8 and January 10 before noon Eastern. Retire forward language after 5 p.m. January 10. Record the completed visit only when the organizer confirms it, or archive the announcement January 11.",
+      "follow_up_sources": [
+        "https://fiberartspgh.org/event/fiber-sunday-structural-quilting-with-andrea-finch-fiber-interest-groups-artist-critique-show-share/",
+        "https://fiberartspgh.org/events/",
+        "https://fiberartspgh.org/programs/",
+        "https://fiberartspgh.org/contact/",
+        "https://fiberartspgh.org/membership/",
+        "https://fiberartspgh.org/about/",
+        "https://www.catholicyouthassociation.com/stephen-foster-community-center",
+        "https://fiberartspgh.org/event/fiber-sunday-intentional-intuitive-bead-art-with-maryanne-lupinetti-keira-meyer-fiber-interest-groups-artist-critique-show-share/",
+        "https://www.afinchsongcreation.com/about",
+        "https://www.afinchsongcreation.com/magnolias",
+        "https://www.afinchsongcreation.com/falling-leaves",
+        "https://www.saqa.com/art/browse-collection/oak-leaf-vessel-i-rubrum-albus-quercus",
+        "https://www.afinchsongcreation.com/echinacea",
+        "https://fiberartspgh.org/about/outreach/knit-the-bridge/",
+        "https://fiberartspgh.org/about/outreach/pop-des-fleurs/"
+      ],
+      "related_links": [
+        "/neighborhoods/lawrenceville/",
+        "/news/pittsburgh-adult-sewing-lessons-three-learning-options",
+        "/news/pittsburgh-library-yarn-swaps-knitting-crochet-january-2027"
+      ],
+      "source_check": {
+        "date": "2026-12-29",
+        "summary": "Original Pittsburgh arts reporting. Checked the dated FiberArts Guild program, calendar, visitor fee and separate membership options, venue entrance, community center address, portable craft schedule and critique time. Reviewed Andrea Finch’s own magnolias, oak leaf and echinacea records, Studio Art Quilt Associates record and Pittsburgh textile art projects. Opened all 15 sources independently. Confirmed January 10, 2027 is a Sunday. Linked local sewing and yarn programs."
+      },
+      "previous_version": null,
+      "follow_up_due_review": {
+        "performed": "2026-12-29",
+        "observation": "Original Pittsburgh arts reporting. Checked the dated FiberArts Guild program, calendar, visitor fee and separate membership options, venue entrance, community center address, portable craft schedule and critique time. Reviewed Andrea Finch’s own magnolias, oak leaf and echinacea records, Studio Art Quilt Associates record and Pittsburgh textile art projects. Opened all 15 sources independently. Confirmed January 10, 2027 is a Sunday. Linked local sewing and yarn programs.",
+        "next_check": "2027-01-07"
+      },
+      "follow_up_completed_on": "2026-12-29",
+      "search_console": {
+        "status": "Awaiting direct inspection",
+        "next_check": "2027-01-02"
+      }
+    }
+  ],
+  "search_submission_receipts": {
+    "date": "2026-12-29",
+    "indexnow": {
+      "http_status": 200,
+      "canonical_urls": [
+        "https://www.thepittsburghwire.com/news/pittsburgh-fiber-sunday-andrea-finch-structural-quilting-lawrenceville-january-2027"
+      ],
+      "receipts": [
+        {
+          "urls": [
+            "https://www.thepittsburghwire.com/news/pittsburgh-fiber-sunday-andrea-finch-structural-quilting-lawrenceville-january-2027"
+          ],
+          "submitted": "2026-12-29T16:51:47.076303+00:00",
+          "key_checked": true,
+          "http": 200,
+          "response": ""
+        }
+      ]
+    },
+    "brave": {
+      "directly_accepted_urls": [
+        "https://www.thepittsburghwire.com/news/pittsburgh-fiber-sunday-andrea-finch-structural-quilting-lawrenceville-january-2027"
+      ],
+      "confirmation": "Success. Thank you for your submission.",
+      "confirmations": [
+        {
+          "url": "https://www.thepittsburghwire.com/news/pittsburgh-fiber-sunday-andrea-finch-structural-quilting-lawrenceville-january-2027",
+          "confirmed_at": "2026-12-29T16:51:50.600Z",
+          "confirmation": "Success. Thank you for your submission."
+        }
+      ]
+    },
+    "follow_up_batches": [
+      {
+        "date": "2026-12-29",
+        "urls": [
+          "https://www.thepittsburghwire.com/",
+          "https://www.thepittsburghwire.com/news/",
+          "https://www.thepittsburghwire.com/news/people/"
+        ],
+        "indexnow_http_status": 200,
+        "brave_direct_confirmed": true,
+        "receipts": [
+          {
+            "url": "https://www.thepittsburghwire.com/",
+            "confirmed_at": "2026-12-29T16:51:52.170Z",
+            "confirmation": "Success. Thank you for your submission."
+          },
+          {
+            "url": "https://www.thepittsburghwire.com/news/",
+            "confirmed_at": "2026-12-29T16:51:53.653Z",
+            "confirmation": "Success. Thank you for your submission."
+          },
+          {
+            "url": "https://www.thepittsburghwire.com/news/people/",
+            "confirmed_at": "2026-12-29T16:51:55.152Z",
+            "confirmation": "Success. Thank you for your submission."
+          }
+        ]
+      }
+    ]
+  },
+  "direct_brave_remaining": 0,
+  "updated_navigation": {
+    "verification": [
+      {
+        "url": "https://www.thepittsburghwire.com/",
+        "status": 200,
+        "canonical": "https://www.thepittsburghwire.com/",
+        "verified": "2026-12-29T16:51:47.335869+00:00",
+        "linked": [
+          "https://www.thepittsburghwire.com/news/business/",
+          "https://www.thepittsburghwire.com/news/real-estate/",
+          "https://www.thepittsburghwire.com/news/development/",
+          "https://www.thepittsburghwire.com/news/people/",
+          "https://www.thepittsburghwire.com/news/pizza-with-a-purpose-cranberry-ticket-price-food-boxes-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-science-workshop-penn-hills-library-january-february-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-puzzle-swaps-january-2027-penn-hills-gibsonia-plum",
+          "https://www.thepittsburghwire.com/news/pittsburgh-fiber-sunday-andrea-finch-structural-quilting-lawrenceville-january-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-electronics-recycling-tv-computer-drop-off-january-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-crate-coffee-cooking-class-january-16-2027-greentree",
+          "https://www.thepittsburghwire.com/news/pittsburgh-first-time-homebuyer-down-payment-assistance",
+          "https://www.thepittsburghwire.com/news/station-square-pittsburgh-redevelopment-tif-plan-december-2026",
+          "https://www.thepittsburghwire.com/news/mellon-square-smithfield-street-restaurant-grant-pittsburgh",
+          "https://www.thepittsburghwire.com/news/westmoreland-museum-mlk-day-open-house-january-2027",
+          "https://www.thepittsburghwire.com/news/mcg-youth-pittsburgh-jazz-winter-classes-january-2027",
+          "https://www.thepittsburghwire.com/news/garfield-out-of-body-irma-freeman-center-sarver-january-16-2027",
+          "https://www.thepittsburghwire.com/news/enrico-biscotti-bread-pizza-classes-strip-district-january-2027",
+          "https://www.thepittsburghwire.com/news/duquesne-small-business-workshops-pittsburgh-january-2027",
+          "https://www.thepittsburghwire.com/news/boyce-park-snow-tubing-skiing-hours-prices-winter-2026-2027",
+          "https://www.thepittsburghwire.com/news/union-project-pittsburgh-pottery-sale-application-january-2027",
+          "https://www.thepittsburghwire.com/news/rivers-of-steel-museum-archives-fellowship-pittsburgh-december-2026",
+          "https://www.thepittsburghwire.com/news/prt-readyfare-connectcard-pittsburgh-december-31-switch-2026",
+          "https://www.thepittsburghwire.com/news/pittsburgh-zoo-teen-docent-volunteer-application-january-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-zoo-kamin-gift-orangutans-2026",
+          "https://www.thepittsburghwire.com/news/pittsburgh-united-way-january-grants-2027-food-falk-allegheny-county",
+          "https://www.thepittsburghwire.com/news/pittsburgh-symphony-schooltime-free-heinz-hall-bus-funding-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-school-break-january-18-20-camps-frick-scholarship-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-polar-plunge-2027-special-olympics-spring-sports",
+          "https://www.thepittsburghwire.com/news/pittsburgh-per-scholas-free-tech-training-january-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-pennsylvania-outdoor-corps-park-crew-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-opera-partenope-capa-tickets-january-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-marathon-free-kickoff-training-run-walk-january-9-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-library-yarn-swaps-knitting-crochet-january-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-home-child-care-course-trying-together-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-governors-school-sciences-carnegie-mellon-january-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-glass-center-scholarships-january-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-free-job-prep-school-oakland-january-2027-pcsi-incentive",
+          "https://www.thepittsburghwire.com/news/pittsburgh-foundation-trade-school-scholarship-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-foundation-fall-grants-food-access-arts-december-2026",
+          "https://www.thepittsburghwire.com/news/pittsburgh-flag-football-schenley-park-2027-registration-deadlines",
+          "https://www.thepittsburghwire.com/news/pittsburgh-ellies-pet-pantry-stuff-a-doghouse-january-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-csa-pickup-days-who-cooks-for-you-farm-january-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-concert-society-young-artist-auditions-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-clo-academy-summer-camps-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-chess-club-january-open-house-beginner-classes-2027",
+          "https://www.thepittsburghwire.com/news/transit/",
+          "https://www.thepittsburghwire.com/news/neighborhoods/",
+          "https://www.thepittsburghwire.com/news/arts-culture/",
+          "https://www.thepittsburghwire.com/news/parks/",
+          "https://www.thepittsburghwire.com/news/resident-resources/"
+        ],
+        "links_match": true
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/news/",
+        "status": 200,
+        "canonical": "https://www.thepittsburghwire.com/news/",
+        "verified": "2026-12-29T16:51:47.358763+00:00",
+        "linked": [
+          "https://www.thepittsburghwire.com/news/pittsburgh-fiber-sunday-andrea-finch-structural-quilting-lawrenceville-january-2027"
+        ],
+        "links_match": true
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/news/people/",
+        "status": 200,
+        "canonical": "https://www.thepittsburghwire.com/news/people/",
+        "verified": "2026-12-29T16:51:47.309171+00:00",
+        "linked": [
+          "https://www.thepittsburghwire.com/news/pittsburgh-fiber-sunday-andrea-finch-structural-quilting-lawrenceville-january-2027"
+        ],
+        "links_match": true
+      }
+    ],
+    "indexnow_http": 200,
+    "brave_direct_confirmed": true,
+    "submitted": "2026-12-29T16:51:47.958756+00:00",
+    "receipt": {
+      "urls": [
+        "https://www.thepittsburghwire.com/",
+        "https://www.thepittsburghwire.com/news/",
+        "https://www.thepittsburghwire.com/news/people/"
+      ],
+      "submitted": "2026-12-29T16:51:47.958756+00:00",
+      "key_checked": true,
+      "http": 200,
+      "response": ""
+    },
+    "scope": "Verified the story link and headline in the refreshed homepage, News and People lists. No booking link or ticket promise."
+  },
+  "new_story_baseline": {
+    "method": "Pre-publication regional Google web check. Ten linked results in desktop Chrome from the location displayed on the results page. New reporting at a new URL has no earlier page-performance window.",
+    "entries": [
+      {
+        "term": "Pittsburgh Fiber Sunday January 10 Lawrenceville",
+        "collected": "2026-12-29T16:50:39.352Z",
+        "location": "Zelienople, Pennsylvania - From your IP address",
+        "headings": [
+          {
+            "text": "Soft Craft Sunday! (Community Craft Happy Hour)",
+            "url": "https://www.eventbrite.com/e/soft-craft-sunday-community-craft-happy-hour-tickets-2005675118270",
+            "host": "www.eventbrite.com"
+          },
+          {
+            "text": "Pittsburgh Art Events: January 8-14",
+            "url": "https://www.pittsburghartscouncil.org/blog/pittsburgh-art-events-january-8-14",
+            "host": "www.pittsburghartscouncil.org"
+          },
+          {
+            "text": "Pittsburgh Fiber Festival Dates and Events",
+            "url": "https://www.facebook.com/fb-answers/pittsburgh-fiber-festival-dates-and-events/",
+            "host": "www.facebook.com"
+          },
+          {
+            "text": "Fiberarts Guild of Pittsburgh (@fiberartspgh)",
+            "url": "https://www.instagram.com/fiberartspgh/?hl=en",
+            "host": "www.instagram.com"
+          },
+          {
+            "text": "Pittsburgh Glass Center: Home",
+            "url": "https://www.pittsburghglasscenter.org/",
+            "host": "www.pittsburghglasscenter.org"
+          },
+          {
+            "text": "Create and Connect: Needlecrafts and Fiber Arts",
+            "url": "https://carnegielibrary.org/event/create-and-connect-needlecrafts-and-fiber-arts-6/2026-08-28/",
+            "host": "carnegielibrary.org"
+          },
+          {
+            "text": "In the News",
+            "url": "https://contemporarycraft.org/news-events/in-the-news/",
+            "host": "contemporarycraft.org"
+          },
+          {
+            "text": "What happened to Pgh's nightclubs?",
+            "url": "https://pittsburgh.citycast.fm/newsletters/city-cast-pittsburgh/2024-01-10",
+            "host": "pittsburgh.citycast.fm"
+          },
+          {
+            "text": "Stitchburgh PA",
+            "url": "https://stitchburghpa.com/",
+            "host": "stitchburghpa.com"
+          },
+          {
+            "text": "Your Community Calendar: Events Throughout Pittsburgh",
+            "url": "https://shadyave.com/blog/community-events-pittsburgh/",
+            "host": "shadyave.com"
+          }
+        ],
+        "host_rank": 0,
+        "url_rank": 0,
+        "target": "https://www.thepittsburghwire.com/news/pittsburgh-fiber-sunday-andrea-finch-structural-quilting-lawrenceville-january-2027"
+      }
+    ],
+    "next_check": "2027-01-05",
+    "full_window_check": "2027-01-29"
+  }
+}
