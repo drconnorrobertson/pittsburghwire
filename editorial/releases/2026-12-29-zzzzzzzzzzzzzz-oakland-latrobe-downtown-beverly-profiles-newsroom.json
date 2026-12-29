@@ -1,0 +1,822 @@
+{
+  "date": "2026-12-29",
+  "status": "published_verified",
+  "production_commit": "7d960a93aae9755a0d1c213406c922919dbcebf8",
+  "quality_check": "Production body, sitemap, canonical and mobile Chrome paragraph checks. Each article exceeded 2000 words after excluding the first four paragraphs.",
+  "entries": [
+    {
+      "section": "directory",
+      "slug": "elia-estiatorio",
+      "url": "https://www.thepittsburghwire.com/directory/elia-estiatorio/",
+      "status": "updated_verified",
+      "production_commit": "7d960a93aae9755a0d1c213406c922919dbcebf8",
+      "content_review": "Compared the Downtown and Warrendale schedules, holiday entries and menu selections. Recalculated the lunch and dinner examples for two and garage totals. Matched the theater parking and First Night routes to their published providers.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/directory/elia-estiatorio/",
+        "http": 200,
+        "canonical": "https://www.thepittsburghwire.com/directory/elia-estiatorio/",
+        "canonical_match": true,
+        "eligible": true,
+        "verified_at": "2026-12-29T15:54:22.630355+00:00",
+        "words": 2386,
+        "body_sha256": "f1bf3998d5a808a945d3a1ac4dc67d99565dadbdba8142497ea12a08ceb6e201",
+        "lastmod": [
+          "2026-12-29"
+        ],
+        "directory_map": [
+          "2026-12-29"
+        ],
+        "body_match": true,
+        "visible_links": 7,
+        "archive_or_related_article_link": true,
+        "original_publication": "2026-10-07",
+        "visible_after_four_lead_paragraphs": 2127,
+        "rendered_html_paragraph_count_with_jumps": 2386,
+        "visible_paragraph_words_chrome": 2409,
+        "count_note": "Profile paragraphs only. Excluded linked notes, headings, peer cards, editorial label, side panel and footer.",
+        "horizontal_overflow_px": 0,
+        "broken_fragment_targets": 0,
+        "main_sitemap_occurrences": 1,
+        "news_sitemap_occurrences": 0,
+        "directory_sitemap_occurrences": 1,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission.",
+        "brave_at": "2026-12-29T15:54:26.540Z",
+        "date_modified": "2026-12-29"
+      },
+      "follow_up_check_from": "2026-12-31",
+      "follow_up": "Check holiday service and last table before the event. Retire New Year’s Eve after December 31. Check both Sunday events in February and March and reprice menu examples on any menu revision.",
+      "follow_up_sources": [
+        "https://eliaestiatoriopgh.com/locations",
+        "https://eliaestiatoriopgh.com/",
+        "https://eliaestiatoriopgh.com/food-menu?menu_id=1679005",
+        "https://eliaestiatoriopgh.com/food-menu?menu_id=1679006",
+        "https://eliaestiatoriopgh.com/events",
+        "https://alcoparking.com/lot-garage/market-square-garage/",
+        "https://www.trustarts.org/pct_home/visit/directions-parking",
+        "https://www.google.com/maps/search/?api=1&query=ELIA%20estiatorio%20120%20Fifth%20Ave.%2C%20Fifth%20Avenue%20Place%20Pittsburgh%2C%20Pennsylvania%2015222",
+        "https://www.visitpittsburgh.com/directory/elia-estiatorio/"
+      ],
+      "related_links": [
+        "/news/highmark-first-night-pittsburgh-new-years-eve-2027",
+        "/news/free-art-galleries-pittsburgh-cultural-district-winter-2026-2027",
+        "/contact",
+        "/directory/",
+        "/directory/food-and-drink/",
+        "/news/",
+        "/news/business/",
+        "/news/real-estate/",
+        "/news/development/",
+        "/news/people/",
+        "/news/neighborhoods/",
+        "/directory",
+        "/best/",
+        "/neighborhoods",
+        "/weekly",
+        "/author",
+        "/about",
+        "/privacy"
+      ],
+      "source_check": {
+        "date": "2026-12-29",
+        "summary": "Compared the Downtown and Warrendale schedules, holiday entries and menu selections. Recalculated the lunch and dinner examples for two and garage totals. Matched the theater parking and First Night routes to their published providers."
+      },
+      "original_publication_date": "2026-10-07",
+      "previous_version": "Existing directory page at this canonical URL. Kept the prior datePublished of 2026-10-07 and labeled the December 29 review.",
+      "follow_up_due_review": {
+        "performed": "2026-12-29",
+        "observation": "Compared the Downtown and Warrendale schedules, holiday entries and menu selections. Recalculated the lunch and dinner examples for two and garage totals. Matched the theater parking and First Night routes to their published providers.",
+        "next_check": "2026-12-31"
+      },
+      "follow_up_completed_on": "2026-12-29",
+      "search_console": {
+        "status": "Awaiting direct inspection",
+        "next_check": "2027-01-02",
+        "performance_baseline": {
+          "source": "Google Search Console Web in Chrome. Exact URL confirmed for each profile.",
+          "start": "2026-11-30",
+          "end": "2026-12-27",
+          "clicks": 19,
+          "impressions": 10661,
+          "ctr_percent": 0.2,
+          "average_position": 7.8,
+          "next_check": "2027-01-29"
+        }
+      }
+    },
+    {
+      "section": "directory",
+      "slug": "latin-american-cultural-center-lacc",
+      "url": "https://www.thepittsburghwire.com/directory/latin-american-cultural-center-lacc/",
+      "status": "updated_verified",
+      "production_commit": "7d960a93aae9755a0d1c213406c922919dbcebf8",
+      "content_review": "Reviewed the Oakland admission calendar in Chrome. Found January 6 and 9 timed sessions and no January 5 time. Checked exhibition dates, the auditorium mural, the collection, the school inquiry form and rental options.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/directory/latin-american-cultural-center-lacc/",
+        "http": 200,
+        "canonical": "https://www.thepittsburghwire.com/directory/latin-american-cultural-center-lacc/",
+        "canonical_match": true,
+        "eligible": true,
+        "verified_at": "2026-12-29T15:54:22.627014+00:00",
+        "words": 2550,
+        "body_sha256": "efc8fbf895da2ec93637c43a24d430d880884042e27206ac9f9ccc4729063388",
+        "lastmod": [
+          "2026-12-29"
+        ],
+        "directory_map": [
+          "2026-12-29"
+        ],
+        "body_match": true,
+        "visible_links": 20,
+        "archive_or_related_article_link": true,
+        "original_publication": "2026-10-07",
+        "visible_after_four_lead_paragraphs": 2371,
+        "rendered_html_paragraph_count_with_jumps": 2550,
+        "visible_paragraph_words_chrome": 2565,
+        "count_note": "Profile paragraphs only. Excluded linked notes, headings, peer cards, editorial label, side panel and footer.",
+        "horizontal_overflow_px": 0,
+        "broken_fragment_targets": 0,
+        "main_sitemap_occurrences": 1,
+        "news_sitemap_occurrences": 0,
+        "directory_sitemap_occurrences": 1,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission.",
+        "brave_at": "2026-12-29T15:54:28.045Z",
+        "date_modified": "2026-12-29"
+      },
+      "follow_up_check_from": "2027-01-05",
+      "follow_up": "Confirm winter closure, January 6 and January 9 ticket windows and current exhibitions. Update the event calendar and revisit the June 27 closing date.",
+      "follow_up_sources": [
+        "https://lacc.lasaweb.org/rentals/",
+        "https://lacc.lasaweb.org/about/",
+        "https://www.lasaweb.org/en/news/opening-latin-american-cultural-center-pittsburgh/",
+        "https://lacc.lasaweb.org/exhibitions/latin-america-and-the-caribbean-an-overview-of-its-peoples-cultures-arts/",
+        "https://lacc.lasaweb.org/exhibitions/presencia-de-america-latina/",
+        "https://permanentexhibit.lasaweb.org/",
+        "https://permanentexhibit.lasaweb.org/en/the-arts-in-latin-america/",
+        "https://permanentexhibit.lasaweb.org/en/music-and-dance/",
+        "https://lacc.lasaweb.org/exhibitions/",
+        "https://panama.lasaweb.org/",
+        "https://lacc.lasaweb.org/exhibitions/desperation-highway-crossing-the-darien/",
+        "https://lacc.lasaweb.org/events/",
+        "https://lacc.lasaweb.org/visit/",
+        "https://lacc.lasaweb.org/lacc-announces-free-admission-for-university-of-pittsburgh-students/",
+        "https://radpass.org/faq/",
+        "https://www.explore.pitt.edu/portal/visit_portal/parking",
+        "https://lacc.lasaweb.org/contact-us/",
+        "https://lacc.lasaweb.org/school-tour-inquiries/",
+        "https://lacc.lasaweb.org/school_visits_march/",
+        "https://lacc.lasaweb.org/education/",
+        "https://www.google.com/maps/search/?api=1&query=Latin%20American%20Cultural%20Center%20%28LACC%29%204338%20Bigelow%20Blvd.%20Pittsburgh%2C%20Pennsylvania%2015213",
+        "https://www.visitpittsburgh.com/directory/latin-american-cultural-center-lacc/",
+        "https://lacc.lasaweb.org"
+      ],
+      "related_links": [
+        "/news/panama-exhibition-latin-american-cultural-center-pittsburgh-2027",
+        "/neighborhoods/oakland/",
+        "/contact",
+        "/directory/",
+        "/directory/arts-and-culture/",
+        "/news/",
+        "/news/business/",
+        "/news/real-estate/",
+        "/news/development/",
+        "/news/people/",
+        "/news/neighborhoods/",
+        "/directory",
+        "/best/",
+        "/neighborhoods",
+        "/weekly",
+        "/author",
+        "/about",
+        "/privacy"
+      ],
+      "source_check": {
+        "date": "2026-12-29",
+        "summary": "Reviewed the Oakland admission calendar in Chrome. Found January 6 and 9 timed sessions and no January 5 time. Checked exhibition dates, the auditorium mural, the collection, the school inquiry form and rental options."
+      },
+      "original_publication_date": "2026-10-07",
+      "previous_version": "Existing directory page at this canonical URL. Kept the prior datePublished of 2026-10-07 and labeled the December 29 review.",
+      "follow_up_due_review": {
+        "performed": "2026-12-29",
+        "observation": "Reviewed the Oakland admission calendar in Chrome. Found January 6 and 9 timed sessions and no January 5 time. Checked exhibition dates, the auditorium mural, the collection, the school inquiry form and rental options.",
+        "next_check": "2027-01-05"
+      },
+      "follow_up_completed_on": "2026-12-29",
+      "search_console": {
+        "status": "Awaiting direct inspection",
+        "next_check": "2027-01-02",
+        "performance_baseline": {
+          "source": "Google Search Console Web in Chrome. Exact URL confirmed for each profile.",
+          "start": "2026-11-30",
+          "end": "2026-12-27",
+          "clicks": 0,
+          "impressions": 102,
+          "ctr_percent": 0.0,
+          "average_position": 9.7,
+          "next_check": "2027-01-29"
+        }
+      }
+    },
+    {
+      "section": "directory",
+      "slug": "action-for-animals-humane-society",
+      "url": "https://www.thepittsburghwire.com/directory/action-for-animals-humane-society/",
+      "status": "updated_verified",
+      "production_commit": "7d960a93aae9755a0d1c213406c922919dbcebf8",
+      "content_review": "Matched the Latrobe address to the contact page and chamber. Distinguished supply hours, sponsorship and at-home fostering. Reviewed volunteer availability, ways to give and PA60 as the Pennsylvania adoption feed. Kept the fee and visit guide separate.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/directory/action-for-animals-humane-society/",
+        "http": 200,
+        "canonical": "https://www.thepittsburghwire.com/directory/action-for-animals-humane-society/",
+        "canonical_match": true,
+        "eligible": true,
+        "verified_at": "2026-12-29T15:54:22.664831+00:00",
+        "words": 2386,
+        "body_sha256": "5db6d44eec735d683abc6179ac59495a96f46030fa1745d7a039cd6b4e05b77f",
+        "lastmod": [
+          "2026-12-29"
+        ],
+        "directory_map": [
+          "2026-12-29"
+        ],
+        "body_match": true,
+        "visible_links": 21,
+        "archive_or_related_article_link": true,
+        "original_publication": "2026-10-07",
+        "visible_after_four_lead_paragraphs": 2272,
+        "rendered_html_paragraph_count_with_jumps": 2386,
+        "visible_paragraph_words_chrome": 2406,
+        "count_note": "Profile paragraphs only. Excluded linked notes, headings, peer cards, editorial label, side panel and footer.",
+        "horizontal_overflow_px": 0,
+        "broken_fragment_targets": 0,
+        "main_sitemap_occurrences": 1,
+        "news_sitemap_occurrences": 0,
+        "directory_sitemap_occurrences": 1,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission.",
+        "brave_at": "2026-12-29T15:54:29.508Z",
+        "date_modified": "2026-12-29"
+      },
+      "follow_up_check_from": "2027-01-02",
+      "follow_up": "Confirm holiday exceptions, on-site volunteer intake and calendar. January 12 check requested items, monthly sponsorship, tribute levels, links and PA60.",
+      "follow_up_sources": [
+        "https://www.afashelter.org/about-us/",
+        "https://westmorelandchamber.com/february-2024-action-for-animals/",
+        "https://afamuncie.org/about",
+        "https://www.afashelter.org/contact/",
+        "https://www.afashelter.org/donate/",
+        "https://www.afashelter.org/donate/wish-list/",
+        "https://www.afashelter.org/donate/other-ways-to-give/",
+        "https://www.afashelter.org/volunteer/",
+        "https://www.afashelter.org/events/",
+        "https://www.afashelter.org/careers/",
+        "https://www.afashelter.org/donate/angels/",
+        "https://www.afashelter.org/donate/petfoodstar/",
+        "https://www.afashelter.org/donate/memory-honor/",
+        "https://www.afashelter.org/donate/engraved-brick/",
+        "https://www.afashelter.org/intake-policy/",
+        "https://www.afashelter.org/lost-and-found/",
+        "https://www.afashelter.org/low-cost-spay-neuter/",
+        "https://www.afashelter.org/adoptable-pets/",
+        "https://www.petfinder.com/member/us/pa/latrobe/action-for-animals-inc-humane-society-pa60/",
+        "https://www.afashelter.org/adoption-procedures/",
+        "https://www.afashelter.org/adoption-fees/",
+        "https://www.google.com/maps/search/?api=1&query=Action%20For%20Animals%20Humane%20Society%20386%20State%20Route%20217%2C%20Latrobe%2C%20PA%2015650",
+        "https://business.westmorelandchamber.com/directory/Details/action-for-animals-humane-society-2587170",
+        "https://www.afashelter.org/"
+      ],
+      "related_links": [
+        "/news/action-for-animals-latrobe-adoption-fees-visit-guide",
+        "/news/westmoreland-cleanways-recycling-drop-off-fees-guide",
+        "/contact",
+        "/directory/",
+        "/directory/professional-services/",
+        "/news/",
+        "/news/business/",
+        "/news/real-estate/",
+        "/news/development/",
+        "/news/people/",
+        "/news/neighborhoods/",
+        "/directory",
+        "/best/",
+        "/neighborhoods",
+        "/weekly",
+        "/author",
+        "/about",
+        "/privacy"
+      ],
+      "source_check": {
+        "date": "2026-12-29",
+        "summary": "Matched the Latrobe address to the contact page and chamber. Distinguished supply hours, sponsorship and at-home fostering. Reviewed volunteer availability, ways to give and PA60 as the Pennsylvania adoption feed. Kept the fee and visit guide separate."
+      },
+      "original_publication_date": "2026-10-07",
+      "previous_version": "Existing directory page at this canonical URL. Kept the prior datePublished of 2026-10-07 and labeled the December 29 review.",
+      "follow_up_due_review": {
+        "performed": "2026-12-29",
+        "observation": "Matched the Latrobe address to the contact page and chamber. Distinguished supply hours, sponsorship and at-home fostering. Reviewed volunteer availability, ways to give and PA60 as the Pennsylvania adoption feed. Kept the fee and visit guide separate.",
+        "next_check": "2027-01-02"
+      },
+      "follow_up_completed_on": "2026-12-29",
+      "search_console": {
+        "status": "Awaiting direct inspection",
+        "next_check": "2027-01-02",
+        "performance_baseline": {
+          "source": "Google Search Console Web in Chrome. Exact URL confirmed for each profile.",
+          "start": "2026-11-30",
+          "end": "2026-12-27",
+          "clicks": 0,
+          "impressions": 545,
+          "ctr_percent": 0.0,
+          "average_position": 10.6,
+          "next_check": "2027-01-29"
+        }
+      }
+    },
+    {
+      "section": "directory",
+      "slug": "fnf-pizzeria-mt-lebanon",
+      "url": "https://www.thepittsburghwire.com/directory/fnf-pizzeria-mt-lebanon/",
+      "status": "updated_verified",
+      "production_commit": "7d960a93aae9755a0d1c213406c922919dbcebf8",
+      "content_review": "Replaced the prior Beverly Road telephone with the restaurant’s Pittsburgh number. Confirmed lunch, dinner, drinks, pickup, gift card restrictions and party inquiries. Recalculated the nine-person event illustration from the dinner gratuity rule.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/directory/fnf-pizzeria-mt-lebanon/",
+        "http": 200,
+        "canonical": "https://www.thepittsburghwire.com/directory/fnf-pizzeria-mt-lebanon/",
+        "canonical_match": true,
+        "eligible": true,
+        "verified_at": "2026-12-29T15:54:22.650037+00:00",
+        "words": 2528,
+        "body_sha256": "29b5b6ea519f7e6b8b8cd44c73fb47987331e099383543ab17a28536889cd482",
+        "lastmod": [
+          "2026-12-29"
+        ],
+        "directory_map": [
+          "2026-12-29"
+        ],
+        "body_match": true,
+        "visible_links": 11,
+        "archive_or_related_article_link": true,
+        "original_publication": "2026-10-13",
+        "visible_after_four_lead_paragraphs": 2357,
+        "rendered_html_paragraph_count_with_jumps": 2528,
+        "visible_paragraph_words_chrome": 2548,
+        "count_note": "Profile paragraphs only. Excluded linked notes, headings, peer cards, editorial label, side panel and footer.",
+        "horizontal_overflow_px": 0,
+        "broken_fragment_targets": 0,
+        "main_sitemap_occurrences": 1,
+        "news_sitemap_occurrences": 0,
+        "directory_sitemap_occurrences": 1,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission.",
+        "brave_at": "2026-12-29T15:54:30.977Z",
+        "date_modified": "2026-12-29"
+      },
+      "follow_up_check_from": "2026-12-31",
+      "follow_up": "Check Pittsburgh hours for New Year’s. Compare January 4 dinner prices, menu PDF, booking and pickup links. January 23 retire any expired class references in the related visit guide.",
+      "follow_up_sources": [
+        "https://www.fnfpizzeria.com/location/pittsburgh",
+        "https://lebomag.com/new-pizzeria-brings-a-taste-of-brooklyn-to-mt-lebanon/",
+        "https://mtlebanon.org/businesses/business-districts/",
+        "https://mtlebanon.org/roads-transportation/parking/",
+        "https://www.fnfpizzeria.com/contact/pittsburgh",
+        "https://order.online/store/f-f-pizzeria-beverly-rd-46821321",
+        "https://fandfpizzeria.blob.core.windows.net/fandfmenus/Food_Front_Lunch_Pittsburgh.pdf",
+        "https://www.opentable.com/r/f-and-f-pizzeria-mt-lebo-reservations-pittsburgh",
+        "https://www.opentable.com/r/f-and-f-pizzeria-mt-lebo-pittsburgh",
+        "https://fandfpizzeria.blob.core.windows.net/fandfmenus/pittsburgh/dinner-menu-2026-11-09-c234fd3285d4.pdf",
+        "https://fandfpizzeria.blob.core.windows.net/fandfmenus/pittsburgh/beverage-menu-2026-11-09-ba5b147bc757.pdf",
+        "https://www.google.com/maps/search/?api=1&query=F%26F%20Pizzeria%20Mt.%20Lebanon%20307%20Beverly%20Road%2C%20Pittsburgh%2C%20PA%2015216"
+      ],
+      "related_links": [
+        "/news/fnf-pizzeria-mt-lebanon-menu-visit-guide",
+        "/contact",
+        "/directory/",
+        "/directory/food-and-drink/",
+        "/news/",
+        "/news/business/",
+        "/news/real-estate/",
+        "/news/development/",
+        "/news/people/",
+        "/news/neighborhoods/",
+        "/directory",
+        "/best/",
+        "/neighborhoods",
+        "/weekly",
+        "/author",
+        "/about",
+        "/privacy"
+      ],
+      "source_check": {
+        "date": "2026-12-29",
+        "summary": "Replaced the prior Beverly Road telephone with the restaurant’s Pittsburgh number. Confirmed lunch, dinner, drinks, pickup, gift card restrictions and party inquiries. Recalculated the nine-person event illustration from the dinner gratuity rule."
+      },
+      "original_publication_date": "2026-10-13",
+      "previous_version": "Existing directory page at this canonical URL. Kept the prior datePublished of 2026-10-13 and labeled the December 29 review.",
+      "follow_up_due_review": {
+        "performed": "2026-12-29",
+        "observation": "Replaced the prior Beverly Road telephone with the restaurant’s Pittsburgh number. Confirmed lunch, dinner, drinks, pickup, gift card restrictions and party inquiries. Recalculated the nine-person event illustration from the dinner gratuity rule.",
+        "next_check": "2026-12-31"
+      },
+      "follow_up_completed_on": "2026-12-29",
+      "search_console": {
+        "status": "Awaiting direct inspection",
+        "next_check": "2027-01-02",
+        "performance_baseline": {
+          "source": "Google Search Console Web in Chrome. Exact URL confirmed for each profile.",
+          "start": "2026-11-30",
+          "end": "2026-12-27",
+          "clicks": 0,
+          "impressions": 67,
+          "ctr_percent": 0.0,
+          "average_position": 20.6,
+          "next_check": "2027-01-29"
+        }
+      }
+    }
+  ],
+  "search_submission_receipts": {
+    "date": "2026-12-29",
+    "indexnow": {
+      "http_status": 200,
+      "canonical_urls": [
+        "https://www.thepittsburghwire.com/directory/elia-estiatorio/",
+        "https://www.thepittsburghwire.com/directory/latin-american-cultural-center-lacc/",
+        "https://www.thepittsburghwire.com/directory/action-for-animals-humane-society/",
+        "https://www.thepittsburghwire.com/directory/fnf-pizzeria-mt-lebanon/"
+      ],
+      "receipts": [
+        {
+          "urls": [
+            "https://www.thepittsburghwire.com/directory/elia-estiatorio/",
+            "https://www.thepittsburghwire.com/directory/latin-american-cultural-center-lacc/",
+            "https://www.thepittsburghwire.com/directory/action-for-animals-humane-society/",
+            "https://www.thepittsburghwire.com/directory/fnf-pizzeria-mt-lebanon/"
+          ],
+          "submitted": "2026-12-29T15:54:24.002298+00:00",
+          "key_checked": true,
+          "http": 200,
+          "response": ""
+        }
+      ]
+    },
+    "brave": {
+      "directly_accepted_urls": [
+        "https://www.thepittsburghwire.com/directory/elia-estiatorio/",
+        "https://www.thepittsburghwire.com/directory/latin-american-cultural-center-lacc/",
+        "https://www.thepittsburghwire.com/directory/action-for-animals-humane-society/",
+        "https://www.thepittsburghwire.com/directory/fnf-pizzeria-mt-lebanon/"
+      ],
+      "confirmation": "Success. Thank you for your submission.",
+      "confirmations": [
+        {
+          "url": "https://www.thepittsburghwire.com/directory/elia-estiatorio/",
+          "confirmed_at": "2026-12-29T15:54:26.540Z",
+          "confirmation": "Success. Thank you for your submission."
+        },
+        {
+          "url": "https://www.thepittsburghwire.com/directory/latin-american-cultural-center-lacc/",
+          "confirmed_at": "2026-12-29T15:54:28.045Z",
+          "confirmation": "Success. Thank you for your submission."
+        },
+        {
+          "url": "https://www.thepittsburghwire.com/directory/action-for-animals-humane-society/",
+          "confirmed_at": "2026-12-29T15:54:29.508Z",
+          "confirmation": "Success. Thank you for your submission."
+        },
+        {
+          "url": "https://www.thepittsburghwire.com/directory/fnf-pizzeria-mt-lebanon/",
+          "confirmed_at": "2026-12-29T15:54:30.977Z",
+          "confirmation": "Success. Thank you for your submission."
+        }
+      ]
+    }
+  },
+  "direct_brave_remaining": 0,
+  "performance_windows": {
+    "method": "Google Search Console Web in Chrome, verified property, exact page filters. Empty rows excluded, never inferred as zeros. Both periods precede this release.",
+    "previous": "2026-11-02 to 2026-11-29",
+    "latest": "2026-11-30 to 2026-12-27",
+    "previous_rows": {
+      "https://www.thepittsburghwire.com/directory/elia-estiatorio/": {
+        "clicks": 10,
+        "impressions": 5487,
+        "ctr_percent": 0.2,
+        "average_position": 9.1
+      },
+      "https://www.thepittsburghwire.com/directory/action-for-animals-humane-society/": {
+        "clicks": 1,
+        "impressions": 1222,
+        "ctr_percent": 0.1,
+        "average_position": 10.0
+      },
+      "https://www.thepittsburghwire.com/directory/latin-american-cultural-center-lacc/": {
+        "clicks": 0,
+        "impressions": 155,
+        "ctr_percent": 0.0,
+        "average_position": 8.1
+      },
+      "https://www.thepittsburghwire.com/directory/fnf-pizzeria-mt-lebanon/": {
+        "clicks": 0,
+        "impressions": 76,
+        "ctr_percent": 0.0,
+        "average_position": 26.3
+      }
+    },
+    "latest_rows": {
+      "https://www.thepittsburghwire.com/directory/elia-estiatorio/": {
+        "clicks": 19,
+        "impressions": 10661,
+        "ctr_percent": 0.2,
+        "average_position": 7.8
+      },
+      "https://www.thepittsburghwire.com/directory/action-for-animals-humane-society/": {
+        "clicks": 0,
+        "impressions": 545,
+        "ctr_percent": 0.0,
+        "average_position": 10.6
+      },
+      "https://www.thepittsburghwire.com/directory/latin-american-cultural-center-lacc/": {
+        "clicks": 0,
+        "impressions": 102,
+        "ctr_percent": 0.0,
+        "average_position": 9.7
+      },
+      "https://www.thepittsburghwire.com/directory/fnf-pizzeria-mt-lebanon/": {
+        "clicks": 0,
+        "impressions": 67,
+        "ctr_percent": 0.0,
+        "average_position": 20.6
+      }
+    }
+  },
+  "preflight": {
+    "repeatable_search_benchmarks": {
+      "measurement": "Google Web in Chrome, ten linked results near Zelienople in Butler County. Baselines collected before deployment. Recheck Jan. 5 and 29.",
+      "entries": [
+        {
+          "slug": "action-for-animals-humane-society",
+          "section": "directory",
+          "canonical_url": "https://www.thepittsburghwire.com/directory/action-for-animals-humane-society/",
+          "query": "Action for Animals Humane Society Latrobe volunteering",
+          "next_check": "2027-01-05",
+          "baseline": {
+            "captured_utc": "2026-12-29T15:39:59.370Z",
+            "wire_web_result_position": null,
+            "wire_article_position": null,
+            "footer_location": "Zelienople, Pennsylvania - From your IP address",
+            "links": [
+              {
+                "text": "Volunteer at Latrobe Animal Shelter",
+                "url": "https://www.facebook.com/fb-answers/volunteer-at-latrobe-animal-shelter/",
+                "host": "www.facebook.com"
+              },
+              {
+                "text": "Volunteer with Action For Animals Inc",
+                "url": "https://www.samaritanscout.org/organizations/9adfc63d-98d7-46c3-ab4b-02c59314e5c8",
+                "host": "www.samaritanscout.org"
+              },
+              {
+                "text": "Action For Animals Humane Society",
+                "url": "https://www.facebook.com/afashelter/posts/volunteers-needed-are-you-looking-for-something-fun-to-do-while-helping-rescued/1448126250693122/",
+                "host": "www.facebook.com"
+              },
+              {
+                "text": "Action for Animals Humane Society, Latrobe",
+                "url": "https://rockinlatrobe.com/action-for-animals",
+                "host": "rockinlatrobe.com"
+              },
+              {
+                "text": "Animal volunteer opportunities in Greensburg or Latrobe?",
+                "url": "https://www.facebook.com/groups/accesswestmoreland/posts/4827402287377196/",
+                "host": "www.facebook.com"
+              },
+              {
+                "text": "Action For Animals Humane Society",
+                "url": "https://www.adoptapet.com/shelter/75802-action-for-animals-humane-society-latrobe-pennsylvania",
+                "host": "www.adoptapet.com"
+              },
+              {
+                "text": "We are looking for a compassionate, organized, and ...",
+                "url": "https://www.instagram.com/p/DfsK-0lAp_x/",
+                "host": "www.instagram.com"
+              },
+              {
+                "text": "February 2024- Action for Animals Humane Society",
+                "url": "https://westmorelandchamber.com/february-2024-action-for-animals/",
+                "host": "westmorelandchamber.com"
+              },
+              {
+                "text": "ACTION FOR ANIMALS HUMANE SOCIETY",
+                "url": "https://m.yelp.com/biz/action-for-animals-humane-society-latrobe",
+                "host": "m.yelp.com"
+              },
+              {
+                "text": "Animal Shelter Jobs, Employment in Latrobe, PA",
+                "url": "https://www.indeed.com/q-animal-shelter-l-latrobe,-pa-jobs.html",
+                "host": "www.indeed.com"
+              }
+            ]
+          }
+        },
+        {
+          "slug": "fnf-pizzeria-mt-lebanon",
+          "section": "directory",
+          "canonical_url": "https://www.thepittsburghwire.com/directory/fnf-pizzeria-mt-lebanon/",
+          "query": "F and F Pizzeria Mt Lebanon menu",
+          "next_check": "2027-01-05",
+          "baseline": {
+            "captured_utc": "2026-12-29T15:40:05.586Z",
+            "wire_web_result_position": null,
+            "wire_article_position": null,
+            "footer_location": "Zelienople, Pennsylvania - From your IP address",
+            "links": [
+              {
+                "text": "F&F Pizzeria - Mt. Lebanon, Pittsburgh",
+                "url": "https://www.fnfpizzeria.com/location/pittsburgh",
+                "host": "www.fnfpizzeria.com"
+              },
+              {
+                "text": "F&F Pizzeria - Mt. Lebo Restaurant - Pittsburgh, PA",
+                "url": "https://www.opentable.com/r/f-and-f-pizzeria-mt-lebo-pittsburgh",
+                "host": "www.opentable.com"
+              },
+              {
+                "text": "F&F Pizzeria",
+                "url": "https://www.fnfpizzeria.com/",
+                "host": "www.fnfpizzeria.com"
+              },
+              {
+                "text": "F&F PIZZERIA - Updated December 2026 - 103 Reviews",
+                "url": "https://www.yelp.com/biz/f-and-f-pizzeria-pittsburgh",
+                "host": "www.yelp.com"
+              },
+              {
+                "text": "F&F Pizzeria (@fandfpgh) · Pittsburgh, PA",
+                "url": "https://www.instagram.com/fandfpgh/?hl=en",
+                "host": "www.instagram.com"
+              },
+              {
+                "text": "F&F Pizza Pittsburgh Menu",
+                "url": "https://www.facebook.com/fb-answers/f-and-f-pizza-pittsburgh-menu/",
+                "host": "www.facebook.com"
+              },
+              {
+                "text": "Order F&F Pizzeria - Pittsburgh, PA Menu Delivery ...",
+                "url": "https://www.doordash.com/store/f&f-pizzeria-pittsburgh-46821321/?srsltid=AY6E9606GpTwQJPl7Lpr44wVUZ6DBSZQQbpsMbeYaZDgiMNWj98IhrN1",
+                "host": "www.doordash.com"
+              },
+              {
+                "text": "Welcome to F&F Pizzeria - Mt. Lebanon",
+                "url": "https://fandfpizzeria.blob.core.windows.net/fandfmenus/Food_Front_Lunch_Pittsburgh.pdf",
+                "host": "fandfpizzeria.blob.core.windows.net"
+              },
+              {
+                "text": "Order F&F Pizzeria - Pittsburgh, PA Menu Delivery ...",
+                "url": "https://www.trycaviar.com/store/f&f-pizzeria-pittsburgh-46821321/",
+                "host": "www.trycaviar.com"
+              },
+              {
+                "text": "F&F Pizzeria 307 Beverly Rd – Order pickup and delivery",
+                "url": "https://order.online/store/f-f-pizzeria-beverly-rd-46821321",
+                "host": "order.online"
+              }
+            ]
+          }
+        },
+        {
+          "slug": "elia-estiatorio",
+          "section": "directory",
+          "canonical_url": "https://www.thepittsburghwire.com/directory/elia-estiatorio/",
+          "query": "Elia Estiatorio Pittsburgh menu",
+          "next_check": "2027-01-05",
+          "baseline": {
+            "captured_utc": "2026-12-29T15:40:11.838Z",
+            "wire_web_result_position": 8,
+            "wire_article_position": 8,
+            "footer_location": "Zelienople, Pennsylvania - From your IP address",
+            "links": [
+              {
+                "text": "Food Menu - Elia Estiatorio",
+                "url": "https://eliaestiatoriopgh.com/food-menu",
+                "host": "eliaestiatoriopgh.com"
+              },
+              {
+                "text": "Elia Estiatorio - Pittsburgh, PA",
+                "url": "https://eliaestiatoriopgh.com/",
+                "host": "eliaestiatoriopgh.com"
+              },
+              {
+                "text": "Order Online | ELIA Estiatorio - 120 Fifth Avenue",
+                "url": "https://order.toasttab.com/online/elia-estiatorio-120-fifth-avenue",
+                "host": "order.toasttab.com"
+              },
+              {
+                "text": "Food Menu - Elia Mediterranean Grille",
+                "url": "https://eliamediterraneangrille.com/warrendale-elia-mediterranean-grille-food-menu",
+                "host": "eliamediterraneangrille.com"
+              },
+              {
+                "text": "Elia Estiatorio - Restaurant Reviews",
+                "url": "https://www.yelp.com/biz/elia-estiatorio-pittsburgh",
+                "host": "www.yelp.com"
+              },
+              {
+                "text": "ELIA estiatorio",
+                "url": "https://www.visitpittsburgh.com/directory/elia-estiatorio/",
+                "host": "www.visitpittsburgh.com"
+              },
+              {
+                "text": "Elia Restaurant Pittsburgh PA Menu and Reviews",
+                "url": "https://www.facebook.com/fb-answers/elia-restaurant-pittsburgh-pa-menu-and-reviews/",
+                "host": "www.facebook.com"
+              },
+              {
+                "text": "Elia Estiatorio Downtown Pittsburgh Menu, Hours and ...",
+                "url": "https://www.thepittsburghwire.com/directory/elia-estiatorio/",
+                "host": "www.thepittsburghwire.com"
+              },
+              {
+                "text": "Order Online | ELIA Estiatorio - 120 Fifth Avenue",
+                "url": "https://order.toasttab.com/online/elia-estiatorio-120-fifth-avenue/item-greek-milk-pie_15cb1d22-9f30-4950-a507-eae31aef1f4d",
+                "host": "order.toasttab.com"
+              },
+              {
+                "text": "Elia Estiatorio Opens in Downtown Pittsburgh",
+                "url": "https://www.facebook.com/TiffBurghEats/videos/new-restaurant-elia-estiatorio-elia-downtown-is-open-in-downtown-pittsburgh-as-t/4678720029040748/",
+                "host": "www.facebook.com"
+              }
+            ]
+          }
+        },
+        {
+          "slug": "latin-american-cultural-center-lacc",
+          "section": "directory",
+          "canonical_url": "https://www.thepittsburghwire.com/directory/latin-american-cultural-center-lacc/",
+          "query": "Latin American Cultural Center Pittsburgh hours",
+          "next_check": "2027-01-05",
+          "baseline": {
+            "captured_utc": "2026-12-29T15:40:18.051Z",
+            "wire_web_result_position": null,
+            "wire_article_position": null,
+            "footer_location": "Zelienople, Pennsylvania - From your IP address",
+            "links": [
+              {
+                "text": "Home - Latin American Cultural Center (LACC)",
+                "url": "https://lacc.lasaweb.org/",
+                "host": "lacc.lasaweb.org"
+              },
+              {
+                "text": "Plan Your Visit - Latin American Cultural Center (LACC)",
+                "url": "https://lacc.lasaweb.org/visit/",
+                "host": "lacc.lasaweb.org"
+              },
+              {
+                "text": "Latin American Cultural Center (LACC) Pittsburgh",
+                "url": "https://artfluence.app/en/pittsburgh/museums/latin-american-cultural-center",
+                "host": "artfluence.app"
+              },
+              {
+                "text": "Latin American Cultural Center (Pittsburgh, PA)",
+                "url": "https://www.tripadvisor.com/Attraction_Review-g53449-d25301115-Reviews-Latin_American_Cultural_Center-Pittsburgh_Pennsylvania.html",
+                "host": "www.tripadvisor.com"
+              },
+              {
+                "text": "Latin American Cultural Center -LACC | Pittsburgh PA",
+                "url": "https://www.facebook.com/LACCLASA/",
+                "host": "www.facebook.com"
+              },
+              {
+                "text": "Latin American Cultural Center in Pittsburgh, United States",
+                "url": "https://wanderboat.ai/attractions/united-states/pittsburgh/latin-american-cultural-center/MaAmuwCqQMGzzwWC0EYmzQ",
+                "host": "wanderboat.ai"
+              },
+              {
+                "text": "PittMER Event - Latin American Cultural Center (LACC)",
+                "url": "https://lacc.lasaweb.org/visit/pittmer-event/",
+                "host": "lacc.lasaweb.org"
+              },
+              {
+                "text": "Latin American Cultural Center (LACC)",
+                "url": "https://www.visitpittsburgh.com/directory/latin-american-cultural-center-lacc/",
+                "host": "www.visitpittsburgh.com"
+              },
+              {
+                "text": "LACCLASA (@LACCATLASA) / X",
+                "url": "https://x.com/LACCATLASA",
+                "host": "x.com"
+              },
+              {
+                "text": "About LACC - Latin American Cultural Center",
+                "url": "https://lacc.lasaweb.org/about/",
+                "host": "lacc.lasaweb.org"
+              }
+            ]
+          }
+        }
+      ]
+    }
+  },
+  "rank_sampling_limits": "One regional desktop search per question. The first ten organic links can differ by time and location. Separate brand matches from citywide publisher coverage."
+}
