@@ -1,0 +1,579 @@
+{
+  "date": "2026-12-28",
+  "status": "published_verified",
+  "production_commit": "f4a76b6584be6e31a13c65b9bb5a5e015af7c2ce",
+  "quality_check": "Production body, sitemap, canonical and mobile Chrome paragraph checks. Each article exceeded 2000 words after excluding the first three paragraphs.",
+  "entries": [
+    {
+      "section": "news",
+      "slug": "pittsburgh-school-break-january-18-20-camps-frick-scholarship-2027",
+      "url": "https://www.thepittsburghwire.com/news/pittsburgh-school-break-january-18-20-camps-frick-scholarship-2027",
+      "status": "published_verified",
+      "production_commit": "f4a76b6584be6e31a13c65b9bb5a5e015af7c2ce",
+      "content_review": "Matched PPS student days off to four different providers by age, dates, pickup window, tuition and enrollment. Calculated Dec 30 from the Frick’s three-week rule. Confirmed paid and free alternatives, two-child totals, adult-attended MLK program and links to scholarship materials.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/pittsburgh-school-break-january-18-20-camps-frick-scholarship-2027",
+        "verified_at": "2026-12-29T00:42:49.952836+00:00",
+        "http": 200,
+        "words": 3349,
+        "body_sha256": "3f4d1dbcf03ab10e4e3c4b54652d59bcbb1000d25805c5a7bbb86c650c21c676",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-28"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_after_three_lead_paragraphs": 3166,
+        "rendered_html_paragraph_count_with_jumps": 3382,
+        "visible_paragraph_words_chrome": 3349,
+        "count_note": "Counted visible main paragraphs. Excluded headings, related links and surrounding layout.",
+        "horizontal_overflow_px": 0,
+        "broken_fragment_targets": 0,
+        "main_sitemap_occurrences": 1,
+        "news_sitemap_occurrences": 1,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission.",
+        "brave_at": "2026-12-29T00:42:59.573Z",
+        "date_modified": "2026-12-28"
+      },
+      "follow_up_check_from": "2026-12-29",
+      "follow_up": "Check Frick forms Dec 29 and 30. Remove active aid deadline and change headline Dec 31. Verify Jan 4 return, Jan 8, Jan 15 then Jan 18–21 daily. Replace elapsed camps and confirmation links. Retain March dates only if verified.",
+      "follow_up_sources": [
+        "https://www.thefrickpittsburgh.org/Event-In-Service-Day-Youth-Art-Workshop-Jan-20",
+        "https://mycart.thefrickpittsburgh.org/program-2027/yaw-in-service-jan-20",
+        "https://resources.finalsite.net/images/v1784221690/pghschoolsorg/rgkcjoroklzdfk98ojeq/PPS-2026-27-Calendar-11x17.pdf",
+        "https://content.govdelivery.com/bulletins/gd/PAPITT-42a89c5",
+        "https://www.pghschools.org/calendar",
+        "https://assemblepgh.jumbula.com/2027IHSpring/YOUtopia",
+        "https://assemblepgh.jumbula.com/day-camps",
+        "https://assemblepgh.org/program-type/day-camps/",
+        "https://www.pittsburghpa.gov/News-articles/Homepage/Mayor-Corey-O%E2%80%99Connor-Announces-CitiParks-Winter-Camps-to-Support-Pittsburgh-Families-During-Holiday-Break",
+        "https://www.pittsburghpa.gov/Recreation-Events/Park-Facilities/Recreation-Centers",
+        "https://www.pittsburghpa.gov/Recreation-Events/CitiParks/Recreation-Centers/Ammon-Recreation-Center",
+        "https://www.pittsburghpa.gov/Recreation-Events/CitiParks/Recreation-Centers/Jefferson-Recreation-Center",
+        "https://www.pittsburghpa.gov/Recreation-Events/CitiParks/Recreation-Centers/Magee-Recreation-Center",
+        "https://www.pittsburghpa.gov/Recreation-Events/CitiParks/Recreation-Centers/West-Penn-Recreation-Center",
+        "https://carnegieart.org/event/day-off-at-the-museum-2/",
+        "https://my.carnegiemuseums.org/177985/178055?site=CMA",
+        "https://carnegieart.org/registration-forms/day-off-at-the-museum-scholarship/",
+        "https://cmoa.wufoo.com/forms/q1bux7r60hs90pn",
+        "https://www.thefrickpittsburgh.org/plan-your-visit",
+        "https://kelly-strayhorn.org/events/toward-the-mountaintop-mlk/"
+      ],
+      "related_links": [
+        "/news/pittsburgh-public-schools-winter-break-2026-2027",
+        "/news/assemble-six-inch-art-show-garfield-pittsburgh-2027",
+        "/news/let-freedom-sing-pittsburgh-mlk-day-kelly-strayhorn-january-2027",
+        "/news/pittsburgh-public-schools-magnet-lottery-january-8-2027"
+      ],
+      "source_check": {
+        "date": "2026-12-28",
+        "summary": "Matched PPS student days off to four different providers by age, dates, pickup window, tuition and enrollment. Calculated Dec 30 from the Frick’s three-week rule. Confirmed paid and free alternatives, two-child totals, adult-attended MLK program and links to scholarship materials."
+      },
+      "original_publication_date": "2026-12-28",
+      "search_console": {
+        "status": "Pending direct inspection",
+        "next_check": "2026-12-31"
+      }
+    },
+    {
+      "section": "news",
+      "slug": "pittsburgh-inclines-guide-monongahela-duquesne",
+      "url": "https://www.thepittsburghwire.com/news/pittsburgh-inclines-guide-monongahela-duquesne",
+      "status": "updated_verified",
+      "production_commit": "f4a76b6584be6e31a13c65b9bb5a5e015af7c2ce",
+      "content_review": "Matched holiday Red Line connections to official PRT times, separated the two incline operators’ fares, cash and transfers. Verified return trips, step-free routing and holiday contingencies. Service and ReadyFare cautions remain visible.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/pittsburgh-inclines-guide-monongahela-duquesne",
+        "verified_at": "2026-12-29T00:42:49.960469+00:00",
+        "http": 200,
+        "words": 2818,
+        "body_sha256": "9267c9652bfa370b499c3e3146793ed4896d9b2c2139716d8eaea35940a62cbc",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-28"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_after_three_lead_paragraphs": 2635,
+        "rendered_html_paragraph_count_with_jumps": 2849,
+        "visible_paragraph_words_chrome": 2818,
+        "count_note": "Counted visible main paragraphs. Excluded headings, related links and surrounding layout.",
+        "horizontal_overflow_px": 0,
+        "broken_fragment_targets": 0,
+        "main_sitemap_occurrences": 1,
+        "news_sitemap_occurrences": 0,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission.",
+        "brave_at": "2026-12-29T00:43:01.091Z",
+        "date_modified": "2026-12-28"
+      },
+      "follow_up_check_from": "2026-12-29",
+      "follow_up": "Check both operators and PRT notices daily through Jan 2. Verify holiday train service and payment before Jan 1. Retire holiday schedule Jan 2. Recheck fare changes and wheelchair access.",
+      "follow_up_sources": [
+        "https://duquesneincline.org/indexe6b4.html?page=hoursandfares",
+        "https://rideprt.org/Services/Riding-the-Inclines/",
+        "https://rideprt.org/newsroom/news-releases/holiday-service-information--pittsburgh-regional-transit/",
+        "https://rideprt.org/globalassets/active-schedules/rail/2026-holiday-schedule/red_silver-holiday-eff-10.18.26-thxxmasnyd.pdf",
+        "https://www.rideprt.org/fares-and-payment/ready2ride/",
+        "https://www.rideprt.org/fares-and-payment/readyfare-card/",
+        "https://www.rideprt.org/fares-and-payment/readyfare-card/readyfare-faqs/",
+        "https://www.duquesneincline.org/index.html",
+        "https://www.rideprt.org/fares-and-payment/reduced-fare-programs/children/",
+        "https://www.rideprt.org/fares-and-payment/reduced-fare-programs/seniors/",
+        "https://www.rideprt.org/fares-and-payment/",
+        "https://mwcdc.org/points-of-interest/parks/suggested-hikes/",
+        "https://mwcdc.org/points-of-interest/amazing-panoramic-views/east-grandview-overlooks/",
+        "https://www.duquesneincline.org/index8656.html?page=about-the-incline",
+        "https://www.rideprt.org/detours/"
+      ],
+      "related_links": [
+        "/news/highmark-first-night-pittsburgh-new-years-eve-2027",
+        "/news/prt-readyfare-connectcard-pittsburgh-december-31-switch-2026",
+        "/news/best-things-to-do-mount-washington-pittsburgh/",
+        "/news/best-pittsburgh-overlooks-scenic-views"
+      ],
+      "source_check": {
+        "date": "2026-12-28",
+        "summary": "Matched holiday Red Line connections to official PRT times, separated the two incline operators’ fares, cash and transfers. Verified return trips, step-free routing and holiday contingencies. Service and ReadyFare cautions remain visible."
+      },
+      "original_publication_date": "2026-09-24",
+      "follow_up_completed_on": "2026-12-28",
+      "previous_version": "Existing editorial page. Persistent URL and actual reporting update date.",
+      "search_console": {
+        "status": "Pending direct inspection",
+        "next_check": "2026-12-31"
+      }
+    },
+    {
+      "section": "news",
+      "slug": "pittsburgh-astronomy-planetarium-observatories-three-places",
+      "url": "https://www.thepittsburghwire.com/news/pittsburgh-astronomy-planetarium-observatories-three-places",
+      "status": "updated_verified",
+      "production_commit": "f4a76b6584be6e31a13c65b9bb5a5e015af7c2ce",
+      "content_review": "Checked Quadrantid local peak against the meteor calendar and lunar rise and transit against USNO. Verified dated Buhl shows and local astronomy club virtual event. Addressed winter access to both observatories, likely conditions and alternatives for cloudy skies.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/pittsburgh-astronomy-planetarium-observatories-three-places",
+        "verified_at": "2026-12-29T00:42:49.966767+00:00",
+        "http": 200,
+        "words": 2815,
+        "body_sha256": "bb0b382ede2bdca0ccf39edf3992f340b433bb9ae8b6a4461d97faee4e604e40",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-28"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_after_three_lead_paragraphs": 2650,
+        "rendered_html_paragraph_count_with_jumps": 2842,
+        "visible_paragraph_words_chrome": 2815,
+        "count_note": "Counted visible main paragraphs. Excluded headings, related links and surrounding layout.",
+        "horizontal_overflow_px": 0,
+        "broken_fragment_targets": 0,
+        "main_sitemap_occurrences": 1,
+        "news_sitemap_occurrences": 0,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission.",
+        "brave_at": "2026-12-29T00:43:02.048Z",
+        "date_modified": "2026-12-28"
+      },
+      "follow_up_check_from": "2026-12-29",
+      "follow_up": "Confirm showtimes Dec 30 and 31 and Jan 1–3, retire dated forecasts Jan 4. Refresh Jan 9, 12–16, 19–23 and 29–30. Retire Jan 20 lesson and check observatory schedules weekly.",
+      "follow_up_sources": [
+        "https://static.amsmeteors.org/calendar/",
+        "https://aa.usno.navy.mil/api/rstt/oneday?date=2027-01-03&coords=40.445,-80.018&tz=-5",
+        "https://aa.usno.navy.mil/api/rstt/oneday?date=2027-01-04&coords=40.445,-80.018&tz=-5",
+        "https://kaminsciencecenter.org/calendar/2027-01-01/",
+        "https://kaminsciencecenter.org/calendar/2027-01-02/",
+        "https://kaminsciencecenter.org/calendar/2027-01-03/",
+        "https://kaminsciencecenter.org/exhibits/planetarium/shows/",
+        "https://science.nasa.gov/solar-system/meteors-meteorites/quadrantids/",
+        "https://aa.usno.navy.mil/calculated/moon/phases?date=2027-01-01&format=p&nump=12",
+        "https://aa.usno.navy.mil/api/rstt/oneday?date=2027-01-15&coords=40.445,-80.018&tz=-5",
+        "https://science.nasa.gov/moon/observe-the-moon-night/observe-at-home/",
+        "https://aa.usno.navy.mil/api/rstt/oneday?date=2027-01-22&coords=40.445,-80.018&tz=-5",
+        "https://aa.usno.navy.mil/api/rstt/oneday?date=2027-01-09&coords=40.445,-80.018&tz=-5",
+        "https://aa.usno.navy.mil/api/rstt/oneday?date=2027-01-29&coords=40.445,-80.018&tz=-5",
+        "https://science.nasa.gov/moon/moon-phases/",
+        "https://3ap.org/about/",
+        "https://3ap.org/calendar-of-events/",
+        "https://3ap.org/",
+        "https://3ap.org/about/wagman-observatory-2/",
+        "https://3ap.org/resources/star-parties/",
+        "https://3ap.org/about/mingo-observatory/",
+        "https://kaminsciencecenter.org/visit/pricing-and-tickets/",
+        "https://kaminsciencecenter.org/holiday/",
+        "https://kaminsciencecenter.org/visit/hours-and-closures/",
+        "https://kaminsciencecenter.org/visit/parking/",
+        "https://kaminsciencecenter.org/visit/accessibility/"
+      ],
+      "related_links": [
+        "/news/kamin-science-center-half-price-holiday-admission-pittsburgh-2026",
+        "/news/pittsburgh-free-winter-bird-walks-january-2027"
+      ],
+      "source_check": {
+        "date": "2026-12-28",
+        "summary": "Checked Quadrantid local peak against the meteor calendar and lunar rise and transit against USNO. Verified dated Buhl shows and local astronomy club virtual event. Addressed winter access to both observatories, likely conditions and alternatives for cloudy skies."
+      },
+      "original_publication_date": "2026-10-10",
+      "follow_up_completed_on": "2026-12-28",
+      "previous_version": "Existing editorial page. Persistent URL and actual reporting update date.",
+      "search_console": {
+        "status": "Pending direct inspection",
+        "next_check": "2026-12-31"
+      }
+    },
+    {
+      "section": "news",
+      "slug": "pittsburgh-walking-tours-guided-food-self-guided",
+      "url": "https://www.thepittsburghwire.com/news/pittsburgh-walking-tours-guided-food-self-guided",
+      "status": "updated_verified",
+      "production_commit": "f4a76b6584be6e31a13c65b9bb5a5e015af7c2ce",
+      "content_review": "Checked operator bookings and prices for January guided walks, independent Fourth Avenue route, documented landmarks and free Jan 4 jail visit. Compared departure times, accessibility, advance deadlines and weather policies.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/pittsburgh-walking-tours-guided-food-self-guided",
+        "verified_at": "2026-12-29T00:42:49.972409+00:00",
+        "http": 200,
+        "words": 2972,
+        "body_sha256": "fffedea9d320c579dd09be9ea88b3f05fd3895c5f135006394d8e1274a99bc70",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-28"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_after_three_lead_paragraphs": 2797,
+        "rendered_html_paragraph_count_with_jumps": 2999,
+        "visible_paragraph_words_chrome": 2972,
+        "count_note": "Counted visible main paragraphs. Excluded headings, related links and surrounding layout.",
+        "horizontal_overflow_px": 0,
+        "broken_fragment_targets": 0,
+        "main_sitemap_occurrences": 1,
+        "news_sitemap_occurrences": 0,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission.",
+        "brave_at": "2026-12-29T00:43:03.657Z",
+        "date_modified": "2026-12-28"
+      },
+      "follow_up_check_from": "2026-12-29",
+      "follow_up": "Check operator times Dec 30–Jan 1. Retire Jan 1–2 departures and deadlines as dates pass. Refresh Jan 4–5 museum access and Jan 7–8, 10–12, 15, 18, 22, 25 and 29–30 departure listings.",
+      "follow_up_sources": [
+        "https://www.walktheburgh.com/",
+        "https://www.burghfoodtour.com/strip-district",
+        "https://fareharbor.com/embeds/book/burghfoodtour/items/282231/?full-items=yes&flow=511974",
+        "https://www.walktheburgh.com/faqs.html",
+        "https://www.walktheburgh.com/contact.html",
+        "https://www.burghfoodtour.com/faq",
+        "https://phlf.org/wp-content/uploads/2018/02/FourthAvenueWalkingTour-2018.pdf",
+        "https://phlf.org/events/",
+        "https://apps.alleghenycourts.us/general-information/CourtHolidayCalendar.aspx",
+        "https://rideprt.org/newsroom/news-releases/holiday-service-information--pittsburgh-regional-transit/"
+      ],
+      "related_links": [
+        "/news/highmark-first-night-pittsburgh-new-years-eve-2027",
+        "/news/strip-district-food-guide-pittsburgh",
+        "/news/old-allegheny-county-jail-museum-pittsburgh-visits-january-2027",
+        "/news/pittsburgh-christmas-new-years-holiday-services-2026-2027"
+      ],
+      "source_check": {
+        "date": "2026-12-28",
+        "summary": "Checked operator bookings and prices for January guided walks, independent Fourth Avenue route, documented landmarks and free Jan 4 jail visit. Compared departure times, accessibility, advance deadlines and weather policies."
+      },
+      "original_publication_date": "2026-10-10",
+      "follow_up_completed_on": "2026-12-28",
+      "previous_version": "Existing editorial page. Persistent URL and actual reporting update date.",
+      "search_console": {
+        "status": "Pending direct inspection",
+        "next_check": "2026-12-31"
+      }
+    }
+  ],
+  "search_submission_receipts": {
+    "date": "2026-12-28",
+    "indexnow": {
+      "http_status": 200,
+      "canonical_urls": [
+        "https://www.thepittsburghwire.com/news/pittsburgh-school-break-january-18-20-camps-frick-scholarship-2027",
+        "https://www.thepittsburghwire.com/news/pittsburgh-inclines-guide-monongahela-duquesne",
+        "https://www.thepittsburghwire.com/news/pittsburgh-astronomy-planetarium-observatories-three-places",
+        "https://www.thepittsburghwire.com/news/pittsburgh-walking-tours-guided-food-self-guided"
+      ],
+      "receipts": [
+        {
+          "urls": [
+            "https://www.thepittsburghwire.com/news/pittsburgh-school-break-january-18-20-camps-frick-scholarship-2027",
+            "https://www.thepittsburghwire.com/news/pittsburgh-inclines-guide-monongahela-duquesne",
+            "https://www.thepittsburghwire.com/news/pittsburgh-astronomy-planetarium-observatories-three-places",
+            "https://www.thepittsburghwire.com/news/pittsburgh-walking-tours-guided-food-self-guided"
+          ],
+          "submitted": "2026-12-29T00:42:50.646479+00:00",
+          "key_checked": true,
+          "http": 200,
+          "response": ""
+        }
+      ]
+    },
+    "brave": {
+      "directly_accepted_urls": [
+        "https://www.thepittsburghwire.com/news/pittsburgh-school-break-january-18-20-camps-frick-scholarship-2027",
+        "https://www.thepittsburghwire.com/news/pittsburgh-inclines-guide-monongahela-duquesne",
+        "https://www.thepittsburghwire.com/news/pittsburgh-astronomy-planetarium-observatories-three-places",
+        "https://www.thepittsburghwire.com/news/pittsburgh-walking-tours-guided-food-self-guided"
+      ],
+      "confirmation": "Success. Thank you for your submission.",
+      "confirmations": [
+        {
+          "url": "https://www.thepittsburghwire.com/news/pittsburgh-school-break-january-18-20-camps-frick-scholarship-2027",
+          "confirmed_at": "2026-12-29T00:42:59.573Z",
+          "confirmation": "Success. Thank you for your submission."
+        },
+        {
+          "url": "https://www.thepittsburghwire.com/news/pittsburgh-inclines-guide-monongahela-duquesne",
+          "confirmed_at": "2026-12-29T00:43:01.091Z",
+          "confirmation": "Success. Thank you for your submission."
+        },
+        {
+          "url": "https://www.thepittsburghwire.com/news/pittsburgh-astronomy-planetarium-observatories-three-places",
+          "confirmed_at": "2026-12-29T00:43:02.048Z",
+          "confirmation": "Success. Thank you for your submission."
+        },
+        {
+          "url": "https://www.thepittsburghwire.com/news/pittsburgh-walking-tours-guided-food-self-guided",
+          "confirmed_at": "2026-12-29T00:43:03.657Z",
+          "confirmation": "Success. Thank you for your submission."
+        }
+      ]
+    },
+    "follow_up_batches": [
+      {
+        "date": "2026-12-28",
+        "urls": [
+          "https://www.thepittsburghwire.com/",
+          "https://www.thepittsburghwire.com/news/",
+          "https://www.thepittsburghwire.com/news/arts-culture/",
+          "https://www.thepittsburghwire.com/news/neighborhoods/",
+          "https://www.thepittsburghwire.com/news/business/",
+          "https://www.thepittsburghwire.com/news/people/"
+        ],
+        "indexnow_http_status": 200,
+        "brave_direct_confirmed": true,
+        "receipts": [
+          {
+            "url": "https://www.thepittsburghwire.com/",
+            "confirmed_at": "2026-12-29T00:43:05.140Z",
+            "confirmation": "Success. Thank you for your submission."
+          },
+          {
+            "url": "https://www.thepittsburghwire.com/news/",
+            "confirmed_at": "2026-12-29T00:43:06.621Z",
+            "confirmation": "Success. Thank you for your submission."
+          },
+          {
+            "url": "https://www.thepittsburghwire.com/news/arts-culture/",
+            "confirmed_at": "2026-12-29T00:43:08.106Z",
+            "confirmation": "Success. Thank you for your submission."
+          },
+          {
+            "url": "https://www.thepittsburghwire.com/news/neighborhoods/",
+            "confirmed_at": "2026-12-29T00:43:10.057Z",
+            "confirmation": "Success. Thank you for your submission."
+          },
+          {
+            "url": "https://www.thepittsburghwire.com/news/business/",
+            "confirmed_at": "2026-12-29T00:43:11.559Z",
+            "confirmation": "Success. Thank you for your submission."
+          },
+          {
+            "url": "https://www.thepittsburghwire.com/news/people/",
+            "confirmed_at": "2026-12-29T00:43:13.508Z",
+            "confirmation": "Success. Thank you for your submission."
+          }
+        ]
+      }
+    ]
+  },
+  "direct_brave_remaining": 0,
+  "updated_navigation": {
+    "verification": [
+      {
+        "url": "https://www.thepittsburghwire.com/",
+        "status": 200,
+        "canonical": "https://www.thepittsburghwire.com/",
+        "verified": "2026-12-29T00:42:49.711243+00:00",
+        "linked": [
+          "https://www.thepittsburghwire.com/news/business/",
+          "https://www.thepittsburghwire.com/news/real-estate/",
+          "https://www.thepittsburghwire.com/news/development/",
+          "https://www.thepittsburghwire.com/news/people/",
+          "https://www.thepittsburghwire.com/news/union-project-pittsburgh-pottery-sale-application-january-2027",
+          "https://www.thepittsburghwire.com/news/rivers-of-steel-museum-archives-fellowship-pittsburgh-december-2026",
+          "https://www.thepittsburghwire.com/news/prt-readyfare-connectcard-pittsburgh-december-31-switch-2026",
+          "https://www.thepittsburghwire.com/news/pittsburgh-zoo-teen-docent-volunteer-application-january-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-zoo-kamin-gift-orangutans-2026",
+          "https://www.thepittsburghwire.com/news/pittsburgh-school-break-january-18-20-camps-frick-scholarship-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-first-time-homebuyer-down-payment-assistance",
+          "https://www.thepittsburghwire.com/news/station-square-pittsburgh-redevelopment-tif-plan-december-2026",
+          "https://www.thepittsburghwire.com/news/mellon-square-smithfield-street-restaurant-grant-pittsburgh",
+          "https://www.thepittsburghwire.com/news/westmoreland-museum-mlk-day-open-house-january-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-opera-partenope-capa-tickets-january-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-home-child-care-course-trying-together-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-governors-school-sciences-carnegie-mellon-january-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-glass-center-scholarships-january-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-foundation-trade-school-scholarship-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-foundation-fall-grants-food-access-arts-december-2026",
+          "https://www.thepittsburghwire.com/news/pittsburgh-ellies-pet-pantry-stuff-a-doghouse-january-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-csa-pickup-days-who-cooks-for-you-farm-january-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-clo-academy-summer-camps-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-chess-club-january-open-house-beginner-classes-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-center-for-creative-reuse-january-donations-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-botanic-garden-january-family-programs-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-allegheny-county-dog-license-2027-prices-renewal-january",
+          "https://www.thepittsburghwire.com/news/phipps-winter-lights-orchids-pittsburgh-january-2027",
+          "https://www.thepittsburghwire.com/news/phipps-native-plant-conference-pittsburgh-2027",
+          "https://www.thepittsburghwire.com/news/old-allegheny-county-jail-museum-pittsburgh-visits-january-2027",
+          "https://www.thepittsburghwire.com/news/north-park-south-park-ice-skating-holiday-hours-prices-2026-2027",
+          "https://www.thepittsburghwire.com/news/north-hills-community-outreach-pantry-dates-allison-park-millvale-january-2027",
+          "https://www.thepittsburghwire.com/news/noon-years-eve-pittsburgh-kids-free-parties-december-31-2026",
+          "https://www.thepittsburghwire.com/news/national-aviary-internship-open-house-pittsburgh-january-2027",
+          "https://www.thepittsburghwire.com/news/millvale-free-guitar-classes-etna-ukulele-january-2027",
+          "https://www.thepittsburghwire.com/news/literacy-pittsburgh-tutor-training-beechview-shaler-oakland-2027",
+          "https://www.thepittsburghwire.com/news/let-freedom-sing-pittsburgh-mlk-day-kelly-strayhorn-january-2027",
+          "https://www.thepittsburghwire.com/news/grow-pittsburgh-garden-primer-phipps-homegrown-winter-2027",
+          "https://www.thepittsburghwire.com/news/community-kitchen-pittsburgh-hazelwood-cooking-essentials-winter-2027",
+          "https://www.thepittsburghwire.com/news/carnegie-museum-free-science-seminars-pittsburgh-2027",
+          "https://www.thepittsburghwire.com/news/assemble-six-inch-art-show-garfield-pittsburgh-2027",
+          "https://www.thepittsburghwire.com/news/andy-warhol-museum-teen-dj-academy-pittsburgh-2027",
+          "https://www.thepittsburghwire.com/news/three-rivers-arts-festival-juried-visual-art-exhibition-2027",
+          "https://www.thepittsburghwire.com/news/story-club-pittsburgh-free-story-slam-city-of-asylum-january-2027",
+          "https://www.thepittsburghwire.com/news/silver-eye-sistermoon-siri-kaur-pittsburgh-january-2027",
+          "https://www.thepittsburghwire.com/news/transit/",
+          "https://www.thepittsburghwire.com/news/neighborhoods/",
+          "https://www.thepittsburghwire.com/news/arts-culture/",
+          "https://www.thepittsburghwire.com/news/parks/",
+          "https://www.thepittsburghwire.com/news/resident-resources/"
+        ],
+        "links_match": true
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/news/",
+        "status": 200,
+        "canonical": "https://www.thepittsburghwire.com/news/",
+        "verified": "2026-12-29T00:42:49.764135+00:00",
+        "linked": [
+          "https://www.thepittsburghwire.com/news/pittsburgh-school-break-january-18-20-camps-frick-scholarship-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-inclines-guide-monongahela-duquesne",
+          "https://www.thepittsburghwire.com/news/pittsburgh-astronomy-planetarium-observatories-three-places",
+          "https://www.thepittsburghwire.com/news/pittsburgh-walking-tours-guided-food-self-guided"
+        ],
+        "links_match": true
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/news/arts-culture/",
+        "status": 200,
+        "canonical": "https://www.thepittsburghwire.com/news/arts-culture/",
+        "verified": "2026-12-29T00:42:49.695688+00:00",
+        "linked": [
+          "https://www.thepittsburghwire.com/news/pittsburgh-school-break-january-18-20-camps-frick-scholarship-2027"
+        ],
+        "links_match": true
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/news/neighborhoods/",
+        "status": 200,
+        "canonical": "https://www.thepittsburghwire.com/news/neighborhoods/",
+        "verified": "2026-12-29T00:42:49.690423+00:00",
+        "linked": [
+          "https://www.thepittsburghwire.com/news/pittsburgh-astronomy-planetarium-observatories-three-places",
+          "https://www.thepittsburghwire.com/news/pittsburgh-walking-tours-guided-food-self-guided"
+        ],
+        "links_match": true
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/news/business/",
+        "status": 200,
+        "canonical": "https://www.thepittsburghwire.com/news/business/",
+        "verified": "2026-12-29T00:42:49.716077+00:00",
+        "linked": [
+          "https://www.thepittsburghwire.com/news/pittsburgh-inclines-guide-monongahela-duquesne"
+        ],
+        "links_match": true
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/news/people/",
+        "status": 200,
+        "canonical": "https://www.thepittsburghwire.com/news/people/",
+        "verified": "2026-12-29T00:42:49.914903+00:00",
+        "linked": [
+          "https://www.thepittsburghwire.com/news/pittsburgh-school-break-january-18-20-camps-frick-scholarship-2027"
+        ],
+        "links_match": true
+      }
+    ],
+    "indexnow_http": 200,
+    "brave_direct_confirmed": true,
+    "submitted": "2026-12-29T00:42:50.628866+00:00",
+    "receipt": {
+      "urls": [
+        "https://www.thepittsburghwire.com/",
+        "https://www.thepittsburghwire.com/news/",
+        "https://www.thepittsburghwire.com/news/arts-culture/",
+        "https://www.thepittsburghwire.com/news/neighborhoods/",
+        "https://www.thepittsburghwire.com/news/business/",
+        "https://www.thepittsburghwire.com/news/people/"
+      ],
+      "submitted": "2026-12-29T00:42:50.628866+00:00",
+      "key_checked": true,
+      "http": 200,
+      "response": ""
+    },
+    "scope": "Directory cards and links verified live."
+  },
+  "preflight": {
+    "repeatable_search_benchmarks": {
+      "measurement": "Chrome Google Web. Record exact story and first Wire host separately. Compare the three highest linked web results by publisher, location and date. Benchmark only when linked results are readable.",
+      "entries": [
+        {
+          "slug": "pittsburgh-school-break-january-18-20-camps-frick-scholarship-2027",
+          "section": "news",
+          "query": "Pittsburgh school break January 18 19 20 2027 art camps scholarships",
+          "canonical_url": "https://www.thepittsburghwire.com/news/pittsburgh-school-break-january-18-20-camps-frick-scholarship-2027",
+          "next_check": "2027-01-04",
+          "capture": "Collect the first public Google Web heading list in Chrome. Retain the Pittsburgh location and local program or event date. No result position claimed at publication."
+        },
+        {
+          "slug": "pittsburgh-inclines-guide-monongahela-duquesne",
+          "section": "news",
+          "query": "Pittsburgh inclines hours fares 2027 Monongahela Duquesne",
+          "canonical_url": "https://www.thepittsburghwire.com/news/pittsburgh-inclines-guide-monongahela-duquesne",
+          "next_check": "2027-01-04",
+          "capture": "Collect the first public Google Web heading list in Chrome. Retain the Pittsburgh location and local program or event date. No result position claimed at publication."
+        },
+        {
+          "slug": "pittsburgh-astronomy-planetarium-observatories-three-places",
+          "section": "news",
+          "query": "Pittsburgh January 2027 planetarium public stargazing",
+          "canonical_url": "https://www.thepittsburghwire.com/news/pittsburgh-astronomy-planetarium-observatories-three-places",
+          "next_check": "2027-01-04",
+          "capture": "Collect the first public Google Web heading list in Chrome. Retain the Pittsburgh location and local program or event date. No result position claimed at publication."
+        },
+        {
+          "slug": "pittsburgh-walking-tours-guided-food-self-guided",
+          "section": "news",
+          "query": "Pittsburgh guided walking tours January 2027 Strip District Downtown",
+          "canonical_url": "https://www.thepittsburghwire.com/news/pittsburgh-walking-tours-guided-food-self-guided",
+          "next_check": "2027-01-04",
+          "capture": "Collect the first public Google Web heading list in Chrome. Retain the Pittsburgh location and local program or event date. No result position claimed at publication."
+        }
+      ]
+    }
+  },
+  "newsroom_evidence": {
+    "clock": "Dec 28, Pittsburgh local time.",
+    "sources": "Source links appear in the article body. Public school calendar, workshop and aid forms, municipal schedules, PRT timetable, sky calendars and operator booking pages checked. No individual availability assumed.",
+    "date_basis": "New local reporting on Dec 28. Three existing URLs retain original publication days with visible and structured revisions."
+  }
+}
