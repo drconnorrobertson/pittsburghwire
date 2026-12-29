@@ -1,0 +1,660 @@
+{
+  "date": "2026-12-28",
+  "status": "published_verified",
+  "production_commit": "8f07135084b79f658c1473febdb8e3a46fe4fbfe",
+  "quality_check": "Production body, sitemap, canonical and mobile Chrome paragraph checks. Each article exceeded 2000 words after excluding the first three paragraphs.",
+  "entries": [
+    {
+      "section": "news",
+      "slug": "pittsburgh-pennsylvania-outdoor-corps-park-crew-2027",
+      "url": "https://www.thepittsburghwire.com/news/pittsburgh-pennsylvania-outdoor-corps-park-crew-2027",
+      "status": "published_verified",
+      "production_commit": "8f07135084b79f658c1473febdb8e3a46fe4fbfe",
+      "content_review": "Opened SCA’s actual Pittsburgh member and leader notices in Chrome Dec 28, both showing Apply. Checked Jan 1 cutoff and completed interview waves versus university Jan 2 expiry, 37.5 vs 40, allowance vs education award, commute, housing, crew truck and mandatory dates. Read park histories and state driving rules. No capacity claim.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/pittsburgh-pennsylvania-outdoor-corps-park-crew-2027",
+        "verified_at": "2026-12-29T03:06:22.849823+00:00",
+        "http": 200,
+        "words": 3243,
+        "body_sha256": "662203e85ecad9131da40b9b9c884497e9a4ca57efe5c78c1f6b7035f23feb95",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-28"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_after_three_lead_paragraphs": 3061,
+        "rendered_html_paragraph_count_with_jumps": 3270,
+        "visible_paragraph_words_chrome": 3243,
+        "count_note": "Counted visible main paragraphs. Excluded headings, related links and surrounding layout.",
+        "horizontal_overflow_px": 0,
+        "broken_fragment_targets": 0,
+        "main_sitemap_occurrences": 1,
+        "news_sitemap_occurrences": 1,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission.",
+        "brave_at": "2026-12-29T03:06:36.066Z",
+        "date_modified": "2026-12-28"
+      },
+      "follow_up_check_from": "2026-12-29",
+      "follow_up": "Recheck MEM and LDR listings Dec 29–Jan 1 every morning. State remaining application status only if verified. On Jan 2 replace member urgency with update, check backup and separate field leader page. Check weekly through Feb 22 and March 15. Recheck team locations Mar 22, Sept 27 and Nov 18–26.",
+      "follow_up_sources": [
+        "https://myjobs.adp.com/scacareers/cx/job-details?reqId=5001229973006",
+        "https://thesca.org/program/pennsylvania-outdoor-corps",
+        "https://career.ship.edu/jobs/the-student-conservation-association-po-00802480-mem-2027-pennsylvania-outdoor-corps-americorps-pittsburgh-adult-crew/",
+        "https://thesca.org/faq",
+        "https://www.pa.gov/agencies/dcnr/programs-and-services/pennsylvania-outdoor-corps/young-adult-program",
+        "https://thesca.org/sca-and-americorps",
+        "https://www.pa.gov/agencies/dcnr/recreation/where-to-go/state-parks/find-a-park/point-state-park",
+        "https://www.pa.gov/agencies/dcnr/recreation/where-to-go/state-parks/find-a-park/moraine-state-park/history",
+        "https://www.pa.gov/agencies/dcnr/recreation/where-to-go/state-parks/find-a-park/jennings-environmental-education-center/wildlife-watching",
+        "https://thesca.org/newsroom/a-decade-of-partnership-in-pennsylvania",
+        "https://www.pa.gov/agencies/dcnr/programs-and-services/pennsylvania-outdoor-corps",
+        "https://myjobs.adp.com/scacareers/cx/job-details?reqId=5001229972006"
+      ],
+      "related_links": [
+        "/news/pittsburgh-hillman-academy-high-school-internship-2027",
+        "/news/pittsburgh-foundation-trade-school-scholarship-2027"
+      ],
+      "source_check": {
+        "date": "2026-12-28",
+        "summary": "Opened SCA’s actual Pittsburgh member and leader notices in Chrome Dec 28, both showing Apply. Checked Jan 1 cutoff and completed interview waves versus university Jan 2 expiry, 37.5 vs 40, allowance vs education award, commute, housing, crew truck and mandatory dates. Read park histories and state driving rules. No capacity claim."
+      },
+      "original_publication_date": "2026-12-28",
+      "search_console": {
+        "status": "Pending direct inspection",
+        "next_check": "2026-12-31"
+      }
+    },
+    {
+      "section": "news",
+      "slug": "best-things-to-do-south-side-pittsburgh",
+      "url": "https://www.thepittsburghwire.com/news/best-things-to-do-south-side-pittsburgh/",
+      "status": "updated_verified",
+      "production_commit": "8f07135084b79f658c1473febdb8e3a46fe4fbfe",
+      "content_review": "Verified South Side added Ray Charles show, door and concert times, City Theatre sliding price and parking arithmetic, game room rules, local menus and winter parking. Interpreted the current venue holiday calendar separately from regular hours.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/best-things-to-do-south-side-pittsburgh/",
+        "verified_at": "2026-12-29T03:06:22.857783+00:00",
+        "http": 200,
+        "words": 3125,
+        "body_sha256": "40348628a98911d4688afc3ed1988562f08ddca4385d5d99be54d0aae123bd82",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-28"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_after_three_lead_paragraphs": 2947,
+        "rendered_html_paragraph_count_with_jumps": 3151,
+        "visible_paragraph_words_chrome": 3125,
+        "count_note": "Counted visible main paragraphs. Excluded headings, related links and surrounding layout.",
+        "horizontal_overflow_px": 0,
+        "broken_fragment_targets": 0,
+        "main_sitemap_occurrences": 1,
+        "news_sitemap_occurrences": 0,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission.",
+        "brave_at": "2026-12-29T03:06:37.588Z",
+        "date_modified": "2026-12-28"
+      },
+      "follow_up_check_from": "2026-12-29",
+      "follow_up": "Recheck Dec 29–31 music inventory, January 1 holiday exceptions and remove elapsed events after performances. Confirm Jan 22–24 price/date and Jan 28 City Connects and Jan 24 price range, Feb 7 and 10 and retire run after Feb 14. Recheck Feb 6–13 matinees.",
+      "follow_up_sources": [
+        "https://www.clubcafelive.com/upcoming-shows",
+        "https://www.clubcafelive.com/",
+        "https://www.citytheatrecompany.org/production/106846/bobby-robotowitz",
+        "https://citytheatrecompany.org/venues/mainstage-theater",
+        "https://citytheatrecompany.org/production/106846/list_performances",
+        "https://citytheatrecompany.org/ct_home/promotions",
+        "https://lapalapapgh.com/",
+        "https://lapalapapgh.com/pittsburgh-south-side-la-palapa-brunch-menu",
+        "https://www.thepubchipshop.com/menu",
+        "https://www.thepubchipshop.com/",
+        "https://www.thepubchipshop.com/information",
+        "https://www.pinsbar.com/pittsburgh-faqs",
+        "https://www.pinsbar.com/kids",
+        "https://www.pinsbar.com/locations/pittsburgh",
+        "https://southsideworks.com/play/sport-court/",
+        "https://www.pittsburghparking.com/Enforcement-and-Metered-Parking/Meter-Policies",
+        "https://citytheatrecompany.org/ct_home/plan-your-visit"
+      ],
+      "related_links": [
+        "/news/highmark-first-night-pittsburgh-new-years-eve-2027",
+        "/news/east-carson-street-three-new-restaurants-south-side-pittsburgh",
+        "/news/south-side-park-orchard-volunteer-january-2027"
+      ],
+      "source_check": {
+        "date": "2026-12-28",
+        "summary": "Verified South Side added Ray Charles show, door and concert times, City Theatre sliding price and parking arithmetic, game room rules, local menus and winter parking. Interpreted the current venue holiday calendar separately from regular hours."
+      },
+      "original_publication_date": "2026-05-05",
+      "follow_up_completed_on": "2026-12-28",
+      "previous_version": "Existing editorial page. Persistent URL and actual reporting update date.",
+      "search_console": {
+        "status": "Pending direct inspection",
+        "next_check": "2026-12-31"
+      }
+    },
+    {
+      "section": "news",
+      "slug": "best-things-to-do-bloomfield-pittsburgh",
+      "url": "https://www.thepittsburghwire.com/news/best-things-to-do-bloomfield-pittsburgh/",
+      "status": "updated_verified",
+      "production_commit": "8f07135084b79f658c1473febdb8e3a46fe4fbfe",
+      "content_review": "Compared posted bakery and pickup windows for Dec 31. Checked Trace and APTEKA dates, prepaid pickup versus counter, Phat Bagel source via web after Chrome challenge, January 8 timing difference on Glass Center pages.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/best-things-to-do-bloomfield-pittsburgh/",
+        "verified_at": "2026-12-29T03:06:22.864075+00:00",
+        "http": 200,
+        "words": 2906,
+        "body_sha256": "3940680be29cf142ab5dfdc71d0a785bab295ba4d59416431612d1d94bfbf6de",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-28"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_after_three_lead_paragraphs": 2751,
+        "rendered_html_paragraph_count_with_jumps": 2940,
+        "visible_paragraph_words_chrome": 2906,
+        "count_note": "Counted visible main paragraphs. Excluded headings, related links and surrounding layout.",
+        "horizontal_overflow_px": 0,
+        "broken_fragment_targets": 0,
+        "main_sitemap_occurrences": 1,
+        "news_sitemap_occurrences": 0,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission.",
+        "brave_at": "2026-12-29T03:06:39.756Z",
+        "date_modified": "2026-12-28"
+      },
+      "follow_up_check_from": "2026-12-29",
+      "follow_up": "Verify Dec 29 performance, Dec 30 trivia, Dec 31 party, paid-order pickup and first January service. Retire elapsed plans each morning. Confirm Jan 5 stage lineup, Jan 8 studio times, Jan 13 pickup and Jan 18 exhibition. Recheck August 2027 dates before summer.",
+      "follow_up_sources": [
+        "https://www.jaksbakery.com/contact",
+        "https://www.jaksbakery.com/menu",
+        "https://www.jaksbakery.com/category/shop",
+        "https://www.jaksbakery.com/product-page/banitsa-gourmet-box",
+        "https://www.jaksbakery.com/classes",
+        "https://www.tracebloomfield.com/food-trucks",
+        "https://www.tracebloomfield.com/cafe",
+        "https://www.tracebloomfield.com/faqs",
+        "https://www.tracebloomfield.com/calendar-1/2026/3/4/radical-trivia-with-jess-every-wednesday-at-7pm-y8pjt-aj3m6-9wman-c5746-l58dr-pre5d-zs65m-3f6t6-3mxat-wryl9-p6efb-xdhkz-8s35x-zat8w-tt9pw-jb8e9-ab8jf-ellat-lpnzs-tpjlr-6mzfw",
+        "https://www.tracebloomfield.com/calendar-1/2026/12/31/one-last-dance-trace-nye-party",
+        "https://aptekapgh.com/",
+        "https://aptekapgh.com/faq/",
+        "https://phatbagel.com/menu/",
+        "https://paddycakebakery.com/contact-us/",
+        "https://paddycakebakery.com/breakfast/",
+        "https://tessaros.com/",
+        "https://tessaros.com/live-music/",
+        "https://tessaros.com/contact/",
+        "https://tessaros.com/wp-content/uploads/2026/11/Tessaros-Menu.pdf",
+        "https://www.fetfisk.net/",
+        "https://www.fetfisk.net/accessibility",
+        "https://www.fetfisk.net/menu",
+        "https://chantalscheese.com/raclette/",
+        "https://chantalscheese.com/contact-us-3/",
+        "https://littleitalydays.com/",
+        "https://commonplacecoffee.com/pages/garfield",
+        "https://www.pittsburghglasscenter.org/plan-a-visit/",
+        "https://www.pittsburghglasscenter.org/event/forged-in-flames-25-years-of-art-on-fire/",
+        "https://www.pittsburghglasscenter.org/event/walk-in-make-it-now/2027-01-08/"
+      ],
+      "related_links": [
+        "/news/phat-bagel-bloomfield-custom-menu-guide"
+      ],
+      "source_check": {
+        "date": "2026-12-28",
+        "summary": "Compared posted bakery and pickup windows for Dec 31. Checked Trace and APTEKA dates, prepaid pickup versus counter, Phat Bagel source via web after Chrome challenge, January 8 timing difference on Glass Center pages."
+      },
+      "original_publication_date": "2026-05-05",
+      "follow_up_completed_on": "2026-12-28",
+      "previous_version": "Existing editorial page. Persistent URL and actual reporting update date.",
+      "search_console": {
+        "status": "Pending direct inspection",
+        "next_check": "2026-12-31"
+      }
+    },
+    {
+      "section": "news",
+      "slug": "best-things-to-do-shadyside-pittsburgh",
+      "url": "https://www.thepittsburghwire.com/news/best-things-to-do-shadyside-pittsburgh/",
+      "status": "updated_verified",
+      "production_commit": "8f07135084b79f658c1473febdb8e3a46fe4fbfe",
+      "content_review": "Checked Jan 22–23 paired gallery opening, artist listing vs older calendar, pay-what-you-can listing, class costs and family tree programs. Looked at competing February tour times.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/best-things-to-do-shadyside-pittsburgh/",
+        "verified_at": "2026-12-29T03:06:22.869975+00:00",
+        "http": 200,
+        "words": 3052,
+        "body_sha256": "9d20495d6ac9e9b9a3c1a9a0401291bf597a6068d4b63c997eff6d03cb9279aa",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-28"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_after_three_lead_paragraphs": 2923,
+        "rendered_html_paragraph_count_with_jumps": 3080,
+        "visible_paragraph_words_chrome": 3052,
+        "count_note": "Counted visible main paragraphs. Excluded headings, related links and surrounding layout.",
+        "horizontal_overflow_px": 0,
+        "broken_fragment_targets": 0,
+        "main_sitemap_occurrences": 1,
+        "news_sitemap_occurrences": 0,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission.",
+        "brave_at": "2026-12-29T03:06:41.222Z",
+        "date_modified": "2026-12-28"
+      },
+      "follow_up_check_from": "2027-01-02",
+      "follow_up": "Recheck Jan 2, Sundays and Jan 8,15 weekly for class reservations. Confirm Jan 22 openings and Jan 23 bill with artist and venue Jan 20–23. Recheck Jan 29 rates. Retire Jan 30. Verify Feb 13 tour reservations Feb 1, 12 and 14 and closing dates Feb 21 and 28.",
+      "follow_up_sources": [
+        "https://pghartsmedia.org/events/opening-reception-making-a-mark/",
+        "https://pghartsmedia.org/events/opening-reception-verve-work-by-ceramic-artist-in-residence-mia-spencer/",
+        "https://pghartsmedia.org/contact/",
+        "https://pghartsmedia.org/class/majolica-glazing-workshop/",
+        "https://pghartsmedia.org/class/polaroid-lifts-transfers/",
+        "https://pghartsmedia.org/courses/course-information/",
+        "https://pghartsmedia.org/class/intro-to-basketweaving/",
+        "https://www.uusongspace.com/2026/12/16/fall-roundup-and-three-more-great-shows-for-spring-2027/",
+        "https://www.uusongspace.com/",
+        "https://www.eventbee.com/v/saturday-january-23-dan-petrich-uncle-al-tucker-muetzel-raymond-morin/event?eid=200038076",
+        "https://www.first-unitarian-pgh.org/about-us/location/",
+        "https://www.first-unitarian-pgh.org/about-us/location/accessibility/",
+        "https://www.5801pgh.com/about/",
+        "https://www.5801pgh.com/5801-house-rules/",
+        "https://www.5801pgh.com/drag-brunch-january-3-2027/",
+        "https://www.5801pgh.com/drag-brunch-january-10-2027/",
+        "https://www.5801pgh.com/drag-brunch-january-17-2027/",
+        "https://www.5801pgh.com/drag-brunch-january-24-2027/",
+        "https://www.kardsunlimited.com/about-contact",
+        "https://shadyside.mercuriosgelatopizza.com/",
+        "https://shadyside.mercuriosgelatopizza.com/pittsburgh-shadyside-mercurio-s-shadyside-food-menu",
+        "https://www.girasolepgh.com/contact",
+        "https://noodleheadpgh.com/",
+        "https://www.chatham.edu/locations/shadyside-campus/arboretum.html",
+        "https://www.chatham.edu/locations/shadyside-campus/directions-and-map.html",
+        "https://www.pulse.chatham.edu/blog-stories/chatham-university-arboretum-tour-tree-campus-winter-walk-pittsburgh-shadyside",
+        "https://www.pittsburghpa.gov/Recreation-Events/CitiParks/Our-Parks/Mellon-Park",
+        "https://www.pittsburghpa.gov/Business-Development/City-Planning/Public-Art/Mellon-Park",
+        "https://www.pittsburghpa.gov/Recreation-Events/CitiParks/Our-Parks/About-Parks/Parks-Rules",
+        "https://www.pittsburghparking.com/Facilities/Shadyside-Garage",
+        "https://www.thinkshadyside.com/map-parking"
+      ],
+      "related_links": [
+        "/news/pittsburgh-craft-classes-glass-clay-fiber-three-studios",
+        "/directory/kards-unlimited/",
+        "/news/pittsburgh-ice-cream-three-shopping-options",
+        "/news/mellon-park-pathway-upgrades-pittsburgh-council-2026"
+      ],
+      "source_check": {
+        "date": "2026-12-28",
+        "summary": "Checked Jan 22–23 paired gallery opening, artist listing vs older calendar, pay-what-you-can listing, class costs and family tree programs. Looked at competing February tour times."
+      },
+      "original_publication_date": "2026-05-05",
+      "follow_up_completed_on": "2026-12-28",
+      "previous_version": "Existing editorial page. Persistent URL and actual reporting update date.",
+      "search_console": {
+        "status": "Pending direct inspection",
+        "next_check": "2026-12-31"
+      }
+    }
+  ],
+  "search_submission_receipts": {
+    "date": "2026-12-28",
+    "indexnow": {
+      "http_status": 200,
+      "canonical_urls": [
+        "https://www.thepittsburghwire.com/news/pittsburgh-pennsylvania-outdoor-corps-park-crew-2027",
+        "https://www.thepittsburghwire.com/news/best-things-to-do-south-side-pittsburgh/",
+        "https://www.thepittsburghwire.com/news/best-things-to-do-bloomfield-pittsburgh/",
+        "https://www.thepittsburghwire.com/news/best-things-to-do-shadyside-pittsburgh/"
+      ],
+      "receipts": [
+        {
+          "urls": [
+            "https://www.thepittsburghwire.com/news/pittsburgh-pennsylvania-outdoor-corps-park-crew-2027",
+            "https://www.thepittsburghwire.com/news/best-things-to-do-south-side-pittsburgh/",
+            "https://www.thepittsburghwire.com/news/best-things-to-do-bloomfield-pittsburgh/",
+            "https://www.thepittsburghwire.com/news/best-things-to-do-shadyside-pittsburgh/"
+          ],
+          "submitted": "2026-12-29T03:06:23.552896+00:00",
+          "key_checked": true,
+          "http": 200,
+          "response": ""
+        }
+      ]
+    },
+    "brave": {
+      "directly_accepted_urls": [
+        "https://www.thepittsburghwire.com/news/pittsburgh-pennsylvania-outdoor-corps-park-crew-2027",
+        "https://www.thepittsburghwire.com/news/best-things-to-do-south-side-pittsburgh/",
+        "https://www.thepittsburghwire.com/news/best-things-to-do-bloomfield-pittsburgh/",
+        "https://www.thepittsburghwire.com/news/best-things-to-do-shadyside-pittsburgh/"
+      ],
+      "confirmation": "Success. Thank you for your submission.",
+      "confirmations": [
+        {
+          "url": "https://www.thepittsburghwire.com/news/pittsburgh-pennsylvania-outdoor-corps-park-crew-2027",
+          "confirmed_at": "2026-12-29T03:06:36.066Z",
+          "confirmation": "Success. Thank you for your submission."
+        },
+        {
+          "url": "https://www.thepittsburghwire.com/news/best-things-to-do-south-side-pittsburgh/",
+          "confirmed_at": "2026-12-29T03:06:37.588Z",
+          "confirmation": "Success. Thank you for your submission."
+        },
+        {
+          "url": "https://www.thepittsburghwire.com/news/best-things-to-do-bloomfield-pittsburgh/",
+          "confirmed_at": "2026-12-29T03:06:39.756Z",
+          "confirmation": "Success. Thank you for your submission."
+        },
+        {
+          "url": "https://www.thepittsburghwire.com/news/best-things-to-do-shadyside-pittsburgh/",
+          "confirmed_at": "2026-12-29T03:06:41.222Z",
+          "confirmation": "Success. Thank you for your submission."
+        }
+      ]
+    },
+    "follow_up_batches": [
+      {
+        "date": "2026-12-28",
+        "urls": [
+          "https://www.thepittsburghwire.com/",
+          "https://www.thepittsburghwire.com/neighborhoods/bloomfield/",
+          "https://www.thepittsburghwire.com/neighborhoods/shadyside/",
+          "https://www.thepittsburghwire.com/neighborhoods/south-side-flats/",
+          "https://www.thepittsburghwire.com/news/",
+          "https://www.thepittsburghwire.com/news/arts-culture/",
+          "https://www.thepittsburghwire.com/news/neighborhoods/",
+          "https://www.thepittsburghwire.com/news/people/"
+        ],
+        "indexnow_http_status": 200,
+        "brave_direct_confirmed": true,
+        "receipts": [
+          {
+            "url": "https://www.thepittsburghwire.com/",
+            "confirmed_at": "2026-12-29T03:06:42.690Z",
+            "confirmation": "Success. Thank you for your submission."
+          },
+          {
+            "url": "https://www.thepittsburghwire.com/neighborhoods/bloomfield/",
+            "confirmed_at": "2026-12-29T03:06:43.746Z",
+            "confirmation": "Success. Thank you for your submission."
+          },
+          {
+            "url": "https://www.thepittsburghwire.com/neighborhoods/shadyside/",
+            "confirmed_at": "2026-12-29T03:06:45.235Z",
+            "confirmation": "Success. Thank you for your submission."
+          },
+          {
+            "url": "https://www.thepittsburghwire.com/neighborhoods/south-side-flats/",
+            "confirmed_at": "2026-12-29T03:06:46.705Z",
+            "confirmation": "Success. Thank you for your submission."
+          },
+          {
+            "url": "https://www.thepittsburghwire.com/news/",
+            "confirmed_at": "2026-12-29T03:06:48.167Z",
+            "confirmation": "Success. Thank you for your submission."
+          },
+          {
+            "url": "https://www.thepittsburghwire.com/news/arts-culture/",
+            "confirmed_at": "2026-12-29T03:06:49.640Z",
+            "confirmation": "Success. Thank you for your submission."
+          },
+          {
+            "url": "https://www.thepittsburghwire.com/news/neighborhoods/",
+            "confirmed_at": "2026-12-29T03:06:51.122Z",
+            "confirmation": "Success. Thank you for your submission."
+          },
+          {
+            "url": "https://www.thepittsburghwire.com/news/people/",
+            "confirmed_at": "2026-12-29T03:06:52.620Z",
+            "confirmation": "Success. Thank you for your submission."
+          }
+        ]
+      }
+    ]
+  },
+  "direct_brave_remaining": 0,
+  "updated_navigation": {
+    "verification": [
+      {
+        "url": "https://www.thepittsburghwire.com/",
+        "status": 200,
+        "canonical": "https://www.thepittsburghwire.com/",
+        "verified": "2026-12-29T03:06:22.507332+00:00",
+        "linked": [
+          "https://www.thepittsburghwire.com/news/business/",
+          "https://www.thepittsburghwire.com/news/real-estate/",
+          "https://www.thepittsburghwire.com/news/development/",
+          "https://www.thepittsburghwire.com/news/people/",
+          "https://www.thepittsburghwire.com/news/union-project-pittsburgh-pottery-sale-application-january-2027",
+          "https://www.thepittsburghwire.com/news/rivers-of-steel-museum-archives-fellowship-pittsburgh-december-2026",
+          "https://www.thepittsburghwire.com/news/prt-readyfare-connectcard-pittsburgh-december-31-switch-2026",
+          "https://www.thepittsburghwire.com/news/pittsburgh-zoo-teen-docent-volunteer-application-january-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-zoo-kamin-gift-orangutans-2026",
+          "https://www.thepittsburghwire.com/news/pittsburgh-symphony-schooltime-free-heinz-hall-bus-funding-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-first-time-homebuyer-down-payment-assistance",
+          "https://www.thepittsburghwire.com/news/station-square-pittsburgh-redevelopment-tif-plan-december-2026",
+          "https://www.thepittsburghwire.com/news/mellon-square-smithfield-street-restaurant-grant-pittsburgh",
+          "https://www.thepittsburghwire.com/news/westmoreland-museum-mlk-day-open-house-january-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-school-break-january-18-20-camps-frick-scholarship-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-opera-partenope-capa-tickets-january-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-marathon-free-kickoff-training-run-walk-january-9-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-library-yarn-swaps-knitting-crochet-january-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-home-child-care-course-trying-together-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-governors-school-sciences-carnegie-mellon-january-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-glass-center-scholarships-january-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-foundation-trade-school-scholarship-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-foundation-fall-grants-food-access-arts-december-2026",
+          "https://www.thepittsburghwire.com/news/pittsburgh-flag-football-schenley-park-2027-registration-deadlines",
+          "https://www.thepittsburghwire.com/news/pittsburgh-ellies-pet-pantry-stuff-a-doghouse-january-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-csa-pickup-days-who-cooks-for-you-farm-january-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-concert-society-young-artist-auditions-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-clo-academy-summer-camps-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-chess-club-january-open-house-beginner-classes-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-center-for-creative-reuse-january-donations-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-botanic-garden-january-family-programs-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-allegheny-county-dog-license-2027-prices-renewal-january",
+          "https://www.thepittsburghwire.com/news/phipps-winter-lights-orchids-pittsburgh-january-2027",
+          "https://www.thepittsburghwire.com/news/phipps-native-plant-conference-pittsburgh-2027",
+          "https://www.thepittsburghwire.com/news/old-allegheny-county-jail-museum-pittsburgh-visits-january-2027",
+          "https://www.thepittsburghwire.com/news/north-park-south-park-ice-skating-holiday-hours-prices-2026-2027",
+          "https://www.thepittsburghwire.com/news/north-hills-community-outreach-pantry-dates-allison-park-millvale-january-2027",
+          "https://www.thepittsburghwire.com/news/noon-years-eve-pittsburgh-kids-free-parties-december-31-2026",
+          "https://www.thepittsburghwire.com/news/national-aviary-internship-open-house-pittsburgh-january-2027",
+          "https://www.thepittsburghwire.com/news/millvale-free-guitar-classes-etna-ukulele-january-2027",
+          "https://www.thepittsburghwire.com/news/literacy-pittsburgh-tutor-training-beechview-shaler-oakland-2027",
+          "https://www.thepittsburghwire.com/news/let-freedom-sing-pittsburgh-mlk-day-kelly-strayhorn-january-2027",
+          "https://www.thepittsburghwire.com/news/grow-pittsburgh-garden-primer-phipps-homegrown-winter-2027",
+          "https://www.thepittsburghwire.com/news/free-homework-help-pittsburgh-wilkinsburg-library-tutoring-january-2027",
+          "https://www.thepittsburghwire.com/news/community-kitchen-pittsburgh-hazelwood-cooking-essentials-winter-2027",
+          "https://www.thepittsburghwire.com/news/transit/",
+          "https://www.thepittsburghwire.com/news/neighborhoods/",
+          "https://www.thepittsburghwire.com/news/arts-culture/",
+          "https://www.thepittsburghwire.com/news/parks/",
+          "https://www.thepittsburghwire.com/news/resident-resources/"
+        ],
+        "links_match": true
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/neighborhoods/bloomfield/",
+        "status": 200,
+        "canonical": "https://www.thepittsburghwire.com/neighborhoods/bloomfield/",
+        "verified": "2026-12-29T03:06:22.502976+00:00",
+        "linked": [
+          "https://www.thepittsburghwire.com/news/best-things-to-do-bloomfield-pittsburgh/"
+        ],
+        "links_match": true,
+        "body_matches": true,
+        "paragraph_words": 2302,
+        "purpose": "Before choosing a time to meet on New Year’s Eve, check the Bloomfield bakery pickup hours and evening music schedule. A prepaid order has a different start time from a counter purchase."
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/neighborhoods/shadyside/",
+        "status": 200,
+        "canonical": "https://www.thepittsburghwire.com/neighborhoods/shadyside/",
+        "verified": "2026-12-29T03:06:22.527946+00:00",
+        "linked": [
+          "https://www.thepittsburghwire.com/news/best-things-to-do-shadyside-pittsburgh/"
+        ],
+        "links_match": true,
+        "body_matches": true,
+        "paragraph_words": 2411,
+        "purpose": "Planning a weekend around a concert? Compare the Jan. 22 gallery openings and Jan. 23 acoustic show in Shadyside, including the ticket option that lets listeners choose what to pay."
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/neighborhoods/south-side-flats/",
+        "status": 200,
+        "canonical": "https://www.thepittsburghwire.com/neighborhoods/south-side-flats/",
+        "verified": "2026-12-29T03:06:22.479188+00:00",
+        "linked": [
+          "https://www.thepittsburghwire.com/news/best-things-to-do-south-side-pittsburgh/"
+        ],
+        "links_match": true,
+        "body_matches": true,
+        "paragraph_words": 2597,
+        "purpose": "Check the South Side matinee and music calendar for the extra Dec. 30 show at Club Cafe and Jan. 24 City Theatre tickets starting at $10."
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/news/",
+        "status": 200,
+        "canonical": "https://www.thepittsburghwire.com/news/",
+        "verified": "2026-12-29T03:06:22.549602+00:00",
+        "linked": [
+          "https://www.thepittsburghwire.com/news/pittsburgh-pennsylvania-outdoor-corps-park-crew-2027",
+          "https://www.thepittsburghwire.com/news/best-things-to-do-south-side-pittsburgh/",
+          "https://www.thepittsburghwire.com/news/best-things-to-do-bloomfield-pittsburgh/",
+          "https://www.thepittsburghwire.com/news/best-things-to-do-shadyside-pittsburgh/"
+        ],
+        "links_match": true
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/news/arts-culture/",
+        "status": 200,
+        "canonical": "https://www.thepittsburghwire.com/news/arts-culture/",
+        "verified": "2026-12-29T03:06:22.703026+00:00",
+        "linked": [
+          "https://www.thepittsburghwire.com/news/pittsburgh-pennsylvania-outdoor-corps-park-crew-2027"
+        ],
+        "links_match": true
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/news/neighborhoods/",
+        "status": 200,
+        "canonical": "https://www.thepittsburghwire.com/news/neighborhoods/",
+        "verified": "2026-12-29T03:06:22.726203+00:00",
+        "linked": [
+          "https://www.thepittsburghwire.com/news/best-things-to-do-south-side-pittsburgh/",
+          "https://www.thepittsburghwire.com/news/best-things-to-do-bloomfield-pittsburgh/",
+          "https://www.thepittsburghwire.com/news/best-things-to-do-shadyside-pittsburgh/"
+        ],
+        "links_match": true
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/news/people/",
+        "status": 200,
+        "canonical": "https://www.thepittsburghwire.com/news/people/",
+        "verified": "2026-12-29T03:06:22.701068+00:00",
+        "linked": [
+          "https://www.thepittsburghwire.com/news/pittsburgh-pennsylvania-outdoor-corps-park-crew-2027"
+        ],
+        "links_match": true
+      }
+    ],
+    "indexnow_http": 200,
+    "brave_direct_confirmed": true,
+    "submitted": "2026-12-29T03:06:23.483757+00:00",
+    "receipt": {
+      "urls": [
+        "https://www.thepittsburghwire.com/",
+        "https://www.thepittsburghwire.com/neighborhoods/bloomfield/",
+        "https://www.thepittsburghwire.com/neighborhoods/shadyside/",
+        "https://www.thepittsburghwire.com/neighborhoods/south-side-flats/",
+        "https://www.thepittsburghwire.com/news/",
+        "https://www.thepittsburghwire.com/news/arts-culture/",
+        "https://www.thepittsburghwire.com/news/neighborhoods/",
+        "https://www.thepittsburghwire.com/news/people/"
+      ],
+      "submitted": "2026-12-29T03:06:23.483757+00:00",
+      "key_checked": true,
+      "http": 200,
+      "response": ""
+    },
+    "scope": "Verified story cards and direct links from the three matching neighborhood pages with production and mobile text checks."
+  },
+  "reader_routes": [
+    {
+      "page": "/neighborhoods/south-side-flats/",
+      "links": [
+        "/news/best-things-to-do-south-side-pittsburgh/"
+      ],
+      "reason": "Check the South Side matinee and music calendar for the extra Dec. 30 show at Club Cafe and Jan. 24 City Theatre tickets starting at $10."
+    },
+    {
+      "page": "/neighborhoods/bloomfield/",
+      "links": [
+        "/news/best-things-to-do-bloomfield-pittsburgh/"
+      ],
+      "reason": "Before choosing a time to meet on New Year’s Eve, check the Bloomfield bakery pickup hours and evening music schedule. A prepaid order has a different start time from a counter purchase."
+    },
+    {
+      "page": "/neighborhoods/shadyside/",
+      "links": [
+        "/news/best-things-to-do-shadyside-pittsburgh/"
+      ],
+      "reason": "Planning a weekend around a concert? Compare the Jan. 22 gallery openings and Jan. 23 acoustic show in Shadyside, including the ticket option that lets listeners choose what to pay."
+    }
+  ],
+  "preflight": {
+    "repeatable_search_benchmarks": {
+      "measurement": "Chrome Google Web. Record exact story and first Wire host separately. Compare the three highest linked web results by publisher, location and date. Benchmark only when linked results are readable.",
+      "entries": [
+        {
+          "slug": "pittsburgh-pennsylvania-outdoor-corps-park-crew-2027",
+          "section": "news",
+          "query": "Pennsylvania Outdoor Corps Pittsburgh 2027 application",
+          "canonical_url": "https://www.thepittsburghwire.com/news/pittsburgh-pennsylvania-outdoor-corps-park-crew-2027",
+          "next_check": "2027-01-04",
+          "capture": "Collect the first public Google Web heading list in Chrome. Retain the Pittsburgh location and local program or event date. No result position claimed at publication."
+        },
+        {
+          "slug": "best-things-to-do-south-side-pittsburgh",
+          "section": "news",
+          "query": "things to do in South Side Pittsburgh",
+          "canonical_url": "https://www.thepittsburghwire.com/news/best-things-to-do-south-side-pittsburgh/",
+          "next_check": "2027-01-04",
+          "capture": "Collect the first public Google Web heading list in Chrome. Retain the Pittsburgh location and local program or event date. No result position claimed at publication."
+        },
+        {
+          "slug": "best-things-to-do-bloomfield-pittsburgh",
+          "section": "news",
+          "query": "things to do in Bloomfield Pittsburgh",
+          "canonical_url": "https://www.thepittsburghwire.com/news/best-things-to-do-bloomfield-pittsburgh/",
+          "next_check": "2027-01-04",
+          "capture": "Collect the first public Google Web heading list in Chrome. Retain the Pittsburgh location and local program or event date. No result position claimed at publication."
+        },
+        {
+          "slug": "best-things-to-do-shadyside-pittsburgh",
+          "section": "news",
+          "query": "things to do in Shadyside Pittsburgh",
+          "canonical_url": "https://www.thepittsburghwire.com/news/best-things-to-do-shadyside-pittsburgh/",
+          "next_check": "2027-01-04",
+          "capture": "Collect the first public Google Web heading list in Chrome. Retain the Pittsburgh location and local program or event date. No result position claimed at publication."
+        }
+      ]
+    }
+  },
+  "newsroom_evidence": {
+    "clock": "Monday evening Dec 28 Pittsburgh time",
+    "sources": "Compared Pennsylvania agency, organizer and individual Pittsburgh job descriptions in Chrome, regional park records and university calendar. Reviewed neighborhood winter routes with venue, operator and calendar evidence. Direct Google Web check paused before results. No positions assigned.",
+    "dates": "One new Dec 28 local report. Three previously published May 5 guides retain their addresses, bylines and publication dates. Dated changes appear on page and in schema."
+  }
+}
