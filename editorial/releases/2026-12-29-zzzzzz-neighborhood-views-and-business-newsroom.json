@@ -1,0 +1,1033 @@
+{
+  "date": "2026-12-29",
+  "status": "published_verified",
+  "production_commit": "a4a007279b2b46d3bd78ad21ed65824a2fb9a1de",
+  "quality_check": "Production body, sitemap, canonical and mobile Chrome paragraph checks. Each article exceeded 2000 words after excluding the first four paragraphs.",
+  "entries": [
+    {
+      "section": "news",
+      "slug": "zara-ross-park-mall-first-pittsburgh-store",
+      "url": "https://www.thepittsburghwire.com/news/zara-ross-park-mall-first-pittsburgh-store",
+      "status": "updated_verified",
+      "production_commit": "a4a007279b2b46d3bd78ad21ed65824a2fb9a1de",
+      "content_review": "Separated the mall’s coming-soon listing from the interview about a 2028 target. Read five municipal agendas, compared return charges, route 12 schedules, fares and mall hours for the holiday.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/zara-ross-park-mall-first-pittsburgh-store",
+        "verified_at": "2026-12-29T12:42:59.389016+00:00",
+        "http": 200,
+        "words": 2773,
+        "body_sha256": "c00b06a273a1282ba98d4e51c88007efb187758e3570c5c1812f4d632b694c93",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-29"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_after_four_lead_paragraphs": 2638,
+        "rendered_html_paragraph_count_with_jumps": 2773,
+        "visible_paragraph_words_chrome": 2814,
+        "count_note": "Counted visible main paragraphs. Excluded headings, related links and surrounding layout.",
+        "horizontal_overflow_px": 0,
+        "broken_fragment_targets": 0,
+        "main_sitemap_occurrences": 1,
+        "news_sitemap_occurrences": 0,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission.",
+        "brave_at": "2026-12-29T12:43:16.533Z",
+        "date_modified": "2026-12-29"
+      },
+      "follow_up_check_from": "2027-01-02",
+      "follow_up": "Update temporary mall hours after January 1. Verify the store listing and transit calendar monthly. Keep the opening target attributed until the operator supplies a day.",
+      "follow_up_sources": [
+        "https://www.simon.com/mall/ross-park-mall/stores/zara",
+        "https://www.simon.com/mall/ross-park-mall/hours",
+        "https://www.axios.com/local/pittsburgh/2026/08/20/zara-ross-park-mall-store-pittsburgh",
+        "https://www.post-gazette.com/business/pittsburgh-company-news/2026/08/21/zara-ross-park-mall-opening/stories/202608210035/",
+        "https://www.ross.pa.us/AgendaCenter",
+        "https://www.ross.pa.us/AgendaCenter/ViewFile/Agenda/_08272026-516",
+        "https://www.ross.pa.us/AgendaCenter/ViewFile/Agenda/_09242026-519",
+        "https://www.ross.pa.us/AgendaCenter/ViewFile/Agenda/_10222026-521",
+        "https://www.ross.pa.us/AgendaCenter/ViewFile/Agenda/_11192026-524",
+        "https://www.ross.pa.us/AgendaCenter/ViewFile/Agenda/_12172026-526",
+        "https://www.zara.com/us/en/help-center/RefundWithGiftReceipt",
+        "https://www.zara.com/us/en/z-stores-st1404.html",
+        "https://www.zara.com/us/en/help-center/HowToReturn",
+        "https://www.zara.com/us/en/help-center/DeliveryMethods",
+        "https://www.zara.com/us/en/help-center/ItemsAvailability",
+        "https://www.rideprt.org/newsroom/news-releases/holiday-service-information--pittsburgh-regional-transit/",
+        "https://rideprt.org/globalassets/active-schedules/12.pdf",
+        "https://rideprt.org/fares-and-payment",
+        "https://www.simon.com/mall/ross-park-mall/about",
+        "https://www.simon.com/mall/ross-park-mall/map"
+      ],
+      "related_links": [
+        "/news/sierra-stores-bridgeville-mccandless-october-2026"
+      ],
+      "source_check": {
+        "date": "2026-12-29",
+        "summary": "Separated the mall’s coming-soon listing from the interview about a 2028 target. Read five municipal agendas, compared return charges, route 12 schedules, fares and mall hours for the holiday."
+      },
+      "original_publication_date": "2026-08-26",
+      "previous_version": "Existing local article or service guide updated at its original address.",
+      "follow_up_due_review": {
+        "performed": "2026-12-29",
+        "observation": "Separated the mall’s coming-soon listing from the interview about a 2028 target. Read five municipal agendas, compared return charges, route 12 schedules, fares and mall hours for the holiday.",
+        "next_check": "2027-01-02"
+      },
+      "follow_up_completed_on": "2026-12-29",
+      "search_console": {
+        "status": "Awaiting direct inspection",
+        "next_check": "2027-01-02",
+        "performance_baseline": {
+          "source": "Google Search Console Web in Chrome. Exact URL in one exact group of three pages.",
+          "start": "2026-11-30",
+          "end": "2026-12-27",
+          "clicks": 5,
+          "impressions": 801,
+          "ctr_percent": 0.6,
+          "average_position": 8.7,
+          "next_check": "2027-01-29"
+        }
+      }
+    },
+    {
+      "section": "news",
+      "slug": "gray-swan-ai-security-40m-series-a-shadyside",
+      "url": "https://www.thepittsburghwire.com/news/gray-swan-ai-security-40m-series-a-shadyside",
+      "status": "updated_verified",
+      "production_commit": "a4a007279b2b46d3bd78ad21ed65824a2fb9a1de",
+      "content_review": "Compared the landlord’s floor areas and employer’s Pittsburgh and remote filters. Counted 17 postings, including 11 listing Pittsburgh as a choice. Compared recruiting and technical positions, pay ranges and December tracker with Carnegie Mellon sources.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/gray-swan-ai-security-40m-series-a-shadyside",
+        "verified_at": "2026-12-29T12:42:59.396293+00:00",
+        "http": 200,
+        "words": 2947,
+        "body_sha256": "8da0e03ef8dec39840a40233227e96d42963f1b2f7e6be71eeb0c11ecf496bee",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-29"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_after_four_lead_paragraphs": 2762,
+        "rendered_html_paragraph_count_with_jumps": 2947,
+        "visible_paragraph_words_chrome": 2947,
+        "count_note": "Counted visible main paragraphs. Excluded headings, related links and surrounding layout.",
+        "horizontal_overflow_px": 0,
+        "broken_fragment_targets": 0,
+        "main_sitemap_occurrences": 1,
+        "news_sitemap_occurrences": 0,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission.",
+        "brave_at": "2026-12-29T12:43:18.030Z",
+        "date_modified": "2026-12-29"
+      },
+      "follow_up_check_from": "2027-01-05",
+      "follow_up": "Check each of the 11 Pittsburgh-eligible jobs and the two employer filters. Retire closed jobs and reconcile the published pay bands.",
+      "follow_up_sources": [
+        "https://www.walnutcapital.com/blog/gray-swan-ai-secures-space-in-bakery-square",
+        "https://jobs.ashbyhq.com/Gray%20Swan%20AI",
+        "https://www.bakery-square.com/parking-directions",
+        "https://jobs.ashbyhq.com/Gray%20Swan%20AI/4548dd3b-fc48-4252-8106-0ae28c3c9aad",
+        "https://www.grayswan.ai/careers",
+        "https://jobs.ashbyhq.com/Gray%20Swan%20AI/d71a05cd-b6a9-4a05-b851-dacd4c0785e2",
+        "https://jobs.ashbyhq.com/Gray%20Swan%20AI/13a9f3c3-68ee-4c3a-b1fc-8a3ee617fca8",
+        "https://jobs.ashbyhq.com/Gray%20Swan%20AI/e62cbf02-7ce8-4643-b69a-ee479395eb75",
+        "https://jobs.ashbyhq.com/Gray%20Swan%20AI/8e46061a-8874-4372-9806-bda7c715ae6e",
+        "https://jobs.ashbyhq.com/Gray%20Swan%20AI/c138b218-30c4-4d08-ba4a-0db4fb64eb38",
+        "https://jobs.ashbyhq.com/Gray%20Swan%20AI/db97869d-1eec-4aaa-837b-8d73b5286264",
+        "https://jobs.ashbyhq.com/Gray%20Swan%20AI/2ade8bba-aea9-4c1d-a194-b88d3a13d1cb",
+        "https://jobs.ashbyhq.com/Gray%20Swan%20AI/23c94780-c876-4bf6-8d1e-09dc6156b274",
+        "https://jobs.ashbyhq.com/Gray%20Swan%20AI/3d7e2604-92c1-4c93-b168-0683ed2990d1",
+        "https://jobs.ashbyhq.com/Gray%20Swan%20AI/6ffe05e0-8b6d-40e1-9d57-ada14010167e",
+        "https://engineering.cmu.edu/directory/bios/kolter-zico.html",
+        "https://www.cs.cmu.edu/news/2026/fredrikson-test-of-time",
+        "https://www.grayswan.ai/about",
+        "https://www.csd.cs.cmu.edu/people/faculty/matt-fredrikson",
+        "https://www.grayswan.ai/news/gray-swan-announces-series-a",
+        "https://www.magarac.vc/",
+        "https://www.madrona.com/gray-swan-series-a/",
+        "https://www.grayswan.ai/news/launches-fht-to-advance-ai-safety-measurement",
+        "https://www.grayswan.ai/news/participation-nist-ai-consortium",
+        "https://www.nist.gov/super-intelligence/nist-ai-consortium/nist-ai-consortium-members",
+        "https://grayswan.ai/hazards"
+      ],
+      "related_links": [
+        "/news/hellbender-pittsburgh-ai-camera-seed-round-2026"
+      ],
+      "source_check": {
+        "date": "2026-12-29",
+        "summary": "Compared the landlord’s floor areas and employer’s Pittsburgh and remote filters. Counted 17 postings, including 11 listing Pittsburgh as a choice. Compared recruiting and technical positions, pay ranges and December tracker with Carnegie Mellon sources."
+      },
+      "original_publication_date": "2026-06-16",
+      "previous_version": "Existing local article or service guide updated at its original address.",
+      "follow_up_due_review": {
+        "performed": "2026-12-29",
+        "observation": "Compared the landlord’s floor areas and employer’s Pittsburgh and remote filters. Counted 17 postings, including 11 listing Pittsburgh as a choice. Compared recruiting and technical positions, pay ranges and December tracker with Carnegie Mellon sources.",
+        "next_check": "2027-01-05"
+      },
+      "follow_up_completed_on": "2026-12-29",
+      "search_console": {
+        "status": "Awaiting direct inspection",
+        "next_check": "2027-01-02",
+        "performance_baseline": {
+          "source": "Google Search Console Web in Chrome. Exact URL in one exact group of three pages.",
+          "start": "2026-11-30",
+          "end": "2026-12-27",
+          "clicks": 6,
+          "impressions": 998,
+          "ctr_percent": 0.6,
+          "average_position": 6.4,
+          "next_check": "2027-01-29"
+        }
+      }
+    },
+    {
+      "section": "news",
+      "slug": "best-pittsburgh-overlooks-scenic-views",
+      "url": "https://www.thepittsburghwire.com/news/best-pittsburgh-overlooks-scenic-views",
+      "status": "updated_verified",
+      "production_commit": "a4a007279b2b46d3bd78ad21ed65824a2fb9a1de",
+      "content_review": "Compared eight Pittsburgh views, two trails, station locations, fares, accessibility and winter hours. Verified budget allocations and separated 2027 work from places open to visitors.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/best-pittsburgh-overlooks-scenic-views",
+        "verified_at": "2026-12-29T12:42:59.402091+00:00",
+        "http": 200,
+        "words": 2970,
+        "body_sha256": "1376c9f8c8e4b8a2b10950f91b668c53c38b6d22cb9071224ac7823bd3982dad",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-29"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_after_four_lead_paragraphs": 2774,
+        "rendered_html_paragraph_count_with_jumps": 2970,
+        "visible_paragraph_words_chrome": 2970,
+        "count_note": "Counted visible main paragraphs. Excluded headings, related links and surrounding layout.",
+        "horizontal_overflow_px": 0,
+        "broken_fragment_targets": 0,
+        "main_sitemap_occurrences": 1,
+        "news_sitemap_occurrences": 0,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission.",
+        "brave_at": "2026-12-29T12:43:19.515Z",
+        "date_modified": "2026-12-29"
+      },
+      "follow_up_check_from": "2027-01-04",
+      "follow_up": "Check winter park notices and incline schedules in January and the reopening of spring observatory tours in April. Revisit funding when construction notices appear.",
+      "follow_up_sources": [
+        "https://www.pittsburghpa.gov/News-articles/Homepage/Mayor-O%E2%80%99Connor-Announces-Reprogramming-of-Old-RAD-Funding-and-New-2027-Investment",
+        "https://www.pittsburghpa.gov/Recreation-Events/CitiParks/Our-Parks/West-End-Overlook",
+        "https://mwcdc.org/points-of-interest/amazing-panoramic-views/east-grandview-overlooks/",
+        "https://mwcdc.org/points-of-interest/parks/suggested-hikes/",
+        "https://www.rideprt.org/Services/Riding-the-Inclines/",
+        "https://www.rideprt.org/fares-and-payment/",
+        "https://www.duquesneincline.org/indexe6b4.html?page=hoursandfares",
+        "https://www.duquesneincline.org/",
+        "https://elibrary.dcnr.pa.gov/PDFProvider.ashx?PromptToSave=False&Size=758610&ViewerMode=2&action=PDFStream&chksum=&docID=1737343&docName=POIN_ParkGuide&nativeExt=pdf&overlay=0&revision=1",
+        "https://www.pa.gov/agencies/dcnr/recreation/where-to-go/state-parks/find-a-park/point-state-park",
+        "https://www.pa.gov/agencies/dcnr/newsroom/shapiro-davis-administration-turns-on-point-state-park-fountain",
+        "https://riverlifepgh.org/riverfront-guide/allegheny-landing-4/",
+        "https://riverlifepgh.org/riverfront-guide/north-shore-riverfront-park-trail/",
+        "https://rideprt.org/Services/riding-the-t/",
+        "https://www.pittsburghpa.gov/Recreation-Events/CitiParks/Our-Parks",
+        "https://www.observatory.pitt.edu/directions",
+        "https://www.observatory.pitt.edu/events/public-tours",
+        "https://www.visitpittsburgh.com/blog/instagram-worthy-spots-in-pittsburgh/"
+      ],
+      "related_links": [
+        "/news/pittsburgh-inclines-guide-monongahela-duquesne"
+      ],
+      "source_check": {
+        "date": "2026-12-29",
+        "summary": "Compared eight Pittsburgh views, two trails, station locations, fares, accessibility and winter hours. Verified budget allocations and separated 2027 work from places open to visitors."
+      },
+      "original_publication_date": "2026-09-24",
+      "previous_version": "Existing local article or service guide updated at its original address.",
+      "follow_up_due_review": {
+        "performed": "2026-12-29",
+        "observation": "Compared eight Pittsburgh views, two trails, station locations, fares, accessibility and winter hours. Verified budget allocations and separated 2027 work from places open to visitors.",
+        "next_check": "2027-01-04"
+      },
+      "follow_up_completed_on": "2026-12-29",
+      "search_console": {
+        "status": "Awaiting direct inspection",
+        "next_check": "2027-01-02",
+        "performance_baseline": {
+          "source": "Google Search Console Web in Chrome. Exact URL in one exact group of three pages.",
+          "start": "2026-11-30",
+          "end": "2026-12-27",
+          "clicks": 1,
+          "impressions": 530,
+          "ctr_percent": 0.2,
+          "average_position": 11.0,
+          "next_check": "2027-01-29"
+        }
+      }
+    },
+    {
+      "section": "news",
+      "slug": "phat-bagel-bloomfield-custom-menu-guide",
+      "url": "https://www.thepittsburghwire.com/news/phat-bagel-bloomfield-custom-menu-guide",
+      "status": "updated_verified",
+      "production_commit": "a4a007279b2b46d3bd78ad21ed65824a2fb9a1de",
+      "content_review": "Checked regular Toast hours and the six mini bagels after opening. Replaced the group deadline with two six-person pickup calculations including the minimum shortfall and compared $106 and $137 boxes.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/phat-bagel-bloomfield-custom-menu-guide",
+        "verified_at": "2026-12-29T12:42:59.407966+00:00",
+        "http": 200,
+        "words": 3684,
+        "body_sha256": "76c3fe245db70aee3399432874e30047bb450bafbcecbab5febc0f7905a0df36",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-29"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_after_four_lead_paragraphs": 3420,
+        "rendered_html_paragraph_count_with_jumps": 3718,
+        "visible_paragraph_words_chrome": 3684,
+        "count_note": "Counted visible main paragraphs. Excluded headings, related links and surrounding layout.",
+        "horizontal_overflow_px": 0,
+        "broken_fragment_targets": 0,
+        "main_sitemap_occurrences": 1,
+        "news_sitemap_occurrences": 0,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission.",
+        "brave_at": "2026-12-29T12:43:20.999Z",
+        "date_modified": "2026-12-29"
+      },
+      "follow_up_check_from": "2026-12-31",
+      "follow_up": "Public ordering rechecked after Tuesday opening. The two-shift example replaces the expired December 31 deadline. Check holiday hours before the Dec 31 counter opens.",
+      "follow_up_sources": [
+        "https://www.ezcater.com/catering/phat-bagel-3",
+        "https://toast.app/r/phatbagel/order",
+        "https://phatbagel.com/order",
+        "https://phatbagel.com/menu/phatbagel/group_3b5748a7-2fb7-47ed-9bc6-e6ceff553605/item-bagel-with-spread-build-your-own_3517d3ad-e6bf-4719-945a-d57c42ce4d9a",
+        "https://phatbagel.com/menu/phatbagel/group_3b5748a7-2fb7-47ed-9bc6-e6ceff553605/item-bagel-with-butter_7311d4fa-d6a3-495e-9532-2d233b25ccad",
+        "https://phatbagel.com/menu/phatbagel/group_3b5748a7-2fb7-47ed-9bc6-e6ceff553605/item-bagel-with-spread-classic-combos_6fa35f36-640c-48a1-96cd-88e118eacebc",
+        "https://phatbagel.com/menu/phatbagel/group_f5af9bcc-679f-4a38-9f81-ad31e8580fa8/item-breakfast-sandwich_8bd4e8c7-2c89-4269-9e67-8e5b96d4efdc",
+        "https://phatbagel.com/menu/phatbagel/group_d49284a7-39e7-459c-ba70-b4814acb8747/item-half-dozen-bagels_83b308d5-28ef-493a-b216-3c93ce99b70b",
+        "https://phatbagel.com/menu/phatbagel/group_d49284a7-39e7-459c-ba70-b4814acb8747/item-dozen-bagels-use-promo-code-dozenbagels_cba50b3a-707c-49ce-9821-e12b8229d743",
+        "https://phatbagel.com/menu/",
+        "https://phatbagel.com/menu/phatbagel/group_0b350be0-f247-46fd-a261-1b96b48fa845/item-12-dozen-mini-bagels_eeb0b1d2-d3ef-46fb-877e-81e61fb2dcf4",
+        "https://www.gofundme.com/f/bring-phat-bagel-to-life-support-dexters-vision",
+        "https://phatbagel.com/",
+        "https://www.creativechemco.com/"
+      ],
+      "related_links": [
+        "/directory/phat-bagel-bloomfield/",
+        "/news/creative-chem-co-bloomfield-coworking-pittsburgh/",
+        "/news/best-things-to-do-bloomfield-pittsburgh/"
+      ],
+      "source_check": {
+        "date": "2026-12-29",
+        "summary": "Checked regular Toast hours and the six mini bagels after opening. Replaced the group deadline with two six-person pickup calculations including the minimum shortfall and compared $106 and $137 boxes."
+      },
+      "original_publication_date": "2026-10-13",
+      "previous_version": "Existing local article or service guide updated at its original address.",
+      "follow_up_due_review": {
+        "performed": "2026-12-29",
+        "observation": "Checked regular Toast hours and the six mini bagels after opening. Replaced the group deadline with two six-person pickup calculations including the minimum shortfall and compared $106 and $137 boxes.",
+        "next_check": "2026-12-31"
+      },
+      "follow_up_completed_on": "2026-12-29",
+      "search_console": {
+        "status": "Awaiting direct inspection",
+        "next_check": "2027-01-02",
+        "coverage_note": "Second check of today’s Bloomfield prices and ordering window. Retain the original batch’s measurements."
+      }
+    },
+    {
+      "section": "news",
+      "slug": "pittsburgh-electronics-recycling-tv-computer-drop-off-january-2027",
+      "url": "https://www.thepittsburghwire.com/news/pittsburgh-electronics-recycling-tv-computer-drop-off-january-2027",
+      "status": "published_verified",
+      "production_commit": "a4a007279b2b46d3bd78ad21ed65824a2fb9a1de",
+      "content_review": "Opened the public calendar a second time at 7:17 a.m. Pittsburgh time. Recounted all three December slots and both January days. Reconciled 8 + 24 + 24 + 23 + 12 = 91 starts without reserving any.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/pittsburgh-electronics-recycling-tv-computer-drop-off-january-2027",
+        "verified_at": "2026-12-29T12:42:59.413225+00:00",
+        "http": 200,
+        "words": 3385,
+        "body_sha256": "77b847d6c54b230c72930670c840cc72b426b8fbb6e867ffc5a7a4918be78093",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-29"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_after_four_lead_paragraphs": 3188,
+        "rendered_html_paragraph_count_with_jumps": 3405,
+        "visible_paragraph_words_chrome": 3385,
+        "count_note": "Counted visible main paragraphs. Excluded headings, related links and surrounding layout.",
+        "horizontal_overflow_px": 0,
+        "broken_fragment_targets": 0,
+        "main_sitemap_occurrences": 1,
+        "news_sitemap_occurrences": 1,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission.",
+        "brave_at": "2026-12-29T12:43:22.479Z",
+        "date_modified": "2026-12-29"
+      },
+      "follow_up_check_from": "2026-12-29",
+      "follow_up": "Checked public start times again at 7:17 a.m. December 29, including 35 from 5 p.m. forward in the January windows. Recheck before 2:30 p.m., remove December pickup choices by 5:20 p.m. and check again December 30 and January 5.",
+      "follow_up_sources": [
+        "https://www.pittsburghpa.gov/Resident-Services/Trash-Recycling/Drop-Off-Info-Additional-Resources/Electronic-Waste-and-Household-Hazardous-Waste-Disposal",
+        "https://nobleenviro.com/Pittsburgh/",
+        "https://app.acuityscheduling.com/schedule.php?owner=18776701&calendarID=6717808",
+        "https://nobleenviro.com/Pittsburgh/#pitt-weekly-drop",
+        "https://www.pittsburghpa.gov/Resident-Services/311/Contacting-311",
+        "https://nobleenvironmentalspecialtyrecycling.myshopify.com/products/computer-monitor",
+        "https://nobleenvironmentalspecialtyrecycling.myshopify.com/products/computers",
+        "https://nobleenvironmentalspecialtyrecycling.myshopify.com/",
+        "https://evolutionecycling.com/residential-drop-offs/",
+        "https://www.guardianstorage.com/free-electronic-recycling/",
+        "https://evolutionecycling.com/services/electronic-recycling/tvs-and-television-equipment-crt/",
+        "https://www.goodwillswpa.org/donate/computers/",
+        "https://www.goodwillswpa.org/donate/goods/donation-center-locations/",
+        "https://consumer.ftc.gov/articles/how-remove-your-personal-information-you-get-rid-your-computer",
+        "https://consumer.ftc.gov/articles/how-remove-your-personal-information-you-get-rid-your-phone",
+        "https://www.pittsburghpa.gov/Resident-Services/Trash-Recycling/Drop-Off-Info-Additional-Resources/Recycling-Drop-Off-Locations",
+        "https://www.alleghenycounty.us/Services/Health-Department/Waste-and-Water-Related-Programs/Recycling",
+        "https://www.pa.gov/agencies/dep/programs-and-services/waste-programs/recycling-in-pennsylvania/electronics-recycling/electronics-collection-programs"
+      ],
+      "related_links": [
+        "/neighborhoods/lawrenceville/",
+        "/news/pittsburgh-center-for-creative-reuse-january-donations-2027",
+        "/news/pittsburgh-christmas-tree-recycling-drop-off-scout-pickup-2026-2027",
+        "/news/westmoreland-cleanways-recycling-drop-off-fees-guide"
+      ],
+      "source_check": {
+        "date": "2026-12-29",
+        "summary": "Opened the public calendar a second time at 7:17 a.m. Pittsburgh time. Recounted all three December slots and both January days. Reconciled 8 + 24 + 24 + 23 + 12 = 91 starts without reserving any."
+      },
+      "original_publication_date": "2026-12-29",
+      "previous_version": "Same-day update after the initial December 29 publication.",
+      "follow_up_due_review": {
+        "performed": "2026-12-29",
+        "observation": "Opened the public calendar a second time at 7:17 a.m. Pittsburgh time. Recounted all three December slots and both January days. Reconciled 8 + 24 + 24 + 23 + 12 = 91 starts without reserving any.",
+        "next_check": "2026-12-29"
+      },
+      "search_console": {
+        "status": "Awaiting direct inspection",
+        "next_check": "2027-01-02",
+        "coverage_note": "Repeat check. Use initial article baseline if present. The electronic waste report first appeared December 29."
+      }
+    }
+  ],
+  "search_submission_receipts": {
+    "date": "2026-12-29",
+    "indexnow": {
+      "http_status": 200,
+      "canonical_urls": [
+        "https://www.thepittsburghwire.com/news/zara-ross-park-mall-first-pittsburgh-store",
+        "https://www.thepittsburghwire.com/news/gray-swan-ai-security-40m-series-a-shadyside",
+        "https://www.thepittsburghwire.com/news/best-pittsburgh-overlooks-scenic-views",
+        "https://www.thepittsburghwire.com/news/phat-bagel-bloomfield-custom-menu-guide",
+        "https://www.thepittsburghwire.com/news/pittsburgh-electronics-recycling-tv-computer-drop-off-january-2027"
+      ],
+      "receipts": [
+        {
+          "urls": [
+            "https://www.thepittsburghwire.com/news/zara-ross-park-mall-first-pittsburgh-store",
+            "https://www.thepittsburghwire.com/news/gray-swan-ai-security-40m-series-a-shadyside",
+            "https://www.thepittsburghwire.com/news/best-pittsburgh-overlooks-scenic-views",
+            "https://www.thepittsburghwire.com/news/phat-bagel-bloomfield-custom-menu-guide",
+            "https://www.thepittsburghwire.com/news/pittsburgh-electronics-recycling-tv-computer-drop-off-january-2027"
+          ],
+          "submitted": "2026-12-29T12:42:59.877826+00:00",
+          "key_checked": true,
+          "http": 200,
+          "response": ""
+        }
+      ]
+    },
+    "brave": {
+      "directly_accepted_urls": [
+        "https://www.thepittsburghwire.com/news/zara-ross-park-mall-first-pittsburgh-store",
+        "https://www.thepittsburghwire.com/news/gray-swan-ai-security-40m-series-a-shadyside",
+        "https://www.thepittsburghwire.com/news/best-pittsburgh-overlooks-scenic-views",
+        "https://www.thepittsburghwire.com/news/phat-bagel-bloomfield-custom-menu-guide",
+        "https://www.thepittsburghwire.com/news/pittsburgh-electronics-recycling-tv-computer-drop-off-january-2027"
+      ],
+      "confirmation": "Success. Thank you for your submission.",
+      "confirmations": [
+        {
+          "url": "https://www.thepittsburghwire.com/news/zara-ross-park-mall-first-pittsburgh-store",
+          "confirmed_at": "2026-12-29T12:43:16.533Z",
+          "confirmation": "Success. Thank you for your submission."
+        },
+        {
+          "url": "https://www.thepittsburghwire.com/news/gray-swan-ai-security-40m-series-a-shadyside",
+          "confirmed_at": "2026-12-29T12:43:18.030Z",
+          "confirmation": "Success. Thank you for your submission."
+        },
+        {
+          "url": "https://www.thepittsburghwire.com/news/best-pittsburgh-overlooks-scenic-views",
+          "confirmed_at": "2026-12-29T12:43:19.515Z",
+          "confirmation": "Success. Thank you for your submission."
+        },
+        {
+          "url": "https://www.thepittsburghwire.com/news/phat-bagel-bloomfield-custom-menu-guide",
+          "confirmed_at": "2026-12-29T12:43:20.999Z",
+          "confirmation": "Success. Thank you for your submission."
+        },
+        {
+          "url": "https://www.thepittsburghwire.com/news/pittsburgh-electronics-recycling-tv-computer-drop-off-january-2027",
+          "confirmed_at": "2026-12-29T12:43:22.479Z",
+          "confirmation": "Success. Thank you for your submission."
+        }
+      ]
+    },
+    "follow_up_batches": [
+      {
+        "date": "2026-12-29",
+        "urls": [
+          "https://www.thepittsburghwire.com/news/",
+          "https://www.thepittsburghwire.com/news/real-estate/",
+          "https://www.thepittsburghwire.com/news/business/",
+          "https://www.thepittsburghwire.com/news/neighborhoods/"
+        ],
+        "indexnow_http_status": 200,
+        "brave_direct_confirmed": true,
+        "receipts": [
+          {
+            "url": "https://www.thepittsburghwire.com/news/",
+            "confirmed_at": "2026-12-29T12:43:23.969Z",
+            "confirmation": "Success. Thank you for your submission."
+          },
+          {
+            "url": "https://www.thepittsburghwire.com/news/real-estate/",
+            "confirmed_at": "2026-12-29T12:43:25.446Z",
+            "confirmation": "Success. Thank you for your submission."
+          },
+          {
+            "url": "https://www.thepittsburghwire.com/news/business/",
+            "confirmed_at": "2026-12-29T12:43:26.913Z",
+            "confirmation": "Success. Thank you for your submission."
+          },
+          {
+            "url": "https://www.thepittsburghwire.com/news/neighborhoods/",
+            "confirmed_at": "2026-12-29T12:43:28.396Z",
+            "confirmation": "Success. Thank you for your submission."
+          }
+        ]
+      }
+    ]
+  },
+  "direct_brave_remaining": 0,
+  "updated_navigation": {
+    "verification": [
+      {
+        "url": "https://www.thepittsburghwire.com/news/",
+        "status": 200,
+        "canonical": "https://www.thepittsburghwire.com/news/",
+        "verified": "2026-12-29T12:42:59.162315+00:00",
+        "linked": [
+          "https://www.thepittsburghwire.com/news/zara-ross-park-mall-first-pittsburgh-store",
+          "https://www.thepittsburghwire.com/news/gray-swan-ai-security-40m-series-a-shadyside",
+          "https://www.thepittsburghwire.com/news/best-pittsburgh-overlooks-scenic-views",
+          "https://www.thepittsburghwire.com/news/phat-bagel-bloomfield-custom-menu-guide",
+          "https://www.thepittsburghwire.com/news/pittsburgh-electronics-recycling-tv-computer-drop-off-january-2027"
+        ],
+        "links_match": true
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/news/real-estate/",
+        "status": 200,
+        "canonical": "https://www.thepittsburghwire.com/news/real-estate/",
+        "verified": "2026-12-29T12:42:59.112409+00:00",
+        "linked": [
+          "https://www.thepittsburghwire.com/news/zara-ross-park-mall-first-pittsburgh-store"
+        ],
+        "links_match": true
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/news/business/",
+        "status": 200,
+        "canonical": "https://www.thepittsburghwire.com/news/business/",
+        "verified": "2026-12-29T12:42:59.204941+00:00",
+        "linked": [
+          "https://www.thepittsburghwire.com/news/gray-swan-ai-security-40m-series-a-shadyside",
+          "https://www.thepittsburghwire.com/news/phat-bagel-bloomfield-custom-menu-guide",
+          "https://www.thepittsburghwire.com/news/pittsburgh-electronics-recycling-tv-computer-drop-off-january-2027"
+        ],
+        "links_match": true
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/news/neighborhoods/",
+        "status": 200,
+        "canonical": "https://www.thepittsburghwire.com/news/neighborhoods/",
+        "verified": "2026-12-29T12:42:59.168595+00:00",
+        "linked": [
+          "https://www.thepittsburghwire.com/news/gray-swan-ai-security-40m-series-a-shadyside",
+          "https://www.thepittsburghwire.com/news/best-pittsburgh-overlooks-scenic-views",
+          "https://www.thepittsburghwire.com/news/pittsburgh-electronics-recycling-tv-computer-drop-off-january-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-zoo-kamin-gift-orangutans-2026",
+          "https://www.thepittsburghwire.com/news/pittsburgh-symphony-library-concerts-2027-hill-district",
+          "https://www.thepittsburghwire.com/neighborhoods"
+        ],
+        "links_match": true
+      }
+    ],
+    "indexnow_http": 200,
+    "brave_direct_confirmed": true,
+    "submitted": "2026-12-29T12:42:59.855181+00:00",
+    "receipt": {
+      "urls": [
+        "https://www.thepittsburghwire.com/news/",
+        "https://www.thepittsburghwire.com/news/real-estate/",
+        "https://www.thepittsburghwire.com/news/business/",
+        "https://www.thepittsburghwire.com/news/neighborhoods/"
+      ],
+      "submitted": "2026-12-29T12:42:59.855181+00:00",
+      "key_checked": true,
+      "http": 200,
+      "response": ""
+    },
+    "scope": "Verified all section pages and the five story links on the news archive. The neighborhood newsroom has six links with confirmed 200 status and exact canonical destinations."
+  },
+  "performance_windows": {
+    "method": "Google Search Console Web in Chrome, verified property, exact page filters. Empty rows excluded, never inferred as zeros. Both periods precede this release.",
+    "previous": "2026-11-02 to 2026-11-29",
+    "latest": "2026-11-30 to 2026-12-27",
+    "previous_rows": {
+      "https://www.thepittsburghwire.com/news/gray-swan-ai-security-40m-series-a-shadyside": {
+        "clicks": 8,
+        "impressions": 747,
+        "ctr_percent": 1.1,
+        "average_position": 7.5
+      },
+      "https://www.thepittsburghwire.com/news/zara-ross-park-mall-first-pittsburgh-store": {
+        "clicks": 7,
+        "impressions": 1315,
+        "ctr_percent": 0.5,
+        "average_position": 9.2
+      },
+      "https://www.thepittsburghwire.com/news/best-pittsburgh-overlooks-scenic-views": {
+        "clicks": 0,
+        "impressions": 584,
+        "ctr_percent": 0.0,
+        "average_position": 9.0
+      }
+    },
+    "latest_rows": {
+      "https://www.thepittsburghwire.com/news/gray-swan-ai-security-40m-series-a-shadyside": {
+        "clicks": 6,
+        "impressions": 998,
+        "ctr_percent": 0.6,
+        "average_position": 6.4
+      },
+      "https://www.thepittsburghwire.com/news/zara-ross-park-mall-first-pittsburgh-store": {
+        "clicks": 5,
+        "impressions": 801,
+        "ctr_percent": 0.6,
+        "average_position": 8.7
+      },
+      "https://www.thepittsburghwire.com/news/best-pittsburgh-overlooks-scenic-views": {
+        "clicks": 1,
+        "impressions": 530,
+        "ctr_percent": 0.2,
+        "average_position": 11.0
+      }
+    }
+  },
+  "preflight": {
+    "repeatable_search_benchmarks": {
+      "measurement": "Google Web in Chrome, ten linked results near Zelienople, PA. Location and nearby competitors retained. Repeat January 5 and 29.",
+      "entries": [
+        {
+          "slug": "zara-ross-park-mall-first-pittsburgh-store",
+          "section": "news",
+          "canonical_url": "https://www.thepittsburghwire.com/news/zara-ross-park-mall-first-pittsburgh-store",
+          "query": "Zara Ross Park Mall opening date",
+          "next_check": "2027-01-05",
+          "baseline": {
+            "captured_utc": "2026-12-29T12:23:22.238Z",
+            "wire_web_result_position": 10,
+            "wire_article_position": 10,
+            "footer_location": "Zelienople, Pennsylvania -",
+            "links": [
+              {
+                "text": "As Ross Park Mall adds an international fashion retailer, it ...",
+                "url": "https://www.cbsnews.com/pittsburgh/news/ross-park-mall-adds-zara-in-2028-pittsburgh/",
+                "host": "www.cbsnews.com"
+              },
+              {
+                "text": "Zara Pittsburgh Opening Date",
+                "url": "https://www.instagram.com/popular/zara-pittsburgh-opening-date/?hl=en",
+                "host": "www.instagram.com"
+              },
+              {
+                "text": "Zara to open first Pittsburgh-area store at Ross Park Mall",
+                "url": "https://www.axios.com/local/pittsburgh/2026/08/20/zara-ross-park-mall-store-pittsburgh",
+                "host": "www.axios.com"
+              },
+              {
+                "text": "Zara Coming to Pittsburgh: Ross Park Mall Opening Details",
+                "url": "https://www.facebook.com/fb-answers/zara-coming-to-pittsburgh/",
+                "host": "www.facebook.com"
+              },
+              {
+                "text": "Popular fashion brand to open first Pittsburgh-area store",
+                "url": "https://www.wpxi.com/news/local/popular-fashion-brand-open-first-pittsburgh-area-store/ADCQS44TLZHVNJQ6MY4RJOM4WE/",
+                "host": "www.wpxi.com"
+              },
+              {
+                "text": "Ross Park Mall adding several new stores over next 2 years",
+                "url": "https://www.audacy.com/kdkaradio/news/local/ross-park-mall-2678420716",
+                "host": "www.audacy.com"
+              },
+              {
+                "text": "Global fashion giant Zara heads to Ross Park Mall in 2028",
+                "url": "https://www.usatoday.com/story/news/2026/08/24/global-fashion-giant-zara-heads-to-ross-park-mall-in-2028/91447245007/",
+                "host": "www.usatoday.com"
+              },
+              {
+                "text": "Ross Park Mall® - A Shopping Center In Pittsburgh, PA - Simon",
+                "url": "https://www.simon.com/mall/ross-park-mall",
+                "host": "www.simon.com"
+              },
+              {
+                "text": "ZARA IS COMING TO PITTSBURGH!! 😍🛍️✨ And yes, it's ...",
+                "url": "https://www.instagram.com/reel/DcSCT9lC0Hy/",
+                "host": "www.instagram.com"
+              },
+              {
+                "text": "Zara Picks Ross Park Mall for First Pittsburgh-Area Store",
+                "url": "https://www.thepittsburghwire.com/news/zara-ross-park-mall-first-pittsburgh-store",
+                "host": "www.thepittsburghwire.com"
+              }
+            ]
+          }
+        },
+        {
+          "slug": "gray-swan-ai-security-40m-series-a-shadyside",
+          "section": "news",
+          "canonical_url": "https://www.thepittsburghwire.com/news/gray-swan-ai-security-40m-series-a-shadyside",
+          "query": "Gray Swan AI Pittsburgh jobs",
+          "next_check": "2027-01-05",
+          "baseline": {
+            "captured_utc": "2026-12-29T12:23:32.593Z",
+            "wire_web_result_position": null,
+            "wire_article_position": null,
+            "footer_location": "Zelienople, Pennsylvania -",
+            "links": [
+              {
+                "text": "Careers at Gray Swan",
+                "url": "https://www.grayswan.ai/careers",
+                "host": "www.grayswan.ai"
+              },
+              {
+                "text": "Gray Swan Ai jobs in Pittsburgh, PA",
+                "url": "https://www.indeed.com/q-gray-swan-ai-l-pittsburgh,-pa-jobs.html",
+                "host": "www.indeed.com"
+              },
+              {
+                "text": "Gray Swan AI",
+                "url": "https://jobs.ashbyhq.com/Gray%20Swan%20AI",
+                "host": "jobs.ashbyhq.com"
+              },
+              {
+                "text": "Gray Swan Jobs in Pittsburgh (6000+ Open Roles)",
+                "url": "https://www.linkedin.com/jobs/gray-swan-jobs-pittsburgh-pa",
+                "host": "www.linkedin.com"
+              },
+              {
+                "text": "Gray Swan: Jobs in Pittsburgh",
+                "url": "https://www.metaintro.com/company/gray-swan/jobs/in-pittsburgh",
+                "host": "www.metaintro.com"
+              },
+              {
+                "text": "5 gray swan jobs in Pittsburgh, PA, December 2026",
+                "url": "https://www.glassdoor.co.uk/Job/pittsburgh-gray-swan-jobs-SRCH_IL.0,10_IC1152990_KO11,20.htm",
+                "host": "www.glassdoor.co.uk"
+              },
+              {
+                "text": "Gray Swan Jobs, Employment",
+                "url": "https://www.indeed.com/q-gray-swan-jobs.html",
+                "host": "www.indeed.com"
+              },
+              {
+                "text": "Senior Software Engineer (Pittsburgh) at Gray Swan AI",
+                "url": "https://hiringcafe.com/job/senior-software-engineer-pittsburgh-gray-swan-ai-pittsburgh-8qwvbg90k4wctubj",
+                "host": "hiringcafe.com"
+              },
+              {
+                "text": "Gray Swan Careers & Jobs (12 Open)",
+                "url": "https://moledao.io/companies/grayswan/jobs/",
+                "host": "moledao.io"
+              },
+              {
+                "text": "Jobs at Gray Swan AI: Explore current Opportunities",
+                "url": "https://wellfound.com/company/gray-swan-ai/jobs",
+                "host": "wellfound.com"
+              }
+            ]
+          }
+        },
+        {
+          "slug": "best-pittsburgh-overlooks-scenic-views",
+          "section": "news",
+          "canonical_url": "https://www.thepittsburghwire.com/news/best-pittsburgh-overlooks-scenic-views",
+          "query": "best Pittsburgh overlooks and scenic views",
+          "next_check": "2027-01-05",
+          "baseline": {
+            "captured_utc": "2026-12-29T12:23:42.961Z",
+            "wire_web_result_position": null,
+            "wire_article_position": null,
+            "footer_location": "Zelienople, Pennsylvania -",
+            "links": [
+              {
+                "text": "Must-See Pittsburgh Views",
+                "url": "https://www.visitpittsburgh.com/blog/must-see-pittsburgh-views/",
+                "host": "www.visitpittsburgh.com"
+              },
+              {
+                "text": "Where are the best views of Pittsburgh?",
+                "url": "https://www.reddit.com/r/pittsburgh/comments/16lkvuu/where_are_the_best_views_of_pittsburgh/",
+                "host": "www.reddit.com"
+              },
+              {
+                "text": "30 Views of Pittsburgh's Skyline You Need to See",
+                "url": "https://www.discovertheburgh.com/lesser-known-views-of-pittsburgh/",
+                "host": "www.discovertheburgh.com"
+              },
+              {
+                "text": "Grandview Overlook - All You SHOULD Know Before ...",
+                "url": "https://www.tripadvisor.com/Attraction_Review-g53449-d12876678-Reviews-Grandview_Overlook-Pittsburgh_Pennsylvania.html",
+                "host": "www.tripadvisor.com"
+              },
+              {
+                "text": "Mount Washington Overlook | Pennsylvania",
+                "url": "https://www.visitpa.com/listing/mount-washington-overlook/213/",
+                "host": "www.visitpa.com"
+              },
+              {
+                "text": "25 Epic Locations for Photos of the Pittsburgh Skyline",
+                "url": "https://uncoveringpa.com/locations-for-photos-downtown-pittsburgh",
+                "host": "uncoveringpa.com"
+              },
+              {
+                "text": "TOP 10 BEST Overlooks in Pittsburgh, PA - (2026 Guide)",
+                "url": "https://www.yelp.com/search?find_desc=Overlooks&find_loc=Pittsburgh%2C+PA",
+                "host": "www.yelp.com"
+              },
+              {
+                "text": "Fineview Overlook Pittsburgh Skyline View From The Other ...",
+                "url": "https://www.facebook.com/johnnypittsburghofficial/videos/fineview-overlook-308-catoma-street-has-a-spectacular-view-of-pittsburgh-from-a/1219418770743945/",
+                "host": "www.facebook.com"
+              },
+              {
+                "text": "Emerald View Park",
+                "url": "https://pittsburghparks.org/explore-your-parks/regional-parks/emerald-view-park/",
+                "host": "pittsburghparks.org"
+              },
+              {
+                "text": "35 best trails with scenic views in Pittsburgh",
+                "url": "https://www.alltrails.com/us/pennsylvania/pittsburgh/views",
+                "host": "www.alltrails.com"
+              }
+            ]
+          }
+        }
+      ]
+    }
+  },
+  "rank_sampling_limits": "Recorded only positions in the ten linked headings returned at one location. Benchmarks are pre-edit measurements. Recheck Jan. 5 and 29 including location and competing publishers.",
+  "local_navigation": {
+    "name": "Pittsburgh Neighborhood News",
+    "text": "What’s happening in Pittsburgh neighborhoods\nHighland Park. The Pittsburgh Zoo received a $22.5 million gift. See which habitats and outdoor theater the Kamins are helping to build.\nMount Washington. Two inclines take you to different ends of Grandview Avenue. Compare Pittsburgh overlooks by the view you want, how you’ll get there and when the park closes.\nBakery Square. Gray Swan’s new office has room for a growing team. We checked which jobs let candidates work in Pittsburgh.\nStrip District. Check electronics drop-off times on Railroad Street and see which items the city program accepts for free.\nHill District. See where Pittsburgh Symphony musicians play at local libraries in 2027, starting with a string quartet in the Hill District.\n\nFind your neighborhood for city services, recreation centers and local contacts.",
+    "urls": [
+      "/news/pittsburgh-zoo-kamin-gift-orangutans-2026",
+      "/news/best-pittsburgh-overlooks-scenic-views",
+      "/news/gray-swan-ai-security-40m-series-a-shadyside",
+      "/news/pittsburgh-electronics-recycling-tv-computer-drop-off-january-2027",
+      "/news/pittsburgh-symphony-library-concerts-2027-hill-district",
+      "/neighborhoods"
+    ],
+    "width": 0,
+    "height": 607,
+    "visible": true,
+    "canonical": "https://www.thepittsburghwire.com/news/neighborhoods/",
+    "words": 5836,
+    "status": [
+      [
+        "/news/pittsburgh-zoo-kamin-gift-orangutans-2026",
+        200,
+        true,
+        true
+      ],
+      [
+        "/news/best-pittsburgh-overlooks-scenic-views",
+        200,
+        true,
+        true
+      ],
+      [
+        "/news/gray-swan-ai-security-40m-series-a-shadyside",
+        200,
+        true,
+        true
+      ],
+      [
+        "/news/pittsburgh-electronics-recycling-tv-computer-drop-off-january-2027",
+        200,
+        true,
+        true
+      ],
+      [
+        "/news/pittsburgh-symphony-library-concerts-2027-hill-district",
+        200,
+        true,
+        true
+      ],
+      [
+        "/neighborhoods",
+        200,
+        true,
+        true
+      ]
+    ],
+    "baseline": [
+      "https://www.thepittsburghwire.com/news/neighborhoods/\t0\t116\t0%\t15.7",
+      "https://www.thepittsburghwire.com/news/neighborhoods/\t0\t25\t0%\t28.5"
+    ]
+  },
+  "follow_up_evidence": {
+    "recycling_checks": [
+      {
+        "utc": "2026-12-29T12:17:14.438Z",
+        "times": [
+          "5:20 PM",
+          "5:35 PM",
+          "5:45 PM"
+        ]
+      },
+      {
+        "utc": "2026-12-29T12:17:19.310Z",
+        "times": [
+          "2:50 PM",
+          "2:55 PM",
+          "3:00 PM",
+          "3:05 PM",
+          "3:10 PM",
+          "3:15 PM",
+          "3:20 PM",
+          "3:25 PM",
+          "3:30 PM",
+          "3:35 PM",
+          "3:40 PM",
+          "3:45 PM",
+          "3:50 PM",
+          "3:55 PM",
+          "4:00 PM",
+          "4:05 PM",
+          "4:10 PM",
+          "4:15 PM",
+          "4:20 PM",
+          "4:25 PM",
+          "4:30 PM",
+          "4:35 PM",
+          "4:40 PM",
+          "4:45 PM",
+          "4:50 PM",
+          "4:55 PM",
+          "5:05 PM",
+          "5:10 PM",
+          "5:15 PM",
+          "5:20 PM",
+          "5:25 PM",
+          "5:30 PM",
+          "5:35 PM",
+          "5:40 PM",
+          "5:45 PM",
+          "5:50 PM",
+          "5:55 PM",
+          "6:00 PM",
+          "6:05 PM",
+          "6:10 PM",
+          "6:15 PM",
+          "6:20 PM",
+          "6:25 PM"
+        ]
+      },
+      {
+        "utc": "2026-12-29T12:17:21.182Z",
+        "times": [
+          "2:30 PM",
+          "2:35 PM",
+          "2:40 PM",
+          "2:45 PM",
+          "2:50 PM",
+          "2:55 PM",
+          "3:00 PM",
+          "3:05 PM",
+          "3:10 PM",
+          "3:15 PM",
+          "3:20 PM",
+          "3:25 PM",
+          "3:30 PM",
+          "3:35 PM",
+          "3:40 PM",
+          "3:45 PM",
+          "3:50 PM",
+          "3:55 PM",
+          "4:00 PM",
+          "4:05 PM",
+          "4:10 PM",
+          "4:15 PM",
+          "4:20 PM",
+          "4:25 PM",
+          "4:30 PM",
+          "4:35 PM",
+          "4:40 PM",
+          "4:45 PM",
+          "4:50 PM",
+          "4:55 PM",
+          "5:00 PM",
+          "5:05 PM",
+          "5:10 PM",
+          "5:15 PM",
+          "5:20 PM",
+          "5:25 PM",
+          "5:30 PM",
+          "5:35 PM",
+          "5:40 PM",
+          "5:45 PM",
+          "5:50 PM",
+          "5:55 PM",
+          "6:00 PM",
+          "6:05 PM",
+          "6:10 PM",
+          "6:15 PM",
+          "6:20 PM",
+          "6:25 PM"
+        ]
+      }
+    ],
+    "bakery": "Toast displayed the weekday opening, 1:45 closing and $7 six-pack. The group order service listed six egg and cheddar sandwiches for $53 and a $100 delivery minimum.",
+    "retained_urls": [
+      "https://www.thepittsburghwire.com/news/phat-bagel-bloomfield-custom-menu-guide",
+      "https://www.thepittsburghwire.com/news/pittsburgh-electronics-recycling-tv-computer-drop-off-january-2027"
+    ]
+  },
+  "verified_build": {
+    "initial": "a4a007279b2b46d3bd78ad21ed65824a2fb9a1de",
+    "directory_link_correction": "a4a007279b2b46d3bd78ad21ed65824a2fb9a1de",
+    "archives": [
+      "/news/",
+      "/news/real-estate/",
+      "/news/business/",
+      "/news/neighborhoods/"
+    ],
+    "timing": "Both changes were live together when verified. The directory link was confirmed against the slashless canonical before either submission."
+  }
+}
