@@ -1,0 +1,664 @@
+{
+  "date": "2026-12-28",
+  "status": "published_verified",
+  "production_commit": "40235b842077a63c66e69e458475a20a16269eb8",
+  "quality_check": "Production body, sitemap, canonical and mobile Chrome paragraph checks. Each article exceeded 2000 words after excluding the first four paragraphs.",
+  "entries": [
+    {
+      "section": "news",
+      "slug": "pittsburgh-united-way-january-grants-2027-food-falk-allegheny-county",
+      "url": "https://www.thepittsburghwire.com/news/pittsburgh-united-way-january-grants-2027-food-falk-allegheny-county",
+      "status": "published_verified",
+      "production_commit": "40235b842077a63c66e69e458475a20a16269eb8",
+      "content_review": "Checked United Way’s four official programs and account walkthrough. Distinguished January 8 and 15 openings, eligibility in five counties, restricted funding histories and the dated 2026 table. Local worked calculations identified as examples.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/pittsburgh-united-way-january-grants-2027-food-falk-allegheny-county",
+        "verified_at": "2026-12-29T04:56:05.999549+00:00",
+        "http": 200,
+        "words": 2473,
+        "body_sha256": "096f9a6c3afc3a669db826954e9ec09a1f167be397970c120b2240e211889dd0",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-28"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_after_four_lead_paragraphs": 2276,
+        "rendered_html_paragraph_count_with_jumps": 2500,
+        "visible_paragraph_words_chrome": 2473,
+        "count_note": "Counted visible main paragraphs. Excluded headings, related links and surrounding layout.",
+        "horizontal_overflow_px": 0,
+        "broken_fragment_targets": 0,
+        "main_sitemap_occurrences": 1,
+        "news_sitemap_occurrences": 1,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission.",
+        "brave_at": "2026-12-29T04:56:48.229Z",
+        "date_modified": "2026-12-28"
+      },
+      "follow_up_check_from": "2027-01-04",
+      "follow_up": "Check the United Way calendar and four programs for updated food or Falk instructions and a dated rapid response reopening. Recheck Jan 8, Jan 15, Feb 8 and Feb 19. Verify live application status and cutoff hours.",
+      "follow_up_sources": [
+        "https://unitedwayswpa.org/grant-opportunities/",
+        "https://unitedwayswpa.org/grant-opportunities/community-food-solutions/",
+        "https://unitedwayswpa.org/content/uploads/2025/01/CFS-Application-Walkthrough.pdf",
+        "https://unitedwayswpa.org/grant-opportunities/falk/",
+        "https://unitedwayswpa.org/grant-opportunities/beyond-the-classroom/",
+        "https://unitedwayswpa.org/grant-opportunities/meeting-the-moment/"
+      ],
+      "related_links": [
+        "/news/pittsburgh-school-break-january-18-20-camps-frick-scholarship-2027",
+        "/news/pittsburgh-foundation-fall-grants-food-access-arts-december-2026",
+        "/news/pittsburgh-foundation-grants-eligibility-portal-guide"
+      ],
+      "source_check": {
+        "date": "2026-12-28",
+        "summary": "Checked United Way’s four official programs and account walkthrough. Distinguished January 8 and 15 openings, eligibility in five counties, restricted funding histories and the dated 2026 table. Local worked calculations identified as examples."
+      },
+      "original_publication_date": "2026-12-28",
+      "search_console": {
+        "status": "Pending direct inspection",
+        "next_check": "2026-12-31"
+      }
+    },
+    {
+      "section": "news",
+      "slug": "pittsburgh-foundation-grants-eligibility-portal-guide",
+      "url": "https://www.thepittsburghwire.com/news/pittsburgh-foundation-grants-eligibility-portal-guide",
+      "status": "updated_verified",
+      "production_commit": "40235b842077a63c66e69e458475a20a16269eb8",
+      "content_review": "Rechecked Foundation grant calendar, fall recipients, eligibility, reporting interval, fiscal sponsor rules and application screens. Kept 2026 dates out of 2027 deadlines.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/pittsburgh-foundation-grants-eligibility-portal-guide",
+        "verified_at": "2026-12-29T04:56:06.008673+00:00",
+        "http": 200,
+        "words": 2585,
+        "body_sha256": "eccb1b00013923e50b7b8cb9935344dbd2956a5f282fbc07902f29ecf5fc0dbd",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-28"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_after_four_lead_paragraphs": 2378,
+        "rendered_html_paragraph_count_with_jumps": 2612,
+        "visible_paragraph_words_chrome": 2585,
+        "count_note": "Counted visible main paragraphs. Excluded headings, related links and surrounding layout.",
+        "horizontal_overflow_px": 0,
+        "broken_fragment_targets": 0,
+        "main_sitemap_occurrences": 1,
+        "news_sitemap_occurrences": 0,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission.",
+        "brave_at": "2026-12-29T04:56:53.176Z",
+        "date_modified": "2026-12-28"
+      },
+      "follow_up_check_from": "2027-01-04",
+      "follow_up": "Recheck the Foundation’s calendar and portal for 2027 dates. Keep past grant cycles separate from scholarship applications.",
+      "follow_up_sources": [
+        "https://pittsburghfoundation.org/grant-opps",
+        "https://pittsburghfoundation.org/news/fall2026grants",
+        "https://pittsburghfoundation.org/grantguidelines",
+        "https://pittsburghfoundation.org/basicneeds",
+        "https://pittsburghfoundation.org/small-and-mighty-grants",
+        "https://pittsburghfoundation.org/grantfaqs",
+        "https://pittsburghfoundation.org/operating-eligibility",
+        "https://pittsburghfoundation.org/fiscalsponsor",
+        "https://pittsburghfoundation.org/howtoapplyforgrants",
+        "https://www.grantinterface.com/Home/Logon?urlkey=pittsburgh"
+      ],
+      "related_links": [
+        "/news/pittsburgh-foundation-fall-grants-food-access-arts-december-2026",
+        "/news/pittsburgh-foundation-trade-school-scholarship-2027"
+      ],
+      "source_check": {
+        "date": "2026-12-28",
+        "summary": "Rechecked Foundation grant calendar, fall recipients, eligibility, reporting interval, fiscal sponsor rules and application screens. Kept 2026 dates out of 2027 deadlines."
+      },
+      "original_publication_date": "2026-10-13",
+      "follow_up_completed_on": "2026-12-28",
+      "previous_version": "Existing editorial page. Persistent URL and actual reporting update date.",
+      "search_console": {
+        "status": "Pending direct inspection",
+        "next_check": "2026-12-31"
+      }
+    },
+    {
+      "section": "news",
+      "slug": "pittsburgh-commercial-facade-grant-program-77-businesses",
+      "url": "https://www.thepittsburghwire.com/news/pittsburgh-commercial-facade-grant-program-77-businesses",
+      "status": "updated_verified",
+      "production_commit": "40235b842077a63c66e69e458475a20a16269eb8",
+      "content_review": "Checked URA December review against grant announcement, published rules, closed status and winter advising options. Retained initial Shadyside reporting. Detailed payment examples distinguish deposits and reimbursement.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/pittsburgh-commercial-facade-grant-program-77-businesses",
+        "verified_at": "2026-12-29T04:56:06.015580+00:00",
+        "http": 200,
+        "words": 2682,
+        "body_sha256": "cd898a892f55870111e58fb8af0413052c58fc236a578882d7b551ab46fefdb4",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-28"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_after_four_lead_paragraphs": 2483,
+        "rendered_html_paragraph_count_with_jumps": 2705,
+        "visible_paragraph_words_chrome": 2682,
+        "count_note": "Counted visible main paragraphs. Excluded headings, related links and surrounding layout.",
+        "horizontal_overflow_px": 0,
+        "broken_fragment_targets": 0,
+        "main_sitemap_occurrences": 1,
+        "news_sitemap_occurrences": 0,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission.",
+        "brave_at": "2026-12-29T04:56:58.109Z",
+        "date_modified": "2026-12-28"
+      },
+      "follow_up_check_from": "2027-01-04",
+      "follow_up": "Check URA program status and all listed local advice routes for a 2027 date, retain 2026 terms with clear labels.",
+      "follow_up_sources": [
+        "https://www.ura.org/pages/facade-program",
+        "https://www.kardsunlimited.com/pittsburgh/p/from-farmland-to-cardshop-a-history-of-shadyside-through-the-windows-of-5522-walnut-street-by-jason-kirin",
+        "https://www.kardsunlimited.com/about-contact",
+        "https://www.pittsburghpa.gov/News-articles/Homepage/City-of-Pittsburgh-and-URA-More-Than-Double-Main-Main-Commercial-Fa%C3%A7ade-Grant-Funding-Awarding-1.13-Million-to-77-Recipients",
+        "https://www.ura.org/news/city-of-pittsburgh-and-ura-more-than-double-main-main-commercial-facade-grant-funding-awarding-1-13-million-to-77-recipients",
+        "https://www.ura.org/news/city-and-ura-announce-600-000-major-main-main-partnership-to-renovate-facades-in-the-east-ohio-street-business-district",
+        "https://www.ura.org/news/reflections-on-a-year-of-progress-in-pittsburgh",
+        "https://www.ura.org/media/W1siZiIsIjIwMjYvMDQvMTMvM25nOXJ0N3ltNF9Db21tZXJjaWFsX0ZhY2FkZV9HcmFudF9Qcm9ncmFtX0d1aWRlbGluZXNfQXByaWxfMjAyNi5wZGYiXV0/Commercial%20Facade%20Grant%20Program%20Guidelines_April%202026.pdf",
+        "https://www.ura.org/media/W1siZiIsIjIwMjYvMDQvMTMvN2t3MjFodDd2cF9VUkFfRmFjYWRlX0Rlc2lnbl9HdWlkZWxpbmVzX0FwcmlsXzIwMjYucGRmIl1d/URA%20Facade%20Design%20Guidelines_April%202026.pdf",
+        "https://www.ura.org/pages/access-to-capital"
+      ],
+      "related_links": [
+        "/news/best-things-to-do-shadyside-pittsburgh/",
+        "/news/pittsburgh-historic-district-design-guidelines-december-2026",
+        "/news/homewood-entrepreneur-fridays-free-small-business-consulting"
+      ],
+      "source_check": {
+        "date": "2026-12-28",
+        "summary": "Checked URA December review against grant announcement, published rules, closed status and winter advising options. Retained initial Shadyside reporting. Detailed payment examples distinguish deposits and reimbursement."
+      },
+      "original_publication_date": "2026-08-28",
+      "follow_up_completed_on": "2026-12-28",
+      "previous_version": "Existing editorial page. Persistent URL and actual reporting update date.",
+      "search_console": {
+        "status": "Pending direct inspection",
+        "next_check": "2026-12-31"
+      }
+    },
+    {
+      "section": "news",
+      "slug": "hill-district-reinvestment-fund-youth-workforce-grants-2026",
+      "url": "https://www.thepittsburghwire.com/news/hill-district-reinvestment-fund-youth-workforce-grants-2026",
+      "status": "updated_verified",
+      "production_commit": "40235b842077a63c66e69e458475a20a16269eb8",
+      "content_review": "Compared May and October URA board minutes with the original release. Checked $176,460 across seven grant ceilings, career and literacy contacts, arts activities and January dates.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/hill-district-reinvestment-fund-youth-workforce-grants-2026",
+        "verified_at": "2026-12-29T04:56:06.021851+00:00",
+        "http": 200,
+        "words": 2536,
+        "body_sha256": "2a7ee002218ce53291858f5274ee68401ddeb18dbdb777a89f15ed70ff221b63",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-28"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_after_four_lead_paragraphs": 2362,
+        "rendered_html_paragraph_count_with_jumps": 2563,
+        "visible_paragraph_words_chrome": 2536,
+        "count_note": "Counted visible main paragraphs. Excluded headings, related links and surrounding layout.",
+        "horizontal_overflow_px": 0,
+        "broken_fragment_targets": 0,
+        "main_sitemap_occurrences": 1,
+        "news_sitemap_occurrences": 0,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission.",
+        "brave_at": "2026-12-29T04:57:03.044Z",
+        "date_modified": "2026-12-28"
+      },
+      "follow_up_check_from": "2027-01-04",
+      "follow_up": "Recheck the Hill District program contacts, library times, January dates and URA grant program status. Retain cumulative ceilings.",
+      "follow_up_sources": [
+        "https://www.ura.org/news/ura-board-advances-new-youth-and-workforce-opportunities-in-the-hill-district-through-community-driven-fund",
+        "https://www.ura.org/media/W1siZiIsIjIwMjYvMDcvMDYvMzM3NmcyN3Joa19NQVlfMjAyNl9VUkFfUkVHVUxBUl9CT0FSRF9NRUVUSU5HX01JTlVURVNfRklOQUwucGRmIl1d/MAY%202026%20URA%20REGULAR%20BOARD%20MEETING%20MINUTES%20-%20FINAL.pdf#page=4",
+        "https://www.ura.org/media/W1siZiIsIjIwMjYvMTEvMTMvOGcwc2I0cjE4eV9PQ1RPQkVSXzIwMjZfVVJBX1JFR1VMQVJfQk9BUkRfTUVFVElOR19NSU5VVEVTX19GSU5BTC5wZGYiXV0/OCTOBER_2026_URA_REGULAR_BOARD_MEETING_MINUTES_-FINAL.pdf#page=12",
+        "https://www.centerthatcares.org/opportunities",
+        "https://www.centerthatcares.org/out-of-school-time-education",
+        "https://pghcsi.org/events/month/2027-01/",
+        "https://www.rifpittsburgh.org/book-babies-1",
+        "https://www.5678hdat.org/academy",
+        "https://pittsburghfoundation.org/scholarship/10782",
+        "https://pittsburghsymphony.org/production/111300/pso-in-the-libraries-clp-hill-district",
+        "https://aclalibraries.org/clp-hill-district/",
+        "https://www.ura.org/pages/board-meeting-notices-agendas-and-minutes",
+        "https://www.ura.org/pages/greater-hill-district-neighborhood-reinvestment-fund-initiatives",
+        "https://www.ura.org/pages/lower-hill-lerta-greater-hill-district-neighborhood-reinvestment-fund"
+      ],
+      "related_links": [
+        "/news/pittsburgh-free-job-prep-school-oakland-january-2027-pcsi-incentive",
+        "/news/pittsburgh-foundation-trade-school-scholarship-2027",
+        "/news/pittsburgh-symphony-library-concerts-2027-hill-district"
+      ],
+      "source_check": {
+        "date": "2026-12-28",
+        "summary": "Compared May and October URA board minutes with the original release. Checked $176,460 across seven grant ceilings, career and literacy contacts, arts activities and January dates."
+      },
+      "original_publication_date": "2026-05-19",
+      "follow_up_completed_on": "2026-12-28",
+      "previous_version": "Existing editorial page. Persistent URL and actual reporting update date.",
+      "search_console": {
+        "status": "Pending direct inspection",
+        "next_check": "2026-12-31"
+      }
+    }
+  ],
+  "search_submission_receipts": {
+    "date": "2026-12-28",
+    "indexnow": {
+      "http_status": 200,
+      "canonical_urls": [
+        "https://www.thepittsburghwire.com/news/pittsburgh-united-way-january-grants-2027-food-falk-allegheny-county",
+        "https://www.thepittsburghwire.com/news/pittsburgh-foundation-grants-eligibility-portal-guide",
+        "https://www.thepittsburghwire.com/news/pittsburgh-commercial-facade-grant-program-77-businesses",
+        "https://www.thepittsburghwire.com/news/hill-district-reinvestment-fund-youth-workforce-grants-2026"
+      ],
+      "receipts": [
+        {
+          "urls": [
+            "https://www.thepittsburghwire.com/news/pittsburgh-united-way-january-grants-2027-food-falk-allegheny-county",
+            "https://www.thepittsburghwire.com/news/pittsburgh-foundation-grants-eligibility-portal-guide",
+            "https://www.thepittsburghwire.com/news/pittsburgh-commercial-facade-grant-program-77-businesses",
+            "https://www.thepittsburghwire.com/news/hill-district-reinvestment-fund-youth-workforce-grants-2026"
+          ],
+          "submitted": "2026-12-29T04:56:06.641337+00:00",
+          "key_checked": true,
+          "http": 200,
+          "response": ""
+        }
+      ]
+    },
+    "brave": {
+      "directly_accepted_urls": [
+        "https://www.thepittsburghwire.com/news/pittsburgh-united-way-january-grants-2027-food-falk-allegheny-county",
+        "https://www.thepittsburghwire.com/news/pittsburgh-foundation-grants-eligibility-portal-guide",
+        "https://www.thepittsburghwire.com/news/pittsburgh-commercial-facade-grant-program-77-businesses",
+        "https://www.thepittsburghwire.com/news/hill-district-reinvestment-fund-youth-workforce-grants-2026"
+      ],
+      "confirmation": "Success. Thank you for your submission.",
+      "confirmations": [
+        {
+          "url": "https://www.thepittsburghwire.com/news/pittsburgh-united-way-january-grants-2027-food-falk-allegheny-county",
+          "confirmed_at": "2026-12-29T04:56:48.229Z",
+          "confirmation": "Success. Thank you for your submission."
+        },
+        {
+          "url": "https://www.thepittsburghwire.com/news/pittsburgh-foundation-grants-eligibility-portal-guide",
+          "confirmed_at": "2026-12-29T04:56:53.176Z",
+          "confirmation": "Success. Thank you for your submission."
+        },
+        {
+          "url": "https://www.thepittsburghwire.com/news/pittsburgh-commercial-facade-grant-program-77-businesses",
+          "confirmed_at": "2026-12-29T04:56:58.109Z",
+          "confirmation": "Success. Thank you for your submission."
+        },
+        {
+          "url": "https://www.thepittsburghwire.com/news/hill-district-reinvestment-fund-youth-workforce-grants-2026",
+          "confirmed_at": "2026-12-29T04:57:03.044Z",
+          "confirmation": "Success. Thank you for your submission."
+        }
+      ]
+    },
+    "follow_up_batches": [
+      {
+        "date": "2026-12-28",
+        "urls": [
+          "https://www.thepittsburghwire.com/",
+          "https://www.thepittsburghwire.com/news/",
+          "https://www.thepittsburghwire.com/news/development/",
+          "https://www.thepittsburghwire.com/news/neighborhoods/",
+          "https://www.thepittsburghwire.com/news/business/",
+          "https://www.thepittsburghwire.com/news/people/"
+        ],
+        "indexnow_http_status": 200,
+        "brave_direct_confirmed": true,
+        "receipts": [
+          {
+            "url": "https://www.thepittsburghwire.com/",
+            "confirmed_at": "2026-12-29T04:57:08.010Z",
+            "confirmation": "Success. Thank you for your submission."
+          },
+          {
+            "url": "https://www.thepittsburghwire.com/news/",
+            "confirmed_at": "2026-12-29T04:57:12.943Z",
+            "confirmation": "Success. Thank you for your submission."
+          },
+          {
+            "url": "https://www.thepittsburghwire.com/news/development/",
+            "confirmed_at": "2026-12-29T04:57:18.843Z",
+            "confirmation": "Success. Thank you for your submission."
+          },
+          {
+            "url": "https://www.thepittsburghwire.com/news/neighborhoods/",
+            "confirmed_at": "2026-12-29T04:57:23.764Z",
+            "confirmation": "Success. Thank you for your submission."
+          },
+          {
+            "url": "https://www.thepittsburghwire.com/news/business/",
+            "confirmed_at": "2026-12-29T04:57:28.710Z",
+            "confirmation": "Success. Thank you for your submission."
+          },
+          {
+            "url": "https://www.thepittsburghwire.com/news/people/",
+            "confirmed_at": "2026-12-29T04:57:32.678Z",
+            "confirmation": "Success. Thank you for your submission."
+          }
+        ]
+      }
+    ]
+  },
+  "direct_brave_remaining": 0,
+  "updated_navigation": {
+    "verification": [
+      {
+        "url": "https://www.thepittsburghwire.com/",
+        "status": 200,
+        "canonical": "https://www.thepittsburghwire.com/",
+        "verified": "2026-12-29T04:56:15.874933+00:00",
+        "linked": [
+          "https://www.thepittsburghwire.com/news/business/",
+          "https://www.thepittsburghwire.com/news/real-estate/",
+          "https://www.thepittsburghwire.com/news/development/",
+          "https://www.thepittsburghwire.com/news/people/",
+          "https://www.thepittsburghwire.com/news/union-project-pittsburgh-pottery-sale-application-january-2027",
+          "https://www.thepittsburghwire.com/news/rivers-of-steel-museum-archives-fellowship-pittsburgh-december-2026",
+          "https://www.thepittsburghwire.com/news/prt-readyfare-connectcard-pittsburgh-december-31-switch-2026",
+          "https://www.thepittsburghwire.com/news/pittsburgh-zoo-teen-docent-volunteer-application-january-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-zoo-kamin-gift-orangutans-2026",
+          "https://www.thepittsburghwire.com/news/pittsburgh-united-way-january-grants-2027-food-falk-allegheny-county",
+          "https://www.thepittsburghwire.com/news/pittsburgh-first-time-homebuyer-down-payment-assistance",
+          "https://www.thepittsburghwire.com/news/station-square-pittsburgh-redevelopment-tif-plan-december-2026",
+          "https://www.thepittsburghwire.com/news/mellon-square-smithfield-street-restaurant-grant-pittsburgh",
+          "https://www.thepittsburghwire.com/news/westmoreland-museum-mlk-day-open-house-january-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-symphony-schooltime-free-heinz-hall-bus-funding-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-pennsylvania-outdoor-corps-park-crew-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-opera-partenope-capa-tickets-january-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-marathon-free-kickoff-training-run-walk-january-9-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-library-yarn-swaps-knitting-crochet-january-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-home-child-care-course-trying-together-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-governors-school-sciences-carnegie-mellon-january-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-glass-center-scholarships-january-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-free-job-prep-school-oakland-january-2027-pcsi-incentive",
+          "https://www.thepittsburghwire.com/news/pittsburgh-foundation-trade-school-scholarship-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-foundation-fall-grants-food-access-arts-december-2026",
+          "https://www.thepittsburghwire.com/news/pittsburgh-flag-football-schenley-park-2027-registration-deadlines",
+          "https://www.thepittsburghwire.com/news/pittsburgh-ellies-pet-pantry-stuff-a-doghouse-january-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-csa-pickup-days-who-cooks-for-you-farm-january-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-concert-society-young-artist-auditions-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-clo-academy-summer-camps-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-chess-club-january-open-house-beginner-classes-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-center-for-creative-reuse-january-donations-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-botanic-garden-january-family-programs-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-allegheny-county-dog-license-2027-prices-renewal-january",
+          "https://www.thepittsburghwire.com/news/pitt-young-writers-institute-2027-pittsburgh-registration-extended-day",
+          "https://www.thepittsburghwire.com/news/phipps-winter-lights-orchids-pittsburgh-january-2027",
+          "https://www.thepittsburghwire.com/news/phipps-native-plant-conference-pittsburgh-2027",
+          "https://www.thepittsburghwire.com/news/old-allegheny-county-jail-museum-pittsburgh-visits-january-2027",
+          "https://www.thepittsburghwire.com/news/north-park-south-park-ice-skating-holiday-hours-prices-2026-2027",
+          "https://www.thepittsburghwire.com/news/north-hills-community-outreach-pantry-dates-allison-park-millvale-january-2027",
+          "https://www.thepittsburghwire.com/news/noon-years-eve-pittsburgh-kids-free-parties-december-31-2026",
+          "https://www.thepittsburghwire.com/news/national-aviary-internship-open-house-pittsburgh-january-2027",
+          "https://www.thepittsburghwire.com/news/millvale-free-guitar-classes-etna-ukulele-january-2027",
+          "https://www.thepittsburghwire.com/news/literacy-pittsburgh-tutor-training-beechview-shaler-oakland-2027",
+          "https://www.thepittsburghwire.com/news/let-freedom-sing-pittsburgh-mlk-day-kelly-strayhorn-january-2027",
+          "https://www.thepittsburghwire.com/news/transit/",
+          "https://www.thepittsburghwire.com/news/neighborhoods/",
+          "https://www.thepittsburghwire.com/news/arts-culture/",
+          "https://www.thepittsburghwire.com/news/parks/",
+          "https://www.thepittsburghwire.com/news/resident-resources/"
+        ],
+        "links_match": true
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/news/",
+        "status": 200,
+        "canonical": "https://www.thepittsburghwire.com/news/",
+        "verified": "2026-12-29T04:56:15.988428+00:00",
+        "linked": [
+          "https://www.thepittsburghwire.com/news/pittsburgh-united-way-january-grants-2027-food-falk-allegheny-county",
+          "https://www.thepittsburghwire.com/news/pittsburgh-foundation-grants-eligibility-portal-guide",
+          "https://www.thepittsburghwire.com/news/pittsburgh-commercial-facade-grant-program-77-businesses",
+          "https://www.thepittsburghwire.com/news/hill-district-reinvestment-fund-youth-workforce-grants-2026"
+        ],
+        "links_match": true
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/news/development/",
+        "status": 200,
+        "canonical": "https://www.thepittsburghwire.com/news/development/",
+        "verified": "2026-12-29T04:56:15.947229+00:00",
+        "linked": [
+          "https://www.thepittsburghwire.com/news/pittsburgh-commercial-facade-grant-program-77-businesses"
+        ],
+        "links_match": true
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/news/neighborhoods/",
+        "status": 200,
+        "canonical": "https://www.thepittsburghwire.com/news/neighborhoods/",
+        "verified": "2026-12-29T04:56:15.918588+00:00",
+        "linked": [
+          "https://www.thepittsburghwire.com/news/hill-district-reinvestment-fund-youth-workforce-grants-2026"
+        ],
+        "links_match": true
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/news/business/",
+        "status": 200,
+        "canonical": "https://www.thepittsburghwire.com/news/business/",
+        "verified": "2026-12-29T04:56:15.924483+00:00",
+        "linked": [
+          "https://www.thepittsburghwire.com/news/pittsburgh-foundation-grants-eligibility-portal-guide"
+        ],
+        "links_match": true
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/news/people/",
+        "status": 200,
+        "canonical": "https://www.thepittsburghwire.com/news/people/",
+        "verified": "2026-12-29T04:56:16.158861+00:00",
+        "linked": [
+          "https://www.thepittsburghwire.com/news/pittsburgh-united-way-january-grants-2027-food-falk-allegheny-county"
+        ],
+        "links_match": true
+      }
+    ],
+    "indexnow_http": 200,
+    "brave_direct_confirmed": true,
+    "submitted": "2026-12-29T04:56:16.755710+00:00",
+    "receipt": {
+      "urls": [
+        "https://www.thepittsburghwire.com/",
+        "https://www.thepittsburghwire.com/news/",
+        "https://www.thepittsburghwire.com/news/development/",
+        "https://www.thepittsburghwire.com/news/neighborhoods/",
+        "https://www.thepittsburghwire.com/news/business/",
+        "https://www.thepittsburghwire.com/news/people/"
+      ],
+      "submitted": "2026-12-29T04:56:16.755710+00:00",
+      "key_checked": true,
+      "http": 200,
+      "response": ""
+    },
+    "scope": "Production story cards on the city home, newsroom and four section archives. Verified deployed links."
+  },
+  "reader_routes": [],
+  "preflight": {
+    "repeatable_search_benchmarks": {
+      "measurement": "Chrome Google Web. Record exact story and first Wire host separately. Record the three highest linked results by publisher, location and date. Benchmark only when linked results are readable.",
+      "entries": [
+        {
+          "slug": "pittsburgh-united-way-january-grants-2027-food-falk-allegheny-county",
+          "section": "news",
+          "query": "United Way Pittsburgh food grants January 2027 Community Food Solutions",
+          "canonical_url": "https://www.thepittsburghwire.com/news/pittsburgh-united-way-january-grants-2027-food-falk-allegheny-county",
+          "next_check": "2027-01-04",
+          "capture": "Compare the same search in Chrome. Record date and actual Google location, at most ten readable page links and first competing operator, Wire site and target URL separately. Keep any location change visible and repeat January 28.",
+          "baseline": {
+            "captured_utc": "2026-12-29T04:55:47.173Z",
+            "wire_web_result_position": null,
+            "wire_article_position": null,
+            "wire_article_on_first_page": false,
+            "footer_location": "Zelienople, Pennsylvania",
+            "linked_web_headings_seen": 9,
+            "top_three_hosts": [
+              "unitedwayswpa.org",
+              "unitedwayswpa.org",
+              "unitedwayswpa.org"
+            ],
+            "display_heading": "",
+            "scope": "Direct Google in Chrome Web pws=0. Some old titles observed. No gain attributed to new release. Include original dates and changed seasonal nature at comparison."
+          }
+        },
+        {
+          "slug": "pittsburgh-foundation-grants-eligibility-portal-guide",
+          "section": "news",
+          "query": "Pittsburgh Foundation 2027 grant application eligibility portal",
+          "canonical_url": "https://www.thepittsburghwire.com/news/pittsburgh-foundation-grants-eligibility-portal-guide",
+          "next_check": "2027-01-04",
+          "capture": "Compare the same search in Chrome. Record date and actual Google location, at most ten readable page links and first competing operator, Wire site and target URL separately. Keep any location change visible and repeat January 28.",
+          "baseline": {
+            "captured_utc": "2026-12-29T04:55:53.572Z",
+            "wire_web_result_position": 8,
+            "wire_article_position": 8,
+            "wire_article_on_first_page": true,
+            "footer_location": "Zelienople, Pennsylvania",
+            "linked_web_headings_seen": 9,
+            "top_three_hosts": [
+              "pittsburghfoundation.org",
+              "pittsburghfoundation.org",
+              "www.grantinterface.com"
+            ],
+            "display_heading": "Pittsburgh Foundation Grants: Eligibility, Deadlines and Portal ...",
+            "scope": "Direct Google in Chrome Web pws=0. Some old titles observed. No gain attributed to new release. Include original dates and changed seasonal nature at comparison."
+          }
+        },
+        {
+          "slug": "pittsburgh-commercial-facade-grant-program-77-businesses",
+          "section": "news",
+          "query": "Pittsburgh URA facade grants 77 businesses storefront application 2027",
+          "canonical_url": "https://www.thepittsburghwire.com/news/pittsburgh-commercial-facade-grant-program-77-businesses",
+          "next_check": "2027-01-04",
+          "capture": "Compare the same search in Chrome. Record date and actual Google location, at most ten readable page links and first competing operator, Wire site and target URL separately. Keep any location change visible and repeat January 28.",
+          "baseline": {
+            "captured_utc": "2026-12-29T04:56:00.761Z",
+            "wire_web_result_position": null,
+            "wire_article_position": null,
+            "wire_article_on_first_page": false,
+            "footer_location": "Zelienople, Pennsylvania",
+            "linked_web_headings_seen": 9,
+            "top_three_hosts": [
+              "www.ura.org",
+              "www.pittsburghpa.gov",
+              "www.ura.org"
+            ],
+            "display_heading": "",
+            "scope": "Direct Google in Chrome Web pws=0. Some old titles observed. No gain attributed to new release. Include original dates and changed seasonal nature at comparison."
+          }
+        },
+        {
+          "slug": "hill-district-reinvestment-fund-youth-workforce-grants-2026",
+          "section": "news",
+          "query": "Hill District youth workforce grants Career Compass URA Pittsburgh",
+          "canonical_url": "https://www.thepittsburghwire.com/news/hill-district-reinvestment-fund-youth-workforce-grants-2026",
+          "next_check": "2027-01-04",
+          "capture": "Compare the same search in Chrome. Record date and actual Google location, at most ten readable page links and first competing operator, Wire site and target URL separately. Keep any location change visible and repeat January 28.",
+          "baseline": {
+            "captured_utc": "2026-12-29T04:56:05.493Z",
+            "wire_web_result_position": null,
+            "wire_article_position": null,
+            "wire_article_on_first_page": false,
+            "footer_location": "Zelienople, Pennsylvania",
+            "linked_web_headings_seen": 9,
+            "top_three_hosts": [
+              "www.ura.org",
+              "www.ura.org",
+              "www.ura.org"
+            ],
+            "display_heading": "",
+            "scope": "Direct Google in Chrome Web pws=0. Some old titles observed. No gain attributed to new release. Include original dates and changed seasonal nature at comparison."
+          }
+        }
+      ]
+    },
+    "publication_snapshot": [
+      {
+        "term": "United Way Pittsburgh food grants January 2027 Community Food Solutions",
+        "checked": "2026-12-29T04:55:47.173Z",
+        "footer_location": "Zelienople, Pennsylvania",
+        "target": "https://www.thepittsburghwire.com/news/pittsburgh-united-way-january-grants-2027-food-falk-allegheny-county",
+        "wire_article": null,
+        "headings_seen": 9,
+        "top_three_hosts": [
+          "unitedwayswpa.org",
+          "unitedwayswpa.org",
+          "unitedwayswpa.org"
+        ]
+      },
+      {
+        "term": "Pittsburgh Foundation 2027 grant application eligibility portal",
+        "checked": "2026-12-29T04:55:53.572Z",
+        "footer_location": "Zelienople, Pennsylvania",
+        "target": "https://www.thepittsburghwire.com/news/pittsburgh-foundation-grants-eligibility-portal-guide",
+        "wire_article": 8,
+        "headings_seen": 9,
+        "top_three_hosts": [
+          "pittsburghfoundation.org",
+          "pittsburghfoundation.org",
+          "www.grantinterface.com"
+        ]
+      },
+      {
+        "term": "Pittsburgh URA facade grants 77 businesses storefront application 2027",
+        "checked": "2026-12-29T04:56:00.761Z",
+        "footer_location": "Zelienople, Pennsylvania",
+        "target": "https://www.thepittsburghwire.com/news/pittsburgh-commercial-facade-grant-program-77-businesses",
+        "wire_article": null,
+        "headings_seen": 9,
+        "top_three_hosts": [
+          "www.ura.org",
+          "www.pittsburghpa.gov",
+          "www.ura.org"
+        ]
+      },
+      {
+        "term": "Hill District youth workforce grants Career Compass URA Pittsburgh",
+        "checked": "2026-12-29T04:56:05.493Z",
+        "footer_location": "Zelienople, Pennsylvania",
+        "target": "https://www.thepittsburghwire.com/news/hill-district-reinvestment-fund-youth-workforce-grants-2026",
+        "wire_article": null,
+        "headings_seen": 9,
+        "top_three_hosts": [
+          "www.ura.org",
+          "www.ura.org",
+          "www.ura.org"
+        ]
+      }
+    ]
+  },
+  "newsroom_evidence": {
+    "clock": "December 28, Pittsburgh time",
+    "sources": [
+      "Checked United Way’s four official programs and account walkthrough. Distinguished January 8 and 15 openings, eligibility in five counties, restricted funding histories and the dated 2026 table. Local worked calculations identified as examples.",
+      "Rechecked Foundation grant calendar, fall recipients, eligibility, reporting interval, fiscal sponsor rules and application screens. Kept 2026 dates out of 2027 deadlines.",
+      "Checked URA December review against grant announcement, published rules, closed status and winter advising options. Retained initial Shadyside reporting. Detailed payment examples distinguish deposits and reimbursement.",
+      "Compared May and October URA board minutes with the original release. Checked $176,460 across seven grant ceilings, career and literacy contacts, arts activities and January dates."
+    ],
+    "search": "Direct Google in Chrome with personalization disabled. 2026-12-28 short first page benchmark during publication, before any documented recrawl. The Pittsburgh Foundation appeared at position eight. Repeat on January 4."
+  }
+}
