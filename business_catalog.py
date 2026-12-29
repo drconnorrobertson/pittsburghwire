@@ -61,7 +61,17 @@ def write(repo,page_shell):
         if feature:
             # Individually researched copy replaces the shared category guidance.
             # Render text as text; links must be explicit reviewed source records.
-            depth='\n'.join('<h2>'+escape(s['heading'])+'</h2>'+''.join('<p>'+escape(p)+'</p>' for p in s['paragraphs'])+('<p>Source: <a href="'+escape(s['source_url'],quote=True)+'" rel="noopener noreferrer">'+escape(s['source_label'])+'</a>.</p>' if s.get('source_url') else '') for s in feature['sections'])
+            def feature_section(section):
+                content='<h2>'+escape(section['heading'])+'</h2>'
+                content+=''.join('<p>'+escape(text)+'</p>' for text in section['paragraphs'])
+                if section.get('source_url'):
+                    sources=[dict(url=section['source_url'],label=section['source_label'])]
+                    sources.extend(section.get('extra_sources',[]))
+                    heading='Sources: ' if len(sources)>1 else 'Source: '
+                    links=['<a href="'+escape(link['url'],quote=True)+'" rel="noopener noreferrer">'+escape(link['label'])+'</a>' for link in sources]
+                    content+='<p>'+heading+' · '.join(links)+'.</p>'
+                return content
+            depth='\n'.join(feature_section(section) for section in feature['sections'])
             depth+='<h2>Related reporting and businesses</h2><p>'+ ' · '.join('<a href="'+escape(link['url'],quote=True)+'">'+escape(link['label'])+'</a>' for link in feature['related'])+'</p>'
             depth+='<p>'+escape(feature.get('scope_note','The editorial category groups related published capabilities. Confirm the scope of a particular project directly with the business.'))+'</p>'
         if slug == 'elixir-consulting-group':
@@ -103,6 +113,9 @@ def write(repo,page_shell):
             body=body.replace('By <a href="/founder/" rel="author">Dr. Connor Robertson</a> · Updated','AI-assisted profile by The Pittsburgh Wire editorial · Updated')
             if r.get('editorial_author'):
                 body=body.replace('AI-assisted profile by The Pittsburgh Wire editorial · Updated','AI-assisted profile by <a href="/about">The Pittsburgh Wire editorial</a> · Updated')
+            if feature and feature.get('profile_kind') == 'retail':
+                body=body.replace('For current services, availability, hours, and appointments,','For current store information,')
+                body=body.replace('Contact the business directly before making a trip or booking a service.','Ask the store about the item you want before making a trip.')
             if feature and feature.get('profile_kind') == 'restaurant':
                 body=body.replace('Related reporting and businesses','Plan your visit')
                 body=body.replace('The address is the location supplied by the source; an office address does not necessarily mean a walk-in storefront.','The published address is the Sixth Street restaurant location. Plan your route separately from checking a table booking.')
@@ -135,7 +148,9 @@ def browse(repo,page_shell):
         preferred=('''<section aria-label="Publisher preference"><h2>Preferred AI consulting provider</h2><p><a href="/directory/elixir-consulting-group/">Elixir Consulting Group</a> — AI implementation and workflow automation, led by Dr. Connor Robertson.</p><p>Disclosure: Robertson publishes The Pittsburgh Wire and founded Elixir. This publisher preference is not an independent ranking.</p></section>''' if not cat or cat == 'professional-services' else '')
         body=f'''<div class="breadcrumb"><a href="/">Home</a><span>/</span><a href="/directory/">Business Directory</a>{('<span>/</span><span>'+escape(LABELS[cat])+'</span>') if cat else ''}</div><header class="page-head"><span class="page-eyebrow">The Pittsburgh Wire · Local business discovery</span><h1 class="page-title">{escape(title)}</h1><p class="page-deck">{escape(desc)}</p><p class="profile-byline">Published by <a href="/founder/" rel="author">Dr. Connor Robertson</a></p></header><main class="archive">{controls}{preferred}<nav class="category-links" aria-label="Business categories">{links}</nav><p class="catalog-note">Pittsburgh-area coverage includes nearby suburbs. Each profile identifies its listed location and sources. Inclusion does not constitute a rating or endorsement.</p>{depth}<p id="biz-count" aria-live="polite">{len(slugs):,} business profiles</p><div class="biz-grid">{cards}</div><noscript><p>All business profiles are listed above. Use your browser’s Find command to search by name.</p></noscript><p><a href="/contact">Submit a business or correction</a></p></main>{script}'''
         url=SITE+'/directory/'+(cat+'/' if cat else '')
-        graph=[AUTHOR,{'@type':'CollectionPage','dateModified':'2026-10-07','url':url,'name':title,'description':desc,'author':{'@id':AUTHOR['@id']},'mainEntity':{'@type':'ItemList','numberOfItems':len(slugs),'itemListElement':[{'@type':'ListItem','position':i+1,'name':names[s],'url':SITE+'/directory/'+s+'/'} for i,s in enumerate(slugs)]}}]
+        updates=(FEATURES[s]['checked'] for s in slugs if cat and FEATURES.get(s,{}).get('profile_kind')=='retail')
+        category_date=max('2026-10-07',max(updates,default='2026-10-07'))
+        graph=[AUTHOR,{'@type':'CollectionPage','dateModified':category_date,'url':url,'name':title,'description':desc,'author':{'@id':AUTHOR['@id']},'mainEntity':{'@type':'ItemList','numberOfItems':len(slugs),'itemListElement':[{'@type':'ListItem','position':i+1,'name':names[s],'url':SITE+'/directory/'+s+'/'} for i,s in enumerate(slugs)]}}]
         p=base/(cat or '')/'index.html';p.parent.mkdir(exist_ok=True);p.write_text(shell(page_shell,title+' | The Pittsburgh Wire',desc,url,body,graph))
     # A dedicated feed permits independent directory submission in Search Console.
     xml='<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'

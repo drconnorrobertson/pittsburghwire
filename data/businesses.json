@@ -97843,35 +97843,37 @@
     }
   },
   "ebisu-life-cranberry-planned": {
-    "name": "Ebisu Life Cranberry — Planned",
+    "name": "Ebisu Life Store Cranberry",
     "website": "https://ebisu.us/stores",
-    "source": "https://www.cranberrytownship.org/1580/Opening-Soon",
-    "source_name": "Cranberry Township official coming-soon tenant list",
+    "source": "https://www.cranberrytownship.org/1504/Just-Opened",
+    "source_name": "Cranberry Township",
     "address": "20217 Route 19, Suite 203, Cranberry Township, PA 16066",
     "phone": "",
-    "source_category": "Announced Business Opening",
-    "checked": "2026-10-13",
+    "source_category": "Japanese-inspired lifestyle store",
+    "checked": "2026-12-29",
     "category": "retail",
     "city": "Cranberry Township",
     "source_excerpt": "",
-    "description": "The township lists this proposed Ebisu Life address as coming soon. Dated October 7 reporting describes a year-end target without an exact opening day. Confirm an operator opening announcement and local hours before visiting.",
+    "description": "Find Ebisu at 20217 Route 19, Suite 203 in Cranberry Shoppes. Check the gift assortment, capsule toys, store contacts and which details to confirm with the local team.",
     "official_research": {
       "status": "corroborated",
-      "checked": "2026-10-13",
+      "checked": "2026-12-29",
       "url": "https://ebisu.us/stores",
-      "title": "Ebisu Life Cranberry — Planned",
+      "title": "Ebisu Life Store Cranberry",
       "description_excerpt": "",
       "links": {
         "services": {
           "url": "https://ebisu.us/stores",
-          "label": "Official brand locator; confirm local opening status"
+          "label": "Ebisu Cranberry store address and contact options"
         }
       },
       "topics": [],
       "identity_tokens": [
         "ebisu-life-cranberry-planned"
       ]
-    }
+    },
+    "published": "2026-10-13",
+    "editorial_author": true
   },
   "saba-origin-coffee-cranberry-planned": {
     "name": "Saba Origin Coffee Cranberry — Planned",
