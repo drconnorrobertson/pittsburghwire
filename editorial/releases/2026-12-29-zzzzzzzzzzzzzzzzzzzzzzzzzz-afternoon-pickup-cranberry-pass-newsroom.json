@@ -1,0 +1,233 @@
+{
+  "date": "2026-12-29",
+  "status": "published_verified",
+  "production_commit": "85d876222039715d52e6c40e43a8e959276bda0d",
+  "quality_check": "Verified production, Chrome mobile paragraph counts, unchanged October 13 publication dates, December 29 update, canonicals, article links and main sitemap. No headline, deck or section metadata changes.",
+  "entries": [
+    {
+      "search_console": {
+        "status": "Awaiting direct inspection",
+        "next_check": "2027-01-02",
+        "performance_baseline": {
+          "source": "Google Search Console Web in Chrome. Exact URL in one exact group of four pages.",
+          "start": "2026-11-30",
+          "end": "2026-12-27",
+          "clicks": 0,
+          "impressions": 364,
+          "ctr_percent": 0.0,
+          "average_position": 10.9,
+          "next_check": "2027-01-29"
+        }
+      },
+      "section": "news",
+      "slug": "bela-east-liberty-vietnamese-menu-visit-guide",
+      "url": "https://www.thepittsburghwire.com/news/bela-east-liberty-vietnamese-menu-visit-guide",
+      "status": "updated_verified",
+      "production_commit": "85d876222039715d52e6c40e43a8e959276bda0d",
+      "content_review": "Checked the East Liberty operator and its linked public SpotOn menu during service on December 29. At 2:10 p.m. Eastern the same address showed 25 to 35 minutes vs 56 to 66 before opening. At 2:11 only ASAP was offered. Scheduling and delivery unavailable. Kept pickup times anchored to their observation and calculated the collection range. No order.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/bela-east-liberty-vietnamese-menu-visit-guide",
+        "verified_at": "2026-12-29T19:17:00.285967+00:00",
+        "http": 200,
+        "words": 2979,
+        "body_sha256": "da36c9d24f848d392e2b104abefa6f9226ccc0743819c4a19fd125065c96a400",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-29"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_after_four_lead_paragraphs": 2763,
+        "rendered_html_paragraph_count_with_jumps": 3015,
+        "visible_paragraph_words_chrome": 2979,
+        "count_note": "Counted visible main paragraphs. Excluded headings, related links and surrounding layout.",
+        "horizontal_overflow_px": 0,
+        "broken_fragment_targets": 0,
+        "main_sitemap_occurrences": 1,
+        "news_sitemap_occurrences": 0,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission.",
+        "brave_at": "2026-12-29T19:17:03.844Z",
+        "date_modified": "2026-12-29"
+      },
+      "follow_up_check_from": "2026-12-30",
+      "follow_up": "Check New Year’s hours before December 31 and recheck SpotOn and restaurant descriptions of wings, lunch cutoff, rice plates and pickup scheduling. Review the concert plan by January 10 and retire it after 4 p.m. Eastern.",
+      "follow_up_sources": [
+        "https://belapgh.com/",
+        "https://www.pennsylvasia.com/2026/06/vietnamese-restaurant-bela-kitchen-soft.html",
+        "https://belapgh.com/food-menu",
+        "https://order.spoton.com/pit-viet-lounge-25723/pittsburgh-pa/68f93042a5f205da00b43b72",
+        "https://cathedralofhope.org/event/cody-conley-and-friends/",
+        "https://www.rideprt.org/fares-and-payment/",
+        "https://www.rideprt.org/detours/"
+      ],
+      "related_links": [
+        "/news/east-liberty-free-cathedral-concerts-pittsburgh-january-2027",
+        "/news/dooboo-east-liberty-stationery-pickup-guide"
+      ],
+      "source_check": {
+        "date": "2026-12-29",
+        "summary": "Checked the East Liberty operator and its linked public SpotOn menu during service on December 29. At 2:10 p.m. Eastern the same address showed 25 to 35 minutes vs 56 to 66 before opening. At 2:11 only ASAP was offered. Scheduling and delivery unavailable. Kept pickup times anchored to their observation and calculated the collection range. No order."
+      },
+      "original_publication_date": "2026-10-13",
+      "previous_version": "Existing local article or service guide updated at its original address.",
+      "follow_up_due_review": {
+        "performed": "2026-12-29",
+        "observation": "Checked the East Liberty operator and its linked public SpotOn menu during service on December 29. At 2:10 p.m. Eastern the same address showed 25 to 35 minutes vs 56 to 66 before opening. At 2:11 only ASAP was offered. Scheduling and delivery unavailable. Kept pickup times anchored to their observation and calculated the collection range. No order.",
+        "next_check": "2026-12-30"
+      },
+      "follow_up_completed_on": "2026-12-29"
+    },
+    {
+      "search_console": {
+        "status": "Awaiting direct inspection",
+        "next_check": "2027-01-02",
+        "performance_baseline": {
+          "source": "Google Search Console Web in Chrome. Exact URL in one exact group of four pages.",
+          "start": "2026-11-30",
+          "end": "2026-12-27",
+          "clicks": 3,
+          "impressions": 390,
+          "ctr_percent": 0.8,
+          "average_position": 8.2,
+          "next_check": "2027-01-29"
+        }
+      },
+      "section": "news",
+      "slug": "we-rock-spectrum-cranberry-open-play-party-guide",
+      "url": "https://www.thepittsburghwire.com/news/we-rock-spectrum-cranberry-open-play-party-guide",
+      "status": "updated_verified",
+      "production_commit": "85d876222039715d52e6c40e43a8e959276bda0d",
+      "content_review": "Compared the six start dates in the public winter pass with the operator’s fixed series description and individual availability. The January 19 selection moved to January 22 and the January 29 pass offered 9:30 for $75 across three remaining dates. The single ticket omitted 9:30. Followed the prices for January 15, 22, 29 and February 5 and 12, plus January 5 and 6 programs. No reservation made.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/we-rock-spectrum-cranberry-open-play-party-guide",
+        "verified_at": "2026-12-29T19:17:00.294034+00:00",
+        "http": 200,
+        "words": 2703,
+        "body_sha256": "09ea54f1c2d63f33c839e7a16e2c14e68f2143efed549679a20b3655766c19f3",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-29"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_after_four_lead_paragraphs": 2524,
+        "rendered_html_paragraph_count_with_jumps": 2764,
+        "visible_paragraph_words_chrome": 2703,
+        "count_note": "Counted visible main paragraphs. Excluded headings, related links and surrounding layout.",
+        "horizontal_overflow_px": 0,
+        "broken_fragment_targets": 0,
+        "main_sitemap_occurrences": 1,
+        "news_sitemap_occurrences": 0,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission.",
+        "brave_at": "2026-12-29T19:17:05.340Z",
+        "date_modified": "2026-12-29"
+      },
+      "follow_up_check_from": "2026-12-30",
+      "follow_up": "Reopen December 30 play, Side by Side and December 31 event and pass listings before recommending a visit. Recheck Jan 5 toddler times, January 6 evening, the January 8 start and the January 19 versus January 29 conflict, Jan 15 and Feb 5 pricing. Retire dated examples as they pass.",
+      "follow_up_sources": [
+        "https://ecom.roller.app/werockthespectrumbutlercounty/booknow/en-us/product/1892738",
+        "https://ecom.roller.app/werockthespectrumbutlercounty/booknow/en-us/product/1968346",
+        "https://ecom.roller.app/werockthespectrumbutlercounty/booknow/en-us/product/2149753?date=2026-12-31",
+        "https://specialneedsconsortium.org/event/noon-years-eve-party/",
+        "https://werockthespectrumbutlercounty.com/contact-us/",
+        "https://werockthespectrumbutlercounty.com/frequently-asked-questions/",
+        "https://waiver.roller.app/WeRockTheSpectrumButlerCounty",
+        "https://werockthespectrumbutlercounty.com/about-us/",
+        "https://werockthespectrumbutlercounty.com/",
+        "https://ecom.roller.app/werockthespectrumbutlercounty/booknow/en-us/product/1892876",
+        "https://ecom.roller.app/werockthespectrumbutlercounty/booknow/en-us/product/1892703",
+        "https://werockthespectrumbutlercounty.com/open-play/",
+        "https://ecom.roller.app/werockthespectrumbutlercounty/booknow/en-us/product/1892811",
+        "https://ecom.roller.app/werockthespectrumbutlercounty/booknow/en-us/product/1908988",
+        "https://ecom.roller.app/werockthespectrumbutlercounty/booknow/en-us/product/2139023?date=2027-01-29",
+        "https://ecom.roller.app/werockthespectrumbutlercounty/booknow/en-us/product/2138956",
+        "https://ecom.roller.app/werockthespectrumbutlercounty/booknow/en-us/product/2139023",
+        "https://ecom.roller.app/werockthespectrumbutlercounty/booknow/en-us/product/1899438",
+        "https://ecom.roller.app/werockthespectrumbutlercounty/booknow/en-us/home",
+        "https://werockthespectrumbutlercounty.com/we-rock-care/",
+        "https://www.butlercountypa.gov/423/Early-Intervention-Program",
+        "https://werockthespectrumbutlercounty.com/birthday-parties-private-playdates/",
+        "https://ecom.roller.app/werockthespectrumbutlercounty/booknow/en-us/product/1892909",
+        "https://ecom.roller.app/werockthespectrumbutlercounty/booknow/en-us/product/1892912",
+        "https://ecom.roller.app/werockthespectrumbutlercounty/booknow/en-us/product/1892921",
+        "https://ecom.roller.app/werockthespectrumbutlercounty/booknow/en-us/product/1892918",
+        "https://werockthespectrumbutlercounty.com/field-trips/"
+      ],
+      "related_links": [
+        "/news/noon-years-eve-pittsburgh-kids-free-parties-december-31-2026"
+      ],
+      "source_check": {
+        "date": "2026-12-29",
+        "summary": "Compared the six start dates in the public winter pass with the operator’s fixed series description and individual availability. The January 19 selection moved to January 22 and the January 29 pass offered 9:30 for $75 across three remaining dates. The single ticket omitted 9:30. Followed the prices for January 15, 22, 29 and February 5 and 12, plus January 5 and 6 programs. No reservation made."
+      },
+      "original_publication_date": "2026-10-13",
+      "previous_version": "Existing local article or service guide updated at its original address.",
+      "follow_up_due_review": {
+        "performed": "2026-12-29",
+        "observation": "Compared the six start dates in the public winter pass with the operator’s fixed series description and individual availability. The January 19 selection moved to January 22 and the January 29 pass offered 9:30 for $75 across three remaining dates. The single ticket omitted 9:30. Followed the prices for January 15, 22, 29 and February 5 and 12, plus January 5 and 6 programs. No reservation made.",
+        "next_check": "2026-12-30"
+      },
+      "follow_up_completed_on": "2026-12-29"
+    }
+  ],
+  "search_submission_receipts": {
+    "date": "2026-12-29",
+    "indexnow": {
+      "http_status": 200,
+      "canonical_urls": [
+        "https://www.thepittsburghwire.com/news/bela-east-liberty-vietnamese-menu-visit-guide",
+        "https://www.thepittsburghwire.com/news/we-rock-spectrum-cranberry-open-play-party-guide"
+      ],
+      "receipts": [
+        {
+          "urls": [
+            "https://www.thepittsburghwire.com/news/bela-east-liberty-vietnamese-menu-visit-guide",
+            "https://www.thepittsburghwire.com/news/we-rock-spectrum-cranberry-open-play-party-guide"
+          ],
+          "submitted": "2026-12-29T19:17:01.050733+00:00",
+          "key_checked": true,
+          "http": 200,
+          "response": ""
+        }
+      ]
+    },
+    "brave": {
+      "directly_accepted_urls": [
+        "https://www.thepittsburghwire.com/news/bela-east-liberty-vietnamese-menu-visit-guide",
+        "https://www.thepittsburghwire.com/news/we-rock-spectrum-cranberry-open-play-party-guide"
+      ],
+      "confirmation": "Success. Thank you for your submission.",
+      "confirmations": [
+        {
+          "url": "https://www.thepittsburghwire.com/news/bela-east-liberty-vietnamese-menu-visit-guide",
+          "confirmed_at": "2026-12-29T19:17:03.844Z",
+          "confirmation": "Success. Thank you for your submission."
+        },
+        {
+          "url": "https://www.thepittsburghwire.com/news/we-rock-spectrum-cranberry-open-play-party-guide",
+          "confirmed_at": "2026-12-29T19:17:05.340Z",
+          "confirmation": "Success. Thank you for your submission."
+        }
+      ]
+    },
+    "follow_up_batches": []
+  },
+  "direct_brave_remaining": 0,
+  "afternoon_review": {
+    "date": "2026-12-29",
+    "timezone": "America/New_York",
+    "origin_at_start": "e496f1830819fe9cd724333f457980fab040d916",
+    "previous_beechview_release": "4b817806b3aa254759d1ddb75c6ec460ce9c81e5",
+    "observations": [
+      "At noon Beechview had already retired its Dec 31 request. Reopened city list and production page. CitiParks rule remains noon two days before. Jan 6 requests due January 4, Jan 13 due January 11. Prior ledger confirms both services.",
+      "At 2:11 p.m. Eastern North and South Park Girls Rock forms still listed 12 and 20 respectively. Mixed sessions full with 8 and 4 waiting respectively. No changes.",
+      "Boyce Park reported zero runs, lifts and tubing lanes, with three empty county activity queries for passes, tubing and lessons. No opening announced.",
+      "Iron and Basil still lists Tuesday through Saturday noon to 8. No holiday slots verified. Operator pages opened. Toast menu was available via web. Chrome returned 403 for the selector. Kept call-ahead instructions.",
+      "Cranberry holiday board unchanged. Dec. 31 party still unavailable in ticket flow. Calendar checks did not involve checkout. Follow-up later this afternoon remains separate."
+    ]
+  }
+}
