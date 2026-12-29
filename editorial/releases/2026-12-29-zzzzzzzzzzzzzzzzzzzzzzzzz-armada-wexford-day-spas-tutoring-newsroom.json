@@ -1,0 +1,658 @@
+{
+  "date": "2026-12-29",
+  "status": "published_verified",
+  "production_commit": "065c3bda61f1bd9922bf12d8a5fcd47262629fe4",
+  "quality_check": "Production body, sitemap, canonical and mobile Chrome paragraph checks. Each article exceeded 2000 words after excluding the first four paragraphs.",
+  "entries": [
+    {
+      "section": "news",
+      "slug": "armada-supply-chain-pittsburgh-headquarters-wexford-2026",
+      "url": "https://www.thepittsburghwire.com/news/armada-supply-chain-pittsburgh-headquarters-wexford-2026",
+      "status": "updated_verified",
+      "production_commit": "065c3bda61f1bd9922bf12d8a5fcd47262629fe4",
+      "content_review": "Compared the May opening and architect materials with current address, office use, timeline of three Heinz College collaborations, team ETA error changes on 1.76 million estimates, and project sponsor calendar. Corrected occupied and total square feet in the lead. Checked dated hiring claims separately.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/armada-supply-chain-pittsburgh-headquarters-wexford-2026",
+        "verified_at": "2026-12-29T19:03:52.641232+00:00",
+        "http": 200,
+        "words": 2677,
+        "body_sha256": "2f757d8efb69bbc14255a7933c0106bf5d89ac138afa643152a3d4aeb2b985af",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-29"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_after_four_lead_paragraphs": 2494,
+        "rendered_html_paragraph_count_with_jumps": 2841,
+        "visible_paragraph_words_chrome": 2677,
+        "count_note": "Counted visible main paragraphs. Excluded headings, related links and surrounding layout.",
+        "horizontal_overflow_px": 0,
+        "broken_fragment_targets": 0,
+        "main_sitemap_occurrences": 1,
+        "news_sitemap_occurrences": 0,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission.",
+        "brave_at": "2026-12-29T19:03:57.822Z",
+        "date_modified": "2026-12-29"
+      },
+      "follow_up_check_from": "2027-01-12",
+      "follow_up": "Recheck company locations and CMU project intake Jan. 12 and February 24. Verify March 1 deadline and availability again before promoting it. Follow company disclosure for any announced occupancy changes.",
+      "follow_up_sources": [
+        "https://www.armada.net/armada-opens-new-pittsburgh-headquarters-at-innovation-ridge-in-marshall-township/",
+        "https://www.armada.net/contact-us/",
+        "https://www.armada.net/locations/",
+        "https://ridc.org/community-history/ridc-innovation-ridge-community-and-history/",
+        "https://naiburnsscalo.com/article/nai-burns-scalo-selected-as-general-contractor-for-armada-supply-chain-solutions-new-headquarters/",
+        "https://desmone.com/armada-hq-reimagined/",
+        "https://www.armada.net/armada-collaborates-with-carnegie-mellon-universitys-heinz-college-of-information-systems-and-public-policy-on-ai-driven-capstone-projects/",
+        "https://www.heinz.cmu.edu/employers-partners/propose-project",
+        "https://www.armada.net/solution/warehouse/",
+        "https://www.armada.net/company/",
+        "https://www.armada.net/armada-targets-major-efficiencies-for-culvers-through-supply-chain-orchestration-and-redistribution-services/",
+        "https://www.armada.net/armada-named-a-challenger-in-its-first-appearance-in-the-2026-gartner-magic-quadrant-for-fourth-party-logistics-4pl/",
+        "https://www.armada.net/armada-announces-strategic-partnership-with-chorus-to-deliver-real-time-item-level-supply-chain-intelligence/",
+        "https://www.armada.net/careers/"
+      ],
+      "related_links": [
+        "/news/mondi-bags-usa-findlay-township-pittsburgh-manufacturing-170-jobs/",
+        "/news/pittsburgh-tech-talent-retention-cmu-pitt/"
+      ],
+      "source_check": {
+        "date": "2026-12-29",
+        "summary": "Compared the May opening and architect materials with current address, office use, timeline of three Heinz College collaborations, team ETA error changes on 1.76 million estimates, and project sponsor calendar. Corrected occupied and total square feet in the lead. Checked dated hiring claims separately."
+      },
+      "original_publication_date": "2026-05-20",
+      "previous_version": "Existing local article or service guide updated at its original address.",
+      "follow_up_due_review": {
+        "performed": "2026-12-29",
+        "observation": "Compared the May opening and architect materials with current address, office use, timeline of three Heinz College collaborations, team ETA error changes on 1.76 million estimates, and project sponsor calendar. Corrected occupied and total square feet in the lead. Checked dated hiring claims separately.",
+        "next_check": "2027-01-12"
+      },
+      "follow_up_completed_on": "2026-12-29",
+      "search_console": {
+        "status": "Awaiting direct inspection",
+        "next_check": "2027-01-02",
+        "performance_baseline": {
+          "source": "Google Search Console Web in Chrome. Exact URL in one exact group of three pages.",
+          "start": "2026-11-30",
+          "end": "2026-12-27",
+          "clicks": 1,
+          "impressions": 312,
+          "ctr_percent": 0.3,
+          "average_position": 8.6,
+          "next_check": "2027-01-29"
+        }
+      }
+    },
+    {
+      "section": "news",
+      "slug": "best-day-spas-pittsburgh-editorial-picks",
+      "url": "https://www.thepittsburghwire.com/news/best-day-spas-pittsburgh-editorial-picks",
+      "status": "updated_verified",
+      "production_commit": "065c3bda61f1bd9922bf12d8a5fcd47262629fe4",
+      "content_review": "Compared three operators using their service menus, room availability policies, travel and access, published terms and trip calculations. Confirmed parking methods with Sewickley government where two sources differed. Prices are published offers and subject to confirmation.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/best-day-spas-pittsburgh-editorial-picks",
+        "verified_at": "2026-12-29T19:03:52.648979+00:00",
+        "http": 200,
+        "words": 2542,
+        "body_sha256": "c1b7337c776dccc878325bd876dfefd48661a5eb06b3f9e2c2bff428d2aa902e",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-29"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_after_four_lead_paragraphs": 2388,
+        "rendered_html_paragraph_count_with_jumps": 2649,
+        "visible_paragraph_words_chrome": 2542,
+        "count_note": "Counted visible main paragraphs. Excluded headings, related links and surrounding layout.",
+        "horizontal_overflow_px": 0,
+        "broken_fragment_targets": 0,
+        "main_sitemap_occurrences": 1,
+        "news_sitemap_occurrences": 0,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission.",
+        "brave_at": "2026-12-29T19:03:59.338Z",
+        "date_modified": "2026-12-29"
+      },
+      "follow_up_check_from": "2027-01-05",
+      "follow_up": "Review published prices, parking apps, cancellation and guest access terms Jan. 5. Recheck shared room and booking choices for February visits.",
+      "follow_up_sources": [
+        "https://www.evolvewellnessspa.com/massage-therapy-1",
+        "https://www.spajema.com/services-2-2",
+        "https://www.sewickleyspa.com/services",
+        "https://www.evolvewellnessspa.com/",
+        "https://www.evolvewellnessspa.com/services",
+        "https://www.evolvewellnessspa.com/book-your-service",
+        "https://www.evolvewellnessspa.com/policies-copy",
+        "https://www.evolvewellnessspa.com/spa-packages",
+        "https://www.spajema.com/contact",
+        "https://www.spajema.com/terms-conditions",
+        "https://www.pittsburghparking.com/Facilities/Third-Avenue-Garage",
+        "https://www.sewickleyspa.com/",
+        "https://www.sewickleyspa.com/resources",
+        "https://www.sewickleyspa.com/policies",
+        "https://www.sewickleyborough.org/397/Parking-Department",
+        "https://www.evolvewellnessspa.com/spa-gift-cards"
+      ],
+      "related_links": [
+        "/news/pittsburgh-nail-services-three-manicure-pedicure-options",
+        "/news/sewickley-public-library-winter-reading-2027",
+        "/best/events-and-personal-services/"
+      ],
+      "source_check": {
+        "date": "2026-12-29",
+        "summary": "Compared three operators using their service menus, room availability policies, travel and access, published terms and trip calculations. Confirmed parking methods with Sewickley government where two sources differed. Prices are published offers and subject to confirmation."
+      },
+      "original_publication_date": "2026-10-10",
+      "previous_version": "Existing local article or service guide updated at its original address.",
+      "follow_up_due_review": {
+        "performed": "2026-12-29",
+        "observation": "Compared three operators using their service menus, room availability policies, travel and access, published terms and trip calculations. Confirmed parking methods with Sewickley government where two sources differed. Prices are published offers and subject to confirmation.",
+        "next_check": "2027-01-05"
+      },
+      "follow_up_completed_on": "2026-12-29",
+      "search_console": {
+        "status": "Awaiting direct inspection",
+        "next_check": "2027-01-02",
+        "performance_baseline": {
+          "source": "Google Search Console Web in Chrome. Exact URL in one exact group of three pages.",
+          "start": "2026-11-30",
+          "end": "2026-12-27",
+          "clicks": 2,
+          "impressions": 304,
+          "ctr_percent": 0.7,
+          "average_position": 12.3,
+          "next_check": "2027-01-29"
+        }
+      }
+    },
+    {
+      "section": "news",
+      "slug": "pittsburgh-tutoring-centers-three-options-compare",
+      "url": "https://www.thepittsburghwire.com/news/pittsburgh-tutoring-centers-three-options-compare",
+      "status": "updated_verified",
+      "production_commit": "065c3bda61f1bd9922bf12d8a5fcd47262629fe4",
+      "content_review": "Verified actual library and training links and three local locations. Matched weekend schedules and assessments with the operators. The public Mathnasium site showed the schedule and holiday closures in web search, and a verification page in headless Chrome. Used the dedicated calendar for instruction hours. Cross-checked six other sources in Chrome including College Board registration and the spring testing window. Prices in calculations are hypothetical and no availability promised.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/pittsburgh-tutoring-centers-three-options-compare",
+        "verified_at": "2026-12-29T19:03:52.655781+00:00",
+        "http": 200,
+        "words": 3021,
+        "body_sha256": "2395c0aaa5df9dfa2fddd5c775caf8d45cdeea24fe21eab06b0ead8fa0062825",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-29"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_after_four_lead_paragraphs": 2822,
+        "rendered_html_paragraph_count_with_jumps": 3096,
+        "visible_paragraph_words_chrome": 3021,
+        "count_note": "Counted visible main paragraphs. Excluded headings, related links and surrounding layout.",
+        "horizontal_overflow_px": 0,
+        "broken_fragment_targets": 0,
+        "main_sitemap_occurrences": 1,
+        "news_sitemap_occurrences": 0,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission.",
+        "brave_at": "2026-12-29T19:04:00.816Z",
+        "date_modified": "2026-12-29"
+      },
+      "follow_up_check_from": "2027-01-02",
+      "follow_up": "Retire holiday example and check January hours and introductory offer on January 2. Confirm rates directly if listed. Check College Board device requests February 1 and deadlines February 18 and March 6.",
+      "follow_up_sources": [
+        "https://www.mathnasium.com/math-centers/squirrelhill/schedules",
+        "https://www.sylvanlearning.com/locations/us/pa/mcmurray-tutoring/pittsburgh/",
+        "https://www.totallearningcenter.com/",
+        "https://www.mathnasium.com/math-centers/squirrelhill",
+        "https://www.totallearningcenter.com/subject-tutoring",
+        "https://www.totallearningcenter.com/school-coaching",
+        "https://satsuite.collegeboard.org/sat/dates-deadlines",
+        "https://satsuite.collegeboard.org/practice/practice-tests/bluebook"
+      ],
+      "related_links": [
+        "/news/free-homework-help-pittsburgh-wilkinsburg-library-tutoring-january-2027",
+        "/news/literacy-pittsburgh-tutor-training-beechview-shaler-oakland-2027",
+        "/best/events-and-personal-services/"
+      ],
+      "source_check": {
+        "date": "2026-12-29",
+        "summary": "Verified actual library and training links and three local locations. Matched weekend schedules and assessments with the operators. The public Mathnasium site showed the schedule and holiday closures in web search, and a verification page in headless Chrome. Used the dedicated calendar for instruction hours. Cross-checked six other sources in Chrome including College Board registration and the spring testing window. Prices in calculations are hypothetical and no availability promised."
+      },
+      "original_publication_date": "2026-10-13",
+      "previous_version": "Existing local article or service guide updated at its original address.",
+      "follow_up_due_review": {
+        "performed": "2026-12-29",
+        "observation": "Verified actual library and training links and three local locations. Matched weekend schedules and assessments with the operators. The public Mathnasium site showed the schedule and holiday closures in web search, and a verification page in headless Chrome. Used the dedicated calendar for instruction hours. Cross-checked six other sources in Chrome including College Board registration and the spring testing window. Prices in calculations are hypothetical and no availability promised.",
+        "next_check": "2027-01-02"
+      },
+      "follow_up_completed_on": "2026-12-29",
+      "search_console": {
+        "status": "Awaiting direct inspection",
+        "next_check": "2027-01-02",
+        "performance_baseline": {
+          "source": "Google Search Console Web in Chrome. Exact URL in one exact group of three pages.",
+          "start": "2026-11-30",
+          "end": "2026-12-27",
+          "clicks": 4,
+          "impressions": 225,
+          "ctr_percent": 1.8,
+          "average_position": 8.8,
+          "next_check": "2027-01-29"
+        }
+      }
+    }
+  ],
+  "search_submission_receipts": {
+    "date": "2026-12-29",
+    "indexnow": {
+      "http_status": 200,
+      "canonical_urls": [
+        "https://www.thepittsburghwire.com/news/armada-supply-chain-pittsburgh-headquarters-wexford-2026",
+        "https://www.thepittsburghwire.com/news/best-day-spas-pittsburgh-editorial-picks",
+        "https://www.thepittsburghwire.com/news/pittsburgh-tutoring-centers-three-options-compare"
+      ],
+      "receipts": [
+        {
+          "urls": [
+            "https://www.thepittsburghwire.com/news/armada-supply-chain-pittsburgh-headquarters-wexford-2026",
+            "https://www.thepittsburghwire.com/news/best-day-spas-pittsburgh-editorial-picks",
+            "https://www.thepittsburghwire.com/news/pittsburgh-tutoring-centers-three-options-compare"
+          ],
+          "submitted": "2026-12-29T19:03:53.318732+00:00",
+          "key_checked": true,
+          "http": 200,
+          "response": ""
+        }
+      ]
+    },
+    "brave": {
+      "directly_accepted_urls": [
+        "https://www.thepittsburghwire.com/news/armada-supply-chain-pittsburgh-headquarters-wexford-2026",
+        "https://www.thepittsburghwire.com/news/best-day-spas-pittsburgh-editorial-picks",
+        "https://www.thepittsburghwire.com/news/pittsburgh-tutoring-centers-three-options-compare"
+      ],
+      "confirmation": "Success. Thank you for your submission.",
+      "confirmations": [
+        {
+          "url": "https://www.thepittsburghwire.com/news/armada-supply-chain-pittsburgh-headquarters-wexford-2026",
+          "confirmed_at": "2026-12-29T19:03:57.822Z",
+          "confirmation": "Success. Thank you for your submission."
+        },
+        {
+          "url": "https://www.thepittsburghwire.com/news/best-day-spas-pittsburgh-editorial-picks",
+          "confirmed_at": "2026-12-29T19:03:59.338Z",
+          "confirmation": "Success. Thank you for your submission."
+        },
+        {
+          "url": "https://www.thepittsburghwire.com/news/pittsburgh-tutoring-centers-three-options-compare",
+          "confirmed_at": "2026-12-29T19:04:00.816Z",
+          "confirmation": "Success. Thank you for your submission."
+        }
+      ]
+    },
+    "follow_up_batches": [
+      {
+        "date": "2026-12-29",
+        "urls": [
+          "https://www.thepittsburghwire.com/news/",
+          "https://www.thepittsburghwire.com/news/business/"
+        ],
+        "indexnow_http_status": 200,
+        "brave_direct_confirmed": true,
+        "receipts": [
+          {
+            "url": "https://www.thepittsburghwire.com/news/",
+            "confirmed_at": "2026-12-29T19:04:02.269Z",
+            "confirmation": "Success. Thank you for your submission."
+          },
+          {
+            "url": "https://www.thepittsburghwire.com/news/business/",
+            "confirmed_at": "2026-12-29T19:04:03.753Z",
+            "confirmation": "Success. Thank you for your submission."
+          }
+        ]
+      }
+    ]
+  },
+  "direct_brave_remaining": 0,
+  "updated_navigation": {
+    "verification": [
+      {
+        "url": "https://www.thepittsburghwire.com/news/",
+        "status": 200,
+        "canonical": "https://www.thepittsburghwire.com/news/",
+        "verified": "2026-12-29T19:03:52.280494+00:00",
+        "linked": [
+          "https://www.thepittsburghwire.com/news/armada-supply-chain-pittsburgh-headquarters-wexford-2026",
+          "https://www.thepittsburghwire.com/news/best-day-spas-pittsburgh-editorial-picks",
+          "https://www.thepittsburghwire.com/news/pittsburgh-tutoring-centers-three-options-compare"
+        ],
+        "links_match": true
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/news/business/",
+        "status": 200,
+        "canonical": "https://www.thepittsburghwire.com/news/business/",
+        "verified": "2026-12-29T19:03:52.249268+00:00",
+        "linked": [
+          "https://www.thepittsburghwire.com/news/armada-supply-chain-pittsburgh-headquarters-wexford-2026",
+          "https://www.thepittsburghwire.com/news/best-day-spas-pittsburgh-editorial-picks",
+          "https://www.thepittsburghwire.com/news/pittsburgh-tutoring-centers-three-options-compare"
+        ],
+        "links_match": true
+      }
+    ],
+    "indexnow_http": 200,
+    "brave_direct_confirmed": true,
+    "submitted": "2026-12-29T19:03:53.107874+00:00",
+    "receipt": {
+      "urls": [
+        "https://www.thepittsburghwire.com/news/",
+        "https://www.thepittsburghwire.com/news/business/"
+      ],
+      "submitted": "2026-12-29T19:03:53.107874+00:00",
+      "key_checked": true,
+      "http": 200,
+      "response": ""
+    },
+    "scope": "Verified all four headlines and decks and every live destination link on News and Business."
+  },
+  "performance_windows": {
+    "method": "Google Search Console Web in Chrome, verified property, exact page filters. Empty rows excluded, never inferred as zeros. Both periods precede this release.",
+    "previous": "2026-11-02 to 2026-11-29",
+    "latest": "2026-11-30 to 2026-12-27",
+    "previous_rows": {
+      "https://www.thepittsburghwire.com/news/best-day-spas-pittsburgh-editorial-picks": {
+        "clicks": 2,
+        "impressions": 252,
+        "ctr_percent": 0.8,
+        "average_position": 11.4
+      },
+      "https://www.thepittsburghwire.com/news/armada-supply-chain-pittsburgh-headquarters-wexford-2026": {
+        "clicks": 1,
+        "impressions": 260,
+        "ctr_percent": 0.4,
+        "average_position": 7.1
+      },
+      "https://www.thepittsburghwire.com/news/pittsburgh-tutoring-centers-three-options-compare": {
+        "clicks": 0,
+        "impressions": 170,
+        "ctr_percent": 0.0,
+        "average_position": 10.3
+      }
+    },
+    "latest_rows": {
+      "https://www.thepittsburghwire.com/news/pittsburgh-tutoring-centers-three-options-compare": {
+        "clicks": 4,
+        "impressions": 225,
+        "ctr_percent": 1.8,
+        "average_position": 8.8
+      },
+      "https://www.thepittsburghwire.com/news/best-day-spas-pittsburgh-editorial-picks": {
+        "clicks": 2,
+        "impressions": 304,
+        "ctr_percent": 0.7,
+        "average_position": 12.3
+      },
+      "https://www.thepittsburghwire.com/news/armada-supply-chain-pittsburgh-headquarters-wexford-2026": {
+        "clicks": 1,
+        "impressions": 312,
+        "ctr_percent": 0.3,
+        "average_position": 8.6
+      }
+    }
+  },
+  "preflight": {
+    "repeatable_search_benchmarks": {
+      "measurement": "Google Web in Chrome, ten linked results in one user-visible regional browser session. Three service queries showed Zelienople, Butler County. The Abridge result did not show a location. See per-search row for location. Baselines collected before deployment. Recheck Jan. 5 and 29.",
+      "entries": [
+        {
+          "slug": "armada-supply-chain-pittsburgh-headquarters-wexford-2026",
+          "section": "news",
+          "canonical_url": "https://www.thepittsburghwire.com/news/armada-supply-chain-pittsburgh-headquarters-wexford-2026",
+          "query": "armada supply chain solutions wexford pa",
+          "next_check": "2027-01-05",
+          "baseline": {
+            "captured_utc": "2026-12-29T18:56:43.944Z",
+            "wire_web_result_position": 4,
+            "wire_article_position": 4,
+            "footer_location": "Zelienople, Pennsylvania - From your IP address",
+            "links": [
+              {
+                "text": "Global Supply Chain Solutions Provider - Armada Supply Chain",
+                "url": "https://www.armada.net/",
+                "host": "www.armada.net"
+              },
+              {
+                "text": "ARMADA Supply Chain Solutions",
+                "url": "https://www.linkedin.com/company/armada-supply-chain-solutions",
+                "host": "www.linkedin.com"
+              },
+              {
+                "text": "Armada opens 90000-square-foot office in Wexford",
+                "url": "https://www.axios.com/local/pittsburgh/2026/05/19/armada-office-expansion-pittsburgh",
+                "host": "www.axios.com"
+              },
+              {
+                "text": "Armada Opens 90000-Square-Foot Headquarters in Wexford ...",
+                "url": "https://www.thepittsburghwire.com/news/armada-supply-chain-pittsburgh-headquarters-wexford-2026",
+                "host": "www.thepittsburghwire.com"
+              },
+              {
+                "text": "Armada Supply Chain Solutions 2026 Company Profile",
+                "url": "https://pitchbook.com/profiles/company/130860-37",
+                "host": "pitchbook.com"
+              },
+              {
+                "text": "Armada Supply Chain Solutions Careers, Perks + Culture",
+                "url": "https://builtin.com/company/armada-supply-chain-solutions",
+                "host": "builtin.com"
+              },
+              {
+                "text": "ARMADA Supply Chain Solutions Jobs in Pittsburgh (2026)",
+                "url": "https://www.glassdoor.com/Jobs/ARMADA-Supply-Chain-Solutions-Pittsburgh-Jobs-EI_IE687678.0,29_IL.30,40_IC1152990.htm",
+                "host": "www.glassdoor.com"
+              },
+              {
+                "text": "Armada Supply Chain Solutions Jobs in Wexford ...",
+                "url": "https://www.linkedin.com/jobs/armada-supply-chain-solutions-jobs-wexford-pa",
+                "host": "www.linkedin.com"
+              },
+              {
+                "text": "Armada Supply Chain Solutions LLC | Wexford, PA",
+                "url": "https://www.simplyhired.com/job/VBqC9tz3MEcbjYghDaSgMva9XtQQfcHaiJxhMX-5QPC_U-cz93uToQ",
+                "host": "www.simplyhired.com"
+              },
+              {
+                "text": "Armada Supply Chain Solutions LLC",
+                "url": "https://www.foodlogistics.com/warehousing/company/10834414/armada-supply-chain-solutions-llc",
+                "host": "www.foodlogistics.com"
+              }
+            ]
+          }
+        },
+        {
+          "slug": "best-day-spas-pittsburgh-editorial-picks",
+          "section": "news",
+          "canonical_url": "https://www.thepittsburghwire.com/news/best-day-spas-pittsburgh-editorial-picks",
+          "query": "best spa in pittsburgh",
+          "next_check": "2027-01-05",
+          "baseline": {
+            "captured_utc": "2026-12-29T18:56:50.465Z",
+            "wire_web_result_position": null,
+            "wire_article_position": null,
+            "footer_location": "Zelienople, Pennsylvania - From your IP address",
+            "links": [
+              {
+                "text": "The Sewickley Spa : A Pampering Retreat | Best Day Spa in ...",
+                "url": "https://www.sewickleyspa.com/",
+                "host": "www.sewickleyspa.com"
+              },
+              {
+                "text": "Our Favorite Spas in Pittsburgh for an Incredible Self-Care ...",
+                "url": "https://www.pittsburghmagazine.com/best-spas-in-pittsburgh/",
+                "host": "www.pittsburghmagazine.com"
+              },
+              {
+                "text": "Spa in Pittsburgh",
+                "url": "https://www.fairmont.com/en/hotels/pittsburgh/fairmont-pittsburgh/wellness/spa.html",
+                "host": "www.fairmont.com"
+              },
+              {
+                "text": "The 12 Best Spas in Pittsburgh | Visit ...",
+                "url": "https://www.visitpittsburgh.com/blog/best-spas-in-pittsburgh/",
+                "host": "www.visitpittsburgh.com"
+              },
+              {
+                "text": "Best spa : r/pittsburgh",
+                "url": "https://www.reddit.com/r/pittsburgh/comments/1gtksi3/best_spa/",
+                "host": "www.reddit.com"
+              },
+              {
+                "text": "Stonewater Salon & Spa in Pittsburgh",
+                "url": "https://stonewatersalonandspa.com/",
+                "host": "stonewatersalonandspa.com"
+              },
+              {
+                "text": "Evolve Wellness Spa - Pittsburgh",
+                "url": "https://www.evolvewellnessspa.com/",
+                "host": "www.evolvewellnessspa.com"
+              },
+              {
+                "text": "Flora Spa & Aesthetic Bar - Revitalize You",
+                "url": "https://floraspapgh.com/",
+                "host": "floraspapgh.com"
+              },
+              {
+                "text": "THE BEST 10 DAY SPAS in PITTSBURGH, PA",
+                "url": "https://www.yelp.com/search?cflt=spas&find_loc=Pittsburgh%2C+PA",
+                "host": "www.yelp.com"
+              },
+              {
+                "text": "Best Day Spas in Pittsburgh, PA: 10 Places to Book",
+                "url": "https://zoca.com/listings/blog/best-day-spa-pittsburgh-pa/",
+                "host": "zoca.com"
+              }
+            ]
+          }
+        },
+        {
+          "slug": "pittsburgh-tutoring-centers-three-options-compare",
+          "section": "news",
+          "canonical_url": "https://www.thepittsburghwire.com/news/pittsburgh-tutoring-centers-three-options-compare",
+          "query": "mathnasium pittsburgh",
+          "next_check": "2027-01-05",
+          "baseline": {
+            "captured_utc": "2026-12-29T18:56:56.945Z",
+            "wire_web_result_position": null,
+            "wire_article_position": null,
+            "footer_location": "Zelienople, Pennsylvania - From your IP address",
+            "links": [
+              {
+                "text": "Top-Rated PreK-12 Math Tutors - Mathnasium of Squirrel Hill",
+                "url": "https://www.mathnasium.com/math-centers/squirrelhill",
+                "host": "www.mathnasium.com"
+              },
+              {
+                "text": "Top-Rated K-12 Math Tutors in Pittsburgh",
+                "url": "https://www.mathnasium.com/pittsburgh-math-tutors",
+                "host": "www.mathnasium.com"
+              },
+              {
+                "text": "Top-Rated K-12 Math Tutors - Mathnasium of McCandless",
+                "url": "https://www.mathnasium.com/math-centers/mccandless",
+                "host": "www.mathnasium.com"
+              },
+              {
+                "text": "Squirrel Hill Mathnasium (@squirrelhillmathnasium)",
+                "url": "https://www.instagram.com/squirrelhillmathnasium/",
+                "host": "www.instagram.com"
+              },
+              {
+                "text": "Top-Rated K-12 Math Tutors - Mathnasium of Mount Lebanon",
+                "url": "https://www.mathnasium.com/math-centers/mountlebanon",
+                "host": "www.mathnasium.com"
+              },
+              {
+                "text": "Mathnasium - Pittsburgh, PA",
+                "url": "https://nextdoor.com/pages/mathnasium-pittsburgh-pa-5/",
+                "host": "nextdoor.com"
+              },
+              {
+                "text": "Mathnasium of McCandless | Pittsburgh PA",
+                "url": "https://www.facebook.com/McCandlessMathnasium/",
+                "host": "www.facebook.com"
+              },
+              {
+                "text": "MATHNASIUM OF SQUIRREL HILL",
+                "url": "https://m.yelp.com/biz/mathnasium-of-squirrel-hill-pittsburgh",
+                "host": "m.yelp.com"
+              },
+              {
+                "text": "Mathnasium of Mount Lebanon | Kids Out and About Pittsburgh",
+                "url": "https://pittsburgh.kidsoutandabout.com/content/mathnasium-mount-lebanon",
+                "host": "pittsburgh.kidsoutandabout.com"
+              },
+              {
+                "text": "Mathnasium - 5824 Forbes Ave, Pittsburgh, PA, 15217",
+                "url": "https://www.mapquest.com/us/pennsylvania/mathnasium-421639727",
+                "host": "www.mapquest.com"
+              }
+            ]
+          }
+        }
+      ]
+    }
+  },
+  "rank_sampling_limits": "One regional desktop search per question. The first ten organic links can differ by time and location. Separate brand matches from citywide publisher coverage.",
+  "query_baseline": [
+    {
+      "observed": "2026-12-29T18:56:32.465Z",
+      "rows": [
+        "armada supply chain solutions wexford pa\t0\t28\t0%\t5.4",
+        "armada wexford pa\t0\t18\t0%\t5.1",
+        "2000 innovation drive\t0\t13\t0%\t9.6",
+        "2000 innovation drive wexford pa\t0\t9\t0%\t11.2",
+        "2000 innovation drive wexford pa 15090\t0\t9\t0%\t13.9",
+        "armada wexford\t0\t7\t0%\t3.9",
+        "armada supply chain solutions revenue\t0\t6\t0%\t10.0",
+        "armada pittsburgh\t0\t5\t0%\t14.6",
+        "armada headquarters\t0\t4\t0%\t13.5",
+        "armada logistics pittsburgh\t0\t4\t0%\t30.8"
+      ],
+      "dates": "20261130&end_date=20261227"
+    },
+    {
+      "observed": "2026-12-29T18:56:32.482Z",
+      "rows": [
+        "best spa in pittsburgh\t1\t33\t3%\t14.4",
+        "spas in pittsburgh\t1\t2\t50%\t20.5",
+        "best spas in pittsburgh\t0\t26\t0%\t19.0",
+        "best spa pittsburgh\t0\t8\t0%\t15.9",
+        "can i compare leading spas before making a reservation?\t0\t7\t0%\t4.7",
+        "best spas pittsburgh\t0\t5\t0%\t16.8",
+        "best spas in pittsburgh pa\t0\t5\t0%\t23.6",
+        "best day spa pittsburgh\t0\t4\t0%\t9.8",
+        "day spas pittsburgh\t0\t4\t0%\t14.0",
+        "best day spa in pittsburgh\t0\t4\t0%\t18.8"
+      ],
+      "dates": "20261130&end_date=20261227"
+    },
+    {
+      "observed": "2026-12-29T18:56:32.499Z",
+      "rows": [
+        "mathnasium pittsburgh\t1\t8\t12.5%\t10.9",
+        "mathnasium squirrel hill\t0\t7\t0%\t10.0",
+        "brilliant vs tutoring center for math help\t0\t1\t0%\t9.0"
+      ],
+      "dates": "20261130&end_date=20261227"
+    }
+  ]
+}
