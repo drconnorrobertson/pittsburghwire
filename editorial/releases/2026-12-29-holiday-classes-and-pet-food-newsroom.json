@@ -1,0 +1,823 @@
+{
+  "date": "2026-12-29",
+  "status": "published_verified",
+  "production_commit": "67d46d5961c48d229d356be01f76e6b4f72f6c83",
+  "quality_check": "Production body, sitemap, canonical and mobile Chrome paragraph checks. Each article exceeded 2000 words after excluding the first four paragraphs.",
+  "entries": [
+    {
+      "section": "news",
+      "slug": "pittsburgh-allegheny-county-dog-license-2027-prices-renewal-january",
+      "url": "https://www.thepittsburghwire.com/news/pittsburgh-allegheny-county-dog-license-2027-prices-renewal-january",
+      "status": "updated_verified",
+      "production_commit": "67d46d5961c48d229d356be01f76e6b4f72f6c83",
+      "content_review": "Compared the city form with the official county portal, current phone number and fee choices. Rechecked the Dec. 31 county closing, Jan. 5–8 outreach, proof for different rates and a two-dog card payment example.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/pittsburgh-allegheny-county-dog-license-2027-prices-renewal-january",
+        "verified_at": "2026-12-29T06:38:38.569017+00:00",
+        "http": 200,
+        "words": 3008,
+        "body_sha256": "d506715ffd133761acf45c5c05b3edcb954cfd3ce9946fbeef252f6e580c1898",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-29"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_after_four_lead_paragraphs": 2786,
+        "rendered_html_paragraph_count_with_jumps": 3037,
+        "visible_paragraph_words_chrome": 3008,
+        "count_note": "Counted visible main paragraphs. Excluded headings, related links and surrounding layout.",
+        "horizontal_overflow_px": 0,
+        "broken_fragment_targets": 0,
+        "main_sitemap_occurrences": 1,
+        "news_sitemap_occurrences": 1,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission.",
+        "brave_at": "2026-12-29T06:34:43.931Z",
+        "date_modified": "2026-12-29"
+      },
+      "follow_up_check_from": "2026-12-31",
+      "follow_up": "Before 2 p.m. verify the city form and county office. Retire holiday cutoff Jan 1, verify Jan 4 reopening and Jan 5–8 satellite listings.",
+      "follow_up_sources": [
+        "https://www.alleghenycountytreasurer.us/Licenses-and-Permits/Dog-License",
+        "https://www.pittsburghpa.gov/Safety/Animal-Care-Control/Dog-Licenses",
+        "https://www.pa.gov/services/pda/apply-for-a-dog-license",
+        "https://realestate.alleghenycounty.us/Search",
+        "https://www.pa.gov/agencies/pda/newsroom/protect-pa-and-the-dogs-we-love--buy-your-dog-s-2027-license-bef",
+        "https://www.pittsburghpa.gov/files/assets/city/v/2/public-safety/documents/city-of-pittsburgh-dog_license_application.pdf",
+        "https://www.alleghenycountytreasurer.us/News-articles/Dog-Licensing-Software-Launched",
+        "https://alleghenycountytreasurerlicensing.onconcourse.com/dog-licenses",
+        "https://www.alleghenycountytreasurer.us/Events-directory/Munhall-Satellite-Office",
+        "https://www.alleghenycountytreasurer.us/Events-directory/Clairton-Satellite-Office",
+        "https://www.alleghenycountytreasurer.us/Events-directory/Wilkinsburg-Satellite-Office",
+        "https://www.alleghenycountytreasurer.us/Events-directory/Shaler-Township-Satellite-Office",
+        "https://www.pittsburghpa.gov/Safety/Animal-Care-Control/Animal-Control-FAQs"
+      ],
+      "related_links": [
+        "/news/pittsburgh-spay-neuter-program-city-resident-application",
+        "/news/pittsburgh-dog-training-three-programs-compare",
+        "/news/pittsburgh-ellies-pet-pantry-stuff-a-doghouse-january-2027"
+      ],
+      "source_check": {
+        "date": "2026-12-29",
+        "summary": "Compared the city form with the official county portal, current phone number and fee choices. Rechecked the Dec. 31 county closing, Jan. 5–8 outreach, proof for different rates and a two-dog card payment example."
+      },
+      "original_publication_date": "2026-12-28",
+      "follow_up_completed_on": "2026-12-29",
+      "previous_version": "Existing editorial page. Persistent URL and actual reporting update date.",
+      "search_console": {
+        "status": "Pending direct inspection",
+        "next_check": "2026-12-31",
+        "coverage_note": "This release has no matching individual row for this URL in the captured Nov 30 to Dec 27 table. Missing values are unmeasured."
+      },
+      "follow_up_due_review": {
+        "performed": "2026-12-29",
+        "observation": "Compared the city form with the official county portal, current phone number and fee choices. Rechecked the Dec. 31 county closing, Jan. 5–8 outreach, proof for different rates and a two-dog card payment example.",
+        "next_check": "2026-12-31"
+      }
+    },
+    {
+      "section": "news",
+      "slug": "pittsburgh-bookstore-local-author-submissions",
+      "url": "https://www.thepittsburghwire.com/news/pittsburgh-bookstore-local-author-submissions",
+      "status": "updated_verified",
+      "production_commit": "67d46d5961c48d229d356be01f76e6b4f72f6c83",
+      "content_review": "Read the Writers’ Row, workshop and poetry sheets, checked the festival’s contact notice and compared three local shops’ rules. Revisited the public Smartsheet destination. The browser showed no usable fields or entry count. Explained who can sell, which documents unlock publicity and how to check an invitation.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/pittsburgh-bookstore-local-author-submissions",
+        "verified_at": "2026-12-29T06:38:38.573307+00:00",
+        "http": 200,
+        "words": 3866,
+        "body_sha256": "adf318e43e0ec7883e34053b31f6db3cda1d7e997d4946ff0ec33aa34db91052",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-29"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_after_four_lead_paragraphs": 3627,
+        "rendered_html_paragraph_count_with_jumps": 3894,
+        "visible_paragraph_words_chrome": 3866,
+        "count_note": "Counted visible main paragraphs. Excluded headings, related links and surrounding layout.",
+        "horizontal_overflow_px": 0,
+        "broken_fragment_targets": 0,
+        "main_sitemap_occurrences": 1,
+        "news_sitemap_occurrences": 0,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission.",
+        "brave_at": "2026-12-29T06:34:52.164Z",
+        "date_modified": "2026-12-29"
+      },
+      "follow_up_check_from": "2027-01-02",
+      "follow_up": "Recheck the application screen and cap January 2, 4 and 5. Remove active submission instructions at closure. Verify Jan 31 workshop and Feb 2 shop listings.",
+      "follow_up_sources": [
+        "https://pghbookfest.org/programming-applications/",
+        "https://pghbookfest.org/wp-content/uploads/2026/11/Pgh-Book-Fest-2027-Writers-Row-One-Pager.pdf",
+        "https://www.carnegielibrary.org/contact/",
+        "https://pghbookfest.org/wp-content/uploads/2026/12/Pgh-Book-Fest-2027-Workshops-One-Pager.pdf",
+        "https://pghbookfest.org/wp-content/uploads/2026/11/Pgh-Book-Fest-2027-Poet-One-Pager.pdf",
+        "https://pghbookfest.org/faqs/",
+        "https://citybookspgh.com/authors/",
+        "https://www.riverstonebookstore.com/authors",
+        "https://www.riverstonebookstore.com/event-guidelines",
+        "https://www.riverstonebookstore.com/events/an-evening-with-victoria-groce",
+        "https://tinybookspgh.com/authors/",
+        "https://tinybookspgh.com/",
+        "https://tinybookspgh.com/wp-content/uploads/2018/10/Authors-Select-Terms-and-Conditions.pdf"
+      ],
+      "related_links": [
+        "/news/pittsburgh-bookstore-author-events-attendance",
+        "/news/pittsburgh-bookstore-special-orders-pickup",
+        "/news/independent-bookstores-pittsburgh-area-five-stops"
+      ],
+      "source_check": {
+        "date": "2026-12-29",
+        "summary": "Read the Writers’ Row, workshop and poetry sheets, checked the festival’s contact notice and compared three local shops’ rules. Revisited the public Smartsheet destination. The browser showed no usable fields or entry count. Explained who can sell, which documents unlock publicity and how to check an invitation."
+      },
+      "original_publication_date": "2026-11-08",
+      "follow_up_completed_on": "2026-12-29",
+      "previous_version": "Existing editorial page. Persistent URL and actual reporting update date.",
+      "search_console": {
+        "status": "Pending direct inspection",
+        "next_check": "2026-12-31",
+        "performance_baseline": {
+          "source": "Verified property in Chrome. Google Search Console Web, five exact pages via anchored expression. Three matched articles in this release. Individual page row.",
+          "start": "2026-11-30",
+          "end": "2026-12-27",
+          "clicks": 0,
+          "impressions": 4,
+          "ctr_percent": 0.0,
+          "average_position": 4.0,
+          "next_check": "2027-01-29",
+          "comparison_instruction": "Compare Dec 29 through Jan 25. Document which deadlines and program dates passed."
+        }
+      },
+      "follow_up_due_review": {
+        "performed": "2026-12-29",
+        "observation": "Read the Writers’ Row, workshop and poetry sheets, checked the festival’s contact notice and compared three local shops’ rules. Revisited the public Smartsheet destination. The browser showed no usable fields or entry count. Explained who can sell, which documents unlock publicity and how to check an invitation.",
+        "next_check": "2027-01-02"
+      }
+    },
+    {
+      "section": "news",
+      "slug": "pittsburgh-glass-center-first-class-options",
+      "url": "https://www.thepittsburghwire.com/news/pittsburgh-glass-center-first-class-options",
+      "status": "updated_verified",
+      "production_commit": "67d46d5961c48d229d356be01f76e6b4f72f6c83",
+      "content_review": "Checked the Glass Center’s dated classes and checked cancellation and transfer timing during the building closure. Compared January 5 seat displays, Jan. 8–10 walk-in times, Sunday hours and piece pickup across ages.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/pittsburgh-glass-center-first-class-options",
+        "verified_at": "2026-12-29T06:38:38.577453+00:00",
+        "http": 200,
+        "words": 3937,
+        "body_sha256": "981ae2270b5700d96f8925187b2f23cc6258afd3054b1c56890371cb9386e472",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-29"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_after_four_lead_paragraphs": 3702,
+        "rendered_html_paragraph_count_with_jumps": 4021,
+        "visible_paragraph_words_chrome": 3937,
+        "count_note": "Counted visible main paragraphs. Excluded headings, related links and surrounding layout.",
+        "horizontal_overflow_px": 0,
+        "broken_fragment_targets": 0,
+        "main_sitemap_occurrences": 1,
+        "news_sitemap_occurrences": 0,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission.",
+        "brave_at": "2026-12-29T06:35:00.319Z",
+        "date_modified": "2026-12-29"
+      },
+      "follow_up_check_from": "2027-01-02",
+      "follow_up": "Recheck holiday desk at reopening and retire Dec 29 deadline. Confirm Jan 5 openings and 72-hour policy. Check Jan 8–10 ticket starts and pickup before travel.",
+      "follow_up_sources": [
+        "https://www.pittsburghglasscenter.org/classes/",
+        "https://www.pittsburghglasscenter.org/class-policies/",
+        "https://www.pittsburghglasscenter.org/frequently-asked-questions/",
+        "https://www.pittsburghglasscenter.org/class-details/?classId=a8b5bf60d8a811f185ff0affe5650d13",
+        "https://www.pittsburghglasscenter.org/class-details/?classId=aa0c2e7bd8a811f185ff0affe5650d13",
+        "https://www.pittsburghglasscenter.org/about-our-classes/",
+        "https://www.pittsburghglasscenter.org/accessibility/",
+        "https://www.pittsburghglasscenter.org/class-details/?classId=95437ea1d8a811f185ff0affe5650d13",
+        "https://www.pittsburghglasscenter.org/class-details/?classId=a42e11cdd8a811f185ff0affe5650d13",
+        "https://www.pittsburghglasscenter.org/class-details/?classId=9ef6d7c5d8a811f185ff0affe5650d13",
+        "https://www.pittsburghglasscenter.org/class-details/?classId=983def41d8a811f185ff0affe5650d13",
+        "https://www.pittsburghglasscenter.org/class-details/?classId=32f04d43d94911f185ff0affe5650d13",
+        "https://www.pittsburghglasscenter.org/class-details/?classId=a458a519dd4b11f185ff0affe5650d13",
+        "https://www.pittsburghglasscenter.org/class-details/?classId=bda02984d65c11f185ff0affe5650d13",
+        "https://www.pittsburghglasscenter.org/class-details/?classId=c2000547d65c11f185ff0affe5650d13",
+        "https://www.pittsburghglasscenter.org/walk-in-make-it-now/",
+        "https://www.pittsburghglasscenter.org/event/walk-in-make-it-now/2027-01-08/",
+        "https://www.pittsburghglasscenter.org/event/walk-in-make-it-now/2027-01-09/",
+        "https://www.pittsburghglasscenter.org/event/walk-in-make-it-now/2027-01-10/",
+        "https://www.pittsburghglasscenter.org/class-details/?classId=b8b8391b968211f185ff0affe5650d13",
+        "https://www.pittsburghglasscenter.org/plan-a-visit/",
+        "https://www.pittsburghglasscenter.org/contact-us/"
+      ],
+      "related_links": [
+        "/guides/plan-contemporary-craft-material-looking-visit/",
+        "/directory/pittsburgh-glass-center/",
+        "/news/pittsburgh-is-craft-initiative-glass-center-2026"
+      ],
+      "source_check": {
+        "date": "2026-12-29",
+        "summary": "Checked the Glass Center’s dated classes and checked cancellation and transfer timing during the building closure. Compared January 5 seat displays, Jan. 8–10 walk-in times, Sunday hours and piece pickup across ages."
+      },
+      "original_publication_date": "2026-10-13",
+      "follow_up_completed_on": "2026-12-29",
+      "previous_version": "Existing editorial page. Persistent URL and actual reporting update date.",
+      "search_console": {
+        "status": "Pending direct inspection",
+        "next_check": "2026-12-31",
+        "performance_baseline": {
+          "source": "Verified property in Chrome. Google Search Console Web, five exact pages via anchored expression. Three matched articles in this release. Individual page row.",
+          "start": "2026-11-30",
+          "end": "2026-12-27",
+          "clicks": 0,
+          "impressions": 38,
+          "ctr_percent": 0.0,
+          "average_position": 9.8,
+          "next_check": "2027-01-29",
+          "comparison_instruction": "Compare Dec 29 through Jan 25. Document which deadlines and program dates passed."
+        }
+      },
+      "follow_up_due_review": {
+        "performed": "2026-12-29",
+        "observation": "Checked the Glass Center’s dated classes and checked cancellation and transfer timing during the building closure. Compared January 5 seat displays, Jan. 8–10 walk-in times, Sunday hours and piece pickup across ages.",
+        "next_check": "2027-01-02"
+      }
+    },
+    {
+      "section": "news",
+      "slug": "pittsburgh-childrens-museum-fred-rogers-exhibit-2026",
+      "url": "https://www.thepittsburghwire.com/news/pittsburgh-childrens-museum-fred-rogers-exhibit-2026",
+      "status": "updated_verified",
+      "production_commit": "67d46d5961c48d229d356be01f76e6b4f72f6c83",
+      "content_review": "Compared the museum’s date-specific pages with the studio schedule and the Fred Rogers exhibit closing date. Flagged conflicting pottery listings, ticket assumptions and admission choices for the remaining weekdays and final weekend.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/pittsburgh-childrens-museum-fred-rogers-exhibit-2026",
+        "verified_at": "2026-12-29T06:38:38.581286+00:00",
+        "http": 200,
+        "words": 3229,
+        "body_sha256": "e3553e2c8ba2c22a64615b668df0d8638d061c8279ee5700ba249a59cfe53a8c",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-29"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_after_four_lead_paragraphs": 2984,
+        "rendered_html_paragraph_count_with_jumps": 3258,
+        "visible_paragraph_words_chrome": 3229,
+        "count_note": "Counted visible main paragraphs. Excluded headings, related links and surrounding layout.",
+        "horizontal_overflow_px": 0,
+        "broken_fragment_targets": 0,
+        "main_sitemap_occurrences": 1,
+        "news_sitemap_occurrences": 0,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission.",
+        "brave_at": "2026-12-29T06:35:08.497Z",
+        "date_modified": "2026-12-29"
+      },
+      "follow_up_check_from": "2026-12-29",
+      "follow_up": "Compare studio and public calendar before opening today. Retire Tuesday hours after closing, refresh Dec 30, Dec 31 ticket details, Jan 1 schedule and closing Jan 3.",
+      "follow_up_sources": [
+        "https://pittsburghkids.org/exhibit/beautifulday/",
+        "https://pittsburghkids.org/privatecal/art-making-in-dec/",
+        "https://pittsburghkids.org/privatecal/2026-12-29/",
+        "https://pittsburghkids.org/visit/plan-your-visit/",
+        "https://pittsburghkids.org/",
+        "https://pittsburghkids.org/privatecal/2026-12-31/",
+        "https://pittsburghkids.org/privatecal/museum-closed-6/2027-01-01/",
+        "https://pittsburghkids.org/privatecal/month/2027-01/",
+        "https://pittsburghkidsdesign.org/exhibit/its-a-beautiful-day-to-be-you/",
+        "https://www.fredrogers.org/2026/07/24/new-exhibit-childrens-museum-pittsburgh/",
+        "https://pittsburghkids.org/wp-content/smush-webp/2026/10/CMP-Evergreen-Map-IABDTBY-Copy.png.webp",
+        "https://pittsburghkids.org/exhibit/garage/",
+        "https://pittsburghkids.org/exhibit/nursery/",
+        "https://pittsburghkids.org/exhibit/waterplay/",
+        "https://pittsburghkids.org/privatecal/2026-12-30/",
+        "https://pittsburghkids.org/tickets/",
+        "https://pittsburghkids.org/privatecal/list/",
+        "https://secure.pittsburghkids.org/2739/4612",
+        "https://pittsburghkids.org/year-of-kindness/",
+        "https://pittsburghkids.org/visit/plan-your-visit/admission-discounts/",
+        "https://pittsburghkids.org/visit/plan-your-visit/accessibility/",
+        "https://museumlab.org/",
+        "https://pittsburghkids.org/exhibit/puttapalooza/",
+        "https://pittsburghkids.org/visit/plan-your-visit/directions-and-parking/",
+        "https://pittsburghkids.org/about/rules-policies/",
+        "https://pittsburghkids.org/exhibit/the-kindness-gallery/",
+        "https://pittsburghkids.org/exhibits_type/permanent-exhibits/",
+        "https://pittsburghkids.org/exhibit/pigeon-comes-to-pittsburgh/",
+        "https://www.museumofplay.org/exhibit/its-a-beautiful-day/",
+        "https://www.museumofplay.org/event/its-a-beautiful-day-to-be-you-exhibit-opening/2027-01-23/"
+      ],
+      "related_links": [
+        "/news/noon-years-eve-pittsburgh-kids-free-parties-december-31-2026",
+        "/news/mister-rogers-sweater-drive-pittsburgh-november-2026",
+        "/news/pittsburgh-rad-pass-library-card-tickets-guide"
+      ],
+      "source_check": {
+        "date": "2026-12-29",
+        "summary": "Compared the museum’s date-specific pages with the studio schedule and the Fred Rogers exhibit closing date. Flagged conflicting pottery listings, ticket assumptions and admission choices for the remaining weekdays and final weekend."
+      },
+      "original_publication_date": "2026-10-11",
+      "follow_up_completed_on": "2026-12-29",
+      "previous_version": "Existing editorial page. Persistent URL and actual reporting update date.",
+      "search_console": {
+        "status": "Pending direct inspection",
+        "next_check": "2026-12-31",
+        "performance_baseline": {
+          "source": "Verified property in Chrome. Google Search Console Web, five exact pages via anchored expression. Three matched articles in this release. Individual page row.",
+          "start": "2026-11-30",
+          "end": "2026-12-27",
+          "clicks": 0,
+          "impressions": 54,
+          "ctr_percent": 0.0,
+          "average_position": 6.9,
+          "next_check": "2027-01-29",
+          "comparison_instruction": "Compare Dec 29 through Jan 25. Document which deadlines and program dates passed."
+        }
+      },
+      "follow_up_due_review": {
+        "performed": "2026-12-29",
+        "observation": "Compared the museum’s date-specific pages with the studio schedule and the Fred Rogers exhibit closing date. Flagged conflicting pottery listings, ticket assumptions and admission choices for the remaining weekdays and final weekend.",
+        "next_check": "2026-12-29"
+      }
+    },
+    {
+      "section": "news",
+      "slug": "pittsburgh-ellies-pet-pantry-stuff-a-doghouse-january-2027",
+      "url": "https://www.thepittsburghwire.com/news/pittsburgh-ellies-pet-pantry-stuff-a-doghouse-january-2027",
+      "status": "updated_verified",
+      "production_commit": "67d46d5961c48d229d356be01f76e6b4f72f6c83",
+      "content_review": "Checked both shelter pickup calendars, eligibility, assignments, intake and donation steps. Replaced an obsolete referral with the operator’s Chow Wagon application and compared household and partner routes. The January 18 family session was marked full.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/pittsburgh-ellies-pet-pantry-stuff-a-doghouse-january-2027",
+        "verified_at": "2026-12-29T06:38:38.584973+00:00",
+        "http": 200,
+        "words": 3023,
+        "body_sha256": "5ba5469b64d007744786f412f7bcc4ed8407fb4566ded18a4ae0366deac459ed",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-29"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_after_four_lead_paragraphs": 2795,
+        "rendered_html_paragraph_count_with_jumps": 3023,
+        "visible_paragraph_words_chrome": 3023,
+        "count_note": "Counted visible main paragraphs. Excluded headings, related links and surrounding layout.",
+        "horizontal_overflow_px": 0,
+        "broken_fragment_targets": 0,
+        "main_sitemap_occurrences": 1,
+        "news_sitemap_occurrences": 0,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission.",
+        "brave_at": "2026-12-29T06:35:15.697Z",
+        "date_modified": "2026-12-29"
+      },
+      "follow_up_check_from": "2026-12-29",
+      "follow_up": "Confirm operator assignment notices before 9 a.m., retire Dec 29 East Side window at 11 and Dec 30 North Side at noon. Verify holiday access, Jan 12 pickup and Jan 18 volunteer waitlist.",
+      "follow_up_sources": [
+        "https://humaneanimalrescue.org/event/stuff-a-doghouse-26/",
+        "https://humaneanimalrescue.org/programs-and-services/other-programs/ellies-pet-pantry/",
+        "https://new.shelterluv.com/form/community/PGH/8580-ellies-pet-pantry",
+        "https://humaneanimalrescue.org/feeding-pittsburgh-pets/",
+        "https://humaneanimalrescue.org/programs-and-services/pet-help/pet-helpline-resources/",
+        "https://thinkingoutsidethecage.org/programs-services/chow-wagon/#apply",
+        "https://humaneanimalrescue.org/about/location-and-contact/",
+        "https://humaneanimalrescue.org/donationwishlists/",
+        "https://humaneanimalrescue.org/dog-day-of-giving/",
+        "https://humaneanimalrescue.org/event/family-volunteer-night-mlk-day/",
+        "https://humaneanimalrescue.org/events/",
+        "https://humaneanimalrescue.org/gifts-of-supplies/",
+        "https://humaneanimalrescue.org/stuffadoghouse/",
+        "https://www.pittsburghpa.gov/Safety/Animal-Care-Control/SpayNeuter-Program"
+      ],
+      "related_links": [
+        "/news/pittsburgh-spay-neuter-program-city-resident-application",
+        "/news/pittsburgh-allegheny-county-dog-license-2027-prices-renewal-january"
+      ],
+      "source_check": {
+        "date": "2026-12-29",
+        "summary": "Checked both shelter pickup calendars, eligibility, assignments, intake and donation steps. Replaced an obsolete referral with the operator’s Chow Wagon application and compared household and partner routes. The January 18 family session was marked full."
+      },
+      "original_publication_date": "2026-12-28",
+      "follow_up_completed_on": "2026-12-29",
+      "previous_version": "Existing editorial page. Persistent URL and actual reporting update date.",
+      "search_console": {
+        "status": "Pending direct inspection",
+        "next_check": "2027-01-02",
+        "coverage_note": "This release has no matching individual row for this URL in the captured Nov 30 to Dec 27 table. Missing values are unmeasured."
+      },
+      "follow_up_due_review": {
+        "performed": "2026-12-29",
+        "observation": "Checked both shelter pickup calendars, eligibility, assignments, intake and donation steps. Replaced an obsolete referral with the operator’s Chow Wagon application and compared household and partner routes. The January 18 family session was marked full.",
+        "next_check": "2026-12-29"
+      },
+      "html_review": {
+        "commit": "2c874b110d220d34bccd7ca26b33603573f3992a",
+        "change": "Closed the final Pet Helpline paragraph explicitly before tags. Same text, verified again after deployment.",
+        "indexnow": {
+          "urls": [
+            "https://www.thepittsburghwire.com/news/pittsburgh-ellies-pet-pantry-stuff-a-doghouse-january-2027"
+          ],
+          "submitted": "2026-12-29T06:38:39.332371+00:00",
+          "key_checked": true,
+          "http": 200,
+          "response": ""
+        },
+        "brave": [
+          {
+            "url": "https://www.thepittsburghwire.com/news/pittsburgh-ellies-pet-pantry-stuff-a-doghouse-january-2027",
+            "confirmed_at": "2026-12-29T06:38:34.075Z",
+            "confirmation": "Success. Thank you for your submission."
+          }
+        ]
+      }
+    }
+  ],
+  "search_submission_receipts": {
+    "date": "2026-12-29",
+    "indexnow": {
+      "http_status": 200,
+      "canonical_urls": [
+        "https://www.thepittsburghwire.com/news/pittsburgh-allegheny-county-dog-license-2027-prices-renewal-january",
+        "https://www.thepittsburghwire.com/news/pittsburgh-bookstore-local-author-submissions",
+        "https://www.thepittsburghwire.com/news/pittsburgh-glass-center-first-class-options",
+        "https://www.thepittsburghwire.com/news/pittsburgh-childrens-museum-fred-rogers-exhibit-2026",
+        "https://www.thepittsburghwire.com/news/pittsburgh-ellies-pet-pantry-stuff-a-doghouse-january-2027"
+      ],
+      "receipts": [
+        {
+          "urls": [
+            "https://www.thepittsburghwire.com/news/pittsburgh-allegheny-county-dog-license-2027-prices-renewal-january",
+            "https://www.thepittsburghwire.com/news/pittsburgh-bookstore-local-author-submissions",
+            "https://www.thepittsburghwire.com/news/pittsburgh-glass-center-first-class-options",
+            "https://www.thepittsburghwire.com/news/pittsburgh-childrens-museum-fred-rogers-exhibit-2026",
+            "https://www.thepittsburghwire.com/news/pittsburgh-ellies-pet-pantry-stuff-a-doghouse-january-2027"
+          ],
+          "submitted": "2026-12-29T06:34:37.997010+00:00",
+          "key_checked": true,
+          "http": 200,
+          "response": ""
+        }
+      ]
+    },
+    "brave": {
+      "directly_accepted_urls": [
+        "https://www.thepittsburghwire.com/news/pittsburgh-allegheny-county-dog-license-2027-prices-renewal-january",
+        "https://www.thepittsburghwire.com/news/pittsburgh-bookstore-local-author-submissions",
+        "https://www.thepittsburghwire.com/news/pittsburgh-glass-center-first-class-options",
+        "https://www.thepittsburghwire.com/news/pittsburgh-childrens-museum-fred-rogers-exhibit-2026",
+        "https://www.thepittsburghwire.com/news/pittsburgh-ellies-pet-pantry-stuff-a-doghouse-january-2027"
+      ],
+      "confirmation": "Success. Thank you for your submission.",
+      "confirmations": [
+        {
+          "url": "https://www.thepittsburghwire.com/news/pittsburgh-allegheny-county-dog-license-2027-prices-renewal-january",
+          "confirmed_at": "2026-12-29T06:34:43.931Z",
+          "confirmation": "Success. Thank you for your submission."
+        },
+        {
+          "url": "https://www.thepittsburghwire.com/news/pittsburgh-bookstore-local-author-submissions",
+          "confirmed_at": "2026-12-29T06:34:52.164Z",
+          "confirmation": "Success. Thank you for your submission."
+        },
+        {
+          "url": "https://www.thepittsburghwire.com/news/pittsburgh-glass-center-first-class-options",
+          "confirmed_at": "2026-12-29T06:35:00.319Z",
+          "confirmation": "Success. Thank you for your submission."
+        },
+        {
+          "url": "https://www.thepittsburghwire.com/news/pittsburgh-childrens-museum-fred-rogers-exhibit-2026",
+          "confirmed_at": "2026-12-29T06:35:08.497Z",
+          "confirmation": "Success. Thank you for your submission."
+        },
+        {
+          "url": "https://www.thepittsburghwire.com/news/pittsburgh-ellies-pet-pantry-stuff-a-doghouse-january-2027",
+          "confirmed_at": "2026-12-29T06:35:15.697Z",
+          "confirmation": "Success. Thank you for your submission."
+        }
+      ]
+    },
+    "follow_up_batches": [
+      {
+        "date": "2026-12-29",
+        "urls": [
+          "https://www.thepittsburghwire.com/",
+          "https://www.thepittsburghwire.com/news/",
+          "https://www.thepittsburghwire.com/news/arts-culture/",
+          "https://www.thepittsburghwire.com/news/resident-resources/",
+          "https://www.thepittsburghwire.com/news/neighborhoods/",
+          "https://www.thepittsburghwire.com/news/business/",
+          "https://www.thepittsburghwire.com/news/people/"
+        ],
+        "indexnow_http_status": 200,
+        "brave_direct_confirmed": true,
+        "receipts": [
+          {
+            "url": "https://www.thepittsburghwire.com/",
+            "confirmed_at": "2026-12-29T06:35:22.989Z",
+            "confirmation": "Success. Thank you for your submission."
+          },
+          {
+            "url": "https://www.thepittsburghwire.com/news/",
+            "confirmed_at": "2026-12-29T06:35:30.198Z",
+            "confirmation": "Success. Thank you for your submission."
+          },
+          {
+            "url": "https://www.thepittsburghwire.com/news/arts-culture/",
+            "confirmed_at": "2026-12-29T06:35:37.498Z",
+            "confirmation": "Success. Thank you for your submission."
+          },
+          {
+            "url": "https://www.thepittsburghwire.com/news/resident-resources/",
+            "confirmed_at": "2026-12-29T06:35:45.720Z",
+            "confirmation": "Success. Thank you for your submission."
+          },
+          {
+            "url": "https://www.thepittsburghwire.com/news/neighborhoods/",
+            "confirmed_at": "2026-12-29T06:35:54.018Z",
+            "confirmation": "Success. Thank you for your submission."
+          },
+          {
+            "url": "https://www.thepittsburghwire.com/news/business/",
+            "confirmed_at": "2026-12-29T06:36:01.220Z",
+            "confirmation": "Success. Thank you for your submission."
+          },
+          {
+            "url": "https://www.thepittsburghwire.com/news/people/",
+            "confirmed_at": "2026-12-29T06:36:08.518Z",
+            "confirmation": "Success. Thank you for your submission."
+          }
+        ]
+      }
+    ]
+  },
+  "direct_brave_remaining": 0,
+  "updated_navigation": {
+    "verification": [
+      {
+        "url": "https://www.thepittsburghwire.com/",
+        "status": 200,
+        "canonical": "https://www.thepittsburghwire.com/",
+        "verified": "2026-12-29T06:38:38.448288+00:00",
+        "linked": [
+          "https://www.thepittsburghwire.com/news/business/",
+          "https://www.thepittsburghwire.com/news/real-estate/",
+          "https://www.thepittsburghwire.com/news/development/",
+          "https://www.thepittsburghwire.com/news/people/",
+          "https://www.thepittsburghwire.com/news/pittsburgh-crate-coffee-cooking-class-january-16-2027-greentree",
+          "https://www.thepittsburghwire.com/news/garfield-out-of-body-irma-freeman-center-sarver-january-16-2027",
+          "https://www.thepittsburghwire.com/news/union-project-pittsburgh-pottery-sale-application-january-2027",
+          "https://www.thepittsburghwire.com/news/rivers-of-steel-museum-archives-fellowship-pittsburgh-december-2026",
+          "https://www.thepittsburghwire.com/news/prt-readyfare-connectcard-pittsburgh-december-31-switch-2026",
+          "https://www.thepittsburghwire.com/news/pittsburgh-zoo-teen-docent-volunteer-application-january-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-first-time-homebuyer-down-payment-assistance",
+          "https://www.thepittsburghwire.com/news/station-square-pittsburgh-redevelopment-tif-plan-december-2026",
+          "https://www.thepittsburghwire.com/news/mellon-square-smithfield-street-restaurant-grant-pittsburgh",
+          "https://www.thepittsburghwire.com/news/westmoreland-museum-mlk-day-open-house-january-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-united-way-january-grants-2027-food-falk-allegheny-county",
+          "https://www.thepittsburghwire.com/news/pittsburgh-symphony-schooltime-free-heinz-hall-bus-funding-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-polar-plunge-2027-special-olympics-spring-sports",
+          "https://www.thepittsburghwire.com/news/pittsburgh-per-scholas-free-tech-training-january-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-pennsylvania-outdoor-corps-park-crew-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-opera-partenope-capa-tickets-january-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-marathon-free-kickoff-training-run-walk-january-9-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-library-yarn-swaps-knitting-crochet-january-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-home-child-care-course-trying-together-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-governors-school-sciences-carnegie-mellon-january-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-glass-center-scholarships-january-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-free-job-prep-school-oakland-january-2027-pcsi-incentive",
+          "https://www.thepittsburghwire.com/news/pittsburgh-foundation-trade-school-scholarship-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-foundation-fall-grants-food-access-arts-december-2026",
+          "https://www.thepittsburghwire.com/news/pittsburgh-flag-football-schenley-park-2027-registration-deadlines",
+          "https://www.thepittsburghwire.com/news/pittsburgh-ellies-pet-pantry-stuff-a-doghouse-january-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-csa-pickup-days-who-cooks-for-you-farm-january-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-concert-society-young-artist-auditions-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-clo-academy-summer-camps-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-chess-club-january-open-house-beginner-classes-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-center-for-creative-reuse-january-donations-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-botanic-garden-january-family-programs-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-allegheny-county-dog-license-2027-prices-renewal-january",
+          "https://www.thepittsburghwire.com/news/pitt-young-writers-institute-2027-pittsburgh-registration-extended-day",
+          "https://www.thepittsburghwire.com/news/phipps-winter-lights-orchids-pittsburgh-january-2027",
+          "https://www.thepittsburghwire.com/news/phipps-native-plant-conference-pittsburgh-2027",
+          "https://www.thepittsburghwire.com/news/old-allegheny-county-jail-museum-pittsburgh-visits-january-2027",
+          "https://www.thepittsburghwire.com/news/north-park-south-park-ice-skating-holiday-hours-prices-2026-2027",
+          "https://www.thepittsburghwire.com/news/north-hills-community-outreach-pantry-dates-allison-park-millvale-january-2027",
+          "https://www.thepittsburghwire.com/news/noon-years-eve-pittsburgh-kids-free-parties-december-31-2026",
+          "https://www.thepittsburghwire.com/news/national-aviary-internship-open-house-pittsburgh-january-2027",
+          "https://www.thepittsburghwire.com/news/millvale-free-guitar-classes-etna-ukulele-january-2027",
+          "https://www.thepittsburghwire.com/news/transit/",
+          "https://www.thepittsburghwire.com/news/neighborhoods/",
+          "https://www.thepittsburghwire.com/news/arts-culture/",
+          "https://www.thepittsburghwire.com/news/parks/",
+          "https://www.thepittsburghwire.com/news/resident-resources/"
+        ],
+        "links_match": true
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/news/",
+        "status": 200,
+        "canonical": "https://www.thepittsburghwire.com/news/",
+        "verified": "2026-12-29T06:38:38.418118+00:00",
+        "linked": [
+          "https://www.thepittsburghwire.com/news/pittsburgh-allegheny-county-dog-license-2027-prices-renewal-january",
+          "https://www.thepittsburghwire.com/news/pittsburgh-bookstore-local-author-submissions",
+          "https://www.thepittsburghwire.com/news/pittsburgh-glass-center-first-class-options",
+          "https://www.thepittsburghwire.com/news/pittsburgh-childrens-museum-fred-rogers-exhibit-2026",
+          "https://www.thepittsburghwire.com/news/pittsburgh-ellies-pet-pantry-stuff-a-doghouse-january-2027"
+        ],
+        "links_match": true
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/news/arts-culture/",
+        "status": 200,
+        "canonical": "https://www.thepittsburghwire.com/news/arts-culture/",
+        "verified": "2026-12-29T06:38:38.420292+00:00",
+        "linked": [
+          "https://www.thepittsburghwire.com/news/pittsburgh-childrens-museum-fred-rogers-exhibit-2026"
+        ],
+        "links_match": true
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/news/resident-resources/",
+        "status": 200,
+        "canonical": "https://www.thepittsburghwire.com/news/resident-resources/",
+        "verified": "2026-12-29T06:38:38.364811+00:00",
+        "linked": [
+          "https://www.thepittsburghwire.com/news/pittsburgh-ellies-pet-pantry-stuff-a-doghouse-january-2027"
+        ],
+        "links_match": true
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/news/neighborhoods/",
+        "status": 200,
+        "canonical": "https://www.thepittsburghwire.com/news/neighborhoods/",
+        "verified": "2026-12-29T06:38:38.436622+00:00",
+        "linked": [
+          "https://www.thepittsburghwire.com/news/pittsburgh-bookstore-local-author-submissions",
+          "https://www.thepittsburghwire.com/news/pittsburgh-childrens-museum-fred-rogers-exhibit-2026"
+        ],
+        "links_match": true
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/news/business/",
+        "status": 200,
+        "canonical": "https://www.thepittsburghwire.com/news/business/",
+        "verified": "2026-12-29T06:38:38.593066+00:00",
+        "linked": [
+          "https://www.thepittsburghwire.com/news/pittsburgh-glass-center-first-class-options"
+        ],
+        "links_match": true
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/news/people/",
+        "status": 200,
+        "canonical": "https://www.thepittsburghwire.com/news/people/",
+        "verified": "2026-12-29T06:38:38.593651+00:00",
+        "linked": [
+          "https://www.thepittsburghwire.com/news/pittsburgh-allegheny-county-dog-license-2027-prices-renewal-january",
+          "https://www.thepittsburghwire.com/news/pittsburgh-ellies-pet-pantry-stuff-a-doghouse-january-2027"
+        ],
+        "links_match": true
+      }
+    ],
+    "indexnow_http": 200,
+    "brave_direct_confirmed": true,
+    "submitted": "2026-12-29T06:34:37.996939+00:00",
+    "receipt": {
+      "urls": [
+        "https://www.thepittsburghwire.com/",
+        "https://www.thepittsburghwire.com/news/",
+        "https://www.thepittsburghwire.com/news/arts-culture/",
+        "https://www.thepittsburghwire.com/news/resident-resources/",
+        "https://www.thepittsburghwire.com/news/neighborhoods/",
+        "https://www.thepittsburghwire.com/news/business/",
+        "https://www.thepittsburghwire.com/news/people/"
+      ],
+      "submitted": "2026-12-29T06:34:37.996939+00:00",
+      "key_checked": true,
+      "http": 200,
+      "response": ""
+    },
+    "scope": "Homepage and six news listings. Verified the newsroom links to all five articles and every changed card."
+  },
+  "reader_routes": [],
+  "preflight": {
+    "repeatable_search_benchmarks": {
+      "measurement": "Chrome Google Web. Record exact story and first Wire host separately. Record the three highest linked results by publisher, location and date. Benchmark only when linked results are readable.",
+      "entries": [
+        {
+          "slug": "pittsburgh-allegheny-county-dog-license-2027-prices-renewal-january",
+          "section": "news",
+          "query": "Allegheny County dog license 2027 Pittsburgh online fee",
+          "canonical_url": "https://www.thepittsburghwire.com/news/pittsburgh-allegheny-county-dog-license-2027-prices-renewal-january",
+          "next_check": "2027-01-05",
+          "capture": "Compare the same search in Chrome. Record date and actual Google location, at most ten readable page links and first competing operator, Wire site and target URL separately. Keep any location change visible and repeat January 29."
+        },
+        {
+          "slug": "pittsburgh-bookstore-local-author-submissions",
+          "section": "news",
+          "query": "Pgh Book Fest 2027 Writers Row application deadline",
+          "canonical_url": "https://www.thepittsburghwire.com/news/pittsburgh-bookstore-local-author-submissions",
+          "next_check": "2027-01-05",
+          "capture": "Compare the same search in Chrome. Record date and actual Google location, at most ten readable page links and first competing operator, Wire site and target URL separately. Keep any location change visible and repeat January 29."
+        },
+        {
+          "slug": "pittsburgh-glass-center-first-class-options",
+          "section": "news",
+          "query": "Pittsburgh Glass Center beginner classes January 2027 prices",
+          "canonical_url": "https://www.thepittsburghwire.com/news/pittsburgh-glass-center-first-class-options",
+          "next_check": "2027-01-05",
+          "capture": "Compare the same search in Chrome. Record date and actual Google location, at most ten readable page links and first competing operator, Wire site and target URL separately. Keep any location change visible and repeat January 29."
+        },
+        {
+          "slug": "pittsburgh-childrens-museum-fred-rogers-exhibit-2026",
+          "section": "news",
+          "query": "Children's Museum Pittsburgh Fred Rogers exhibit last day",
+          "canonical_url": "https://www.thepittsburghwire.com/news/pittsburgh-childrens-museum-fred-rogers-exhibit-2026",
+          "next_check": "2027-01-05",
+          "capture": "Compare the same search in Chrome. Record date and actual Google location, at most ten readable page links and first competing operator, Wire site and target URL separately. Keep any location change visible and repeat January 29."
+        },
+        {
+          "slug": "pittsburgh-ellies-pet-pantry-stuff-a-doghouse-january-2027",
+          "section": "news",
+          "query": "Pittsburgh pet food pantry January 2027 pickup",
+          "canonical_url": "https://www.thepittsburghwire.com/news/pittsburgh-ellies-pet-pantry-stuff-a-doghouse-january-2027",
+          "next_check": "2027-01-05",
+          "capture": "Compare the same search in Chrome. Record date and actual Google location, at most ten readable page links and first competing operator, Wire site and target URL separately. Keep any location change visible and repeat January 29."
+        }
+      ]
+    },
+    "search_attempt": "December 29, Chrome Google Web. The first query returned no readable set of web headings in this check. No ranks assigned. Retry when the result list is visible."
+  },
+  "newsroom_evidence": {
+    "clock": "Early Tuesday, Dec. 29, 2026 in Pittsburgh. Public operator checks. No purchases, applications or reservations.",
+    "sources": [
+      "Compared the city form with the official county portal, current phone number and fee choices. Rechecked the Dec. 31 county closing, Jan. 5–8 outreach, proof for different rates and a two-dog card payment example.",
+      "Read the Writers’ Row, workshop and poetry sheets, checked the festival’s contact notice and compared three local shops’ rules. Revisited the public Smartsheet destination. The browser showed no usable fields or entry count. Explained who can sell, which documents unlock publicity and how to check an invitation.",
+      "Checked the Glass Center’s dated classes and checked cancellation and transfer timing during the building closure. Compared January 5 seat displays, Jan. 8–10 walk-in times, Sunday hours and piece pickup across ages.",
+      "Compared the museum’s date-specific pages with the studio schedule and the Fred Rogers exhibit closing date. Flagged conflicting pottery listings, ticket assumptions and admission choices for the remaining weekdays and final weekend.",
+      "Checked both shelter pickup calendars, eligibility, assignments, intake and donation steps. Replaced an obsolete referral with the operator’s Chow Wagon application and compared household and partner routes. The January 18 family session was marked full."
+    ]
+  },
+  "search_console_baselines": {
+    "service": "Direct Google Search Console in Chrome.",
+    "initial_clicks": 0,
+    "initial_impressions": 96,
+    "filter": "Web, three reported rows of five exact URLs November 30 to December 27. Both pet articles were published after this interval.",
+    "pages": {
+      "https://www.thepittsburghwire.com/news/pittsburgh-childrens-museum-fred-rogers-exhibit-2026": {
+        "clicks": 0,
+        "impressions": 54,
+        "ctr_percent": 0.0,
+        "average_position": 6.9
+      },
+      "https://www.thepittsburghwire.com/news/pittsburgh-glass-center-first-class-options": {
+        "clicks": 0,
+        "impressions": 38,
+        "ctr_percent": 0.0,
+        "average_position": 9.8
+      },
+      "https://www.thepittsburghwire.com/news/pittsburgh-bookstore-local-author-submissions": {
+        "clicks": 0,
+        "impressions": 4,
+        "ctr_percent": 0.0,
+        "average_position": 4.0
+      }
+    }
+  },
+  "production_reverification": {
+    "commit": "2c874b110d220d34bccd7ca26b33603573f3992a",
+    "scope": "Five exact article bodies and seven listing pages rechecked after the paragraph close. One repeated submission for pet food recorded separately in entry five.",
+    "url": "https://www.thepittsburghwire.com/news/pittsburgh-ellies-pet-pantry-stuff-a-doghouse-january-2027",
+    "brave": [
+      {
+        "url": "https://www.thepittsburghwire.com/news/pittsburgh-ellies-pet-pantry-stuff-a-doghouse-january-2027",
+        "confirmed_at": "2026-12-29T06:38:34.075Z",
+        "confirmation": "Success. Thank you for your submission."
+      }
+    ],
+    "indexnow": {
+      "urls": [
+        "https://www.thepittsburghwire.com/news/pittsburgh-ellies-pet-pantry-stuff-a-doghouse-january-2027"
+      ],
+      "submitted": "2026-12-29T06:38:39.332371+00:00",
+      "key_checked": true,
+      "http": 200,
+      "response": ""
+    }
+  }
+}
