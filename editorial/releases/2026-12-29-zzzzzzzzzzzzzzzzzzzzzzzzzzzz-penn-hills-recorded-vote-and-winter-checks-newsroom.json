@@ -1,0 +1,380 @@
+{
+  "date": "2026-12-29",
+  "status": "published_verified",
+  "production_commit": "6ef35c14b2b3811161947b716a9a84a4cd407ace",
+  "quality_check": "Verified production, Chrome mobile paragraph counts, unchanged October 13 publication dates, December 29 update, canonicals, article links and main sitemap. No headline, deck or section metadata changes.",
+  "entries": [
+    {
+      "search_console": {
+        "status": "Pending direct inspection",
+        "next_check": "2026-12-31"
+      },
+      "section": "news",
+      "slug": "penn-hills-2027-budget-hearings-property-tax-november-december-2026",
+      "url": "https://www.thepittsburghwire.com/news/penn-hills-2027-budget-hearings-property-tax-november-december-2026",
+      "status": "updated_verified",
+      "production_commit": "6ef35c14b2b3811161947b716a9a84a4cd407ace",
+      "content_review": "Compared December 21 and December 28 recordings on the Penn Hills TV channel with the printed packets, Finance, Council archive and municipal home page. Matched ordinances by number across the different agenda orders. The revised motion for $2,243,662.74 was approved. Kept the $948,172.36 proposal separate. Omitted a standalone capital check amount because captions conflict with subtraction by eight dollars. Both fund changes apply to 2026. Verified EMS ratification separately from the prior 2027 adoption. Retained the distinction between public discussion and signed billing and application instructions.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/penn-hills-2027-budget-hearings-property-tax-november-december-2026",
+        "verified_at": "2026-12-29T19:27:35.978968+00:00",
+        "http": 200,
+        "words": 2691,
+        "body_sha256": "0c12d464132786e9cbcec251cd906612b1f3c0c37f018f75a47bb360c9a41400",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-29"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_after_four_lead_paragraphs": 2395,
+        "rendered_html_paragraph_count_with_jumps": 2691,
+        "visible_paragraph_words_chrome": 2691,
+        "count_note": "Counted visible main paragraphs. Excluded headings, related links and surrounding layout.",
+        "horizontal_overflow_px": 0,
+        "broken_fragment_targets": 0,
+        "main_sitemap_occurrences": 1,
+        "news_sitemap_occurrences": 0,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission.",
+        "brave_at": "2026-12-29T19:27:39.354Z",
+        "date_modified": "2026-12-29"
+      },
+      "follow_up_check_from": "2026-12-30",
+      "follow_up": "Review Finance and Council pages December 30 and January 4 for signed ordinances 2026-2719 and 2026-2720, a 2027 adopted budget file, relief forms and recorded minutes. Confirm December 28 final check register before attaching an amount to a single payment. Recheck January 4 and before June 1 billing.",
+      "follow_up_sources": [
+        "https://www.youtube.com/watch?v=4g_Ew2KCElM&t=2783s",
+        "https://www.youtube.com/watch?v=4g_Ew2KCElM&t=7836s",
+        "https://hoodline.com/2026/12/penn-hills-council-approves-350-trash-fee-closing-6-1m-budget-gap/",
+        "https://pennhillspa.gov/wp-content/uploads/2026/12/December-21-2026-Council-Meeting-Agenda-Materials.pdf#page=119",
+        "https://pennhillspa.gov/wp-content/uploads/2022/10/ADJUSTED-PROPOSED-BUDGET-2027.pdf#page=14",
+        "https://pennhillspa.gov/wp-content/uploads/2022/10/ADJUSTED-PROPOSED-BUDGET-2027.pdf#page=19",
+        "https://pennhillspa.gov/wp-content/uploads/2026/12/December-21-2026-Council-Meeting-Agenda-Materials.pdf#page=122",
+        "https://pennhillspa.gov/wp-content/uploads/2026/12/December-21-2026-Council-Meeting-Agenda-Materials.pdf#page=123",
+        "https://pennhillspa.gov/contact-penn-hills/",
+        "https://pennhillspa.gov/wp-content/uploads/2026/02/Municipality-of-Penn-Hills-2026-Budget.pdf#page=1",
+        "https://pennhillspa.gov/taxes/",
+        "https://pennhillspa.gov/wp-content/uploads/2026/12/2027-BUDGET-PRESENTATION-HEARING.pdf#page=18",
+        "https://pennhillspa.gov/wp-content/uploads/2026/12/December-21-2026-Council-Meeting-Agenda-Materials.pdf#page=124",
+        "https://pennhillspa.gov/wp-content/uploads/2022/10/ADJUSTED-PROPOSED-BUDGET-2027.pdf#page=61",
+        "https://pennhillspa.gov/wp-content/uploads/2022/10/ADJUSTED-PROPOSED-BUDGET-2027.pdf#page=60",
+        "https://pennhillspa.gov/trash-collection/",
+        "https://pennhillspa.gov/public-works/",
+        "https://pennhillspa.gov/december-28th-2026-council-meeting/",
+        "https://pennhillspa.gov/wp-content/uploads/2022/10/12-28-26-Council-Meeting-Agenda-Materials.pdf#page=1",
+        "https://www.youtube.com/watch?v=8ynxBgmCVD4&t=1945s",
+        "https://www.youtube.com/watch?v=8ynxBgmCVD4&t=2334s",
+        "https://www.youtube.com/watch?v=8ynxBgmCVD4&t=155s",
+        "https://www.youtube.com/watch?v=8ynxBgmCVD4&t=766s",
+        "https://www.youtube.com/watch?v=8ynxBgmCVD4&t=1927s",
+        "https://www.youtube.com/watch?v=8ynxBgmCVD4&t=2347s",
+        "https://www.youtube.com/watch?v=8ynxBgmCVD4&t=3751s",
+        "https://pennhillspa.gov/finance/",
+        "https://pennhillspa.gov/agendas-minutes/",
+        "https://pennhillspa.gov/",
+        "https://pennhillspa.gov/media-connections/",
+        "https://pennhillspa.gov/right-to-know/"
+      ],
+      "related_links": [
+        "/news/allegheny-county-2027-budget-december-1-council"
+      ],
+      "source_check": {
+        "date": "2026-12-29",
+        "summary": "Compared December 21 and December 28 recordings on the Penn Hills TV channel with the printed packets, Finance, Council archive and municipal home page. Matched ordinances by number across the different agenda orders. The revised motion for $2,243,662.74 was approved. Kept the $948,172.36 proposal separate. Omitted a standalone capital check amount because captions conflict with subtraction by eight dollars. Both fund changes apply to 2026. Verified EMS ratification separately from the prior 2027 adoption. Retained the distinction between public discussion and signed billing and application instructions."
+      },
+      "original_publication_date": "2026-11-28",
+      "previous_version": "Existing local article or service guide updated at its original address.",
+      "follow_up_due_review": {
+        "performed": "2026-12-29",
+        "observation": "Compared December 21 and December 28 recordings on the Penn Hills TV channel with the printed packets, Finance, Council archive and municipal home page. Matched ordinances by number across the different agenda orders. The revised motion for $2,243,662.74 was approved. Kept the $948,172.36 proposal separate. Omitted a standalone capital check amount because captions conflict with subtraction by eight dollars. Both fund changes apply to 2026. Verified EMS ratification separately from the prior 2027 adoption. Retained the distinction between public discussion and signed billing and application instructions.",
+        "next_check": "2026-12-30"
+      },
+      "follow_up_completed_on": "2026-12-29"
+    }
+  ],
+  "search_submission_receipts": {
+    "date": "2026-12-29",
+    "indexnow": {
+      "http_status": 200,
+      "canonical_urls": [
+        "https://www.thepittsburghwire.com/news/penn-hills-2027-budget-hearings-property-tax-november-december-2026"
+      ],
+      "receipts": [
+        {
+          "urls": [
+            "https://www.thepittsburghwire.com/news/penn-hills-2027-budget-hearings-property-tax-november-december-2026"
+          ],
+          "submitted": "2026-12-29T19:27:36.644001+00:00",
+          "key_checked": true,
+          "http": 200,
+          "response": ""
+        }
+      ]
+    },
+    "brave": {
+      "directly_accepted_urls": [
+        "https://www.thepittsburghwire.com/news/penn-hills-2027-budget-hearings-property-tax-november-december-2026"
+      ],
+      "confirmation": "Success. Thank you for your submission.",
+      "confirmations": [
+        {
+          "url": "https://www.thepittsburghwire.com/news/penn-hills-2027-budget-hearings-property-tax-november-december-2026",
+          "confirmed_at": "2026-12-29T19:27:39.354Z",
+          "confirmation": "Success. Thank you for your submission."
+        }
+      ]
+    },
+    "follow_up_batches": []
+  },
+  "direct_brave_remaining": 0,
+  "overdue_source_review": {
+    "requested_for": "2026-12-28 evening, Pittsburgh time",
+    "performed": "2026-12-29 afternoon, Pittsburgh time",
+    "base": "7d4ce0f914f67004f22453606a41782b902c06c5",
+    "scope": "Three source checks. One changed canonical. Other two did not change and received no new submissions. No changes to titles or section descriptions.",
+    "municipal_record": {
+      "site": "The Pittsburgh Wire",
+      "base": "7d4ce0f914f67004f22453606a41782b902c06c5",
+      "date": "2026-12-29",
+      "review": "Official web and Chrome public meeting notices, archives and recordings. Used the Public Show transcript feature on the municipal channel. Recording descriptions, agenda and speaker announcements distinguish the votes. No roll-call attribution from captions.",
+      "sources": [
+        {
+          "url": "https://pennhillspa.gov/december-28th-2026-council-meeting/",
+          "observed_utc": "2026-12-29T19:21:23.862Z",
+          "http_status": 200,
+          "observation": "The December 21 notice for the December 28 special council meeting lists one attachment, the proposed agenda, and the municipal center site at 102 Duff Road."
+        },
+        {
+          "url": "https://pennhillspa.gov/finance/",
+          "observed_utc": "2026-12-29T19:21:23.841Z",
+          "http_status": 200,
+          "observation": "Latest posted adopted budget remains 2026."
+        },
+        {
+          "url": "https://pennhillspa.gov/agendas-minutes/",
+          "observed_utc": "2026-12-29T19:21:23.862Z",
+          "http_status": 200,
+          "observation": "September 21, 2026 Council Meeting Agenda & Materials. This is the last posted item on the 2026 council agenda index. The page separately links to Media Connections."
+        },
+        {
+          "url": "https://pennhillspa.gov/",
+          "observed_utc": "2026-12-29T19:21:26.998Z",
+          "http_status": 200,
+          "observation": "2027 adjusted proposal and presentation remain linked. They do not replace a signed version."
+        },
+        {
+          "url": "https://pennhillspa.gov/trash-collection/",
+          "observed_utc": "2026-12-29T19:21:27.030Z",
+          "http_status": 200,
+          "observation": "No 2027 fee reduction forms found on collection page."
+        },
+        {
+          "url": "https://pennhillspa.gov/bulletin-board/",
+          "observed_utc": "2026-12-29T19:21:27.040Z",
+          "http_status": 200,
+          "observation": "No record of December 28 outcomes in recent bulletins."
+        },
+        {
+          "url": "https://www.thepittsburghwire.com/news/penn-hills-2027-budget-hearings-property-tax-november-december-2026",
+          "observed_utc": "2026-12-29T19:21:31.227Z",
+          "http_status": 200,
+          "observation": "The live story is dated Dec. 28 with the 3 p.m. proposal language. Verify directly against the Municipal TV recordings."
+        },
+        {
+          "url": "https://pennhillspa.gov/media-connections/",
+          "observed_utc": "2026-12-29T19:22:09.019Z",
+          "http_status": 200,
+          "observation": "The municipality directs readers to the Penn Hills TV monthly council playlist."
+        },
+        {
+          "url": "https://www.youtube.com/playlist?list=PLrqLYey7zD1lD_X_NtJY9wwHrfReBiiAa",
+          "observed_utc": "2026-12-29T19:22:33.692Z",
+          "http_status": 200,
+          "observation": "Penn Hills TV December 2026 Special Voting Meeting first. December 2026 Voting Meeting and 2027 Budget Adoption second."
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=8ynxBgmCVD4",
+          "observed_utc": "2026-12-29T19:23:07.576Z",
+          "http_status": 200,
+          "observation": "Penn Hills TV December 28, 2026 Special Voting Meeting. Reviewed in the public Show transcript interface."
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=4g_Ew2KCElM",
+          "observed_utc": "2026-12-29T19:23:07.554Z",
+          "http_status": 200,
+          "observation": "Penn Hills TV December 21, 2026 Voting Meeting and 2027 Budget Adoption. Reviewed in the public Show transcript interface."
+        },
+        {
+          "url": "https://pennhillspa.gov/wp-content/uploads/2022/10/12-28-26-Council-Meeting-Agenda-Materials.pdf",
+          "http_status": 200,
+          "observation": "Decoded first page with macOS PDFKit and Vision. Dec 28 3 p.m. agenda lists checks listed for consideration totaling $948,172.36, 2026-2722 General and 2026-2723 Capital amendments plus EMS ratification. The posted agenda does not establish the approved total.",
+          "sha256": "49cab67b4a11ecad5301cccd563189c6ef8856e5bcd65483282d623f3c47ded1"
+        }
+      ],
+      "december_28": [
+        {
+          "seconds": 155,
+          "observation": "Discussion of the additional capital check. Captioned amount is inconsistent with subtraction by $8. Omit its standalone amount until an amended register is available.",
+          "link": "https://www.youtube.com/watch?v=8ynxBgmCVD4&t=155s"
+        },
+        {
+          "seconds": 766,
+          "observation": "Year-end payment motion for $2,243,662.74.",
+          "link": "https://www.youtube.com/watch?v=8ynxBgmCVD4&t=766s"
+        },
+        {
+          "seconds": 1927,
+          "observation": "Approval of expenses announced after roll call. One council member excepted certain payments. Do not describe as unanimous.",
+          "link": "https://www.youtube.com/watch?v=8ynxBgmCVD4&t=1927s"
+        },
+        {
+          "seconds": 1945,
+          "observation": "General and capital amendments for 2026 taken together.",
+          "link": "https://www.youtube.com/watch?v=8ynxBgmCVD4&t=1945s"
+        },
+        {
+          "seconds": 2334,
+          "observation": "2026-2722 and 2026-2723 approved.",
+          "link": "https://www.youtube.com/watch?v=8ynxBgmCVD4&t=2334s"
+        },
+        {
+          "seconds": 2347,
+          "observation": "EMS labor agreement ratification motion.",
+          "link": "https://www.youtube.com/watch?v=8ynxBgmCVD4&t=2347s"
+        },
+        {
+          "seconds": 3751,
+          "observation": "EMS ratification approved after roll call.",
+          "link": "https://www.youtube.com/watch?v=8ynxBgmCVD4&t=3751s"
+        }
+      ],
+      "december_21": [
+        {
+          "seconds": 2783,
+          "observation": "Items 8A and 8B concern 2027 budget and tax rates, then new residential garbage and recycling charge effective January 1.",
+          "link": "https://www.youtube.com/watch?v=4g_Ew2KCElM&t=2783s"
+        },
+        {
+          "seconds": 3386,
+          "observation": "Council discussion described 20% at age 65+, 50% at gross income of $12,000 or less, no fee at $8,000 or less. Check actual qualification instructions before applying these to a bill.",
+          "link": "https://www.youtube.com/watch?v=4g_Ew2KCElM&t=3386s"
+        },
+        {
+          "seconds": 7836,
+          "observation": "2026-2719 and 2026-2720 approved.",
+          "link": "https://www.youtube.com/watch?v=4g_Ew2KCElM&t=7836s"
+        }
+      ],
+      "next_review": "December 30, January 4 and again before quoting any relief or new billing terms. Verify the final documents, amended check register, application paperwork and minutes. Avoid stating a Dec 28 change to the 2027 fee."
+    },
+    "unchanged": [
+      {
+        "url": "https://www.thepittsburghwire.com/news/jacks-run-bridge-ross-replacement-detour-november-2026",
+        "date": "2026-12-29",
+        "conclusion": "PennDOT’s weather-dependent December 28 maintenance windows for the southbound ramp shoulder and the HOV lanes ended at 10 a.m. and 2 p.m. respectively. The December 28 update had already retired both windows. A separate bridge closure remains in the county project record. Review PennDOT and county notices upon any change, otherwise January 2.",
+        "next_check": "2027-01-02",
+        "sources": [
+          {
+            "url": "https://www.pa.gov/agencies/penndot/news-and-media/newsroom/district-11/2026/i-279-anti-icing-system-maintenance-work-continues-monday-in-all",
+            "evidence": "I-279 Anti-Icing System Maintenance Work Continues Monday in Allegheny County | Department of Transportation | Commonwealth of Pennsylvania"
+          },
+          {
+            "url": "https://engagement.alleghenycounty.us/jacks-run-bridge-no-3-replacement-project",
+            "evidence": "Jacks Run Bridge No. 3 Replacement Projects | Engage Allegheny"
+          },
+          {
+            "url": "https://www.511pa.com/list/events/traffic?start=0&length=25&order%5Bi%5D=8&order%5Bdir%5D=desc",
+            "evidence": "Pennsylvania Possible Travel Delays | View Live Pennsylvania Possible Travel Delays | 511PA"
+          },
+          {
+            "url": "https://www.511pa.com/",
+            "evidence": "511PA"
+          },
+          {
+            "url": "https://www.pa.gov/agencies/penndot/news-and-media/newsroom/district-11#sortCriteria=%40copapwpeffectivedate%20descending",
+            "evidence": "District 11 | Department of Transportation | Commonwealth of Pennsylvania"
+          }
+        ],
+        "mobile_observation": {
+          "url": "https://www.thepittsburghwire.com/news/jacks-run-bridge-ross-replacement-detour-november-2026",
+          "heading": "Jacks Run Bridge in Ross Stays Closed as County Lists December 2027 Finish",
+          "visible": 2557,
+          "after_lead": 2306,
+          "overflow": 0,
+          "anchors": 0,
+          "published": "2026-11-28",
+          "modified": "2026-12-28"
+        },
+        "public_change": false
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/news/allegheny-county-winter-shelter-pittsburgh-2026-2027",
+        "date": "2026-12-29",
+        "conclusion": "Reopened county plan and directory, family intake, provider and city notices. Engagement center 7 a.m. to 7 p.m. daily. Existing guests can come and go around the clock. Free evening transportation from 700 Second Avenue to 2610 Maple Avenue and a morning return are confirmed. No fixed last departure or availability claim. Check again before evening dispatch, then December 30 and 31 for holiday program hours.",
+        "next_check": "2026-12-29",
+        "sources": [
+          {
+            "url": "https://connect.alleghenycounty.us/housing-shelter/shelters/",
+            "evidence": ""
+          },
+          {
+            "url": "https://www.alleghenycounty.us/News-Articles/Allegheny-County-Press-Releases/November-2026/11-2-26-Winter-Shelter-Plan",
+            "evidence": ""
+          },
+          {
+            "url": "https://www.alleghenycounty.us/Services/Human-Services-DHS/Contact-DHS/Allegheny-Link",
+            "evidence": ""
+          },
+          {
+            "url": "https://secondavenuecommons.org/engagement-center/",
+            "evidence": ""
+          },
+          {
+            "url": "https://secondavenuecommons.org/shelter/",
+            "evidence": ""
+          },
+          {
+            "url": "https://www.pittsburghmercy.org/homeless-services/second-avenue-commons/",
+            "evidence": ""
+          },
+          {
+            "url": "https://connect.alleghenycounty.us/get-help-now/",
+            "evidence": ""
+          },
+          {
+            "url": "https://connect.alleghenycounty.us/housing-shelter/",
+            "evidence": ""
+          },
+          {
+            "url": "https://www.pittsburghpa.gov/Home",
+            "evidence": ""
+          },
+          {
+            "url": "https://content.govdelivery.com/bulletins/gd/PAPITT-437563e?wgt_ref=PAPITT_WIDGET_4",
+            "evidence": ""
+          },
+          {
+            "url": "https://www.412youthzone.org/hours-and-directions",
+            "evidence": ""
+          },
+          {
+            "url": "https://www.412youthzone.org/drop-in-center",
+            "evidence": ""
+          }
+        ],
+        "mobile_observation": {
+          "url": "https://www.thepittsburghwire.com/news/allegheny-county-winter-shelter-pittsburgh-2026-2027",
+          "heading": "Pittsburgh winter shelter: Who to call tonight and where to warm up",
+          "visible": 2816,
+          "after_lead": 2568,
+          "overflow": 0,
+          "anchors": 0,
+          "published": "2026-11-28",
+          "modified": "2026-12-28"
+        },
+        "public_change": false
+      }
+    ]
+  }
+}
