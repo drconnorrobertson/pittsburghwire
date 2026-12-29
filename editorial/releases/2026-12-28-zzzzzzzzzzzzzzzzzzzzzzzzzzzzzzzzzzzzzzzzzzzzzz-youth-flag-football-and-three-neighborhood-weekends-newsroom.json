@@ -1,0 +1,809 @@
+{
+  "date": "2026-12-28",
+  "status": "published_verified",
+  "production_commit": "a83561b31a893b6f03e0f2e07b4c5678d68b5f3b",
+  "quality_check": "Production body, sitemap, canonical and mobile Chrome paragraph checks. Each article exceeded 2000 words after excluding the first three paragraphs.",
+  "entries": [
+    {
+      "section": "news",
+      "slug": "pittsburgh-flag-football-schenley-park-2027-registration-deadlines",
+      "url": "https://www.thepittsburghwire.com/news/pittsburgh-flag-football-schenley-park-2027-registration-deadlines",
+      "status": "published_verified",
+      "production_commit": "a83561b31a893b6f03e0f2e07b4c5678d68b5f3b",
+      "content_review": "Compared spring 2027 football team rate, sister page, prospective schedule and signup copy in Chrome. Calculated early and sibling pricing and the effect of missing earlier deadline. Flagged Oval versus Ellis field, Sunday versus Wednesday, age year and two Jan 24 event clocks. Confirmed two city program options, grants, Brentwood comparison and museum caregiver costs. No checkout or applications.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/pittsburgh-flag-football-schenley-park-2027-registration-deadlines",
+        "verified_at": "2026-12-29T02:07:44.186696+00:00",
+        "http": 200,
+        "words": 3244,
+        "body_sha256": "ff9091fdd591669c9c3231bd69627cc10804a894af92ddbbacba994ed3d9bef4",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-28"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_after_three_lead_paragraphs": 3022,
+        "rendered_html_paragraph_count_with_jumps": 3272,
+        "visible_paragraph_words_chrome": 3244,
+        "count_note": "Counted visible main paragraphs. Excluded headings, related links and surrounding layout.",
+        "horizontal_overflow_px": 0,
+        "broken_fragment_targets": 0,
+        "main_sitemap_occurrences": 1,
+        "news_sitemap_occurrences": 1,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission.",
+        "brave_at": "2026-12-29T02:08:09.546Z",
+        "date_modified": "2026-12-28"
+      },
+      "follow_up_check_from": "2026-12-29",
+      "follow_up": "Recheck PFFL grid, field and visible signup support mailbox vs different page mailto. The Wire links the published support address and contact form directly. Confirm Brentwood week two labelled Sunday Apr 24 (Saturday on calendar) before using it, and P3R/Race Roster times and grant terms starting Dec 29. Replace $25 hook by Jan 1, verify sibling offer Jan 2–8 daily and retire Jan 9. Recheck Jan 10–11 and 17–18 deadlines. Verify Jan 23–25 clinic, Feb 2–8 museum and discounts, Feb 28 Brentwood close. Refresh weekly to Apr 25 playoffs, then retire dates.",
+      "follow_up_sources": [
+        "https://www.pghflagfootball.com/sign-up/nfl-flag-signup",
+        "https://www.pghflagfootball.com/contact",
+        "https://www.pghflagfootball.com/youth/schenley-park",
+        "https://www.pghflagfootball.com/youth/youth-league",
+        "https://p3r.org/races/youth-flag-football-clinic-1",
+        "https://raceroster.com/events/2027/166536/youth-flag-football-clinic",
+        "https://raceroster.com/events/2027/166536/youth-flag-football-clinic/register",
+        "https://www.heinzhistorycenter.org/event/sports-matter-day-of-play/",
+        "https://www.heinzhistorycenter.org/families/frequently-asked-questions/",
+        "https://my.heinzhistorycenter.org/orders/558/tickets?cdEventIds=64babd55351d6b414477592b&date=2027-02-06T10%3A00%3A00-05%3A00&eventId=64babd55351d6b414477592b ; rewritten summary of https://my.heinzhistorycenter.org/orders/558/tickets?cdEventIds=64babd55351d6b414477592b&date=2027-02-06T10:00:00-05:00&eventId=64babd55351d6b414477592b",
+        "https://www.heinzhistorycenter.org/visit/sports-museum/",
+        "https://www.pghflagfootball.com/steelers-youth-flag",
+        "https://pghflagfootball.formstack.com/forms/pfff_grant"
+      ],
+      "related_links": [
+        "/news/pittsburgh-school-break-january-18-20-camps-frick-scholarship-2027",
+        "/news/pittsburgh-polar-plunge-2027-special-olympics-spring-sports",
+        "/news/heinz-history-center-third-thursdays-hours-rad-pass-pittsburgh-2027",
+        "/news/us-steel-community-field-hazelwood-green-pittsburgh-2026",
+        "/news/pittsburgh-free-youth-volleyball-west-penn-winter-2027",
+        "/news/pittsburgh-youth-hockey-beginners-winter-2027"
+      ],
+      "source_check": {
+        "date": "2026-12-28",
+        "summary": "Compared spring 2027 football team rate, sister page, prospective schedule and signup copy in Chrome. Calculated early and sibling pricing and the effect of missing earlier deadline. Flagged Oval versus Ellis field, Sunday versus Wednesday, age year and two Jan 24 event clocks. Confirmed two city program options, grants, Brentwood comparison and museum caregiver costs. No checkout or applications."
+      },
+      "original_publication_date": "2026-12-28",
+      "search_console": {
+        "status": "Pending direct inspection",
+        "next_check": "2026-12-31"
+      }
+    },
+    {
+      "section": "news",
+      "slug": "best-things-to-do-squirrel-hill-pittsburgh",
+      "url": "https://www.thepittsburghwire.com/news/best-things-to-do-squirrel-hill-pittsburgh/",
+      "status": "updated_verified",
+      "production_commit": "a83561b31a893b6f03e0f2e07b4c5678d68b5f3b",
+      "content_review": "Compared Squirrel Hill JCC gallery headline with an earlier copied date and independent coverage. Reviewed Jan 12 neighborhood history program, Murray Avenue art, local history records, rain garden, ages and walking choices for families, winter hours and alternatives.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/best-things-to-do-squirrel-hill-pittsburgh/",
+        "verified_at": "2026-12-29T02:07:44.190399+00:00",
+        "http": 200,
+        "words": 2999,
+        "body_sha256": "fff46daa39b0de017decb0136aedd9da0b42f16d202499b1a964587727bcf640",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-28"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_after_three_lead_paragraphs": 2821,
+        "rendered_html_paragraph_count_with_jumps": 3039,
+        "visible_paragraph_words_chrome": 2999,
+        "count_note": "Counted visible main paragraphs. Excluded headings, related links and surrounding layout.",
+        "horizontal_overflow_px": 0,
+        "broken_fragment_targets": 0,
+        "main_sitemap_occurrences": 1,
+        "news_sitemap_occurrences": 0,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission.",
+        "brave_at": "2026-12-29T02:08:11.076Z",
+        "date_modified": "2026-12-28"
+      },
+      "follow_up_check_from": "2027-01-02",
+      "follow_up": "Check JCC Jan 2 for gallery hours, closing conflict and visitor rules. Recheck Jan 8–13 local history talk, Jan 18–19, Jan 23–29 closing and winter stops. Change to spring schedule before Mar 1.",
+      "follow_up_sources": [
+        "https://jccpgh.org/arts-and-events/american-jewish-museum/",
+        "https://jeanninemeiksin.com/gallery/",
+        "https://jeanninemeiksin.com/about/",
+        "https://www.post-gazette.com/culture/a-squirrel-hill-artist-gets-a-posthumous-tribute-XZVZO6AZLJDM3NKZPPU6OY7OOU/",
+        "https://jccpgh.org/contact/",
+        "https://jccpgh.org/event/holiday-hours/",
+        "https://jeanninemeiksin.com/gallery/JM-0001/",
+        "https://jeanninemeiksin.com/auction/",
+        "https://squirrelhillhistory.org/wp-content/uploads/2018/08/squirrel-hill-then-and-now1.pdf#page=3",
+        "https://shuc.org/about-us/committees/bike-ped/walk-squirrel-hill-highlight-details/",
+        "https://shuc.org/about-us/committees/bike-ped/walk-squirrel-hill-walking-map/",
+        "https://www.manorpgh.com/theater-info/",
+        "https://squirrelhillhistory.org/wp-content/uploads/2024/09/sh-cl-dis-29-sh-buildings-rtg.pdf#page=3",
+        "https://tools.usps.com/locations/home.htm?location=1382652",
+        "https://squirrelhillhistory.org/wp-content/uploads/2024/09/sh-cl-dis-29-sh-buildings-rtg.pdf#page=5",
+        "https://jerrysrecords.com/",
+        "https://jerrysrecords.com/about/",
+        "https://www.pgh2o.com/projects-maintenance/search-all-projects/wightman-park-stormwater-project-phase-one",
+        "https://www.pgh2o.com/projects-maintenance/search-all-projects/wightman-park-stormwater-project-phase-two",
+        "https://www.pittsburghpa.gov/City-Government/The-City-Council/Districts/Erika-Strassburger-District-8/Wightman-Park-Improvement-Project/Park-Design",
+        "https://squirrelhillhistory.org/upcoming-events/",
+        "https://squirrelhillhistory.org/wp-content/uploads/2025/07/sh-cl-dis-28-shhs-25th-r.pdf#page=5",
+        "https://squirrelhillhistory.org/",
+        "https://rideprt.org/globalassets/active-schedules/61C.pdf",
+        "https://www.rideprt.org/fares-and-payment/",
+        "https://rideprt.org/newsroom/news-releases/holiday-service-information--pittsburgh-regional-transit/",
+        "https://www.rideprt.org/detours/",
+        "https://squirrelhillhistory.org/past-events/"
+      ],
+      "related_links": [
+        "/news/squirrel-hill-restaurant-row-growth-pittsburgh/",
+        "/news/pre-amp-coffee-studio-squirrel-hill-vinyl-listening-bar",
+        "/news/prt-readyfare-connectcard-pittsburgh-december-31-switch-2026"
+      ],
+      "source_check": {
+        "date": "2026-12-28",
+        "summary": "Compared Squirrel Hill JCC gallery headline with an earlier copied date and independent coverage. Reviewed Jan 12 neighborhood history program, Murray Avenue art, local history records, rain garden, ages and walking choices for families, winter hours and alternatives."
+      },
+      "original_publication_date": "2026-05-05",
+      "follow_up_completed_on": "2026-12-28",
+      "previous_version": "Existing editorial page. Persistent URL and actual reporting update date.",
+      "search_console": {
+        "status": "Pending direct inspection",
+        "next_check": "2026-12-31"
+      }
+    },
+    {
+      "section": "news",
+      "slug": "best-things-to-do-lawrenceville-pittsburgh",
+      "url": "https://www.thepittsburghwire.com/news/best-things-to-do-lawrenceville-pittsburgh/",
+      "status": "updated_verified",
+      "production_commit": "a83561b31a893b6f03e0f2e07b4c5678d68b5f3b",
+      "content_review": "Reconciled the Dec 31 open house and a Jan 2 page with an older URL, current exhibit end and Jan 16 closing conversation using official operators. Checked cemetery history and visitor rules, homegrown art and Arsenal walk, museum ticket status and parking.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/best-things-to-do-lawrenceville-pittsburgh/",
+        "verified_at": "2026-12-29T02:07:44.194133+00:00",
+        "http": 200,
+        "words": 2732,
+        "body_sha256": "c4fd9ee6c303f0bcf2acbb9816b0aefa3c18460d9e4cf43affb07a9f33c1ca84",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-28"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_after_three_lead_paragraphs": 2552,
+        "rendered_html_paragraph_count_with_jumps": 2761,
+        "visible_paragraph_words_chrome": 2732,
+        "count_note": "Counted visible main paragraphs. Excluded headings, related links and surrounding layout.",
+        "horizontal_overflow_px": 0,
+        "broken_fragment_targets": 0,
+        "main_sitemap_occurrences": 1,
+        "news_sitemap_occurrences": 0,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission.",
+        "brave_at": "2026-12-29T02:08:12.578Z",
+        "date_modified": "2026-12-28"
+      },
+      "follow_up_check_from": "2026-12-30",
+      "follow_up": "Recheck museum calendar, capacity and pricing Dec 30–31, Jan 1–3 tours. Retire elapsed events Jan 1 and Jan 3. Check Jan 8, 15–17 for artist closing, remaining winter exhibit availability, cemetery routes and Arsenal site conditions.",
+      "follow_up_sources": [
+        "https://contemporarycraft.org/event/closing-day-artist-talk-with-ange-altenhofen/",
+        "https://www.eventbrite.com/e/closing-day-artist-talk-with-ange-altenhofen-tickets-2004908357869",
+        "https://contemporarycraft.org/exhibition/textures-of-being/exhibition-overview/",
+        "https://contemporarycraft.org/exhibition/community-voices-creative-citizen-studios/exhibition-overview/",
+        "https://contemporarycraft.org/exhibition/no-longer-prey-kara-zuzu/exhibition-overview/",
+        "https://contemporarycraft.org/exhibitions/browse-exhibitions/",
+        "https://contemporarycraft.org/visit-and-contact/visit-or-contact-us/",
+        "https://contemporarycraft.org/about/accessibility/",
+        "https://contemporarycraft.org/visit-and-contact/free-digital-guide/",
+        "https://alleghenycemetery.com/uncovering-hidden-stories-james-wallace-conant/",
+        "https://alleghenycemetery.com/tours-maps/",
+        "https://alleghenycemetery.com/regulations/",
+        "https://alleghenycemetery.com/news-events/",
+        "https://www.lawrencevillehistoricalsociety.org/lawrencevilles-oldest-photo/",
+        "https://www.pittsburghpa.gov/Recreation-Events/CitiParks/Our-Parks/Arsenal%C2%A0Park",
+        "https://clementemuseum.com/event/open-house-12-31-26-at-11am-1pm/",
+        "https://clementemuseum.com/plan-your-visit/",
+        "https://clementemuseum.com/event/guided-tour-1-2-26-at-11am/"
+      ],
+      "related_links": [
+        "/news/free-art-galleries-pittsburgh-cultural-district-winter-2026-2027",
+        "/news/lawrenceville-romance-bookstores-two-shopping-options",
+        "/news/pittsburgh-bowling-three-centers-hours-booking"
+      ],
+      "source_check": {
+        "date": "2026-12-28",
+        "summary": "Reconciled the Dec 31 open house and a Jan 2 page with an older URL, current exhibit end and Jan 16 closing conversation using official operators. Checked cemetery history and visitor rules, homegrown art and Arsenal walk, museum ticket status and parking."
+      },
+      "original_publication_date": "2026-05-05",
+      "follow_up_completed_on": "2026-12-28",
+      "previous_version": "Existing editorial page. Persistent URL and actual reporting update date.",
+      "search_console": {
+        "status": "Pending direct inspection",
+        "next_check": "2026-12-31"
+      }
+    },
+    {
+      "section": "news",
+      "slug": "best-things-to-do-downtown-pittsburgh",
+      "url": "https://www.thepittsburghwire.com/news/best-things-to-do-downtown-pittsburgh/",
+      "status": "updated_verified",
+      "production_commit": "a83561b31a893b6f03e0f2e07b4c5678d68b5f3b",
+      "content_review": "Reviewed Downtown dates and family prices with venue and operator calendars. Confirmed children’s access at Fort Pitt, adult pass restrictions, gingerbread locations, PPG Place dates and January concert accessibility. Omitted interior access where operator calendars conflict.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/best-things-to-do-downtown-pittsburgh/",
+        "verified_at": "2026-12-29T02:07:44.197768+00:00",
+        "http": 200,
+        "words": 2664,
+        "body_sha256": "3a23ce527570d79556b02c4570ce5a6f4daf97b6cc287f6ec704195c6d734cb4",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-28"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_after_three_lead_paragraphs": 2529,
+        "rendered_html_paragraph_count_with_jumps": 2691,
+        "visible_paragraph_words_chrome": 2664,
+        "count_note": "Counted visible main paragraphs. Excluded headings, related links and surrounding layout.",
+        "horizontal_overflow_px": 0,
+        "broken_fragment_targets": 0,
+        "main_sitemap_occurrences": 1,
+        "news_sitemap_occurrences": 0,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission.",
+        "brave_at": "2026-12-29T02:08:14.060Z",
+        "date_modified": "2026-12-28"
+      },
+      "follow_up_check_from": "2026-12-29",
+      "follow_up": "Verify Dec 29 and Dec 31 family offers and holiday hours. Check Jan 1–4 holiday entries, Jan 16–17, 20–22 museum hours and pass availability, Jan 23–24 matinee, Jan 28 and end of month. Confirm Block House status before adding any interior stop.",
+      "follow_up_sources": [
+        "https://therinkatppgplace.com/",
+        "https://www.pittsburghpa.gov/News-articles/Homepage/24th-Annual-Gingerbread-Display-and-Competition-Announces-Official-List-of-Winners-opens-People%E2%80%99s-Choice-Award-Voting",
+        "https://getinvolved.pittsburghpa.gov/gingerbread-house-competition",
+        "https://trustarts.org/exhibit/32784/highmark-winter-glow",
+        "https://therinkatppgplace.com/ice-rink-passes/tuesday-family-nights/",
+        "https://therinkatppgplace.com/faq/",
+        "https://www.ppgplace.com/about/",
+        "https://www.ppgplace.com/directory/plaza/",
+        "https://www.heinzhistorycenter.org/visit/fort-pitt/",
+        "https://www.heinzhistorycenter.org/families/frequently-asked-questions/",
+        "https://radpass.org/faq/",
+        "https://www.pa.gov/agencies/dcnr/recreation/where-to-go/state-parks/find-a-park/point-state-park/sightseeing",
+        "https://www.pa.gov/agencies/dcnr/recreation/where-to-go/state-parks/find-a-park/point-state-park",
+        "https://www.heinzhistorycenter.org/visit/fort-pitt/directions-parking/",
+        "https://www.heinzhistorycenter.org/blog/fort-pitt-museum-5-cant-miss-artifacts-fort-pitt/",
+        "https://www.heinzhistorycenter.org/whats-on/fort-pitt/exhibits/pittsburghs-revolution/",
+        "https://www.heinzhistorycenter.org/visit/accessibility/",
+        "https://pittrvshow.com/",
+        "https://autorama.com/attend/pittsburgh/",
+        "https://www.pittsburghcc.com/events/2027-world-of-wheels-custom-car-show/",
+        "https://www.pittsburghsymphony.org/production/104743/disney-in-concert-once-upon-a-time",
+        "https://pittsburghsymphony.org/production/109993/disney-in-concert-once-upon-a-time-sensory-friendly",
+        "https://www.pittsburghsymphony.org/pso_home/web/visit-landing/frequently-asked-questions"
+      ],
+      "related_links": [
+        "/news/highmark-winter-glow-arts-landing-pittsburgh-2026"
+      ],
+      "source_check": {
+        "date": "2026-12-28",
+        "summary": "Reviewed Downtown dates and family prices with venue and operator calendars. Confirmed children’s access at Fort Pitt, adult pass restrictions, gingerbread locations, PPG Place dates and January concert accessibility. Omitted interior access where operator calendars conflict."
+      },
+      "original_publication_date": "2026-05-05",
+      "follow_up_completed_on": "2026-12-28",
+      "previous_version": "Existing editorial page. Persistent URL and actual reporting update date.",
+      "search_console": {
+        "status": "Pending direct inspection",
+        "next_check": "2026-12-31"
+      }
+    }
+  ],
+  "search_submission_receipts": {
+    "date": "2026-12-28",
+    "indexnow": {
+      "http_status": 200,
+      "canonical_urls": [
+        "https://www.thepittsburghwire.com/news/pittsburgh-flag-football-schenley-park-2027-registration-deadlines",
+        "https://www.thepittsburghwire.com/news/best-things-to-do-squirrel-hill-pittsburgh/",
+        "https://www.thepittsburghwire.com/news/best-things-to-do-lawrenceville-pittsburgh/",
+        "https://www.thepittsburghwire.com/news/best-things-to-do-downtown-pittsburgh/"
+      ],
+      "receipts": [
+        {
+          "urls": [
+            "https://www.thepittsburghwire.com/news/pittsburgh-flag-football-schenley-park-2027-registration-deadlines",
+            "https://www.thepittsburghwire.com/news/best-things-to-do-squirrel-hill-pittsburgh/",
+            "https://www.thepittsburghwire.com/news/best-things-to-do-lawrenceville-pittsburgh/",
+            "https://www.thepittsburghwire.com/news/best-things-to-do-downtown-pittsburgh/"
+          ],
+          "submitted": "2026-12-29T02:07:45.443022+00:00",
+          "key_checked": true,
+          "http": 200,
+          "response": ""
+        }
+      ]
+    },
+    "brave": {
+      "directly_accepted_urls": [
+        "https://www.thepittsburghwire.com/news/pittsburgh-flag-football-schenley-park-2027-registration-deadlines",
+        "https://www.thepittsburghwire.com/news/best-things-to-do-squirrel-hill-pittsburgh/",
+        "https://www.thepittsburghwire.com/news/best-things-to-do-lawrenceville-pittsburgh/",
+        "https://www.thepittsburghwire.com/news/best-things-to-do-downtown-pittsburgh/"
+      ],
+      "confirmation": "Success. Thank you for your submission.",
+      "confirmations": [
+        {
+          "url": "https://www.thepittsburghwire.com/news/pittsburgh-flag-football-schenley-park-2027-registration-deadlines",
+          "confirmed_at": "2026-12-29T02:08:09.546Z",
+          "confirmation": "Success. Thank you for your submission."
+        },
+        {
+          "url": "https://www.thepittsburghwire.com/news/best-things-to-do-squirrel-hill-pittsburgh/",
+          "confirmed_at": "2026-12-29T02:08:11.076Z",
+          "confirmation": "Success. Thank you for your submission."
+        },
+        {
+          "url": "https://www.thepittsburghwire.com/news/best-things-to-do-lawrenceville-pittsburgh/",
+          "confirmed_at": "2026-12-29T02:08:12.578Z",
+          "confirmation": "Success. Thank you for your submission."
+        },
+        {
+          "url": "https://www.thepittsburghwire.com/news/best-things-to-do-downtown-pittsburgh/",
+          "confirmed_at": "2026-12-29T02:08:14.060Z",
+          "confirmation": "Success. Thank you for your submission."
+        }
+      ]
+    },
+    "follow_up_batches": [
+      {
+        "date": "2026-12-28",
+        "urls": [
+          "https://www.thepittsburghwire.com/",
+          "https://www.thepittsburghwire.com/neighborhoods/squirrel-hill-south/",
+          "https://www.thepittsburghwire.com/neighborhoods/central-lawrenceville/",
+          "https://www.thepittsburghwire.com/neighborhoods/upper-lawrenceville/",
+          "https://www.thepittsburghwire.com/neighborhoods/lower-lawrenceville/",
+          "https://www.thepittsburghwire.com/neighborhoods/downtown/",
+          "https://www.thepittsburghwire.com/neighborhoods/squirrel-hill-north/",
+          "https://www.thepittsburghwire.com/neighborhoods/north-shore/",
+          "https://www.thepittsburghwire.com/best/things-to-do/this-weekend/",
+          "https://www.thepittsburghwire.com/best/things-to-do/free/",
+          "https://www.thepittsburghwire.com/news/",
+          "https://www.thepittsburghwire.com/news/neighborhoods/",
+          "https://www.thepittsburghwire.com/news/people/"
+        ],
+        "indexnow_http_status": 200,
+        "brave_direct_confirmed": true,
+        "receipts": [
+          {
+            "url": "https://www.thepittsburghwire.com/",
+            "confirmed_at": "2026-12-29T02:08:15.578Z",
+            "confirmation": "Success. Thank you for your submission."
+          },
+          {
+            "url": "https://www.thepittsburghwire.com/neighborhoods/squirrel-hill-south/",
+            "confirmed_at": "2026-12-29T02:08:17.095Z",
+            "confirmation": "Success. Thank you for your submission."
+          },
+          {
+            "url": "https://www.thepittsburghwire.com/neighborhoods/central-lawrenceville/",
+            "confirmed_at": "2026-12-29T02:08:18.574Z",
+            "confirmation": "Success. Thank you for your submission."
+          },
+          {
+            "url": "https://www.thepittsburghwire.com/neighborhoods/upper-lawrenceville/",
+            "confirmed_at": "2026-12-29T02:08:20.076Z",
+            "confirmation": "Success. Thank you for your submission."
+          },
+          {
+            "url": "https://www.thepittsburghwire.com/neighborhoods/lower-lawrenceville/",
+            "confirmed_at": "2026-12-29T02:08:21.538Z",
+            "confirmation": "Success. Thank you for your submission."
+          },
+          {
+            "url": "https://www.thepittsburghwire.com/neighborhoods/downtown/",
+            "confirmed_at": "2026-12-29T02:08:23.043Z",
+            "confirmation": "Success. Thank you for your submission."
+          },
+          {
+            "url": "https://www.thepittsburghwire.com/neighborhoods/squirrel-hill-north/",
+            "confirmed_at": "2026-12-29T02:08:24.533Z",
+            "confirmation": "Success. Thank you for your submission."
+          },
+          {
+            "url": "https://www.thepittsburghwire.com/neighborhoods/north-shore/",
+            "confirmed_at": "2026-12-29T02:08:26.512Z",
+            "confirmation": "Success. Thank you for your submission."
+          },
+          {
+            "url": "https://www.thepittsburghwire.com/best/things-to-do/this-weekend/",
+            "confirmed_at": "2026-12-29T02:08:28.623Z",
+            "confirmation": "Success. Thank you for your submission."
+          },
+          {
+            "url": "https://www.thepittsburghwire.com/best/things-to-do/free/",
+            "confirmed_at": "2026-12-29T02:08:30.108Z",
+            "confirmation": "Success. Thank you for your submission."
+          },
+          {
+            "url": "https://www.thepittsburghwire.com/news/",
+            "confirmed_at": "2026-12-29T02:08:31.593Z",
+            "confirmation": "Success. Thank you for your submission."
+          },
+          {
+            "url": "https://www.thepittsburghwire.com/news/neighborhoods/",
+            "confirmed_at": "2026-12-29T02:08:33.112Z",
+            "confirmation": "Success. Thank you for your submission."
+          },
+          {
+            "url": "https://www.thepittsburghwire.com/news/people/",
+            "confirmed_at": "2026-12-29T02:08:34.613Z",
+            "confirmation": "Success. Thank you for your submission."
+          }
+        ]
+      }
+    ]
+  },
+  "direct_brave_remaining": 0,
+  "updated_navigation": {
+    "verification": [
+      {
+        "url": "https://www.thepittsburghwire.com/",
+        "status": 200,
+        "canonical": "https://www.thepittsburghwire.com/",
+        "verified": "2026-12-29T02:07:43.495780+00:00",
+        "linked": [
+          "https://www.thepittsburghwire.com/news/business/",
+          "https://www.thepittsburghwire.com/news/real-estate/",
+          "https://www.thepittsburghwire.com/news/development/",
+          "https://www.thepittsburghwire.com/news/people/",
+          "https://www.thepittsburghwire.com/news/union-project-pittsburgh-pottery-sale-application-january-2027",
+          "https://www.thepittsburghwire.com/news/rivers-of-steel-museum-archives-fellowship-pittsburgh-december-2026",
+          "https://www.thepittsburghwire.com/news/prt-readyfare-connectcard-pittsburgh-december-31-switch-2026",
+          "https://www.thepittsburghwire.com/news/pittsburgh-zoo-teen-docent-volunteer-application-january-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-zoo-kamin-gift-orangutans-2026",
+          "https://www.thepittsburghwire.com/news/pittsburgh-school-break-january-18-20-camps-frick-scholarship-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-first-time-homebuyer-down-payment-assistance",
+          "https://www.thepittsburghwire.com/news/station-square-pittsburgh-redevelopment-tif-plan-december-2026",
+          "https://www.thepittsburghwire.com/news/mellon-square-smithfield-street-restaurant-grant-pittsburgh",
+          "https://www.thepittsburghwire.com/news/westmoreland-museum-mlk-day-open-house-january-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-polar-plunge-2027-special-olympics-spring-sports",
+          "https://www.thepittsburghwire.com/news/pittsburgh-library-yarn-swaps-knitting-crochet-january-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-home-child-care-course-trying-together-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-governors-school-sciences-carnegie-mellon-january-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-glass-center-scholarships-january-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-foundation-trade-school-scholarship-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-foundation-fall-grants-food-access-arts-december-2026",
+          "https://www.thepittsburghwire.com/news/pittsburgh-flag-football-schenley-park-2027-registration-deadlines",
+          "https://www.thepittsburghwire.com/news/pittsburgh-ellies-pet-pantry-stuff-a-doghouse-january-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-csa-pickup-days-who-cooks-for-you-farm-january-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-concert-society-young-artist-auditions-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-clo-academy-summer-camps-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-chess-club-january-open-house-beginner-classes-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-center-for-creative-reuse-january-donations-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-botanic-garden-january-family-programs-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-allegheny-county-dog-license-2027-prices-renewal-january",
+          "https://www.thepittsburghwire.com/news/phipps-winter-lights-orchids-pittsburgh-january-2027",
+          "https://www.thepittsburghwire.com/news/phipps-native-plant-conference-pittsburgh-2027",
+          "https://www.thepittsburghwire.com/news/old-allegheny-county-jail-museum-pittsburgh-visits-january-2027",
+          "https://www.thepittsburghwire.com/news/north-park-south-park-ice-skating-holiday-hours-prices-2026-2027",
+          "https://www.thepittsburghwire.com/news/north-hills-community-outreach-pantry-dates-allison-park-millvale-january-2027",
+          "https://www.thepittsburghwire.com/news/noon-years-eve-pittsburgh-kids-free-parties-december-31-2026",
+          "https://www.thepittsburghwire.com/news/national-aviary-internship-open-house-pittsburgh-january-2027",
+          "https://www.thepittsburghwire.com/news/millvale-free-guitar-classes-etna-ukulele-january-2027",
+          "https://www.thepittsburghwire.com/news/literacy-pittsburgh-tutor-training-beechview-shaler-oakland-2027",
+          "https://www.thepittsburghwire.com/news/let-freedom-sing-pittsburgh-mlk-day-kelly-strayhorn-january-2027",
+          "https://www.thepittsburghwire.com/news/grow-pittsburgh-garden-primer-phipps-homegrown-winter-2027",
+          "https://www.thepittsburghwire.com/news/free-homework-help-pittsburgh-wilkinsburg-library-tutoring-january-2027",
+          "https://www.thepittsburghwire.com/news/community-kitchen-pittsburgh-hazelwood-cooking-essentials-winter-2027",
+          "https://www.thepittsburghwire.com/news/carnegie-museum-free-science-seminars-pittsburgh-2027",
+          "https://www.thepittsburghwire.com/news/assemble-six-inch-art-show-garfield-pittsburgh-2027",
+          "https://www.thepittsburghwire.com/news/transit/",
+          "https://www.thepittsburghwire.com/news/neighborhoods/",
+          "https://www.thepittsburghwire.com/news/arts-culture/",
+          "https://www.thepittsburghwire.com/news/parks/",
+          "https://www.thepittsburghwire.com/news/resident-resources/"
+        ],
+        "links_match": true
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/neighborhoods/squirrel-hill-south/",
+        "status": 200,
+        "canonical": "https://www.thepittsburghwire.com/neighborhoods/squirrel-hill-south/",
+        "verified": "2026-12-29T02:07:43.541076+00:00",
+        "linked": [
+          "https://www.thepittsburghwire.com/news/best-things-to-do-squirrel-hill-pittsburgh/"
+        ],
+        "links_match": true,
+        "body_matches": true,
+        "paragraph_words": 2795,
+        "purpose": "Heading out after a morning at the JCC? The Squirrel Hill guide to neighborhood art and play connects Murray Avenue with an outdoor stop at Wightman Park where a garden catches runoff."
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/neighborhoods/central-lawrenceville/",
+        "status": 200,
+        "canonical": "https://www.thepittsburghwire.com/neighborhoods/central-lawrenceville/",
+        "verified": "2026-12-29T02:07:43.474072+00:00",
+        "linked": [
+          "https://www.thepittsburghwire.com/news/best-things-to-do-lawrenceville-pittsburgh/"
+        ],
+        "links_match": true,
+        "body_matches": true,
+        "paragraph_words": 2285,
+        "purpose": "A group with time before a movie can compare gallery hours and a walk through Arsenal Park. Check the closing time for the first stop against the time on the film ticket."
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/neighborhoods/upper-lawrenceville/",
+        "status": 200,
+        "canonical": "https://www.thepittsburghwire.com/neighborhoods/upper-lawrenceville/",
+        "verified": "2026-12-29T02:07:43.527392+00:00",
+        "linked": [
+          "https://www.thepittsburghwire.com/news/best-things-to-do-lawrenceville-pittsburgh/"
+        ],
+        "links_match": true,
+        "body_matches": true,
+        "paragraph_words": 2359,
+        "purpose": "To take in the rest of the neighborhood, try a Butler Street outing built around three exhibitions. The route includes Allegheny Cemetery history and a way to compare old and new views of the Arsenal grounds."
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/neighborhoods/lower-lawrenceville/",
+        "status": 200,
+        "canonical": "https://www.thepittsburghwire.com/neighborhoods/lower-lawrenceville/",
+        "verified": "2026-12-29T02:07:43.572336+00:00",
+        "linked": [
+          "https://www.thepittsburghwire.com/news/best-things-to-do-lawrenceville-pittsburgh/"
+        ],
+        "links_match": true,
+        "body_matches": true,
+        "paragraph_words": 2799,
+        "purpose": "For a second visit with someone who loves baseball, our Lawrenceville itinerary explains which dates let families see inside the Clemente Museum. There’s also a free art stop on Butler Street."
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/neighborhoods/downtown/",
+        "status": 200,
+        "canonical": "https://www.thepittsburghwire.com/neighborhoods/downtown/",
+        "verified": "2026-12-29T02:07:43.835658+00:00",
+        "linked": [
+          "https://www.thepittsburghwire.com/news/best-things-to-do-downtown-pittsburgh/"
+        ],
+        "links_match": true,
+        "body_matches": true,
+        "paragraph_words": 2559,
+        "purpose": "If your children are coming along for the afternoon, these Downtown family stops put a fort, an outdoor puzzle at the Point and a concert on the same calendar. The museum and rink each have their own rule for a free child’s visit."
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/neighborhoods/squirrel-hill-north/",
+        "status": 200,
+        "canonical": "https://www.thepittsburghwire.com/neighborhoods/squirrel-hill-north/",
+        "verified": "2026-12-29T02:07:44.074962+00:00",
+        "linked": [
+          "https://www.thepittsburghwire.com/news/best-things-to-do-squirrel-hill-pittsburgh/"
+        ],
+        "links_match": true,
+        "body_matches": true,
+        "paragraph_words": 2382,
+        "purpose": "For a second outing after the concert, the Squirrel Hill walk along Murray Avenue gives two generations a way to compare an early street photograph with the same business district today."
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/neighborhoods/north-shore/",
+        "status": 200,
+        "canonical": "https://www.thepittsburghwire.com/neighborhoods/north-shore/",
+        "verified": "2026-12-29T02:07:44.053669+00:00",
+        "linked": [
+          "https://www.thepittsburghwire.com/news/best-things-to-do-north-shore-pittsburgh/"
+        ],
+        "links_match": true,
+        "body_matches": true,
+        "paragraph_words": 2823,
+        "purpose": "Going straight to PNC Park? Find the four statues outside the ballpark and the old canal site on the way to the river. Fans can do that part of the route without a game ticket."
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/best/things-to-do/this-weekend/",
+        "status": 200,
+        "canonical": "https://www.thepittsburghwire.com/best/things-to-do/this-weekend/",
+        "verified": "2026-12-29T02:07:44.016903+00:00",
+        "linked": [
+          "https://www.thepittsburghwire.com/news/best-things-to-do-squirrel-hill-pittsburgh/",
+          "https://www.thepittsburghwire.com/news/best-things-to-do-lawrenceville-pittsburgh/",
+          "https://www.thepittsburghwire.com/news/best-things-to-do-downtown-pittsburgh/"
+        ],
+        "links_match": true,
+        "body_matches": true,
+        "paragraph_words": 2638,
+        "purpose": "Want an outdoor stop without a timed ticket? Compare the Murray Avenue history walk with the old arsenal grounds in Lawrenceville. On the other side of the city, a walk from the Golden Triangle gives families a chance to explore the Point before crossing the Allegheny."
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/best/things-to-do/free/",
+        "status": 200,
+        "canonical": "https://www.thepittsburghwire.com/best/things-to-do/free/",
+        "verified": "2026-12-29T02:07:44.101991+00:00",
+        "linked": [
+          "https://www.thepittsburghwire.com/news/best-things-to-do-downtown-pittsburgh/",
+          "https://www.thepittsburghwire.com/news/best-things-to-do-north-shore-pittsburgh/",
+          "https://www.thepittsburghwire.com/news/best-things-to-do-lawrenceville-pittsburgh/"
+        ],
+        "links_match": true,
+        "body_matches": true,
+        "paragraph_words": 2438,
+        "purpose": "A family can pair the free children’s activities at Point State Park with a train ride to the four Pirates statues outside PNC Park. For an indoor art stop farther east, see when the galleries on Butler Street are open to visitors."
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/news/",
+        "status": 200,
+        "canonical": "https://www.thepittsburghwire.com/news/",
+        "verified": "2026-12-29T02:07:44.586038+00:00",
+        "linked": [
+          "https://www.thepittsburghwire.com/news/pittsburgh-flag-football-schenley-park-2027-registration-deadlines",
+          "https://www.thepittsburghwire.com/news/best-things-to-do-squirrel-hill-pittsburgh/",
+          "https://www.thepittsburghwire.com/news/best-things-to-do-lawrenceville-pittsburgh/",
+          "https://www.thepittsburghwire.com/news/best-things-to-do-downtown-pittsburgh/"
+        ],
+        "links_match": true
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/news/neighborhoods/",
+        "status": 200,
+        "canonical": "https://www.thepittsburghwire.com/news/neighborhoods/",
+        "verified": "2026-12-29T02:07:44.608297+00:00",
+        "linked": [
+          "https://www.thepittsburghwire.com/news/best-things-to-do-squirrel-hill-pittsburgh/",
+          "https://www.thepittsburghwire.com/news/best-things-to-do-lawrenceville-pittsburgh/",
+          "https://www.thepittsburghwire.com/news/best-things-to-do-downtown-pittsburgh/"
+        ],
+        "links_match": true
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/news/people/",
+        "status": 200,
+        "canonical": "https://www.thepittsburghwire.com/news/people/",
+        "verified": "2026-12-29T02:07:44.565623+00:00",
+        "linked": [
+          "https://www.thepittsburghwire.com/news/pittsburgh-flag-football-schenley-park-2027-registration-deadlines"
+        ],
+        "links_match": true
+      }
+    ],
+    "indexnow_http": 200,
+    "brave_direct_confirmed": true,
+    "submitted": "2026-12-29T02:07:45.539961+00:00",
+    "receipt": {
+      "urls": [
+        "https://www.thepittsburghwire.com/",
+        "https://www.thepittsburghwire.com/neighborhoods/squirrel-hill-south/",
+        "https://www.thepittsburghwire.com/neighborhoods/central-lawrenceville/",
+        "https://www.thepittsburghwire.com/neighborhoods/upper-lawrenceville/",
+        "https://www.thepittsburghwire.com/neighborhoods/lower-lawrenceville/",
+        "https://www.thepittsburghwire.com/neighborhoods/downtown/",
+        "https://www.thepittsburghwire.com/neighborhoods/squirrel-hill-north/",
+        "https://www.thepittsburghwire.com/neighborhoods/north-shore/",
+        "https://www.thepittsburghwire.com/best/things-to-do/this-weekend/",
+        "https://www.thepittsburghwire.com/best/things-to-do/free/",
+        "https://www.thepittsburghwire.com/news/",
+        "https://www.thepittsburghwire.com/news/neighborhoods/",
+        "https://www.thepittsburghwire.com/news/people/"
+      ],
+      "submitted": "2026-12-29T02:07:45.539961+00:00",
+      "key_checked": true,
+      "http": 200,
+      "response": ""
+    },
+    "scope": "Verified story cards and related links on seven neighborhood pages and two existing activity guides, with rendered text and structured date checks."
+  },
+  "reader_routes": [
+    {
+      "page": "/neighborhoods/downtown/",
+      "links": [
+        "/news/best-things-to-do-downtown-pittsburgh/"
+      ],
+      "reason": "If your children are coming along for the afternoon, these Downtown family stops put a fort, an outdoor puzzle at the Point and a concert on the same calendar. The museum and rink each have their own rule for a free child’s visit."
+    },
+    {
+      "page": "/neighborhoods/squirrel-hill-north/",
+      "links": [
+        "/news/best-things-to-do-squirrel-hill-pittsburgh/"
+      ],
+      "reason": "For a second outing after the concert, the Squirrel Hill walk along Murray Avenue gives two generations a way to compare an early street photograph with the same business district today."
+    },
+    {
+      "page": "/neighborhoods/squirrel-hill-south/",
+      "links": [
+        "/news/best-things-to-do-squirrel-hill-pittsburgh/"
+      ],
+      "reason": "Heading out after a morning at the JCC? The Squirrel Hill guide to neighborhood art and play connects Murray Avenue with an outdoor stop at Wightman Park where a garden catches runoff."
+    },
+    {
+      "page": "/neighborhoods/lower-lawrenceville/",
+      "links": [
+        "/news/best-things-to-do-lawrenceville-pittsburgh/"
+      ],
+      "reason": "For a second visit with someone who loves baseball, our Lawrenceville itinerary explains which dates let families see inside the Clemente Museum. There’s also a free art stop on Butler Street."
+    },
+    {
+      "page": "/neighborhoods/central-lawrenceville/",
+      "links": [
+        "/news/best-things-to-do-lawrenceville-pittsburgh/"
+      ],
+      "reason": "A group with time before a movie can compare gallery hours and a walk through Arsenal Park. Check the closing time for the first stop against the time on the film ticket."
+    },
+    {
+      "page": "/neighborhoods/upper-lawrenceville/",
+      "links": [
+        "/news/best-things-to-do-lawrenceville-pittsburgh/"
+      ],
+      "reason": "To take in the rest of the neighborhood, try a Butler Street outing built around three exhibitions. The route includes Allegheny Cemetery history and a way to compare old and new views of the Arsenal grounds."
+    },
+    {
+      "page": "/neighborhoods/north-shore/",
+      "links": [
+        "/news/best-things-to-do-north-shore-pittsburgh/"
+      ],
+      "reason": "Going straight to PNC Park? Find the four statues outside the ballpark and the old canal site on the way to the river. Fans can do that part of the route without a game ticket."
+    },
+    {
+      "page": "/best/things-to-do/free/",
+      "links": [
+        "/news/best-things-to-do-downtown-pittsburgh/",
+        "/news/best-things-to-do-north-shore-pittsburgh/",
+        "/news/best-things-to-do-lawrenceville-pittsburgh/"
+      ],
+      "reason": "A family can pair the free children’s activities at Point State Park with a train ride to the four Pirates statues outside PNC Park. For an indoor art stop farther east, see when the galleries on Butler Street are open to visitors."
+    },
+    {
+      "page": "/best/things-to-do/this-weekend/",
+      "links": [
+        "/news/best-things-to-do-squirrel-hill-pittsburgh/",
+        "/news/best-things-to-do-lawrenceville-pittsburgh/",
+        "/news/best-things-to-do-downtown-pittsburgh/"
+      ],
+      "reason": "Want an outdoor stop without a timed ticket? Compare the Murray Avenue history walk with the old arsenal grounds in Lawrenceville. On the other side of the city, a walk from the Golden Triangle gives families a chance to explore the Point before crossing the Allegheny."
+    }
+  ],
+  "preflight": {
+    "repeatable_search_benchmarks": {
+      "measurement": "Chrome Google Web. Record exact story and first Wire host separately. Compare the three highest linked web results by publisher, location and date. Benchmark only when linked results are readable.",
+      "entries": [
+        {
+          "slug": "pittsburgh-flag-football-schenley-park-2027-registration-deadlines",
+          "section": "news",
+          "query": "Pittsburgh youth flag football spring 2027 Schenley Park cost and registration deadline",
+          "canonical_url": "https://www.thepittsburghwire.com/news/pittsburgh-flag-football-schenley-park-2027-registration-deadlines",
+          "next_check": "2027-01-04",
+          "capture": "Collect the first public Google Web heading list in Chrome. Retain the Pittsburgh location and local program or event date. No result position claimed at publication."
+        },
+        {
+          "slug": "best-things-to-do-squirrel-hill-pittsburgh",
+          "section": "news",
+          "query": "free things to do Squirrel Hill Pittsburgh winter January",
+          "canonical_url": "https://www.thepittsburghwire.com/news/best-things-to-do-squirrel-hill-pittsburgh/",
+          "next_check": "2027-01-04",
+          "capture": "Collect the first public Google Web heading list in Chrome. Retain the Pittsburgh location and local program or event date. No result position claimed at publication."
+        },
+        {
+          "slug": "best-things-to-do-lawrenceville-pittsburgh",
+          "section": "news",
+          "query": "things to do in Lawrenceville Pittsburgh winter free art January",
+          "canonical_url": "https://www.thepittsburghwire.com/news/best-things-to-do-lawrenceville-pittsburgh/",
+          "next_check": "2027-01-04",
+          "capture": "Collect the first public Google Web heading list in Chrome. Retain the Pittsburgh location and local program or event date. No result position claimed at publication."
+        },
+        {
+          "slug": "best-things-to-do-downtown-pittsburgh",
+          "section": "news",
+          "query": "free things to do in Downtown Pittsburgh with kids January 2027",
+          "canonical_url": "https://www.thepittsburghwire.com/news/best-things-to-do-downtown-pittsburgh/",
+          "next_check": "2027-01-04",
+          "capture": "Collect the first public Google Web heading list in Chrome. Retain the Pittsburgh location and local program or event date. No result position claimed at publication."
+        }
+      ]
+    }
+  },
+  "newsroom_evidence": {
+    "clock": "Monday evening Dec 28 Pittsburgh time",
+    "sources": "Opened public pricing, grant terms, youth calendar and partner event screens in Chrome. Checked operator event dates, exhibits, transit examples and historic material for three winter neighborhood visits. No purchases or personal submissions.",
+    "dates": "One new Dec 28 local report. Three previously published May 5 guides retain their addresses, bylines and publication dates. Dated changes appear on page and in schema."
+  }
+}
