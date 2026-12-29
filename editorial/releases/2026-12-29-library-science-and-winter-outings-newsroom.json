@@ -1,0 +1,973 @@
+{
+  "date": "2026-12-29",
+  "status": "published_verified",
+  "production_commit": "5df4a1d27a99690833505c50e604d79dd610af49",
+  "quality_check": "Production body, sitemap, canonical and mobile Chrome paragraph checks. Each article exceeded 2000 words after excluding the first four paragraphs.",
+  "entries": [
+    {
+      "section": "news",
+      "slug": "pittsburgh-science-workshop-penn-hills-library-january-february-2027",
+      "url": "https://www.thepittsburghwire.com/news/pittsburgh-science-workshop-penn-hills-library-january-february-2027",
+      "status": "published_verified",
+      "production_commit": "5df4a1d27a99690833505c50e604d79dd610af49",
+      "content_review": "Compared two Penn Hills date-specific workshop notices with the January and February calendars and the local presenter’s hours. Highlighted the Tuesday end-time and Monday differences, room, age guidance, two separate kit and Lego programs and ways to continue with free after-school sessions in the city and McKees Rocks.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/pittsburgh-science-workshop-penn-hills-library-january-february-2027",
+        "verified_at": "2026-12-29T06:57:51.830460+00:00",
+        "http": 200,
+        "words": 2884,
+        "body_sha256": "82dd0ae36a92bfda56b9a3d70cfdc162fbc4f26547bcf825902b85b153c68192",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-29"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_after_four_lead_paragraphs": 2664,
+        "rendered_html_paragraph_count_with_jumps": 2907,
+        "visible_paragraph_words_chrome": 2884,
+        "count_note": "Counted visible main paragraphs. Excluded headings, related links and surrounding layout.",
+        "horizontal_overflow_px": 0,
+        "broken_fragment_targets": 0,
+        "main_sitemap_occurrences": 1,
+        "news_sitemap_occurrences": 1,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission.",
+        "brave_at": "2026-12-29T06:57:56.263Z",
+        "date_modified": "2026-12-29"
+      },
+      "follow_up_check_from": "2027-01-02",
+      "follow_up": "Check branch opening and event calendar Jan 2 before 10. Remove first date at 1:30 p.m. Watch Monday schedule Jan 4 and Tuesday closing Jan 5. Recheck Jan 23, 28 and Feb 6 then retire past listings.",
+      "follow_up_sources": [
+        "https://pennhills.librarycalendar.com/event/pittsburgh-science-workshop-pop-21856",
+        "https://pennhills.librarycalendar.com/event/pittsburgh-science-workshop-pop-21972",
+        "https://www.sciworkshop.org/about",
+        "https://pennhillslibrary.org/location/visit/",
+        "https://pennhills.librarycalendar.com/events/month/2027/01",
+        "https://pennhills.librarycalendar.com/events/month/2027/02",
+        "https://pennhillslibrary.org/service/children-and-families/",
+        "https://www.rideprt.org/",
+        "https://pennhills.librarycalendar.com/event/take-and-make-catapults-21892",
+        "https://pennhills.librarycalendar.com/event/lego-challenges-21946",
+        "https://www.sciworkshop.org/programs-2/",
+        "https://www.sciworkshop.org/",
+        "https://www.sciworkshop.org/contact-2/",
+        "https://www.sciworkshop.org/volunteer-2/"
+      ],
+      "related_links": [
+        "/news/free-homework-help-pittsburgh-wilkinsburg-library-tutoring-january-2027",
+        "/news/pittsburgh-public-schools-winter-break-2026-2027"
+      ],
+      "source_check": {
+        "date": "2026-12-29",
+        "summary": "Compared two Penn Hills date-specific workshop notices with the January and February calendars and the local presenter’s hours. Highlighted the Tuesday end-time and Monday differences, room, age guidance, two separate kit and Lego programs and ways to continue with free after-school sessions in the city and McKees Rocks."
+      },
+      "original_publication_date": "2026-12-29",
+      "search_console": {
+        "status": "Pending direct inspection",
+        "next_check": "2027-01-02",
+        "coverage_note": "New local article. Published December 29, after the observation window. Schedule performance comparison after a full reporting interval."
+      },
+      "follow_up_due_review": {
+        "performed": "2026-12-29",
+        "observation": "Compared two Penn Hills date-specific workshop notices with the January and February calendars and the local presenter’s hours. Highlighted the Tuesday end-time and Monday differences, room, age guidance, two separate kit and Lego programs and ways to continue with free after-school sessions in the city and McKees Rocks.",
+        "next_check": "2027-01-02"
+      }
+    },
+    {
+      "section": "news",
+      "slug": "neville-roller-drome-october-skating-lessons-guide",
+      "url": "https://www.thepittsburghwire.com/news/neville-roller-drome-october-skating-lessons-guide",
+      "status": "updated_verified",
+      "production_commit": "5df4a1d27a99690833505c50e604d79dd610af49",
+      "content_review": "Read Neville’s dated public calendar entries and the holiday poster next to the weekly hours. Verified Jan 3 and 17 age, ID and evening times, holiday pricing, early New Year ball drop, spectator rules and transport. No adult session price inferred.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/neville-roller-drome-october-skating-lessons-guide",
+        "verified_at": "2026-12-29T06:57:51.839072+00:00",
+        "http": 200,
+        "words": 3425,
+        "body_sha256": "b8ed7be0c0c2b0f3f22a8555fe3355abb693ee4e7eacab618dcddc9c8c918712",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-29"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_after_four_lead_paragraphs": 3200,
+        "rendered_html_paragraph_count_with_jumps": 3453,
+        "visible_paragraph_words_chrome": 3425,
+        "count_note": "Counted visible main paragraphs. Excluded headings, related links and surrounding layout.",
+        "horizontal_overflow_px": 0,
+        "broken_fragment_targets": 0,
+        "main_sitemap_occurrences": 1,
+        "news_sitemap_occurrences": 0,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission.",
+        "brave_at": "2026-12-29T06:57:59.329Z",
+        "date_modified": "2026-12-29"
+      },
+      "follow_up_check_from": "2026-12-29",
+      "follow_up": "Retire Tuesday skate after 4 p.m. Recheck Dec 30, 31 and both January Sundays. Remove the ball drop after New Year and verify holiday hours daily.",
+      "follow_up_sources": [
+        "https://nevillerollerdrome.com/public-skate-sessions/",
+        "https://resources.finalsite.net/images/v1784221690/pghschoolsorg/rgkcjoroklzdfk98ojeq/PPS-2026-27-Calendar-11x17.pdf",
+        "https://nevillerollerdrome.com/",
+        "https://nevillerollerdrome.com/wp-content/uploads/2026/12/2026-Dec-31-NYE.jpg",
+        "https://trustarts.org/pct_home/first-night",
+        "https://nevillerollerdrome.com/faq/",
+        "https://nevillerollerdrome.com/rules/",
+        "https://nevillerollerdrome.com/our-story/",
+        "https://nevillerollerdrome.com/lessons/",
+        "https://nevillerollerdrome.com/pro-shop/",
+        "https://nevillerollerdrome.com/session-parties/",
+        "https://nevillerollerdrome.com/private-events/",
+        "https://nevillerollerdrome.com/contact/",
+        "https://www.rideprt.org/globalassets/active-schedules/21.pdf",
+        "https://www.rideprt.org/Services/plan-your-trip/"
+      ],
+      "related_links": [
+        "/news/pittsburgh-public-schools-winter-break-2026-2027",
+        "/news/highmark-first-night-pittsburgh-new-years-eve-2027",
+        "/news/north-park-south-park-ice-skating-holiday-hours-prices-2026-2027",
+        "/news/pittsburgh-youth-hockey-beginners-winter-2027"
+      ],
+      "source_check": {
+        "date": "2026-12-29",
+        "summary": "Read Neville’s dated public calendar entries and the holiday poster next to the weekly hours. Verified Jan 3 and 17 age, ID and evening times, holiday pricing, early New Year ball drop, spectator rules and transport. No adult session price inferred."
+      },
+      "original_publication_date": "2026-10-10",
+      "follow_up_completed_on": "2026-12-29",
+      "previous_version": "Existing editorial page. Persistent URL and actual reporting update date.",
+      "search_console": {
+        "status": "Pending direct inspection",
+        "next_check": "2026-12-31",
+        "performance_baseline": {
+          "source": "Verified property in Chrome. Google Search Console Web, four exact pages via anchored expression. Three matched articles in this release. Individual page row.",
+          "start": "2026-11-30",
+          "end": "2026-12-27",
+          "clicks": 0,
+          "impressions": 45,
+          "ctr_percent": 0.0,
+          "average_position": 11.1,
+          "next_check": "2027-01-29",
+          "comparison_instruction": "Compare Dec 29 through Jan 25. Document which deadlines and program dates passed."
+        }
+      },
+      "follow_up_due_review": {
+        "performed": "2026-12-29",
+        "observation": "Read Neville’s dated public calendar entries and the holiday poster next to the weekly hours. Verified Jan 3 and 17 age, ID and evening times, holiday pricing, early New Year ball drop, spectator rules and transport. No adult session price inferred.",
+        "next_check": "2026-12-29"
+      }
+    },
+    {
+      "section": "news",
+      "slug": "pittsburgh-astronomy-planetarium-observatories-three-places",
+      "url": "https://www.thepittsburghwire.com/news/pittsburgh-astronomy-planetarium-observatories-three-places",
+      "status": "updated_verified",
+      "production_commit": "5df4a1d27a99690833505c50e604d79dd610af49",
+      "content_review": "Counted 32 Buhl session starts from six dated museum schedules and compared the duration claim to the calendar interval. Checked the Quadrantids, Apr 10 and Apr 24 local star parties against the club’s live calendar and its older table.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/pittsburgh-astronomy-planetarium-observatories-three-places",
+        "verified_at": "2026-12-29T06:57:51.846410+00:00",
+        "http": 200,
+        "words": 3477,
+        "body_sha256": "0cfb404ed32e2b777ecc77122fc48ca83306207e616d96a9d210410e15e05e3c",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-29"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_after_four_lead_paragraphs": 3221,
+        "rendered_html_paragraph_count_with_jumps": 3507,
+        "visible_paragraph_words_chrome": 3477,
+        "count_note": "Counted visible main paragraphs. Excluded headings, related links and surrounding layout.",
+        "horizontal_overflow_px": 0,
+        "broken_fragment_targets": 0,
+        "main_sitemap_occurrences": 1,
+        "news_sitemap_occurrences": 0,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission.",
+        "brave_at": "2026-12-29T06:58:02.407Z",
+        "date_modified": "2026-12-29"
+      },
+      "follow_up_check_from": "2026-12-29",
+      "follow_up": "Recheck dated shows before opening today and retire expiring times after close. Update daily through Jan 3. Follow sky conditions and retire peak after it passes. Recheck Apr 10 and 24 calendars before events.",
+      "follow_up_sources": [
+        "https://kaminsciencecenter.org/calendar/2026-12-31/",
+        "https://kaminsciencecenter.org/visit/hours-and-closures/",
+        "https://kaminsciencecenter.org/calendar/2026-12-29/",
+        "https://kaminsciencecenter.org/calendar/2026-12-30/",
+        "https://static.amsmeteors.org/calendar/",
+        "https://aa.usno.navy.mil/api/rstt/oneday?date=2027-01-03&coords=40.445,-80.018&tz=-5",
+        "https://aa.usno.navy.mil/api/rstt/oneday?date=2027-01-04&coords=40.445,-80.018&tz=-5",
+        "https://kaminsciencecenter.org/calendar/2027-01-03/",
+        "https://kaminsciencecenter.org/calendar/2027-01-01/",
+        "https://kaminsciencecenter.org/calendar/2027-01-02/",
+        "https://kaminsciencecenter.org/exhibits/planetarium/shows/",
+        "https://science.nasa.gov/solar-system/meteors-meteorites/quadrantids/",
+        "https://aa.usno.navy.mil/calculated/moon/phases?date=2027-01-01&format=p&nump=12",
+        "https://aa.usno.navy.mil/api/rstt/oneday?date=2027-01-15&coords=40.445,-80.018&tz=-5",
+        "https://science.nasa.gov/moon/observe-the-moon-night/observe-at-home/",
+        "https://aa.usno.navy.mil/api/rstt/oneday?date=2027-01-22&coords=40.445,-80.018&tz=-5",
+        "https://aa.usno.navy.mil/api/rstt/oneday?date=2027-01-09&coords=40.445,-80.018&tz=-5",
+        "https://aa.usno.navy.mil/api/rstt/oneday?date=2027-01-29&coords=40.445,-80.018&tz=-5",
+        "https://science.nasa.gov/moon/moon-phases/",
+        "https://3ap.org/about/",
+        "https://3ap.org/calendar-of-events/",
+        "https://3ap.org/",
+        "https://3ap.org/about/wagman-observatory-2/",
+        "https://3ap.org/resources/star-parties/",
+        "https://3ap.org/about/mingo-observatory/",
+        "https://kaminsciencecenter.org/visit/pricing-and-tickets/",
+        "https://kaminsciencecenter.org/holiday/",
+        "https://kaminsciencecenter.org/visit/parking/",
+        "https://kaminsciencecenter.org/visit/accessibility/"
+      ],
+      "related_links": [
+        "/news/kamin-science-center-half-price-holiday-admission-pittsburgh-2026",
+        "/news/pittsburgh-free-winter-bird-walks-january-2027"
+      ],
+      "source_check": {
+        "date": "2026-12-29",
+        "summary": "Counted 32 Buhl session starts from six dated museum schedules and compared the duration claim to the calendar interval. Checked the Quadrantids, Apr 10 and Apr 24 local star parties against the club’s live calendar and its older table."
+      },
+      "original_publication_date": "2026-10-10",
+      "follow_up_completed_on": "2026-12-29",
+      "previous_version": "Existing editorial page. Persistent URL and actual reporting update date.",
+      "search_console": {
+        "status": "Pending direct inspection",
+        "next_check": "2026-12-31",
+        "performance_baseline": {
+          "source": "Verified property in Chrome. Google Search Console Web, four exact pages via anchored expression. Three matched articles in this release. Individual page row.",
+          "start": "2026-11-30",
+          "end": "2026-12-27",
+          "clicks": 1,
+          "impressions": 218,
+          "ctr_percent": 0.5,
+          "average_position": 9.8,
+          "next_check": "2027-01-29",
+          "comparison_instruction": "Compare Dec 29 through Jan 25. Document which deadlines and program dates passed."
+        }
+      },
+      "follow_up_due_review": {
+        "performed": "2026-12-29",
+        "observation": "Counted 32 Buhl session starts from six dated museum schedules and compared the duration claim to the calendar interval. Checked the Quadrantids, Apr 10 and Apr 24 local star parties against the club’s live calendar and its older table.",
+        "next_check": "2026-12-29"
+      }
+    },
+    {
+      "section": "news",
+      "slug": "pittsburgh-zoo-penguins-on-parade-winter-2026-2027",
+      "url": "https://www.thepittsburghwire.com/news/pittsburgh-zoo-penguins-on-parade-winter-2026-2027",
+      "status": "updated_verified",
+      "production_commit": "5df4a1d27a99690833505c50e604d79dd610af49",
+      "content_review": "Used Zoo calendar, timed daytime admissions and separate parade host options. Compared the next three dates and actual displayed prices and checked eligibility for admission, accessibility, weather and route options. No public place or sighting promised.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/news/pittsburgh-zoo-penguins-on-parade-winter-2026-2027",
+        "verified_at": "2026-12-29T06:57:51.852519+00:00",
+        "http": 200,
+        "words": 3264,
+        "body_sha256": "4ce84966b1afd765427bd112d6c72ae39a603f136cb02872c0c5258f5dc5e505",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-29"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_after_four_lead_paragraphs": 3053,
+        "rendered_html_paragraph_count_with_jumps": 3292,
+        "visible_paragraph_words_chrome": 3264,
+        "count_note": "Counted visible main paragraphs. Excluded headings, related links and surrounding layout.",
+        "horizontal_overflow_px": 0,
+        "broken_fragment_targets": 0,
+        "main_sitemap_occurrences": 1,
+        "news_sitemap_occurrences": 0,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission.",
+        "brave_at": "2026-12-29T06:58:05.494Z",
+        "date_modified": "2026-12-29"
+      },
+      "follow_up_check_from": "2026-12-30",
+      "follow_up": "Recheck Food Bank terms by Dec. 30 at 9:30 a.m., retire that afternoon and retire the noon celebration after Dec. 31. Check the Zoo operator’s day-of notice and dated ticket displays before opening Jan 2 and Jan 3. Keep host slots distinct, retire elapsed dates and check Jan 9 rates and next winter weekends.",
+      "follow_up_sources": [
+        "https://www.pittsburghzoo.org/event/penguins-on-parade/",
+        "https://pghzoo.ticketapp.org/portal/pages/admission",
+        "https://pghzoo.ticketapp.org/portal/product/402",
+        "https://www.pittsburghzoo.org/plan-your-visit/single-day-pricing-faq/",
+        "https://www.pittsburghzoo.org/plan-your-visit/",
+        "https://www.pittsburghzoo.org/plan-your-visit/zoo-information/",
+        "https://www.pittsburghzoo.org/plan-your-visit/operations/",
+        "https://www.pittsburghzoo.org/plan-your-visit/zoo-map/",
+        "https://www.pittsburghzoo.org/plan-your-visit/accessibility/",
+        "https://pghzoo.ticketapp.org/portal/product/298",
+        "https://www.pittsburghzoo.org/animal/penguin-gentoo/",
+        "https://www.pittsburghzoo.org/animal/penguin-macaroni/",
+        "https://www.pittsburghzoo.org/plan-your-visit/opporzoonity-program/",
+        "https://www.pittsburghzoo.org/plan-your-visit/rad-pass/",
+        "https://www.pittsburghzoo.org/event/donation-day/",
+        "https://www.pittsburghzoo.org/event/noon-years-eve/",
+        "https://www.pittsburghzoo.org/event/park-after-dark/"
+      ],
+      "related_links": [
+        "/news/pittsburgh-school-break-january-18-20-camps-frick-scholarship-2027",
+        "/news/pittsburgh-rad-pass-library-card-tickets-guide",
+        "/news/pittsburgh-zoo-donation-day-december-2026"
+      ],
+      "source_check": {
+        "date": "2026-12-29",
+        "summary": "Used Zoo calendar, timed daytime admissions and separate parade host options. Compared the next three dates and actual displayed prices and checked eligibility for admission, accessibility, weather and route options. No public place or sighting promised."
+      },
+      "original_publication_date": "2026-12-10",
+      "follow_up_completed_on": "2026-12-29",
+      "previous_version": "Existing editorial page. Persistent URL and actual reporting update date.",
+      "search_console": {
+        "status": "Pending direct inspection",
+        "next_check": "2027-01-02",
+        "performance_baseline": {
+          "source": "Verified property in Chrome. Google Search Console Web, four exact pages via anchored expression. Three matched articles in this release. Individual page row.",
+          "start": "2026-11-30",
+          "end": "2026-12-27",
+          "clicks": 3,
+          "impressions": 279,
+          "ctr_percent": 1.1,
+          "average_position": 7.9,
+          "next_check": "2027-01-29",
+          "comparison_instruction": "Compare Dec 29 through Jan 25. Document which deadlines and program dates passed."
+        }
+      },
+      "follow_up_due_review": {
+        "performed": "2026-12-29",
+        "observation": "Used Zoo calendar, timed daytime admissions and separate parade host options. Compared the next three dates and actual displayed prices and checked eligibility for admission, accessibility, weather and route options. No public place or sighting promised.",
+        "next_check": "2026-12-30"
+      }
+    }
+  ],
+  "search_submission_receipts": {
+    "date": "2026-12-29",
+    "indexnow": {
+      "http_status": 200,
+      "canonical_urls": [
+        "https://www.thepittsburghwire.com/news/pittsburgh-science-workshop-penn-hills-library-january-february-2027",
+        "https://www.thepittsburghwire.com/news/neville-roller-drome-october-skating-lessons-guide",
+        "https://www.thepittsburghwire.com/news/pittsburgh-astronomy-planetarium-observatories-three-places",
+        "https://www.thepittsburghwire.com/news/pittsburgh-zoo-penguins-on-parade-winter-2026-2027"
+      ],
+      "receipts": [
+        {
+          "urls": [
+            "https://www.thepittsburghwire.com/news/pittsburgh-science-workshop-penn-hills-library-january-february-2027",
+            "https://www.thepittsburghwire.com/news/neville-roller-drome-october-skating-lessons-guide",
+            "https://www.thepittsburghwire.com/news/pittsburgh-astronomy-planetarium-observatories-three-places",
+            "https://www.thepittsburghwire.com/news/pittsburgh-zoo-penguins-on-parade-winter-2026-2027"
+          ],
+          "submitted": "2026-12-29T06:57:52.293824+00:00",
+          "key_checked": true,
+          "http": 200,
+          "response": ""
+        }
+      ]
+    },
+    "brave": {
+      "directly_accepted_urls": [
+        "https://www.thepittsburghwire.com/news/pittsburgh-science-workshop-penn-hills-library-january-february-2027",
+        "https://www.thepittsburghwire.com/news/neville-roller-drome-october-skating-lessons-guide",
+        "https://www.thepittsburghwire.com/news/pittsburgh-astronomy-planetarium-observatories-three-places",
+        "https://www.thepittsburghwire.com/news/pittsburgh-zoo-penguins-on-parade-winter-2026-2027"
+      ],
+      "confirmation": "Success. Thank you for your submission.",
+      "confirmations": [
+        {
+          "url": "https://www.thepittsburghwire.com/news/pittsburgh-science-workshop-penn-hills-library-january-february-2027",
+          "confirmed_at": "2026-12-29T06:57:56.263Z",
+          "confirmation": "Success. Thank you for your submission."
+        },
+        {
+          "url": "https://www.thepittsburghwire.com/news/neville-roller-drome-october-skating-lessons-guide",
+          "confirmed_at": "2026-12-29T06:57:59.329Z",
+          "confirmation": "Success. Thank you for your submission."
+        },
+        {
+          "url": "https://www.thepittsburghwire.com/news/pittsburgh-astronomy-planetarium-observatories-three-places",
+          "confirmed_at": "2026-12-29T06:58:02.407Z",
+          "confirmation": "Success. Thank you for your submission."
+        },
+        {
+          "url": "https://www.thepittsburghwire.com/news/pittsburgh-zoo-penguins-on-parade-winter-2026-2027",
+          "confirmed_at": "2026-12-29T06:58:05.494Z",
+          "confirmation": "Success. Thank you for your submission."
+        }
+      ]
+    },
+    "follow_up_batches": [
+      {
+        "date": "2026-12-29",
+        "urls": [
+          "https://www.thepittsburghwire.com/",
+          "https://www.thepittsburghwire.com/news/",
+          "https://www.thepittsburghwire.com/news/neighborhoods/",
+          "https://www.thepittsburghwire.com/news/business/",
+          "https://www.thepittsburghwire.com/news/schools/"
+        ],
+        "indexnow_http_status": 200,
+        "brave_direct_confirmed": true,
+        "receipts": [
+          {
+            "url": "https://www.thepittsburghwire.com/",
+            "confirmed_at": "2026-12-29T06:58:08.594Z",
+            "confirmation": "Success. Thank you for your submission."
+          },
+          {
+            "url": "https://www.thepittsburghwire.com/news/",
+            "confirmed_at": "2026-12-29T06:58:11.659Z",
+            "confirmation": "Success. Thank you for your submission."
+          },
+          {
+            "url": "https://www.thepittsburghwire.com/news/neighborhoods/",
+            "confirmed_at": "2026-12-29T06:58:14.740Z",
+            "confirmation": "Success. Thank you for your submission."
+          },
+          {
+            "url": "https://www.thepittsburghwire.com/news/business/",
+            "confirmed_at": "2026-12-29T06:58:17.829Z",
+            "confirmation": "Success. Thank you for your submission."
+          },
+          {
+            "url": "https://www.thepittsburghwire.com/news/schools/",
+            "confirmed_at": "2026-12-29T06:58:20.909Z",
+            "confirmation": "Success. Thank you for your submission."
+          }
+        ]
+      }
+    ]
+  },
+  "direct_brave_remaining": 0,
+  "updated_navigation": {
+    "verification": [
+      {
+        "url": "https://www.thepittsburghwire.com/",
+        "status": 200,
+        "canonical": "https://www.thepittsburghwire.com/",
+        "verified": "2026-12-29T06:57:51.573682+00:00",
+        "linked": [
+          "https://www.thepittsburghwire.com/news/business/",
+          "https://www.thepittsburghwire.com/news/real-estate/",
+          "https://www.thepittsburghwire.com/news/development/",
+          "https://www.thepittsburghwire.com/news/people/",
+          "https://www.thepittsburghwire.com/news/pittsburgh-science-workshop-penn-hills-library-january-february-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-crate-coffee-cooking-class-january-16-2027-greentree",
+          "https://www.thepittsburghwire.com/news/garfield-out-of-body-irma-freeman-center-sarver-january-16-2027",
+          "https://www.thepittsburghwire.com/news/union-project-pittsburgh-pottery-sale-application-january-2027",
+          "https://www.thepittsburghwire.com/news/rivers-of-steel-museum-archives-fellowship-pittsburgh-december-2026",
+          "https://www.thepittsburghwire.com/news/prt-readyfare-connectcard-pittsburgh-december-31-switch-2026",
+          "https://www.thepittsburghwire.com/news/pittsburgh-first-time-homebuyer-down-payment-assistance",
+          "https://www.thepittsburghwire.com/news/station-square-pittsburgh-redevelopment-tif-plan-december-2026",
+          "https://www.thepittsburghwire.com/news/mellon-square-smithfield-street-restaurant-grant-pittsburgh",
+          "https://www.thepittsburghwire.com/news/westmoreland-museum-mlk-day-open-house-january-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-zoo-teen-docent-volunteer-application-january-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-united-way-january-grants-2027-food-falk-allegheny-county",
+          "https://www.thepittsburghwire.com/news/pittsburgh-symphony-schooltime-free-heinz-hall-bus-funding-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-school-break-january-18-20-camps-frick-scholarship-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-polar-plunge-2027-special-olympics-spring-sports",
+          "https://www.thepittsburghwire.com/news/pittsburgh-per-scholas-free-tech-training-january-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-pennsylvania-outdoor-corps-park-crew-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-opera-partenope-capa-tickets-january-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-marathon-free-kickoff-training-run-walk-january-9-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-library-yarn-swaps-knitting-crochet-january-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-home-child-care-course-trying-together-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-governors-school-sciences-carnegie-mellon-january-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-glass-center-scholarships-january-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-free-job-prep-school-oakland-january-2027-pcsi-incentive",
+          "https://www.thepittsburghwire.com/news/pittsburgh-foundation-trade-school-scholarship-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-foundation-fall-grants-food-access-arts-december-2026",
+          "https://www.thepittsburghwire.com/news/pittsburgh-flag-football-schenley-park-2027-registration-deadlines",
+          "https://www.thepittsburghwire.com/news/pittsburgh-ellies-pet-pantry-stuff-a-doghouse-january-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-csa-pickup-days-who-cooks-for-you-farm-january-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-concert-society-young-artist-auditions-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-clo-academy-summer-camps-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-chess-club-january-open-house-beginner-classes-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-center-for-creative-reuse-january-donations-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-botanic-garden-january-family-programs-2027",
+          "https://www.thepittsburghwire.com/news/pittsburgh-allegheny-county-dog-license-2027-prices-renewal-january",
+          "https://www.thepittsburghwire.com/news/pitt-young-writers-institute-2027-pittsburgh-registration-extended-day",
+          "https://www.thepittsburghwire.com/news/phipps-winter-lights-orchids-pittsburgh-january-2027",
+          "https://www.thepittsburghwire.com/news/phipps-native-plant-conference-pittsburgh-2027",
+          "https://www.thepittsburghwire.com/news/old-allegheny-county-jail-museum-pittsburgh-visits-january-2027",
+          "https://www.thepittsburghwire.com/news/north-park-south-park-ice-skating-holiday-hours-prices-2026-2027",
+          "https://www.thepittsburghwire.com/news/north-hills-community-outreach-pantry-dates-allison-park-millvale-january-2027",
+          "https://www.thepittsburghwire.com/news/noon-years-eve-pittsburgh-kids-free-parties-december-31-2026",
+          "https://www.thepittsburghwire.com/news/national-aviary-internship-open-house-pittsburgh-january-2027",
+          "https://www.thepittsburghwire.com/news/transit/",
+          "https://www.thepittsburghwire.com/news/neighborhoods/",
+          "https://www.thepittsburghwire.com/news/arts-culture/",
+          "https://www.thepittsburghwire.com/news/parks/",
+          "https://www.thepittsburghwire.com/news/resident-resources/"
+        ],
+        "links_match": true
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/news/",
+        "status": 200,
+        "canonical": "https://www.thepittsburghwire.com/news/",
+        "verified": "2026-12-29T06:57:51.687798+00:00",
+        "linked": [
+          "https://www.thepittsburghwire.com/news/pittsburgh-science-workshop-penn-hills-library-january-february-2027",
+          "https://www.thepittsburghwire.com/news/neville-roller-drome-october-skating-lessons-guide",
+          "https://www.thepittsburghwire.com/news/pittsburgh-astronomy-planetarium-observatories-three-places",
+          "https://www.thepittsburghwire.com/news/pittsburgh-zoo-penguins-on-parade-winter-2026-2027"
+        ],
+        "links_match": true
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/news/neighborhoods/",
+        "status": 200,
+        "canonical": "https://www.thepittsburghwire.com/news/neighborhoods/",
+        "verified": "2026-12-29T06:57:51.581059+00:00",
+        "linked": [
+          "https://www.thepittsburghwire.com/news/neville-roller-drome-october-skating-lessons-guide",
+          "https://www.thepittsburghwire.com/news/pittsburgh-astronomy-planetarium-observatories-three-places",
+          "https://www.thepittsburghwire.com/news/pittsburgh-zoo-penguins-on-parade-winter-2026-2027"
+        ],
+        "links_match": true
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/news/business/",
+        "status": 200,
+        "canonical": "https://www.thepittsburghwire.com/news/business/",
+        "verified": "2026-12-29T06:57:51.661150+00:00",
+        "linked": [
+          "https://www.thepittsburghwire.com/news/pittsburgh-science-workshop-penn-hills-library-january-february-2027"
+        ],
+        "links_match": true
+      },
+      {
+        "url": "https://www.thepittsburghwire.com/news/schools/",
+        "status": 200,
+        "canonical": "https://www.thepittsburghwire.com/news/schools/",
+        "verified": "2026-12-29T06:57:51.608046+00:00",
+        "linked": [
+          "https://www.thepittsburghwire.com/news/pittsburgh-science-workshop-penn-hills-library-january-february-2027"
+        ],
+        "links_match": true
+      }
+    ],
+    "indexnow_http": 200,
+    "brave_direct_confirmed": true,
+    "submitted": "2026-12-29T06:57:52.302890+00:00",
+    "receipt": {
+      "urls": [
+        "https://www.thepittsburghwire.com/",
+        "https://www.thepittsburghwire.com/news/",
+        "https://www.thepittsburghwire.com/news/neighborhoods/",
+        "https://www.thepittsburghwire.com/news/business/",
+        "https://www.thepittsburghwire.com/news/schools/"
+      ],
+      "submitted": "2026-12-29T06:57:52.302890+00:00",
+      "key_checked": true,
+      "http": 200,
+      "response": ""
+    },
+    "scope": "Verified all changed listings and links to the four stories from the main news page."
+  },
+  "reader_routes": [],
+  "preflight": {
+    "repeatable_search_benchmarks": {
+      "measurement": "Chrome Google Web. Record exact story and first Wire host separately. Record the three highest linked results by publisher, location and date. Benchmark only when linked results are readable.",
+      "entries": [
+        {
+          "slug": "pittsburgh-science-workshop-penn-hills-library-january-february-2027",
+          "section": "news",
+          "query": "Pittsburgh Science Workshop Penn Hills Library January 2027",
+          "canonical_url": "https://www.thepittsburghwire.com/news/pittsburgh-science-workshop-penn-hills-library-january-february-2027",
+          "next_check": "2027-01-05",
+          "capture": "Compare the same search in Chrome. Record date and actual Google location, at most ten readable page links and first competing operator, Wire site and target URL separately. Keep any location change visible and repeat January 29.",
+          "baseline": {
+            "captured_utc": "2026-12-29T06:53:02.202Z",
+            "wire_web_result_position": null,
+            "wire_article_position": null,
+            "wire_article_on_first_page": false,
+            "footer_location": "Zelienople, Pennsylvania -",
+            "linked_web_headings_seen": 10,
+            "top_three_hosts": [
+              "pennhills.librarycalendar.com",
+              "pennhills.librarycalendar.com",
+              "www.facebook.com"
+            ],
+            "display_heading": "",
+            "scope": "Direct Google in Chrome Web pws=0. Early Tuesday in the Pittsburgh area. The library story had not been published when sampled. No gain attributed to new release. Include original dates and changed seasonal nature at comparison.",
+            "links": [
+              {
+                "text": "Day Calendar | Penn Hills Library",
+                "url": "https://pennhills.librarycalendar.com/events/day/2027/01/02",
+                "host": "pennhills.librarycalendar.com"
+              },
+              {
+                "text": "Upcoming Events | Penn Hills Library",
+                "url": "https://pennhills.librarycalendar.com/events/upcoming",
+                "host": "pennhills.librarycalendar.com"
+              },
+              {
+                "text": "Penn Hills Library | Pittsburgh PA",
+                "url": "https://www.facebook.com/PennHillsLibrary/",
+                "host": "www.facebook.com"
+              },
+              {
+                "text": "Penn Hills Library",
+                "url": "https://pennhillslibrary.org/",
+                "host": "pennhillslibrary.org"
+              },
+              {
+                "text": "Month Calendar | Penn Hills Library",
+                "url": "https://pennhills.librarycalendar.com/",
+                "host": "pennhills.librarycalendar.com"
+              },
+              {
+                "text": "Here are some upcoming events at Penn Hills Library",
+                "url": "https://triblive.com/local/penn-hills/here-are-some-upcoming-events-at-penn-hills-library-2/",
+                "host": "triblive.com"
+              },
+              {
+                "text": "Pittsburgh Science Workshop (@sciworkshop)",
+                "url": "https://www.instagram.com/sciworkshop/",
+                "host": "www.instagram.com"
+              },
+              {
+                "text": "Super Science – Wed, Jan 13 · Pittsburgh",
+                "url": "https://venunite.com/events/super-science-45",
+                "host": "venunite.com"
+              },
+              {
+                "text": "Pittsburgh Science Workshop presents School's Out ...",
+                "url": "https://carnegielibrary.org/event/pittsburgh-science-workshop-presents-science-bus-2/",
+                "host": "carnegielibrary.org"
+              },
+              {
+                "text": "Free family events in Pittsburgh area for winter break",
+                "url": "https://www.facebook.com/61584675904171/posts/12-more-free-things-to-do-around-the-pittsburgh-area-part-2-1-wiggles-giggles-to/122159389437155863/",
+                "host": "www.facebook.com"
+              }
+            ]
+          }
+        },
+        {
+          "slug": "neville-roller-drome-october-skating-lessons-guide",
+          "section": "news",
+          "query": "Neville Roller Drome January 2027 adult skate time",
+          "canonical_url": "https://www.thepittsburghwire.com/news/neville-roller-drome-october-skating-lessons-guide",
+          "next_check": "2027-01-05",
+          "capture": "Compare the same search in Chrome. Record date and actual Google location, at most ten readable page links and first competing operator, Wire site and target URL separately. Keep any location change visible and repeat January 29.",
+          "baseline": {
+            "captured_utc": "2026-12-29T06:53:11.023Z",
+            "wire_web_result_position": null,
+            "wire_article_position": null,
+            "wire_article_on_first_page": false,
+            "footer_location": "Zelienople, Pennsylvania -",
+            "linked_web_headings_seen": 10,
+            "top_three_hosts": [
+              "www.meetup.com",
+              "nevillerollerdrome.com",
+              "nevillerollerdrome.com"
+            ],
+            "display_heading": "",
+            "scope": "Direct Google in Chrome Web pws=0. Early Tuesday in the Pittsburgh area. The library story had not been published when sampled. No gain attributed to new release. Include original dates and changed seasonal nature at comparison.",
+            "links": [
+              {
+                "text": "Roller Skating, Sun, Jan 24, 2027, 2:30 PM",
+                "url": "https://www.meetup.com/catholic-singles-of-greater-pittsburgh/events/317948151/",
+                "host": "www.meetup.com"
+              },
+              {
+                "text": "Public Skate Sessions",
+                "url": "https://nevillerollerdrome.com/public-skate-sessions/",
+                "host": "nevillerollerdrome.com"
+              },
+              {
+                "text": "Neville Roller Drome",
+                "url": "https://nevillerollerdrome.com/",
+                "host": "nevillerollerdrome.com"
+              },
+              {
+                "text": "Neville Roller Drome Location and Hours",
+                "url": "https://www.facebook.com/fb-answers/neville-roller-drome-location-and-hours/",
+                "host": "www.facebook.com"
+              },
+              {
+                "text": "TICKETS ON SALE JANUARY 13 at 8am EST Roller Rag ...",
+                "url": "https://www.instagram.com/reel/DgfwEYJhFsK/",
+                "host": "www.instagram.com"
+              },
+              {
+                "text": "Session Parties",
+                "url": "https://nevillerollerdrome.com/session-parties/",
+                "host": "nevillerollerdrome.com"
+              },
+              {
+                "text": "Our rink will be closed this Easter Sunday ✝️ 🗓️ ...",
+                "url": "https://www.instagram.com/p/DWwPqk5lAGB/",
+                "host": "www.instagram.com"
+              },
+              {
+                "text": "See you at the rink Mondays 8:00 p.m. to 11: ...",
+                "url": "https://www.instagram.com/reel/DgqFm4TTFjd/",
+                "host": "www.instagram.com"
+              },
+              {
+                "text": "Neville Roller Drome Pittsburgh: from $10",
+                "url": "https://daysout.com/attractions/neville-roller-drome",
+                "host": "daysout.com"
+              },
+              {
+                "text": "Adult Ice Team",
+                "url": "https://www.rmuislandsports.com/page/show/3557491-adult-ice-team-2017-2018-",
+                "host": "www.rmuislandsports.com"
+              }
+            ]
+          }
+        },
+        {
+          "slug": "pittsburgh-astronomy-planetarium-observatories-three-places",
+          "section": "news",
+          "query": "Pittsburgh 2027 star party schedule Wagman Mingo",
+          "canonical_url": "https://www.thepittsburghwire.com/news/pittsburgh-astronomy-planetarium-observatories-three-places",
+          "next_check": "2027-01-05",
+          "capture": "Compare the same search in Chrome. Record date and actual Google location, at most ten readable page links and first competing operator, Wire site and target URL separately. Keep any location change visible and repeat January 29.",
+          "baseline": {
+            "captured_utc": "2026-12-29T06:53:18.090Z",
+            "wire_web_result_position": null,
+            "wire_article_position": null,
+            "wire_article_on_first_page": false,
+            "footer_location": "Zelienople, Pennsylvania -",
+            "linked_web_headings_seen": 10,
+            "top_three_hosts": [
+              "3ap.org",
+              "3ap.org",
+              "townofmccandless.org"
+            ],
+            "display_heading": "",
+            "scope": "Direct Google in Chrome Web pws=0. Early Tuesday in the Pittsburgh area. The library story had not been published when sampled. No gain attributed to new release. Include original dates and changed seasonal nature at comparison.",
+            "links": [
+              {
+                "text": "Calendar of Events",
+                "url": "https://3ap.org/calendar-of-events/",
+                "host": "3ap.org"
+              },
+              {
+                "text": "Star Parties",
+                "url": "https://3ap.org/resources/star-parties/",
+                "host": "3ap.org"
+              },
+              {
+                "text": "Calendar • McCandless, PA • CivicEngage",
+                "url": "https://townofmccandless.org/calendar.aspx?PREVIEW=YES&EID=1151",
+                "host": "townofmccandless.org"
+              },
+              {
+                "text": "The star party at Mingo is Friday and Saturday night. You ...",
+                "url": "https://www.facebook.com/groups/733458373515510/posts/3165151770346146/",
+                "host": "www.facebook.com"
+              },
+              {
+                "text": "Amateur Astronomers Association of Pittsburgh – Your Bridge ...",
+                "url": "https://3ap.org/",
+                "host": "3ap.org"
+              },
+              {
+                "text": "Amateur Astronomers Association of Pittsburgh",
+                "url": "https://nightsky.jpl.nasa.gov/events/aaap/34194/",
+                "host": "nightsky.jpl.nasa.gov"
+              },
+              {
+                "text": "Star Party at Wagman Observatory - Play Pittsburgh",
+                "url": "https://playpittsburgh.com/event/star-party-at-wagman-observatory-5/",
+                "host": "playpittsburgh.com"
+              },
+              {
+                "text": "There is a star party at Mingo this weekend. It will take ...",
+                "url": "https://www.facebook.com/groups/733458373515510/posts/3186219731572683/",
+                "host": "www.facebook.com"
+              },
+              {
+                "text": "Due to poor air quality, our public star party scheduled for Friday ...",
+                "url": "https://www.instagram.com/p/Da53qiFD_0G/",
+                "host": "www.instagram.com"
+              },
+              {
+                "text": "Out-of-this-World Observatories for Serious Stargazing",
+                "url": "https://digital.milespartnership.com/publication/?i=874059&article_id=5244200&view=articleBrowser",
+                "host": "digital.milespartnership.com"
+              }
+            ]
+          }
+        },
+        {
+          "slug": "pittsburgh-zoo-penguins-on-parade-winter-2026-2027",
+          "section": "news",
+          "query": "Pittsburgh Zoo Penguins on Parade January 2027 tickets prices",
+          "canonical_url": "https://www.thepittsburghwire.com/news/pittsburgh-zoo-penguins-on-parade-winter-2026-2027",
+          "next_check": "2027-01-05",
+          "capture": "Compare the same search in Chrome. Record date and actual Google location, at most ten readable page links and first competing operator, Wire site and target URL separately. Keep any location change visible and repeat January 29.",
+          "baseline": {
+            "captured_utc": "2026-12-29T06:53:25.159Z",
+            "wire_web_result_position": 3,
+            "wire_article_position": 3,
+            "wire_article_on_first_page": true,
+            "footer_location": "Zelienople, Pennsylvania -",
+            "linked_web_headings_seen": 10,
+            "top_three_hosts": [
+              "www.pittsburghzoo.org",
+              "21stcenturysound.com",
+              "www.thepittsburghwire.com"
+            ],
+            "display_heading": "Pittsburgh Zoo Penguins on Parade 2026–27: Dates, weather ...",
+            "scope": "Direct Google in Chrome Web pws=0. Early Tuesday in the Pittsburgh area. The library story had not been published when sampled. No gain attributed to new release. Include original dates and changed seasonal nature at comparison.",
+            "links": [
+              {
+                "text": "Penguins on Parade",
+                "url": "https://www.pittsburghzoo.org/event/penguins-on-parade/",
+                "host": "www.pittsburghzoo.org"
+              },
+              {
+                "text": "Pittsburgh Zoo Penguins on Parade: Winter 2026–27",
+                "url": "https://21stcenturysound.com/blog/pittsburgh-zoos-penguins-on-parade-plan-a-winter-weekend-visit",
+                "host": "21stcenturysound.com"
+              },
+              {
+                "text": "Pittsburgh Zoo Penguins on Parade 2026–27: Dates, weather ...",
+                "url": "https://www.thepittsburghwire.com/news/pittsburgh-zoo-penguins-on-parade-winter-2026-2027",
+                "host": "www.thepittsburghwire.com"
+              },
+              {
+                "text": "Select a date for your visit - Pittsburgh Zoo & Aquarium",
+                "url": "https://pghzoo.ticketapp.org/portal/product/298",
+                "host": "pghzoo.ticketapp.org"
+              },
+              {
+                "text": "10 can't-miss January events for kids in Pittsburgh (plus ...",
+                "url": "https://nextpittsburgh.com/kidsburgh-pittsburgh/10-cant-miss-january-events-for-kids-in-pittsburgh-plus-one-for-moms/",
+                "host": "nextpittsburgh.com"
+              },
+              {
+                "text": "Zoo Lights Drive-Thru",
+                "url": "https://www.pittsburghzoo.org/event/zoo-lights/",
+                "host": "www.pittsburghzoo.org"
+              },
+              {
+                "text": "Pittsburgh Zoo & Aquarium Entrance Fees and Hours",
+                "url": "https://www.facebook.com/fb-answers/pittsburgh-zoo-aquarium-entrance-fees-and-hours/",
+                "host": "www.facebook.com"
+              },
+              {
+                "text": "Pittsburgh Zoo & Aquarium",
+                "url": "https://pghzoo.ticketapp.org/portal/product/258",
+                "host": "pghzoo.ticketapp.org"
+              },
+              {
+                "text": "Penguins on Parade at Pittsburgh Zoo",
+                "url": "https://pittsburgh.kidsoutandabout.com/content/penguins-parade-pittsburgh-zoo-0",
+                "host": "pittsburgh.kidsoutandabout.com"
+              },
+              {
+                "text": "EARLY BIRD PRICING ENDS SOON! Ready to waddle? ...",
+                "url": "https://www.instagram.com/reel/DdY6wSrDwdO/",
+                "host": "www.instagram.com"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "publication_snapshot": [
+      {
+        "term": "Pittsburgh Science Workshop Penn Hills Library January 2027",
+        "checked": "2026-12-29T06:53:02.202Z",
+        "footer_location": "Zelienople, Pennsylvania -",
+        "target": "https://www.thepittsburghwire.com/news/pittsburgh-science-workshop-penn-hills-library-january-february-2027",
+        "wire_article": null,
+        "headings_seen": 10,
+        "top_three_hosts": [
+          "pennhills.librarycalendar.com",
+          "pennhills.librarycalendar.com",
+          "www.facebook.com"
+        ]
+      },
+      {
+        "term": "Neville Roller Drome January 2027 adult skate time",
+        "checked": "2026-12-29T06:53:11.023Z",
+        "footer_location": "Zelienople, Pennsylvania -",
+        "target": "https://www.thepittsburghwire.com/news/neville-roller-drome-october-skating-lessons-guide",
+        "wire_article": null,
+        "headings_seen": 10,
+        "top_three_hosts": [
+          "www.meetup.com",
+          "nevillerollerdrome.com",
+          "nevillerollerdrome.com"
+        ]
+      },
+      {
+        "term": "Pittsburgh 2027 star party schedule Wagman Mingo",
+        "checked": "2026-12-29T06:53:18.090Z",
+        "footer_location": "Zelienople, Pennsylvania -",
+        "target": "https://www.thepittsburghwire.com/news/pittsburgh-astronomy-planetarium-observatories-three-places",
+        "wire_article": null,
+        "headings_seen": 10,
+        "top_three_hosts": [
+          "3ap.org",
+          "3ap.org",
+          "townofmccandless.org"
+        ]
+      },
+      {
+        "term": "Pittsburgh Zoo Penguins on Parade January 2027 tickets prices",
+        "checked": "2026-12-29T06:53:25.159Z",
+        "footer_location": "Zelienople, Pennsylvania -",
+        "target": "https://www.thepittsburghwire.com/news/pittsburgh-zoo-penguins-on-parade-winter-2026-2027",
+        "wire_article": 3,
+        "headings_seen": 10,
+        "top_three_hosts": [
+          "www.pittsburghzoo.org",
+          "21stcenturysound.com",
+          "www.thepittsburghwire.com"
+        ]
+      }
+    ]
+  },
+  "newsroom_evidence": {
+    "clock": "Dec 29, 2026, early Tuesday morning in Pittsburgh. Checked the public library, workshop, rink, science center, astronomy club and zoo screens including operator ticket panels. No enrollment, checkout or transactions.",
+    "sources": [
+      "Compared two Penn Hills date-specific workshop notices with the January and February calendars and the local presenter’s hours. Highlighted the Tuesday end-time and Monday differences, room, age guidance, two separate kit and Lego programs and ways to continue with free after-school sessions in the city and McKees Rocks.",
+      "Read Neville’s dated public calendar entries and the holiday poster next to the weekly hours. Verified Jan 3 and 17 age, ID and evening times, holiday pricing, early New Year ball drop, spectator rules and transport. No adult session price inferred.",
+      "Counted 32 Buhl session starts from six dated museum schedules and compared the duration claim to the calendar interval. Checked the Quadrantids, Apr 10 and Apr 24 local star parties against the club’s live calendar and its older table.",
+      "Used Zoo calendar, timed daytime admissions and separate parade host options. Compared the next three dates and actual displayed prices and checked eligibility for admission, accessibility, weather and route options. No public place or sighting promised."
+    ]
+  },
+  "search_console_baselines": {
+    "service": "Direct Google Search Console in Chrome.",
+    "initial_clicks": 4,
+    "initial_impressions": 542,
+    "filter": "Web, three individual rows from four canonical pages, Nov 30 to Dec 27. The Penn Hills report was published Dec. 29.",
+    "pages": {
+      "https://www.thepittsburghwire.com/news/pittsburgh-zoo-penguins-on-parade-winter-2026-2027": {
+        "clicks": 3,
+        "impressions": 279,
+        "ctr_percent": 1.1,
+        "average_position": 7.9
+      },
+      "https://www.thepittsburghwire.com/news/pittsburgh-astronomy-planetarium-observatories-three-places": {
+        "clicks": 1,
+        "impressions": 218,
+        "ctr_percent": 0.5,
+        "average_position": 9.8
+      },
+      "https://www.thepittsburghwire.com/news/neville-roller-drome-october-skating-lessons-guide": {
+        "clicks": 0,
+        "impressions": 45,
+        "ctr_percent": 0.0,
+        "average_position": 11.1
+      }
+    }
+  }
+}
