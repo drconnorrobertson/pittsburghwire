@@ -1,0 +1,127 @@
+{
+  "date": "2026-12-29",
+  "status": "published_verified",
+  "production_commit": "4b817806b3aa254759d1ddb75c6ec460ce9c81e5",
+  "quality_check": "Production body, sitemap, canonical and mobile Chrome paragraph checks. Each article exceeded 2000 words after excluding the first four paragraphs.",
+  "entries": [
+    {
+      "section": "neighborhoods",
+      "slug": "beechview",
+      "url": "https://www.thepittsburghwire.com/neighborhoods/beechview/",
+      "status": "updated_verified",
+      "production_commit": "4b817806b3aa254759d1ddb75c6ec460ce9c81e5",
+      "content_review": "Confirmed the city center list in Chrome on Tuesday December 29, the center address, meal reservation rule, phone, suggested donation, December meal PDF and holiday transit link. Removed active New Year’s Eve lunch requests at noon. Calculated the January 4 and 11 noon deadlines for January 6 and 13 lunches. Kept the local business program, youth enrollment and Red Line information with their sources.",
+      "verification": {
+        "url": "https://www.thepittsburghwire.com/neighborhoods/beechview/",
+        "verified_at": "2026-12-29T17:01:00.263856+00:00",
+        "http": 200,
+        "words": 3152,
+        "body_sha256": "b83a9608d3a15197aa2fed3d7f14ad296e515c70df2297519d3bdfb769a299cc",
+        "canonical_match": true,
+        "lastmod": [
+          "2026-12-29"
+        ],
+        "archive_or_related_article_link": true,
+        "eligible": true,
+        "body_match": true,
+        "visible_after_four_lead_paragraphs": 2875,
+        "rendered_html_paragraph_count_with_jumps": 3152,
+        "visible_paragraph_words_chrome": 3152,
+        "count_note": "Local guide only, excluding date, jumps, maps, navigation, shared references and footer.",
+        "horizontal_overflow_px": 0,
+        "broken_fragment_targets": 0,
+        "main_sitemap_occurrences": 1,
+        "news_sitemap_occurrences": 0,
+        "indexnow_http": 200,
+        "brave_direct_receipt": "Success. Thank you for your submission.",
+        "brave_at": "2026-12-29T17:01:03.725Z",
+        "date_modified": "2026-12-29"
+      },
+      "follow_up_check_from": "2026-12-31",
+      "follow_up": "Retire Dec 30 and 31 meal examples on January 1. Reopen the program calendar and next lunch PDF. Check January 4 by noon and January 8 school information.",
+      "follow_up_sources": [
+        "https://www.pittsburghpa.gov/Recreation-Events/CitiParks/For-Seniors/Senior-Community-Centers",
+        "https://www.pittsburghpa.gov/files/assets/city/v/10/parks/documents/halcalendars/hal_lunch_menu01.pdf",
+        "https://www.pittsburghpa.gov/Recreation-Events/CitiParks/For-Seniors/Senior-Community-Centers/Beechview-Senior-Healthy-Active-Living-Center",
+        "https://www.pittsburghpa.gov/Recreation-Events/CitiParks/For-Seniors",
+        "https://www.wesanews.org/identity-community/2026-10-01/pittsburgh-casa-san-jose-community-center",
+        "https://casasanjose.org/en/nuestra-nueva-casa-building-a-home-for-the-latino-community/",
+        "https://www.ura.org/media/W1siZiIsIjIwMjYvMDIvMTAvMmU4NDd5c2E5bV9GRUJSVUFSWV8yMDI2X1VSQV9SRUdVTEFSX0JPQVJEX01FRVRJTkdfQUdFTkRBX0ZJTkFMLnBkZiJdXQ/FEBRUARY%202026%20URA%20REGULAR%20BOARD%20MEETING%20AGENDA%20-%20FINAL.pdf#page=5",
+        "https://casasanjose.org/en/contact-us/",
+        "https://www.axios.com/local/pittsburgh/2026/10/16/casa-san-jose-beechview-community-center",
+        "https://www.pghschools.org/about/enrollment/magnet-schools-homepage",
+        "https://www.pghschools.org/about/enrollment/home",
+        "https://casasanjose.org/en/social-services/",
+        "https://casasanjose.org/es/servicios-sociales/",
+        "https://casasanjose.org/en/education-professional-development/",
+        "https://casasanjose.org/en/youth-program/",
+        "https://casasanjose.org/en/volunteer/",
+        "https://phdcincubator.org/en/contact/",
+        "https://phdcincubator.org/en/incubator/services/",
+        "https://phdcincubator.org/en/directory/",
+        "https://rideprt.org/globalassets/active-schedules/red-line.pdf",
+        "https://www.rideprt.org/Services/plan-your-trip/",
+        "https://rideprt.org/newsroom/news-releases/holiday-service-information--pittsburgh-regional-transit/",
+        "https://rideprt.org/fares-and-passes/fare-information/",
+        "https://rideprt.org/fares-and-payment/reduced-fare-programs/seniors/",
+        "https://archive.rideprt.org/inside-Pittsburgh-Regional-Transit/Accessible-Services-and-Features/transportation-options/",
+        "https://engage.rideprt.org/belasco"
+      ],
+      "related_links": [
+        "/news/pittsburgh-public-schools-magnet-lottery-january-8-2027",
+        "/news/pittsburgh-translation-services-three-providers-compare",
+        "/news/panhandle-bridge-rehabilitation-pittsburgh-light-rail-2027"
+      ],
+      "source_check": {
+        "date": "2026-12-29",
+        "summary": "Confirmed the city center list in Chrome on Tuesday December 29, the center address, meal reservation rule, phone, suggested donation, December meal PDF and holiday transit link. Removed active New Year’s Eve lunch requests at noon. Calculated the January 4 and 11 noon deadlines for January 6 and 13 lunches. Kept the local business program, youth enrollment and Red Line information with their sources."
+      },
+      "previous_version": "Existing local article or service guide updated at its original address.",
+      "follow_up_due_review": {
+        "performed": "2026-12-29",
+        "observation": "Confirmed the city center list in Chrome on Tuesday December 29, the center address, meal reservation rule, phone, suggested donation, December meal PDF and holiday transit link. Removed active New Year’s Eve lunch requests at noon. Calculated the January 4 and 11 noon deadlines for January 6 and 13 lunches. Kept the local business program, youth enrollment and Red Line information with their sources.",
+        "next_check": "2026-12-31"
+      },
+      "follow_up_completed_on": "2026-12-29",
+      "search_console": {
+        "status": "Awaiting direct inspection",
+        "next_check": "2027-01-02"
+      }
+    }
+  ],
+  "search_submission_receipts": {
+    "date": "2026-12-29",
+    "indexnow": {
+      "http_status": 200,
+      "canonical_urls": [
+        "https://www.thepittsburghwire.com/neighborhoods/beechview/"
+      ],
+      "receipts": [
+        {
+          "urls": [
+            "https://www.thepittsburghwire.com/neighborhoods/beechview/"
+          ],
+          "submitted": "2026-12-29T17:01:01.023097+00:00",
+          "key_checked": true,
+          "http": 200,
+          "response": ""
+        }
+      ]
+    },
+    "brave": {
+      "directly_accepted_urls": [
+        "https://www.thepittsburghwire.com/neighborhoods/beechview/"
+      ],
+      "confirmation": "Success. Thank you for your submission.",
+      "confirmations": [
+        {
+          "url": "https://www.thepittsburghwire.com/neighborhoods/beechview/",
+          "confirmed_at": "2026-12-29T17:01:03.725Z",
+          "confirmation": "Success. Thank you for your submission."
+        }
+      ]
+    },
+    "follow_up_batches": []
+  },
+  "direct_brave_remaining": 0
+}
